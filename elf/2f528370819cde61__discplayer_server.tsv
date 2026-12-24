@@ -1,0 +1,161 @@
+address	line	status	symbol
+0x1227c	1	ok	_DT_INIT
+0x1229c	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x122a8	15	ok	<EXTERNAL>::spdiscplayer::IDiscPlayer::IDiscPlayer
+0x122b4	22	ok	libbinder.so::android::IPCThreadState::self
+0x122c0	29	ok	<EXTERNAL>::abort
+0x122cc	36	ok	<EXTERNAL>::strzcmp16
+0x122d8	43	ok	<EXTERNAL>::android::RefBase::onFirstRef
+0x122e4	50	ok	libbinder.so::android::IPCThreadState::joinThreadPool
+0x122f0	57	ok	<EXTERNAL>::__libc_start_main
+0x122fc	64	ok	<EXTERNAL>::IPC_ServerIsReady
+0x12308	71	ok	libbinder.so::android::IBinder::queryLocalInterface
+0x12320	78	ok	<EXTERNAL>::pclose
+0x1232c	87	ok	libbinder.so::android::BBinder::localBinder
+0x12338	94	ok	<EXTERNAL>::operator.delete
+0x12344	101	ok	<EXTERNAL>::IPC_RegFunc
+0x12350	108	ok	libbinder.so::android::BBinder::findObject
+0x1235c	115	ok	<EXTERNAL>::perror
+0x12368	122	ok	libbinder.so::android::defaultServiceManager
+0x12374	129	ok	libbinder.so::android::BBinder::detachObject
+0x12380	136	ok	libbinder.so::android::IBinder::remoteBinder
+0x1238c	143	ok	libbinder.so::android::BBinder::unlinkToDeath
+0x12398	150	ok	libbinder.so::android::BBinder::pingBinder
+0x123a4	157	ok	<EXTERNAL>::__cxa_pure_virtual
+0x123b0	164	ok	<EXTERNAL>::usleep
+0x123bc	173	ok	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x123c8	180	ok	libbinder.so::android::BBinder::BBinder
+0x123d4	187	ok	<EXTERNAL>::__android_log_print
+0x123e0	194	ok	libbinder.so::android::ProcessState::startThreadPool
+0x123ec	201	ok	<EXTERNAL>::__gxx_personality_v0
+0x123f8	208	ok	<EXTERNAL>::android::String16::~String16
+0x12404	215	ok	<EXTERNAL>::spdiscplayer::IDiscPlayer::~IDiscPlayer
+0x12410	222	ok	libbinder.so::android::BBinder::transact
+0x1241c	229	ok	<EXTERNAL>::getODDdrv_fd
+0x12428	236	ok	<EXTERNAL>::IPC_Init
+0x12434	243	ok	<EXTERNAL>::pthread_create
+0x12440	253	ok	libbinder.so::android::BBinder::linkToDeath
+0x1244c	260	ok	<EXTERNAL>::android::RefBase::decStrong
+0x12458	267	ok	<EXTERNAL>::android::String16::String16
+0x12464	274	ok	<EXTERNAL>::fgetc
+0x12470	283	ok	libbinder.so::android::BBinder::attachObject
+0x12494	292	ok	libbinder.so::android::BBinder::getInterfaceDescriptor
+0x124a0	299	ok	libbinder.so::android::IBinder::localBinder
+0x124ac	306	ok	<EXTERNAL>::android::RefBase::RefBase
+0x124b8	313	ok	libbinder.so::android::BBinder::~BBinder
+0x124c4	320	ok	<EXTERNAL>::popen
+0x124d0	329	ok	libbinder.so::android::BBinder::isBinderAlive
+0x124dc	336	ok	<EXTERNAL>::getpid
+0x124e8	345	ok	libbinder.so::android::BBinder::dump
+0x124f4	352	ok	libbinder.so::android::IBinder::checkSubclass
+0x12500	359	ok	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x1250c	366	ok	libbinder.so::android::ProcessState::self
+0x12518	373	ok	libbinder.so::android::BBinder::onTransact
+0x12524	380	ok	<EXTERNAL>::spdiscplayer::IDiscPlayer::getInterfaceDescriptor
+0x12528	387	ok	<EXTERNAL>::spdiscplayer::IDiscPlayer::getInterfaceDescriptor
+0x12534	394	ok	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x12540	401	ok	<EXTERNAL>::operator.delete
+0x1254c	408	ok	<EXTERNAL>::operator.new
+0x12558	417	ok	<EXTERNAL>::spdiscplayer::DiscPlayer::CleanUpDiStructure
+0x12564	424	ok	<EXTERNAL>::fputs
+0x12570	433	ok	FUN_00012570
+0x1276c	490	ok	entry
+0x1279c	502	ok	FUN_0001279c
+0x127c0	509	ok	FUN_000127c0
+0x127e4	515	ok	FUN_000127e4
+0x12810	521	ok	_FINI_0
+0x12828	531	ok	_INIT_0
+0x1282c	537	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::onAsBinder
+0x12830	545	ok	FUN_00012830
+0x1283a	552	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::getInterfaceDescriptor
+0x1283e	559	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::getInterfaceDescriptor
+0x12844	568	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::queryLocalInterface
+0x1289c	602	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::queryLocalInterface
+0x128a4	611	ok	FUN_000128a4
+0x128e0	627	ok	FUN_000128e0
+0x129a8	638	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x129b0	655	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x129b8	668	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x129c8	677	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x129ce	686	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x129e2	696	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x129f2	705	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x129f8	714	ok	FUN_000129f8
+0x12a18	729	ok	FUN_00012a18
+0x12aac	740	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x12ab4	755	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x12abc	766	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x12acc	773	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x12ad2	780	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x12ae6	788	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x12af6	795	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x12afc	802	ok	FUN_00012afc
+0x12bb4	827	ok	android::sp<android::IServiceManager>::~sp
+0x12bce	840	ok	android::sp<android::IBinder>::~sp
+0x12be8	852	ok	android::sp<android::ProcessState>::~sp
+0x12c02	865	ok	std::_Rb_tree<spdiscplayer::DPCallbackType,std::pair<spdiscplayer::DPCallbackType_const,int>,std::_Select1st<std::pair<spdiscplayer::DPCallbackType_const,int>>,std::less<spdiscplayer::DPCallbackType>,std::allocator<std::pair<spdiscplayer::DPCallbackType_const,int>>>::_M_erase
+0x12d10	883	ok	FUN_00012d10
+0x12d64	920	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x25004		external	<EXTERNAL>::__gmon_start__
+0x2500c		external	<EXTERNAL>::IPC_REQ_ExeDiscCallBackFunc
+0x2502c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x25030		external	<EXTERNAL>::usleep
+0x25034		external	<EXTERNAL>::android::RefBase::~RefBase
+0x25038		external	libbinder.so::android::ProcessState::self
+0x2503c		external	libbinder.so::android::BBinder::pingBinder
+0x25040		external	<EXTERNAL>::abort
+0x25044		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x25048		external	<EXTERNAL>::android::String16::String16
+0x2504c		external	<EXTERNAL>::pthread_create
+0x25050		external	<EXTERNAL>::spdiscplayer::IDiscPlayer::IDiscPlayer
+0x25054		external	<EXTERNAL>::__libc_start_main
+0x25058		external	<EXTERNAL>::android::RefBase::incStrong
+0x2505c		external	libbinder.so::android::BBinder::getInterfaceDescriptor
+0x25060		external	libbinder.so::android::BBinder::onTransact
+0x25064		external	<EXTERNAL>::getODDdrv_fd
+0x25068		external	libbinder.so::android::defaultServiceManager
+0x2506c		external	libbinder.so::android::IPCThreadState::joinThreadPool
+0x25070		external	<EXTERNAL>::IPC_ServerIsReady
+0x25074		external	<EXTERNAL>::spdiscplayer::DiscPlayer::CleanUpDiStructure
+0x25078		external	libbinder.so::android::BBinder::linkToDeath
+0x2507c		external	libbinder.so::android::BBinder::findObject
+0x25080		external	<EXTERNAL>::fputs
+0x25084		external	libbinder.so::android::IBinder::remoteBinder
+0x25088		external	<EXTERNAL>::popen
+0x2508c		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x25090		external	<EXTERNAL>::perror
+0x25094		external	libbinder.so::android::BBinder::detachObject
+0x25098		external	libbinder.so::android::BBinder::transact
+0x2509c		external	<EXTERNAL>::spdiscplayer::IDiscPlayer::getInterfaceDescriptor
+0x250a0		external	libbinder.so::android::BBinder::BBinder
+0x250a4		external	<EXTERNAL>::operator.new
+0x250a8		external	<EXTERNAL>::IPC_RegFunc
+0x250ac		external	<EXTERNAL>::spdiscplayer::IDiscPlayer::~IDiscPlayer
+0x250b0		external	libbinder.so::android::BBinder::isBinderAlive
+0x250b4		external	<EXTERNAL>::pclose
+0x250b8		external	<EXTERNAL>::android::String16::~String16
+0x250bc		external	libbinder.so::android::IBinder::checkSubclass
+0x250c0		external	libbinder.so::android::BBinder::attachObject
+0x250c4		external	<EXTERNAL>::strzcmp16
+0x250c8		external	<EXTERNAL>::operator.delete
+0x250cc		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x250d0		external	<EXTERNAL>::android::RefBase::RefBase
+0x250d4		external	<EXTERNAL>::__gxx_personality_v0
+0x250d8		external	<EXTERNAL>::fgetc
+0x250dc		external	<EXTERNAL>::__android_log_print
+0x250e0		external	<EXTERNAL>::__cxa_end_cleanup
+0x250e4		external	libbinder.so::android::IBinder::queryLocalInterface
+0x250e8		external	<EXTERNAL>::__cxa_pure_virtual
+0x250ec		external	libbinder.so::android::BBinder::dump
+0x250f0		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x250f4		external	libbinder.so::android::BBinder::unlinkToDeath
+0x250f8		external	libbinder.so::android::BBinder::~BBinder
+0x250fc		external	<EXTERNAL>::getpid
+0x25100		external	libbinder.so::android::IPCThreadState::self
+0x25104		external	<EXTERNAL>::android::RefBase::decStrong
+0x25108		external	libbinder.so::android::BBinder::localBinder
+0x2510c		external	libbinder.so::android::ProcessState::startThreadPool
+0x25110		external	libbinder.so::android::IBinder::localBinder
+0x25114		external	<EXTERNAL>::operator.delete
+0x25118		external	<EXTERNAL>::IPC_Init

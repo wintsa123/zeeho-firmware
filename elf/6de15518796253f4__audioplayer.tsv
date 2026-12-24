@@ -1,0 +1,84 @@
+address	line	status	symbol
+0x10e24	1	ok	_DT_INIT
+0x10e44	8	ok	<EXTERNAL>::open
+0x10e50	17	ok	<EXTERNAL>::abort
+0x10e5c	24	ok	<EXTERNAL>::__libc_start_main
+0x10e74	31	ok	<EXTERNAL>::rewind
+0x10e80	38	ok	<EXTERNAL>::fclose
+0x10e8c	47	ok	<EXTERNAL>::fopen
+0x10e98	56	ok	<EXTERNAL>::operator.delete
+0x10ea4	63	ok	<EXTERNAL>::usleep
+0x10eb0	72	ok	<EXTERNAL>::access
+0x10ebc	81	ok	<EXTERNAL>::fseek
+0x10ec8	90	ok	<EXTERNAL>::__gxx_personality_v0
+0x10ed4	97	ok	<EXTERNAL>::audio::SPAudioSetting::createVolume
+0x10ee0	104	ok	<EXTERNAL>::ftell
+0x10eec	113	ok	<EXTERNAL>::__cxa_end_cleanup
+0x10efc	120	ok	<EXTERNAL>::printf
+0x10f08	129	ok	<EXTERNAL>::audio::SPAudioTrack::create
+0x10f14	137	ok	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x10f30	144	ok	<EXTERNAL>::audio::SPAudioTrack::destroy
+0x10f40	151	ok	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x10f4c	158	ok	<EXTERNAL>::setvbuf
+0x10f58	167	ok	<EXTERNAL>::sleep
+0x10f64	176	ok	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x10f70	183	ok	<EXTERNAL>::dup2
+0x10f80	192	ok	<EXTERNAL>::puts
+0x10f8c	201	ok	<EXTERNAL>::fread
+0x10f98	210	ok	<EXTERNAL>::resourcemanager::ResourceManager::self
+0x10fa4	217	ok	<EXTERNAL>::operator.delete
+0x10fb0	224	ok	<EXTERNAL>::operator.new
+0x10fbc	233	ok	<EXTERNAL>::strcmp
+0x10fc8	242	ok	_INIT_1
+0x1100c	257	ok	FUN_0001100c
+0x113a0	415	ok	entry
+0x113d0	426	ok	FUN_000113d0
+0x113f4	433	ok	FUN_000113f4
+0x11418	439	ok	FUN_00011418
+0x11444	445	ok	_FINI_0
+0x1145c	455	ok	_INIT_0
+0x11460	461	ok	FUN_00011460
+0x11574	487	ok	FUN_00011574
+0x11610	513	ok	FUN_00011610
+0x1169c	533	ok	FUN_0001169c
+0x11700	554	ok	FUN_00011700
+0x11748	576	ok	std::_Sp_counted_ptr<decltype(nullptr),(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x11754	582	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x117d4	593	ok	FUN_000117d4
+0x117e4	600	ok	FUN_000117e4
+0x117f4	607	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release
+0x118a0	657	ok	FUN_000118a0
+0x118e4	674	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x24004		external	<EXTERNAL>::__gmon_start__
+0x24014		external	<EXTERNAL>::__pthread_key_create
+0x24018		external	<EXTERNAL>::open
+0x2401c		external	<EXTERNAL>::resourcemanager::ResourceManager::self
+0x24020		external	<EXTERNAL>::__cxa_end_cleanup
+0x24024		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x24028		external	<EXTERNAL>::rewind
+0x2402c		external	<EXTERNAL>::operator.new
+0x24030		external	<EXTERNAL>::fopen
+0x24034		external	<EXTERNAL>::printf
+0x24038		external	<EXTERNAL>::setvbuf
+0x2403c		external	<EXTERNAL>::__libc_start_main
+0x24040		external	<EXTERNAL>::audio::SPAudioSetting::createVolume
+0x24044		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x24048		external	<EXTERNAL>::audio::SPAudioTrack::destroy
+0x2404c		external	<EXTERNAL>::abort
+0x24050		external	<EXTERNAL>::fread
+0x24054		external	<EXTERNAL>::fseek
+0x24058		external	<EXTERNAL>::close
+0x2405c		external	<EXTERNAL>::dup2
+0x24060		external	<EXTERNAL>::audio::SPAudioTrack::create
+0x24064		external	<EXTERNAL>::operator.delete
+0x24068		external	<EXTERNAL>::usleep
+0x2406c		external	<EXTERNAL>::__gxx_personality_v0
+0x24070		external	<EXTERNAL>::sleep
+0x24074		external	<EXTERNAL>::fclose
+0x24078		external	<EXTERNAL>::access
+0x2407c		external	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x24080		external	<EXTERNAL>::strcmp
+0x24084		external	<EXTERNAL>::operator.delete
+0x24088		external	<EXTERNAL>::ftell
+0x2408c		external	<EXTERNAL>::puts

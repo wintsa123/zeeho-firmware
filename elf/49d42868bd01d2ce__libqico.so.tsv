@@ -1,0 +1,192 @@
+address	line	status	symbol
+0x11904	1	ok	_DT_INIT
+0x11924	8	ok	<EXTERNAL>::QIODevice::read
+0x11930	15	ok	<EXTERNAL>::QImage::QImage
+0x1193c	22	ok	<EXTERNAL>::QImageIOPlugin::QImageIOPlugin
+0x11948	29	ok	<EXTERNAL>::QImage::QImage
+0x11954	36	ok	<EXTERNAL>::QImage::bytesPerLine
+0x11960	43	ok	<EXTERNAL>::QByteArray::fromRawData
+0x1196c	50	ok	<EXTERNAL>::QIODevice::write
+0x11978	57	ok	<EXTERNAL>::QImageIOHandler::~QImageIOHandler
+0x11984	64	ok	<EXTERNAL>::QImage::invertPixels
+0x11990	71	ok	<EXTERNAL>::QImageIOPlugin::~QImageIOPlugin
+0x1199c	78	ok	<EXTERNAL>::operator.delete[]
+0x119a8	85	ok	<EXTERNAL>::operator.new[]
+0x119b4	94	ok	<EXTERNAL>::QImageIOHandler::setFormat
+0x119c0	101	ok	<EXTERNAL>::QImage::isNull
+0x119dc	108	ok	<EXTERNAL>::QImage::~QImage
+0x119e8	115	ok	<EXTERNAL>::QIODevice::ungetChar
+0x119f4	122	ok	<EXTERNAL>::QBuffer::open
+0x11a00	129	ok	<EXTERNAL>::QImage::setColorCount
+0x11a0c	136	ok	<EXTERNAL>::qstrcmp
+0x11a18	143	ok	<EXTERNAL>::QImage::setAlphaChannel
+0x11a24	150	ok	<EXTERNAL>::QMessageLogger::warning
+0x11a30	157	ok	<EXTERNAL>::QIODevice::isOpen
+0x11a3c	164	ok	<EXTERNAL>::QIODevice::isReadable
+0x11a48	171	ok	<EXTERNAL>::QImageIOHandler::setFormat
+0x11a54	178	ok	<EXTERNAL>::operator.delete
+0x11a60	185	ok	<EXTERNAL>::memset
+0x11a6c	194	ok	<EXTERNAL>::__aeabi_atexit
+0x11a78	201	ok	<EXTERNAL>::QImage::operator=
+0x11a84	208	ok	<EXTERNAL>::QArrayData::deallocate
+0x11a90	215	ok	<EXTERNAL>::QImageIOHandler::device
+0x11a9c	222	ok	<EXTERNAL>::QImage::height
+0x11aa8	229	ok	<EXTERNAL>::QImage::fill
+0x11ab4	236	ok	<EXTERNAL>::QImageIOHandler::setDevice
+0x11ac0	243	ok	<EXTERNAL>::QImage::width
+0x11acc	250	ok	<EXTERNAL>::QImage::scanLine
+0x11ad8	257	ok	<EXTERNAL>::QString::fromLatin1_helper
+0x11ae4	264	ok	<EXTERNAL>::QImageIOHandler::QImageIOHandler
+0x11af0	271	ok	<EXTERNAL>::QImage::hasAlphaChannel
+0x11afc	278	ok	<EXTERNAL>::QBuffer::~QBuffer
+0x11b08	285	ok	<EXTERNAL>::QVariant::QVariant
+0x11b14	292	ok	<EXTERNAL>::__cxa_guard_acquire
+0x11b20	299	ok	<EXTERNAL>::QIODevice::read
+0x11b2c	306	ok	<EXTERNAL>::QBuffer::QBuffer
+0x11b38	313	ok	<EXTERNAL>::QPaintDevice::QPaintDevice
+0x11b44	320	ok	<EXTERNAL>::operator.new
+0x11b60	329	ok	<EXTERNAL>::QImage::QImage
+0x11b6c	336	ok	<EXTERNAL>::QIODevice::isWritable
+0x11b88	343	ok	<EXTERNAL>::QImage::convertToFormat_helper
+0x11b94	350	ok	<EXTERNAL>::QImage::setPixel
+0x11ba0	357	ok	<EXTERNAL>::__cxa_guard_release
+0x11bac	364	ok	<EXTERNAL>::QImage::createAlphaMask
+0x11bb8	371	ok	<EXTERNAL>::strcmp
+0x11bc4	380	ok	<EXTERNAL>::QImage::setText
+0x11bd0	387	ok	<EXTERNAL>::QImage::setColor
+0x11bdc	394	ok	<EXTERNAL>::memcmp
+0x11bf8	403	ok	<EXTERNAL>::QByteArray::QByteArray
+0x11c04	410	ok	<EXTERNAL>::QListData::detach_grow
+0x11c10	417	ok	<EXTERNAL>::QListData::append
+0x11c28	424	ok	<EXTERNAL>::QImage::scaled
+0x11c34	431	ok	<EXTERNAL>::QString::number
+0x11c40	438	ok	<EXTERNAL>::__cxa_finalize
+0x11c4c	445	ok	<EXTERNAL>::QImage::fromData
+0x11c58	452	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x11c64	459	ok	entry
+0x11c88	466	ok	FUN_00011c88
+0x11cb4	472	ok	FUN_00011cb4
+0x11ce8	478	ok	_FINI_0
+0x11d28	489	ok	_INIT_0
+0x11d2c	495	ok	FUN_00011d2c
+0x11da4	522	ok	FUN_00011da4
+0x11dd2	537	ok	FUN_00011dd2
+0x11df4	548	ok	FUN_00011df4
+0x11e20	556	ok	FUN_00011e20
+0x11e6a	572	ok	FUN_00011e6a
+0x11e8a	587	ok	FUN_00011e8a
+0x11ebc	605	ok	FUN_00011ebc
+0x11f0c	628	ok	FUN_00011f0c
+0x11fb2	669	ok	FUN_00011fb2
+0x1212a	748	ok	FUN_0001212a
+0x121a0	781	ok	FUN_000121a0
+0x121dc	799	ok	FUN_000121dc
+0x121ee	813	ok	FUN_000121ee
+0x12222	838	ok	FUN_00012222
+0x122cc	893	ok	FUN_000122cc
+0x1233c	921	ok	FUN_0001233c
+0x1235e	935	ok	FUN_0001235e
+0x125c0	970	ok	FUN_000125c0
+0x12602	1124	ok	FUN_00012602
+0x128dc	1289	ok	FUN_000128dc
+0x12910	1304	ok	FUN_00012910
+0x1294c	1321	ok	thunk_FUN_00011fb2
+0x129a8	1400	ok	FUN_000129a8
+0x12ec4	1642	ok	FUN_00012ec4
+0x12ee8	1658	ok	FUN_00012ee8
+0x12f12	1679	ok	FUN_00012f12
+0x12f2c	1691	ok	FUN_00012f2c
+0x12f46	1703	ok	FUN_00012f46
+0x12f5c	1710	ok	FUN_00012f5c
+0x12fd4	1739	ok	FUN_00012fd4
+0x1301c	1757	ok	qt_plugin_query_metadata
+0x13028	1763	ok	qt_plugin_instance
+0x130f8	1792	ok	FUN_000130f8
+0x13110	1800	ok	FUN_00013110
+0x13122	1808	ok	FUN_00013122
+0x1313c	1823	ok	FUN_0001313c
+0x13156	1835	ok	FUN_00013156
+0x13162	1842	ok	FUN_00013162
+0x131b8	1880	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::QIODevice::read
+0x25004		external	<EXTERNAL>::QImage::QImage
+0x25008		external	<EXTERNAL>::QImageIOPlugin::QImageIOPlugin
+0x2500c		external	<EXTERNAL>::QImage::QImage
+0x25010		external	<EXTERNAL>::QObject::eventFilter
+0x25014		external	<EXTERNAL>::QImage::bytesPerLine
+0x25018		external	<EXTERNAL>::QObject::childEvent
+0x2501c		external	<EXTERNAL>::QByteArray::fromRawData
+0x25020		external	<EXTERNAL>::QIODevice::write
+0x25024		external	<EXTERNAL>::QImageIOHandler::~QImageIOHandler
+0x25028		external	<EXTERNAL>::QImage::invertPixels
+0x2502c		external	<EXTERNAL>::QImageIOPlugin::~QImageIOPlugin
+0x25030		external	<EXTERNAL>::operator.delete[]
+0x25034		external	<EXTERNAL>::operator.new[]
+0x25038		external	<EXTERNAL>::QImageIOHandler::setFormat
+0x2503c		external	<EXTERNAL>::QImage::isNull
+0x25040		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x25044		external	<EXTERNAL>::QImage::~QImage
+0x25048		external	<EXTERNAL>::QObject::disconnectNotify
+0x2504c		external	<EXTERNAL>::QIODevice::ungetChar
+0x25050		external	<EXTERNAL>::QBuffer::open
+0x25054		external	<EXTERNAL>::QImage::setColorCount
+0x25058		external	<EXTERNAL>::qstrcmp
+0x2505c		external	<EXTERNAL>::QImage::setAlphaChannel
+0x25060		external	<EXTERNAL>::QMessageLogger::warning
+0x25064		external	<EXTERNAL>::QIODevice::isOpen
+0x25068		external	<EXTERNAL>::QIODevice::isReadable
+0x2506c		external	<EXTERNAL>::QImageIOHandler::currentImageNumber
+0x25070		external	<EXTERNAL>::QImageIOHandler::setFormat
+0x25074		external	<EXTERNAL>::QObject::customEvent
+0x25078		external	<EXTERNAL>::operator.delete
+0x2507c		external	<EXTERNAL>::memset
+0x25080		external	<EXTERNAL>::__aeabi_atexit
+0x25084		external	<EXTERNAL>::QImage::operator=
+0x25088		external	<EXTERNAL>::QObject::timerEvent
+0x2508c		external	<EXTERNAL>::QArrayData::deallocate
+0x25094		external	<EXTERNAL>::QImageIOHandler::device
+0x25098		external	<EXTERNAL>::QImage::height
+0x250a0		external	<EXTERNAL>::QImage::fill
+0x250a4		external	<EXTERNAL>::QImageIOHandler::setDevice
+0x250a8		external	<EXTERNAL>::QImage::width
+0x250ac		external	<EXTERNAL>::QImage::scanLine
+0x250b0		external	<EXTERNAL>::QImageIOHandler::currentImageRect
+0x250b4		external	<EXTERNAL>::QString::fromLatin1_helper
+0x250b8		external	<EXTERNAL>::QImageIOHandler::QImageIOHandler
+0x250bc		external	<EXTERNAL>::QImage::hasAlphaChannel
+0x250c4		external	<EXTERNAL>::QBuffer::~QBuffer
+0x250c8		external	<EXTERNAL>::QVariant::QVariant
+0x250cc		external	<EXTERNAL>::__cxa_guard_acquire
+0x250d0		external	<EXTERNAL>::QIODevice::read
+0x250d4		external	<EXTERNAL>::QBuffer::QBuffer
+0x250d8		external	<EXTERNAL>::QPaintDevice::QPaintDevice
+0x250dc		external	<EXTERNAL>::operator.new
+0x250e0		external	<EXTERNAL>::QListData::dispose
+0x250e8		external	<EXTERNAL>::QImage::QImage
+0x250ec		external	<EXTERNAL>::QImageIOHandler::setOption
+0x250f0		external	<EXTERNAL>::QIODevice::isWritable
+0x250f8		external	<EXTERNAL>::QImageIOHandler::loopCount
+0x250fc		external	<EXTERNAL>::QImageIOPlugin::qt_metacall
+0x25100		external	<EXTERNAL>::QImage::convertToFormat_helper
+0x25104		external	<EXTERNAL>::QImage::setPixel
+0x25108		external	<EXTERNAL>::__cxa_guard_release
+0x25110		external	<EXTERNAL>::QImage::createAlphaMask
+0x25114		external	<EXTERNAL>::strcmp
+0x25118		external	<EXTERNAL>::QImage::setText
+0x2511c		external	<EXTERNAL>::QImage::setColor
+0x25120		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x25124		external	<EXTERNAL>::memcmp
+0x25128		external	<EXTERNAL>::QObject::connectNotify
+0x2512c		external	<EXTERNAL>::QImageIOHandler::nextImageDelay
+0x25130		external	<EXTERNAL>::QImageIOPlugin::qt_metacast
+0x25134		external	<EXTERNAL>::QObject::event
+0x25138		external	<EXTERNAL>::QByteArray::QByteArray
+0x2513c		external	<EXTERNAL>::QListData::detach_grow
+0x25140		external	<EXTERNAL>::QListData::append
+0x25144		external	<EXTERNAL>::__gmon_start__
+0x25148		external	<EXTERNAL>::QImage::scaled
+0x2514c		external	<EXTERNAL>::QString::number
+0x25150		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x25154		external	<EXTERNAL>::__cxa_finalize
+0x2515c		external	<EXTERNAL>::QImage::fromData
+0x25160		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef

@@ -1,0 +1,67 @@
+address	line	status	symbol
+0x10784	1	ok	_DT_INIT
+0x107b0	8	ok	BtUart_devInit
+0x107bc	15	ok	BtUart_close
+0x107c0	24	ok	BtUart_close
+0x107cc	33	ok	BtUart_read
+0x107d8	42	ok	<EXTERNAL>::BT_GL_Free
+0x107e4	49	ok	<EXTERNAL>::read
+0x107e8	58	ok	<EXTERNAL>::read
+0x107f4	67	ok	<EXTERNAL>::write
+0x107f8	76	ok	<EXTERNAL>::write
+0x10804	85	ok	<EXTERNAL>::BT_GL_Malloc
+0x10810	92	ok	<EXTERNAL>::tcgetattr
+0x1081c	101	ok	<EXTERNAL>::tcflush
+0x10828	110	ok	BtUart_write
+0x10834	119	ok	<EXTERNAL>::printf
+0x10840	128	ok	<EXTERNAL>::open64
+0x1084c	137	ok	<EXTERNAL>::close
+0x10850	146	ok	<EXTERNAL>::close
+0x1085c	155	ok	<EXTERNAL>::logsystem_get_level
+0x10868	162	ok	<EXTERNAL>::cfsetospeed
+0x10874	171	ok	<EXTERNAL>::puts
+0x10880	180	ok	<EXTERNAL>::tcsetattr
+0x1088c	189	ok	BtUart_setBaudRate
+0x10898	196	ok	BtUart_devDeInit
+0x108a4	205	ok	<EXTERNAL>::cfsetispeed
+0x108b0	214	ok	<EXTERNAL>::__cxa_finalize
+0x108bc	221	ok	<EXTERNAL>::sprintf
+0x108c8	230	ok	entry
+0x108ec	237	ok	FUN_000108ec
+0x10918	243	ok	FUN_00010918
+0x1094c	249	ok	_FINI_0
+0x1098c	260	ok	_INIT_0
+0x10990	266	ok	FUN_00010990
+0x10a58	325	ok	BtUart_setBaudRate
+0x10b78	394	ok	BtUart_read
+0x10b7c	403	ok	BtUart_write
+0x10b80	412	ok	BtUart_close
+0x10b84	421	ok	BtUart_devInit
+0x10d64	574	ok	BtUart_devDeInit
+0x10d68	583	ok	FUN_00010d68
+0x10dbc	613	ok	BtTransport_Q_printAllNode
+0x10dd0	623	ok	BtTransport_open
+0x10ee8	707	ok	BtTransport_read
+0x10f50	744	ok	BtTransport_write
+0x10fbc	782	ok	BtTransport_ioCtl
+0x11040	824	ok	BtTransport_close
+0x11160	899	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x23004		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23008		external	<EXTERNAL>::BT_GL_Free
+0x2300c		external	<EXTERNAL>::read
+0x23010		external	<EXTERNAL>::write
+0x23014		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23018		external	<EXTERNAL>::BT_GL_Malloc
+0x2301c		external	<EXTERNAL>::tcgetattr
+0x23020		external	<EXTERNAL>::tcflush
+0x23024		external	<EXTERNAL>::printf
+0x23028		external	<EXTERNAL>::open64
+0x2302c		external	<EXTERNAL>::close
+0x23030		external	<EXTERNAL>::logsystem_get_level
+0x23034		external	<EXTERNAL>::cfsetospeed
+0x23038		external	<EXTERNAL>::puts
+0x2303c		external	<EXTERNAL>::tcsetattr
+0x23040		external	<EXTERNAL>::cfsetispeed
+0x23044		external	<EXTERNAL>::__cxa_finalize
+0x23048		external	<EXTERNAL>::sprintf

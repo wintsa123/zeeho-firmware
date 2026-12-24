@@ -1,0 +1,206 @@
+address	line	status	symbol
+0x13c34	1	ok	_DT_INIT
+0x13c54	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x13c60	15	ok	android::wp<usb::UsbManagerNotifierItf>::wp
+0x13c6c	23	ok	android::sp<android::IBinder>::~sp
+0x13c78	30	ok	<EXTERNAL>::usb::IUsbManager::asInterface
+0x13c84	37	ok	<EXTERNAL>::android::RefBase::createWeak
+0x13c90	44	ok	<EXTERNAL>::android::ProcessState::setProcessName
+0x13ca8	51	ok	android::wp<android::IBinder::DeathRecipient>::wp<usb::UsbManagerDeathNotifier>
+0x13cb4	60	ok	usb::UsbManagerDeathNotifier::~UsbManagerDeathNotifier
+0x13cc0	68	ok	<EXTERNAL>::android::defaultServiceManager
+0x13ccc	75	ok	<EXTERNAL>::__assert_fail
+0x13cd8	82	ok	android::sp<usb::UsbHostNotifierItf>::~sp
+0x13ce4	89	ok	<EXTERNAL>::usleep
+0x13cf4	98	ok	<EXTERNAL>::__aeabi_atexit
+0x13d00	105	ok	<EXTERNAL>::__android_log_print
+0x13d0c	112	ok	<EXTERNAL>::android::ProcessState::startThreadPool
+0x13d18	119	ok	<EXTERNAL>::__gxx_personality_v0
+0x13d24	126	ok	<EXTERNAL>::pthread_mutex_unlock
+0x13d30	135	ok	<EXTERNAL>::android::String16::~String16
+0x13d3c	142	ok	<EXTERNAL>::usb::UsbHostNotifierProxy::UsbHostNotifierProxy
+0x13d48	149	ok	android::sp<usb::UsbManagerNotifierItf>::~sp
+0x13d54	156	ok	<EXTERNAL>::pthread_mutex_lock
+0x13d60	165	ok	android::sp<usb::UsbManagerNotifierProxy>::operator=
+0x13d6c	174	ok	<EXTERNAL>::android::RefBase::decStrong
+0x13d78	181	ok	<EXTERNAL>::android::String16::String16
+0x13d84	188	ok	android::wp<usb::UsbManagerNotifierItf>::~wp
+0x13d90	195	ok	<EXTERNAL>::__cxa_end_cleanup
+0x13d9c	202	ok	<EXTERNAL>::pthread_mutex_destroy
+0x13da8	211	ok	<EXTERNAL>::pthread_mutex_init
+0x13db4	220	ok	<EXTERNAL>::android::IInterface::asBinder
+0x13dc0	227	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x13dcc	234	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x13dd8	242	ok	<EXTERNAL>::android::RefBase::RefBase
+0x13de4	249	ok	usb::UsbManagerDeathNotifier::UsbManagerDeathNotifier
+0x13df0	256	ok	<EXTERNAL>::usb::BnUsbManagerNotifier::BnUsbManagerNotifier
+0x13dfc	264	ok	usb::UsbManager::~UsbManager
+0x13e08	271	ok	android::sp<android::ProcessState>::~sp
+0x13e14	278	ok	android::sp<usb::IUsbManager>::~sp
+0x13e20	285	ok	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x13e2c	292	ok	<EXTERNAL>::usb::UsbManagerNotifierProxy::UsbManagerNotifierProxy
+0x13e38	299	ok	<EXTERNAL>::usb::BnUsbHostNotifier::BnUsbHostNotifier
+0x13e44	306	ok	<EXTERNAL>::android::ProcessState::self
+0x13e50	313	ok	android::sp<android::IServiceManager>::~sp
+0x13e5c	320	ok	<EXTERNAL>::operator.delete
+0x13e68	327	ok	<EXTERNAL>::operator.new
+0x13e74	336	ok	<EXTERNAL>::exit
+0x13e80	343	ok	<EXTERNAL>::__cxa_finalize
+0x13e8c	350	ok	entry
+0x13fac	388	ok	FUN_00013fac
+0x13fd0	395	ok	FUN_00013fd0
+0x13ffc	401	ok	FUN_00013ffc
+0x14030	407	ok	_FINI_0
+0x14070	418	ok	_INIT_0
+0x14074	424	ok	usb::UsbManager::startup
+0x14084	433	ok	usb::UsbManager::startup
+0x14098	440	ok	usb::UsbManager::shutdown
+0x140a8	449	ok	usb::UsbManager::shutdown
+0x140bc	456	ok	usb::UsbManager::configUsbEnumerateScheme
+0x140cc	465	ok	usb::UsbManager::configUsbEnumerateScheme
+0x140e0	472	ok	usb::UsbManager::configHostEnumFeature
+0x140f0	481	ok	usb::UsbManager::configHostEnumFeature
+0x14104	488	ok	usb::UsbManager::checkAoaModeSupport
+0x14114	497	ok	usb::UsbManager::checkAoaModeSupport
+0x14128	504	ok	usb::UsbManager::configAoaFeature
+0x14138	513	ok	usb::UsbManager::configAoaFeature
+0x1414c	520	ok	usb::UsbManager::aoaModeSwitchFilter
+0x1415c	529	ok	usb::UsbManager::aoaModeSwitchFilter
+0x14170	536	ok	usb::UsbManager::configAoaTimeoutAction
+0x14180	545	ok	usb::UsbManager::configAoaTimeoutAction
+0x14194	552	ok	usb::UsbManager::configAoaEnable
+0x141a4	561	ok	usb::UsbManager::configAoaEnable
+0x141b8	568	ok	usb::UsbManager::configAppleFunction
+0x141c8	577	ok	usb::UsbManager::configAppleFunction
+0x141dc	584	ok	usb::UsbManager::configUsbFunction
+0x141ec	593	ok	usb::UsbManager::configUsbFunction
+0x14200	600	ok	usb::UsbManager::configAppleIapNodeName
+0x14210	609	ok	usb::UsbManager::configAppleIapNodeName
+0x14224	616	ok	usb::UsbManager::configAppleEanNodeName
+0x14234	625	ok	usb::UsbManager::configAppleEanNodeName
+0x14248	632	ok	usb::UsbManager::configAppleEanStringName
+0x14258	641	ok	usb::UsbManager::configAppleEanStringName
+0x1426c	648	ok	usb::UsbManager::setAutoAppleRoleSwitch
+0x1427c	657	ok	usb::UsbManager::setAutoAppleRoleSwitch
+0x14290	664	ok	usb::UsbManager::appleRoleSwitch
+0x142a0	673	ok	usb::UsbManager::appleRoleSwitch
+0x142b4	680	ok	usb::UsbManager::isAppleCarplaySupport
+0x142c4	689	ok	usb::UsbManager::isAppleCarplaySupport
+0x142d8	696	ok	usb::UsbManager::requestHiCarNcmSwitch
+0x142f0	705	ok	usb::UsbManager::requestHiCarNcmSwitch
+0x14304	714	ok	usb::UsbManager::getUsbSerialNumber[abi:cxx11]
+0x1431c	721	ok	usb::UsbManager::getUsbSerialNumber[abi:cxx11]
+0x14330	728	ok	usb::UsbManager::reset
+0x14340	737	ok	usb::UsbManager::reset
+0x14354	744	ok	usb::UsbManager::power
+0x14364	753	ok	usb::UsbManager::power
+0x14378	760	ok	usb::UsbManager::getUsbDeviceCount
+0x14388	769	ok	usb::UsbManager::getUsbDeviceCount
+0x1439c	776	ok	usb::UsbManager::getUsbDevice
+0x143b4	783	ok	usb::UsbManager::getUsbDevice
+0x143c8	790	ok	usb::UsbManager::usbDeviceIsActived
+0x143d8	799	ok	usb::UsbManager::usbDeviceIsActived
+0x143ec	806	ok	usb::UsbManager::getServerVersion
+0x14408	813	ok	usb::UsbManager::getServerVersion
+0x1441c	820	ok	usb::UsbManager::configMessageEvent
+0x14430	829	ok	usb::UsbManager::configMessageEvent
+0x14444	836	ok	usb::UsbManager::setUsbTestMode
+0x14458	845	ok	usb::UsbManager::setUsbTestMode
+0x1446c	852	ok	usb::UsbManager::setUsbBcMode
+0x14480	861	ok	usb::UsbManager::setUsbBcMode
+0x14494	868	ok	usb::UsbManager::getUsbBcMode
+0x144a8	877	ok	usb::UsbManager::getUsbBcMode
+0x144bc	884	ok	usb::UsbManager::setMaxHubTier
+0x144d0	893	ok	usb::UsbManager::setMaxHubTier
+0x144e4	900	ok	usb::UsbManager::addSupportClass
+0x144f8	909	ok	usb::UsbManager::addSupportClass
+0x1450c	916	ok	usb::UsbManager::removeSupportClass
+0x14520	925	ok	usb::UsbManager::removeSupportClass
+0x14534	932	ok	usb::UsbManager::setUsbCertification
+0x14548	941	ok	usb::UsbManager::setUsbCertification
+0x1455c	948	ok	usb::UsbManager::getUsbCertificationSetting
+0x14570	957	ok	usb::UsbManager::getUsbCertificationSetting
+0x14582	964	ok	android::sp<usb::IUsbManager>::~sp
+0x1459c	976	ok	android::sp<usb::UsbManagerDeathNotifier>::~sp
+0x145b6	989	ok	android::sp<usb::UsbDeviceNotifierProxy>::~sp
+0x145d0	1002	ok	android::sp<usb::IUsbDeviceNotifier>::~sp
+0x145ea	1015	ok	android::sp<usb::UsbHostNotifierProxy>::~sp
+0x14604	1028	ok	android::sp<usb::IUsbHostNotifier>::~sp
+0x1461e	1041	ok	android::sp<usb::UsbManagerNotifierProxy>::~sp
+0x14638	1054	ok	android::sp<usb::IUsbManagerNotifier>::~sp
+0x14654	1067	ok	usb::UsbManagerDeathNotifier::binderDied
+0x14674	1075	ok	android::Mutex::~Mutex
+0x14680	1082	ok	usb::UsbManagerDeathNotifier::UsbManagerDeathNotifier
+0x1469c	1099	ok	usb::UsbManagerDeathNotifier::UsbManagerDeathNotifier
+0x146c4	1109	ok	android::sp<android::IBinder>::~sp
+0x146de	1121	ok	android::wp<android::IBinder::DeathRecipient>::wp<usb::UsbManagerDeathNotifier>
+0x147b8	1137	ok	usb::UsbManagerDeathNotifier::~UsbManagerDeathNotifier
+0x147c0	1168	ok	usb::UsbManagerDeathNotifier::~UsbManagerDeathNotifier
+0x147c8	1196	ok	usb::UsbManagerDeathNotifier::~UsbManagerDeathNotifier
+0x147d8	1204	ok	usb::UsbManagerDeathNotifier::~UsbManagerDeathNotifier
+0x147ec	1213	ok	usb::UsbManagerDeathNotifier::~UsbManagerDeathNotifier
+0x147fc	1221	ok	android::sp<android::IServiceManager>::~sp
+0x14816	1234	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x14830	1247	ok	android::sp<android::ProcessState>::~sp
+0x1484c	1260	ok	FUN_0001484c
+0x14ad8	1346	ok	android::sp<usb::UsbManagerNotifierItf>::~sp
+0x14af2	1359	ok	android::sp<usb::UsbHostNotifierItf>::~sp
+0x14b0c	1372	ok	usb::UsbManager::UsbManager
+0x14ba8	1391	ok	usb::UsbManager::setHostNotifier
+0x14d44	1462	ok	usb::UsbManager::setHostNotifier
+0x14d58	1469	ok	usb::UsbManager::UsbManager
+0x14dcc	1491	ok	android::wp<usb::UsbManagerNotifierItf>::wp
+0x14dee	1508	ok	android::wp<usb::UsbManagerNotifierItf>::~wp
+0x14e02	1518	ok	android::sp<usb::UsbManagerNotifierProxy>::operator=
+0x14f78	1536	ok	usb::UsbManager::~UsbManager
+0x14f80	1580	ok	usb::UsbManager::~UsbManager
+0x14f88	1625	ok	usb::UsbManager::~UsbManager
+0x14f9a	1632	ok	usb::UsbManager::~UsbManager
+0x14fac	1639	ok	usb::UsbManager::~UsbManager
+0x14fc0	1647	ok	usb::UsbManager::~UsbManager
+0x14fd2	1654	ok	usb::UsbManager::~UsbManager
+0x14fe4	1661	ok	usb::UsbManager::setNotifier
+0x15138	1720	ok	usb::UsbManager::setNotifier
+0x1514c	1727	ok	_DT_FINI
+0x27000		external	<EXTERNAL>::android::RefBase::incStrong
+0x27004		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x27008		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x2700c		external	<EXTERNAL>::usb::IUsbManager::asInterface
+0x27010		external	<EXTERNAL>::android::RefBase::createWeak
+0x27014		external	<EXTERNAL>::android::ProcessState::setProcessName
+0x27018		external	<EXTERNAL>::__gmon_start__
+0x2701c		external	<EXTERNAL>::android::defaultServiceManager
+0x27020		external	<EXTERNAL>::__assert_fail
+0x27024		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x27028		external	<EXTERNAL>::__cxa_pure_virtual
+0x2702c		external	<EXTERNAL>::usleep
+0x27030		external	<EXTERNAL>::__aeabi_atexit
+0x27034		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x27038		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2703c		external	<EXTERNAL>::__android_log_print
+0x27040		external	<EXTERNAL>::android::ProcessState::startThreadPool
+0x27044		external	<EXTERNAL>::__gxx_personality_v0
+0x27048		external	<EXTERNAL>::pthread_mutex_unlock
+0x2704c		external	<EXTERNAL>::android::String16::~String16
+0x27050		external	<EXTERNAL>::usb::UsbHostNotifierProxy::UsbHostNotifierProxy
+0x27054		external	<EXTERNAL>::pthread_mutex_lock
+0x27058		external	<EXTERNAL>::android::RefBase::decStrong
+0x2705c		external	<EXTERNAL>::android::String16::String16
+0x27060		external	<EXTERNAL>::__cxa_end_cleanup
+0x27064		external	<EXTERNAL>::pthread_mutex_destroy
+0x27068		external	<EXTERNAL>::pthread_mutex_init
+0x2706c		external	<EXTERNAL>::android::IInterface::asBinder
+0x27070		external	<EXTERNAL>::android::RefBase::~RefBase
+0x27078		external	<EXTERNAL>::android::RefBase::RefBase
+0x2707c		external	<EXTERNAL>::usb::BnUsbManagerNotifier::BnUsbManagerNotifier
+0x27080		external	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x27084		external	<EXTERNAL>::usb::UsbManagerNotifierProxy::UsbManagerNotifierProxy
+0x27088		external	<EXTERNAL>::usb::BnUsbHostNotifier::BnUsbHostNotifier
+0x2708c		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x27090		external	<EXTERNAL>::android::ProcessState::self
+0x27094		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x27098		external	<EXTERNAL>::operator.delete
+0x2709c		external	<EXTERNAL>::operator.new
+0x270a0		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x270a4		external	<EXTERNAL>::exit
+0x270ac		external	<EXTERNAL>::__cxa_finalize

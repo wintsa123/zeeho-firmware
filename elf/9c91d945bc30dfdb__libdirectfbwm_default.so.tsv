@@ -1,0 +1,200 @@
+address	line	status	symbol
+0x11600	1	ok	_DT_INIT
+0x11620	8	ok	<EXTERNAL>::fusion_skirmish_init2
+0x1162c	15	ok	<EXTERNAL>::qsort
+0x11638	22	ok	<EXTERNAL>::fusion_skirmish_destroy
+0x11644	29	ok	<EXTERNAL>::direct_messages_once
+0x11650	36	ok	<EXTERNAL>::dfb_surface_dump_buffer
+0x1165c	43	ok	<EXTERNAL>::dfb_gfxcard_stretchblit
+0x11674	50	ok	<EXTERNAL>::dfb_palette_search
+0x11680	57	ok	<EXTERNAL>::dfb_gfxcard_tileblit
+0x1168c	64	ok	<EXTERNAL>::dfb_unsafe_region_intersect
+0x11698	71	ok	<EXTERNAL>::dfb_layer_region_set_configuration
+0x116a4	78	ok	<EXTERNAL>::dfb_layer_region_get_surface
+0x116b0	85	ok	<EXTERNAL>::fusion_reactor_attach
+0x116bc	92	ok	<EXTERNAL>::fusion_shcalloc
+0x116c8	99	ok	<EXTERNAL>::direct_messages_error
+0x116d4	106	ok	<EXTERNAL>::dfb_layer_context_set_sourcerectangle
+0x116e0	113	ok	<EXTERNAL>::dfb_surface_set_palette
+0x116ec	120	ok	<EXTERNAL>::dfb_gfxcard_fillrectangles
+0x116f8	127	ok	<EXTERNAL>::direct_messages_derror
+0x11714	134	ok	<EXTERNAL>::dfb_wm_dispatch_WindowAdd
+0x11720	141	ok	<EXTERNAL>::fusion_vector_destroy
+0x1172c	148	ok	<EXTERNAL>::dfb_layer_wait_vsync
+0x11738	155	ok	<EXTERNAL>::fusion_reactor_detach
+0x11744	162	ok	<EXTERNAL>::dfb_window_post_event
+0x11750	169	ok	<EXTERNAL>::dfb_windowstack_cursor_set_opacity
+0x1175c	176	ok	<EXTERNAL>::fusion_ref_down
+0x11778	183	ok	<EXTERNAL>::fusion_skirmish_dismiss
+0x11784	190	ok	<EXTERNAL>::fusion_ref_up
+0x11790	197	ok	<EXTERNAL>::fusion_object_get_property
+0x1179c	204	ok	<EXTERNAL>::dfb_window_set_rotation
+0x117a8	211	ok	<EXTERNAL>::memcpy
+0x117b8	220	ok	<EXTERNAL>::dfb_layer_region_flip_update
+0x117c4	227	ok	<EXTERNAL>::dfb_updates_init
+0x117d0	234	ok	<EXTERNAL>::printf
+0x117dc	243	ok	<EXTERNAL>::dfb_updates_add
+0x117e8	250	ok	<EXTERNAL>::raise
+0x117f4	259	ok	<EXTERNAL>::fusion_skirmish_prevail
+0x11800	266	ok	<EXTERNAL>::dfb_window_destroy
+0x1180c	273	ok	<EXTERNAL>::fusion_vector_init
+0x11818	280	ok	<EXTERNAL>::dfb_layer_context_get_primary_region
+0x11824	287	ok	<EXTERNAL>::dfb_surface_read_buffer
+0x11830	294	ok	<EXTERNAL>::dfb_wm_dispatch_WindowConfig
+0x1183c	301	ok	<EXTERNAL>::direct_messages_warn
+0x11848	308	ok	<EXTERNAL>::dfb_wm_dispatch_WindowFocus
+0x11854	315	ok	<EXTERNAL>::dfb_windowstack_cursor_enable
+0x11860	322	ok	<EXTERNAL>::dfb_window_raisetotop
+0x1186c	329	ok	<EXTERNAL>::dfb_core_world
+0x11878	336	ok	<EXTERNAL>::dfb_surface_reconfig
+0x11884	343	ok	<EXTERNAL>::dfb_window_set_opacity
+0x11890	350	ok	<EXTERNAL>::direct_messages_bug
+0x1189c	357	ok	<EXTERNAL>::dfb_wm_dispatch_WindowRestack
+0x118a8	364	ok	<EXTERNAL>::dfb_gfx_copy_to
+0x118b4	371	ok	<EXTERNAL>::dfb_layer_at
+0x118c0	378	ok	<EXTERNAL>::fusion_vector_remove
+0x118cc	385	ok	<EXTERNAL>::dfb_gfx_copy_regions
+0x118d8	392	ok	<EXTERNAL>::dfb_gfxcard_blit
+0x118e4	399	ok	<EXTERNAL>::dfb_window_move
+0x118f0	406	ok	<EXTERNAL>::fusion_object_set_property
+0x118fc	413	ok	<EXTERNAL>::dfb_windowstack_cursor_warp
+0x11908	420	ok	<EXTERNAL>::fusion_vector_move
+0x11914	427	ok	<EXTERNAL>::dfb_updates_stat
+0x11920	434	ok	<EXTERNAL>::fusion_vector_insert
+0x1192c	441	ok	<EXTERNAL>::dfb_wm_dispatch_WindowRemove
+0x11938	448	ok	<EXTERNAL>::direct_messages_unimplemented
+0x11944	455	ok	<EXTERNAL>::dfb_wm_dispatch_WindowState
+0x11950	462	ok	<EXTERNAL>::fusion_shfree
+0x1195c	469	ok	<EXTERNAL>::fusion_object_remove_property
+0x11968	476	ok	<EXTERNAL>::fusion_shmalloc
+0x11974	483	ok	<EXTERNAL>::dfb_window_resize
+0x11980	490	ok	<EXTERNAL>::dfb_layer_region_get_configuration
+0x1198c	497	ok	<EXTERNAL>::__cxa_finalize
+0x11998	504	ok	<EXTERNAL>::dfb_surface_create_simple
+0x119a8	511	ok	directfbwm_default
+0x119d4	518	ok	FUN_000119d4
+0x119f8	525	ok	FUN_000119f8
+0x11a24	531	ok	FUN_00011a24
+0x11a58	537	ok	_FINI_0
+0x11a98	548	ok	_INIT_0
+0x11a9c	554	ok	FUN_00011a9c
+0x11b10	560	ok	FUN_00011b10
+0x11b6c	595	ok	FUN_00011b6c
+0x11c00	616	ok	FUN_00011c00
+0x11c68	651	ok	FUN_00011c68
+0x11cb8	685	ok	FUN_00011cb8
+0x11cc8	696	ok	FUN_00011cc8
+0x11cdc	709	ok	FUN_00011cdc
+0x11d10	721	ok	FUN_00011d10
+0x11f44	773	ok	FUN_00011f44
+0x12008	828	ok	FUN_00012008
+0x12108	890	ok	FUN_00012108
+0x1221c	966	ok	FUN_0001221c
+0x12398	1083	ok	FUN_00012398
+0x1247c	1151	ok	FUN_0001247c
+0x125ac	1195	ok	FUN_000125ac
+0x127f8	1349	ok	FUN_000127f8
+0x12cf4	1638	ok	FUN_00012cf4
+0x12d18	1650	ok	FUN_00012d18
+0x12df8	1713	ok	FUN_00012df8
+0x12f00	1774	ok	FUN_00012f00
+0x130c0	1879	ok	FUN_000130c0
+0x131c8	1958	ok	FUN_000131c8
+0x13360	2087	ok	FUN_00013360
+0x138c8	2400	ok	FUN_000138c8
+0x140b0	2808	ok	FUN_000140b0
+0x14308	2956	ok	FUN_00014308
+0x144a8	3087	ok	FUN_000144a8
+0x145b8	3145	ok	FUN_000145b8
+0x14d98	3588	ok	FUN_00014d98
+0x14fe8	3747	ok	FUN_00014fe8
+0x154f0	4066	ok	FUN_000154f0
+0x155dc	4115	ok	FUN_000155dc
+0x15674	4152	ok	FUN_00015674
+0x15694	4162	ok	FUN_00015694
+0x156dc	4180	ok	FUN_000156dc
+0x15f40	4604	ok	FUN_00015f40
+0x16050	4656	ok	FUN_00016050
+0x1632c	4852	ok	FUN_0001632c
+0x168c0	5165	ok	FUN_000168c0
+0x168c6	5214	ok	FUN_000168c6
+0x16b54	5259	ok	FUN_00016b54
+0x16b7c	5270	ok	_DT_FINI
+0x29000		external	<EXTERNAL>::fusion_skirmish_init2
+0x29004		external	<EXTERNAL>::qsort
+0x29008		external	<EXTERNAL>::fusion_skirmish_destroy
+0x2900c		external	<EXTERNAL>::direct_messages_once
+0x29010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x29014		external	<EXTERNAL>::dfb_surface_dump_buffer
+0x29018		external	<EXTERNAL>::dfb_gfxcard_stretchblit
+0x2901c		external	<EXTERNAL>::__gmon_start__
+0x29020		external	<EXTERNAL>::dfb_palette_search
+0x29024		external	<EXTERNAL>::dfb_gfxcard_tileblit
+0x29028		external	<EXTERNAL>::dfb_unsafe_region_intersect
+0x2902c		external	<EXTERNAL>::dfb_layer_region_set_configuration
+0x29030		external	<EXTERNAL>::dfb_layer_region_get_surface
+0x29034		external	<EXTERNAL>::fusion_reactor_attach
+0x29038		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x29040		external	<EXTERNAL>::fusion_shcalloc
+0x29044		external	<EXTERNAL>::direct_messages_error
+0x29048		external	<EXTERNAL>::dfb_layer_context_set_sourcerectangle
+0x2904c		external	<EXTERNAL>::dfb_surface_set_palette
+0x29050		external	<EXTERNAL>::dfb_gfxcard_fillrectangles
+0x29054		external	<EXTERNAL>::direct_messages_derror
+0x29058		external	<EXTERNAL>::direct_modules_register
+0x2905c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x29060		external	<EXTERNAL>::dfb_wm_dispatch_WindowAdd
+0x29064		external	<EXTERNAL>::fusion_vector_destroy
+0x29068		external	<EXTERNAL>::dfb_layer_wait_vsync
+0x2906c		external	<EXTERNAL>::fusion_reactor_detach
+0x29070		external	<EXTERNAL>::dfb_window_post_event
+0x29074		external	<EXTERNAL>::dfb_windowstack_cursor_set_opacity
+0x29078		external	<EXTERNAL>::fusion_ref_down
+0x2907c		external	<EXTERNAL>::dfb_windowstack_repaint_all
+0x29080		external	<EXTERNAL>::fusion_skirmish_dismiss
+0x29084		external	<EXTERNAL>::fusion_ref_up
+0x29088		external	<EXTERNAL>::fusion_object_get_property
+0x2908c		external	<EXTERNAL>::dfb_window_set_rotation
+0x29090		external	<EXTERNAL>::memcpy
+0x29094		external	<EXTERNAL>::dfb_layer_region_flip_update
+0x29098		external	<EXTERNAL>::dfb_updates_init
+0x2909c		external	<EXTERNAL>::printf
+0x290a0		external	<EXTERNAL>::dfb_updates_add
+0x290a4		external	<EXTERNAL>::raise
+0x290a8		external	<EXTERNAL>::fusion_skirmish_prevail
+0x290ac		external	<EXTERNAL>::dfb_window_destroy
+0x290b0		external	<EXTERNAL>::fusion_vector_init
+0x290b4		external	<EXTERNAL>::dfb_layer_context_get_primary_region
+0x290b8		external	<EXTERNAL>::dfb_surface_read_buffer
+0x290bc		external	<EXTERNAL>::dfb_wm_dispatch_WindowConfig
+0x290c0		external	<EXTERNAL>::direct_messages_warn
+0x290c4		external	<EXTERNAL>::dfb_wm_dispatch_WindowFocus
+0x290c8		external	<EXTERNAL>::dfb_windowstack_cursor_enable
+0x290cc		external	<EXTERNAL>::dfb_window_raisetotop
+0x290d0		external	<EXTERNAL>::dfb_core_world
+0x290d4		external	<EXTERNAL>::dfb_surface_reconfig
+0x290d8		external	<EXTERNAL>::dfb_window_set_opacity
+0x290e0		external	<EXTERNAL>::direct_messages_bug
+0x290e8		external	<EXTERNAL>::dfb_wm_dispatch_WindowRestack
+0x290ec		external	<EXTERNAL>::dfb_gfx_copy_to
+0x290f0		external	<EXTERNAL>::dfb_layer_at
+0x290f4		external	<EXTERNAL>::fusion_vector_remove
+0x290f8		external	<EXTERNAL>::dfb_gfx_copy_regions
+0x290fc		external	<EXTERNAL>::dfb_gfxcard_blit
+0x29100		external	<EXTERNAL>::dfb_window_move
+0x29104		external	<EXTERNAL>::fusion_object_set_property
+0x29108		external	<EXTERNAL>::dfb_windowstack_cursor_warp
+0x2910c		external	<EXTERNAL>::fusion_vector_move
+0x29114		external	<EXTERNAL>::dfb_updates_stat
+0x29118		external	<EXTERNAL>::fusion_vector_insert
+0x2911c		external	<EXTERNAL>::dfb_wm_dispatch_WindowRemove
+0x29120		external	<EXTERNAL>::direct_messages_unimplemented
+0x29124		external	<EXTERNAL>::dfb_wm_dispatch_WindowState
+0x2912c		external	<EXTERNAL>::fusion_shfree
+0x29130		external	<EXTERNAL>::fusion_object_remove_property
+0x29134		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x29138		external	<EXTERNAL>::fusion_shmalloc
+0x2913c		external	<EXTERNAL>::dfb_window_resize
+0x29140		external	<EXTERNAL>::dfb_layer_region_get_configuration
+0x29144		external	<EXTERNAL>::__cxa_finalize
+0x29148		external	<EXTERNAL>::dfb_surface_create_simple

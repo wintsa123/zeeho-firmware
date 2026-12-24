@@ -1,0 +1,62 @@
+address	line	status	symbol
+0x10b20	1	ok	_DT_INIT
+0x10b40	8	ok	<EXTERNAL>::abort
+0x10b4c	15	ok	<EXTERNAL>::__libc_start_main
+0x10b58	22	ok	<EXTERNAL>::uchardet_get_charset
+0x10b70	29	ok	<EXTERNAL>::putchar
+0x10b7c	38	ok	<EXTERNAL>::fopen
+0x10b88	47	ok	<EXTERNAL>::perror
+0x10b94	54	ok	<EXTERNAL>::__aeabi_atexit
+0x10ba0	61	ok	<EXTERNAL>::getopt_long
+0x10bac	68	ok	<EXTERNAL>::feof
+0x10bb8	77	ok	<EXTERNAL>::std::ios_base::Init::~Init
+0x10bc4	84	ok	<EXTERNAL>::printf
+0x10bd0	93	ok	<EXTERNAL>::fwrite
+0x10bdc	102	ok	<EXTERNAL>::std::ios_base::Init::Init
+0x10be8	109	ok	<EXTERNAL>::puts
+0x10bf4	118	ok	<EXTERNAL>::uchardet_new
+0x10c00	125	ok	<EXTERNAL>::uchardet_data_end
+0x10c0c	132	ok	<EXTERNAL>::uchardet_handle_data
+0x10c18	139	ok	<EXTERNAL>::uchardet_delete
+0x10c24	146	ok	<EXTERNAL>::fread
+0x10c30	155	ok	<EXTERNAL>::strcmp
+0x10c3c	164	ok	<EXTERNAL>::exit
+0x10c48	171	ok	_start
+0x10c78	182	ok	FUN_00010c78
+0x10c9c	189	ok	FUN_00010c9c
+0x10cc0	195	ok	FUN_00010cc0
+0x10cec	201	ok	_FINI_0
+0x10d04	211	ok	_INIT_0
+0x10d08	217	ok	detect
+0x10dba	248	ok	show_version
+0x10e1c	261	ok	show_usage
+0x10e70	275	ok	main
+0x10fce	332	ok	FUN_00010fce
+0x11018	342	ok	_INIT_1
+0x11028	349	ok	__libc_csu_init
+0x11068	366	ok	__libc_csu_fini
+0x1106c	372	ok	_DT_FINI
+0x33000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x33004		external	<EXTERNAL>::__gmon_start__
+0x33010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x33014		external	<EXTERNAL>::uchardet_get_charset
+0x33018		external	<EXTERNAL>::fopen
+0x3301c		external	<EXTERNAL>::uchardet_delete
+0x33020		external	<EXTERNAL>::printf
+0x33024		external	<EXTERNAL>::__libc_start_main
+0x33028		external	<EXTERNAL>::perror
+0x3302c		external	<EXTERNAL>::__aeabi_atexit
+0x33030		external	<EXTERNAL>::abort
+0x33034		external	<EXTERNAL>::uchardet_new
+0x33038		external	<EXTERNAL>::fread
+0x3303c		external	<EXTERNAL>::putchar
+0x33040		external	<EXTERNAL>::getopt_long
+0x33044		external	<EXTERNAL>::uchardet_data_end
+0x33048		external	<EXTERNAL>::exit
+0x3304c		external	<EXTERNAL>::feof
+0x33050		external	<EXTERNAL>::std::ios_base::Init::Init
+0x33054		external	<EXTERNAL>::strcmp
+0x33058		external	<EXTERNAL>::std::ios_base::Init::~Init
+0x3305c		external	<EXTERNAL>::uchardet_handle_data
+0x33060		external	<EXTERNAL>::puts
+0x33064		external	<EXTERNAL>::fwrite

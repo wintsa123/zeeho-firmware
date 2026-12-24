@@ -1,0 +1,189 @@
+address	line	status	symbol
+0x11724	1	ok	_DT_INIT
+0x11744	8	ok	<EXTERNAL>::calloc
+0x11750	17	ok	genl_op2name
+0x1175c	24	ok	<EXTERNAL>::nla_len
+0x11768	31	ok	<EXTERNAL>::nla_next
+0x11774	38	ok	<EXTERNAL>::strcmp
+0x11780	47	ok	<EXTERNAL>::__cxa_finalize
+0x1178c	54	ok	<EXTERNAL>::nla_get_u32
+0x11798	61	ok	<EXTERNAL>::nla_data
+0x117b4	68	ok	genl_family_put
+0x117c0	75	ok	<EXTERNAL>::nl_dump_line
+0x117cc	82	ok	<EXTERNAL>::free
+0x117d8	89	ok	<EXTERNAL>::nl_recvmsgs
+0x117e4	96	ok	genlmsg_user_hdr
+0x117f0	103	ok	<EXTERNAL>::nl_cb_put
+0x117fc	110	ok	<EXTERNAL>::nl_dump
+0x11818	117	ok	genl_ctrl_alloc_cache
+0x11824	124	ok	<EXTERNAL>::nl_cb_set
+0x11830	131	ok	genl_family_set_version
+0x1183c	138	ok	<EXTERNAL>::nla_ok
+0x11848	145	ok	<EXTERNAL>::nlmsg_parse
+0x11854	152	ok	<EXTERNAL>::nlmsg_put
+0x11860	159	ok	genl_family_add_op
+0x1186c	166	ok	genlmsg_data
+0x11870	173	ok	genlmsg_data
+0x1187c	180	ok	genlmsg_valid_hdr
+0x11898	187	ok	<EXTERNAL>::nl_object_put
+0x1189c	194	ok	<EXTERNAL>::nl_object_put
+0x118a8	201	ok	<EXTERNAL>::malloc
+0x118c0	210	ok	genl_register_family
+0x118cc	217	ok	<EXTERNAL>::nl_send_auto_complete
+0x118d8	224	ok	genl_connect
+0x118e4	231	ok	<EXTERNAL>::nl_send_simple
+0x118f0	238	ok	<EXTERNAL>::nl_cb_clone
+0x118fc	245	ok	<EXTERNAL>::strlen
+0x11908	254	ok	genl_family_add_grp
+0x11914	261	ok	<EXTERNAL>::fprintf
+0x11940	270	ok	<EXTERNAL>::__errno_location
+0x1194c	279	ok	<EXTERNAL>::nlmsg_alloc
+0x11958	286	ok	genl_family_set_name
+0x11964	293	ok	<EXTERNAL>::strncpy
+0x11970	302	ok	genl_ops_resolve
+0x1197c	309	ok	genl_family_set_hdrsize
+0x11988	316	ok	<EXTERNAL>::__flags2str
+0x11994	323	ok	<EXTERNAL>::nlmsg_data
+0x11998	330	ok	<EXTERNAL>::nlmsg_data
+0x119a4	337	ok	genl_family_set_id
+0x119b0	344	ok	genlmsg_hdr
+0x119bc	351	ok	<EXTERNAL>::nl_socket_get_cb
+0x119c8	358	ok	<EXTERNAL>::nlmsg_get_src
+0x119d4	365	ok	genl_family_set_maxattr
+0x119e0	372	ok	genlmsg_len
+0x119ec	379	ok	<EXTERNAL>::nla_get_u16
+0x119f8	386	ok	<EXTERNAL>::nl_object_get
+0x11a04	393	ok	<EXTERNAL>::nlmsg_valid_hdr
+0x11a10	400	ok	genlmsg_attrlen
+0x11a1c	407	ok	<EXTERNAL>::nl_socket_free
+0x11a28	414	ok	<EXTERNAL>::nla_parse_nested
+0x11a34	421	ok	<EXTERNAL>::nl_cache_mngt_unregister
+0x11a50	428	ok	genl_send_simple
+0x11a5c	435	ok	genl_ctrl_search_by_name
+0x11a68	442	ok	<EXTERNAL>::nlmsg_hdr
+0x11a74	449	ok	genlmsg_attrdata
+0x11a80	456	ok	genlmsg_put
+0x11a8c	463	ok	<EXTERNAL>::nlmsg_free
+0x11a98	470	ok	<EXTERNAL>::nl_socket_alloc
+0x11ab4	477	ok	<EXTERNAL>::nl_wait_for_ack
+0x11ac0	484	ok	<EXTERNAL>::nla_put_string
+0x11acc	491	ok	genl_family_alloc
+0x11ae8	498	ok	genlmsg_parse
+0x11af4	505	ok	<EXTERNAL>::nla_get_string
+0x11b00	512	ok	genl_family_get_id
+0x11b0c	519	ok	<EXTERNAL>::nl_cache_free
+0x11b18	526	ok	genlmsg_user_data
+0x11b1c	533	ok	genlmsg_user_data
+0x11b38	540	ok	<EXTERNAL>::__assert_fail
+0x11b44	547	ok	entry
+0x11b50	554	ok	_INIT_1
+0x11b5c	561	ok	FUN_00011b5c
+0x11b80	568	ok	FUN_00011b80
+0x11bac	574	ok	FUN_00011bac
+0x11be0	580	ok	_FINI_0
+0x11c20	591	ok	_INIT_0
+0x11c24	597	ok	FUN_00011c24
+0x11cf0	638	ok	FUN_00011cf0
+0x11e48	713	ok	FUN_00011e48
+0x11e94	736	ok	FUN_00011e94
+0x11fd8	783	ok	genl_ctrl_alloc_cache
+0x11fe8	790	ok	genl_ctrl_search
+0x1207c	812	ok	genl_ctrl_search_by_name
+0x1211c	837	ok	genl_ctrl_resolve
+0x12140	854	ok	genl_ctrl_resolve_grp
+0x121a0	882	ok	FUN_000121a0
+0x12488	927	ok	genl_family_alloc
+0x1249c	934	ok	genl_family_put
+0x124a0	941	ok	genl_family_get_id
+0x124b4	955	ok	genl_family_set_id
+0x124c4	964	ok	genl_family_get_name
+0x124d8	976	ok	genl_family_set_name
+0x124f4	985	ok	genl_family_get_version
+0x1250c	999	ok	genl_family_set_version
+0x1251c	1008	ok	genl_family_get_hdrsize
+0x12530	1022	ok	genl_family_set_hdrsize
+0x12540	1031	ok	genl_family_get_maxattr
+0x12554	1045	ok	genl_family_set_maxattr
+0x12564	1054	ok	genl_family_add_op
+0x125a8	1080	ok	genl_family_add_grp
+0x125fc	1109	ok	FUN_000125fc
+0x12658	1134	ok	genl_connect
+0x12660	1141	ok	genl_send_simple
+0x12688	1156	ok	genlmsg_hdr
+0x1268c	1163	ok	genlmsg_len
+0x12694	1169	ok	genlmsg_valid_hdr
+0x126c0	1184	ok	genlmsg_user_datalen
+0x126d4	1193	ok	genlmsg_attrlen
+0x126d8	1202	ok	genlmsg_put
+0x1277c	1233	ok	genlmsg_data
+0x12780	1239	ok	genlmsg_user_hdr
+0x12784	1246	ok	genlmsg_user_data
+0x12798	1255	ok	genlmsg_attrdata
+0x1279c	1262	ok	genlmsg_validate
+0x127e0	1281	ok	genlmsg_parse
+0x1282c	1300	ok	FUN_0001282c
+0x12938	1375	ok	FUN_00012938
+0x12964	1394	ok	FUN_00012964
+0x129c8	1406	ok	genl_op2name
+0x12a38	1438	ok	genl_register_family
+0x12adc	1480	ok	genl_unregister_family
+0x12aec	1493	ok	genl_handle_msg
+0x12b5c	1520	ok	genl_register
+0x12ba8	1550	ok	genl_unregister
+0x12bc0	1567	ok	genl_ops_resolve
+0x12be8	1581	ok	genl_resolve_id
+0x12c28	1609	ok	genl_mngt_resolve
+0x12c68	1627	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::calloc
+0x25004		external	<EXTERNAL>::nla_len
+0x25008		external	<EXTERNAL>::nla_next
+0x2500c		external	<EXTERNAL>::strcmp
+0x25010		external	<EXTERNAL>::__cxa_finalize
+0x25014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x25018		external	<EXTERNAL>::nla_get_u32
+0x2501c		external	<EXTERNAL>::nla_data
+0x25020		external	<EXTERNAL>::nla_validate
+0x25024		external	<EXTERNAL>::nl_dump_line
+0x25028		external	<EXTERNAL>::free
+0x2502c		external	<EXTERNAL>::nl_recvmsgs
+0x25030		external	<EXTERNAL>::nl_cb_put
+0x25034		external	<EXTERNAL>::nl_dump
+0x25038		external	<EXTERNAL>::nl_cache_mngt_register
+0x2503c		external	<EXTERNAL>::nl_cb_set
+0x25040		external	<EXTERNAL>::nla_ok
+0x25044		external	<EXTERNAL>::nlmsg_parse
+0x25048		external	<EXTERNAL>::nlmsg_put
+0x25054		external	<EXTERNAL>::nla_parse
+0x25058		external	<EXTERNAL>::nl_object_put
+0x2505c		external	<EXTERNAL>::malloc
+0x25060		external	<EXTERNAL>::__gmon_start__
+0x25064		external	<EXTERNAL>::nl_send_auto_complete
+0x25068		external	<EXTERNAL>::nl_send_simple
+0x2506c		external	<EXTERNAL>::nl_cb_clone
+0x25070		external	<EXTERNAL>::strlen
+0x25074		external	<EXTERNAL>::fprintf
+0x25078		external	<EXTERNAL>::nl_object_alloc
+0x2507c		external	<EXTERNAL>::__errno_location
+0x25080		external	<EXTERNAL>::nlmsg_alloc
+0x25084		external	<EXTERNAL>::strncpy
+0x25088		external	<EXTERNAL>::__flags2str
+0x2508c		external	<EXTERNAL>::nlmsg_data
+0x25090		external	<EXTERNAL>::nl_socket_get_cb
+0x25094		external	<EXTERNAL>::nlmsg_get_src
+0x25098		external	<EXTERNAL>::nla_get_u16
+0x2509c		external	<EXTERNAL>::nl_object_get
+0x250a0		external	<EXTERNAL>::nlmsg_valid_hdr
+0x250a4		external	<EXTERNAL>::nl_socket_free
+0x250a8		external	<EXTERNAL>::nla_parse_nested
+0x250ac		external	<EXTERNAL>::nl_cache_mngt_unregister
+0x250b0		external	<EXTERNAL>::nlmsg_hdr
+0x250b4		external	<EXTERNAL>::nlmsg_free
+0x250b8		external	<EXTERNAL>::nl_socket_alloc
+0x250bc		external	<EXTERNAL>::nl_connect
+0x250c0		external	<EXTERNAL>::nl_wait_for_ack
+0x250c4		external	<EXTERNAL>::nla_put_string
+0x250c8		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x250cc		external	<EXTERNAL>::nla_get_string
+0x250d0		external	<EXTERNAL>::nl_cache_free
+0x250d4		external	<EXTERNAL>::nl_cache_alloc_and_fill
+0x250d8		external	<EXTERNAL>::__assert_fail

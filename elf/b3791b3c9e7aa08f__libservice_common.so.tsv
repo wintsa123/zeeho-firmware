@@ -1,0 +1,106 @@
+address	line	status	symbol
+0x11894	1	ok	_DT_INIT
+0x118b4	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x118c0	15	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_erase
+0x118cc	25	ok	std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::_M_erase
+0x118d8	36	ok	<EXTERNAL>::__cxa_begin_catch
+0x118e4	43	ok	std::operator<
+0x118f0	52	ok	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x118fc	59	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_Reuse_or_alloc_node::operator()
+0x11908	70	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::erase
+0x11920	81	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<android::IInterface>>,std::_Select1st<std::pair<int_const,android::sp<android::IInterface>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<android::IInterface>>>>::find
+0x1192c	92	ok	<EXTERNAL>::sem_init
+0x11938	101	ok	<EXTERNAL>::operator.delete
+0x11944	108	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::find
+0x11950	118	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_emplace_unique<std::pair<int,int>>
+0x1195c	127	ok	<EXTERNAL>::__android_log_print
+0x11968	134	ok	<EXTERNAL>::__gxx_personality_v0
+0x11974	141	ok	std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::erase
+0x11980	152	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x1198c	161	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<android::IInterface>>,std::_Select1st<std::pair<int_const,android::sp<android::IInterface>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<android::IInterface>>>>::_M_erase
+0x11998	172	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_copy<std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_Reuse_or_alloc_node>
+0x119a4	186	ok	std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::_M_emplace_unique<std::pair<int,std::set<int,std::less<int>,std::allocator<int>>>>
+0x119b0	196	ok	android::sp<android::IInterface>::~sp
+0x119bc	203	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<android::IInterface>>,std::_Select1st<std::pair<int_const,android::sp<android::IInterface>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<android::IInterface>>>>::_M_emplace_unique<std::pair<int,android::sp<android::IInterface>>>
+0x119c8	212	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::find
+0x119d4	223	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_copy<std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_Alloc_node>
+0x119e0	237	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_Rb_tree
+0x119ec	247	ok	<EXTERNAL>::android::RefBase::decStrong
+0x119f8	254	ok	<EXTERNAL>::sem_post
+0x11a04	263	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_insert_unique<int_const&>
+0x11a10	271	ok	<EXTERNAL>::__cxa_end_cleanup
+0x11a1c	278	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x11a28	285	ok	<EXTERNAL>::__cxa_end_catch
+0x11a34	292	ok	std::_Rb_tree_header::_Rb_tree_header
+0x11a40	299	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::erase
+0x11a4c	309	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_erase
+0x11a58	320	ok	android::sp<android::IInterface>::sp
+0x11a64	327	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x11a70	334	ok	std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::find
+0x11a7c	345	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::~_Rb_tree
+0x11a88	354	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::operator=
+0x11a94	364	ok	<EXTERNAL>::__cxa_rethrow
+0x11aa0	371	ok	<EXTERNAL>::operator.new
+0x11aac	380	ok	<EXTERNAL>::sem_wait
+0x11ab8	389	ok	<EXTERNAL>::__cxa_finalize
+0x11ac4	396	ok	entry
+0x11ae8	403	ok	FUN_00011ae8
+0x11b14	409	ok	FUN_00011b14
+0x11b48	415	ok	_FINI_0
+0x11b88	426	ok	_INIT_0
+0x11b8c	432	ok	FUN_00011b8c
+0x11bba	448	ok	std::_Rb_tree_header::_Rb_tree_header
+0x11bc8	459	ok	CallbackManager::CallbackManager
+0x11bf6	471	ok	android::sp<android::IInterface>::~sp
+0x11c10	484	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<android::IInterface>>,std::_Select1st<std::pair<int_const,android::sp<android::IInterface>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<android::IInterface>>>>::_M_erase
+0x11c36	503	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_erase
+0x11c54	521	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<android::IInterface>>,std::_Select1st<std::pair<int_const,android::sp<android::IInterface>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<android::IInterface>>>>::find
+0x11c7e	558	ok	android::sp<android::IInterface>::sp
+0x11c9a	572	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<android::IInterface>>,std::_Select1st<std::pair<int_const,android::sp<android::IInterface>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<android::IInterface>>>>::_M_emplace_unique<std::pair<int,android::sp<android::IInterface>>>
+0x11d58	643	ok	CallbackManager::addClient
+0x11dae	671	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_erase
+0x11dcc	688	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::~_Rb_tree
+0x11ddc	697	ok	CallbackManager::removeClient
+0x11ee4	798	ok	std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::_M_erase
+0x11f0a	819	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::find
+0x11f34	856	ok	CallbackManager::getCallbackHandler
+0x11fe8	902	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_emplace_unique<std::pair<int,int>>
+0x1207e	972	ok	std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::find
+0x120a8	1009	ok	std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::_M_emplace_unique<std::pair<int,std::set<int,std::less<int>,std::allocator<int>>>>
+0x12178	1104	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::find
+0x121a2	1135	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_insert_unique<int_const&>
+0x12234	1199	ok	std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::erase
+0x122e0	1279	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::erase
+0x12382	1356	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::erase
+0x12424	1432	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_copy<std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_Alloc_node>
+0x124b2	1480	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_Rb_tree
+0x124f4	1518	ok	CallbackManager::removeCallbackObject
+0x1263c	1611	ok	std::operator<
+0x1265c	1623	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_Reuse_or_alloc_node::operator()
+0x126a4	1664	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_copy<std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_Reuse_or_alloc_node>
+0x12730	1709	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::operator=
+0x127a4	1768	ok	CallbackManager::addCallbackObject
+0x128f4	1882	ok	CallbackManager::findCallbackHandlers
+0x12ae0	2005	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::android::RefBase::incStrong
+0x25004		external	<EXTERNAL>::__cxa_begin_catch
+0x25008		external	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x2500c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x25010		external	<EXTERNAL>::__gmon_start__
+0x25014		external	<EXTERNAL>::sem_init
+0x25018		external	<EXTERNAL>::operator.delete
+0x2501c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x25020		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x25024		external	<EXTERNAL>::__android_log_print
+0x25028		external	<EXTERNAL>::__gxx_personality_v0
+0x2502c		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x25030		external	<EXTERNAL>::android::RefBase::decStrong
+0x25034		external	<EXTERNAL>::sem_post
+0x25038		external	<EXTERNAL>::__cxa_end_cleanup
+0x2503c		external	<EXTERNAL>::std::_Rb_tree_increment
+0x25040		external	<EXTERNAL>::__cxa_end_catch
+0x25044		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x25048		external	<EXTERNAL>::__cxa_rethrow
+0x2504c		external	<EXTERNAL>::operator.new
+0x25050		external	<EXTERNAL>::sem_wait
+0x25054		external	<EXTERNAL>::__cxa_finalize

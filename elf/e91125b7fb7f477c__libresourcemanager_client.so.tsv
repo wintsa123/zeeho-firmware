@@ -1,0 +1,623 @@
+address	line	status	symbol
+0x20348	1	ok	_DT_INIT
+0x20368	8	ok	android::Mutex::Autolock::~Autolock
+0x20374	15	ok	<EXTERNAL>::android::RefBase::incStrong
+0x20380	22	ok	resourcemanager::BpTransportChannelCToS::~BpTransportChannelCToS
+0x2038c	30	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::~vector
+0x20398	39	ok	std::_Destroy_aux<false>::__destroy<resourcemanager::ResourceState*>
+0x203a4	47	ok	resourcemanager::ResourceManagerReceiver::ResourceManagerReceiver
+0x203b0	56	ok	<EXTERNAL>::std::__cxx11::string::string
+0x203bc	63	ok	<EXTERNAL>::android::String8::~String8
+0x203c8	70	ok	<EXTERNAL>::android::IPCThreadState::self
+0x203d4	77	ok	resourcemanager::BpTransportChannelSToC::BpTransportChannelSToC
+0x203e0	86	ok	android::sp<android::IBinder>::~sp
+0x203ec	93	ok	android::strictly_order_type<resourcemanager::MetaData>
+0x203f8	102	ok	<EXTERNAL>::strzcmp16
+0x20404	109	ok	<EXTERNAL>::operator.new[]
+0x20410	118	ok	<EXTERNAL>::__cxa_begin_catch
+0x2041c	125	ok	<EXTERNAL>::android::String8::setTo
+0x20428	132	ok	resourcemanager::CResourceHolder::~CResourceHolder
+0x20434	139	ok	<EXTERNAL>::std::__throw_out_of_range_fmt
+0x20440	146	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::~BnInterface
+0x20450	155	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x2045c	162	ok	<EXTERNAL>::operator.delete[]
+0x20478	169	ok	<EXTERNAL>::android::Parcel::writeInt32
+0x20484	176	ok	std::__uninitialized_copy<false>::__uninit_copy<resourcemanager::ResourceState_const*,resourcemanager::ResourceState*>
+0x20490	189	ok	resourcemanager::BpTransportChannelSToC::~BpTransportChannelSToC
+0x2049c	197	ok	<EXTERNAL>::android::Parcel::~Parcel
+0x204a8	204	ok	<EXTERNAL>::android::String8::String8
+0x204c0	211	ok	resourcemanager::ClientPortImpl::connect
+0x204cc	218	ok	<EXTERNAL>::std::__cxx11::string::string
+0x204d8	225	ok	<EXTERNAL>::vsprintf
+0x204e4	234	ok	resourcemanager::ITransportChannelSToC::ITransportChannelSToC
+0x204f0	242	ok	resourcemanager::ITransportChannelSToC::~ITransportChannelSToC
+0x204fc	250	ok	resourcemanager::ITransportChannelCToS::~ITransportChannelCToS
+0x20508	258	ok	android::sp<resourcemanager::BnTransportChannelSToC>::~sp
+0x20514	267	ok	<EXTERNAL>::android::Parcel::readCString
+0x20520	274	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count
+0x2052c	283	ok	android::Mutex::lock
+0x20538	290	ok	<EXTERNAL>::android::String8::append
+0x20544	297	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x20550	304	ok	android::sp<resourcemanager::Transmitter>::~sp
+0x2055c	312	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::BpInterface
+0x20568	321	ok	resourcemanager::ClientPortImpl::ClientPortImpl
+0x20574	329	ok	resourcemanager::RMTLogVerbose
+0x20580	336	ok	resourcemanager::BpTransportChannelCToS::BpTransportChannelCToS
+0x2058c	345	ok	<EXTERNAL>::std::__throw_length_error
+0x20598	352	ok	resourcemanager::ClientPortImpl::ClientPortReceiver::~ClientPortReceiver
+0x205a4	360	ok	<EXTERNAL>::operator.delete
+0x205a8	367	ok	<EXTERNAL>::operator.delete
+0x205b4	374	ok	<EXTERNAL>::memset
+0x205c0	383	ok	resourcemanager::ResourceAction::ResourceAction
+0x205cc	391	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::at
+0x205d8	400	ok	resourcemanager::CResourceArbiter::CResourceArbiter
+0x205e4	409	ok	resourcemanager::ITransportChannelCToS::getInterfaceDescriptor
+0x205e8	416	ok	resourcemanager::ITransportChannelCToS::getInterfaceDescriptor
+0x205f4	423	ok	resourcemanager::AutoTrace::~AutoTrace
+0x20600	430	ok	android::sp<resourcemanager::TransportChannelCToSReceiver>::~sp
+0x2060c	439	ok	android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>::valueFor
+0x20618	448	ok	<EXTERNAL>::android::IInterface::~IInterface
+0x20624	455	ok	<EXTERNAL>::android::defaultServiceManager
+0x20630	462	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::~BpInterface
+0x2063c	471	ok	std::vector<resourcemanager::ResourceState,std::allocator<resourcemanager::ResourceState>>::_M_realloc_insert<resourcemanager::ResourceState_const&>
+0x20648	480	ok	resourcemanager::CResourceManager::generateHolderMetaData
+0x20654	487	ok	resourcemanager::CResourceManager::generateArbiterMetaData
+0x20660	494	ok	resourcemanager::ClientPort::~ClientPort
+0x2066c	501	ok	android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>::valueFor
+0x20678	510	ok	resourcemanager::BnTransportChannelSToC::BnTransportChannelSToC
+0x20684	519	ok	<EXTERNAL>::usleep
+0x20694	528	ok	<EXTERNAL>::__aeabi_atexit
+0x206a0	535	ok	<EXTERNAL>::android::Parcel::writeStrongBinder
+0x206ac	542	ok	<EXTERNAL>::android::Parcel::read
+0x206b8	549	ok	<EXTERNAL>::write
+0x206c4	558	ok	<EXTERNAL>::android::IPCThreadState::getCallingPid
+0x206d0	565	ok	<EXTERNAL>::android::BBinder::BBinder
+0x206dc	572	ok	resourcemanager::CResourceManager::CResourceManager
+0x206e8	579	ok	android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>::indexOfKey
+0x206f4	588	ok	<EXTERNAL>::android::String16::setTo
+0x20700	595	ok	<EXTERNAL>::__android_log_print
+0x2070c	602	ok	resourcemanager::BnTransportChannelCToS::~BnTransportChannelCToS
+0x20718	610	ok	<EXTERNAL>::android::ProcessState::startThreadPool
+0x20724	617	ok	std::vector<resourcemanager::ArbitrationMaterial,std::allocator<resourcemanager::ArbitrationMaterial>>::~vector
+0x20730	628	ok	<EXTERNAL>::android::Parcel::readInt32
+0x2073c	635	ok	<EXTERNAL>::__gxx_personality_v0
+0x20748	642	ok	<EXTERNAL>::pthread_mutex_unlock
+0x20754	651	ok	<EXTERNAL>::android::String16::~String16
+0x20760	658	ok	resourcemanager::ITransportChannelCToS::ITransportChannelCToS
+0x2076c	666	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_add_ref_copy
+0x20778	675	ok	<EXTERNAL>::pthread_mutex_lock
+0x20784	684	ok	android::sp<android::IInterface>::~sp
+0x20790	691	ok	<EXTERNAL>::strlen
+0x2079c	700	ok	<EXTERNAL>::__android_log_assert
+0x207a8	707	ok	<EXTERNAL>::android::Parcel::write
+0x207b4	714	ok	<EXTERNAL>::android::IInterface::IInterface
+0x207c0	721	ok	resourcemanager::ITransportChannelCToS::~ITransportChannelCToS
+0x207cc	729	ok	<EXTERNAL>::android::IPCThreadState::getCallingUid
+0x207d8	736	ok	resourcemanager::CResourceManager::addResourceArbiter
+0x207e4	745	ok	<EXTERNAL>::android::RefBase::decStrong
+0x207f0	752	ok	resourcemanager::CResourceHolder::CResourceHolder
+0x207fc	761	ok	resourcemanager::ClientPortImpl::~ClientPortImpl
+0x20808	768	ok	<EXTERNAL>::android::String16::String16
+0x20814	775	ok	std::vector<resourcemanager::ArbitrationMaterial,std::allocator<resourcemanager::ArbitrationMaterial>>::push_back
+0x20820	786	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x2082c	793	ok	resourcemanager::ITransportChannelSToC::getInterfaceDescriptor
+0x20830	800	ok	resourcemanager::ITransportChannelSToC::getInterfaceDescriptor
+0x2083c	807	ok	android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>::indexOfKey
+0x20848	816	ok	<EXTERNAL>::__cxa_end_cleanup
+0x20854	823	ok	resourcemanager::RMTLogWarning
+0x20860	830	ok	<EXTERNAL>::pthread_mutex_destroy
+0x2087c	839	ok	resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::~ClientChannelDeathRecipient
+0x20888	848	ok	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x20898	855	ok	resourcemanager::RMTLogError
+0x208a4	862	ok	resourcemanager::CResourceArbiter::~CResourceArbiter
+0x208b0	869	ok	<EXTERNAL>::android::VectorImpl::clear
+0x208bc	876	ok	<EXTERNAL>::android::Parcel::writeCString
+0x208c8	883	ok	resourcemanager::ResourceAction::allocBuf
+0x208d4	890	ok	<EXTERNAL>::pthread_mutex_init
+0x208e0	899	ok	<EXTERNAL>::__cxa_end_catch
+0x208ec	906	ok	<EXTERNAL>::android::IInterface::asBinder
+0x208f8	913	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x20904	920	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x20910	927	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release
+0x2091c	936	ok	resourcemanager::BnTransportChannelSToC::~BnTransportChannelSToC
+0x20928	944	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::BpInterface
+0x20934	953	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x20940	961	ok	resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::ClientChannelDeathRecipient
+0x2094c	970	ok	<EXTERNAL>::android::Parcel::Parcel
+0x20958	977	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::~BnInterface
+0x20964	986	ok	std::__uninitialized_copy<false>::__uninit_copy<resourcemanager::ArbitrationMaterial_const*,resourcemanager::ArbitrationMaterial*>
+0x20970	999	ok	android::sp<resourcemanager::ClientReceiver>::~sp
+0x2097c	1007	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::BnInterface
+0x20988	1014	ok	android::sp<resourcemanager::TransportChannelSToCReceiver>::~sp
+0x20994	1023	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::~BpInterface
+0x209a0	1032	ok	<EXTERNAL>::android::RefBase::RefBase
+0x209ac	1039	ok	<EXTERNAL>::android::String16::String16
+0x209b8	1046	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::BnInterface
+0x209c4	1053	ok	std::vector<resourcemanager::ResourceState,std::allocator<resourcemanager::ResourceState>>::~vector
+0x209d0	1063	ok	resourcemanager::ResourceManagerReceiver::~ResourceManagerReceiver
+0x209dc	1071	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::push_back
+0x209e8	1080	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count
+0x209f4	1089	ok	resourcemanager::ClientPort::create
+0x20a00	1096	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x20a0c	1103	ok	resourcemanager::CResourceManager::~CResourceManager
+0x20a18	1110	ok	<EXTERNAL>::std::__throw_logic_error
+0x20a24	1117	ok	<EXTERNAL>::android::BBinder::~BBinder
+0x20a30	1124	ok	resourcemanager::ClientPortImpl::ClientPortReceiver::ClientPortReceiver
+0x20a3c	1133	ok	resourcemanager::CResourceManager::addResourceHolder
+0x20a48	1142	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x20a54	1149	ok	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x20a60	1156	ok	android::sp<android::ProcessState>::~sp
+0x20a6c	1163	ok	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x20a78	1171	ok	resourcemanager::ClientPort::~ClientPort
+0x20a84	1178	ok	resourcemanager::CResourceManager::removeResourceArbiter
+0x20a90	1186	ok	resourcemanager::ClientPort::ClientPort
+0x20a9c	1193	ok	resourcemanager::AutoTrace::AutoTrace
+0x20aa8	1201	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::~BpInterface
+0x20ab4	1210	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::~BpInterface
+0x20ac0	1219	ok	resourcemanager::ITransportChannelSToC::~ITransportChannelSToC
+0x20acc	1227	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::~SortedVector
+0x20ad8	1238	ok	android::sp<resourcemanager::ClientPortImpl::ClientChannelDeathRecipient>::~sp
+0x20ae4	1247	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x20b00	1254	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::~BnInterface
+0x20b0c	1263	ok	std::_Destroy_aux<false>::__destroy<resourcemanager::ArbitrationMaterial*>
+0x20b18	1271	ok	<EXTERNAL>::android::ProcessState::self
+0x20b34	1278	ok	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x20b40	1285	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x20b4c	1292	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::~BnInterface
+0x20b58	1301	ok	android::sp<android::IServiceManager>::~sp
+0x20b64	1308	ok	<EXTERNAL>::operator.delete
+0x20b70	1315	ok	<EXTERNAL>::__cxa_rethrow
+0x20b7c	1322	ok	<EXTERNAL>::android::SortedVectorImpl::remove
+0x20b88	1329	ok	<EXTERNAL>::operator.new
+0x20b94	1338	ok	android::sp<resourcemanager::ClientPort>::~sp
+0x20ba0	1345	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x20bac	1352	ok	resourcemanager::CResourceManager::removeResourceHolder
+0x20bb8	1360	ok	<EXTERNAL>::exit
+0x20bc4	1367	ok	<EXTERNAL>::__cxa_finalize
+0x20bd0	1374	ok	resourcemanager::ResourceAction::~ResourceAction
+0x20bdc	1381	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::~SortedVector
+0x20be8	1392	ok	resourcemanager::RMTLogInfo
+0x20bf4	1399	ok	entry
+0x20c24	1407	ok	_INIT_2
+0x20c84	1425	ok	FUN_00020c84
+0x20ca8	1432	ok	FUN_00020ca8
+0x20cd4	1438	ok	FUN_00020cd4
+0x20d08	1444	ok	_FINI_0
+0x20d48	1455	ok	_INIT_0
+0x20d4c	1461	ok	resourcemanager::Atomic::add
+0x20d56	1468	ok	resourcemanager::CResourceHolder::setHolderName
+0x20d5c	1475	ok	resourcemanager::CResourceHolder::setHolderName
+0x20d74	1482	ok	resourcemanager::CResourceHolder::taked
+0x20d84	1495	ok	resourcemanager::CResourceHolder::taked
+0x20d8c	1502	ok	resourcemanager::CResourceHolder::untaked
+0x20d9c	1515	ok	resourcemanager::CResourceHolder::untaked
+0x20da4	1522	ok	resourcemanager::CResourceHolder::borrowed
+0x20db4	1535	ok	resourcemanager::CResourceHolder::borrowed
+0x20dbc	1542	ok	resourcemanager::CResourceHolder::unborrowed
+0x20dcc	1555	ok	resourcemanager::CResourceHolder::unborrowed
+0x20dd4	1562	ok	resourcemanager::CResourceHolder::action
+0x20de4	1575	ok	resourcemanager::CResourceHolder::action
+0x20dec	1583	ok	android::Mutex::Autolock::~Autolock
+0x20dfa	1590	ok	android::Mutex::lock
+0x20e04	1599	ok	resourcemanager::AutoTrace::AutoTrace
+0x20e5c	1614	ok	resourcemanager::AutoTrace::~AutoTrace
+0x20e84	1625	ok	resourcemanager::CResourceHolder::take
+0x20f6c	1665	ok	resourcemanager::CResourceHolder::take
+0x20f74	1672	ok	resourcemanager::CResourceHolder::untake
+0x2105c	1712	ok	resourcemanager::CResourceHolder::untake
+0x21064	1719	ok	resourcemanager::CResourceHolder::borrow
+0x21124	1753	ok	resourcemanager::CResourceHolder::borrow
+0x2112c	1760	ok	resourcemanager::CResourceHolder::unborrow
+0x211ec	1794	ok	resourcemanager::CResourceHolder::unborrow
+0x211f4	1801	ok	resourcemanager::CResourceHolder::setUsagePriority
+0x212bc	1836	ok	resourcemanager::CResourceHolder::setUsagePriority
+0x212c4	1844	ok	resourcemanager::CResourceHolder::sendAction
+0x213e0	1888	ok	resourcemanager::CResourceHolder::sendAction
+0x213e8	1896	ok	resourcemanager::CResourceHolder::state
+0x215f4	2016	ok	resourcemanager::CResourceHolder::state
+0x215fc	2023	ok	android::sp<resourcemanager::Transmitter>::~sp
+0x21618	2036	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release
+0x21690	2075	ok	resourcemanager::CResourceHolder::CResourceHolder
+0x21760	2119	ok	resourcemanager::CResourceHolder::~CResourceHolder
+0x217ac	2137	ok	resourcemanager::CResourceHolder::~CResourceHolder
+0x217b2	2144	ok	resourcemanager::CResourceHolder::~CResourceHolder
+0x217b8	2151	ok	resourcemanager::CResourceHolder::~CResourceHolder
+0x217ca	2160	ok	resourcemanager::CResourceHolder::~CResourceHolder
+0x217d0	2167	ok	resourcemanager::CResourceHolder::~CResourceHolder
+0x217d6	2174	ok	resourcemanager::ResourceManagerReceiver::disconnected
+0x217de	2184	ok	resourcemanager::ResourceManagerReceiver::reconnect
+0x217e0	2190	ok	std::_Sp_counted_ptr<resourcemanager::CResourceManager*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr
+0x217e2	2199	ok	std::_Sp_counted_ptr<resourcemanager::CResourceArbiter*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr
+0x217e4	2208	ok	std::_Sp_counted_ptr<resourcemanager::CResourceHolder*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr
+0x217e6	2216	ok	std::_Sp_counted_ptr<resourcemanager::CResourceManager*,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x217f2	2230	ok	std::_Sp_counted_ptr<resourcemanager::CResourceManager*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x217f6	2238	ok	std::_Sp_counted_ptr<resourcemanager::CResourceArbiter*,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x21802	2252	ok	std::_Sp_counted_ptr<resourcemanager::CResourceArbiter*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x21806	2260	ok	std::_Sp_counted_ptr<resourcemanager::CResourceHolder*,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x21812	2274	ok	std::_Sp_counted_ptr<resourcemanager::CResourceHolder*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x21816	2282	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_construct
+0x21830	2301	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_construct
+0x2184a	2320	ok	std::_Sp_counted_ptr<resourcemanager::CResourceManager*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr
+0x21856	2330	ok	std::_Sp_counted_ptr<resourcemanager::CResourceManager*,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x2185a	2339	ok	std::_Sp_counted_ptr<resourcemanager::CResourceArbiter*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr
+0x21866	2349	ok	std::_Sp_counted_ptr<resourcemanager::CResourceArbiter*,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x2186a	2358	ok	std::_Sp_counted_ptr<resourcemanager::CResourceHolder*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr
+0x21876	2367	ok	std::_Sp_counted_ptr<resourcemanager::CResourceHolder*,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x2187c	2376	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::~SortedVector
+0x218a4	2390	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::~SortedVector
+0x218b8	2403	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::~SortedVector
+0x218e0	2417	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::~SortedVector
+0x218f4	2430	ok	FUN_000218f4
+0x21948	2484	ok	resourcemanager::CResourceManager::setConfig
+0x21a20	2516	ok	resourcemanager::ResourceAction::ResourceAction
+0x21a52	2530	ok	resourcemanager::ResourceAction::~ResourceAction
+0x21a6c	2541	ok	resourcemanager::ResourceAction::allocBuf
+0x21a8c	2557	ok	resourcemanager::ResourceManagerReceiver::ResourceManagerReceiver
+0x21aac	2578	ok	resourcemanager::ResourceManagerReceiver::ResourceManagerReceiver
+0x21ad8	2590	ok	resourcemanager::CResourceManager::generateHolderMetaData
+0x21af0	2602	ok	resourcemanager::CResourceManager::generateArbiterMetaData
+0x21b08	2614	ok	android::sp<resourcemanager::ClientReceiver>::~sp
+0x21b24	2627	ok	resourcemanager::CResourceManager::~CResourceManager
+0x21b78	2649	ok	resourcemanager::CResourceManager::~CResourceManager
+0x21b80	2656	ok	resourcemanager::CResourceManager::~CResourceManager
+0x21b92	2665	ok	resourcemanager::CResourceManager::~CResourceManager
+0x21b98	2672	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::~vector
+0x21bba	2690	ok	android::sp<resourcemanager::ClientPort>::~sp
+0x21bd4	2703	ok	resourcemanager::CResourceManager::CResourceManager
+0x21d50	2748	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count
+0x21d60	2761	ok	std::shared_ptr<resourcemanager::ResourceManager>::~shared_ptr
+0x21d6e	2771	ok	android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>::indexOfKey
+0x21da4	2786	ok	android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>::valueFor
+0x21dd8	2802	ok	android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>::indexOfKey
+0x21e0c	2817	ok	android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>::valueFor
+0x21e40	2834	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_destroy
+0x21e58	2854	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_destroy
+0x21e70	2874	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string_const&>
+0x21f94	2948	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::push_back
+0x21fbc	3027	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_add_ref_copy
+0x21ff0	3046	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count
+0x22002	3061	ok	resourcemanager::CResourceManager::addResourceArbiter
+0x22066	3093	ok	resourcemanager::CResourceManager::addResourceHolder
+0x220cc	3125	ok	resourcemanager::CResourceManager::associate
+0x22260	3184	ok	resourcemanager::ResourceManager::self
+0x222f0	3216	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_splat
+0x22326	3237	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_splat
+0x2235c	3258	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_copy
+0x22398	3282	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_copy
+0x223d4	3306	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_move_backward
+0x22416	3330	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_move_backward
+0x22458	3354	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_move_forward
+0x22490	3384	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_move_forward
+0x224c8	3414	ok	resourcemanager::CResourceManager::clear
+0x22568	3465	ok	resourcemanager::CResourceManager::clear
+0x22570	3472	ok	FUN_00022570
+0x22592	3489	ok	resourcemanager::CResourceManager::removeResourceHolder
+0x2261c	3535	ok	resourcemanager::CResourceManager::disassociate
+0x22704	3577	ok	resourcemanager::CResourceManager::removeResourceArbiter
+0x22790	3623	ok	resourcemanager::CResourceManager::releaseArbitrationRight
+0x2288c	3667	ok	resourcemanager::CResourceManager::getArbitrationRight
+0x22a88	3754	ok	resourcemanager::CResourceManager::getResourceArbiter
+0x22ae4	3787	ok	resourcemanager::CResourceManager::getResourceArbiter
+0x22aec	3795	ok	resourcemanager::CResourceManager::getResourceHolder
+0x22b48	3828	ok	resourcemanager::CResourceManager::getResourceHolder
+0x22b50	3836	ok	std::_Destroy_aux<false>::__destroy<resourcemanager::ArbitrationMaterial*>
+0x22b66	3846	ok	std::vector<resourcemanager::ArbitrationMaterial,std::allocator<resourcemanager::ArbitrationMaterial>>::~vector
+0x22b7e	3862	ok	std::_Destroy_aux<false>::__destroy<resourcemanager::ResourceState*>
+0x22b96	3872	ok	std::vector<resourcemanager::ResourceState,std::allocator<resourcemanager::ResourceState>>::~vector
+0x22bae	3886	ok	std::__uninitialized_copy<false>::__uninit_copy<resourcemanager::ArbitrationMaterial_const*,resourcemanager::ArbitrationMaterial*>
+0x22bf8	3905	ok	std::vector<resourcemanager::ArbitrationMaterial,std::allocator<resourcemanager::ArbitrationMaterial>>::_M_realloc_insert<resourcemanager::ArbitrationMaterial_const&>
+0x22ce0	3972	ok	std::vector<resourcemanager::ArbitrationMaterial,std::allocator<resourcemanager::ArbitrationMaterial>>::push_back
+0x22d0e	4046	ok	std::__uninitialized_copy<false>::__uninit_copy<resourcemanager::ResourceState_const*,resourcemanager::ResourceState*>
+0x22d6c	4067	ok	std::vector<resourcemanager::ResourceState,std::allocator<resourcemanager::ResourceState>>::_M_realloc_insert<resourcemanager::ResourceState_const&>
+0x22e6c	4136	ok	resourcemanager::ResourceManagerReceiver::onTransact
+0x233a0	4377	ok	resourcemanager::ResourceManagerReceiver::~ResourceManagerReceiver
+0x233a8	4389	ok	resourcemanager::ResourceManagerReceiver::~ResourceManagerReceiver
+0x233b8	4397	ok	resourcemanager::ResourceManagerReceiver::~ResourceManagerReceiver
+0x233ca	4406	ok	resourcemanager::ResourceManagerReceiver::~ResourceManagerReceiver
+0x233da	4414	ok	resourcemanager::ResourceManagerReceiver::~ResourceManagerReceiver
+0x233e2	4430	ok	android::strictly_order_type<resourcemanager::MetaData>
+0x23400	4439	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_compare
+0x23428	4460	ok	android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_compare
+0x23450	4481	ok	resourcemanager::CResourceArbiter::setArbiterName
+0x23456	4489	ok	resourcemanager::CResourceArbiter::setArbiterName
+0x23460	4497	ok	resourcemanager::CResourceArbiter::takeRequest
+0x234b4	4516	ok	resourcemanager::CResourceArbiter::takeRequest
+0x234bc	4524	ok	resourcemanager::CResourceArbiter::untakeRequest
+0x23510	4543	ok	resourcemanager::CResourceArbiter::untakeRequest
+0x23518	4551	ok	resourcemanager::CResourceArbiter::borrowRequest
+0x2356c	4570	ok	resourcemanager::CResourceArbiter::borrowRequest
+0x23574	4578	ok	resourcemanager::CResourceArbiter::unborrowRequest
+0x235c8	4597	ok	resourcemanager::CResourceArbiter::unborrowRequest
+0x235d0	4605	ok	resourcemanager::CResourceArbiter::stateReport
+0x2361c	4621	ok	resourcemanager::CResourceArbiter::stateReport
+0x23624	4629	ok	resourcemanager::CResourceArbiter::action
+0x23670	4645	ok	resourcemanager::CResourceArbiter::action
+0x23678	4653	ok	resourcemanager::CResourceArbiter::sendAction
+0x23784	4697	ok	resourcemanager::CResourceArbiter::sendAction
+0x2378c	4705	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::at
+0x237b8	4722	ok	resourcemanager::CResourceArbiter::recover
+0x238d4	4772	ok	resourcemanager::CResourceArbiter::recover
+0x238dc	4779	ok	resourcemanager::CResourceArbiter::release
+0x239f8	4829	ok	resourcemanager::CResourceArbiter::release
+0x23a00	4836	ok	resourcemanager::CResourceArbiter::shortTermUse
+0x23b1c	4887	ok	resourcemanager::CResourceArbiter::shortTermUse
+0x23b24	4895	ok	resourcemanager::CResourceArbiter::endUse
+0x23c40	4945	ok	resourcemanager::CResourceArbiter::endUse
+0x23c48	4952	ok	resourcemanager::CResourceArbiter::CResourceArbiter
+0x23d18	4996	ok	resourcemanager::CResourceArbiter::~CResourceArbiter
+0x23d64	5014	ok	resourcemanager::CResourceArbiter::~CResourceArbiter
+0x23d6c	5021	ok	resourcemanager::CResourceArbiter::~CResourceArbiter
+0x23d74	5028	ok	resourcemanager::CResourceArbiter::~CResourceArbiter
+0x23d86	5037	ok	resourcemanager::CResourceArbiter::~CResourceArbiter
+0x23d8e	5044	ok	resourcemanager::CResourceArbiter::~CResourceArbiter
+0x23d98	5051	ok	resourcemanager::RMTLogDebug
+0x23dec	5072	ok	resourcemanager::RMTLogInfo
+0x23e40	5093	ok	resourcemanager::RMTLogWarning
+0x23e94	5114	ok	resourcemanager::RMTLogError
+0x23ee8	5135	ok	resourcemanager::RMTLogVerbose
+0x23f20	5155	ok	resourcemanager::ClientPortImpl::ClientPortReceiver::onTransact
+0x23f32	5163	ok	resourcemanager::ClientPortImpl::transact
+0x23f66	5181	ok	resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::binderDied
+0x23f9a	5201	ok	resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::ClientChannelDeathRecipient
+0x23fb8	5222	ok	resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::ClientChannelDeathRecipient
+0x24040	5234	ok	resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::~ClientChannelDeathRecipient
+0x24048	5247	ok	resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::~ClientChannelDeathRecipient
+0x24058	5256	ok	resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::~ClientChannelDeathRecipient
+0x2406c	5266	ok	resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::~ClientChannelDeathRecipient
+0x2407c	5275	ok	resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::~ClientChannelDeathRecipient
+0x24084	5292	ok	resourcemanager::ClientPortImpl::ClientPortReceiver::ClientPortReceiver
+0x240a4	5313	ok	resourcemanager::ClientPortImpl::ClientPortReceiver::ClientPortReceiver
+0x240d0	5325	ok	resourcemanager::ClientPort::ClientPort
+0x240ec	5342	ok	resourcemanager::ClientPort::ClientPort
+0x24154	5350	ok	resourcemanager::ClientPort::~ClientPort
+0x2415c	5365	ok	resourcemanager::ClientPort::~ClientPort
+0x24164	5375	ok	resourcemanager::ClientPort::~ClientPort
+0x24174	5382	ok	resourcemanager::ClientPort::~ClientPort
+0x24188	5390	ok	resourcemanager::ClientPort::~ClientPort
+0x24198	5397	ok	android::sp<android::IBinder>::~sp
+0x241b2	5409	ok	android::sp<resourcemanager::BnTransportChannelSToC>::~sp
+0x241cc	5423	ok	android::sp<resourcemanager::ClientPortImpl::ClientChannelDeathRecipient>::~sp
+0x2429c	5437	ok	resourcemanager::ClientPortImpl::~ClientPortImpl
+0x242a4	5463	ok	resourcemanager::ClientPortImpl::~ClientPortImpl
+0x242ac	5489	ok	resourcemanager::ClientPortImpl::~ClientPortImpl
+0x242bc	5496	ok	resourcemanager::ClientPortImpl::~ClientPortImpl
+0x242d0	5504	ok	resourcemanager::ClientPortImpl::~ClientPortImpl
+0x242e0	5511	ok	android::sp<android::ProcessState>::~sp
+0x242fa	5524	ok	android::sp<android::IServiceManager>::~sp
+0x24314	5537	ok	android::sp<resourcemanager::TransportChannelSToCReceiver>::~sp
+0x2432e	5551	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x24348	5564	ok	resourcemanager::ClientPortImpl::connect
+0x24524	5638	ok	FUN_00024524
+0x246dc	5707	ok	resourcemanager::ClientPortImpl::ClientPortImpl
+0x246f0	5715	ok	resourcemanager::ClientPort::create
+0x2472a	5730	ok	resourcemanager::ClientPortImpl::ClientPortImpl
+0x2479c	5738	ok	resourcemanager::ClientPortImpl::ClientPortReceiver::~ClientPortReceiver
+0x247a4	5750	ok	resourcemanager::ClientPortImpl::ClientPortReceiver::~ClientPortReceiver
+0x247b4	5758	ok	resourcemanager::ClientPortImpl::ClientPortReceiver::~ClientPortReceiver
+0x247c8	5767	ok	resourcemanager::ClientPortImpl::ClientPortReceiver::~ClientPortReceiver
+0x247d8	5775	ok	resourcemanager::ClientPortImpl::ClientPortReceiver::~ClientPortReceiver
+0x247e0	5791	ok	resourcemanager::ITransportChannelSToC::getInterfaceDescriptor
+0x247fc	5797	ok	resourcemanager::BnTransportChannelSToC::onTransact
+0x2480e	5806	ok	resourcemanager::BnTransportChannelSToC::onTransact
+0x24818	5815	ok	resourcemanager::ITransportChannelCToS::getInterfaceDescriptor
+0x24834	5821	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::onAsBinder
+0x24838	5829	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::getInterfaceDescriptor
+0x2483c	5836	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::getInterfaceDescriptor
+0x24842	5845	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::onAsBinder
+0x24846	5853	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::onAsBinder
+0x2484a	5861	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::getInterfaceDescriptor
+0x2484e	5868	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::getInterfaceDescriptor
+0x24854	5877	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::onAsBinder
+0x24858	5885	ok	resourcemanager::BnTransportChannelCToS::onTransact
+0x248aa	5909	ok	resourcemanager::BnTransportChannelCToS::onTransact
+0x248b2	5918	ok	FUN_000248b2
+0x248e0	5934	ok	FUN_000248e0
+0x24910	5950	ok	resourcemanager::BnTransportChannelCToS::dump
+0x2497c	5976	ok	resourcemanager::BnTransportChannelCToS::dump
+0x24984	5985	ok	FUN_00024984
+0x249b0	6008	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::queryLocalInterface
+0x249e8	6028	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::queryLocalInterface
+0x249f0	6037	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::queryLocalInterface
+0x24a28	6057	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::queryLocalInterface
+0x24a30	6066	ok	resourcemanager::ITransportChannelSToC::ITransportChannelSToC
+0x24a4c	6082	ok	resourcemanager::ITransportChannelSToC::ITransportChannelSToC
+0x24ac8	6092	ok	resourcemanager::ITransportChannelSToC::~ITransportChannelSToC
+0x24b50	6106	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::~BpInterface
+0x24b58	6123	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::~BpInterface
+0x24b60	6137	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::~BpInterface
+0x24b70	6146	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::~BpInterface
+0x24b76	6155	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::~BpInterface
+0x24b8a	6165	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::~BpInterface
+0x24b9a	6174	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::~BpInterface
+0x24ba0	6183	ok	resourcemanager::ITransportChannelSToC::~ITransportChannelSToC
+0x24ba8	6193	ok	resourcemanager::ITransportChannelSToC::~ITransportChannelSToC
+0x24bba	6201	ok	resourcemanager::ITransportChannelSToC::~ITransportChannelSToC
+0x24bce	6210	ok	resourcemanager::ITransportChannelSToC::~ITransportChannelSToC
+0x24be0	6218	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::BnInterface
+0x24c1c	6236	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::BnInterface
+0x24d00	6250	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::~BnInterface
+0x24d08	6264	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::~BnInterface
+0x24d18	6273	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::~BnInterface
+0x24d1e	6282	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::~BnInterface
+0x24d32	6292	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::~BnInterface
+0x24d42	6301	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::~BnInterface
+0x24d48	6310	ok	android::BnInterface<resourcemanager::ITransportChannelSToC>::~BnInterface
+0x24d50	6327	ok	resourcemanager::ITransportChannelCToS::ITransportChannelCToS
+0x24d6c	6343	ok	resourcemanager::ITransportChannelCToS::ITransportChannelCToS
+0x24de8	6353	ok	resourcemanager::ITransportChannelCToS::~ITransportChannelCToS
+0x24e70	6367	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::~BpInterface
+0x24e78	6384	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::~BpInterface
+0x24e80	6398	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::~BpInterface
+0x24e90	6407	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::~BpInterface
+0x24e96	6416	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::~BpInterface
+0x24eaa	6426	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::~BpInterface
+0x24eba	6435	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::~BpInterface
+0x24ec0	6444	ok	resourcemanager::ITransportChannelCToS::~ITransportChannelCToS
+0x24ec8	6454	ok	resourcemanager::ITransportChannelCToS::~ITransportChannelCToS
+0x24eda	6462	ok	resourcemanager::ITransportChannelCToS::~ITransportChannelCToS
+0x24eee	6471	ok	resourcemanager::ITransportChannelCToS::~ITransportChannelCToS
+0x24f00	6479	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::BnInterface
+0x24f3c	6497	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::BnInterface
+0x25020	6511	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::~BnInterface
+0x25028	6525	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::~BnInterface
+0x25038	6534	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::~BnInterface
+0x2503e	6543	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::~BnInterface
+0x25052	6553	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::~BnInterface
+0x25062	6562	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::~BnInterface
+0x25068	6571	ok	android::BnInterface<resourcemanager::ITransportChannelCToS>::~BnInterface
+0x25070	6588	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::BpInterface
+0x250b0	6606	ok	resourcemanager::BpTransportChannelSToC::BpTransportChannelSToC
+0x25104	6620	ok	resourcemanager::BpTransportChannelSToC::BpTransportChannelSToC
+0x25124	6638	ok	android::BpInterface<resourcemanager::ITransportChannelSToC>::BpInterface
+0x25190	6650	ok	android::sp<android::IInterface>::~sp
+0x251ac	6663	ok	resourcemanager::ITransportChannelSToC::asInterface
+0x25274	6699	ok	resourcemanager::BnTransportChannelSToC::BnTransportChannelSToC
+0x252f0	6714	ok	resourcemanager::BnTransportChannelSToC::BnTransportChannelSToC
+0x25338	6734	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::BpInterface
+0x25378	6752	ok	resourcemanager::BpTransportChannelCToS::BpTransportChannelCToS
+0x253cc	6766	ok	resourcemanager::ITransportChannelCToS::asInterface
+0x25494	6802	ok	resourcemanager::BpTransportChannelCToS::BpTransportChannelCToS
+0x254b4	6820	ok	android::BpInterface<resourcemanager::ITransportChannelCToS>::BpInterface
+0x25520	6832	ok	android::sp<resourcemanager::TransportChannelCToSReceiver>::~sp
+0x2553c	6846	ok	resourcemanager::BnTransportChannelCToS::BnTransportChannelCToS
+0x255b8	6861	ok	resourcemanager::BnTransportChannelCToS::BnTransportChannelCToS
+0x25670	6881	ok	resourcemanager::BnTransportChannelCToS::~BnTransportChannelCToS
+0x25678	6896	ok	resourcemanager::BnTransportChannelCToS::~BnTransportChannelCToS
+0x2567e	6904	ok	resourcemanager::BnTransportChannelCToS::~BnTransportChannelCToS
+0x2568e	6912	ok	resourcemanager::BnTransportChannelCToS::~BnTransportChannelCToS
+0x256a2	6921	ok	resourcemanager::BnTransportChannelCToS::~BnTransportChannelCToS
+0x256a8	6929	ok	resourcemanager::BnTransportChannelCToS::~BnTransportChannelCToS
+0x256b8	6937	ok	resourcemanager::BnTransportChannelCToS::~BnTransportChannelCToS
+0x25728	6955	ok	resourcemanager::BpTransportChannelCToS::~BpTransportChannelCToS
+0x25730	6968	ok	resourcemanager::BpTransportChannelCToS::~BpTransportChannelCToS
+0x25736	6976	ok	resourcemanager::BpTransportChannelCToS::~BpTransportChannelCToS
+0x25746	6984	ok	resourcemanager::BpTransportChannelCToS::~BpTransportChannelCToS
+0x2575a	6993	ok	resourcemanager::BpTransportChannelCToS::~BpTransportChannelCToS
+0x25760	7001	ok	resourcemanager::BpTransportChannelCToS::~BpTransportChannelCToS
+0x25770	7009	ok	resourcemanager::BpTransportChannelCToS::~BpTransportChannelCToS
+0x257e8	7025	ok	resourcemanager::BnTransportChannelSToC::~BnTransportChannelSToC
+0x257f0	7040	ok	resourcemanager::BnTransportChannelSToC::~BnTransportChannelSToC
+0x257f6	7048	ok	resourcemanager::BnTransportChannelSToC::~BnTransportChannelSToC
+0x25806	7056	ok	resourcemanager::BnTransportChannelSToC::~BnTransportChannelSToC
+0x2581a	7065	ok	resourcemanager::BnTransportChannelSToC::~BnTransportChannelSToC
+0x25820	7073	ok	resourcemanager::BnTransportChannelSToC::~BnTransportChannelSToC
+0x25830	7081	ok	resourcemanager::BnTransportChannelSToC::~BnTransportChannelSToC
+0x258a0	7099	ok	resourcemanager::BpTransportChannelSToC::~BpTransportChannelSToC
+0x258a8	7112	ok	resourcemanager::BpTransportChannelSToC::~BpTransportChannelSToC
+0x258ae	7120	ok	resourcemanager::BpTransportChannelSToC::~BpTransportChannelSToC
+0x258be	7128	ok	resourcemanager::BpTransportChannelSToC::~BpTransportChannelSToC
+0x258d2	7137	ok	resourcemanager::BpTransportChannelSToC::~BpTransportChannelSToC
+0x258d8	7145	ok	resourcemanager::BpTransportChannelSToC::~BpTransportChannelSToC
+0x258e8	7153	ok	resourcemanager::BpTransportChannelSToC::~BpTransportChannelSToC
+0x258f0	7169	ok	_DT_FINI
+0x3b004		external	<EXTERNAL>::android::RefBase::incStrong
+0x3b008		external	<EXTERNAL>::std::__cxx11::string::string
+0x3b00c		external	<EXTERNAL>::android::String8::~String8
+0x3b010		external	<EXTERNAL>::android::IPCThreadState::self
+0x3b014		external	<EXTERNAL>::strzcmp16
+0x3b018		external	<EXTERNAL>::operator.new[]
+0x3b01c		external	<EXTERNAL>::__cxa_begin_catch
+0x3b020		external	<EXTERNAL>::android::String8::setTo
+0x3b024		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x3b028		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x3b02c		external	<EXTERNAL>::std::__throw_out_of_range_fmt
+0x3b030		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x3b034		external	<EXTERNAL>::operator.delete[]
+0x3b038		external	<EXTERNAL>::android::IBinder::queryLocalInterface
+0x3b03c		external	<EXTERNAL>::android::Parcel::writeInt32
+0x3b044		external	<EXTERNAL>::android::Parcel::~Parcel
+0x3b048		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x3b04c		external	<EXTERNAL>::android::String8::String8
+0x3b050		external	<EXTERNAL>::__gmon_start__
+0x3b054		external	<EXTERNAL>::std::__cxx11::string::string
+0x3b058		external	<EXTERNAL>::vsprintf
+0x3b05c		external	<EXTERNAL>::android::Parcel::readCString
+0x3b060		external	<EXTERNAL>::android::String8::append
+0x3b064		external	<EXTERNAL>::android::BBinder::localBinder
+0x3b068		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x3b06c		external	<EXTERNAL>::std::__throw_length_error
+0x3b070		external	<EXTERNAL>::operator.delete
+0x3b074		external	<EXTERNAL>::memset
+0x3b07c		external	<EXTERNAL>::android::BBinder::findObject
+0x3b080		external	<EXTERNAL>::android::IInterface::~IInterface
+0x3b084		external	<EXTERNAL>::android::defaultServiceManager
+0x3b088		external	<EXTERNAL>::android::BBinder::detachObject
+0x3b08c		external	<EXTERNAL>::android::IBinder::remoteBinder
+0x3b090		external	<EXTERNAL>::android::BBinder::unlinkToDeath
+0x3b094		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x3b098		external	<EXTERNAL>::android::BBinder::pingBinder
+0x3b09c		external	<EXTERNAL>::__cxa_pure_virtual
+0x3b0a0		external	<EXTERNAL>::usleep
+0x3b0a4		external	<EXTERNAL>::__aeabi_atexit
+0x3b0a8		external	<EXTERNAL>::android::Parcel::writeStrongBinder
+0x3b0ac		external	<EXTERNAL>::android::Parcel::read
+0x3b0b0		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x3b0b4		external	<EXTERNAL>::write
+0x3b0b8		external	<EXTERNAL>::android::IPCThreadState::getCallingPid
+0x3b0bc		external	<EXTERNAL>::android::BBinder::BBinder
+0x3b0c0		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x3b0c8		external	<EXTERNAL>::android::String16::setTo
+0x3b0cc		external	<EXTERNAL>::__android_log_print
+0x3b0d0		external	<EXTERNAL>::android::ProcessState::startThreadPool
+0x3b0d4		external	<EXTERNAL>::android::Parcel::readInt32
+0x3b0d8		external	<EXTERNAL>::__gxx_personality_v0
+0x3b0dc		external	<EXTERNAL>::pthread_mutex_unlock
+0x3b0e0		external	<EXTERNAL>::android::String16::~String16
+0x3b0e4		external	<EXTERNAL>::android::BBinder::transact
+0x3b0e8		external	<EXTERNAL>::pthread_mutex_lock
+0x3b0ec		external	<EXTERNAL>::strlen
+0x3b0f0		external	<EXTERNAL>::__android_log_assert
+0x3b0f4		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x3b0f8		external	<EXTERNAL>::android::Parcel::write
+0x3b0fc		external	<EXTERNAL>::android::IInterface::IInterface
+0x3b100		external	<EXTERNAL>::android::IPCThreadState::getCallingUid
+0x3b104		external	<EXTERNAL>::android::BBinder::linkToDeath
+0x3b108		external	<EXTERNAL>::android::RefBase::decStrong
+0x3b10c		external	<EXTERNAL>::android::String16::String16
+0x3b110		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x3b114		external	<EXTERNAL>::android::BBinder::attachObject
+0x3b118		external	<EXTERNAL>::__cxa_end_cleanup
+0x3b11c		external	<EXTERNAL>::pthread_mutex_destroy
+0x3b120		external	<EXTERNAL>::android_atomic_add
+0x3b124		external	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x3b128		external	<EXTERNAL>::android::VectorImpl::clear
+0x3b12c		external	<EXTERNAL>::android::Parcel::writeCString
+0x3b130		external	<EXTERNAL>::pthread_mutex_init
+0x3b134		external	<EXTERNAL>::__cxa_end_catch
+0x3b138		external	<EXTERNAL>::android::IInterface::asBinder
+0x3b13c		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x3b140		external	<EXTERNAL>::android::RefBase::~RefBase
+0x3b144		external	<EXTERNAL>::android::BBinder::getInterfaceDescriptor
+0x3b148		external	<EXTERNAL>::android::Parcel::Parcel
+0x3b154		external	<EXTERNAL>::android::IBinder::localBinder
+0x3b158		external	<EXTERNAL>::android::RefBase::RefBase
+0x3b15c		external	<EXTERNAL>::android::String16::String16
+0x3b160		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x3b164		external	<EXTERNAL>::std::__throw_logic_error
+0x3b168		external	<EXTERNAL>::android::BBinder::~BBinder
+0x3b16c		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x3b170		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x3b174		external	<EXTERNAL>::android::BBinder::isBinderAlive
+0x3b178		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x3b17c		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x3b180		external	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x3b184		external	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x3b188		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x3b18c		external	<EXTERNAL>::android::BBinder::dump
+0x3b190		external	<EXTERNAL>::__pthread_key_create
+0x3b194		external	<EXTERNAL>::android::IBinder::checkSubclass
+0x3b198		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x3b19c		external	<EXTERNAL>::android::ProcessState::self
+0x3b1a0		external	<EXTERNAL>::android::BBinder::onTransact
+0x3b1a4		external	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x3b1a8		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x3b1ac		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x3b1b0		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x3b1b4		external	<EXTERNAL>::operator.delete
+0x3b1b8		external	<EXTERNAL>::__cxa_rethrow
+0x3b1bc		external	<EXTERNAL>::android::SortedVectorImpl::remove
+0x3b1c0		external	<EXTERNAL>::operator.new
+0x3b1c4		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x3b1c8		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x3b1cc		external	<EXTERNAL>::exit
+0x3b1d8		external	<EXTERNAL>::__cxa_finalize

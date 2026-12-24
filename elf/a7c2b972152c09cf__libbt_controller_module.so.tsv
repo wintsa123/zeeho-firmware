@@ -1,0 +1,22 @@
+address	line	status	symbol
+0x10408	1	ok	_DT_INIT
+0x10434	8	ok	<EXTERNAL>::printf
+0x10440	17	ok	<EXTERNAL>::logsystem_get_level
+0x1044c	24	ok	<EXTERNAL>::__cxa_finalize
+0x10458	31	ok	entry
+0x1047c	38	ok	FUN_0001047c
+0x104a8	44	ok	FUN_000104a8
+0x104dc	50	ok	_FINI_0
+0x1051c	61	ok	_INIT_0
+0x10520	67	ok	controller_module_init
+0x1052c	73	ok	controller_module_enable
+0x10530	79	ok	controller_module_disable
+0x10534	85	ok	controller_module_deinit
+0x10538	91	ok	controller_module_ioctl
+0x10578	117	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::__gmon_start__
+0x22004		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x22008		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2200c		external	<EXTERNAL>::printf
+0x22010		external	<EXTERNAL>::logsystem_get_level
+0x22014		external	<EXTERNAL>::__cxa_finalize

@@ -1,0 +1,56 @@
+address	line	status	symbol
+0x106d0	1	ok	_DT_INIT
+0x106f0	8	ok	<EXTERNAL>::freeifaddrs
+0x106fc	15	ok	<EXTERNAL>::strerror
+0x10708	24	ok	<EXTERNAL>::inet_ntop
+0x10714	33	ok	<EXTERNAL>::android::String8::~String8
+0x1072c	40	ok	<EXTERNAL>::inet_addr
+0x10738	49	ok	<EXTERNAL>::memset
+0x10744	58	ok	<EXTERNAL>::__assert_fail
+0x10750	65	ok	<EXTERNAL>::gettimeofday
+0x1075c	74	ok	<EXTERNAL>::__android_log_print
+0x10768	81	ok	<EXTERNAL>::__gxx_personality_v0
+0x10774	88	ok	<EXTERNAL>::socket
+0x10780	97	ok	<EXTERNAL>::ioctl
+0x1078c	106	ok	<EXTERNAL>::strcpy
+0x10798	115	ok	<EXTERNAL>::__cxa_end_cleanup
+0x107a4	122	ok	<EXTERNAL>::close
+0x107b0	131	ok	<EXTERNAL>::getifaddrs
+0x107bc	138	ok	<EXTERNAL>::android::String8::String8
+0x107c8	145	ok	<EXTERNAL>::strcmp
+0x107d4	154	ok	<EXTERNAL>::__errno_location
+0x107e0	163	ok	<EXTERNAL>::__cxa_finalize
+0x107ec	170	ok	entry
+0x10810	177	ok	FUN_00010810
+0x1083c	183	ok	FUN_0001083c
+0x10870	189	ok	_FINI_0
+0x108b0	200	ok	_INIT_0
+0x108b4	206	ok	FUN_000108b4
+0x109b0	254	ok	FUN_000109b0
+0x10a24	279	ok	Network_setLocalAddrIpv4
+0x10b14	331	ok	Network_getLocalAddrIpv4
+0x10c88	404	ok	Network_getLocalAddrIpv6
+0x10e18	489	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::freeifaddrs
+0x23004		external	<EXTERNAL>::strerror
+0x23008		external	<EXTERNAL>::inet_ntop
+0x2300c		external	<EXTERNAL>::android::String8::~String8
+0x23010		external	<EXTERNAL>::__gmon_start__
+0x23014		external	<EXTERNAL>::inet_addr
+0x23018		external	<EXTERNAL>::memset
+0x2301c		external	<EXTERNAL>::__assert_fail
+0x23020		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23024		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23028		external	<EXTERNAL>::gettimeofday
+0x2302c		external	<EXTERNAL>::__android_log_print
+0x23030		external	<EXTERNAL>::__gxx_personality_v0
+0x23034		external	<EXTERNAL>::socket
+0x23038		external	<EXTERNAL>::ioctl
+0x2303c		external	<EXTERNAL>::strcpy
+0x23040		external	<EXTERNAL>::__cxa_end_cleanup
+0x23044		external	<EXTERNAL>::close
+0x23048		external	<EXTERNAL>::getifaddrs
+0x2304c		external	<EXTERNAL>::android::String8::String8
+0x23050		external	<EXTERNAL>::strcmp
+0x23054		external	<EXTERNAL>::__errno_location
+0x23058		external	<EXTERNAL>::__cxa_finalize

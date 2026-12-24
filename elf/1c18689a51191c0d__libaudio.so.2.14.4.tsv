@@ -1,0 +1,65 @@
+address	line	status	symbol
+0x10c0c	1	ok	_DT_INIT
+0x10c2c	8	ok	<EXTERNAL>::ClientTrack::initCheck
+0x10c44	15	ok	<EXTERNAL>::ClientRecordRt::initCheck
+0x10c50	22	ok	<EXTERNAL>::audioPrint
+0x10c5c	30	ok	<EXTERNAL>::__gxx_personality_v0
+0x10c68	37	ok	<EXTERNAL>::ClientSink::initCheck
+0x10c74	44	ok	<EXTERNAL>::ClientTrack::ClientTrack
+0x10c80	54	ok	<EXTERNAL>::ClientSink::ClientSink
+0x10c8c	64	ok	<EXTERNAL>::ClientSink::ClientSink
+0x10c98	74	ok	<EXTERNAL>::__cxa_end_cleanup
+0x10ca4	81	ok	<EXTERNAL>::ClientRecordRt::ClientRecordRt
+0x10cb0	91	ok	<EXTERNAL>::ClientAppSetting::ClientAppSetting
+0x10cbc	98	ok	<EXTERNAL>::ClientVolumeSetting::ClientVolumeSetting
+0x10cc8	105	ok	<EXTERNAL>::ClientTrack::ClientTrack
+0x10cd4	115	ok	<EXTERNAL>::ClientSourceSetting::ClientSourceSetting
+0x10ce0	122	ok	<EXTERNAL>::ClientMixerSetting::ClientMixerSetting
+0x10cec	129	ok	<EXTERNAL>::ClientRecord::ClientRecord
+0x10cf8	138	ok	<EXTERNAL>::operator.delete
+0x10d04	145	ok	<EXTERNAL>::operator.new
+0x10d10	154	ok	<EXTERNAL>::strcmp
+0x10d1c	163	ok	<EXTERNAL>::__cxa_finalize
+0x10d28	170	ok	entry
+0x10d4c	177	ok	FUN_00010d4c
+0x10d78	183	ok	FUN_00010d78
+0x10dac	189	ok	_FINI_0
+0x10dec	200	ok	_INIT_0
+0x10df0	206	ok	audio::SPAudioRecord::create
+0x11074	270	ok	audio::SPAudioRecord::destroy
+0x11080	282	ok	audio::SPAudioRecord::create
+0x11384	361	ok	audio::SPAudioSetting::createMixer
+0x113a4	371	ok	audio::SPAudioSetting::createVolume
+0x113c4	381	ok	audio::SPAudioSetting::createSource
+0x113e4	391	ok	audio::SPAudioSetting::createApp
+0x11404	401	ok	audio::SPAudioSetting::destroy
+0x11410	413	ok	audio::SPAudioSetting::destroy
+0x1141c	425	ok	audio::SPAudioSetting::destroy
+0x11428	437	ok	audio::SPAudioSetting::destroy
+0x11434	449	ok	audio::SPAudioTrack::destroy
+0x11440	461	ok	audio::SPAudioTrack::create
+0x11724	533	ok	audio::SPAudioTrack::create
+0x11ac0	614	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::ClientTrack::initCheck
+0x24004		external	<EXTERNAL>::__gmon_start__
+0x24008		external	<EXTERNAL>::ClientRecordRt::initCheck
+0x2400c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24010		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x24014		external	<EXTERNAL>::audioPrint
+0x24018		external	<EXTERNAL>::__gxx_personality_v0
+0x2401c		external	<EXTERNAL>::ClientSink::initCheck
+0x24020		external	<EXTERNAL>::ClientTrack::ClientTrack
+0x24024		external	<EXTERNAL>::ClientSink::ClientSink
+0x24028		external	<EXTERNAL>::ClientSink::ClientSink
+0x2402c		external	<EXTERNAL>::__cxa_end_cleanup
+0x24030		external	<EXTERNAL>::ClientRecordRt::ClientRecordRt
+0x24034		external	<EXTERNAL>::ClientAppSetting::ClientAppSetting
+0x24038		external	<EXTERNAL>::ClientVolumeSetting::ClientVolumeSetting
+0x2403c		external	<EXTERNAL>::ClientTrack::ClientTrack
+0x24040		external	<EXTERNAL>::ClientSourceSetting::ClientSourceSetting
+0x24044		external	<EXTERNAL>::ClientMixerSetting::ClientMixerSetting
+0x24048		external	<EXTERNAL>::ClientRecord::ClientRecord
+0x2404c		external	<EXTERNAL>::operator.delete
+0x24050		external	<EXTERNAL>::operator.new
+0x24054		external	<EXTERNAL>::strcmp
+0x24058		external	<EXTERNAL>::__cxa_finalize

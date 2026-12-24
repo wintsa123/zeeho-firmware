@@ -1,0 +1,312 @@
+address	line	status	symbol
+0x9fa0	1	ok	_init
+0x9fc0	10	ok	<EXTERNAL>::g_free
+0x9fcc	17	ok	<EXTERNAL>::g_io_channel_get_flags
+0x9fd8	24	ok	<EXTERNAL>::g_value_unset
+0x9fe4	31	ok	<EXTERNAL>::gst_message_parse_request_state
+0x9ff0	38	ok	<EXTERNAL>::g_io_add_watch_full
+0x9ffc	45	ok	<EXTERNAL>::abort
+0xa008	52	ok	<EXTERNAL>::gst_message_parse_warning
+0xa014	59	ok	<EXTERNAL>::g_dir_close
+0xa020	66	ok	<EXTERNAL>::gst_element_query_position
+0xa02c	73	ok	<EXTERNAL>::gst_object_unref
+0xa038	80	ok	<EXTERNAL>::__libc_start_main
+0xa044	87	ok	<EXTERNAL>::g_dir_read_name
+0xa050	94	ok	<EXTERNAL>::g_main_loop_quit
+0xa05c	101	ok	<EXTERNAL>::g_io_channel_unix_new
+0xa068	108	ok	<EXTERNAL>::g_print
+0xa074	115	ok	<EXTERNAL>::g_option_context_free
+0xa080	122	ok	<EXTERNAL>::gst_is_missing_plugin_message
+0xa098	129	ok	<EXTERNAL>::g_signal_emit_by_name
+0xa0a4	136	ok	<EXTERNAL>::g_strdup
+0xa0b0	143	ok	<EXTERNAL>::g_clear_error
+0xa0bc	150	ok	<EXTERNAL>::gst_bin_recalculate_latency
+0xa0c8	157	ok	<EXTERNAL>::strchr
+0xa0e0	166	ok	<EXTERNAL>::g_list_foreach
+0xa0ec	173	ok	<EXTERNAL>::g_list_free
+0xa0f8	180	ok	<EXTERNAL>::gst_navigation_event_parse_mouse_button_event
+0xa104	187	ok	<EXTERNAL>::g_printerr
+0xa110	194	ok	<EXTERNAL>::gst_element_send_event
+0xa11c	201	ok	<EXTERNAL>::memset
+0xa128	210	ok	<EXTERNAL>::g_option_context_add_main_entries
+0xa134	217	ok	<EXTERNAL>::bindtextdomain
+0xa140	224	ok	<EXTERNAL>::gst_init_get_option_group
+0xa14c	231	ok	<EXTERNAL>::gst_version_string
+0xa158	238	ok	<EXTERNAL>::gst_element_state_get_name
+0xa164	245	ok	<EXTERNAL>::g_main_loop_new
+0xa170	252	ok	<EXTERNAL>::gst_navigation_event_parse_key_event
+0xa17c	259	ok	<EXTERNAL>::g_strv_length
+0xa188	266	ok	<EXTERNAL>::g_ptr_array_add
+0xa194	273	ok	<EXTERNAL>::gettext
+0xa1a0	280	ok	<EXTERNAL>::gst_tag_list_get_string
+0xa1ac	287	ok	<EXTERNAL>::g_malloc0_n
+0xa1b8	294	ok	<EXTERNAL>::bind_textdomain_codeset
+0xa1c4	301	ok	<EXTERNAL>::g_utf8_collate_key_for_filename
+0xa1d0	308	ok	<EXTERNAL>::gst_query_new_seeking
+0xa1dc	315	ok	<EXTERNAL>::gst_debug_bin_to_dot_file_with_ts
+0xa1e8	322	ok	<EXTERNAL>::gst_object_get_path_string
+0xa1f4	329	ok	<EXTERNAL>::tcgetattr
+0xa200	338	ok	<EXTERNAL>::gst_navigation_message_get_type
+0xa20c	345	ok	<EXTERNAL>::round
+0xa218	354	ok	<EXTERNAL>::gst_missing_plugin_message_get_description
+0xa224	361	ok	<EXTERNAL>::g_ptr_array_free
+0xa230	368	ok	<EXTERNAL>::gst_element_factory_make
+0xa23c	375	ok	<EXTERNAL>::gst_debug_log
+0xa248	382	ok	<EXTERNAL>::isatty
+0xa254	391	ok	<EXTERNAL>::strlen
+0xa260	400	ok	<EXTERNAL>::g_io_channel_set_flags
+0xa26c	407	ok	<EXTERNAL>::gst_mini_object_unref
+0xa278	414	ok	<EXTERNAL>::g_option_context_parse
+0xa284	421	ok	<EXTERNAL>::g_object_get
+0xa290	428	ok	<EXTERNAL>::setlocale
+0xa29c	437	ok	<EXTERNAL>::g_snprintf
+0xa2a8	444	ok	<EXTERNAL>::gst_element_query_duration
+0xa2b4	451	ok	<EXTERNAL>::g_return_if_fail_warning
+0xa2c0	458	ok	<EXTERNAL>::gst_event_new_seek
+0xa2cc	465	ok	<EXTERNAL>::g_object_set
+0xa2d8	472	ok	<EXTERNAL>::g_list_insert_sorted
+0xa2e4	479	ok	<EXTERNAL>::g_option_context_add_group
+0xa2f0	486	ok	<EXTERNAL>::raise
+0xa2fc	495	ok	<EXTERNAL>::gst_object_default_deep_notify
+0xa308	502	ok	<EXTERNAL>::gst_query_parse_seeking
+0xa314	509	ok	<EXTERNAL>::_gst_debug_category_new
+0xa320	516	ok	<EXTERNAL>::g_signal_handler_disconnect
+0xa32c	523	ok	<EXTERNAL>::gst_parse_bin_from_description
+0xa338	530	ok	<EXTERNAL>::gst_element_set_state
+0xa344	537	ok	<EXTERNAL>::g_io_channel_read_chars
+0xa350	544	ok	<EXTERNAL>::g_list_append
+0xa35c	551	ok	<EXTERNAL>::gst_uri_has_protocol
+0xa368	558	ok	<EXTERNAL>::g_get_prgname
+0xa374	565	ok	<EXTERNAL>::gst_message_parse_buffering
+0xa380	572	ok	<EXTERNAL>::gst_filename_to_uri
+0xa38c	579	ok	<EXTERNAL>::gst_value_deserialize
+0xa398	586	ok	<EXTERNAL>::g_filename_from_uri
+0xa3a4	593	ok	<EXTERNAL>::setvbuf
+0xa3b0	602	ok	<EXTERNAL>::g_source_remove
+0xa3bc	609	ok	<EXTERNAL>::g_signal_connect_data
+0xa3c8	616	ok	<EXTERNAL>::gst_mini_object_ref
+0xa3d4	623	ok	<EXTERNAL>::gst_tag_get_language_name
+0xa3e0	630	ok	<EXTERNAL>::g_ascii_tolower
+0xa3ec	637	ok	<EXTERNAL>::gst_stream_volume_set_volume
+0xa3f8	644	ok	<EXTERNAL>::g_utf8_strlen
+0xa404	651	ok	<EXTERNAL>::g_strsplit
+0xa410	658	ok	<EXTERNAL>::g_random_int_range
+0xa41c	665	ok	<EXTERNAL>::g_object_class_find_property
+0xa428	672	ok	<EXTERNAL>::g_value_init
+0xa434	679	ok	<EXTERNAL>::gst_message_parse_error
+0xa440	686	ok	<EXTERNAL>::g_build_filename
+0xa44c	693	ok	<EXTERNAL>::g_main_loop_unref
+0xa458	700	ok	<EXTERNAL>::g_file_get_contents
+0xa464	707	ok	<EXTERNAL>::tcsetattr
+0xa470	716	ok	<EXTERNAL>::g_io_channel_unref
+0xa47c	723	ok	<EXTERNAL>::textdomain
+0xa488	730	ok	<EXTERNAL>::g_option_context_new
+0xa494	737	ok	<EXTERNAL>::gst_uri_is_valid
+0xa4a0	744	ok	<EXTERNAL>::gst_bus_add_watch
+0xa4ac	751	ok	<EXTERNAL>::g_strfreev
+0xa4b8	758	ok	<EXTERNAL>::g_ptr_array_new
+0xa4c4	765	ok	<EXTERNAL>::g_timeout_add
+0xa4d0	772	ok	<EXTERNAL>::gst_navigation_message_parse_event
+0xa4dc	779	ok	<EXTERNAL>::g_object_set_property
+0xa4e8	786	ok	<EXTERNAL>::g_main_loop_run
+0xa4f4	793	ok	<EXTERNAL>::gst_stream_volume_get_volume
+0xa500	800	ok	<EXTERNAL>::gst_element_query
+0xa50c	807	ok	<EXTERNAL>::gst_navigation_event_get_type
+0xa518	814	ok	<EXTERNAL>::g_log
+0xa524	821	ok	<EXTERNAL>::g_set_prgname
+0xa530	828	ok	<EXTERNAL>::strcmp
+0xa53c	837	ok	<EXTERNAL>::g_vasprintf
+0xa548	844	ok	<EXTERNAL>::g_dir_open
+0xa558	851	ok	entry
+0xa594	859	ok	FUN_0000a594
+0xa5b8	866	ok	FUN_0000a5b8
+0xa630	872	ok	_FINI_0
+0xa658	883	ok	_INIT_0
+0xa690	889	ok	FUN_0000a690
+0xa6b0	896	ok	FUN_0000a6b0
+0xa6d0	903	ok	FUN_0000a6d0
+0xa6f8	912	ok	FUN_0000a6f8
+0xa718	919	ok	FUN_0000a718
+0xa738	926	ok	FUN_0000a738
+0xa7cc	949	ok	FUN_0000a7cc
+0xabfc	1059	ok	FUN_0000abfc
+0xacb4	1076	ok	FUN_0000acb4
+0xad0c	1086	ok	FUN_0000ad0c
+0xae0c	1118	ok	FUN_0000ae0c
+0xae30	1124	ok	FUN_0000ae30
+0xb66c	1357	ok	FUN_0000b66c
+0xba98	1484	ok	FUN_0000ba98
+0xbb44	1506	ok	FUN_0000bb44
+0xbc60	1536	ok	FUN_0000bc60
+0xbce4	1549	ok	FUN_0000bce4
+0xbd68	1565	ok	FUN_0000bd68
+0xbe50	1586	ok	FUN_0000be50
+0xbf3c	1605	ok	FUN_0000bf3c
+0xbfa8	1620	ok	FUN_0000bfa8
+0xc108	1665	ok	FUN_0000c108
+0xc1cc	1683	ok	FUN_0000c1cc
+0xc1e4	1690	ok	FUN_0000c1e4
+0xc274	1708	ok	FUN_0000c274
+0xc4f4	1794	ok	FUN_0000c4f4
+0xc59c	1821	ok	FUN_0000c59c
+0xc788	1883	ok	FUN_0000c788
+0xc828	1904	ok	FUN_0000c828
+0xc87c	1917	ok	FUN_0000c87c
+0xc908	1944	ok	FUN_0000c908
+0xc9b4	1969	ok	FUN_0000c9b4
+0xcc74	2050	ok	FUN_0000cc74
+0xcdd0	2079	ok	FUN_0000cdd0
+0xd588	2243	ok	FUN_0000d588
+0xddf0	2510	ok	FUN_0000ddf0
+0xded8	2536	ok	FUN_0000ded8
+0xe1ac	2630	ok	FUN_0000e1ac
+0xe3c4	2848	ok	FUN_0000e3c4
+0xe3ec	2859	ok	FUN_0000e3ec
+0xe69c	3079	ok	FUN_0000e69c
+0xe73c	3137	ok	FUN_0000e73c
+0xe79c	3260	ok	FUN_0000e79c
+0xe7e8	3271	ok	FUN_0000e7e8
+0xe82c	3285	ok	FUN_0000e82c
+0xe894	3301	ok	FUN_0000e894
+0xe8d4	3315	ok	FUN_0000e8d4
+0xe910	3329	ok	FUN_0000e910
+0xeaf0	3484	ok	FUN_0000eaf0
+0xeb7c	3543	ok	FUN_0000eb7c
+0xed10	3742	ok	FUN_0000ed10
+0xed90	3806	ok	FUN_0000ed90
+0xee18	3845	ok	FUN_0000ee18
+0xee34	3852	ok	FUN_0000ee34
+0xee48	3859	ok	FUN_0000ee48
+0xee5c	3868	ok	FUN_0000ee5c
+0xee70	3877	ok	FUN_0000ee70
+0xee84	3887	ok	FUN_0000ee84
+0xee98	3897	ok	FUN_0000ee98
+0xeeac	3906	ok	FUN_0000eeac
+0xef00	3931	ok	FUN_0000ef00
+0xf3ac	4166	ok	FUN_0000f3ac
+0xf7fc	4377	ok	FUN_0000f7fc
+0xf9e8	4574	ok	FUN_0000f9e8
+0xfa08	4585	ok	FUN_0000fa08
+0xfa70	4602	ok	FUN_0000fa70
+0xfa9c	4609	ok	_fini
+0x1a000		external	<EXTERNAL>::g_free
+0x1a004		external	<EXTERNAL>::g_io_channel_get_flags
+0x1a008		external	<EXTERNAL>::g_value_unset
+0x1a00c		external	<EXTERNAL>::gst_message_parse_request_state
+0x1a010		external	<EXTERNAL>::g_io_add_watch_full
+0x1a014		external	<EXTERNAL>::abort
+0x1a018		external	<EXTERNAL>::gst_message_parse_warning
+0x1a01c		external	<EXTERNAL>::g_dir_close
+0x1a020		external	<EXTERNAL>::gst_element_query_position
+0x1a024		external	<EXTERNAL>::gst_object_unref
+0x1a028		external	<EXTERNAL>::__libc_start_main
+0x1a02c		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x1a030		external	<EXTERNAL>::g_dir_read_name
+0x1a034		external	<EXTERNAL>::g_main_loop_quit
+0x1a038		external	<EXTERNAL>::g_io_channel_unix_new
+0x1a03c		external	<EXTERNAL>::g_print
+0x1a040		external	<EXTERNAL>::g_option_context_free
+0x1a044		external	<EXTERNAL>::gst_is_missing_plugin_message
+0x1a048		external	<EXTERNAL>::__gmon_start__
+0x1a050		external	<EXTERNAL>::g_signal_emit_by_name
+0x1a054		external	<EXTERNAL>::g_strdup
+0x1a058		external	<EXTERNAL>::g_clear_error
+0x1a05c		external	<EXTERNAL>::gst_bin_recalculate_latency
+0x1a060		external	<EXTERNAL>::strchr
+0x1a064		external	<EXTERNAL>::__cxa_atexit
+0x1a068		external	<EXTERNAL>::g_list_foreach
+0x1a06c		external	<EXTERNAL>::g_list_free
+0x1a070		external	<EXTERNAL>::gst_navigation_event_parse_mouse_button_event
+0x1a074		external	<EXTERNAL>::g_printerr
+0x1a078		external	<EXTERNAL>::gst_element_send_event
+0x1a07c		external	<EXTERNAL>::memset
+0x1a080		external	<EXTERNAL>::g_option_context_add_main_entries
+0x1a084		external	<EXTERNAL>::bindtextdomain
+0x1a088		external	<EXTERNAL>::gst_init_get_option_group
+0x1a08c		external	<EXTERNAL>::gst_version_string
+0x1a090		external	<EXTERNAL>::gst_element_state_get_name
+0x1a094		external	<EXTERNAL>::g_main_loop_new
+0x1a09c		external	<EXTERNAL>::gst_navigation_event_parse_key_event
+0x1a0a0		external	<EXTERNAL>::g_strv_length
+0x1a0a4		external	<EXTERNAL>::g_ptr_array_add
+0x1a0a8		external	<EXTERNAL>::gettext
+0x1a0ac		external	<EXTERNAL>::gst_tag_list_get_string
+0x1a0b0		external	<EXTERNAL>::g_malloc0_n
+0x1a0b4		external	<EXTERNAL>::bind_textdomain_codeset
+0x1a0bc		external	<EXTERNAL>::g_utf8_collate_key_for_filename
+0x1a0c0		external	<EXTERNAL>::gst_query_new_seeking
+0x1a0c4		external	<EXTERNAL>::gst_debug_bin_to_dot_file_with_ts
+0x1a0c8		external	<EXTERNAL>::gst_object_get_path_string
+0x1a0cc		external	<EXTERNAL>::tcgetattr
+0x1a0d0		external	<EXTERNAL>::gst_navigation_message_get_type
+0x1a0d4		external	<EXTERNAL>::round
+0x1a0d8		external	<EXTERNAL>::gst_missing_plugin_message_get_description
+0x1a0dc		external	<EXTERNAL>::g_ptr_array_free
+0x1a0e0		external	<EXTERNAL>::gst_element_factory_make
+0x1a0e4		external	<EXTERNAL>::gst_debug_log
+0x1a0e8		external	<EXTERNAL>::isatty
+0x1a0ec		external	<EXTERNAL>::strlen
+0x1a0f0		external	<EXTERNAL>::g_io_channel_set_flags
+0x1a0f4		external	<EXTERNAL>::gst_mini_object_unref
+0x1a0f8		external	<EXTERNAL>::g_option_context_parse
+0x1a0fc		external	<EXTERNAL>::g_object_get
+0x1a100		external	<EXTERNAL>::setlocale
+0x1a104		external	<EXTERNAL>::g_snprintf
+0x1a108		external	<EXTERNAL>::gst_element_query_duration
+0x1a10c		external	<EXTERNAL>::g_return_if_fail_warning
+0x1a110		external	<EXTERNAL>::gst_event_new_seek
+0x1a114		external	<EXTERNAL>::g_object_set
+0x1a118		external	<EXTERNAL>::g_list_insert_sorted
+0x1a11c		external	<EXTERNAL>::g_option_context_add_group
+0x1a120		external	<EXTERNAL>::raise
+0x1a124		external	<EXTERNAL>::gst_object_default_deep_notify
+0x1a128		external	<EXTERNAL>::gst_query_parse_seeking
+0x1a12c		external	<EXTERNAL>::_gst_debug_category_new
+0x1a130		external	<EXTERNAL>::g_signal_handler_disconnect
+0x1a134		external	<EXTERNAL>::gst_parse_bin_from_description
+0x1a138		external	<EXTERNAL>::gst_element_set_state
+0x1a13c		external	<EXTERNAL>::g_io_channel_read_chars
+0x1a140		external	<EXTERNAL>::g_list_append
+0x1a144		external	<EXTERNAL>::gst_uri_has_protocol
+0x1a148		external	<EXTERNAL>::g_get_prgname
+0x1a14c		external	<EXTERNAL>::gst_message_parse_buffering
+0x1a150		external	<EXTERNAL>::gst_filename_to_uri
+0x1a154		external	<EXTERNAL>::gst_value_deserialize
+0x1a158		external	<EXTERNAL>::g_filename_from_uri
+0x1a15c		external	<EXTERNAL>::setvbuf
+0x1a160		external	<EXTERNAL>::g_source_remove
+0x1a164		external	<EXTERNAL>::g_signal_connect_data
+0x1a168		external	<EXTERNAL>::gst_mini_object_ref
+0x1a16c		external	<EXTERNAL>::gst_tag_get_language_name
+0x1a170		external	<EXTERNAL>::g_ascii_tolower
+0x1a174		external	<EXTERNAL>::gst_stream_volume_set_volume
+0x1a178		external	<EXTERNAL>::g_utf8_strlen
+0x1a17c		external	<EXTERNAL>::g_strsplit
+0x1a180		external	<EXTERNAL>::g_random_int_range
+0x1a184		external	<EXTERNAL>::g_object_class_find_property
+0x1a188		external	<EXTERNAL>::g_value_init
+0x1a18c		external	<EXTERNAL>::gst_message_parse_error
+0x1a190		external	<EXTERNAL>::g_build_filename
+0x1a194		external	<EXTERNAL>::g_main_loop_unref
+0x1a198		external	<EXTERNAL>::g_file_get_contents
+0x1a19c		external	<EXTERNAL>::tcsetattr
+0x1a1a0		external	<EXTERNAL>::g_io_channel_unref
+0x1a1a4		external	<EXTERNAL>::textdomain
+0x1a1a8		external	<EXTERNAL>::g_option_context_new
+0x1a1ac		external	<EXTERNAL>::gst_uri_is_valid
+0x1a1b0		external	<EXTERNAL>::gst_bus_add_watch
+0x1a1b4		external	<EXTERNAL>::g_strfreev
+0x1a1b8		external	<EXTERNAL>::g_ptr_array_new
+0x1a1bc		external	<EXTERNAL>::g_timeout_add
+0x1a1c0		external	<EXTERNAL>::gst_navigation_message_parse_event
+0x1a1c4		external	<EXTERNAL>::g_object_set_property
+0x1a1c8		external	<EXTERNAL>::g_main_loop_run
+0x1a1cc		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x1a1d0		external	<EXTERNAL>::gst_stream_volume_get_volume
+0x1a1d4		external	<EXTERNAL>::gst_element_query
+0x1a1d8		external	<EXTERNAL>::gst_navigation_event_get_type
+0x1a1dc		external	<EXTERNAL>::g_log
+0x1a1e0		external	<EXTERNAL>::g_set_prgname
+0x1a1e4		external	<EXTERNAL>::strcmp
+0x1a1e8		external	<EXTERNAL>::g_vasprintf
+0x1a1ec		external	<EXTERNAL>::g_dir_open

@@ -1,0 +1,42 @@
+address	line	status	symbol
+0x1058c	1	ok	_DT_INIT
+0x105ac	8	ok	<EXTERNAL>::raise
+0x105b8	17	ok	<EXTERNAL>::printf
+0x105c4	26	ok	<EXTERNAL>::clock_gettime
+0x105d0	35	ok	<EXTERNAL>::mmap64
+0x105dc	44	ok	<EXTERNAL>::open64
+0x105e8	53	ok	<EXTERNAL>::puts
+0x105f4	62	ok	<EXTERNAL>::__libc_start_main
+0x1060c	69	ok	<EXTERNAL>::exit
+0x10618	76	ok	<EXTERNAL>::getpagesize
+0x10624	85	ok	<EXTERNAL>::munmap
+0x10630	94	ok	<EXTERNAL>::atoi
+0x1063c	103	ok	<EXTERNAL>::abort
+0x10648	110	ok	<EXTERNAL>::close
+0x10688	119	ok	entry
+0x106b8	131	ok	FUN_000106b8
+0x106dc	138	ok	FUN_000106dc
+0x10700	144	ok	FUN_00010700
+0x1072c	150	ok	_FINI_0
+0x10744	160	ok	_INIT_0
+0x10748	166	ok	FUN_00010748
+0x10870	204	ok	FUN_00010870
+0x1089c	223	ok	FUN_0001089c
+0x10908	243	ok	FUN_00010908
+0x10d70	269	ok	FUN_00010d70
+0x10db4	286	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x22008		external	<EXTERNAL>::__gmon_start__
+0x22010		external	<EXTERNAL>::clock_gettime
+0x22014		external	<EXTERNAL>::puts
+0x22018		external	<EXTERNAL>::getpagesize
+0x2201c		external	<EXTERNAL>::raise
+0x22020		external	<EXTERNAL>::printf
+0x22024		external	<EXTERNAL>::exit
+0x22028		external	<EXTERNAL>::abort
+0x2202c		external	<EXTERNAL>::close
+0x22030		external	<EXTERNAL>::mmap64
+0x22034		external	<EXTERNAL>::open64
+0x22038		external	<EXTERNAL>::__libc_start_main
+0x2203c		external	<EXTERNAL>::munmap
+0x22040		external	<EXTERNAL>::atoi

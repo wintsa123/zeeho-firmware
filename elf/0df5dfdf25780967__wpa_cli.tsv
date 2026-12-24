@@ -1,0 +1,301 @@
+address	line	status	symbol
+0x113f8	1	ok	_DT_INIT
+0x11418	8	ok	<EXTERNAL>::open
+0x11424	17	ok	<EXTERNAL>::qsort
+0x11430	24	ok	<EXTERNAL>::daemon
+0x1143c	33	ok	<EXTERNAL>::strerror
+0x11448	42	ok	<EXTERNAL>::fileno
+0x11454	51	ok	<EXTERNAL>::unsetenv
+0x11458	60	ok	<EXTERNAL>::unsetenv
+0x11464	69	ok	<EXTERNAL>::abort
+0x11470	76	ok	<EXTERNAL>::connect
+0x1148c	85	ok	<EXTERNAL>::vprintf
+0x11498	94	ok	<EXTERNAL>::localtime
+0x114a4	103	ok	<EXTERNAL>::memcmp
+0x114b0	112	ok	<EXTERNAL>::syslog
+0x114bc	119	ok	<EXTERNAL>::__libc_start_main
+0x114c8	126	ok	<EXTERNAL>::clock_gettime
+0x114d4	135	ok	<EXTERNAL>::signal
+0x114ec	144	ok	<EXTERNAL>::vsnprintf
+0x114f8	153	ok	<EXTERNAL>::fclose
+0x11504	162	ok	<EXTERNAL>::fgets
+0x11510	171	ok	<EXTERNAL>::recv
+0x1151c	180	ok	<EXTERNAL>::getenv
+0x11528	189	ok	<EXTERNAL>::strchr
+0x11538	198	ok	<EXTERNAL>::putchar
+0x11544	207	ok	<EXTERNAL>::strcasecmp
+0x11560	216	ok	<EXTERNAL>::fopen
+0x1156c	225	ok	<EXTERNAL>::mktime
+0x11578	234	ok	<EXTERNAL>::memset
+0x11584	243	ok	<EXTERNAL>::strrchr
+0x11590	252	ok	<EXTERNAL>::perror
+0x115a0	259	ok	<EXTERNAL>::free
+0x115ac	266	ok	<EXTERNAL>::read
+0x115b8	275	ok	<EXTERNAL>::access
+0x115c4	284	ok	<EXTERNAL>::openlog
+0x115d0	291	ok	<EXTERNAL>::gettimeofday
+0x115dc	300	ok	<EXTERNAL>::fseek
+0x115e8	309	ok	<EXTERNAL>::tcgetattr
+0x115f4	318	ok	<EXTERNAL>::socket
+0x11604	327	ok	<EXTERNAL>::fflush
+0x11610	336	ok	<EXTERNAL>::strlen
+0x11620	345	ok	<EXTERNAL>::unlink
+0x1162c	354	ok	<EXTERNAL>::getopt
+0x11638	363	ok	<EXTERNAL>::execv
+0x11654	372	ok	<EXTERNAL>::memcpy
+0x11660	381	ok	<EXTERNAL>::ftell
+0x1166c	390	ok	<EXTERNAL>::alarm
+0x11678	399	ok	<EXTERNAL>::strcpy
+0x11684	408	ok	<EXTERNAL>::waitpid
+0x11694	417	ok	<EXTERNAL>::printf
+0x116a0	426	ok	<EXTERNAL>::atoi
+0x116ac	435	ok	<EXTERNAL>::bind
+0x116b8	444	ok	<EXTERNAL>::fdopen
+0x116c4	453	ok	<EXTERNAL>::srandom
+0x116d0	460	ok	<EXTERNAL>::strstr
+0x116dc	469	ok	<EXTERNAL>::select
+0x116e8	478	ok	<EXTERNAL>::close
+0x116f4	487	ok	<EXTERNAL>::strncasecmp
+0x11710	496	ok	<EXTERNAL>::__ctype_b_loc
+0x1171c	505	ok	<EXTERNAL>::fprintf
+0x1172c	514	ok	<EXTERNAL>::strdup
+0x11738	523	ok	<EXTERNAL>::malloc
+0x11744	532	ok	<EXTERNAL>::fputc
+0x11750	541	ok	<EXTERNAL>::getcwd
+0x1175c	550	ok	<EXTERNAL>::send
+0x11768	559	ok	<EXTERNAL>::memmove
+0x11778	568	ok	<EXTERNAL>::puts
+0x11788	577	ok	<EXTERNAL>::tcsetattr
+0x11794	586	ok	<EXTERNAL>::getpid
+0x117b0	595	ok	<EXTERNAL>::fork
+0x117bc	604	ok	<EXTERNAL>::vfprintf
+0x117c8	613	ok	<EXTERNAL>::snprintf
+0x117d4	622	ok	<EXTERNAL>::fread
+0x117e0	631	ok	<EXTERNAL>::fcntl
+0x117ec	640	ok	<EXTERNAL>::strncmp
+0x117f8	649	ok	<EXTERNAL>::gmtime
+0x11804	658	ok	<EXTERNAL>::nanosleep
+0x11810	667	ok	<EXTERNAL>::realloc
+0x1181c	676	ok	<EXTERNAL>::fchmod
+0x11828	685	ok	<EXTERNAL>::setenv
+0x1182c	694	ok	<EXTERNAL>::setenv
+0x1183c	703	ok	<EXTERNAL>::strcmp
+0x11848	712	ok	<EXTERNAL>::exit
+0x11854	719	ok	<EXTERNAL>::__errno_location
+0x11860	728	ok	<EXTERNAL>::vsyslog
+0x1186c	735	ok	<EXTERNAL>::fputs
+0x11878	744	ok	FUN_00011878
+0x11bac	926	ok	entry
+0x11bdc	937	ok	FUN_00011bdc
+0x11c00	944	ok	FUN_00011c00
+0x11c24	950	ok	FUN_00011c24
+0x11c50	956	ok	_FINI_0
+0x11c68	966	ok	_INIT_0
+0x11cc4	972	ok	FUN_00011cc4
+0x11da4	1013	ok	FUN_00011da4
+0x11e44	1020	ok	FUN_00011e44
+0x12804	1040	ok	FUN_00012804
+0x12a80	1151	ok	FUN_00012a80
+0x12ae0	1180	ok	FUN_00012ae0
+0x12b78	1211	ok	FUN_00012b78
+0x12c10	1242	ok	FUN_00012c10
+0x12c74	1268	ok	FUN_00012c74
+0x1302a	1410	ok	FUN_0001302a
+0x130a4	1441	ok	FUN_000130a4
+0x13114	1470	ok	FUN_00013114
+0x13154	1496	ok	FUN_00013154
+0x131a4	1510	ok	FUN_000131a4
+0x1328c	1579	ok	FUN_0001328c
+0x132b0	1592	ok	FUN_000132b0
+0x133bc	1668	ok	FUN_000133bc
+0x14224	1693	ok	FUN_00014224
+0x1435c	1738	ok	FUN_0001435c
+0x1445c	1790	ok	FUN_0001445c
+0x144c0	1811	ok	FUN_000144c0
+0x1454c	1854	ok	FUN_0001454c
+0x1492c	1882	ok	FUN_0001492c
+0x14970	1904	ok	FUN_00014970
+0x149bc	1922	ok	FUN_000149bc
+0x14b48	1945	ok	FUN_00014b48
+0x14b98	1975	ok	FUN_00014b98
+0x14c58	2070	ok	FUN_00014c58
+0x14fb0	2105	ok	FUN_00014fb0
+0x15110	2180	ok	FUN_00015110
+0x15116	2187	ok	FUN_00015116
+0x15138	2201	ok	FUN_00015138
+0x15310	2305	ok	FUN_00015310
+0x15314	2326	ok	FUN_00015314
+0x15318	2347	ok	FUN_00015318
+0x15330	2360	ok	FUN_00015330
+0x153c2	2403	ok	FUN_000153c2
+0x153c8	2409	ok	FUN_000153c8
+0x15438	2428	ok	FUN_00015438
+0x154ac	2460	ok	FUN_000154ac
+0x15e16	2550	ok	FUN_00015e16
+0x15e70	2584	ok	FUN_00015e70
+0x15e9c	2602	ok	FUN_00015e9c
+0x15ec0	2619	ok	FUN_00015ec0
+0x15ef4	2648	ok	FUN_00015ef4
+0x15f04	2657	ok	FUN_00015f04
+0x15fd2	2681	ok	FUN_00015fd2
+0x1619c	2701	ok	FUN_0001619c
+0x16248	2770	ok	FUN_00016248
+0x163aa	2868	ok	FUN_000163aa
+0x1640a	2900	ok	FUN_0001640a
+0x16430	2918	ok	FUN_00016430
+0x1692c	2973	ok	FUN_0001692c
+0x1696a	2984	ok	FUN_0001696a
+0x169ae	3013	ok	FUN_000169ae
+0x169da	3022	ok	FUN_000169da
+0x169f0	3033	ok	FUN_000169f0
+0x16a0c	3050	ok	FUN_00016a0c
+0x16a20	3059	ok	FUN_00016a20
+0x16a42	3077	ok	FUN_00016a42
+0x16a54	3090	ok	FUN_00016a54
+0x16aa4	3111	ok	FUN_00016aa4
+0x16adc	3132	ok	FUN_00016adc
+0x16b16	3165	ok	FUN_00016b16
+0x16b6c	3190	ok	FUN_00016b6c
+0x16baa	3214	ok	FUN_00016baa
+0x16bec	3244	ok	FUN_00016bec
+0x16c16	3270	ok	FUN_00016c16
+0x16c84	3299	ok	FUN_00016c84
+0x16cd0	3331	ok	FUN_00016cd0
+0x16cea	3344	ok	FUN_00016cea
+0x16d02	3357	ok	FUN_00016d02
+0x16e10	3388	ok	FUN_00016e10
+0x16e64	3412	ok	FUN_00016e64
+0x16e6c	3422	ok	FUN_00016e6c
+0x16f5c	3445	ok	FUN_00016f5c
+0x16f78	3461	ok	FUN_00016f78
+0x16f7a	3467	ok	<EXTERNAL>::setenv
+0x16f7e	3476	ok	<EXTERNAL>::unsetenv
+0x16f82	3485	ok	FUN_00016f82
+0x1702a	3517	ok	FUN_0001702a
+0x17032	3524	ok	FUN_00017032
+0x1706a	3557	ok	FUN_0001706a
+0x170a2	3570	ok	FUN_000170a2
+0x17158	3628	ok	FUN_00017158
+0x17178	3640	ok	FUN_00017178
+0x1719e	3662	ok	FUN_0001719e
+0x171f2	3702	ok	FUN_000171f2
+0x17268	3716	ok	FUN_00017268
+0x172c4	3750	ok	FUN_000172c4
+0x17304	3769	ok	FUN_00017304
+0x17344	3794	ok	FUN_00017344
+0x17364	3805	ok	FUN_00017364
+0x17368	3811	ok	FUN_00017368
+0x173e0	3849	ok	FUN_000173e0
+0x17450	3856	ok	FUN_00017450
+0x17456	3882	ok	FUN_00017456
+0x17510	3939	ok	FUN_00017510
+0x1755c	3961	ok	FUN_0001755c
+0x176f8	3995	ok	FUN_000176f8
+0x17748	4018	ok	FUN_00017748
+0x17774	4031	ok	FUN_00017774
+0x1793c	4134	ok	FUN_0001793c
+0x17948	4141	ok	FUN_00017948
+0x179d8	4174	ok	FUN_000179d8
+0x17a30	4180	ok	FUN_00017a30
+0x17a7c	4206	ok	FUN_00017a7c
+0x17ac4	4223	ok	FUN_00017ac4
+0x17ae4	4241	ok	FUN_00017ae4
+0x17b7c	4298	ok	FUN_00017b7c
+0x17bd0	4325	ok	FUN_00017bd0
+0x17c00	4347	ok	FUN_00017c00
+0x17cb4	4395	ok	FUN_00017cb4
+0x17d4c	4428	ok	FUN_00017d4c
+0x17db4	4454	ok	FUN_00017db4
+0x17de8	4468	ok	FUN_00017de8
+0x17e24	4485	ok	FUN_00017e24
+0x187e8	5143	ok	FUN_000187e8
+0x18830	5160	ok	thunk_FUN_00011da4
+0x18834	5167	ok	_DT_FINI
+0x35000		external	<EXTERNAL>::__gmon_start__
+0x3500c		external	<EXTERNAL>::connect
+0x35010		external	<EXTERNAL>::select
+0x35014		external	<EXTERNAL>::fork
+0x35018		external	<EXTERNAL>::abort
+0x3501c		external	<EXTERNAL>::tcgetattr
+0x35020		external	<EXTERNAL>::setvbuf
+0x35024		external	<EXTERNAL>::strncmp
+0x35028		external	<EXTERNAL>::gmtime
+0x3502c		external	<EXTERNAL>::fflush
+0x35030		external	<EXTERNAL>::fputc
+0x35034		external	<EXTERNAL>::malloc
+0x35038		external	<EXTERNAL>::alarm
+0x3503c		external	<EXTERNAL>::strrchr
+0x35040		external	<EXTERNAL>::fdatasync
+0x35044		external	<EXTERNAL>::__errno_location
+0x35048		external	<EXTERNAL>::calloc
+0x3504c		external	<EXTERNAL>::__libc_start_main
+0x35050		external	<EXTERNAL>::access
+0x35054		external	<EXTERNAL>::clock_gettime
+0x35058		external	<EXTERNAL>::fopen
+0x3505c		external	<EXTERNAL>::localtime
+0x35060		external	<EXTERNAL>::srandom
+0x35064		external	<EXTERNAL>::send
+0x35068		external	<EXTERNAL>::open
+0x3506c		external	<EXTERNAL>::socket
+0x35070		external	<EXTERNAL>::memcpy
+0x35074		external	<EXTERNAL>::free
+0x35078		external	<EXTERNAL>::getopt
+0x3507c		external	<EXTERNAL>::strcmp
+0x35080		external	<EXTERNAL>::daemon
+0x35084		external	<EXTERNAL>::strerror
+0x35088		external	<EXTERNAL>::memmove
+0x3508c		external	<EXTERNAL>::fputs
+0x35090		external	<EXTERNAL>::syslog
+0x35094		external	<EXTERNAL>::printf
+0x35098		external	<EXTERNAL>::perror
+0x3509c		external	<EXTERNAL>::puts
+0x350a0		external	<EXTERNAL>::qsort
+0x350a4		external	<EXTERNAL>::__ctype_b_loc
+0x350a8		external	<EXTERNAL>::vprintf
+0x350ac		external	<EXTERNAL>::setenv
+0x350b0		external	<EXTERNAL>::vsyslog
+0x350b4		external	<EXTERNAL>::closelog
+0x350b8		external	<EXTERNAL>::fread
+0x350bc		external	<EXTERNAL>::gettimeofday
+0x350c0		external	<EXTERNAL>::getcwd
+0x350c4		external	<EXTERNAL>::read
+0x350c8		external	<EXTERNAL>::strdup
+0x350cc		external	<EXTERNAL>::unsetenv
+0x350d0		external	<EXTERNAL>::mktime
+0x350d4		external	<EXTERNAL>::fdopen
+0x350d8		external	<EXTERNAL>::strncasecmp
+0x350dc		external	<EXTERNAL>::tcsetattr
+0x350e0		external	<EXTERNAL>::signal
+0x350e4		external	<EXTERNAL>::fclose
+0x350e8		external	<EXTERNAL>::strlen
+0x350ec		external	<EXTERNAL>::fcntl
+0x350f0		external	<EXTERNAL>::realloc
+0x350f4		external	<EXTERNAL>::fchmod
+0x350f8		external	<EXTERNAL>::fileno
+0x350fc		external	<EXTERNAL>::execv
+0x35100		external	<EXTERNAL>::fprintf
+0x35104		external	<EXTERNAL>::snprintf
+0x35108		external	<EXTERNAL>::exit
+0x3510c		external	<EXTERNAL>::memcmp
+0x35110		external	<EXTERNAL>::close
+0x35114		external	<EXTERNAL>::random
+0x35118		external	<EXTERNAL>::ftell
+0x3511c		external	<EXTERNAL>::vfprintf
+0x35120		external	<EXTERNAL>::recv
+0x35124		external	<EXTERNAL>::strcasecmp
+0x35128		external	<EXTERNAL>::getenv
+0x3512c		external	<EXTERNAL>::unlink
+0x35130		external	<EXTERNAL>::strstr
+0x35134		external	<EXTERNAL>::putchar
+0x35138		external	<EXTERNAL>::memset
+0x3513c		external	<EXTERNAL>::strchr
+0x35140		external	<EXTERNAL>::getpid
+0x35144		external	<EXTERNAL>::fseek
+0x35148		external	<EXTERNAL>::strcpy
+0x3514c		external	<EXTERNAL>::fgets
+0x35150		external	<EXTERNAL>::atoi
+0x35154		external	<EXTERNAL>::nanosleep
+0x35158		external	<EXTERNAL>::vsnprintf
+0x3515c		external	<EXTERNAL>::bind
+0x35160		external	<EXTERNAL>::openlog
+0x35164		external	<EXTERNAL>::waitpid

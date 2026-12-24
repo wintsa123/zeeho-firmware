@@ -1,0 +1,81 @@
+address	line	status	symbol
+0x1091c	1	ok	_DT_INIT
+0x1093c	8	ok	<EXTERNAL>::calloc
+0x10948	17	ok	<EXTERNAL>::__cxa_finalize
+0x10954	24	ok	<EXTERNAL>::fopen
+0x10960	33	ok	<EXTERNAL>::free
+0x1096c	40	ok	<EXTERNAL>::fgets
+0x10978	49	ok	<EXTERNAL>::strdup
+0x10984	58	ok	<EXTERNAL>::dlclose
+0x10994	65	ok	ts_config
+0x109a0	72	ok	<EXTERNAL>::strcasecmp
+0x109ac	81	ok	<EXTERNAL>::dlopen
+0x109b8	88	ok	<EXTERNAL>::getenv
+0x109c4	97	ok	<EXTERNAL>::strerror
+0x109d0	106	ok	<EXTERNAL>::strsep
+0x109e8	115	ok	<EXTERNAL>::open
+0x109f4	124	ok	<EXTERNAL>::strlen
+0x10a00	133	ok	<EXTERNAL>::strchr
+0x10a0c	142	ok	<EXTERNAL>::__errno_location
+0x10a18	151	ok	<EXTERNAL>::snprintf
+0x10a24	160	ok	<EXTERNAL>::strncpy
+0x10a30	169	ok	ts_load_module
+0x10a3c	176	ok	ts_open
+0x10a48	183	ok	<EXTERNAL>::fclose
+0x10a64	192	ok	<EXTERNAL>::strpbrk
+0x10a70	201	ok	ts_close
+0x10a7c	208	ok	<EXTERNAL>::close
+0x10a88	217	ok	<EXTERNAL>::dlsym
+0x10a94	224	ok	entry
+0x10ab8	231	ok	FUN_00010ab8
+0x10ae4	237	ok	FUN_00010ae4
+0x10b18	243	ok	_FINI_0
+0x10b58	254	ok	_INIT_0
+0x10b5c	260	ok	FUN_00010b5c
+0x10b6c	272	ok	FUN_00010b6c
+0x10b94	295	ok	ts_close
+0x10bd0	327	ok	FUN_00010bd0
+0x10c00	346	ok	ts_config
+0x10df4	448	ok	ts_reconfig
+0x10e34	482	ok	FUN_00010e34
+0x10e54	489	ok	FUN_00010e54
+0x10e80	496	ok	ts_fd
+0x10e84	502	ok	FUN_00010e84
+0x10f60	544	ok	ts_load_module
+0x10f64	572	ok	FUN_00010f64
+0x10f68	600	ok	ts_open
+0x10fcc	640	ok	tslib_parse_vars
+0x11074	682	ok	ts_read
+0x1107c	691	ok	ts_read_mt
+0x1108c	700	ok	ts_read_raw
+0x11094	709	ok	ts_read_raw_mt
+0x110a4	718	ok	ts_option
+0x110d4	732	ok	ts_setup
+0x11158	774	ok	ts_libversion
+0x111b0	784	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::calloc
+0x23004		external	<EXTERNAL>::__cxa_finalize
+0x23008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2300c		external	<EXTERNAL>::fopen
+0x23010		external	<EXTERNAL>::free
+0x23014		external	<EXTERNAL>::fgets
+0x23018		external	<EXTERNAL>::strdup
+0x2301c		external	<EXTERNAL>::dlclose
+0x23020		external	<EXTERNAL>::strcasecmp
+0x23028		external	<EXTERNAL>::dlopen
+0x2302c		external	<EXTERNAL>::getenv
+0x23030		external	<EXTERNAL>::strerror
+0x23034		external	<EXTERNAL>::strsep
+0x23038		external	<EXTERNAL>::__gmon_start__
+0x2303c		external	<EXTERNAL>::open
+0x23040		external	<EXTERNAL>::strlen
+0x23044		external	<EXTERNAL>::strchr
+0x23048		external	<EXTERNAL>::__errno_location
+0x2304c		external	<EXTERNAL>::snprintf
+0x23050		external	<EXTERNAL>::strncpy
+0x23054		external	<EXTERNAL>::fclose
+0x23058		external	<EXTERNAL>::vfprintf
+0x2305c		external	<EXTERNAL>::strpbrk
+0x23060		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23064		external	<EXTERNAL>::close
+0x23068		external	<EXTERNAL>::dlsym

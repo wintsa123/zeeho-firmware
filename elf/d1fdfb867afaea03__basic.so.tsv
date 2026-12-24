@@ -1,0 +1,36 @@
+address	line	status	symbol
+0x104dc	1	ok	_DT_INIT
+0x1050c	8	ok	<EXTERNAL>::nl_geterror
+0x10518	15	ok	<EXTERNAL>::__cxa_finalize
+0x10524	22	ok	<EXTERNAL>::nl_cli_fatal
+0x10530	29	ok	<EXTERNAL>::rtnl_basic_set_target
+0x1053c	36	ok	<EXTERNAL>::rtnl_basic_set_ematch
+0x10548	43	ok	<EXTERNAL>::puts
+0x10560	52	ok	<EXTERNAL>::getopt_long
+0x1056c	59	ok	<EXTERNAL>::exit
+0x10578	66	ok	<EXTERNAL>::nl_cli_cls_parse_ematch
+0x10584	73	ok	<EXTERNAL>::rtnl_tc_str2handle
+0x105a0	80	ok	entry
+0x105b0	87	ok	_INIT_1
+0x105c0	94	ok	FUN_000105c0
+0x105e4	101	ok	FUN_000105e4
+0x10610	107	ok	FUN_00010610
+0x10644	113	ok	_FINI_0
+0x10684	124	ok	_INIT_0
+0x10688	130	ok	FUN_00010688
+0x10748	169	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::nl_cli_tc_register
+0x22004		external	<EXTERNAL>::nl_geterror
+0x22008		external	<EXTERNAL>::__cxa_finalize
+0x2200c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x22010		external	<EXTERNAL>::nl_cli_fatal
+0x22014		external	<EXTERNAL>::rtnl_basic_set_target
+0x22018		external	<EXTERNAL>::rtnl_basic_set_ematch
+0x2201c		external	<EXTERNAL>::puts
+0x22020		external	<EXTERNAL>::__gmon_start__
+0x22024		external	<EXTERNAL>::getopt_long
+0x22028		external	<EXTERNAL>::exit
+0x2202c		external	<EXTERNAL>::nl_cli_cls_parse_ematch
+0x22030		external	<EXTERNAL>::rtnl_tc_str2handle
+0x22034		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x22038		external	<EXTERNAL>::nl_cli_tc_unregister

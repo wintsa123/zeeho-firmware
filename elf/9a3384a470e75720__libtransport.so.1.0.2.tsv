@@ -1,0 +1,63 @@
+address	line	status	symbol
+0x106f0	1	ok	_DT_INIT
+0x10710	8	ok	<EXTERNAL>::__cxa_finalize
+0x1071c	15	ok	<EXTERNAL>::read
+0x10728	24	ok	<EXTERNAL>::socket_local_client
+0x10738	31	ok	<EXTERNAL>::free
+0x10744	38	ok	<EXTERNAL>::poll
+0x10750	47	ok	<EXTERNAL>::accept
+0x1075c	56	ok	<EXTERNAL>::strcpy
+0x10768	65	ok	<EXTERNAL>::pthread_create
+0x10774	75	ok	<EXTERNAL>::malloc
+0x10780	84	ok	<EXTERNAL>::strerror
+0x1078c	93	ok	<EXTERNAL>::__android_log_print
+0x107a4	100	ok	tc_get_status
+0x107b0	107	ok	<EXTERNAL>::__errno_location
+0x107bc	116	ok	<EXTERNAL>::memset
+0x107c8	125	ok	<EXTERNAL>::prctl
+0x107d4	134	ok	<EXTERNAL>::write
+0x107e0	143	ok	<EXTERNAL>::fcntl64
+0x107ec	150	ok	<EXTERNAL>::pthread_join
+0x107f8	159	ok	<EXTERNAL>::remove
+0x10804	168	ok	<EXTERNAL>::socket_local_server
+0x10810	175	ok	<EXTERNAL>::close
+0x1081c	184	ok	<EXTERNAL>::__assert_fail
+0x10828	191	ok	entry
+0x1084c	198	ok	FUN_0001084c
+0x10878	204	ok	FUN_00010878
+0x108ac	210	ok	_FINI_0
+0x108ec	221	ok	_INIT_0
+0x108f0	227	ok	FUN_000108f0
+0x10960	252	ok	FUN_00010960
+0x109a8	269	ok	FUN_000109a8
+0x10a30	300	ok	FUN_00010a30
+0x10ae4	355	ok	FUN_00010ae4
+0x10fa8	483	ok	tc_get_status
+0x10fd0	493	ok	tc_data_send
+0x11104	578	ok	tc_create
+0x11334	683	ok	tc_destroy
+0x1146c	737	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__cxa_finalize
+0x23004		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23008		external	<EXTERNAL>::read
+0x2300c		external	<EXTERNAL>::socket_local_client
+0x23010		external	<EXTERNAL>::free
+0x23014		external	<EXTERNAL>::poll
+0x23018		external	<EXTERNAL>::accept
+0x2301c		external	<EXTERNAL>::strcpy
+0x23020		external	<EXTERNAL>::pthread_create
+0x23024		external	<EXTERNAL>::malloc
+0x23028		external	<EXTERNAL>::strerror
+0x2302c		external	<EXTERNAL>::__android_log_print
+0x23030		external	<EXTERNAL>::__gmon_start__
+0x23034		external	<EXTERNAL>::__errno_location
+0x23038		external	<EXTERNAL>::memset
+0x2303c		external	<EXTERNAL>::prctl
+0x23040		external	<EXTERNAL>::write
+0x23044		external	<EXTERNAL>::fcntl64
+0x23048		external	<EXTERNAL>::pthread_join
+0x2304c		external	<EXTERNAL>::remove
+0x23050		external	<EXTERNAL>::socket_local_server
+0x23054		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23058		external	<EXTERNAL>::close
+0x2305c		external	<EXTERNAL>::__assert_fail

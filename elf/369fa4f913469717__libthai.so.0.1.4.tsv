@@ -1,0 +1,153 @@
+address	line	status	symbol
+0x115e8	1	ok	_DT_INIT
+0x11608	8	ok	th_next_cell
+0x11614	15	ok	<EXTERNAL>::__cxa_finalize
+0x11620	22	ok	<EXTERNAL>::free
+0x1162c	29	ok	th_tis2uni
+0x11638	36	ok	<EXTERNAL>::memcpy
+0x11644	45	ok	<EXTERNAL>::realloc
+0x11650	54	ok	th_normalize
+0x1165c	61	ok	<EXTERNAL>::strcpy
+0x11668	70	ok	<EXTERNAL>::trie_state_copy
+0x11674	77	ok	th_istis
+0x11680	84	ok	th_tis2uni_line
+0x1168c	91	ok	<EXTERNAL>::getenv
+0x11698	100	ok	<EXTERNAL>::trie_state_rewind
+0x116a4	107	ok	<EXTERNAL>::malloc
+0x116bc	116	ok	th_uni2tis_line
+0x116c8	123	ok	<EXTERNAL>::strlen
+0x116d4	132	ok	<EXTERNAL>::strchr
+0x116e0	141	ok	<EXTERNAL>::trie_state_clone
+0x116ec	148	ok	<EXTERNAL>::snprintf
+0x116f8	157	ok	<EXTERNAL>::memset
+0x11704	166	ok	<EXTERNAL>::trie_state_is_walkable
+0x11710	173	ok	<EXTERNAL>::trie_root
+0x1172c	180	ok	<EXTERNAL>::wcsncat
+0x11738	189	ok	th_uni2tis
+0x11744	196	ok	<EXTERNAL>::wcslen
+0x11750	205	ok	th_brk
+0x1175c	212	ok	<EXTERNAL>::wcscat
+0x11768	221	ok	th_brk_line
+0x11774	228	ok	th_isaccept
+0x11780	235	ok	<EXTERNAL>::trie_new_from_file
+0x1178c	242	ok	<EXTERNAL>::wcsncpy
+0x11798	251	ok	<EXTERNAL>::trie_state_is_single
+0x117a4	258	ok	<EXTERNAL>::trie_state_walk
+0x117b0	265	ok	<EXTERNAL>::trie_state_free
+0x117bc	272	ok	_libthai_on_unload
+0x117c0	282	ok	FUN_000117c0
+0x117e4	289	ok	FUN_000117e4
+0x11810	295	ok	FUN_00011810
+0x11844	301	ok	_FINI_0
+0x11884	312	ok	_INIT_0
+0x11888	318	ok	th_istis
+0x118a4	324	ok	th_isthai
+0x118b4	338	ok	th_iseng
+0x118c0	344	ok	th_isthcons
+0x118dc	350	ok	th_isthvowel
+0x118f8	356	ok	th_isthtone
+0x11914	362	ok	th_isthdiac
+0x11930	368	ok	th_isthdigit
+0x1194c	374	ok	th_isthpunct
+0x11968	380	ok	th_istaillesscons
+0x1198c	386	ok	th_isovershootcons
+0x119b0	392	ok	th_isundershootcons
+0x119d4	398	ok	th_isundersplitcons
+0x119f8	404	ok	th_isldvowel
+0x11a1c	410	ok	th_isflvowel
+0x11a40	416	ok	th_isupvowel
+0x11a64	422	ok	th_isblvowel
+0x11a88	428	ok	th_chlevel
+0x11aa0	434	ok	th_iscombchar
+0x11abc	440	ok	TACchtype
+0x11ad4	446	ok	TACio_op
+0x11b08	454	ok	th_normalize
+0x11c54	598	ok	th_init_cell
+0x11c60	607	ok	th_next_cell
+0x11d60	691	ok	th_prev_cell
+0x11e58	780	ok	th_make_cells
+0x11ebc	804	ok	th_isaccept
+0x11f34	820	ok	th_validate
+0x120c8	980	ok	FUN_000120c8
+0x12214	1101	ok	th_render_cell_tis
+0x122a4	1184	ok	th_render_cell_win
+0x122bc	1191	ok	th_render_cell_mac
+0x122d4	1198	ok	FUN_000122d4
+0x12344	1225	ok	th_render_text_tis
+0x12364	1232	ok	th_render_text_win
+0x12384	1239	ok	th_render_text_mac
+0x123a4	1246	ok	FUN_000123a4
+0x123bc	1255	ok	FUN_000123bc
+0x123c4	1261	ok	th_strcoll
+0x12694	1544	ok	th_strxfrm
+0x127f8	1675	ok	thunk_FUN_00012c40
+0x127fc	1685	ok	th_brk
+0x129cc	1816	ok	th_brk_line
+0x12aa4	1880	ok	FUN_00012aa4
+0x12ab4	1886	ok	FUN_00012ab4
+0x12acc	1892	ok	FUN_00012acc
+0x12b08	1921	ok	FUN_00012b08
+0x12b74	1941	ok	FUN_00012b74
+0x12c00	2001	ok	FUN_00012c00
+0x12c40	2029	ok	FUN_00012c40
+0x12c54	2039	ok	FUN_00012c54
+0x12c64	2046	ok	FUN_00012c64
+0x12ca4	2073	ok	FUN_00012ca4
+0x133e0	2603	ok	th_tis2uni
+0x133f4	2612	ok	th_tis2uni_line
+0x13434	2636	ok	th_winthai2uni
+0x13448	2645	ok	th_macthai2uni
+0x1345c	2654	ok	th_uni2tis
+0x13480	2666	ok	th_uni2tis_line
+0x134c0	2717	ok	th_uni2winthai
+0x134f4	2736	ok	th_uni2macthai
+0x13524	2755	ok	th_wcistis
+0x13544	2764	ok	th_wcisthai
+0x13578	2778	ok	th_wciseng
+0x1358c	2787	ok	th_wcisthcons
+0x135ac	2796	ok	th_wcisthvowel
+0x135cc	2805	ok	th_wcisthtone
+0x135ec	2814	ok	th_wcisthdigit
+0x1360c	2823	ok	th_wcisthdiac
+0x1362c	2832	ok	th_wcisthpunct
+0x1364c	2841	ok	th_wcistaillesscons
+0x13678	2850	ok	th_wcisovershootcons
+0x136a4	2859	ok	th_wcisundershootcons
+0x136d0	2868	ok	th_wcisundersplitcons
+0x136fc	2877	ok	th_wcisldvowel
+0x13728	2886	ok	th_wcisflvowel
+0x13754	2895	ok	th_wcisupvowel
+0x13780	2904	ok	th_wcisblvowel
+0x137ac	2913	ok	th_wcchlevel
+0x137c8	2922	ok	th_wnormalize
+0x13950	3049	ok	th_wbrk
+0x139ac	3070	ok	th_wbrk_line
+0x13ac0	3132	ok	_DT_FINI
+0x27000		external	<EXTERNAL>::__cxa_finalize
+0x27004		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x27008		external	<EXTERNAL>::free
+0x2700c		external	<EXTERNAL>::memcpy
+0x27010		external	<EXTERNAL>::realloc
+0x27014		external	<EXTERNAL>::strcpy
+0x27018		external	<EXTERNAL>::trie_state_copy
+0x2701c		external	<EXTERNAL>::getenv
+0x27020		external	<EXTERNAL>::trie_state_rewind
+0x27024		external	<EXTERNAL>::malloc
+0x27028		external	<EXTERNAL>::__gmon_start__
+0x2702c		external	<EXTERNAL>::strlen
+0x27030		external	<EXTERNAL>::strchr
+0x27034		external	<EXTERNAL>::trie_state_clone
+0x27038		external	<EXTERNAL>::snprintf
+0x2703c		external	<EXTERNAL>::memset
+0x27040		external	<EXTERNAL>::trie_state_is_walkable
+0x27044		external	<EXTERNAL>::trie_root
+0x27048		external	<EXTERNAL>::trie_free
+0x2704c		external	<EXTERNAL>::wcsncat
+0x27050		external	<EXTERNAL>::wcslen
+0x27054		external	<EXTERNAL>::wcscat
+0x27058		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2705c		external	<EXTERNAL>::trie_new_from_file
+0x27060		external	<EXTERNAL>::wcsncpy
+0x27064		external	<EXTERNAL>::trie_state_is_single
+0x27068		external	<EXTERNAL>::trie_state_walk
+0x2706c		external	<EXTERNAL>::trie_state_free

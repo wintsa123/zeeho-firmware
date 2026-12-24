@@ -1,0 +1,887 @@
+address	line	status	symbol
+0x13608	1	ok	_DT_INIT
+0x13628	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x13634	15	ok	<EXTERNAL>::android::String8::setTo
+0x13640	22	ok	<EXTERNAL>::std::__cxx11::string::string
+0x1364c	29	ok	<EXTERNAL>::android::ProcessCallStack::ProcessCallStack
+0x13658	36	ok	<EXTERNAL>::android::String8::~String8
+0x13664	43	ok	<EXTERNAL>::android::IPCThreadState::self
+0x13670	50	ok	<EXTERNAL>::abort
+0x1367c	57	ok	<EXTERNAL>::strzcmp16
+0x13688	64	ok	<EXTERNAL>::android::ProcessCallStack::update
+0x13694	71	ok	<EXTERNAL>::operator.new[]
+0x136a0	80	ok	<EXTERNAL>::__cxa_begin_catch
+0x136ac	87	ok	<EXTERNAL>::android::String8::setTo
+0x136bc	94	ok	<EXTERNAL>::android::String8::clear
+0x136c8	101	ok	<EXTERNAL>::android::RefBase::onFirstRef
+0x136d4	108	ok	<EXTERNAL>::android::String8::String8
+0x136e0	115	ok	<EXTERNAL>::android::IPCThreadState::joinThreadPool
+0x136ec	122	ok	<EXTERNAL>::__libc_start_main
+0x136f8	129	ok	libgcc_s.so.1::__aeabi_ldivmod
+0x13704	136	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x13710	143	ok	<EXTERNAL>::operator.delete[]
+0x1371c	150	ok	<EXTERNAL>::android::IBinder::queryLocalInterface
+0x13728	157	ok	<EXTERNAL>::android::Parcel::writeInt32
+0x13734	164	ok	<EXTERNAL>::clock_gettime
+0x13740	173	ok	<EXTERNAL>::signal
+0x1374c	182	ok	<EXTERNAL>::android::Parcel::~Parcel
+0x13758	189	ok	<EXTERNAL>::android::String8::String8
+0x13770	196	ok	<EXTERNAL>::sched_yield
+0x13774	205	ok	<EXTERNAL>::sched_yield
+0x1378c	214	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x13798	221	ok	<EXTERNAL>::std::__cxx11::string::string
+0x137a4	228	ok	<EXTERNAL>::vsprintf
+0x137b0	237	ok	<EXTERNAL>::fclose
+0x137bc	246	ok	<EXTERNAL>::android::Parcel::readCString
+0x137cc	253	ok	<EXTERNAL>::android::String8::append
+0x137d8	260	ok	<EXTERNAL>::android::BBinder::localBinder
+0x137e4	267	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x137f0	274	ok	<EXTERNAL>::android::CallStack::update
+0x137fc	281	ok	<EXTERNAL>::pthread_cond_wait
+0x13808	290	ok	<EXTERNAL>::std::__throw_length_error
+0x13814	297	ok	<EXTERNAL>::sem_init
+0x13824	306	ok	<EXTERNAL>::operator.delete
+0x13830	313	ok	<EXTERNAL>::memset
+0x1383c	322	ok	<EXTERNAL>::sem_destroy
+0x13848	331	ok	<EXTERNAL>::pthread_cond_timedwait
+0x13854	340	ok	<EXTERNAL>::mxmlFindElement
+0x13860	347	ok	<EXTERNAL>::android::BBinder::findObject
+0x1386c	354	ok	<EXTERNAL>::perror
+0x13878	361	ok	<EXTERNAL>::android::IInterface::~IInterface
+0x13884	368	ok	<EXTERNAL>::android::defaultServiceManager
+0x13890	375	ok	<EXTERNAL>::android::BBinder::detachObject
+0x1389c	382	ok	<EXTERNAL>::android::IBinder::remoteBinder
+0x138a8	389	ok	<EXTERNAL>::android::BBinder::unlinkToDeath
+0x138b4	396	ok	<EXTERNAL>::android::VectorImpl::VectorImpl
+0x138c0	403	ok	<EXTERNAL>::android::BBinder::pingBinder
+0x138cc	410	ok	<EXTERNAL>::__cxa_pure_virtual
+0x138dc	417	ok	<EXTERNAL>::__aeabi_atexit
+0x138e8	424	ok	<EXTERNAL>::android::Parcel::read
+0x138f4	431	ok	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x13900	438	ok	<EXTERNAL>::write
+0x1390c	447	ok	<EXTERNAL>::getopt_long
+0x13918	454	ok	<EXTERNAL>::android::IPCThreadState::getCallingPid
+0x13924	461	ok	<EXTERNAL>::android::BBinder::BBinder
+0x13930	468	ok	<EXTERNAL>::android::VectorImpl::replaceAt
+0x1393c	475	ok	<EXTERNAL>::gettimeofday
+0x13948	484	ok	<EXTERNAL>::__android_log_print
+0x13954	491	ok	<EXTERNAL>::mxmlLoadFile
+0x13960	498	ok	<EXTERNAL>::android::ProcessState::startThreadPool
+0x1396c	505	ok	<EXTERNAL>::android::Parcel::readInt32
+0x13984	512	ok	<EXTERNAL>::pthread_mutex_unlock
+0x13988	521	ok	<EXTERNAL>::pthread_mutex_unlock
+0x13994	530	ok	<EXTERNAL>::android::String16::~String16
+0x139a0	537	ok	<EXTERNAL>::mxmlElementGetAttr
+0x139ac	544	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x139b8	553	ok	<EXTERNAL>::android::BBinder::transact
+0x139c4	560	ok	<EXTERNAL>::pthread_mutex_lock
+0x139c8	569	ok	<EXTERNAL>::pthread_mutex_lock
+0x139d4	578	ok	<EXTERNAL>::android::VectorImpl::VectorImpl
+0x139e0	585	ok	<EXTERNAL>::strlen
+0x139ec	594	ok	<EXTERNAL>::__android_log_assert
+0x139f8	601	ok	<EXTERNAL>::android::Parcel::write
+0x13a04	608	ok	<EXTERNAL>::pthread_create
+0x13a10	618	ok	<EXTERNAL>::android::IInterface::IInterface
+0x13a1c	625	ok	<EXTERNAL>::android::IPCThreadState::getCallingUid
+0x13a28	632	ok	<EXTERNAL>::android::BBinder::linkToDeath
+0x13a34	639	ok	<EXTERNAL>::memcpy
+0x13a40	648	ok	<EXTERNAL>::fopen64
+0x13a4c	657	ok	<EXTERNAL>::android::SortedVectorImpl::operator=
+0x13a58	665	ok	<EXTERNAL>::pthread_cond_signal
+0x13a64	674	ok	<EXTERNAL>::android::RefBase::decStrong
+0x13a70	681	ok	<EXTERNAL>::android::String16::String16
+0x13a7c	688	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x13a88	695	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x13a94	702	ok	<EXTERNAL>::android::BBinder::attachObject
+0x13aa0	711	ok	<EXTERNAL>::sem_post
+0x13aac	720	ok	<EXTERNAL>::__cxa_end_cleanup
+0x13ab8	727	ok	<EXTERNAL>::backtrace
+0x13ac4	734	ok	<EXTERNAL>::pthread_cond_destroy
+0x13ad0	743	ok	<EXTERNAL>::pthread_mutex_destroy
+0x13adc	752	ok	<EXTERNAL>::android::VectorImpl::add
+0x13ae8	759	ok	<EXTERNAL>::atoi
+0x13af8	768	ok	<EXTERNAL>::android::VectorImpl::clear
+0x13b04	775	ok	<EXTERNAL>::android::Parcel::writeCString
+0x13b10	782	ok	<EXTERNAL>::pthread_mutex_init
+0x13b1c	791	ok	<EXTERNAL>::android::ProcessCallStack::dump
+0x13b40	798	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x13b4c	805	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x13b58	812	ok	<EXTERNAL>::android::BBinder::getInterfaceDescriptor
+0x13b64	819	ok	<EXTERNAL>::android::Parcel::Parcel
+0x13b88	826	ok	<EXTERNAL>::android::IBinder::localBinder
+0x13b94	833	ok	<EXTERNAL>::android::RefBase::RefBase
+0x13ba0	840	ok	<EXTERNAL>::sigaction
+0x13bac	849	ok	<EXTERNAL>::android::Parcel::readStrongBinder
+0x13bb8	856	ok	<EXTERNAL>::android::VectorImpl::~VectorImpl
+0x13bc4	863	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x13bd0	870	ok	<EXTERNAL>::android::CallStack::CallStack
+0x13bdc	877	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x13be8	884	ok	<EXTERNAL>::__dynamic_cast
+0x13bf4	891	ok	<EXTERNAL>::backtrace_symbols_fd
+0x13c00	898	ok	<EXTERNAL>::std::__throw_logic_error
+0x13c0c	905	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x13c18	912	ok	<EXTERNAL>::android::BBinder::~BBinder
+0x13c28	919	ok	<EXTERNAL>::memmove
+0x13c34	928	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x13c40	935	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x13c4c	942	ok	<EXTERNAL>::android::BBinder::isBinderAlive
+0x13c58	949	ok	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x13c64	957	ok	<EXTERNAL>::android::String8::String8
+0x13c70	964	ok	<EXTERNAL>::android::BBinder::dump
+0x13c7c	971	ok	<EXTERNAL>::android::IBinder::checkSubclass
+0x13c88	978	ok	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x13c94	985	ok	<EXTERNAL>::android::ProcessState::self
+0x13ca4	992	ok	<EXTERNAL>::android::BBinder::onTransact
+0x13cb0	999	ok	<EXTERNAL>::snprintf
+0x13cbc	1008	ok	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x13cc8	1015	ok	<EXTERNAL>::pthread_cond_init
+0x13cd4	1024	ok	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x13ce0	1031	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x13cec	1038	ok	<EXTERNAL>::operator.delete
+0x13d04	1045	ok	<EXTERNAL>::android::SortedVectorImpl::remove
+0x13d10	1052	ok	<EXTERNAL>::android::SortedVectorImpl::merge
+0x13d1c	1059	ok	<EXTERNAL>::operator.new
+0x13d28	1068	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x13d34	1075	ok	<EXTERNAL>::sem_wait
+0x13d44	1084	ok	<EXTERNAL>::strcmp
+0x13d50	1093	ok	<EXTERNAL>::exit
+0x13d5c	1100	ok	<EXTERNAL>::pthread_join
+0x13d78	1109	ok	_INIT_1
+0x13da8	1117	ok	FUN_00013da8
+0x14088	1240	ok	_INIT_2
+0x140e8	1252	ok	entry
+0x14118	1263	ok	FUN_00014118
+0x1413c	1270	ok	FUN_0001413c
+0x14160	1276	ok	FUN_00014160
+0x1418c	1282	ok	_FINI_0
+0x141a4	1292	ok	_INIT_0
+0x141ac	1298	ok	FUN_000141ac
+0x141d4	1307	ok	FUN_000141d4
+0x141e8	1315	ok	FUN_000141e8
+0x14210	1324	ok	FUN_00014210
+0x14252	1332	ok	FUN_00014252
+0x1426c	1344	ok	FUN_0001426c
+0x142ae	1356	ok	FUN_000142ae
+0x14304	1369	ok	FUN_00014304
+0x1432c	1378	ok	FUN_0001432c
+0x14340	1386	ok	FUN_00014340
+0x14368	1395	ok	FUN_00014368
+0x143c4	1403	ok	FUN_000143c4
+0x143de	1415	ok	FUN_000143de
+0x143fa	1428	ok	FUN_000143fa
+0x14478	1443	ok	FUN_00014478
+0x144e8	1460	ok	FUN_000144e8
+0x14528	1474	ok	FUN_00014528
+0x14544	1487	ok	FUN_00014544
+0x1455e	1499	ok	FUN_0001455e
+0x14584	1516	ok	FUN_00014584
+0x145a8	1530	ok	FUN_000145a8
+0x14600	1544	ok	FUN_00014600
+0x14628	1555	ok	FUN_00014628
+0x14660	1572	ok	FUN_00014660
+0x1467c	1584	ok	FUN_0001467c
+0x146b8	1596	ok	FUN_000146b8
+0x14750	1629	ok	FUN_00014750
+0x1476c	1641	ok	FUN_0001476c
+0x14868	1679	ok	FUN_00014868
+0x14974	1723	ok	FUN_00014974
+0x1498e	1735	ok	FUN_0001498e
+0x149cc	1753	ok	FUN_000149cc
+0x14a64	1786	ok	FUN_00014a64
+0x14e48	1967	ok	FUN_00014e48
+0x14e82	1977	ok	FUN_00014e82
+0x14ee0	1989	ok	FUN_00014ee0
+0x14f22	2000	ok	FUN_00014f22
+0x14f46	2012	ok	FUN_00014f46
+0x14f8e	2026	ok	FUN_00014f8e
+0x14fa8	2038	ok	FUN_00014fa8
+0x14fdc	2051	ok	FUN_00014fdc
+0x1502a	2060	ok	FUN_0001502a
+0x15044	2072	ok	FUN_00015044
+0x1566c	2104	ok	FUN_0001566c
+0x1569a	2120	ok	FUN_0001569a
+0x156ec	2145	ok	FUN_000156ec
+0x157b8	2167	ok	FUN_000157b8
+0x15b6c	2181	ok	FUN_00015b6c
+0x15b88	2193	ok	FUN_00015b88
+0x15bf0	2204	ok	FUN_00015bf0
+0x15ce8	2215	ok	FUN_00015ce8
+0x15d02	2227	ok	FUN_00015d02
+0x15d1c	2239	ok	FUN_00015d1c
+0x15d38	2251	ok	FUN_00015d38
+0x15df0	2306	ok	FUN_00015df0
+0x15e36	2313	ok	FUN_00015e36
+0x160b0	2325	ok	FUN_000160b0
+0x160b8	2390	ok	FUN_000160b8
+0x16128	2412	ok	FUN_00016128
+0x1614c	2420	ok	FUN_0001614c
+0x16166	2432	ok	FUN_00016166
+0x16194	2448	ok	FUN_00016194
+0x16690	2552	ok	FUN_00016690
+0x1673c	2564	ok	FUN_0001673c
+0x16902	2576	ok	FUN_00016902
+0x1691e	2589	ok	FUN_0001691e
+0x1695e	2601	ok	FUN_0001695e
+0x16998	2615	ok	FUN_00016998
+0x169c0	2624	ok	FUN_000169c0
+0x169d4	2632	ok	FUN_000169d4
+0x169fc	2641	ok	FUN_000169fc
+0x16a10	2649	ok	FUN_00016a10
+0x16a38	2658	ok	FUN_00016a38
+0x16a4c	2666	ok	FUN_00016a4c
+0x16a74	2675	ok	FUN_00016a74
+0x16a88	2683	ok	FUN_00016a88
+0x16ab0	2692	ok	FUN_00016ab0
+0x16ac4	2700	ok	FUN_00016ac4
+0x16aec	2709	ok	FUN_00016aec
+0x16afe	2717	ok	FUN_00016afe
+0x16b1e	2732	ok	FUN_00016b1e
+0x16b40	2747	ok	FUN_00016b40
+0x16b5a	2758	ok	FUN_00016b5a
+0x16b7c	2773	ok	FUN_00016b7c
+0x16b96	2784	ok	FUN_00016b96
+0x16bb8	2799	ok	FUN_00016bb8
+0x16bd4	2810	ok	FUN_00016bd4
+0x16c58	2822	ok	FUN_00016c58
+0x16d98	2881	ok	FUN_00016d98
+0x16db4	2890	ok	FUN_00016db4
+0x16dd0	2899	ok	FUN_00016dd0
+0x16de6	2911	ok	FUN_00016de6
+0x16dfa	2919	ok	FUN_00016dfa
+0x16e10	2931	ok	FUN_00016e10
+0x16e24	2939	ok	FUN_00016e24
+0x16e3a	2951	ok	FUN_00016e3a
+0x16e54	2960	ok	FUN_00016e54
+0x16e6c	2972	ok	FUN_00016e6c
+0x16ed4	2984	ok	FUN_00016ed4
+0x16ef0	2997	ok	FUN_00016ef0
+0x16f30	3009	ok	FUN_00016f30
+0x16f54	3023	ok	FUN_00016f54
+0x16ffc	3031	ok	FUN_00016ffc
+0x17036	3041	ok	FUN_00017036
+0x1705c	3052	ok	FUN_0001705c
+0x1707c	3060	ok	FUN_0001707c
+0x170c4	3070	ok	FUN_000170c4
+0x170d8	3078	ok	FUN_000170d8
+0x170f0	3090	ok	FUN_000170f0
+0x17158	3115	ok	FUN_00017158
+0x1717a	3123	ok	FUN_0001717a
+0x171b4	3136	ok	FUN_000171b4
+0x1796c	3386	ok	FUN_0001796c
+0x1798e	3394	ok	FUN_0001798e
+0x179aa	3407	ok	FUN_000179aa
+0x179ea	3419	ok	FUN_000179ea
+0x17a0c	3433	ok	FUN_00017a0c
+0x17a44	3442	ok	FUN_00017a44
+0x17a60	3455	ok	FUN_00017a60
+0x17aa0	3467	ok	FUN_00017aa0
+0x17ac2	3481	ok	FUN_00017ac2
+0x17ae4	3489	ok	FUN_00017ae4
+0x17b00	3502	ok	FUN_00017b00
+0x17b40	3514	ok	FUN_00017b40
+0x17b62	3528	ok	FUN_00017b62
+0x17b84	3536	ok	FUN_00017b84
+0x17bcc	3550	ok	FUN_00017bcc
+0x17be6	3562	ok	FUN_00017be6
+0x17c02	3575	ok	FUN_00017c02
+0x17c1c	3589	ok	FUN_00017c1c
+0x17c44	3598	ok	FUN_00017c44
+0x17c56	3606	ok	FUN_00017c56
+0x17c7a	3621	ok	FUN_00017c7a
+0x17ca6	3644	ok	android::Mutex::Autolock::~Autolock
+0x17cb4	3651	ok	android::Mutex::lock
+0x17cbe	3660	ok	FUN_00017cbe
+0x17d0e	3678	ok	FUN_00017d0e
+0x17d2a	3691	ok	FUN_00017d2a
+0x17d44	3703	ok	FUN_00017d44
+0x17d6c	3720	ok	FUN_00017d6c
+0x17dcc	3734	ok	FUN_00017dcc
+0x17e30	3751	ok	FUN_00017e30
+0x17e82	3776	ok	FUN_00017e82
+0x17fac	3794	ok	FUN_00017fac
+0x17fe6	3806	ok	FUN_00017fe6
+0x17ff0	3820	ok	FUN_00017ff0
+0x180dc	3861	ok	FUN_000180dc
+0x180f0	3868	ok	FUN_000180f0
+0x1817c	3910	ok	FUN_0001817c
+0x181bc	3917	ok	FUN_000181bc
+0x18214	3932	ok	FUN_00018214
+0x182f8	3973	ok	FUN_000182f8
+0x18370	4000	ok	FUN_00018370
+0x1838c	4012	ok	FUN_0001838c
+0x18468	4046	ok	FUN_00018468
+0x18544	4080	ok	FUN_00018544
+0x18620	4114	ok	FUN_00018620
+0x186fc	4148	ok	FUN_000186fc
+0x18800	4189	ok	FUN_00018800
+0x1884c	4206	ok	FUN_0001884c
+0x18928	4236	ok	FUN_00018928
+0x189e0	4269	ok	FUN_000189e0
+0x18b1c	4314	ok	FUN_00018b1c
+0x18c44	4363	ok	FUN_00018c44
+0x18d6c	4412	ok	FUN_00018d6c
+0x18e94	4462	ok	FUN_00018e94
+0x18fbc	4511	ok	FUN_00018fbc
+0x19150	4566	ok	FUN_00019150
+0x192bc	4608	ok	FUN_000192bc
+0x19334	4619	ok	FUN_00019334
+0x1935c	4628	ok	FUN_0001935c
+0x19370	4636	ok	FUN_00019370
+0x19398	4645	ok	FUN_00019398
+0x193ac	4653	ok	FUN_000193ac
+0x19400	4664	ok	FUN_00019400
+0x1941c	4673	ok	FUN_0001941c
+0x19480	4694	ok	FUN_00019480
+0x194b8	4706	ok	FUN_000194b8
+0x19554	4747	ok	FUN_00019554
+0x19570	4760	ok	FUN_00019570
+0x195c8	4781	ok	FUN_000195c8
+0x1962e	4802	ok	FUN_0001962e
+0x19664	4814	ok	FUN_00019664
+0x19698	4829	ok	FUN_00019698
+0x1970c	4860	ok	FUN_0001970c
+0x19728	4873	ok	FUN_00019728
+0x19784	4894	ok	FUN_00019784
+0x19994	4964	ok	FUN_00019994
+0x199c4	4976	ok	FUN_000199c4
+0x19a10	4990	ok	FUN_00019a10
+0x19a2a	5002	ok	FUN_00019a2a
+0x19a46	5015	ok	FUN_00019a46
+0x19a6c	5039	ok	FUN_00019a6c
+0x19a86	5050	ok	FUN_00019a86
+0x19ab6	5062	ok	FUN_00019ab6
+0x19b02	5076	ok	FUN_00019b02
+0x19b1c	5088	ok	FUN_00019b1c
+0x19b38	5101	ok	FUN_00019b38
+0x19b5e	5125	ok	FUN_00019b5e
+0x19daa	5136	ok	FUN_00019daa
+0x19db6	5143	ok	FUN_00019db6
+0x19dc2	5150	ok	FUN_00019dc2
+0x19e2e	5157	ok	FUN_00019e2e
+0x19e4e	5164	ok	FUN_00019e4e
+0x19e7e	5171	ok	FUN_00019e7e
+0x19f70	5178	ok	FUN_00019f70
+0x19fa0	5191	ok	FUN_00019fa0
+0x19fb4	5199	ok	FUN_00019fb4
+0x19fe0	5208	ok	FUN_00019fe0
+0x19ff4	5216	ok	FUN_00019ff4
+0x1a020	5225	ok	FUN_0001a020
+0x1a032	5233	ok	FUN_0001a032
+0x1a154	5245	ok	FUN_0001a154
+0x1a284	5284	ok	FUN_0001a284
+0x1a2c2	5299	ok	FUN_0001a2c2
+0x1a2dc	5310	ok	FUN_0001a2dc
+0x1a2fc	5319	ok	FUN_0001a2fc
+0x1a348	5333	ok	FUN_0001a348
+0x1a39c	5350	ok	FUN_0001a39c
+0x1a3f8	5366	ok	FUN_0001a3f8
+0x1a424	5386	ok	FUN_0001a424
+0x1a4c0	5402	ok	FUN_0001a4c0
+0x1a4fa	5412	ok	FUN_0001a4fa
+0x1a502	5424	ok	FUN_0001a502
+0x1a530	5443	ok	FUN_0001a530
+0x1a5e0	5454	ok	FUN_0001a5e0
+0x1a630	5470	ok	FUN_0001a630
+0x1a704	5517	ok	FUN_0001a704
+0x1a79c	5550	ok	FUN_0001a79c
+0x1a820	5580	ok	FUN_0001a820
+0x1a924	5643	ok	FUN_0001a924
+0x1a98e	5668	ok	FUN_0001a98e
+0x1a9c8	5689	ok	FUN_0001a9c8
+0x1a9e4	5701	ok	FUN_0001a9e4
+0x1aa78	5722	ok	FUN_0001aa78
+0x1aaac	5739	ok	FUN_0001aaac
+0x1aabe	5752	ok	FUN_0001aabe
+0x1aad4	5760	ok	FUN_0001aad4
+0x1ab24	5777	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release
+0x1ab9c	5816	ok	FUN_0001ab9c
+0x1abac	5827	ok	FUN_0001abac
+0x1abd8	5836	ok	FUN_0001abd8
+0x1abec	5844	ok	FUN_0001abec
+0x1ac10	5852	ok	FUN_0001ac10
+0x1ac24	5860	ok	FUN_0001ac24
+0x1ac48	5868	ok	FUN_0001ac48
+0x1ac5c	5876	ok	FUN_0001ac5c
+0x1ac80	5884	ok	FUN_0001ac80
+0x1ac94	5892	ok	FUN_0001ac94
+0x1acb8	5900	ok	FUN_0001acb8
+0x1accc	5908	ok	FUN_0001accc
+0x1acf0	5916	ok	FUN_0001acf0
+0x1ad04	5924	ok	FUN_0001ad04
+0x1afec	6035	ok	FUN_0001afec
+0x1b010	6051	ok	FUN_0001b010
+0x1b0e4	6081	ok	FUN_0001b0e4
+0x1b0f8	6089	ok	FUN_0001b0f8
+0x1b27c	6184	ok	FUN_0001b27c
+0x1b38c	6229	ok	FUN_0001b38c
+0x1b3e8	6245	ok	FUN_0001b3e8
+0x1b410	6266	ok	FUN_0001b410
+0x1b504	6349	ok	FUN_0001b504
+0x1b52a	6364	ok	FUN_0001b52a
+0x1b5cc	6411	ok	FUN_0001b5cc
+0x1b7ea	6531	ok	FUN_0001b7ea
+0x1b7fe	6539	ok	FUN_0001b7fe
+0x1be0c	6555	ok	FUN_0001be0c
+0x1be8a	6573	ok	FUN_0001be8a
+0x1bf86	6645	ok	FUN_0001bf86
+0x1bf98	6661	ok	FUN_0001bf98
+0x1bff4	6679	ok	FUN_0001bff4
+0x1c050	6697	ok	FUN_0001c050
+0x1c0ac	6715	ok	FUN_0001c0ac
+0x1c108	6733	ok	FUN_0001c108
+0x1c164	6751	ok	FUN_0001c164
+0x1c1c0	6769	ok	FUN_0001c1c0
+0x1c21c	6787	ok	FUN_0001c21c
+0x1c278	6805	ok	FUN_0001c278
+0x1c2d4	6823	ok	FUN_0001c2d4
+0x1c330	6841	ok	FUN_0001c330
+0x1c38c	6859	ok	FUN_0001c38c
+0x1c6dc	6979	ok	FUN_0001c6dc
+0x1c88c	7064	ok	FUN_0001c88c
+0x1c8a4	7072	ok	FUN_0001c8a4
+0x1c9a4	7087	ok	FUN_0001c9a4
+0x1cc88	7102	ok	FUN_0001cc88
+0x1ccd8	7117	ok	FUN_0001ccd8
+0x1d128	7164	ok	FUN_0001d128
+0x1d178	7179	ok	FUN_0001d178
+0x1d428	7229	ok	FUN_0001d428
+0x1d4d0	7243	ok	FUN_0001d4d0
+0x1d530	7254	ok	FUN_0001d530
+0x1d558	7263	ok	FUN_0001d558
+0x1d56a	7271	ok	FUN_0001d56a
+0x1d58a	7286	ok	FUN_0001d58a
+0x1d5a4	7299	ok	FUN_0001d5a4
+0x1d5c4	7308	ok	FUN_0001d5c4
+0x1d654	7333	ok	FUN_0001d654
+0x1d66e	7345	ok	FUN_0001d66e
+0x1d688	7357	ok	FUN_0001d688
+0x1d69c	7365	ok	FUN_0001d69c
+0x1d6b2	7377	ok	FUN_0001d6b2
+0x1d6cc	7389	ok	FUN_0001d6cc
+0x1d6e8	7402	ok	FUN_0001d6e8
+0x1d70c	7420	ok	FUN_0001d70c
+0x1d750	7439	ok	FUN_0001d750
+0x1d782	7457	ok	FUN_0001d782
+0x1d79e	7470	ok	FUN_0001d79e
+0x1d7e0	7486	ok	FUN_0001d7e0
+0x1dc18	7621	ok	FUN_0001dc18
+0x1dc7c	7646	ok	FUN_0001dc7c
+0x1dcb0	7661	ok	FUN_0001dcb0
+0x1dd9c	7711	ok	FUN_0001dd9c
+0x1df20	7762	ok	FUN_0001df20
+0x1df42	7770	ok	FUN_0001df42
+0x1df8a	7784	ok	FUN_0001df8a
+0x1dfa4	7796	ok	FUN_0001dfa4
+0x1dfc2	7809	ok	FUN_0001dfc2
+0x1dfe0	7822	ok	FUN_0001dfe0
+0x1e008	7831	ok	FUN_0001e008
+0x1e01a	7839	ok	FUN_0001e01a
+0x1e04a	7855	ok	FUN_0001e04a
+0x1e124	7870	ok	FUN_0001e124
+0x1e174	7886	ok	FUN_0001e174
+0x1e238	7911	ok	FUN_0001e238
+0x1e254	7921	ok	FUN_0001e254
+0x1e26e	7933	ok	FUN_0001e26e
+0x1e28a	7946	ok	FUN_0001e28a
+0x1e2e4	7969	ok	FUN_0001e2e4
+0x1e2f8	7977	ok	FUN_0001e2f8
+0x1e30e	7989	ok	FUN_0001e30e
+0x1e350	8005	ok	FUN_0001e350
+0x1e42c	8031	ok	FUN_0001e42c
+0x1e4f4	8054	ok	FUN_0001e4f4
+0x1e5d0	8080	ok	FUN_0001e5d0
+0x1e604	8098	ok	FUN_0001e604
+0x1e638	8113	ok	FUN_0001e638
+0x1eb7e	8136	ok	FUN_0001eb7e
+0x1eba0	8144	ok	FUN_0001eba0
+0x1ebe8	8158	ok	FUN_0001ebe8
+0x1ec02	8170	ok	FUN_0001ec02
+0x1ec20	8183	ok	FUN_0001ec20
+0x1ec30	8192	ok	FUN_0001ec30
+0x1ec50	8201	ok	FUN_0001ec50
+0x1ee80	8264	ok	FUN_0001ee80
+0x1eee0	8282	ok	FUN_0001eee0
+0x1ef28	8310	ok	FUN_0001ef28
+0x1ef6a	8317	ok	FUN_0001ef6a
+0x1efcc	8344	ok	FUN_0001efcc
+0x1f00c	8363	ok	FUN_0001f00c
+0x1f01c	8370	ok	FUN_0001f01c
+0x1f028	8377	ok	FUN_0001f028
+0x1f034	8384	ok	FUN_0001f034
+0x1f074	8413	ok	FUN_0001f074
+0x1f0b4	8442	ok	FUN_0001f0b4
+0x1f128	8457	ok	FUN_0001f128
+0x1f144	8469	ok	FUN_0001f144
+0x1f1b0	8489	ok	FUN_0001f1b0
+0x1f210	8513	ok	FUN_0001f210
+0x1f270	8537	ok	FUN_0001f270
+0x1f2d0	8561	ok	FUN_0001f2d0
+0x1f42c	8623	ok	FUN_0001f42c
+0x1f490	8647	ok	FUN_0001f490
+0x1f69c	8737	ok	FUN_0001f69c
+0x1f6ca	8747	ok	FUN_0001f6ca
+0x1f6e8	8757	ok	FUN_0001f6e8
+0x1f87c	8820	ok	FUN_0001f87c
+0x1f918	8850	ok	FUN_0001f918
+0x1fb74	8885	ok	FUN_0001fb74
+0x1fbb0	8903	ok	FUN_0001fbb0
+0x1fc64	8933	ok	FUN_0001fc64
+0x1fca0	8955	ok	FUN_0001fca0
+0x1fd40	8996	ok	FUN_0001fd40
+0x1ff04	9044	ok	FUN_0001ff04
+0x1ff74	9073	ok	FUN_0001ff74
+0x201a4	9124	ok	FUN_000201a4
+0x20258	9171	ok	FUN_00020258
+0x205fc	9236	ok	FUN_000205fc
+0x20a70	9266	ok	FUN_00020a70
+0x20b24	9286	ok	FUN_00020b24
+0x20b68	9297	ok	FUN_00020b68
+0x20bbc	9316	ok	FUN_00020bbc
+0x20c10	9335	ok	FUN_00020c10
+0x20c64	9354	ok	FUN_00020c64
+0x20cc8	9372	ok	FUN_00020cc8
+0x20cf0	9381	ok	FUN_00020cf0
+0x20d04	9389	ok	FUN_00020d04
+0x20d2c	9398	ok	FUN_00020d2c
+0x20d70	9406	ok	FUN_00020d70
+0x20d90	9425	ok	FUN_00020d90
+0x20e1c	9436	ok	FUN_00020e1c
+0x20e80	9447	ok	FUN_00020e80
+0x20eac	9457	ok	FUN_00020eac
+0x20f30	9473	ok	FUN_00020f30
+0x20f74	9487	ok	android::sp<android::IBinder>::~sp
+0x20f8e	9499	ok	FUN_00020f8e
+0x20fb8	9513	ok	FUN_00020fb8
+0x21044	9540	ok	FUN_00021044
+0x21126	9577	ok	android::sp<android::IBinder>::sp
+0x21142	9591	ok	FUN_00021142
+0x21172	9610	ok	FUN_00021172
+0x2119a	9623	ok	FUN_0002119a
+0x211f8	9640	ok	FUN_000211f8
+0x21212	9652	ok	FUN_00021212
+0x21228	9666	ok	FUN_00021228
+0x21244	9679	ok	FUN_00021244
+0x21274	9698	ok	FUN_00021274
+0x212fa	9711	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x21314	9724	ok	FUN_00021314
+0x21484	9789	ok	android::sp<android::ProcessState>::~sp
+0x214a0	9802	ok	FUN_000214a0
+0x2157c	9819	ok	FUN_0002157c
+0x215b8	9833	ok	android::sp<android::IServiceManager>::~sp
+0x215d2	9846	ok	FUN_000215d2
+0x215ec	9858	ok	FUN_000215ec
+0x21608	9870	ok	FUN_00021608
+0x21814	9949	ok	FUN_00021814
+0x21828	9956	ok	FUN_00021828
+0x218d4	9970	ok	FUN_000218d4
+0x2199c	9981	ok	FUN_0002199c
+0x219cc	9997	ok	FUN_000219cc
+0x21a40	10022	ok	FUN_00021a40
+0x21a6c	10045	ok	FUN_00021a6c
+0x21aac	10062	ok	FUN_00021aac
+0x21ac8	10076	ok	FUN_00021ac8
+0x21b14	10103	ok	FUN_00021b14
+0x21b1c	10110	ok	FUN_00021b1c
+0x21c3c	10126	ok	FUN_00021c3c
+0x21c84	10138	ok	FUN_00021c84
+0x21c8c	10152	ok	android::sp<android::IInterface>::~sp
+0x21ca8	10165	ok	FUN_00021ca8
+0x21d94	10178	ok	FUN_00021d94
+0x21dea	10190	ok	FUN_00021dea
+0x21dfc	10197	ok	FUN_00021dfc
+0x21e1c	10205	ok	FUN_00021e1c
+0x21e30	10213	ok	FUN_00021e30
+0x21e70	10237	ok	FUN_00021e70
+0x21ee8	10278	ok	FUN_00021ee8
+0x21f48	10312	ok	FUN_00021f48
+0x21f56	10319	ok	FUN_00021f56
+0x21fd8	10354	ok	FUN_00021fd8
+0x21ffe	10371	ok	FUN_00021ffe
+0x22020	10378	ok	FUN_00022020
+0x22164	10475	ok	FUN_00022164
+0x22238	10530	ok	FUN_00022238
+0x2224e	10539	ok	FUN_0002224e
+0x222d0	10569	ok	FUN_000222d0
+0x22308	10582	ok	FUN_00022308
+0x22320	10596	ok	FUN_00022320
+0x22384	10615	ok	FUN_00022384
+0x223f2	10634	ok	FUN_000223f2
+0x22400	10641	ok	FUN_00022400
+0x2240c	10648	ok	<EXTERNAL>::pthread_mutex_lock
+0x22410	10657	ok	<EXTERNAL>::pthread_mutex_unlock
+0x22414	10666	ok	FUN_00022414
+0x22424	10674	ok	FUN_00022424
+0x22432	10681	ok	FUN_00022432
+0x22440	10688	ok	FUN_00022440
+0x22478	10699	ok	FUN_00022478
+0x224a8	10710	ok	FUN_000224a8
+0x224c6	10727	ok	<EXTERNAL>::sched_yield
+0x224ca	10736	ok	FUN_000224ca
+0x224da	10743	ok	FUN_000224da
+0x224e6	10750	ok	FUN_000224e6
+0x224f4	10759	ok	FUN_000224f4
+0x2257e	10768	ok	FUN_0002257e
+0x2258a	10775	ok	FUN_0002258a
+0x22596	10782	ok	FUN_00022596
+0x225a2	10789	ok	FUN_000225a2
+0x225b2	10796	ok	FUN_000225b2
+0x22602	10803	ok	FUN_00022602
+0x2260a	10813	ok	FUN_0002260a
+0x22650	10835	ok	FUN_00022650
+0x22678	10842	ok	FUN_00022678
+0x226a0	10872	ok	FUN_000226a0
+0x226ee	10887	ok	FUN_000226ee
+0x22704	10895	ok	FUN_00022704
+0x2272c	10905	ok	FUN_0002272c
+0x22754	10915	ok	FUN_00022754
+0x2277c	10925	ok	FUN_0002277c
+0x227a4	10935	ok	FUN_000227a4
+0x227f8	10965	ok	FUN_000227f8
+0x22854	10979	ok	FUN_00022854
+0x22868	10987	ok	FUN_00022868
+0x228a8	10998	ok	FUN_000228a8
+0x2291c	11019	ok	FUN_0002291c
+0x22968	11032	ok	FUN_00022968
+0x2297c	11040	ok	FUN_0002297c
+0x229a4	11050	ok	FUN_000229a4
+0x22a34	11073	ok	FUN_00022a34
+0x22a52	11095	ok	FUN_00022a52
+0x22a74	11111	ok	FUN_00022a74
+0x22a94	11126	ok	FUN_00022a94
+0x22ab6	11143	ok	FUN_00022ab6
+0x22aca	11154	ok	FUN_00022aca
+0x22b0e	11168	ok	FUN_00022b0e
+0x22b68	11184	ok	FUN_00022b68
+0x22ba0	11195	ok	FUN_00022ba0
+0x22c0c	11212	ok	FUN_00022c0c
+0x22c9c	11232	ok	FUN_00022c9c
+0x22cb0	11243	ok	FUN_00022cb0
+0x22d20	11274	ok	FUN_00022d20
+0x22d64	11299	ok	FUN_00022d64
+0x22d74	11308	ok	FUN_00022d74
+0x22d94	11317	ok	FUN_00022d94
+0x22e1c	11337	ok	FUN_00022e1c
+0x22eb4	11361	ok	FUN_00022eb4
+0x22f4c	11385	ok	FUN_00022f4c
+0x22f6c	11407	ok	FUN_00022f6c
+0x22fe8	11437	ok	FUN_00022fe8
+0x2300c	11453	ok	FUN_0002300c
+0x2304c	11462	ok	FUN_0002304c
+0x23080	11479	ok	FUN_00023080
+0x230ba	11509	ok	FUN_000230ba
+0x230e0	11527	ok	FUN_000230e0
+0x2310c	11552	ok	FUN_0002310c
+0x23208	11638	ok	FUN_00023208
+0x23236	11654	ok	FUN_00023236
+0x2324c	11668	ok	FUN_0002324c
+0x232f4	11736	ok	FUN_000232f4
+0x23390	11792	ok	FUN_00023390
+0x23444	11820	ok	FUN_00023444
+0x2346c	11835	ok	FUN_0002346c
+0x2354c	11873	ok	FUN_0002354c
+0x23578	11894	ok	FUN_00023578
+0x23690	11943	ok	FUN_00023690
+0x236a6	11952	ok	FUN_000236a6
+0x236bc	11960	ok	FUN_000236bc
+0x23768	11984	ok	FUN_00023768
+0x2377c	11992	ok	FUN_0002377c
+0x238a4	12061	ok	FUN_000238a4
+0x2397c	12104	ok	FUN_0002397c
+0x239d8	12119	ok	FUN_000239d8
+0x23b84	12187	ok	FUN_00023b84
+0x23bec	12204	ok	FUN_00023bec
+0x23cb4	12244	ok	FUN_00023cb4
+0x23ea4	12322	ok	FUN_00023ea4
+0x23fa4	12387	ok	FUN_00023fa4
+0x24130	12464	ok	FUN_00024130
+0x243dc	12574	ok	FUN_000243dc
+0x24494	12609	ok	FUN_00024494
+0x245b0	12659	ok	FUN_000245b0
+0x24630	12681	ok	FUN_00024630
+0x246a8	12698	ok	FUN_000246a8
+0x246ba	12711	ok	FUN_000246ba
+0x246ea	12737	ok	FUN_000246ea
+0x2471a	12754	ok	FUN_0002471a
+0x2472c	12761	ok	FUN_0002472c
+0x2474c	12769	ok	FUN_0002474c
+0x24760	12777	ok	FUN_00024760
+0x24790	12788	ok	FUN_00024790
+0x247b4	12801	ok	FUN_000247b4
+0x247f4	12812	ok	FUN_000247f4
+0x2484c	12830	ok	FUN_0002484c
+0x248cc	12855	ok	FUN_000248cc
+0x2490c	12868	ok	FUN_0002490c
+0x24930	12884	ok	FUN_00024930
+0x249ac	12907	ok	FUN_000249ac
+0x249c0	12915	ok	FUN_000249c0
+0x24af8	12962	ok	FUN_00024af8
+0x24b54	12998	ok	FUN_00024b54
+0x24bb0	13041	ok	FUN_00024bb0
+0x24dec	13187	ok	FUN_00024dec
+0x24e34	13203	ok	FUN_00024e34
+0x24f0c	13248	ok	FUN_00024f0c
+0x24fc8	13281	ok	FUN_00024fc8
+0x25008	13303	ok	FUN_00025008
+0x2504a	13324	ok	FUN_0002504a
+0x25068	13341	ok	FUN_00025068
+0x250aa	13362	ok	FUN_000250aa
+0x250d4	13383	ok	FUN_000250d4
+0x25130	13410	ok	FUN_00025130
+0x251a4	13439	ok	FUN_000251a4
+0x25218	13468	ok	FUN_00025218
+0x2525c	13485	ok	_DT_FINI
+0x41000		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x41004		external	<EXTERNAL>::__gmon_start__
+0x41018		external	<EXTERNAL>::__pthread_key_create
+0x4101c		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x41020		external	<EXTERNAL>::android::IBinder::queryLocalInterface
+0x41024		external	<EXTERNAL>::android::IInterface::~IInterface
+0x41028		external	<EXTERNAL>::backtrace_symbols_fd
+0x4102c		external	<EXTERNAL>::std::__throw_bad_alloc
+0x41030		external	<EXTERNAL>::android::BBinder::~BBinder
+0x41034		external	<EXTERNAL>::memcpy
+0x41038		external	<EXTERNAL>::abort
+0x4103c		external	<EXTERNAL>::std::__cxx11::string::string
+0x41040		external	<EXTERNAL>::android::String8::String8
+0x41044		external	<EXTERNAL>::android::String16::String16
+0x41048		external	<EXTERNAL>::android::CallStack::~CallStack
+0x4104c		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x41050		external	<EXTERNAL>::android::IPCThreadState::getCallingUid
+0x41054		external	<EXTERNAL>::operator.new[]
+0x41058		external	<EXTERNAL>::strcmp
+0x4105c		external	<EXTERNAL>::fclose
+0x41060		external	<EXTERNAL>::__android_log_print
+0x41064		external	<EXTERNAL>::android::Parcel::write
+0x41068		external	<EXTERNAL>::android::IBinder::localBinder
+0x4106c		external	<EXTERNAL>::memmove
+0x41070		external	<EXTERNAL>::write
+0x41074		external	<EXTERNAL>::vsprintf
+0x41078		external	<EXTERNAL>::android::CallStack::update
+0x4107c		external	<EXTERNAL>::__aeabi_atexit
+0x41080		external	<EXTERNAL>::operator.delete
+0x41084		external	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x41088		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x4108c		external	<EXTERNAL>::pthread_join
+0x41090		external	<EXTERNAL>::mxmlElementGetAttr
+0x41094		external	<EXTERNAL>::android::ProcessCallStack::dump
+0x41098		external	<EXTERNAL>::fprintf
+0x4109c		external	<EXTERNAL>::pthread_cond_wait
+0x410a0		external	<EXTERNAL>::android::BBinder::unlinkToDeath
+0x410a4		external	<EXTERNAL>::mxmlLoadFile
+0x410a8		external	<EXTERNAL>::fputs
+0x410ac		external	<EXTERNAL>::android::BBinder::transact
+0x410b0		external	<EXTERNAL>::android::VectorImpl::add
+0x410b4		external	<EXTERNAL>::android::SortedVectorImpl::merge
+0x410b8		external	<EXTERNAL>::android::Parcel::readStrongBinder
+0x410bc		external	<EXTERNAL>::android::SortedVectorImpl::remove
+0x410c0		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x410c4		external	<EXTERNAL>::sem_wait
+0x410c8		external	<EXTERNAL>::memset
+0x410cc		external	<EXTERNAL>::pthread_mutex_lock
+0x410d0		external	<EXTERNAL>::__android_log_assert
+0x410d4		external	<EXTERNAL>::__cxa_rethrow
+0x410d8		external	<EXTERNAL>::backtrace
+0x410dc		external	<EXTERNAL>::android::String8::~String8
+0x410e0		external	<EXTERNAL>::android::ProcessCallStack::ProcessCallStack
+0x410e4		external	<EXTERNAL>::android::VectorImpl::VectorImpl
+0x410e8		external	<EXTERNAL>::getopt_long
+0x410ec		external	<EXTERNAL>::android::String8::String8
+0x410f0		external	<EXTERNAL>::pthread_mutex_destroy
+0x410f4		external	<EXTERNAL>::android::VectorImpl::~VectorImpl
+0x410f8		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x410fc		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x41100		external	<EXTERNAL>::android::RefBase::incStrong
+0x41104		external	<EXTERNAL>::atoi
+0x41108		external	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x4110c		external	<EXTERNAL>::std::__cxx11::string::string
+0x41110		external	<EXTERNAL>::android::defaultServiceManager
+0x41114		external	<EXTERNAL>::android::BBinder::getInterfaceDescriptor
+0x41118		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x4111c		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x41120		external	<EXTERNAL>::android::VectorImpl::VectorImpl
+0x41124		external	<EXTERNAL>::pthread_cond_signal
+0x41128		external	<EXTERNAL>::android::BBinder::isBinderAlive
+0x4112c		external	<EXTERNAL>::android::Parcel::writeInt32
+0x41130		external	<EXTERNAL>::perror
+0x41134		external	<EXTERNAL>::android::ProcessState::startThreadPool
+0x41138		external	<EXTERNAL>::android::ProcessState::self
+0x4113c		external	<EXTERNAL>::std::__throw_length_error
+0x41140		external	<EXTERNAL>::exit
+0x41144		external	<EXTERNAL>::clock_gettime
+0x41148		external	<EXTERNAL>::pthread_mutex_unlock
+0x4114c		external	<EXTERNAL>::android::IPCThreadState::self
+0x41150		external	<EXTERNAL>::pthread_cond_timedwait
+0x41154		external	<EXTERNAL>::std::_Rb_tree_increment
+0x41158		external	<EXTERNAL>::android::BBinder::detachObject
+0x4115c		external	<EXTERNAL>::pthread_mutex_init
+0x41160		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x41164		external	<EXTERNAL>::operator.delete
+0x41168		external	<EXTERNAL>::android::Parcel::readInt32
+0x4116c		external	<EXTERNAL>::android::String8::setTo
+0x41170		external	<EXTERNAL>::android::RefBase::RefBase
+0x41174		external	<EXTERNAL>::sched_yield
+0x41178		external	<EXTERNAL>::android::String16::~String16
+0x4117c		external	<EXTERNAL>::__dynamic_cast
+0x41180		external	<EXTERNAL>::android::BBinder::attachObject
+0x41184		external	<EXTERNAL>::android::CallStack::dump
+0x41188		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x4118c		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x41190		external	<EXTERNAL>::android::ProcessCallStack::~ProcessCallStack
+0x41194		external	<EXTERNAL>::mxmlFindElement
+0x41198		external	<EXTERNAL>::operator.new
+0x4119c		external	<EXTERNAL>::android::ProcessCallStack::update
+0x411a0		external	<EXTERNAL>::android::IPCThreadState::joinThreadPool
+0x411a4		external	<EXTERNAL>::pthread_cond_init
+0x411a8		external	<EXTERNAL>::android::SortedVectorImpl::operator=
+0x411ac		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x411b0		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x411b4		external	<EXTERNAL>::android::Parcel::Parcel
+0x411b8		external	<EXTERNAL>::android::IInterface::IInterface
+0x411bc		external	<EXTERNAL>::std::__throw_logic_error
+0x411c0		external	<EXTERNAL>::pthread_cond_destroy
+0x411c4		external	<EXTERNAL>::operator.delete[]
+0x411c8		external	<EXTERNAL>::sem_init
+0x411cc		external	<EXTERNAL>::android::BBinder::BBinder
+0x411d0		external	<EXTERNAL>::android::IBinder::checkSubclass
+0x411d4		external	<EXTERNAL>::signal
+0x411d8		external	<EXTERNAL>::__cxa_end_cleanup
+0x411dc		external	<EXTERNAL>::android::CallStack::CallStack
+0x411e0		external	<EXTERNAL>::pthread_create
+0x411e4		external	<EXTERNAL>::fopen64
+0x411e8		external	<EXTERNAL>::android::String8::append
+0x411ec		external	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x411f0		external	<EXTERNAL>::android::BBinder::linkToDeath
+0x411f4		external	<EXTERNAL>::android::BBinder::onTransact
+0x411f8		external	<EXTERNAL>::android::IBinder::remoteBinder
+0x411fc		external	<EXTERNAL>::android::String8::clear
+0x41200		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x41204		external	<EXTERNAL>::snprintf
+0x41208		external	<EXTERNAL>::android::BBinder::localBinder
+0x4120c		external	<EXTERNAL>::sem_post
+0x41210		external	<EXTERNAL>::android::Parcel::writeCString
+0x41214		external	<EXTERNAL>::android::String8::setTo
+0x41218		external	<EXTERNAL>::android::BBinder::dump
+0x4121c		external	<EXTERNAL>::android::VectorImpl::replaceAt
+0x41220		external	<EXTERNAL>::strlen
+0x41224		external	<EXTERNAL>::__cxa_end_catch
+0x41228		external	<EXTERNAL>::android::RefBase::decStrong
+0x4122c		external	<EXTERNAL>::__gxx_personality_v0
+0x41230		external	<EXTERNAL>::sigaction
+0x41234		external	<EXTERNAL>::android::IPCThreadState::getCallingPid
+0x41238		external	<EXTERNAL>::__cxa_pure_virtual
+0x4123c		external	<EXTERNAL>::__cxa_begin_catch
+0x41240		external	<EXTERNAL>::sem_destroy
+0x41244		external	<EXTERNAL>::gettimeofday
+0x41248		external	<EXTERNAL>::android::RefBase::~RefBase
+0x4124c		external	<EXTERNAL>::__libc_start_main
+0x41250		external	<EXTERNAL>::android::Parcel::readCString
+0x41254		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x41258		external	<EXTERNAL>::android::VectorImpl::clear
+0x4125c		external	<EXTERNAL>::android::String8::String8
+0x41260		external	<EXTERNAL>::android::BBinder::pingBinder
+0x41264		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x41268		external	<EXTERNAL>::android::BBinder::findObject
+0x4126c		external	<EXTERNAL>::strzcmp16
+0x41270		external	<EXTERNAL>::android::Parcel::read
+0x41274		external	libgcc_s.so.1::__aeabi_ldivmod
+0x41278		external	<EXTERNAL>::android::Parcel::~Parcel

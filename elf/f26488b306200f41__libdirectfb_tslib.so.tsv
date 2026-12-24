@@ -1,0 +1,104 @@
+address	line	status	symbol
+0x10e74	1	ok	_DT_INIT
+0x10e94	8	ok	<EXTERNAL>::dfb_layer_at_translated
+0x10ea0	15	ok	<EXTERNAL>::dfb_layer_screen
+0x10eac	22	ok	<EXTERNAL>::direct_thread_destroy
+0x10ec4	29	ok	<EXTERNAL>::ts_read_mt
+0x10ed0	36	ok	<EXTERNAL>::fclose
+0x10edc	45	ok	<EXTERNAL>::getenv
+0x10ee8	54	ok	<EXTERNAL>::system
+0x10ef4	63	ok	<EXTERNAL>::calloc
+0x10f00	72	ok	<EXTERNAL>::direct_thread_cancel
+0x10f0c	79	ok	<EXTERNAL>::fopen
+0x10f18	88	ok	<EXTERNAL>::ts_close
+0x10f24	95	ok	<EXTERNAL>::memset
+0x10f30	104	ok	<EXTERNAL>::direct_thread_join
+0x10f3c	111	ok	<EXTERNAL>::fsync
+0x10f48	120	ok	<EXTERNAL>::dfb_screen_get_screen_size
+0x10f54	127	ok	<EXTERNAL>::direct_messages_error
+0x10f60	134	ok	<EXTERNAL>::free
+0x10f7c	141	ok	<EXTERNAL>::direct_thread_create
+0x10f88	148	ok	<EXTERNAL>::ts_config
+0x10f94	155	ok	<EXTERNAL>::ioctl
+0x10fa0	164	ok	<EXTERNAL>::ts_read
+0x10fac	171	ok	<EXTERNAL>::dfb_input_dispatch
+0x10fb8	178	ok	<EXTERNAL>::memcpy
+0x10fc4	187	ok	<EXTERNAL>::ts_open
+0x10fd0	194	ok	<EXTERNAL>::direct_thread_sleep
+0x10fdc	201	ok	<EXTERNAL>::strcpy
+0x10fe8	210	ok	<EXTERNAL>::printf
+0x10ff4	219	ok	<EXTERNAL>::raise
+0x11000	228	ok	<EXTERNAL>::direct_calloc
+0x1101c	235	ok	<EXTERNAL>::direct_messages_warn
+0x11028	242	ok	<EXTERNAL>::direct_strdup
+0x11034	249	ok	<EXTERNAL>::fwrite
+0x11040	258	ok	<EXTERNAL>::malloc
+0x1104c	267	ok	<EXTERNAL>::ts_fd
+0x11058	274	ok	<EXTERNAL>::puts
+0x11064	283	ok	<EXTERNAL>::snprintf
+0x11070	292	ok	<EXTERNAL>::fread
+0x1107c	301	ok	<EXTERNAL>::direct_thread_testcancel
+0x11088	308	ok	<EXTERNAL>::strcmp
+0x11094	317	ok	<EXTERNAL>::__cxa_finalize
+0x110b0	324	ok	directfb_tslib_dtor
+0x110cc	331	ok	directfb_tslib_ctor
+0x110f8	338	ok	FUN_000110f8
+0x1111c	345	ok	FUN_0001111c
+0x11148	351	ok	FUN_00011148
+0x1117c	357	ok	_FINI_0
+0x111bc	368	ok	_INIT_0
+0x111f4	374	ok	FUN_000111f4
+0x1121c	385	ok	FUN_0001121c
+0x11284	406	ok	FUN_00011284
+0x114cc	501	ok	FUN_000114cc
+0x1150c	522	ok	FUN_0001150c
+0x12400	543	ok	FUN_00012400
+0x12890	738	ok	FUN_00012890
+0x12b4c	787	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::dfb_layer_at_translated
+0x25004		external	<EXTERNAL>::dfb_layer_screen
+0x25008		external	<EXTERNAL>::direct_thread_destroy
+0x2500c		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x25010		external	<EXTERNAL>::__gmon_start__
+0x25014		external	<EXTERNAL>::ts_read_mt
+0x25018		external	<EXTERNAL>::fclose
+0x2501c		external	<EXTERNAL>::getenv
+0x25020		external	<EXTERNAL>::system
+0x25024		external	<EXTERNAL>::calloc
+0x25028		external	<EXTERNAL>::direct_thread_cancel
+0x2502c		external	<EXTERNAL>::fopen
+0x25030		external	<EXTERNAL>::ts_close
+0x25034		external	<EXTERNAL>::memset
+0x2503c		external	<EXTERNAL>::direct_thread_join
+0x25040		external	<EXTERNAL>::fsync
+0x25044		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x25048		external	<EXTERNAL>::dfb_screen_get_screen_size
+0x2504c		external	<EXTERNAL>::direct_messages_error
+0x25050		external	<EXTERNAL>::free
+0x25054		external	<EXTERNAL>::direct_modules_register
+0x25058		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2505c		external	<EXTERNAL>::direct_thread_create
+0x25060		external	<EXTERNAL>::ts_config
+0x25064		external	<EXTERNAL>::ioctl
+0x25068		external	<EXTERNAL>::ts_read
+0x2506c		external	<EXTERNAL>::dfb_input_dispatch
+0x25070		external	<EXTERNAL>::memcpy
+0x25074		external	<EXTERNAL>::ts_open
+0x25078		external	<EXTERNAL>::direct_thread_sleep
+0x2507c		external	<EXTERNAL>::strcpy
+0x25080		external	<EXTERNAL>::printf
+0x25084		external	<EXTERNAL>::raise
+0x25088		external	<EXTERNAL>::direct_calloc
+0x2508c		external	<EXTERNAL>::direct_modules_unregister
+0x25090		external	<EXTERNAL>::direct_messages_warn
+0x25094		external	<EXTERNAL>::direct_strdup
+0x25098		external	<EXTERNAL>::fwrite
+0x2509c		external	<EXTERNAL>::malloc
+0x250a4		external	<EXTERNAL>::ts_fd
+0x250a8		external	<EXTERNAL>::puts
+0x250b0		external	<EXTERNAL>::snprintf
+0x250b4		external	<EXTERNAL>::fread
+0x250b8		external	<EXTERNAL>::direct_thread_testcancel
+0x250bc		external	<EXTERNAL>::strcmp
+0x250c0		external	<EXTERNAL>::__cxa_finalize
+0x250c4		external	<EXTERNAL>::direct_free

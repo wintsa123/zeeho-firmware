@@ -1,0 +1,290 @@
+address	line	status	symbol
+0x14428	1	ok	_DT_INIT
+0x14448	8	ok	<EXTERNAL>::signal
+0x14454	17	ok	<EXTERNAL>::QString::toLocal8Bit_helper
+0x14460	24	ok	<EXTERNAL>::QObject::eventFilter
+0x1446c	31	ok	<EXTERNAL>::QObject::childEvent
+0x14478	38	ok	<EXTERNAL>::spappframework::ImplicitRuleManager::self
+0x14484	45	ok	<EXTERNAL>::free
+0x14490	52	ok	<EXTERNAL>::qFlagLocation
+0x1449c	59	ok	<EXTERNAL>::QTextStream::operator<<
+0x144a8	66	ok	<EXTERNAL>::QVariant::QVariant
+0x144b4	73	ok	<EXTERNAL>::QVariant::toString
+0x144c0	80	ok	<EXTERNAL>::QObject::qt_metacall
+0x144cc	87	ok	<EXTERNAL>::DataDefault::initDataDefault
+0x144d8	94	ok	<EXTERNAL>::QApplication::QApplication
+0x144e4	102	ok	<EXTERNAL>::__gxx_personality_v0
+0x144f0	109	ok	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x144fc	116	ok	<EXTERNAL>::QObject::disconnectNotify
+0x14508	123	ok	<EXTERNAL>::exit
+0x14514	130	ok	<EXTERNAL>::QObject::disconnect
+0x14520	137	ok	<EXTERNAL>::backtrace_symbols
+0x1452c	144	ok	<EXTERNAL>::QTextStream::operator<<
+0x14538	151	ok	<EXTERNAL>::SvcControl::SvcControl
+0x14544	158	ok	<EXTERNAL>::perror
+0x14550	165	ok	<EXTERNAL>::QVariant::~QVariant
+0x1455c	172	ok	<EXTERNAL>::QString::fromAscii_helper
+0x14568	179	ok	<EXTERNAL>::FirstFrameMonitor::releaseInstance
+0x14574	186	ok	<EXTERNAL>::prctl
+0x14580	195	ok	<EXTERNAL>::QMessageLogger::debug
+0x1458c	202	ok	<EXTERNAL>::QObject::customEvent
+0x14598	209	ok	<EXTERNAL>::operator.delete
+0x145a4	216	ok	<EXTERNAL>::QTextCodec::setCodecForLocale
+0x145b0	223	ok	<EXTERNAL>::memset
+0x145bc	232	ok	<EXTERNAL>::QObject::timerEvent
+0x145c8	239	ok	<EXTERNAL>::QArrayData::deallocate
+0x145d4	246	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x145e0	253	ok	<EXTERNAL>::abort
+0x145ec	260	ok	<EXTERNAL>::QTimer::QTimer
+0x145f8	267	ok	<EXTERNAL>::std::terminate
+0x14604	274	ok	<EXTERNAL>::DataSaveControl::readSettingData
+0x14610	281	ok	<EXTERNAL>::QTextStream::operator<<
+0x1461c	288	ok	<EXTERNAL>::SvcControl::stop
+0x14628	295	ok	<EXTERNAL>::QString::chop
+0x14634	302	ok	<EXTERNAL>::qt_message_output
+0x14640	309	ok	<EXTERNAL>::QTextStream::operator<<
+0x1464c	316	ok	<EXTERNAL>::backtrace
+0x14658	323	ok	<EXTERNAL>::QApplication::exec
+0x14664	330	ok	<EXTERNAL>::__android_log_write
+0x14670	337	ok	<EXTERNAL>::QObject::deleteLater
+0x1467c	344	ok	<EXTERNAL>::QTextCodec::codecForName
+0x14688	351	ok	<EXTERNAL>::SvcControl::isResumeMode
+0x14694	358	ok	<EXTERNAL>::operator.delete
+0x146a0	365	ok	<EXTERNAL>::QApplication::~QApplication
+0x146ac	372	ok	<EXTERNAL>::qt_assert
+0x146b8	379	ok	<EXTERNAL>::SvcControl::exeStage
+0x146c4	386	ok	<EXTERNAL>::operator.new
+0x146d0	395	ok	<EXTERNAL>::spappframework::ActivityManager::runDefaultActivty
+0x146dc	402	ok	<EXTERNAL>::SysLanguage::exeLanguage
+0x146e8	409	ok	<EXTERNAL>::QString::endsWith
+0x146f4	416	ok	<EXTERNAL>::__cxa_begin_catch
+0x14700	423	ok	<EXTERNAL>::sigaction
+0x1470c	432	ok	<EXTERNAL>::QObject::QObject
+0x14718	439	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x14724	446	ok	<EXTERNAL>::spappframework::ActivityManager::self
+0x14730	453	ok	<EXTERNAL>::QTimer::start
+0x1473c	460	ok	<EXTERNAL>::QObject::connect
+0x14748	467	ok	<EXTERNAL>::BaseControl::getInstance
+0x14754	474	ok	<EXTERNAL>::fwrite
+0x14760	483	ok	<EXTERNAL>::FirstFrameMonitor::getInstance
+0x1476c	490	ok	<EXTERNAL>::__cxa_end_catch
+0x14778	497	ok	<EXTERNAL>::QObject::qt_metacast
+0x14784	504	ok	<EXTERNAL>::strlen
+0x14790	513	ok	<EXTERNAL>::nice
+0x1479c	522	ok	<EXTERNAL>::QTextStream::operator<<
+0x147a8	529	ok	<EXTERNAL>::QVariant::QVariant
+0x147b4	536	ok	<EXTERNAL>::strcmp
+0x147c0	545	ok	<EXTERNAL>::QVariant::toBool
+0x147cc	552	ok	<EXTERNAL>::QObject::~QObject
+0x147d8	559	ok	<EXTERNAL>::spappframework::UIManager::setRightDrive
+0x147e4	566	ok	<EXTERNAL>::QObject::connectNotify
+0x147f0	573	ok	<EXTERNAL>::__cxa_end_cleanup
+0x147fc	580	ok	<EXTERNAL>::QByteArray::reallocData
+0x14808	587	ok	<EXTERNAL>::DataSaveControl::initQSettingPath
+0x14814	594	ok	<EXTERNAL>::QObject::event
+0x14820	601	ok	<EXTERNAL>::QByteArray::QByteArray
+0x1482c	608	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x14838	615	ok	<EXTERNAL>::qInstallMessageHandler
+0x14844	622	ok	<EXTERNAL>::__libc_start_main
+0x1485c	629	ok	<EXTERNAL>::spappframework::ModuleManager::self
+0x14868	636	ok	_start
+0x14898	647	ok	FUN_00014898
+0x148bc	654	ok	FUN_000148bc
+0x148e0	660	ok	FUN_000148e0
+0x1490c	666	ok	_FINI_0
+0x14924	676	ok	_INIT_0
+0x14928	682	ok	QMessageLogContext::QMessageLogContext
+0x14964	695	ok	QMessageLogger::QMessageLogger
+0x14994	704	ok	QLatin1Char::QLatin1Char
+0x149b4	711	ok	QLatin1Char::unicode
+0x149ce	717	ok	QChar::QChar
+0x149f2	731	ok	QtPrivate::RefCount::deref
+0x14a2e	750	ok	QByteArray::~QByteArray
+0x14a60	762	ok	QString::fromUtf8
+0x14a98	772	ok	QString::~QString
+0x14aca	784	ok	QTextCodec::codecForName
+0x14b14	796	ok	QDebug::Stream::~Stream
+0x14b38	804	ok	QDebug::~QDebug
+0x14c10	844	ok	QDebug::maybeSpace
+0x14c38	853	ok	QDebug::operator<<
+0x14c90	868	ok	main
+0x14f20	928	ok	QBasicAtomicInteger<int>::load
+0x14f3c	934	ok	QBasicAtomicInteger<int>::deref
+0x14f56	943	ok	QTypedArrayData<char>::deallocate
+0x14f70	950	ok	QTypedArrayData<unsigned_short>::deallocate
+0x14f8a	957	ok	QBasicAtomicOps<4>::deref<int>
+0x14fc8	972	ok	qt_noop
+0x14fd8	978	ok	QtSharedPointer::ExternalRefCountData::~ExternalRefCountData
+0x15044	997	ok	QtSharedPointer::ExternalRefCountData::destroy
+0x1505c	1004	ok	QtSharedPointer::ExternalRefCountData::operator.delete
+0x15074	1012	ok	MainStart::MainStart
+0x15104	1028	ok	MainStart::~MainStart
+0x15184	1044	ok	MainStart::start
+0x1529c	1079	ok	QSharedPointer<spappframework::ImplicitRuleManager>::~QSharedPointer
+0x152b4	1088	ok	QSharedPointer<spappframework::ModuleManager>::~QSharedPointer
+0x152cc	1097	ok	QSharedPointer<spappframework::ActivityManager>::~QSharedPointer
+0x152e4	1106	ok	QSharedPointer<spappframework::ImplicitRuleManager>::deref
+0x152fe	1115	ok	QSharedPointer<spappframework::ModuleManager>::deref
+0x15318	1124	ok	QSharedPointer<spappframework::ActivityManager>::deref
+0x15332	1133	ok	QSharedPointer<spappframework::ImplicitRuleManager>::deref
+0x1538c	1153	ok	QSharedPointer<spappframework::ModuleManager>::deref
+0x153e6	1173	ok	QSharedPointer<spappframework::ActivityManager>::deref
+0x15440	1193	ok	QArrayData::sharedNull
+0x15460	1199	ok	QString::QString
+0x1547c	1209	ok	QDebug::operator<<
+0x154c0	1226	ok	QDebug::operator<<
+0x154fa	1239	ok	SysConfig::SysConfig
+0x15514	1247	ok	SysConfig::~SysConfig
+0x1552a	1253	ok	SysConfig::exeDisConfig
+0x15548	1261	ok	SysConfig::exeLanguage
+0x15690	1292	ok	SysConfig::exeLayout
+0x157bc	1322	ok	QTypedArrayData<unsigned_short>::sharedNull
+0x157ca	1331	ok	QString::QString
+0x15800	1348	ok	QObject::disconnect
+0x15824	1358	ok	QTimer::setSingleShot
+0x15848	1365	ok	SystemStartup::d_func
+0x15864	1374	ok	SystemStartupPrivate::SystemStartupPrivate
+0x15894	1385	ok	SystemStartupPrivate::~SystemStartupPrivate
+0x15924	1407	ok	SystemStartupPrivate::_stageReady
+0x15954	1419	ok	SystemStartupPrivate::_startupSvcThread
+0x159ec	1437	ok	SystemStartupPrivate::directStageReady
+0x15a0a	1444	ok	SystemStartupPrivate::normalStageReady
+0x15a20	1450	ok	SystemStartupPrivate::_exeSvcFinished
+0x15ae0	1472	ok	SystemStartup::SystemStartup
+0x15bd8	1515	ok	SystemStartup::~SystemStartup
+0x15c0c	1526	ok	SystemStartup::~SystemStartup
+0x15c2c	1534	ok	SystemStartup::bgStart
+0x15fc0	1657	ok	SystemStartup::directStart
+0x16154	1717	ok	FUN_00016154
+0x161c8	1741	ok	SystemStartup::metaObject
+0x16208	1760	ok	SystemStartup::qt_metacast
+0x16250	1777	ok	SystemStartup::qt_metacall
+0x162c0	1802	ok	QScopedPointer<QObjectData,QScopedPointerDeleter<QObjectData>>::operator->
+0x162fc	1814	ok	FUN_000162fc
+0x16314	1826	ok	QScopedPointer<SystemStartupPrivate,QScopedPointerDeleter<SystemStartupPrivate>>::QScopedPointer
+0x16332	1836	ok	QScopedPointer<SystemStartupPrivate,QScopedPointerDeleter<SystemStartupPrivate>>::~QScopedPointer
+0x16350	1845	ok	QScopedPointer<SystemStartupPrivate,QScopedPointerDeleter<SystemStartupPrivate>>::operator->
+0x1638c	1857	ok	QSharedPointer<spappframework::ActivityManager>::operator->
+0x163a4	1868	ok	QSharedPointer<spappframework::ModuleManager>::operator->
+0x163bc	1879	ok	QSharedPointer<spappframework::Module>::~QSharedPointer
+0x163d4	1888	ok	QSharedPointer::operator.cast.to.*
+0x163f8	1905	ok	QSharedPointer<spappframework::Module>::operator->
+0x16410	1915	ok	QScopedPointer<SystemStartupPrivate,QScopedPointerDeleter<SystemStartupPrivate>>::data
+0x16428	1923	ok	QScopedPointerDeleter<SystemStartupPrivate>::cleanup
+0x1644c	1933	ok	QSharedPointer<spappframework::ActivityManager>::data
+0x16464	1941	ok	QSharedPointer<spappframework::ModuleManager>::data
+0x1647c	1949	ok	QSharedPointer<spappframework::Module>::deref
+0x16496	1957	ok	QSharedPointer<spappframework::Module>::isNull
+0x164b8	1967	ok	QSharedPointer<spappframework::Module>::data
+0x164d0	1974	ok	QSharedPointer<spappframework::Module>::deref
+0x1652a	1994	ok	QtPrivate::RefCount::isSharable
+0x1654e	2003	ok	QtPrivate::RefCount::isShared
+0x1657c	2019	ok	QArrayData::data
+0x165cc	2031	ok	QArrayData::detachFlags
+0x1661c	2050	ok	QByteArray::data
+0x1663e	2060	ok	QByteArray::detach
+0x16690	2082	ok	QString::size
+0x166aa	2088	ok	QString::toLocal8Bit
+0x166d6	2101	ok	QString::constData
+0x166f4	2110	ok	FUN_000166f4
+0x16788	2140	ok	installLogcatMessageHandler
+0x167c4	2151	ok	QFlags<QArrayData::AllocationOption>::operator|=
+0x167e8	2160	ok	QTypedArrayData<char>::data
+0x16802	2169	ok	QTypedArrayData<unsigned_short>::data
+0x1681c	2178	ok	QDebug::operator<<
+0x16842	2188	ok	QDebug::operator<<
+0x16868	2198	ok	FUN_00016868
+0x16940	2224	ok	FUN_00016940
+0x16ff4	2399	ok	init_sig
+0x1710c	2434	ok	__libc_csu_init
+0x1714c	2451	ok	__libc_csu_fini
+0x17150	2457	ok	_DT_FINI
+0x37018		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x37020		external	<EXTERNAL>::__gmon_start__
+0x37028		external	<EXTERNAL>::abort
+0x3702c		external	<EXTERNAL>::QApplication::~QApplication
+0x37030		external	<EXTERNAL>::signal
+0x37034		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x37038		external	<EXTERNAL>::QObject::deleteLater
+0x3703c		external	<EXTERNAL>::SvcControl::exeStage
+0x37040		external	<EXTERNAL>::perror
+0x37044		external	<EXTERNAL>::operator.new
+0x37048		external	<EXTERNAL>::qFlagLocation
+0x3704c		external	<EXTERNAL>::QArrayData::deallocate
+0x37050		external	<EXTERNAL>::spappframework::UIManager::setRightDrive
+0x37054		external	<EXTERNAL>::__cxa_begin_catch
+0x37058		external	<EXTERNAL>::free
+0x3705c		external	<EXTERNAL>::__gxx_personality_v0
+0x37060		external	<EXTERNAL>::QObject::disconnect
+0x37064		external	<EXTERNAL>::QObject::~QObject
+0x37068		external	<EXTERNAL>::QString::toLocal8Bit_helper
+0x3706c		external	<EXTERNAL>::spappframework::ImplicitRuleManager::self
+0x37070		external	<EXTERNAL>::QTextStream::~QTextStream
+0x37074		external	<EXTERNAL>::operator.delete
+0x37078		external	<EXTERNAL>::SysLanguage::exeLanguage
+0x3707c		external	<EXTERNAL>::QVariant::toBool
+0x37080		external	<EXTERNAL>::strlen
+0x37084		external	<EXTERNAL>::QTextStream::operator<<
+0x37088		external	<EXTERNAL>::QTimer::start
+0x3708c		external	<EXTERNAL>::prctl
+0x37090		external	<EXTERNAL>::QTextCodec::codecForName
+0x37094		external	<EXTERNAL>::QObject::childEvent
+0x37098		external	<EXTERNAL>::QTimer::QTimer
+0x3709c		external	<EXTERNAL>::DataSaveControl::initQSettingPath
+0x370a0		external	<EXTERNAL>::DataSaveControl::readSettingData
+0x370a4		external	<EXTERNAL>::QString::fromAscii_helper
+0x370a8		external	<EXTERNAL>::QString::fromUtf8_helper
+0x370ac		external	<EXTERNAL>::QObject::timerEvent
+0x370b0		external	<EXTERNAL>::memset
+0x370b4		external	<EXTERNAL>::QVariant::QVariant
+0x370b8		external	<EXTERNAL>::QByteArray::reallocData
+0x370bc		external	<EXTERNAL>::QByteArray::QByteArray
+0x370c0		external	<EXTERNAL>::QVariant::~QVariant
+0x370c4		external	<EXTERNAL>::QObject::qt_metacast
+0x370c8		external	<EXTERNAL>::spappframework::ModuleManager::self
+0x370cc		external	<EXTERNAL>::QObject::customEvent
+0x370d0		external	<EXTERNAL>::backtrace_symbols
+0x370d4		external	<EXTERNAL>::nice
+0x370d8		external	<EXTERNAL>::operator.delete
+0x370dc		external	<EXTERNAL>::QObject::eventFilter
+0x370e0		external	<EXTERNAL>::DataDefault::initDataDefault
+0x370e4		external	<EXTERNAL>::SvcControl::isResumeMode
+0x370e8		external	<EXTERNAL>::BaseControl::getInstance
+0x370ec		external	<EXTERNAL>::qInstallMessageHandler
+0x370f0		external	<EXTERNAL>::spappframework::ActivityManager::self
+0x370f4		external	<EXTERNAL>::QTextStream::operator<<
+0x370f8		external	<EXTERNAL>::QObject::connect
+0x370fc		external	<EXTERNAL>::sigaction
+0x37100		external	<EXTERNAL>::QObject::QObject
+0x37104		external	<EXTERNAL>::__libc_start_main
+0x37108		external	<EXTERNAL>::std::terminate
+0x3710c		external	<EXTERNAL>::QString::endsWith
+0x37110		external	<EXTERNAL>::__android_log_write
+0x37114		external	<EXTERNAL>::QMessageLogger::debug
+0x37118		external	<EXTERNAL>::QObject::connectNotify
+0x3711c		external	<EXTERNAL>::QTextCodec::setCodecForLocale
+0x37120		external	<EXTERNAL>::QTextStream::operator<<
+0x37124		external	<EXTERNAL>::SvcControl::stop
+0x37128		external	<EXTERNAL>::fwrite
+0x3712c		external	<EXTERNAL>::__cxa_end_cleanup
+0x37130		external	<EXTERNAL>::FirstFrameMonitor::releaseInstance
+0x37134		external	<EXTERNAL>::exit
+0x37138		external	<EXTERNAL>::QObject::disconnectNotify
+0x3713c		external	<EXTERNAL>::QObject::qt_metacall
+0x37140		external	<EXTERNAL>::QApplication::exec
+0x37144		external	<EXTERNAL>::qt_message_output
+0x37148		external	<EXTERNAL>::FirstFrameMonitor::getInstance
+0x3714c		external	<EXTERNAL>::QString::chop
+0x37150		external	<EXTERNAL>::qt_assert
+0x37154		external	<EXTERNAL>::QTextStream::operator<<
+0x37158		external	<EXTERNAL>::strcmp
+0x3715c		external	<EXTERNAL>::QTextStream::operator<<
+0x37160		external	<EXTERNAL>::__cxa_end_catch
+0x37164		external	<EXTERNAL>::spappframework::ActivityManager::runDefaultActivty
+0x37168		external	<EXTERNAL>::QVariant::QVariant
+0x3716c		external	<EXTERNAL>::QVariant::toString
+0x37170		external	<EXTERNAL>::QObject::event
+0x37174		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x37178		external	<EXTERNAL>::backtrace
+0x3717c		external	<EXTERNAL>::SvcControl::SvcControl
+0x37180		external	<EXTERNAL>::QApplication::QApplication

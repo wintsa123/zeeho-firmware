@@ -1,0 +1,160 @@
+address	line	status	symbol
+0x12c28	1	ok	_DT_INIT
+0x12c48	8	ok	<EXTERNAL>::Parameter::read
+0x12c54	15	ok	<EXTERNAL>::video::VideoDecoder::~VideoDecoder
+0x12c6c	22	ok	video::ServerDecoder::ServerDecoder
+0x12c78	30	ok	<EXTERNAL>::Parameter::Parameter
+0x12c84	37	ok	<EXTERNAL>::TransCaller::stall
+0x12c90	44	ok	VideoUiRenderService::~VideoUiRenderService
+0x12c9c	51	ok	<EXTERNAL>::TransCaller::TransCaller
+0x12ca8	59	ok	<EXTERNAL>::video::VideoRender::VideoRender
+0x12cb4	66	ok	<EXTERNAL>::video::VideoRender::init
+0x12cc0	73	ok	<EXTERNAL>::Parameter::writeByte
+0x12ccc	80	ok	<EXTERNAL>::memset
+0x12cd8	89	ok	<EXTERNAL>::Parameter::writeUint
+0x12ce4	96	ok	video::ServerDecoder::~ServerDecoder
+0x12cf0	103	ok	<EXTERNAL>::video::VideoUiRender::~VideoUiRender
+0x12cfc	110	ok	<EXTERNAL>::Parameter::writeString
+0x12d08	117	ok	<EXTERNAL>::free
+0x12d14	124	ok	video::ServerUiRender::ServerUiRender
+0x12d20	133	ok	<EXTERNAL>::Parameter::write
+0x12d2c	140	ok	<EXTERNAL>::__gxx_personality_v0
+0x12d38	147	ok	<EXTERNAL>::video::VideoRender::deInit
+0x12d44	154	ok	video::ServerUiRender::~ServerUiRender
+0x12d50	161	ok	<EXTERNAL>::video::VideoRender::initCheck
+0x12d5c	168	ok	<EXTERNAL>::Parameter::readInt
+0x12d68	175	ok	video::ServerRender::ServerRender
+0x12d74	182	ok	<EXTERNAL>::video::VideoUiRender::init
+0x12d80	189	ok	<EXTERNAL>::video::VideoDecoder::init
+0x12d8c	196	ok	<EXTERNAL>::video::VideoRender::~VideoRender
+0x12d98	203	ok	<EXTERNAL>::__cxa_end_cleanup
+0x12da4	210	ok	<EXTERNAL>::Parameter::writeInt
+0x12db0	217	ok	<EXTERNAL>::printf
+0x12dbc	226	ok	<EXTERNAL>::TransCaller::run
+0x12dc8	233	ok	<EXTERNAL>::video::VideoUiRender::VideoUiRender
+0x12dd4	241	ok	VideoRenderService::~VideoRenderService
+0x12de0	248	ok	<EXTERNAL>::Parameter::readByte
+0x12dec	255	ok	video::ServerRender::~ServerRender
+0x12df8	262	ok	<EXTERNAL>::Parameter::readLongLong
+0x12e04	269	ok	<EXTERNAL>::LogPrint
+0x12e10	276	ok	<EXTERNAL>::video::VideoDecoder::initCheck
+0x12e1c	283	ok	<EXTERNAL>::operator.delete
+0x12e28	290	ok	<EXTERNAL>::operator.new
+0x12e34	299	ok	VideoDecoderService::~VideoDecoderService
+0x12e40	306	ok	<EXTERNAL>::video::VideoUiRender::initCheck
+0x12e4c	313	ok	<EXTERNAL>::strcmp
+0x12e58	322	ok	<EXTERNAL>::video::VideoDecoder::VideoDecoder
+0x12e64	329	ok	<EXTERNAL>::__cxa_finalize
+0x12e70	336	ok	entry
+0x12e94	343	ok	FUN_00012e94
+0x12ec0	349	ok	FUN_00012ec0
+0x12ef4	355	ok	_FINI_0
+0x12f34	366	ok	_INIT_0
+0x12f38	372	ok	video::ServerDecoder::~ServerDecoder
+0x12f64	382	ok	video::ServerDecoder::~ServerDecoder
+0x12f6c	389	ok	video::ServerDecoder::~ServerDecoder
+0x12f80	397	ok	video::ServerDecoder::~ServerDecoder
+0x12f88	404	ok	video::ServerDecoder::transform
+0x13280	533	ok	video::ServerDecoder::ServerDecoder
+0x132bc	545	ok	video::ServerRender::~ServerRender
+0x132dc	553	ok	video::ServerRender::~ServerRender
+0x132e4	560	ok	video::ServerRender::~ServerRender
+0x132f8	568	ok	video::ServerRender::~ServerRender
+0x13300	575	ok	video::ServerRender::transform
+0x13928	776	ok	video::ServerRender::transform
+0x13930	783	ok	video::ServerRender::ServerRender
+0x13960	796	ok	video::ServerUiRender::~ServerUiRender
+0x13980	804	ok	video::ServerUiRender::~ServerUiRender
+0x13988	811	ok	video::ServerUiRender::~ServerUiRender
+0x1399c	819	ok	video::ServerUiRender::~ServerUiRender
+0x139a4	826	ok	video::ServerUiRender::transform
+0x13c84	846	ok	video::ServerUiRender::transform
+0x13c8c	853	ok	video::ServerUiRender::ServerUiRender
+0x13cbc	865	ok	VideoDecoderService::name
+0x13cc8	871	ok	VideoDecoderService::~VideoDecoderService
+0x13cf4	883	ok	VideoDecoderService::~VideoDecoderService
+0x13d08	892	ok	VideoDecoderService::destroyCallee
+0x13d54	906	ok	VideoDecoderService::createCallee
+0x13e6c	940	ok	VideoDecoderService::VideoDecoderService
+0x13eb4	955	ok	VideoRenderService::name
+0x13ec0	961	ok	VideoRenderService::destroyCallee
+0x13ecc	973	ok	VideoRenderService::~VideoRenderService
+0x13efc	985	ok	VideoRenderService::~VideoRenderService
+0x13f10	993	ok	VideoRenderService::createCallee
+0x14074	1032	ok	VideoRenderService::VideoRenderService
+0x140bc	1046	ok	VideoUiRenderService::name
+0x140c8	1052	ok	VideoUiRenderService::destroyCallee
+0x140d4	1064	ok	VideoUiRenderService::~VideoUiRenderService
+0x14100	1076	ok	VideoUiRenderService::~VideoUiRenderService
+0x14114	1085	ok	VideoUiRenderService::createCallee
+0x1421c	1117	ok	VideoUiRenderService::VideoUiRenderService
+0x14264	1132	ok	_DT_FINI
+0x26000		external	<EXTERNAL>::Parameter::read
+0x26008		external	<EXTERNAL>::video::VideoRender::getDispFbAnchor
+0x2600c		external	<EXTERNAL>::video::VideoRender::getContrast
+0x26010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x26014		external	<EXTERNAL>::video::VideoDecoder::~VideoDecoder
+0x26018		external	<EXTERNAL>::__gmon_start__
+0x2601c		external	<EXTERNAL>::Parameter::Parameter
+0x26020		external	<EXTERNAL>::TransCaller::stall
+0x26024		external	<EXTERNAL>::video::VideoDecoder::setEndOfStream
+0x26028		external	<EXTERNAL>::TransCaller::TransCaller
+0x2602c		external	<EXTERNAL>::video::VideoRender::VideoRender
+0x26034		external	<EXTERNAL>::video::VideoRender::init
+0x26038		external	<EXTERNAL>::video::VideoDecoder::getVersion
+0x2603c		external	<EXTERNAL>::Parameter::writeByte
+0x26040		external	<EXTERNAL>::memset
+0x26044		external	<EXTERNAL>::Parameter::writeUint
+0x26048		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2604c		external	<EXTERNAL>::video::VideoUiRender::~VideoUiRender
+0x26050		external	<EXTERNAL>::Parameter::writeString
+0x26054		external	<EXTERNAL>::free
+0x2605c		external	<EXTERNAL>::Parameter::write
+0x26060		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x26064		external	<EXTERNAL>::video::VideoRender::getHue
+0x26068		external	<EXTERNAL>::video::VideoDecoder::clearOutFrame
+0x2606c		external	<EXTERNAL>::__gxx_personality_v0
+0x26070		external	<EXTERNAL>::video::VideoRender::getSaturation
+0x26074		external	<EXTERNAL>::Callee::transform
+0x26078		external	<EXTERNAL>::video::VideoRender::deInit
+0x2607c		external	<EXTERNAL>::Callee::transform
+0x26080		external	<EXTERNAL>::video::VideoRender::initCheck
+0x26084		external	<EXTERNAL>::video::VideoRender::putFrame
+0x26088		external	<EXTERNAL>::video::VideoDecoder::configFrameBuffer
+0x2608c		external	<EXTERNAL>::Parameter::readInt
+0x26090		external	<EXTERNAL>::video::VideoRender::getVersion
+0x26094		external	<EXTERNAL>::video::VideoDecoder::clearDecFrame
+0x26098		external	<EXTERNAL>::video::VideoRender::getFrame
+0x2609c		external	<EXTERNAL>::video::VideoUiRender::init
+0x260a0		external	<EXTERNAL>::video::VideoDecoder::init
+0x260a4		external	<EXTERNAL>::video::VideoUiRender::getFrameShareBuffer
+0x260a8		external	<EXTERNAL>::video::VideoUiRender::writeFrame
+0x260ac		external	<EXTERNAL>::video::VideoRender::~VideoRender
+0x260b0		external	<EXTERNAL>::video::VideoRender::setSrcWin
+0x260b4		external	<EXTERNAL>::__cxa_end_cleanup
+0x260b8		external	<EXTERNAL>::Parameter::writeInt
+0x260bc		external	<EXTERNAL>::printf
+0x260c0		external	<EXTERNAL>::TransCaller::run
+0x260c4		external	<EXTERNAL>::video::VideoDecoder::getInitialInfo
+0x260c8		external	<EXTERNAL>::video::VideoUiRender::VideoUiRender
+0x260d4		external	<EXTERNAL>::video::VideoRender::setHue
+0x260d8		external	<EXTERNAL>::video::VideoRender::setDispWin
+0x260dc		external	<EXTERNAL>::video::VideoDecoder::decodeFrame
+0x260e0		external	<EXTERNAL>::Parameter::readByte
+0x260e4		external	<EXTERNAL>::video::VideoRender::setBrightness
+0x260e8		external	<EXTERNAL>::Parameter::readLongLong
+0x260ec		external	<EXTERNAL>::video::VideoRender::setSaturation
+0x260f0		external	<EXTERNAL>::video::VideoRender::setContrast
+0x260f4		external	<EXTERNAL>::video::VideoDecoder::getInputBuffer
+0x260f8		external	<EXTERNAL>::video::VideoRender::getBrightness
+0x260fc		external	<EXTERNAL>::LogPrint
+0x26100		external	<EXTERNAL>::video::VideoRender::anchor2VirtAddr
+0x26104		external	<EXTERNAL>::video::VideoDecoder::initCheck
+0x26108		external	<EXTERNAL>::video::VideoUiRender::control
+0x2610c		external	<EXTERNAL>::operator.delete
+0x26110		external	<EXTERNAL>::operator.new
+0x26114		external	<EXTERNAL>::video::VideoUiRender::initCheck
+0x2611c		external	<EXTERNAL>::strcmp
+0x26128		external	<EXTERNAL>::video::VideoDecoder::VideoDecoder
+0x2612c		external	<EXTERNAL>::video::VideoRender::getDispFbNum
+0x26130		external	<EXTERNAL>::__cxa_finalize

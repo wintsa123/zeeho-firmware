@@ -1,0 +1,48 @@
+address	line	status	symbol
+0x106f0	1	ok	_DT_INIT
+0x10710	8	ok	<EXTERNAL>::strcmp
+0x1071c	17	ok	<EXTERNAL>::strtol
+0x10728	26	ok	<EXTERNAL>::printf
+0x10734	35	ok	<EXTERNAL>::ioctl
+0x10740	44	ok	<EXTERNAL>::strtoll
+0x1074c	53	ok	<EXTERNAL>::__libc_start_main
+0x10758	60	ok	<EXTERNAL>::strerror
+0x10770	69	ok	<EXTERNAL>::open
+0x1077c	78	ok	<EXTERNAL>::getopt_long
+0x10788	85	ok	<EXTERNAL>::exit
+0x10794	92	ok	<EXTERNAL>::strlen
+0x107a0	101	ok	<EXTERNAL>::fprintf
+0x107ac	110	ok	<EXTERNAL>::__errno_location
+0x107b8	119	ok	<EXTERNAL>::memset
+0x107c4	128	ok	<EXTERNAL>::strncpy
+0x107d0	137	ok	<EXTERNAL>::abort
+0x107dc	144	ok	<EXTERNAL>::close
+0x107e8	153	ok	FUN_000107e8
+0x10b74	318	ok	entry
+0x10ba4	329	ok	FUN_00010ba4
+0x10bc8	336	ok	FUN_00010bc8
+0x10bec	342	ok	FUN_00010bec
+0x10c18	348	ok	_FINI_0
+0x10c30	358	ok	_INIT_0
+0x10c34	364	ok	FUN_00010c34
+0x10c6c	382	ok	FUN_00010c6c
+0x10cc0	397	ok	FUN_00010cc0
+0x10d04	414	ok	_DT_FINI
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x2300c		external	<EXTERNAL>::open
+0x23010		external	<EXTERNAL>::memset
+0x23014		external	<EXTERNAL>::strncpy
+0x23018		external	<EXTERNAL>::abort
+0x2301c		external	<EXTERNAL>::exit
+0x23020		external	<EXTERNAL>::strtol
+0x23024		external	<EXTERNAL>::__libc_start_main
+0x23028		external	<EXTERNAL>::fprintf
+0x2302c		external	<EXTERNAL>::__errno_location
+0x23030		external	<EXTERNAL>::getopt_long
+0x23034		external	<EXTERNAL>::strlen
+0x23038		external	<EXTERNAL>::ioctl
+0x2303c		external	<EXTERNAL>::strcmp
+0x23040		external	<EXTERNAL>::strerror
+0x23044		external	<EXTERNAL>::close
+0x23048		external	<EXTERNAL>::printf
+0x2304c		external	<EXTERNAL>::strtoll

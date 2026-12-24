@@ -1,0 +1,38 @@
+address	line	status	symbol
+0x10500	1	ok	_DT_INIT
+0x10520	8	ok	<EXTERNAL>::sched_get_priority_min
+0x1052c	17	ok	<EXTERNAL>::strcasecmp
+0x10538	26	ok	<EXTERNAL>::sched_get_priority_max
+0x10544	35	ok	<EXTERNAL>::__libc_start_main
+0x10550	42	ok	<EXTERNAL>::strerror
+0x10568	51	ok	<EXTERNAL>::getopt_long
+0x10574	58	ok	<EXTERNAL>::sched_getparam
+0x10580	67	ok	<EXTERNAL>::fprintf
+0x1058c	76	ok	<EXTERNAL>::__errno_location
+0x10598	85	ok	<EXTERNAL>::atoi
+0x105a4	94	ok	<EXTERNAL>::fputs
+0x105b0	103	ok	<EXTERNAL>::abort
+0x105bc	110	ok	<EXTERNAL>::sched_setscheduler
+0x105c8	119	ok	FUN_000105c8
+0x1077c	205	ok	entry
+0x107ac	216	ok	FUN_000107ac
+0x107d0	223	ok	FUN_000107d0
+0x107f4	229	ok	FUN_000107f4
+0x10820	235	ok	_FINI_0
+0x10838	245	ok	_INIT_0
+0x1083c	251	ok	FUN_0001083c
+0x10880	268	ok	_DT_FINI
+0x22004		external	<EXTERNAL>::__gmon_start__
+0x2200c		external	<EXTERNAL>::fputs
+0x22010		external	<EXTERNAL>::sched_setscheduler
+0x22014		external	<EXTERNAL>::sched_get_priority_min
+0x22018		external	<EXTERNAL>::getopt_long
+0x2201c		external	<EXTERNAL>::fprintf
+0x22020		external	<EXTERNAL>::abort
+0x22024		external	<EXTERNAL>::strcasecmp
+0x22028		external	<EXTERNAL>::sched_get_priority_max
+0x2202c		external	<EXTERNAL>::__libc_start_main
+0x22030		external	<EXTERNAL>::strerror
+0x22034		external	<EXTERNAL>::sched_getparam
+0x22038		external	<EXTERNAL>::__errno_location
+0x2203c		external	<EXTERNAL>::atoi

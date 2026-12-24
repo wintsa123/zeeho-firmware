@@ -1,0 +1,34 @@
+address	line	status	symbol
+0x10510	1	ok	_DT_INIT
+0x10530	8	ok	<EXTERNAL>::rtnl_qdisc_fq_codel_set_quantum
+0x1054c	15	ok	<EXTERNAL>::__cxa_finalize
+0x10558	22	ok	<EXTERNAL>::rtnl_qdisc_fq_codel_set_flows
+0x10564	29	ok	<EXTERNAL>::nl_cli_parse_u32
+0x10570	36	ok	<EXTERNAL>::rtnl_qdisc_fq_codel_set_interval
+0x1057c	43	ok	<EXTERNAL>::rtnl_qdisc_fq_codel_set_limit
+0x10588	50	ok	<EXTERNAL>::puts
+0x105a0	59	ok	<EXTERNAL>::getopt_long
+0x105ac	66	ok	<EXTERNAL>::rtnl_qdisc_fq_codel_set_target
+0x105c8	73	ok	entry
+0x105d8	80	ok	_INIT_1
+0x105e8	87	ok	FUN_000105e8
+0x1060c	94	ok	FUN_0001060c
+0x10638	100	ok	FUN_00010638
+0x1066c	106	ok	_FINI_0
+0x106ac	117	ok	_INIT_0
+0x106b0	123	ok	FUN_000106b0
+0x10798	165	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::rtnl_qdisc_fq_codel_set_quantum
+0x22004		external	<EXTERNAL>::nl_cli_tc_register
+0x22008		external	<EXTERNAL>::__cxa_finalize
+0x2200c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x22010		external	<EXTERNAL>::rtnl_qdisc_fq_codel_set_flows
+0x22014		external	<EXTERNAL>::nl_cli_parse_u32
+0x22018		external	<EXTERNAL>::rtnl_qdisc_fq_codel_set_interval
+0x2201c		external	<EXTERNAL>::rtnl_qdisc_fq_codel_set_limit
+0x22020		external	<EXTERNAL>::puts
+0x22024		external	<EXTERNAL>::__gmon_start__
+0x22028		external	<EXTERNAL>::getopt_long
+0x2202c		external	<EXTERNAL>::rtnl_qdisc_fq_codel_set_target
+0x22030		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x22034		external	<EXTERNAL>::nl_cli_tc_unregister

@@ -1,0 +1,44 @@
+address	line	status	symbol
+0x10730	1	ok	_DT_INIT
+0x10750	8	ok	<EXTERNAL>::abort
+0x1075c	15	ok	<EXTERNAL>::DirectFBSetOption
+0x10768	22	ok	<EXTERNAL>::__libc_start_main
+0x10774	29	ok	<EXTERNAL>::putchar
+0x10790	38	ok	<EXTERNAL>::DirectFBCreate
+0x1079c	45	ok	<EXTERNAL>::DirectFBError
+0x107a8	52	ok	<EXTERNAL>::printf
+0x107b4	61	ok	<EXTERNAL>::direct_calloc
+0x107c0	68	ok	<EXTERNAL>::direct_messages_warn
+0x107cc	75	ok	<EXTERNAL>::__monstartup
+0x107d8	82	ok	<EXTERNAL>::puts
+0x107e4	91	ok	<EXTERNAL>::DirectFBInit
+0x107f0	98	ok	<EXTERNAL>::DirectFBErrorFatal
+0x107fc	105	ok	<EXTERNAL>::__gnu_mcount_nc
+0x10808	112	ok	<EXTERNAL>::direct_free
+0x108d0	119	ok	_INIT_1
+0x108e0	125	ok	entry
+0x10928	137	ok	__gmon_start__
+0x10968	149	ok	FUN_00010968
+0x1098c	161	ok	FUN_0001098c
+0x109b0	167	ok	FUN_000109b0
+0x109dc	173	ok	_FINI_0
+0x109f4	183	ok	_INIT_0
+0x11200	189	ok	FUN_00011200
+0x11260	206	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::_mcleanup
+0x2400c		external	<EXTERNAL>::direct_messages_warn
+0x24010		external	<EXTERNAL>::__cxa_atexit
+0x24014		external	<EXTERNAL>::abort
+0x24018		external	<EXTERNAL>::__monstartup
+0x2401c		external	<EXTERNAL>::DirectFBSetOption
+0x24020		external	<EXTERNAL>::__libc_start_main
+0x24024		external	<EXTERNAL>::DirectFBCreate
+0x24028		external	<EXTERNAL>::putchar
+0x2402c		external	<EXTERNAL>::direct_calloc
+0x24030		external	<EXTERNAL>::DirectFBErrorFatal
+0x24034		external	<EXTERNAL>::puts
+0x24038		external	<EXTERNAL>::DirectFBInit
+0x2403c		external	<EXTERNAL>::DirectFBError
+0x24040		external	<EXTERNAL>::printf
+0x24044		external	<EXTERNAL>::direct_free
+0x24048		external	<EXTERNAL>::__gnu_mcount_nc

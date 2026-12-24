@@ -1,0 +1,51 @@
+address	line	status	symbol
+0x10e68	1	ok	_DT_INIT
+0x10e88	8	ok	spaccessorymanager::SPAccessoryManagerImpl::SPAccessoryManagerImpl
+0x10e94	16	ok	<EXTERNAL>::android::RefBase::incStrong
+0x10ea0	23	ok	spaccessorymanager::SPAccessoryManagerImpl::~SPAccessoryManagerImpl
+0x10eac	31	ok	<EXTERNAL>::accessory::AccessoryManager::AccessoryManager
+0x10ec4	38	ok	<EXTERNAL>::__assert_fail
+0x10ed0	45	ok	<EXTERNAL>::__android_log_print
+0x10edc	52	ok	<EXTERNAL>::android::ProcessState::startThreadPool
+0x10ee8	59	ok	<EXTERNAL>::__gxx_personality_v0
+0x10ef4	66	ok	<EXTERNAL>::android::RefBase::decStrong
+0x10f00	73	ok	<EXTERNAL>::__cxa_end_cleanup
+0x10f0c	80	ok	android::sp<accessory::AccessoryManagerItf>::~sp
+0x10f18	88	ok	<EXTERNAL>::__dynamic_cast
+0x10f24	95	ok	android::sp<android::ProcessState>::~sp
+0x10f30	102	ok	<EXTERNAL>::android::ProcessState::self
+0x10f3c	109	ok	<EXTERNAL>::operator.delete
+0x10f48	116	ok	<EXTERNAL>::operator.new
+0x10f54	125	ok	<EXTERNAL>::__cxa_finalize
+0x10f60	132	ok	entry
+0x10f84	139	ok	FUN_00010f84
+0x10fb0	145	ok	FUN_00010fb0
+0x10fe4	151	ok	_FINI_0
+0x11024	162	ok	_INIT_0
+0x11028	168	ok	spaccessorymanager::SPAccessoryManagerImpl::getDeviceCount
+0x11030	178	ok	spaccessorymanager::SPAccessoryManagerImpl::getFeature
+0x11038	187	ok	spaccessorymanager::SPAccessoryManager::ReleaseInstance
+0x110f8	219	ok	android::sp<android::ProcessState>::~sp
+0x11112	232	ok	android::sp<accessory::AccessoryManagerItf>::~sp
+0x1112c	245	ok	spaccessorymanager::SPAccessoryManagerImpl::SPAccessoryManagerImpl
+0x111a4	267	ok	spaccessorymanager::SPAccessoryManager::GetInstance
+0x111fc	284	ok	spaccessorymanager::SPAccessoryManagerImpl::~SPAccessoryManagerImpl
+0x11238	301	ok	spaccessorymanager::SPAccessoryManagerImpl::~SPAccessoryManagerImpl
+0x1124c	310	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::android::RefBase::incStrong
+0x23004		external	<EXTERNAL>::accessory::AccessoryManager::AccessoryManager
+0x23008		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2300c		external	<EXTERNAL>::__gmon_start__
+0x23010		external	<EXTERNAL>::__assert_fail
+0x23014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23018		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2301c		external	<EXTERNAL>::__android_log_print
+0x23020		external	<EXTERNAL>::android::ProcessState::startThreadPool
+0x23024		external	<EXTERNAL>::__gxx_personality_v0
+0x23028		external	<EXTERNAL>::android::RefBase::decStrong
+0x2302c		external	<EXTERNAL>::__cxa_end_cleanup
+0x23034		external	<EXTERNAL>::__dynamic_cast
+0x23038		external	<EXTERNAL>::android::ProcessState::self
+0x2303c		external	<EXTERNAL>::operator.delete
+0x23040		external	<EXTERNAL>::operator.new
+0x23048		external	<EXTERNAL>::__cxa_finalize

@@ -1,0 +1,36 @@
+address	line	status	symbol
+0x1069c	1	ok	_DT_INIT
+0x106c8	8	ok	<EXTERNAL>::direct_messages_derror
+0x106e4	15	ok	<EXTERNAL>::dfb_wm_attach
+0x106f0	22	ok	<EXTERNAL>::direct_calloc
+0x106fc	29	ok	<EXTERNAL>::direct_messages_warn
+0x10718	36	ok	<EXTERNAL>::dfb_wm_detach
+0x10724	43	ok	<EXTERNAL>::__cxa_finalize
+0x10730	50	ok	<EXTERNAL>::direct_free
+0x1073c	57	ok	IDirectFBWindows_default_dtor
+0x10748	64	ok	IDirectFBWindows_default_ctor
+0x10754	71	ok	FUN_00010754
+0x10778	78	ok	FUN_00010778
+0x107a4	84	ok	FUN_000107a4
+0x107d8	90	ok	_FINI_0
+0x10818	101	ok	_INIT_0
+0x10858	107	ok	FUN_00010858
+0x10868	115	ok	FUN_00010868
+0x108b8	123	ok	FUN_000108b8
+0x1092c	131	ok	FUN_0001092c
+0x10a40	142	ok	FUN_00010a40
+0x10d14	269	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x23008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2300c		external	<EXTERNAL>::direct_messages_derror
+0x23010		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23014		external	<EXTERNAL>::DirectUnregisterInterface
+0x23018		external	<EXTERNAL>::dfb_wm_attach
+0x2301c		external	<EXTERNAL>::direct_calloc
+0x23020		external	<EXTERNAL>::direct_messages_warn
+0x23028		external	<EXTERNAL>::DirectRegisterInterface
+0x2302c		external	<EXTERNAL>::dfb_wm_detach
+0x23030		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x23034		external	<EXTERNAL>::__cxa_finalize
+0x23038		external	<EXTERNAL>::direct_free

@@ -1,0 +1,83 @@
+address	line	status	symbol
+0x10c2c	1	ok	_DT_INIT
+0x10c4c	8	ok	<EXTERNAL>::FT_Set_Transform
+0x10c58	15	ok	<EXTERNAL>::dfb_surface_lock_buffer
+0x10c64	22	ok	<EXTERNAL>::FT_Set_Char_Size
+0x10c70	29	ok	<EXTERNAL>::FT_Select_Charmap
+0x10c7c	36	ok	<EXTERNAL>::FT_Load_Glyph
+0x10c94	43	ok	<EXTERNAL>::FT_Done_FreeType
+0x10ca0	50	ok	<EXTERNAL>::dfb_surface_unlock_buffer
+0x10cac	57	ok	<EXTERNAL>::direct_messages_error
+0x10cb8	64	ok	<EXTERNAL>::direct_messages_derror
+0x10cd4	71	ok	<EXTERNAL>::IDirectFBFont_Destruct
+0x10ce4	78	ok	<EXTERNAL>::pthread_mutex_unlock
+0x10cf0	87	ok	<EXTERNAL>::pthread_mutex_lock
+0x10cfc	96	ok	<EXTERNAL>::FT_Get_Kerning
+0x10d08	103	ok	<EXTERNAL>::dfb_font_register_encoding
+0x10d14	110	ok	<EXTERNAL>::FT_Init_FreeType
+0x10d20	117	ok	<EXTERNAL>::raise
+0x10d2c	126	ok	<EXTERNAL>::direct_calloc
+0x10d38	133	ok	<EXTERNAL>::sincosf
+0x10d44	140	ok	<EXTERNAL>::direct_messages_warn
+0x10d50	147	ok	<EXTERNAL>::FT_New_Memory_Face
+0x10d5c	154	ok	<EXTERNAL>::IDirectFBFont_Construct
+0x10d78	161	ok	<EXTERNAL>::dfb_font_create
+0x10d84	168	ok	<EXTERNAL>::FT_Get_Char_Index
+0x10d90	175	ok	<EXTERNAL>::FT_Done_Face
+0x10d9c	182	ok	<EXTERNAL>::direct_messages_unimplemented
+0x10da8	189	ok	<EXTERNAL>::FT_Render_Glyph
+0x10db4	196	ok	<EXTERNAL>::__cxa_finalize
+0x10dc0	203	ok	<EXTERNAL>::direct_free
+0x10dd0	210	ok	IDirectFBFont_FT2_dtor
+0x10ddc	217	ok	IDirectFBFont_FT2_ctor
+0x10de8	224	ok	FUN_00010de8
+0x10e0c	231	ok	FUN_00010e0c
+0x10e38	237	ok	FUN_00010e38
+0x10e6c	243	ok	_FINI_0
+0x10eac	254	ok	_INIT_0
+0x10f34	260	ok	FUN_00010f34
+0x10f50	271	ok	FUN_00010f50
+0x11084	349	ok	FUN_00011084
+0x110cc	372	ok	FUN_000110cc
+0x11170	384	ok	FUN_00011170
+0x1132c	447	ok	FUN_0001132c
+0x12188	1265	ok	FUN_00012188
+0x122fc	1339	ok	FUN_000122fc
+0x12374	1358	ok	FUN_00012374
+0x129d8	1661	ok	FUN_000129d8
+0x12c94	1710	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::FT_Set_Transform
+0x25004		external	<EXTERNAL>::dfb_surface_lock_buffer
+0x25008		external	<EXTERNAL>::FT_Set_Char_Size
+0x2500c		external	<EXTERNAL>::FT_Select_Charmap
+0x25010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x25014		external	<EXTERNAL>::FT_Load_Glyph
+0x25018		external	<EXTERNAL>::__gmon_start__
+0x2501c		external	<EXTERNAL>::FT_Done_FreeType
+0x25020		external	<EXTERNAL>::dfb_surface_unlock_buffer
+0x25024		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x25028		external	<EXTERNAL>::direct_messages_error
+0x2502c		external	<EXTERNAL>::direct_messages_derror
+0x25030		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x25034		external	<EXTERNAL>::DirectUnregisterInterface
+0x25038		external	<EXTERNAL>::IDirectFBFont_Destruct
+0x2503c		external	<EXTERNAL>::pthread_mutex_unlock
+0x25040		external	<EXTERNAL>::pthread_mutex_lock
+0x25044		external	<EXTERNAL>::FT_Get_Kerning
+0x25048		external	<EXTERNAL>::dfb_font_register_encoding
+0x2504c		external	<EXTERNAL>::FT_Init_FreeType
+0x25050		external	<EXTERNAL>::raise
+0x25054		external	<EXTERNAL>::direct_calloc
+0x25058		external	<EXTERNAL>::sincosf
+0x2505c		external	<EXTERNAL>::direct_messages_warn
+0x25064		external	<EXTERNAL>::FT_New_Memory_Face
+0x25068		external	<EXTERNAL>::IDirectFBFont_Construct
+0x2506c		external	<EXTERNAL>::DirectRegisterInterface
+0x25070		external	<EXTERNAL>::dfb_font_create
+0x25074		external	<EXTERNAL>::FT_Get_Char_Index
+0x2507c		external	<EXTERNAL>::FT_Done_Face
+0x25080		external	<EXTERNAL>::direct_messages_unimplemented
+0x25088		external	<EXTERNAL>::FT_Render_Glyph
+0x2508c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x25090		external	<EXTERNAL>::__cxa_finalize
+0x25094		external	<EXTERNAL>::direct_free

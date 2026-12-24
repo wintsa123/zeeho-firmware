@@ -1,0 +1,68 @@
+address	line	status	symbol
+0x10a38	1	ok	_DT_INIT
+0x10a58	8	ok	<EXTERNAL>::abort
+0x10a64	15	ok	<EXTERNAL>::nl_cli_fatal
+0x10a70	22	ok	<EXTERNAL>::__libc_start_main
+0x10a88	29	ok	<EXTERNAL>::nfnl_log_set_copy_range
+0x10a94	36	ok	<EXTERNAL>::strcasecmp
+0x10aa0	45	ok	<EXTERNAL>::nl_cli_alloc_socket
+0x10aac	52	ok	<EXTERNAL>::nfnl_log_set_group
+0x10ab8	59	ok	<EXTERNAL>::nfnl_log_str2copy_mode
+0x10ac4	66	ok	<EXTERNAL>::nfnl_log_alloc
+0x10ad0	73	ok	<EXTERNAL>::nl_socket_get_fd
+0x10adc	80	ok	<EXTERNAL>::nl_msg_parse
+0x10ae8	87	ok	<EXTERNAL>::nfnl_log_create
+0x10af4	94	ok	<EXTERNAL>::nl_socket_modify_cb
+0x10b00	101	ok	<EXTERNAL>::strtol
+0x10b0c	110	ok	<EXTERNAL>::nfnl_log_pf_unbind
+0x10b18	117	ok	<EXTERNAL>::printf
+0x10b24	126	ok	<EXTERNAL>::select
+0x10b30	135	ok	<EXTERNAL>::nl_cli_link_alloc_cache
+0x10b3c	142	ok	<EXTERNAL>::fwrite
+0x10b48	151	ok	<EXTERNAL>::nl_recvmsgs_default
+0x10b54	158	ok	<EXTERNAL>::nl_str2af
+0x10b60	165	ok	<EXTERNAL>::nl_object_dump
+0x10b6c	172	ok	<EXTERNAL>::puts
+0x10b78	181	ok	<EXTERNAL>::nl_geterror
+0x10b84	188	ok	<EXTERNAL>::nl_cli_connect
+0x10b90	195	ok	<EXTERNAL>::nfnl_log_pf_bind
+0x10b9c	202	ok	<EXTERNAL>::nfnl_log_set_copy_mode
+0x10ba8	209	ok	<EXTERNAL>::nl_socket_disable_seq_check
+0x10bb4	216	ok	FUN_00010bb4
+0x10e48	366	ok	entry
+0x10e78	377	ok	FUN_00010e78
+0x10e9c	384	ok	FUN_00010e9c
+0x10ec0	390	ok	FUN_00010ec0
+0x10eec	396	ok	_FINI_0
+0x10f04	406	ok	_INIT_0
+0x10f80	412	ok	FUN_00010f80
+0x10fc4	429	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x2300c		external	<EXTERNAL>::nfnl_log_set_copy_range
+0x23010		external	<EXTERNAL>::nl_geterror
+0x23014		external	<EXTERNAL>::nfnl_log_pf_bind
+0x23018		external	<EXTERNAL>::nl_socket_modify_cb
+0x2301c		external	<EXTERNAL>::select
+0x23020		external	<EXTERNAL>::nl_recvmsgs_default
+0x23024		external	<EXTERNAL>::nl_socket_disable_seq_check
+0x23028		external	<EXTERNAL>::nl_object_dump
+0x2302c		external	<EXTERNAL>::abort
+0x23030		external	<EXTERNAL>::nfnl_log_set_group
+0x23034		external	<EXTERNAL>::nfnl_log_alloc
+0x23038		external	<EXTERNAL>::nl_socket_get_fd
+0x2303c		external	<EXTERNAL>::nfnl_log_set_copy_mode
+0x23040		external	<EXTERNAL>::nl_msg_parse
+0x23044		external	<EXTERNAL>::strtol
+0x23048		external	<EXTERNAL>::__libc_start_main
+0x2304c		external	<EXTERNAL>::nl_cli_alloc_socket
+0x23050		external	<EXTERNAL>::nl_str2af
+0x23054		external	<EXTERNAL>::nl_cli_link_alloc_cache
+0x23058		external	<EXTERNAL>::nl_cli_connect
+0x2305c		external	<EXTERNAL>::strcasecmp
+0x23060		external	<EXTERNAL>::nfnl_log_pf_unbind
+0x23064		external	<EXTERNAL>::puts
+0x23068		external	<EXTERNAL>::nfnl_log_create
+0x2306c		external	<EXTERNAL>::nl_cli_fatal
+0x23070		external	<EXTERNAL>::printf
+0x23074		external	<EXTERNAL>::nfnl_log_str2copy_mode
+0x23078		external	<EXTERNAL>::fwrite

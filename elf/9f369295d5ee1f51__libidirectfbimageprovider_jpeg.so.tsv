@@ -1,0 +1,72 @@
+address	line	status	symbol
+0x10a90	1	ok	_DT_INIT
+0x10ab0	8	ok	<EXTERNAL>::dfb_surface_lock_buffer
+0x10abc	15	ok	<EXTERNAL>::jpeg_finish_decompress
+0x10ad4	22	ok	<EXTERNAL>::dfb_primary_layer_pixelformat
+0x10ae0	29	ok	<EXTERNAL>::strchr
+0x10aec	38	ok	<EXTERNAL>::strcasecmp
+0x10af8	47	ok	<EXTERNAL>::jpeg_calc_output_dimensions
+0x10b04	54	ok	<EXTERNAL>::dfb_surface_unlock_buffer
+0x10b10	61	ok	<EXTERNAL>::direct_messages_error
+0x10b2c	68	ok	<EXTERNAL>::dfb_scale_linear_32
+0x10b38	75	ok	<EXTERNAL>::_setjmp
+0x10b44	84	ok	<EXTERNAL>::DirectFBError
+0x10b50	91	ok	<EXTERNAL>::jpeg_abort_decompress
+0x10b5c	98	ok	<EXTERNAL>::jpeg_read_header
+0x10b68	105	ok	<EXTERNAL>::jpeg_destroy_decompress
+0x10b74	112	ok	<EXTERNAL>::direct_calloc
+0x10b8c	119	ok	<EXTERNAL>::direct_messages_warn
+0x10ba8	126	ok	<EXTERNAL>::dfb_copy_buffer_32
+0x10bb4	133	ok	<EXTERNAL>::jpeg_CreateDecompress
+0x10bc0	140	ok	<EXTERNAL>::jpeg_start_decompress
+0x10bcc	147	ok	<EXTERNAL>::jpeg_read_scanlines
+0x10bd8	154	ok	<EXTERNAL>::direct_messages_info
+0x10be4	161	ok	<EXTERNAL>::__cxa_finalize
+0x10bf0	168	ok	<EXTERNAL>::jpeg_std_error
+0x10c00	175	ok	<EXTERNAL>::direct_free
+0x10c0c	182	ok	IDirectFBImageProvider_JPEG_dtor
+0x10c18	189	ok	IDirectFBImageProvider_JPEG_ctor
+0x10c24	196	ok	FUN_00010c24
+0x10c48	203	ok	FUN_00010c48
+0x10c74	209	ok	FUN_00010c74
+0x10ca8	215	ok	_FINI_0
+0x10ce8	226	ok	_INIT_0
+0x10d14	232	ok	FUN_00010d14
+0x10de4	259	ok	FUN_00010de4
+0x10fa8	270	ok	FUN_00010fa8
+0x11188	312	ok	FUN_00011188
+0x11198	321	ok	FUN_00011198
+0x119d4	752	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::dfb_surface_lock_buffer
+0x23004		external	<EXTERNAL>::jpeg_finish_decompress
+0x23008		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2300c		external	<EXTERNAL>::__gmon_start__
+0x23010		external	<EXTERNAL>::dfb_primary_layer_pixelformat
+0x23014		external	<EXTERNAL>::strchr
+0x23018		external	<EXTERNAL>::strcasecmp
+0x2301c		external	<EXTERNAL>::jpeg_calc_output_dimensions
+0x23020		external	<EXTERNAL>::jpeg_resync_to_restart
+0x23024		external	<EXTERNAL>::dfb_surface_unlock_buffer
+0x23028		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2302c		external	<EXTERNAL>::direct_messages_error
+0x23030		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23034		external	<EXTERNAL>::DirectUnregisterInterface
+0x23038		external	<EXTERNAL>::dfb_scale_linear_32
+0x2303c		external	<EXTERNAL>::_setjmp
+0x23040		external	<EXTERNAL>::DirectFBError
+0x23044		external	<EXTERNAL>::jpeg_abort_decompress
+0x23048		external	<EXTERNAL>::jpeg_read_header
+0x2304c		external	<EXTERNAL>::jpeg_destroy_decompress
+0x23050		external	<EXTERNAL>::direct_calloc
+0x23054		external	<EXTERNAL>::longjmp
+0x23058		external	<EXTERNAL>::direct_messages_warn
+0x23060		external	<EXTERNAL>::DirectRegisterInterface
+0x23064		external	<EXTERNAL>::dfb_copy_buffer_32
+0x23068		external	<EXTERNAL>::jpeg_CreateDecompress
+0x2306c		external	<EXTERNAL>::jpeg_start_decompress
+0x23070		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x23074		external	<EXTERNAL>::jpeg_read_scanlines
+0x23078		external	<EXTERNAL>::direct_messages_info
+0x2307c		external	<EXTERNAL>::__cxa_finalize
+0x23080		external	<EXTERNAL>::jpeg_std_error
+0x23084		external	<EXTERNAL>::direct_free

@@ -1,0 +1,26 @@
+address	line	status	symbol
+0x103ac	1	ok	_DT_INIT
+0x103cc	8	ok	<EXTERNAL>::__cxa_finalize
+0x103d8	15	ok	<EXTERNAL>::getenv
+0x103f0	24	ok	<EXTERNAL>::open
+0x103fc	33	ok	<EXTERNAL>::__errno_location
+0x10408	42	ok	<EXTERNAL>::write
+0x10418	51	ok	<EXTERNAL>::close
+0x10424	60	ok	entry
+0x10438	70	ok	_INIT_1
+0x104b4	100	ok	FUN_000104b4
+0x104d8	107	ok	FUN_000104d8
+0x10504	113	ok	FUN_00010504
+0x10538	119	ok	_FINI_0
+0x10578	130	ok	_INIT_0
+0x1057c	136	ok	__cyg_profile_func_exit
+0x105a4	151	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::__cxa_finalize
+0x22004		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x22008		external	<EXTERNAL>::getenv
+0x2200c		external	<EXTERNAL>::__gmon_start__
+0x22010		external	<EXTERNAL>::open
+0x22014		external	<EXTERNAL>::__errno_location
+0x22018		external	<EXTERNAL>::write
+0x2201c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x22020		external	<EXTERNAL>::close

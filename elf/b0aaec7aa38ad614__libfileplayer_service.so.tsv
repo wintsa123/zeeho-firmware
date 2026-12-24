@@ -1,0 +1,735 @@
+address	line	status	symbol
+0x22b3c	1	ok	_DT_INIT
+0x22b6c	8	ok	android::Mutex::Autolock::~Autolock
+0x22b78	15	ok	<EXTERNAL>::android::RefBase::incStrong
+0x22ba4	22	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::~BpInterface
+0x22bc0	31	ok	spfileplayer::IFilePlayer::~IFilePlayer
+0x22bcc	38	ok	android::wp<android::IBinder::DeathRecipient>::~wp
+0x22bf8	46	ok	<EXTERNAL>::android::Parcel::writeInt64
+0x22c44	53	ok	<EXTERNAL>::PE_SetSubtitleCallBackFunction
+0x22c50	60	ok	<EXTERNAL>::android::IPCThreadState::self
+0x22c5c	67	ok	<EXTERNAL>::UT_SetFunctionNameCallBackFunction
+0x22c68	74	ok	BpFilePlayer::GetID3PicDone
+0x22c74	81	ok	android::sp<android::IBinder>::~sp
+0x22c80	88	ok	<EXTERNAL>::strzcmp16
+0x22c8c	95	ok	<EXTERNAL>::operator.new[]
+0x22c98	104	ok	android::sp<spfileplayer::FileplayerNotifierDeathRecipient>::~sp
+0x22cc4	113	ok	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x22cf0	120	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::BpInterface
+0x22cfc	129	ok	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x22d38	136	ok	<EXTERNAL>::operator.delete[]
+0x22d44	143	ok	<EXTERNAL>::android::Parcel::writeInt32
+0x22d60	150	ok	android::BnInterface<spfileplayer::IFilePlayer>::~BnInterface
+0x22d6c	159	ok	<EXTERNAL>::android::RefBase::createWeak
+0x22d78	166	ok	spfileplayer::BnFilePlayer::~BnFilePlayer
+0x22dc4	173	ok	<EXTERNAL>::android::Parcel::~Parcel
+0x22dd0	180	ok	spfileplayer::IFilePlayer::getInterfaceDescriptor
+0x22dd4	187	ok	spfileplayer::IFilePlayer::getInterfaceDescriptor
+0x22e1c	194	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::~SortedVector
+0x22e28	205	ok	spfileplayer::FilePlayer::findCallbackObjId
+0x22e74	212	ok	android::Mutex::lock
+0x22e90	219	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x22eac	226	ok	spfileplayer::FilePlayer::onClientDied
+0x22ec8	233	ok	std::_Rb_tree<spfileplayer::FPCallbackType,std::pair<spfileplayer::FPCallbackType_const,int>,std::_Select1st<std::pair<spfileplayer::FPCallbackType_const,int>>,std::less<spfileplayer::FPCallbackType>,std::allocator<std::pair<spfileplayer::FPCallbackType_const,int>>>::_M_erase
+0x22ed4	244	ok	BpFilePlayer::~BpFilePlayer
+0x22ee0	251	ok	<EXTERNAL>::operator.delete
+0x22eec	258	ok	<EXTERNAL>::memset
+0x22ef8	267	ok	<EXTERNAL>::PE_Close
+0x22f34	274	ok	BpFilePlayer::BpFilePlayer
+0x22f60	281	ok	<EXTERNAL>::android::IInterface::~IInterface
+0x22f7c	288	ok	<EXTERNAL>::android::Parcel::readInt64
+0x22f98	295	ok	std::__cxx11::list<char*,std::allocator<char*>>::push_back
+0x22fb4	304	ok	android::BpInterface<spfileplayer::IFilePlayer>::BpInterface
+0x22fc0	313	ok	android::BpInterface<spfileplayer::IFilePlayer>::~BpInterface
+0x23000	322	ok	<EXTERNAL>::__aeabi_atexit
+0x2300c	329	ok	spfileplayer::IFilePlayerCallback::~IFilePlayerCallback
+0x23028	336	ok	<EXTERNAL>::android::Parcel::writeStrongBinder
+0x23034	343	ok	spfileplayer::FileplayerNotifierDeathRecipient::~FileplayerNotifierDeathRecipient
+0x23040	352	ok	<EXTERNAL>::android::Parcel::read
+0x2304c	359	ok	<EXTERNAL>::free
+0x23088	366	ok	<EXTERNAL>::android::IPCThreadState::getCallingPid
+0x23098	373	ok	<EXTERNAL>::__android_log_print
+0x230b4	380	ok	android::sp<spfileplayer::FileplayerNotifierDeathRecipient>::sp
+0x230c0	389	ok	<EXTERNAL>::android::Parcel::readInt32
+0x230cc	396	ok	<EXTERNAL>::__gxx_personality_v0
+0x230d8	403	ok	<EXTERNAL>::pthread_mutex_unlock
+0x23124	412	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x23130	421	ok	std::_Rb_tree<spfileplayer::FPCallbackType,std::pair<spfileplayer::FPCallbackType_const,int>,std::_Select1st<std::pair<spfileplayer::FPCallbackType_const,int>>,std::less<spfileplayer::FPCallbackType>,std::allocator<std::pair<spfileplayer::FPCallbackType_const,int>>>::erase
+0x2313c	432	ok	<EXTERNAL>::ioctl
+0x23158	441	ok	<EXTERNAL>::pthread_mutex_lock
+0x23164	450	ok	spfileplayer::BnFilePlayer::~BnFilePlayer
+0x23170	457	ok	android::sp<android::IInterface>::~sp
+0x2317c	464	ok	<EXTERNAL>::strlen
+0x23188	473	ok	<EXTERNAL>::__android_log_assert
+0x231a4	480	ok	<EXTERNAL>::android::Parcel::write
+0x231b0	487	ok	android::BnInterface<spfileplayer::IFilePlayer>::~BnInterface
+0x231bc	496	ok	android::sp<spfileplayer::IFilePlayerCallback>::~sp
+0x231c8	504	ok	<EXTERNAL>::android::IInterface::IInterface
+0x231d4	511	ok	<EXTERNAL>::memcpy
+0x231f0	520	ok	spfileplayer::IFilePlayerCallback::IFilePlayerCallback
+0x231fc	527	ok	<EXTERNAL>::android::RefBase::decStrong
+0x23208	534	ok	<EXTERNAL>::android::String16::String16
+0x23214	541	ok	<EXTERNAL>::PE_SetProgQueueCallBackFunction
+0x23230	548	ok	std::__cxx11::_List_base<char*,std::allocator<char*>>::_M_clear
+0x2323c	557	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x23258	564	ok	<EXTERNAL>::__cxa_end_cleanup
+0x23284	571	ok	<EXTERNAL>::pthread_mutex_destroy
+0x23290	580	ok	<EXTERNAL>::open64
+0x232bc	589	ok	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x232c8	596	ok	android::BpInterface<spfileplayer::IFilePlayer>::~BpInterface
+0x232d4	605	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x232e0	612	ok	<EXTERNAL>::android::Parcel::readExceptionCode
+0x232fc	619	ok	<EXTERNAL>::android::IInterface::asBinder
+0x23308	626	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x23324	633	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x23330	641	ok	<EXTERNAL>::close
+0x2334c	650	ok	<EXTERNAL>::android::Parcel::Parcel
+0x23388	657	ok	std::_Rb_tree<spfileplayer::FPCallbackType,std::pair<spfileplayer::FPCallbackType_const,int>,std::_Select1st<std::pair<spfileplayer::FPCallbackType_const,int>>,std::less<spfileplayer::FPCallbackType>,std::allocator<std::pair<spfileplayer::FPCallbackType_const,int>>>::_M_emplace_unique<std::pair<spfileplayer::FPCallbackType,int>>
+0x233c4	666	ok	<EXTERNAL>::malloc
+0x233d0	675	ok	<EXTERNAL>::android::RefBase::RefBase
+0x233ec	682	ok	<EXTERNAL>::android::Parcel::readStrongBinder
+0x23408	689	ok	BpFilePlayer::SegmentallyGetID3Pic
+0x23444	698	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::~BpInterface
+0x23450	707	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x2345c	714	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x23478	721	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x23484	728	ok	<EXTERNAL>::android::BBinder::~BBinder
+0x23500	735	ok	spfileplayer::FilePlayer::~FilePlayer
+0x2351c	742	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x23538	749	ok	android::sp<spfileplayer::FilePlayer>::~sp
+0x23544	756	ok	<EXTERNAL>::PE_SetNavQueueCallBackFunction
+0x23550	763	ok	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x2355c	770	ok	spfileplayer::IFilePlayer::~IFilePlayer
+0x23588	777	ok	spfileplayer::IFilePlayer::IFilePlayer
+0x23594	784	ok	std::_Rb_tree<spfileplayer::FPCallbackType,std::pair<spfileplayer::FPCallbackType_const,int>,std::_Select1st<std::pair<spfileplayer::FPCallbackType_const,int>>,std::less<spfileplayer::FPCallbackType>,std::allocator<std::pair<spfileplayer::FPCallbackType_const,int>>>::find
+0x235e0	795	ok	<EXTERNAL>::__cxa_throw_bad_array_new_length
+0x2361c	802	ok	<EXTERNAL>::android::Parcel::checkInterface
+0x23648	809	ok	spfileplayer::IFilePlayerCallback::getInterfaceDescriptor
+0x2364c	816	ok	spfileplayer::IFilePlayerCallback::getInterfaceDescriptor
+0x23658	823	ok	<EXTERNAL>::PE_Open
+0x23664	830	ok	<EXTERNAL>::PE_Set_RMTranCtlFunc
+0x23680	837	ok	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x236bc	844	ok	spfileplayer::FileplayerNotifierDeathRecipient::FileplayerNotifierDeathRecipient
+0x236dc	853	ok	<EXTERNAL>::android::BBinder::onTransact
+0x236f8	860	ok	spfileplayer::FilePlayer::unregisterAllCallbacks
+0x23704	867	ok	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x23740	874	ok	android::wp<android::IBinder::DeathRecipient>::wp<spfileplayer::FileplayerNotifierDeathRecipient>
+0x2374c	883	ok	spfileplayer::IFilePlayerCallback::asInterface
+0x23768	891	ok	<EXTERNAL>::operator.delete
+0x23774	898	ok	<EXTERNAL>::android::SortedVectorImpl::remove
+0x23790	905	ok	<EXTERNAL>::PE_Set_AddTranCtlFunc
+0x2379c	912	ok	<EXTERNAL>::operator.new
+0x237b8	921	ok	spfileplayer::IFilePlayerCallback::~IFilePlayerCallback
+0x237d4	928	ok	BpFilePlayerCallback::~BpFilePlayerCallback
+0x237e0	935	ok	BpFilePlayerCallback::BpFilePlayerCallback
+0x237fc	942	ok	<EXTERNAL>::__cxa_finalize
+0x23818	949	ok	entry
+0x23858	960	ok	_INIT_2
+0x23898	969	ok	_INIT_3
+0x238ec	981	ok	FUN_000238ec
+0x23910	988	ok	FUN_00023910
+0x2393c	994	ok	FUN_0002393c
+0x23970	1000	ok	_FINI_0
+0x239b0	1011	ok	_INIT_0
+0x239b4	1017	ok	spfileplayer::IFilePlayerCallback::getInterfaceDescriptor
+0x239d0	1023	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::onAsBinder
+0x239d4	1031	ok	android::BnInterface<spfileplayer::IFilePlayerCallback>::onAsBinder
+0x239d8	1039	ok	android::BnInterface<spfileplayer::IFilePlayerCallback>::getInterfaceDescriptor
+0x239dc	1046	ok	android::BnInterface<spfileplayer::IFilePlayerCallback>::getInterfaceDescriptor
+0x239e4	1055	ok	BpFilePlayerCallback::UTFunctionNameCbk
+0x23acc	1094	ok	BpFilePlayerCallback::FPSubtitleCbk
+0x23bb0	1135	ok	BpFilePlayerCallback::FPProgQueueCbk
+0x23c70	1170	ok	BpFilePlayerCallback::FPNavQueueCbk
+0x23d28	1201	ok	BpFilePlayerCallback::FPRmTranCtlFlgCbk
+0x23dbc	1225	ok	BpFilePlayerCallback::FPAddTranCtlFlgCbk
+0x23e50	1249	ok	spfileplayer::BnFilePlayerCallback::onTransact
+0x24018	1347	ok	spfileplayer::BnFilePlayerCallback::onTransact
+0x24020	1356	ok	android::BnInterface<spfileplayer::IFilePlayerCallback>::queryLocalInterface
+0x24078	1392	ok	android::BnInterface<spfileplayer::IFilePlayerCallback>::queryLocalInterface
+0x24080	1401	ok	spfileplayer::IFilePlayerCallback::IFilePlayerCallback
+0x2409c	1417	ok	spfileplayer::IFilePlayerCallback::IFilePlayerCallback
+0x24118	1427	ok	spfileplayer::IFilePlayerCallback::~IFilePlayerCallback
+0x24194	1441	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::~BpInterface
+0x2419c	1458	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::~BpInterface
+0x241a4	1471	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::~BpInterface
+0x241b4	1480	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::~BpInterface
+0x241ba	1489	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::~BpInterface
+0x241ce	1499	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::~BpInterface
+0x241de	1508	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::~BpInterface
+0x241e4	1517	ok	spfileplayer::IFilePlayerCallback::~IFilePlayerCallback
+0x241ec	1527	ok	spfileplayer::IFilePlayerCallback::~IFilePlayerCallback
+0x241fe	1534	ok	spfileplayer::IFilePlayerCallback::~IFilePlayerCallback
+0x24212	1543	ok	spfileplayer::IFilePlayerCallback::~IFilePlayerCallback
+0x24224	1550	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::BpInterface
+0x24264	1568	ok	BpFilePlayerCallback::BpFilePlayerCallback
+0x242b8	1581	ok	BpFilePlayerCallback::BpFilePlayerCallback
+0x242d8	1598	ok	android::BpInterface<spfileplayer::IFilePlayerCallback>::BpInterface
+0x2432c	1609	ok	android::sp<android::IInterface>::~sp
+0x24348	1622	ok	spfileplayer::IFilePlayerCallback::asInterface
+0x24478	1658	ok	BpFilePlayerCallback::~BpFilePlayerCallback
+0x24480	1671	ok	BpFilePlayerCallback::~BpFilePlayerCallback
+0x24486	1678	ok	BpFilePlayerCallback::~BpFilePlayerCallback
+0x24496	1685	ok	BpFilePlayerCallback::~BpFilePlayerCallback
+0x244aa	1694	ok	BpFilePlayerCallback::~BpFilePlayerCallback
+0x244b0	1701	ok	BpFilePlayerCallback::~BpFilePlayerCallback
+0x244c0	1708	ok	BpFilePlayerCallback::~BpFilePlayerCallback
+0x244c8	1724	ok	spfileplayer::IFilePlayer::getInterfaceDescriptor
+0x244e4	1730	ok	android::BpInterface<spfileplayer::IFilePlayer>::onAsBinder
+0x244e8	1738	ok	android::BnInterface<spfileplayer::IFilePlayer>::onAsBinder
+0x244ec	1746	ok	android::BnInterface<spfileplayer::IFilePlayer>::getInterfaceDescriptor
+0x244f0	1753	ok	android::BnInterface<spfileplayer::IFilePlayer>::getInterfaceDescriptor
+0x244f8	1762	ok	BpFilePlayer::SetUnitTestFlowOnOff
+0x24594	1790	ok	BpFilePlayer::GetServerMsg
+0x2465c	1826	ok	BpFilePlayer::TriggerCallbackFunction
+0x246f8	1854	ok	BpFilePlayer::FILE_GetSubTOSD_CodePage
+0x247d0	1892	ok	BpFilePlayer::Set_Playback_Mode
+0x24878	1921	ok	BpFilePlayer::RepeatAB
+0x2494c	1960	ok	BpFilePlayer::Goto
+0x249f4	1989	ok	BpFilePlayer::FILE_ProgramZap
+0x24a9c	2018	ok	BpFilePlayer::FILE_ADSwitchOnOff
+0x24b44	2047	ok	BpFilePlayer::FILE_SetFilter
+0x24c00	2078	ok	BpFilePlayer::FILE_GetLoadingProgress
+0x24cd4	2118	ok	BpFilePlayer::FILE_GetStrmBufUsage
+0x24da8	2158	ok	BpFilePlayer::FILE_FreePreloadBuffer
+0x24e44	2186	ok	BpFilePlayer::FILE_SetPlaybackMode
+0x24eec	2215	ok	BpFilePlayer::FILE_GetAudioChangeRet
+0x24fc0	2254	ok	BpFilePlayer::FILE_CloseTtxChan
+0x25068	2283	ok	BpFilePlayer::FILE_OpenTtxChan
+0x25104	2311	ok	BpFilePlayer::FILE_ClosePSIMonitor
+0x251a0	2339	ok	BpFilePlayer::FILE_OpenPSIMonitor
+0x25278	2377	ok	BpFilePlayer::FILE_ReleaseSection
+0x25320	2406	ok	BpFilePlayer::FILE_CloseSubChan
+0x253c8	2435	ok	BpFilePlayer::FILE_OpenSubChan
+0x25464	2463	ok	BpFilePlayer::FILE_GetTSID
+0x2553c	2502	ok	BpFilePlayer::FILE_GetTSProgamNumber
+0x25614	2542	ok	BpFilePlayer::FILE_DeliverCIInfo
+0x256b0	2570	ok	BpFilePlayer::FILE_DeliverPsiTable
+0x2574c	2598	ok	BpFilePlayer::FILE_SwitchTSPL2Offline
+0x257e8	2626	ok	BpFilePlayer::FILE_ReachTSPLEOF
+0x25884	2654	ok	BpFilePlayer::FILE_SetTSPLFileType
+0x2592c	2683	ok	BpFilePlayer::FILE_Debug
+0x259d4	2712	ok	BpFilePlayer::FILE_SetSubTOSDCharSpacing
+0x25a7c	2741	ok	BpFilePlayer::FILE_SetSubTOSDLineSpacing
+0x25b24	2770	ok	BpFilePlayer::FILE_SetSubPreference
+0x25bcc	2799	ok	BpFilePlayer::FILE_SetSubTTimeShift
+0x25c74	2828	ok	BpFilePlayer::FILE_SetSubTOSD_CodePage
+0x25d1c	2857	ok	BpFilePlayer::FILE_SetSubTOSD_PosY
+0x25dc4	2886	ok	BpFilePlayer::FILE_SetSubTOSD_FontColor
+0x25e6c	2915	ok	BpFilePlayer::FILE_SetSubTOSD_FontSize
+0x25f14	2944	ok	BpFilePlayer::FILE_CloseSubPathFile
+0x25fb0	2972	ok	BpFilePlayer::FILE_SetResumeSaveAnchor
+0x26098	3011	ok	BpFilePlayer::FILE_CloseMetaDataFile
+0x26134	3039	ok	BpFilePlayer::FILE_GetSupic_OnOff
+0x26208	3078	ok	BpFilePlayer::FILE_SetSupic_OnOff
+0x262b0	3107	ok	BpFilePlayer::FILE_GetFileTypeID
+0x26384	3147	ok	BpFilePlayer::FILE_GetCurrentSupicNum
+0x26458	3186	ok	BpFilePlayer::FILE_GetTotalSupicNum
+0x2652c	3225	ok	BpFilePlayer::FILE_GetCurrentAudioNum
+0x26600	3264	ok	BpFilePlayer::FILE_GetTotalAudioNum
+0x266d4	3303	ok	BpFilePlayer::FILE_ResetRepeatABState
+0x26770	3331	ok	BpFilePlayer::FILE_GetRepeatABState
+0x26844	3371	ok	BpFilePlayer::FILE_SupportPreStop
+0x26918	3411	ok	BpFilePlayer::FILE_ChangeSupicStream
+0x269c0	3440	ok	BpFilePlayer::FILE_ChangeAudioStream
+0x26a68	3469	ok	BpFilePlayer::FILE_CloseRomImage
+0x26b04	3497	ok	BpFilePlayer::FILE_CloseFile
+0x26ba0	3525	ok	BpFilePlayer::FILE_GetFileTotalTime
+0x26c74	3565	ok	BpFilePlayer::FILE_Set2xFastMute
+0x26d1c	3594	ok	BpFilePlayer::FILE_GetTrickPlayFlag
+0x26df4	3634	ok	BpFilePlayer::SetVideoSrcToDisplay
+0x26e9c	3663	ok	BpFilePlayer::Get_PlayBackBitrate
+0x26f70	3703	ok	BpFilePlayer::Set_SecondarySTCPE
+0x2700c	3731	ok	BpFilePlayer::Set_PrimarySTCPE
+0x270a8	3759	ok	BpFilePlayer::SetAudioChannel
+0x27150	3788	ok	BpFilePlayer::GetCurAudioChannel
+0x27228	3827	ok	BpFilePlayer::GetTotalAudioChannel
+0x27300	3867	ok	BpFilePlayer::ClearFrameBuffer
+0x273a8	3896	ok	BpFilePlayer::Get_PlaybackTime
+0x27480	3934	ok	BpFilePlayer::GetTrickModeFactor
+0x27554	3974	ok	BpFilePlayer::GetState
+0x2762c	4012	ok	BpFilePlayer::NonSeamlessPlaybackObject
+0x276c8	4040	ok	BpFilePlayer::NoMorePlaybackObject
+0x27764	4068	ok	BpFilePlayer::SetIsSounDataExist
+0x27800	4096	ok	BpFilePlayer::SetOutputMode
+0x2789c	4124	ok	BpFilePlayer::Enable1stVideo
+0x27944	4153	ok	BpFilePlayer::AudEnableWaitI
+0x279ec	4182	ok	BpFilePlayer::Set1SegMediaMode
+0x27a94	4211	ok	BpFilePlayer::SetMpgAudioOnly
+0x27b3c	4240	ok	BpFilePlayer::WaitAVDReady
+0x27be4	4269	ok	BpFilePlayer::PreparePEOpenReady
+0x27c8c	4298	ok	BpFilePlayer::WaitPEIdleStop
+0x27d34	4327	ok	BpFilePlayer::WaitPEAVDIdle
+0x27ddc	4356	ok	BpFilePlayer::Close
+0x27e78	4384	ok	BpFilePlayer::SlowBackward
+0x27f20	4413	ok	BpFilePlayer::SlowForward
+0x27fc8	4442	ok	BpFilePlayer::FastBackward
+0x28070	4471	ok	BpFilePlayer::FastForward
+0x28118	4500	ok	BpFilePlayer::Pause
+0x281b0	4528	ok	BpFilePlayer::Stop
+0x28248	4556	ok	BpFilePlayer::Play
+0x282e0	4584	ok	BpFilePlayer::Open
+0x283b4	4621	ok	BpFilePlayer::unregisterFPCallback
+0x2845c	4650	ok	BpFilePlayer::registerFPCallback
+0x2850c	4680	ok	BpFilePlayer::FILE_GetResumeSaveInfo
+0x28628	4745	ok	BpFilePlayer::ResumeGoto
+0x286e0	4777	ok	BpFilePlayer::FILE_SetTSPLDRVInfo
+0x287c0	4820	ok	BpFilePlayer::Get_PlaybackStc
+0x28898	4860	ok	BpFilePlayer::Get_Playback_Size_Info
+0x289a0	4909	ok	BpFilePlayer::FILE_GetFileSize
+0x28a78	4949	ok	BpFilePlayer::FILE_GetCurOffset
+0x28b50	4989	ok	BpFilePlayer::Get_CurPrimaryPESTCNonBlock
+0x28c1c	5027	ok	BpFilePlayer::Get_CurPrimaryPESTC
+0x28ce8	5064	ok	BpFilePlayer::GetHighPrecisionElapsedTime
+0x28dc0	5103	ok	BpFilePlayer::FILE_SetTypeFilterList
+0x28eb4	5144	ok	BpFilePlayer::FILE_SetPreloadBuffer
+0x28fa0	5183	ok	BpFilePlayer::FILE_SetTsDescCtrl
+0x29138	5254	ok	BpFilePlayer::FILE_OpenFileStream
+0x29210	5292	ok	BpFilePlayer::FILE_OpenRomImage
+0x292fc	5332	ok	BpFilePlayer::FILE_SetTSPLPlaybackInfo
+0x29404	5377	ok	BpFilePlayer::FILE_SetSubtitleData
+0x29584	5455	ok	BpFilePlayer::FILE_OpenSubPathFile
+0x29670	5495	ok	BpFilePlayer::FILE_OpenMetaDataFile
+0x2975c	5535	ok	BpFilePlayer::FILE_OpenFile
+0x29848	5574	ok	BpFilePlayer::FILE_GetFileAVCodecID
+0x29930	5616	ok	BpFilePlayer::FILE_GetFileAudioAttribute
+0x29a2c	5665	ok	BpFilePlayer::FILE_GetFileSubtitleAttribute
+0x29b20	5709	ok	BpFilePlayer::FILE_MP3_GetLyricInfo
+0x29c1c	5750	ok	BpFilePlayer::FILE_MP3_GetID3Info_EXT
+0x29d14	5791	ok	BpFilePlayer::FILE_MP3_GetID3Info
+0x29e70	5845	ok	BpFilePlayer::FILE_GetFileVideoAttribute
+0x29f60	5899	ok	BpFilePlayer::GetCurTimeInfo
+0x2a038	5936	ok	BpFilePlayer::removeNotifier
+0x2a0d8	5965	ok	BpFilePlayer::addNotifier
+0x2a178	5994	ok	android::BnInterface<spfileplayer::IFilePlayer>::queryLocalInterface
+0x2a1d0	6028	ok	android::BnInterface<spfileplayer::IFilePlayer>::queryLocalInterface
+0x2a1d8	6037	ok	BpFilePlayer::SegmentallyGetID3Pic
+0x2a2b8	6076	ok	BpFilePlayer::GetID3PicDone
+0x2a368	6100	ok	BpFilePlayer::FILE_MP3_GetID3Pic
+0x2a520	6173	ok	spfileplayer::IFilePlayer::IFilePlayer
+0x2a53c	6188	ok	spfileplayer::IFilePlayer::IFilePlayer
+0x2a5bc	6197	ok	spfileplayer::IFilePlayer::~IFilePlayer
+0x2a63c	6210	ok	android::BpInterface<spfileplayer::IFilePlayer>::~BpInterface
+0x2a748	6227	ok	BpFilePlayer::~BpFilePlayer
+0x2a750	6258	ok	BpFilePlayer::~BpFilePlayer
+0x2a758	6288	ok	BpFilePlayer::~BpFilePlayer
+0x2a768	6295	ok	BpFilePlayer::~BpFilePlayer
+0x2a76e	6302	ok	BpFilePlayer::~BpFilePlayer
+0x2a782	6310	ok	BpFilePlayer::~BpFilePlayer
+0x2a792	6317	ok	BpFilePlayer::~BpFilePlayer
+0x2a798	6324	ok	android::BpInterface<spfileplayer::IFilePlayer>::~BpInterface
+0x2a7a0	6337	ok	android::BpInterface<spfileplayer::IFilePlayer>::~BpInterface
+0x2a7b0	6346	ok	android::BpInterface<spfileplayer::IFilePlayer>::~BpInterface
+0x2a7b6	6355	ok	android::BpInterface<spfileplayer::IFilePlayer>::~BpInterface
+0x2a7ca	6365	ok	android::BpInterface<spfileplayer::IFilePlayer>::~BpInterface
+0x2a7da	6374	ok	android::BpInterface<spfileplayer::IFilePlayer>::~BpInterface
+0x2a7e0	6383	ok	spfileplayer::IFilePlayer::~IFilePlayer
+0x2a7e8	6392	ok	spfileplayer::IFilePlayer::~IFilePlayer
+0x2a7fa	6399	ok	spfileplayer::IFilePlayer::~IFilePlayer
+0x2a80e	6407	ok	spfileplayer::IFilePlayer::~IFilePlayer
+0x2a820	6414	ok	android::BpInterface<spfileplayer::IFilePlayer>::BpInterface
+0x2a860	6432	ok	BpFilePlayer::BpFilePlayer
+0x2a8c0	6448	ok	BpFilePlayer::BpFilePlayer
+0x2a8ec	6468	ok	android::BpInterface<spfileplayer::IFilePlayer>::BpInterface
+0x2a940	6479	ok	android::sp<android::IBinder>::~sp
+0x2a95c	6491	ok	BpFilePlayer::establishCallback
+0x2aa14	6522	ok	spfileplayer::IFilePlayer::asInterface
+0x2aadc	6557	ok	android::sp<spfileplayer::IFilePlayerCallback>::~sp
+0x2aaf6	6570	ok	std::__cxx11::list<char*,std::allocator<char*>>::push_back
+0x2ab14	6584	ok	std::__cxx11::_List_base<char*,std::allocator<char*>>::_M_clear
+0x2ab2c	6601	ok	spfileplayer::BnFilePlayer::onTransact
+0x2cf70	8225	ok	spfileplayer::BnFilePlayer::onTransact
+0x2cf78	8234	ok	spfileplayer::FilePlayer::FILE_GetResumeSaveInfo
+0x2cf7c	8240	ok	spfileplayer::FilePlayer::GetServerMsg
+0x2cf94	8247	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_construct
+0x2cfa4	8264	ok	spfileplayer::FilePlayer::FILE_MP3_GetID3Info_EXT
+0x2cfd4	8274	ok	spfileplayer::FilePlayer::FILE_Debug
+0x2d004	8282	ok	spfileplayer::FilePlayer::FILE_GetLoadingProgress
+0x2d034	8291	ok	spfileplayer::FilePlayer::FILE_ADSwitchOnOff
+0x2d064	8300	ok	android::sp<spfileplayer::FilePlayer>::~sp
+0x2d07e	8313	ok	spfileplayer::FilePlayer::Play
+0x2d084	8320	ok	spfileplayer::FilePlayer::Stop
+0x2d08a	8327	ok	spfileplayer::FilePlayer::Pause
+0x2d090	8334	ok	spfileplayer::FilePlayer::FastForward
+0x2d098	8341	ok	spfileplayer::FilePlayer::FastBackward
+0x2d0a0	8348	ok	spfileplayer::FilePlayer::SlowForward
+0x2d0a8	8355	ok	spfileplayer::FilePlayer::SlowBackward
+0x2d0b0	8362	ok	spfileplayer::FilePlayer::WaitPEAVDIdle
+0x2d0b8	8369	ok	spfileplayer::FilePlayer::WaitPEIdleStop
+0x2d0c0	8376	ok	spfileplayer::FilePlayer::PreparePEOpenReady
+0x2d0c8	8384	ok	spfileplayer::FilePlayer::WaitAVDReady
+0x2d0d0	8391	ok	spfileplayer::FilePlayer::SetMpgAudioOnly
+0x2d0d8	8399	ok	spfileplayer::FilePlayer::Set1SegMediaMode
+0x2d0e0	8407	ok	spfileplayer::FilePlayer::AudEnableWaitI
+0x2d0e8	8414	ok	spfileplayer::FilePlayer::Enable1stVideo
+0x2d0f0	8421	ok	spfileplayer::FilePlayer::SetOutputMode
+0x2d0f6	8428	ok	spfileplayer::FilePlayer::SetIsSounDataExist
+0x2d0fc	8435	ok	spfileplayer::FilePlayer::NoMorePlaybackObject
+0x2d102	8442	ok	spfileplayer::FilePlayer::NonSeamlessPlaybackObject
+0x2d108	8449	ok	spfileplayer::FilePlayer::GetState
+0x2d110	8456	ok	spfileplayer::FilePlayer::GetTrickModeFactor
+0x2d118	8464	ok	spfileplayer::FilePlayer::Get_PlaybackTime
+0x2d120	8472	ok	spfileplayer::FilePlayer::GetHighPrecisionElapsedTime
+0x2d128	8481	ok	spfileplayer::FilePlayer::ClearFrameBuffer
+0x2d130	8489	ok	spfileplayer::FilePlayer::GetTotalAudioChannel
+0x2d138	8497	ok	spfileplayer::FilePlayer::GetCurAudioChannel
+0x2d140	8505	ok	spfileplayer::FilePlayer::SetAudioChannel
+0x2d148	8513	ok	spfileplayer::FilePlayer::Set_PrimarySTCPE
+0x2d14e	8520	ok	spfileplayer::FilePlayer::Set_SecondarySTCPE
+0x2d154	8527	ok	spfileplayer::FilePlayer::Get_CurPrimaryPESTC
+0x2d15a	8534	ok	spfileplayer::FilePlayer::Get_CurPrimaryPESTCNonBlock
+0x2d160	8542	ok	spfileplayer::FilePlayer::Get_PlayBackBitrate
+0x2d168	8550	ok	spfileplayer::FilePlayer::GetCurTimeInfo
+0x2d170	8558	ok	spfileplayer::FilePlayer::SetVideoSrcToDisplay
+0x2d178	8567	ok	spfileplayer::FilePlayer::FILE_GetTrickPlayFlag
+0x2d180	8575	ok	spfileplayer::FilePlayer::FILE_Set2xFastMute
+0x2d188	8583	ok	spfileplayer::FilePlayer::FILE_GetFileTotalTime
+0x2d190	8591	ok	spfileplayer::FilePlayer::FILE_GetFileVideoAttribute
+0x2d198	8600	ok	spfileplayer::FilePlayer::FILE_OpenFile
+0x2d1a0	8607	ok	spfileplayer::FilePlayer::FILE_CloseFile
+0x2d1a6	8614	ok	spfileplayer::FilePlayer::FILE_OpenRomImage
+0x2d1b2	8624	ok	spfileplayer::FilePlayer::FILE_CloseRomImage
+0x2d1b8	8631	ok	spfileplayer::FilePlayer::FILE_OpenFileStream
+0x2d1c0	8640	ok	spfileplayer::FilePlayer::FILE_MP3_GetID3Info
+0x2d1c8	8648	ok	spfileplayer::FilePlayer::FILE_MP3_GetID3Pic
+0x2d1d2	8657	ok	spfileplayer::FilePlayer::FILE_MP3_GetLyricInfo
+0x2d1da	8665	ok	spfileplayer::FilePlayer::FILE_ChangeAudioStream
+0x2d1e2	8673	ok	spfileplayer::FilePlayer::FILE_ChangeSupicStream
+0x2d1ea	8681	ok	spfileplayer::FilePlayer::FILE_SupportPreStop
+0x2d1f2	8689	ok	spfileplayer::FilePlayer::FILE_GetRepeatABState
+0x2d1fa	8697	ok	spfileplayer::FilePlayer::FILE_ResetRepeatABState
+0x2d200	8704	ok	spfileplayer::FilePlayer::FILE_GetTotalAudioNum
+0x2d208	8712	ok	spfileplayer::FilePlayer::FILE_GetCurrentAudioNum
+0x2d210	8720	ok	spfileplayer::FilePlayer::FILE_GetTotalSupicNum
+0x2d218	8728	ok	spfileplayer::FilePlayer::FILE_GetCurrentSupicNum
+0x2d220	8736	ok	spfileplayer::FilePlayer::FILE_GetFileSubtitleAttribute
+0x2d22a	8745	ok	spfileplayer::FilePlayer::FILE_GetFileAudioAttribute
+0x2d234	8754	ok	spfileplayer::FilePlayer::FILE_GetFileAVCodecID
+0x2d23c	8763	ok	spfileplayer::FilePlayer::FILE_GetFileTypeID
+0x2d244	8771	ok	spfileplayer::FilePlayer::FILE_SetSupic_OnOff
+0x2d24c	8779	ok	spfileplayer::FilePlayer::FILE_GetSupic_OnOff
+0x2d254	8787	ok	spfileplayer::FilePlayer::FILE_OpenMetaDataFile
+0x2d25c	8795	ok	spfileplayer::FilePlayer::FILE_CloseMetaDataFile
+0x2d262	8802	ok	spfileplayer::FilePlayer::FILE_SetResumeSaveAnchor
+0x2d26c	8811	ok	spfileplayer::FilePlayer::FILE_OpenSubPathFile
+0x2d274	8819	ok	spfileplayer::FilePlayer::FILE_CloseSubPathFile
+0x2d27a	8826	ok	spfileplayer::FilePlayer::FILE_SetSubtitleData
+0x2d282	8835	ok	spfileplayer::FilePlayer::FILE_SetSubTOSD_FontSize
+0x2d28a	8843	ok	spfileplayer::FilePlayer::FILE_SetSubTOSD_FontColor
+0x2d292	8851	ok	spfileplayer::FilePlayer::FILE_SetSubTOSD_PosY
+0x2d29a	8859	ok	spfileplayer::FilePlayer::FILE_SetSubTOSD_CodePage
+0x2d2a2	8867	ok	spfileplayer::FilePlayer::FILE_SetSubTTimeShift
+0x2d2aa	8875	ok	spfileplayer::FilePlayer::FILE_SetSubPreference
+0x2d2b2	8883	ok	spfileplayer::FilePlayer::FILE_SetSubTOSDLineSpacing
+0x2d2ba	8891	ok	spfileplayer::FilePlayer::FILE_SetSubTOSDCharSpacing
+0x2d2c2	8899	ok	spfileplayer::FilePlayer::FILE_SetTSPLPlaybackInfo
+0x2d2d8	8907	ok	spfileplayer::FilePlayer::FILE_SetTSPLDRVInfo
+0x2d2de	8916	ok	spfileplayer::FilePlayer::FILE_SetTSPLFileType
+0x2d2e6	8924	ok	spfileplayer::FilePlayer::FILE_ReachTSPLEOF
+0x2d2ec	8931	ok	spfileplayer::FilePlayer::FILE_SwitchTSPL2Offline
+0x2d2f2	8938	ok	spfileplayer::FilePlayer::FILE_DeliverPsiTable
+0x2d2f8	8945	ok	spfileplayer::FilePlayer::FILE_SetTsDescCtrl
+0x2d300	8953	ok	spfileplayer::FilePlayer::FILE_DeliverCIInfo
+0x2d306	8960	ok	spfileplayer::FilePlayer::FILE_GetTSProgamNumber
+0x2d30e	8968	ok	spfileplayer::FilePlayer::FILE_GetTSID
+0x2d316	8976	ok	spfileplayer::FilePlayer::FILE_OpenSubChan
+0x2d322	8985	ok	spfileplayer::FilePlayer::FILE_CloseSubChan
+0x2d32a	8993	ok	spfileplayer::FilePlayer::FILE_ReleaseSection
+0x2d332	9001	ok	spfileplayer::FilePlayer::FILE_OpenPSIMonitor
+0x2d33a	9009	ok	spfileplayer::FilePlayer::FILE_ClosePSIMonitor
+0x2d340	9016	ok	spfileplayer::FilePlayer::FILE_OpenTtxChan
+0x2d34c	9025	ok	spfileplayer::FilePlayer::FILE_CloseTtxChan
+0x2d354	9033	ok	spfileplayer::FilePlayer::FILE_GetAudioChangeRet
+0x2d35c	9041	ok	spfileplayer::FilePlayer::FILE_SetPlaybackMode
+0x2d364	9049	ok	spfileplayer::FilePlayer::FILE_SetPreloadBuffer
+0x2d36e	9058	ok	spfileplayer::FilePlayer::FILE_FreePreloadBuffer
+0x2d374	9065	ok	spfileplayer::FilePlayer::FILE_GetCurOffset
+0x2d37c	9073	ok	spfileplayer::FilePlayer::FILE_GetFileSize
+0x2d384	9081	ok	spfileplayer::FilePlayer::FILE_GetStrmBufUsage
+0x2d38c	9089	ok	spfileplayer::FilePlayer::FILE_SetFilter
+0x2d398	9098	ok	spfileplayer::FilePlayer::FILE_ProgramZap
+0x2d3a0	9105	ok	spfileplayer::FilePlayer::FILE_SetTypeFilterList
+0x2d3ac	9114	ok	spfileplayer::FilePlayer::Get_Playback_Size_Info
+0x2d3b6	9123	ok	spfileplayer::FilePlayer::Get_PlaybackStc
+0x2d3be	9131	ok	spfileplayer::FilePlayer::Goto
+0x2d3c6	9138	ok	spfileplayer::FilePlayer::RepeatAB
+0x2d3ce	9145	ok	spfileplayer::FilePlayer::ResumeGoto
+0x2d3d4	9152	ok	spfileplayer::FilePlayer::Set_Playback_Mode
+0x2d3dc	9160	ok	spfileplayer::FilePlayer::FILE_GetSubTOSD_CodePage
+0x2d3e4	9168	ok	spfileplayer::FilePlayer::TriggerCallbackFunction
+0x2d3ea	9175	ok	spfileplayer::FilePlayer::SetUnitTestFlowOnOff
+0x2d3f0	9182	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::~SortedVector
+0x2d418	9196	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::~SortedVector
+0x2d42c	9209	ok	FUN_0002d42c
+0x2d45c	9225	ok	spfileplayer::FilePlayer::establishCallback
+0x2d4d4	9247	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_compare
+0x2d4ec	9267	ok	android::Mutex::Autolock::~Autolock
+0x2d4fa	9274	ok	android::Mutex::lock
+0x2d504	9283	ok	spfileplayer::FilePlayer::Open
+0x2d574	9310	ok	spfileplayer::FilePlayer::Close
+0x2d664	9337	ok	android::BnInterface<spfileplayer::IFilePlayer>::~BnInterface
+0x2d66c	9354	ok	android::BnInterface<spfileplayer::IFilePlayer>::~BnInterface
+0x2d674	9367	ok	android::BnInterface<spfileplayer::IFilePlayer>::~BnInterface
+0x2d684	9376	ok	android::BnInterface<spfileplayer::IFilePlayer>::~BnInterface
+0x2d68a	9385	ok	android::BnInterface<spfileplayer::IFilePlayer>::~BnInterface
+0x2d69e	9395	ok	android::BnInterface<spfileplayer::IFilePlayer>::~BnInterface
+0x2d6ae	9404	ok	android::BnInterface<spfileplayer::IFilePlayer>::~BnInterface
+0x2d710	9413	ok	spfileplayer::BnFilePlayer::~BnFilePlayer
+0x2d718	9428	ok	spfileplayer::BnFilePlayer::~BnFilePlayer
+0x2d720	9439	ok	spfileplayer::BnFilePlayer::~BnFilePlayer
+0x2d730	9446	ok	spfileplayer::BnFilePlayer::~BnFilePlayer
+0x2d736	9453	ok	spfileplayer::BnFilePlayer::~BnFilePlayer
+0x2d74a	9461	ok	spfileplayer::BnFilePlayer::~BnFilePlayer
+0x2d75a	9468	ok	spfileplayer::BnFilePlayer::~BnFilePlayer
+0x2d760	9475	ok	spfileplayer::FileplayerNotifierDeathRecipient::FileplayerNotifierDeathRecipient
+0x2d7ac	9497	ok	spfileplayer::FileplayerNotifierDeathRecipient::FileplayerNotifierDeathRecipient
+0x2d880	9511	ok	spfileplayer::FileplayerNotifierDeathRecipient::~FileplayerNotifierDeathRecipient
+0x2d888	9525	ok	spfileplayer::FileplayerNotifierDeathRecipient::~FileplayerNotifierDeathRecipient
+0x2d898	9534	ok	spfileplayer::FileplayerNotifierDeathRecipient::~FileplayerNotifierDeathRecipient
+0x2d8ac	9544	ok	spfileplayer::FileplayerNotifierDeathRecipient::~FileplayerNotifierDeathRecipient
+0x2d8bc	9553	ok	spfileplayer::FileplayerNotifierDeathRecipient::~FileplayerNotifierDeathRecipient
+0x2d8c4	9571	ok	android::sp<spfileplayer::FileplayerNotifierDeathRecipient>::~sp
+0x2d8e0	9585	ok	FUN_0002d8e0
+0x2d938	9607	ok	FUN_0002d938
+0x2d962	9622	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_destroy
+0x2d978	9642	ok	android::sp<spfileplayer::FileplayerNotifierDeathRecipient>::sp
+0x2d994	9657	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_move_forward
+0x2d9c4	9685	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_splat
+0x2d9ec	9704	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_copy
+0x2da16	9726	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_move_backward
+0x2da4a	9748	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x2da64	9761	ok	spfileplayer::FilePlayer::addNotifier
+0x2db80	9813	ok	android::wp<android::IBinder::DeathRecipient>::wp<spfileplayer::FileplayerNotifierDeathRecipient>
+0x2dba2	9831	ok	android::wp<android::IBinder::DeathRecipient>::~wp
+0x2dbb8	9841	ok	spfileplayer::FilePlayer::removeNotifier
+0x2dc74	9879	ok	std::_Rb_tree<spfileplayer::FPCallbackType,std::pair<spfileplayer::FPCallbackType_const,int>,std::_Select1st<std::pair<spfileplayer::FPCallbackType_const,int>>,std::less<spfileplayer::FPCallbackType>,std::allocator<std::pair<spfileplayer::FPCallbackType_const,int>>>::_M_erase
+0x2dc92	9897	ok	std::_Rb_tree<spfileplayer::FPCallbackType,std::pair<spfileplayer::FPCallbackType_const,int>,std::_Select1st<std::pair<spfileplayer::FPCallbackType_const,int>>,std::less<spfileplayer::FPCallbackType>,std::allocator<std::pair<spfileplayer::FPCallbackType_const,int>>>::find
+0x2dcbc	9934	ok	spfileplayer::FilePlayer::findCallbackObjId
+0x2dff8	9959	ok	std::_Rb_tree<spfileplayer::FPCallbackType,std::pair<spfileplayer::FPCallbackType_const,int>,std::_Select1st<std::pair<spfileplayer::FPCallbackType_const,int>>,std::less<spfileplayer::FPCallbackType>,std::allocator<std::pair<spfileplayer::FPCallbackType_const,int>>>::_M_emplace_unique<std::pair<spfileplayer::FPCallbackType,int>>
+0x2e090	10029	ok	spfileplayer::FilePlayer::registerFPCallback
+0x2e140	10066	ok	std::_Rb_tree<spfileplayer::FPCallbackType,std::pair<spfileplayer::FPCallbackType_const,int>,std::_Select1st<std::pair<spfileplayer::FPCallbackType_const,int>>,std::less<spfileplayer::FPCallbackType>,std::allocator<std::pair<spfileplayer::FPCallbackType_const,int>>>::erase
+0x2e1e4	10143	ok	spfileplayer::FilePlayer::unregisterFPCallback
+0x2e264	10177	ok	spfileplayer::FilePlayer::unregisterAllCallbacks
+0x2e2c8	10194	ok	spfileplayer::FilePlayer::onClientDied
+0x2e46c	10251	ok	spfileplayer::FileplayerNotifierDeathRecipient::binderDied
+0x2e554	10261	ok	spfileplayer::FilePlayer::~FilePlayer
+0x2e55c	10282	ok	spfileplayer::FilePlayer::~FilePlayer
+0x2e562	10289	ok	spfileplayer::FilePlayer::~FilePlayer
+0x2e572	10296	ok	spfileplayer::FilePlayer::~FilePlayer
+0x2e586	10304	ok	spfileplayer::FilePlayer::~FilePlayer
+0x2e58c	10311	ok	spfileplayer::FilePlayer::~FilePlayer
+0x2e59c	10318	ok	spfileplayer::FilePlayer::~FilePlayer
+0x2e5a4	10342	ok	_DT_FINI
+0x46004		external	<EXTERNAL>::PE_Set_Playback_Mode
+0x46008		external	<EXTERNAL>::android::RefBase::incStrong
+0x4600c		external	<EXTERNAL>::PE_FILE_SetSubtitleData
+0x46010		external	<EXTERNAL>::PE_FILE_SetFilter
+0x46014		external	<EXTERNAL>::PE_FILE_Set2xFastMute
+0x46018		external	<EXTERNAL>::PE_Goto
+0x4601c		external	<EXTERNAL>::PE_FILE_GetCurrentSupicNum
+0x46020		external	<EXTERNAL>::android::Parcel::writeInt64
+0x46024		external	<EXTERNAL>::PE_FILE_CloseRomImage
+0x46028		external	<EXTERNAL>::PE_FILE_SetSubTOSD_FontColor
+0x4602c		external	<EXTERNAL>::PE_FILE_GetFileTypeID
+0x46030		external	<EXTERNAL>::PE_PreparePEOpenReady
+0x46034		external	<EXTERNAL>::PE_SetSubtitleCallBackFunction
+0x46038		external	<EXTERNAL>::android::IPCThreadState::self
+0x4603c		external	<EXTERNAL>::UT_SetFunctionNameCallBackFunction
+0x46040		external	<EXTERNAL>::strzcmp16
+0x46044		external	<EXTERNAL>::operator.new[]
+0x46048		external	<EXTERNAL>::PE_GetState
+0x4604c		external	<EXTERNAL>::PE_FILE_GetAudioChangeRet
+0x46050		external	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x46054		external	<EXTERNAL>::PE_WaitAVDReady
+0x46058		external	<EXTERNAL>::PE_SetAudioChannel
+0x4605c		external	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x46060		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x46064		external	<EXTERNAL>::PE_FILE_SetSubTOSD_FontSize
+0x46068		external	<EXTERNAL>::PE_FILE_CloseTtxChan
+0x4606c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x46070		external	<EXTERNAL>::PE_FILE_CloseSubChan
+0x46074		external	<EXTERNAL>::operator.delete[]
+0x46078		external	<EXTERNAL>::android::IBinder::queryLocalInterface
+0x4607c		external	<EXTERNAL>::android::Parcel::writeInt32
+0x46080		external	<EXTERNAL>::PE_AudEnableWaitI
+0x46088		external	<EXTERNAL>::android::RefBase::createWeak
+0x4608c		external	<EXTERNAL>::PE_FILE_GetFileAVCodecID
+0x46090		external	<EXTERNAL>::PE_GetTotalAudioChannel
+0x46094		external	<EXTERNAL>::PE_FILE_ProgramZap
+0x46098		external	<EXTERNAL>::PE_Get_PlaybackTime
+0x4609c		external	<EXTERNAL>::android::Parcel::~Parcel
+0x460a0		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x460a4		external	<EXTERNAL>::__gmon_start__
+0x460a8		external	<EXTERNAL>::PE_SetMpgAudioOnly
+0x460ac		external	<EXTERNAL>::PE_FILE_ReachTSPLEOF
+0x460b0		external	<EXTERNAL>::PE_FILE_SupportPreStop
+0x460b4		external	<EXTERNAL>::PE_GetTrickModeFactor
+0x460b8		external	<EXTERNAL>::PE_FILE_SetTsDescCtrl
+0x460bc		external	<EXTERNAL>::PE_FILE_GetTrickPlayFlag
+0x460c0		external	<EXTERNAL>::PE_FILE_GetRepeatABState
+0x460c4		external	<EXTERNAL>::PE_FILE_SetPreloadBuffer
+0x460c8		external	<EXTERNAL>::android::BBinder::localBinder
+0x460cc		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x460d0		external	<EXTERNAL>::PE_WaitPEIdleStop
+0x460d4		external	<EXTERNAL>::PE_FILE_GetTotalSupicNum
+0x460d8		external	<EXTERNAL>::operator.delete
+0x460dc		external	<EXTERNAL>::memset
+0x460e4		external	<EXTERNAL>::PE_Close
+0x460e8		external	<EXTERNAL>::PE_FILE_ChangeAudioStream
+0x460ec		external	<EXTERNAL>::PE_FILE_GetFileTotalTime
+0x460f0		external	<EXTERNAL>::PE_FILE_SetTSPLDRVInfo
+0x460f4		external	<EXTERNAL>::android::BBinder::findObject
+0x460f8		external	<EXTERNAL>::PE_Stop
+0x460fc		external	<EXTERNAL>::PE_FILE_CloseMetaDataFile
+0x46100		external	<EXTERNAL>::android::IInterface::~IInterface
+0x46104		external	<EXTERNAL>::PE_FILE_SetSubPreference
+0x46108		external	<EXTERNAL>::android::Parcel::readInt64
+0x4610c		external	<EXTERNAL>::android::BBinder::detachObject
+0x46110		external	<EXTERNAL>::android::IBinder::remoteBinder
+0x46114		external	<EXTERNAL>::PE_NonSeamlessPlaybackObject
+0x46118		external	<EXTERNAL>::android::BBinder::unlinkToDeath
+0x4611c		external	<EXTERNAL>::UT_SetUnitTestFlowOnOff
+0x46120		external	<EXTERNAL>::PE_FILE_SetSubTTimeShift
+0x46124		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x46128		external	<EXTERNAL>::PE_FILE_OpenFile
+0x4612c		external	<EXTERNAL>::android::BBinder::pingBinder
+0x46130		external	<EXTERNAL>::PE_FILE_SetSubTOSDCharSpacing
+0x46134		external	<EXTERNAL>::__cxa_pure_virtual
+0x46138		external	<EXTERNAL>::__aeabi_atexit
+0x4613c		external	<EXTERNAL>::PE_FILE_ResetRepeatABState
+0x46140		external	<EXTERNAL>::android::Parcel::writeStrongBinder
+0x46144		external	<EXTERNAL>::android::Parcel::read
+0x46148		external	<EXTERNAL>::free
+0x4614c		external	<EXTERNAL>::PE_FILE_CloseFile
+0x46150		external	<EXTERNAL>::PE_FILE_ReleaseSection
+0x46154		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x46158		external	<EXTERNAL>::PE_FILE_OpenSubPathFile
+0x4615c		external	<EXTERNAL>::android::IPCThreadState::getCallingPid
+0x46160		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x46168		external	<EXTERNAL>::__android_log_print
+0x4616c		external	<EXTERNAL>::PE_GetHighPrecisionElapsedTime
+0x46170		external	<EXTERNAL>::android::Parcel::readInt32
+0x46174		external	<EXTERNAL>::__gxx_personality_v0
+0x46178		external	<EXTERNAL>::pthread_mutex_unlock
+0x4617c		external	<EXTERNAL>::android::String16::~String16
+0x46180		external	<EXTERNAL>::PE_SetVideoSrcToDisplay
+0x46184		external	<EXTERNAL>::PE_FILE_SetTSPLPlaybackInfo
+0x46188		external	<EXTERNAL>::PE_FILE_OpenRomImage
+0x4618c		external	<EXTERNAL>::PE_FILE_FreePreloadBuffer
+0x46190		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x46194		external	<EXTERNAL>::android::BBinder::transact
+0x46198		external	<EXTERNAL>::ioctl
+0x4619c		external	<EXTERNAL>::PE_Get_CurPrimaryPESTCNonBlock
+0x461a0		external	<EXTERNAL>::pthread_mutex_lock
+0x461a4		external	<EXTERNAL>::strlen
+0x461a8		external	<EXTERNAL>::__android_log_assert
+0x461ac		external	<EXTERNAL>::PE_NoMorePlaybackObject
+0x461b0		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x461b4		external	<EXTERNAL>::android::Parcel::write
+0x461b8		external	<EXTERNAL>::android::IInterface::IInterface
+0x461bc		external	<EXTERNAL>::android::BBinder::linkToDeath
+0x461c0		external	<EXTERNAL>::memcpy
+0x461c4		external	<EXTERNAL>::PE_FILE_DeliverPsiTable
+0x461c8		external	<EXTERNAL>::android::RefBase::decStrong
+0x461cc		external	<EXTERNAL>::android::String16::String16
+0x461d0		external	<EXTERNAL>::PE_SetProgQueueCallBackFunction
+0x461d4		external	<EXTERNAL>::PE_FILE_OpenMetaDataFile
+0x461d8		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x461dc		external	<EXTERNAL>::android::BBinder::attachObject
+0x461e0		external	<EXTERNAL>::PE_FILE_SetResumeSaveAnchor
+0x461e4		external	<EXTERNAL>::__cxa_end_cleanup
+0x461e8		external	<EXTERNAL>::PE_FILE_GetFileVideoAttribute
+0x461ec		external	<EXTERNAL>::PE_FILE_CloseSubPathFile
+0x461f0		external	<EXTERNAL>::pthread_mutex_destroy
+0x461f4		external	<EXTERNAL>::open64
+0x461f8		external	<EXTERNAL>::PE_FILE_OpenSubChan
+0x461fc		external	<EXTERNAL>::PE_FILE_MP3_GetID3Info
+0x46200		external	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x46204		external	<EXTERNAL>::std::_Rb_tree_increment
+0x46208		external	<EXTERNAL>::android::Parcel::readExceptionCode
+0x4620c		external	<EXTERNAL>::PE_Get_PlayBackBitrate
+0x46210		external	<EXTERNAL>::android::IInterface::asBinder
+0x46214		external	<EXTERNAL>::android::RefBase::~RefBase
+0x46218		external	<EXTERNAL>::android::BBinder::getInterfaceDescriptor
+0x4621c		external	<EXTERNAL>::PE_FILE_SetSupic_OnOff
+0x46220		external	<EXTERNAL>::close
+0x46224		external	<EXTERNAL>::PE_FILE_GetCurOffset
+0x46228		external	<EXTERNAL>::android::Parcel::Parcel
+0x4622c		external	<EXTERNAL>::PE_FILE_MP3_GetID3Pic
+0x46230		external	<EXTERNAL>::PE_FILE_SetTSPLFileType
+0x46238		external	<EXTERNAL>::PE_FILE_GetSubTOSD_CodePage
+0x4623c		external	<EXTERNAL>::PE_SetOutputMode
+0x46240		external	<EXTERNAL>::PE_FILE_GetFileSubtitleAttribute
+0x46244		external	<EXTERNAL>::PE_RepeatAB
+0x46248		external	<EXTERNAL>::android::IBinder::localBinder
+0x4624c		external	<EXTERNAL>::malloc
+0x46250		external	<EXTERNAL>::android::RefBase::RefBase
+0x46254		external	<EXTERNAL>::PE_FILE_GetFileAudioAttribute
+0x46258		external	<EXTERNAL>::android::Parcel::readStrongBinder
+0x4625c		external	<EXTERNAL>::PE_FILE_ChangeSupicStream
+0x46260		external	<EXTERNAL>::PE_FILE_SetPlaybackMode
+0x46264		external	<EXTERNAL>::PE_FastForward
+0x46268		external	<EXTERNAL>::PE_FILE_SetSubTOSDLineSpacing
+0x4626c		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x46270		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x46274		external	<EXTERNAL>::PE_FILE_GetCurrentAudioNum
+0x46278		external	<EXTERNAL>::std::_Rb_tree_increment
+0x4627c		external	<EXTERNAL>::android::BBinder::~BBinder
+0x46280		external	<EXTERNAL>::PE_FILE_SetSubTOSD_PosY
+0x46284		external	<EXTERNAL>::PE_Pause
+0x46288		external	<EXTERNAL>::PE_FILE_DeliverCIInfo
+0x4628c		external	<EXTERNAL>::PE_FILE_GetStrmBufUsage
+0x46290		external	<EXTERNAL>::PE_FILE_OpenPSIMonitor
+0x46294		external	<EXTERNAL>::PE_FILE_SwitchTSPL2Offline
+0x46298		external	<EXTERNAL>::PE_Set_SecondarySTCPE
+0x4629c		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x462a0		external	<EXTERNAL>::PE_ClearFrameBuffer
+0x462a4		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x462a8		external	<EXTERNAL>::PE_FILE_OpenTtxChan
+0x462ac		external	<EXTERNAL>::PE_SetNavQueueCallBackFunction
+0x462b0		external	<EXTERNAL>::android::BBinder::isBinderAlive
+0x462b4		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x462b8		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x462bc		external	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x462c0		external	<EXTERNAL>::PE_FILE_ClosePSIMonitor
+0x462c4		external	<EXTERNAL>::PE_FILE_GetSupic_OnOff
+0x462c8		external	<EXTERNAL>::PE_FastBackward
+0x462cc		external	<EXTERNAL>::PE_Get_PlaybackStc
+0x462d0		external	<EXTERNAL>::PE_FILE_GetTSProgamNumber
+0x462d4		external	<EXTERNAL>::PE_ResumeGoto
+0x462d8		external	<EXTERNAL>::__cxa_throw_bad_array_new_length
+0x462dc		external	<EXTERNAL>::PE_Enable1stVideo
+0x462e0		external	<EXTERNAL>::PE_Get_CurPrimaryPESTC
+0x462e4		external	<EXTERNAL>::PE_Set_PrimarySTCPE
+0x462e8		external	<EXTERNAL>::android::Parcel::checkInterface
+0x462ec		external	<EXTERNAL>::PE_FILE_GetFileSize
+0x462f0		external	<EXTERNAL>::PE_FILE_GetTotalAudioNum
+0x462f4		external	<EXTERNAL>::PE_Open
+0x462f8		external	<EXTERNAL>::PE_Set_RMTranCtlFunc
+0x462fc		external	<EXTERNAL>::PE_FILE_SetSubTOSD_CodePage
+0x46300		external	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x46304		external	<EXTERNAL>::android::BBinder::dump
+0x46308		external	<EXTERNAL>::PE_SlowForward
+0x4630c		external	<EXTERNAL>::PE_Set1SegMediaMode
+0x46310		external	<EXTERNAL>::PE_Get_Playback_Size_Info
+0x46314		external	<EXTERNAL>::android::IBinder::checkSubclass
+0x46318		external	<EXTERNAL>::UT_TriggerCallbackFunction
+0x4631c		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x46320		external	<EXTERNAL>::android::BBinder::onTransact
+0x46324		external	<EXTERNAL>::PE_FILE_OpenFileStream
+0x46328		external	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x4632c		external	<EXTERNAL>::PE_WaitPEAVDIdle
+0x46330		external	<EXTERNAL>::PE_FILE_SetTypeFilterList
+0x46334		external	<EXTERNAL>::PE_SetIsSounDataExist
+0x46338		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x4633c		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x46340		external	<EXTERNAL>::PE_SlowBackward
+0x46344		external	<EXTERNAL>::operator.delete
+0x46348		external	<EXTERNAL>::android::SortedVectorImpl::remove
+0x4634c		external	<EXTERNAL>::PE_Play
+0x46350		external	<EXTERNAL>::PE_Set_AddTranCtlFunc
+0x46354		external	<EXTERNAL>::operator.new
+0x46358		external	<EXTERNAL>::PE_GetCurTimeInfo
+0x4635c		external	<EXTERNAL>::PE_FILE_GetTSID
+0x46360		external	<EXTERNAL>::PE_GetCurAudioChannel
+0x4636c		external	<EXTERNAL>::__cxa_finalize
+0x46374		external	<EXTERNAL>::PE_FILE_MP3_GetLyricInfo

@@ -1,0 +1,156 @@
+address	line	status	symbol
+0x10e10	1	ok	_DT_INIT
+0x10e30	8	ok	<EXTERNAL>::gmtime_r
+0x10e3c	17	ok	<EXTERNAL>::strcmp
+0x10e48	26	ok	<EXTERNAL>::DNSServiceRemoveRecord
+0x10e54	33	ok	<EXTERNAL>::printf
+0x10e60	42	ok	<EXTERNAL>::DNSServiceUpdateRecord
+0x10e6c	49	ok	<EXTERNAL>::fflush
+0x10e78	58	ok	<EXTERNAL>::if_indextoname
+0x10e84	67	ok	<EXTERNAL>::DNSServiceGetAddrInfo
+0x10e90	74	ok	<EXTERNAL>::free
+0x10e9c	81	ok	<EXTERNAL>::memcpy
+0x10ea8	90	ok	<EXTERNAL>::select
+0x10eb4	99	ok	<EXTERNAL>::DNSServiceBrowse
+0x10ec0	106	ok	<EXTERNAL>::DNSServiceRefSockFD
+0x10ecc	113	ok	<EXTERNAL>::localtime_r
+0x10ed8	122	ok	<EXTERNAL>::strcasecmp
+0x10ee4	131	ok	<EXTERNAL>::DNSServiceGetProperty
+0x10ef0	138	ok	<EXTERNAL>::DNSServiceAddRecord
+0x10efc	145	ok	<EXTERNAL>::gettimeofday
+0x10f08	154	ok	<EXTERNAL>::DNSServiceReconfirmRecord
+0x10f14	161	ok	<EXTERNAL>::DNSServiceProcessResult
+0x10f20	168	ok	<EXTERNAL>::puts
+0x10f2c	177	ok	<EXTERNAL>::malloc
+0x10f38	186	ok	<EXTERNAL>::__libc_start_main
+0x10f44	193	ok	<EXTERNAL>::strerror
+0x10f50	202	ok	<EXTERNAL>::strftime
+0x10f68	211	ok	<EXTERNAL>::DNSServiceRegisterRecord
+0x10f74	218	ok	<EXTERNAL>::DNSServiceEnumerateDomains
+0x10f80	225	ok	<EXTERNAL>::ntohl
+0x10f8c	234	ok	<EXTERNAL>::__ctype_b_loc
+0x10f98	243	ok	<EXTERNAL>::getpid
+0x10fa4	252	ok	<EXTERNAL>::exit
+0x10fb0	259	ok	<EXTERNAL>::strchr
+0x10fbc	268	ok	<EXTERNAL>::getopt
+0x10fc8	277	ok	<EXTERNAL>::fprintf
+0x10fd4	286	ok	<EXTERNAL>::__errno_location
+0x10fe0	295	ok	<EXTERNAL>::snprintf
+0x10fec	304	ok	<EXTERNAL>::memset
+0x10ff8	313	ok	<EXTERNAL>::putchar
+0x11004	322	ok	<EXTERNAL>::strncpy
+0x11010	331	ok	<EXTERNAL>::DNSServiceResolve
+0x1101c	338	ok	<EXTERNAL>::DNSServiceNATPortMappingCreate
+0x11028	345	ok	<EXTERNAL>::DNSServiceRegister
+0x11034	352	ok	<EXTERNAL>::strrchr
+0x11040	361	ok	<EXTERNAL>::ntohs
+0x1104c	370	ok	<EXTERNAL>::fputc
+0x11058	379	ok	<EXTERNAL>::DNSServiceRefDeallocate
+0x11064	386	ok	<EXTERNAL>::DNSServiceQueryRecord
+0x11070	393	ok	<EXTERNAL>::atoi
+0x1107c	402	ok	<EXTERNAL>::freeaddrinfo
+0x11088	409	ok	<EXTERNAL>::getaddrinfo
+0x11094	418	ok	<EXTERNAL>::if_nametoindex
+0x110a0	427	ok	<EXTERNAL>::strncmp
+0x110ac	436	ok	<EXTERNAL>::abort
+0x110b8	443	ok	<EXTERNAL>::DNSServiceCreateConnection
+0x110c4	450	ok	entry
+0x110f4	461	ok	FUN_000110f4
+0x11118	468	ok	FUN_00011118
+0x1113c	474	ok	FUN_0001113c
+0x11168	480	ok	_FINI_0
+0x11180	490	ok	_INIT_0
+0x11184	496	ok	FUN_00011184
+0x111b6	513	ok	FUN_000111b6
+0x116b0	842	ok	FUN_000116b0
+0x11d70	1047	ok	FUN_00011d70
+0x11da0	1058	ok	FUN_00011da0
+0x11dda	1065	ok	FUN_00011dda
+0x11e3e	1085	ok	FUN_00011e3e
+0x11e6c	1092	ok	FUN_00011e6c
+0x11f44	1149	ok	FUN_00011f44
+0x12006	1170	ok	FUN_00012006
+0x12042	1182	ok	FUN_00012042
+0x12464	1298	ok	FUN_00012464
+0x1279e	1412	ok	FUN_0001279e
+0x1283c	1444	ok	FUN_0001283c
+0x12a80	1527	ok	FUN_00012a80
+0x12af4	1546	ok	FUN_00012af4
+0x12bc4	1580	ok	FUN_00012bc4
+0x12c90	1618	ok	FUN_00012c90
+0x12d6c	1653	ok	FUN_00012d6c
+0x12fe6	1711	ok	FUN_00012fe6
+0x130ca	1742	ok	FUN_000130ca
+0x1314a	1759	ok	FUN_0001314a
+0x135bc	1897	ok	FUN_000135bc
+0x13d98	2103	ok	FUN_00013d98
+0x13f10	2145	ok	FUN_00013f10
+0x14352	2265	ok	FUN_00014352
+0x1464a	2388	ok	FUN_0001464a
+0x1467c	2398	ok	FUN_0001467c
+0x14714	2420	ok	FUN_00014714
+0x14786	2447	ok	FUN_00014786
+0x14868	2473	ok	FUN_00014868
+0x14c9a	2601	ok	FUN_00014c9a
+0x14cfc	2619	ok	FUN_00014cfc
+0x14ed8	2686	ok	FUN_00014ed8
+0x1524a	2822	ok	FUN_0001524a
+0x15270	2844	ok	FUN_00015270
+0x16a44	3369	ok	FUN_00016a44
+0x16b74	3424	ok	FUN_00016b74
+0x16bb8	3441	ok	_DT_FINI
+0x2d000		external	<EXTERNAL>::__gmon_start__
+0x2d004		external	<EXTERNAL>::DNSServiceReconfirmRecord
+0x2d008		external	<EXTERNAL>::malloc
+0x2d00c		external	<EXTERNAL>::DNSServiceEnumerateDomains
+0x2d010		external	<EXTERNAL>::ntohl
+0x2d014		external	<EXTERNAL>::gettimeofday
+0x2d018		external	<EXTERNAL>::__errno_location
+0x2d01c		external	<EXTERNAL>::fflush
+0x2d020		external	<EXTERNAL>::printf
+0x2d024		external	<EXTERNAL>::free
+0x2d028		external	<EXTERNAL>::ntohs
+0x2d02c		external	<EXTERNAL>::freeaddrinfo
+0x2d030		external	<EXTERNAL>::strcasecmp
+0x2d034		external	<EXTERNAL>::__libc_start_main
+0x2d038		external	<EXTERNAL>::gmtime_r
+0x2d03c		external	<EXTERNAL>::DNSServiceGetProperty
+0x2d040		external	<EXTERNAL>::strchr
+0x2d044		external	<EXTERNAL>::strrchr
+0x2d048		external	<EXTERNAL>::if_nametoindex
+0x2d04c		external	<EXTERNAL>::fprintf
+0x2d050		external	<EXTERNAL>::select
+0x2d054		external	<EXTERNAL>::DNSServiceProcessResult
+0x2d058		external	<EXTERNAL>::abort
+0x2d05c		external	<EXTERNAL>::DNSServiceCreateConnection
+0x2d060		external	<EXTERNAL>::putchar
+0x2d064		external	<EXTERNAL>::DNSServiceAddRecord
+0x2d068		external	<EXTERNAL>::strerror
+0x2d06c		external	<EXTERNAL>::DNSServiceRegisterRecord
+0x2d070		external	<EXTERNAL>::getpid
+0x2d074		external	<EXTERNAL>::exit
+0x2d078		external	<EXTERNAL>::if_indextoname
+0x2d07c		external	<EXTERNAL>::memset
+0x2d080		external	<EXTERNAL>::getaddrinfo
+0x2d084		external	<EXTERNAL>::memcpy
+0x2d088		external	<EXTERNAL>::localtime_r
+0x2d08c		external	<EXTERNAL>::strncpy
+0x2d090		external	<EXTERNAL>::DNSServiceRefDeallocate
+0x2d094		external	<EXTERNAL>::DNSServiceRemoveRecord
+0x2d098		external	<EXTERNAL>::strncmp
+0x2d09c		external	<EXTERNAL>::fputc
+0x2d0a0		external	<EXTERNAL>::strcmp
+0x2d0a4		external	<EXTERNAL>::DNSServiceRegister
+0x2d0a8		external	<EXTERNAL>::DNSServiceRefSockFD
+0x2d0ac		external	<EXTERNAL>::getopt
+0x2d0b0		external	<EXTERNAL>::atoi
+0x2d0b4		external	<EXTERNAL>::__ctype_b_loc
+0x2d0b8		external	<EXTERNAL>::DNSServiceUpdateRecord
+0x2d0bc		external	<EXTERNAL>::DNSServiceBrowse
+0x2d0c0		external	<EXTERNAL>::DNSServiceResolve
+0x2d0c4		external	<EXTERNAL>::DNSServiceNATPortMappingCreate
+0x2d0c8		external	<EXTERNAL>::strftime
+0x2d0cc		external	<EXTERNAL>::snprintf
+0x2d0d0		external	<EXTERNAL>::puts
+0x2d0d4		external	<EXTERNAL>::DNSServiceQueryRecord
+0x2d0d8		external	<EXTERNAL>::DNSServiceGetAddrInfo

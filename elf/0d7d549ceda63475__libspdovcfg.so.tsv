@@ -1,0 +1,37 @@
+address	line	status	symbol
+0x10528	1	ok	_DT_INIT
+0x10548	8	ok	MD5Init
+0x10564	15	ok	<EXTERNAL>::memset
+0x10570	24	ok	MD5Update
+0x1057c	31	ok	<EXTERNAL>::__android_log_print
+0x10588	38	ok	MD5Final
+0x10594	45	ok	<EXTERNAL>::IPC_FunctionCall
+0x105a4	52	ok	<EXTERNAL>::memmove
+0x105b0	61	ok	getBTMAC
+0x105bc	68	ok	dov_send_cmd
+0x105c8	75	ok	md5
+0x105d4	82	ok	<EXTERNAL>::__cxa_finalize
+0x105e0	89	ok	entry
+0x10604	96	ok	FUN_00010604
+0x10630	102	ok	FUN_00010630
+0x10664	108	ok	_FINI_0
+0x106a4	119	ok	_INIT_0
+0x106a8	125	ok	dov_send_cmd
+0x10708	151	ok	getBTMAC
+0x1072a	169	ok	getUniqueKey
+0x10758	190	ok	getSwingLevel
+0x1077c	208	ok	FUN_0001077c
+0x10e18	383	ok	MD5Init
+0x10e44	395	ok	MD5Update
+0x10ed6	433	ok	MD5Final
+0x10f3e	463	ok	md5
+0x10f66	474	ok	md5_wd
+0x10f90	485	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x23004		external	<EXTERNAL>::memset
+0x23008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2300c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23010		external	<EXTERNAL>::__android_log_print
+0x23014		external	<EXTERNAL>::IPC_FunctionCall
+0x23018		external	<EXTERNAL>::memmove
+0x2301c		external	<EXTERNAL>::__cxa_finalize

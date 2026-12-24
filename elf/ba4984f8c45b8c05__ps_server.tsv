@@ -1,0 +1,36 @@
+address	line	status	symbol
+0x106d4	1	ok	_DT_INIT
+0x106f4	8	ok	<EXTERNAL>::PlayerService::PlayerService
+0x10700	15	ok	<EXTERNAL>::__gxx_personality_v0
+0x1070c	22	ok	<EXTERNAL>::SystemTime::getMs
+0x10718	29	ok	<EXTERNAL>::LogPrint
+0x10724	36	ok	<EXTERNAL>::abort
+0x10730	43	ok	<EXTERNAL>::MetaDataService::MetaDataService
+0x1073c	50	ok	<EXTERNAL>::XOSAL::Sleep::sleep
+0x10748	57	ok	<EXTERNAL>::operator.delete
+0x10754	64	ok	<EXTERNAL>::operator.new
+0x10760	73	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1076c	80	ok	<EXTERNAL>::__libc_start_main
+0x10784	87	ok	<EXTERNAL>::signal_proc_init
+0x10790	94	ok	FUN_00010790
+0x10898	133	ok	entry
+0x108c8	144	ok	FUN_000108c8
+0x108ec	151	ok	FUN_000108ec
+0x10910	157	ok	FUN_00010910
+0x1093c	163	ok	_FINI_0
+0x10954	173	ok	_INIT_0
+0x10958	179	ok	FUN_00010958
+0x1099c	196	ok	_DT_FINI
+0x22004		external	<EXTERNAL>::__gmon_start__
+0x2200c		external	<EXTERNAL>::PlayerService::PlayerService
+0x22010		external	<EXTERNAL>::XOSAL::Sleep::sleep
+0x22014		external	<EXTERNAL>::operator.new
+0x22018		external	<EXTERNAL>::signal_proc_init
+0x2201c		external	<EXTERNAL>::SystemTime::getMs
+0x22020		external	<EXTERNAL>::abort
+0x22024		external	<EXTERNAL>::operator.delete
+0x22028		external	<EXTERNAL>::__gxx_personality_v0
+0x2202c		external	<EXTERNAL>::LogPrint
+0x22030		external	<EXTERNAL>::MetaDataService::MetaDataService
+0x22034		external	<EXTERNAL>::__cxa_end_cleanup
+0x22038		external	<EXTERNAL>::__libc_start_main

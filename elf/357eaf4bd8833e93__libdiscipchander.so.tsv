@@ -1,0 +1,84 @@
+address	line	status	symbol
+0x10e74	1	ok	_DT_INIT
+0x10e94	8	ok	<EXTERNAL>::atapiReportBusKey
+0x10ea0	15	ok	<EXTERNAL>::atapiPreventAllowMediumRemoval
+0x10eac	22	ok	<EXTERNAL>::atapiReadToc
+0x10ec4	29	ok	<EXTERNAL>::memset
+0x10ed0	38	ok	<EXTERNAL>::free
+0x10edc	45	ok	<EXTERNAL>::__android_log_print
+0x10ee8	52	ok	<EXTERNAL>::atapiReportKey
+0x10ef4	59	ok	<EXTERNAL>::ioctl
+0x10f00	68	ok	<EXTERNAL>::closeODDdrv_fd
+0x10f0c	75	ok	<EXTERNAL>::memcpy
+0x10f18	84	ok	<EXTERNAL>::open64
+0x10f24	93	ok	<EXTERNAL>::close
+0x10f30	102	ok	<EXTERNAL>::atapiMechanismStatus
+0x10f3c	109	ok	<EXTERNAL>::malloc
+0x10f48	118	ok	<EXTERNAL>::atapiSendKey
+0x10f54	125	ok	<EXTERNAL>::atapiStartStopUnit
+0x10f60	132	ok	<EXTERNAL>::atapiReadDiscStruct
+0x10f6c	139	ok	<EXTERNAL>::atapiRequestSense
+0x10f78	146	ok	<EXTERNAL>::atapiRead12
+0x10f84	153	ok	<EXTERNAL>::atapiReadCd
+0x10f90	160	ok	<EXTERNAL>::atapiInquiryCommand
+0x10f9c	167	ok	<EXTERNAL>::atapiTestUnitReady
+0x10fa8	174	ok	<EXTERNAL>::__cxa_finalize
+0x10fb4	181	ok	<EXTERNAL>::atapiGetConfiguration
+0x10fc0	188	ok	<EXTERNAL>::atapiCheckSrDeviceNodeExist
+0x10fcc	195	ok	entry
+0x10ff0	202	ok	FUN_00010ff0
+0x1101c	208	ok	FUN_0001101c
+0x11050	214	ok	_FINI_0
+0x11090	225	ok	_INIT_0
+0x11094	231	ok	IPC_DiscCallBk_Begin_Handler
+0x11098	237	ok	IPC_DiscCallBk_DICallBkFunc_Handler
+0x110b2	252	ok	IPC_DiscCallBk_DVDCallBkFunc_Handler
+0x110ce	268	ok	IPC_DiscCallBk_CDDACallBkFunc_Handler
+0x110ea	284	ok	IPC_DiscCallBk_VCDCallBkFunc_Handler
+0x11106	300	ok	IPC_DiscCallBk_DVDVRCallBkFunc_Handler
+0x11122	316	ok	IPC_DiscCallBk_DVDCCCallBkFunc_Handler
+0x1113c	331	ok	IPC_Disc_ATAPI_StartStopUnit_Handler
+0x11230	380	ok	IPC_Disc_ATAPI_InquiryCommand_Handler
+0x11290	410	ok	IPC_Disc_ATAPI_ReadDiscStruct_Handler
+0x11300	443	ok	IPC_Disc_ATAPI_Read12_Handler
+0x11360	472	ok	IPC_Disc_ATAPI_ReadCd_Handler
+0x11418	520	ok	IPC_Disc_ATAPI_ReportKey_Handler
+0x1148c	556	ok	IPC_Disc_ATAPI_GetDeviceExist_Handler
+0x1149c	566	ok	IPC_Disc_ATAPI_ReportBusKey_Handler
+0x114fc	596	ok	IPC_Disc_ATAPI_SendKey_Handler
+0x11548	626	ok	IPC_Disc_ATAPI_TestUnitReady_Handler
+0x11570	644	ok	IPC_Disc_ATAPI_AllocateShareMemory_Handler
+0x1164c	684	ok	IPC_DiscCallBk_End_Handler
+0x11650	690	ok	IPC_Disc_ATAPI_MechanismStatus_Handler
+0x1168c	715	ok	IPC_Disc_ATAPI_GetConfiguration_Handler
+0x116d0	742	ok	IPC_Disc_ATAPI_ReadToc_Handler
+0x11718	769	ok	IPC_REQ_ExeDiscCallBackFunc
+0x11738	776	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::atapiReportBusKey
+0x23004		external	<EXTERNAL>::atapiPreventAllowMediumRemoval
+0x23008		external	<EXTERNAL>::atapiReadToc
+0x2300c		external	<EXTERNAL>::__gmon_start__
+0x23010		external	<EXTERNAL>::memset
+0x23014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23018		external	<EXTERNAL>::free
+0x2301c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23020		external	<EXTERNAL>::__android_log_print
+0x23024		external	<EXTERNAL>::atapiReportKey
+0x23028		external	<EXTERNAL>::ioctl
+0x2302c		external	<EXTERNAL>::closeODDdrv_fd
+0x23030		external	<EXTERNAL>::memcpy
+0x23034		external	<EXTERNAL>::open64
+0x23038		external	<EXTERNAL>::close
+0x2303c		external	<EXTERNAL>::atapiMechanismStatus
+0x23040		external	<EXTERNAL>::malloc
+0x23044		external	<EXTERNAL>::atapiSendKey
+0x23048		external	<EXTERNAL>::atapiStartStopUnit
+0x2304c		external	<EXTERNAL>::atapiReadDiscStruct
+0x23050		external	<EXTERNAL>::atapiRequestSense
+0x23054		external	<EXTERNAL>::atapiRead12
+0x23058		external	<EXTERNAL>::atapiReadCd
+0x2305c		external	<EXTERNAL>::atapiInquiryCommand
+0x23060		external	<EXTERNAL>::atapiTestUnitReady
+0x23064		external	<EXTERNAL>::__cxa_finalize
+0x23068		external	<EXTERNAL>::atapiGetConfiguration
+0x2306c		external	<EXTERNAL>::atapiCheckSrDeviceNodeExist

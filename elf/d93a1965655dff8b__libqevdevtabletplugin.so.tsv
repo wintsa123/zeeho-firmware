@@ -1,0 +1,194 @@
+address	line	status	symbol
+0x11ac0	1	ok	_DT_INIT
+0x11ae0	8	ok	<EXTERNAL>::QString::indexOf
+0x11aec	15	ok	<EXTERNAL>::QString::toLocal8Bit_helper
+0x11af8	22	ok	<EXTERNAL>::QString::startsWith
+0x11b04	29	ok	<EXTERNAL>::QMetaObject::activate
+0x11b10	36	ok	<EXTERNAL>::QGuiApplication::primaryScreen
+0x11b1c	43	ok	<EXTERNAL>::QObject::qt_metacall
+0x11b28	50	ok	<EXTERNAL>::QThread::quit
+0x11b34	57	ok	<EXTERNAL>::QWindowSystemInterface::handleTabletEvent
+0x11b40	64	ok	<EXTERNAL>::QMessageLogger::debug
+0x11b5c	71	ok	<EXTERNAL>::QDir::setFilter
+0x11b68	78	ok	<EXTERNAL>::QMessageLogger::warning
+0x11b74	85	ok	<EXTERNAL>::QListData::detach
+0x11b80	92	ok	<EXTERNAL>::QString::fromLocal8Bit_helper
+0x11ba8	99	ok	<EXTERNAL>::operator.delete
+0x11bc4	106	ok	<EXTERNAL>::__aeabi_atexit
+0x11bd0	113	ok	<EXTERNAL>::QGenericPlugin::QGenericPlugin
+0x11bdc	120	ok	<EXTERNAL>::QArrayData::deallocate
+0x11be8	127	ok	<EXTERNAL>::close
+0x11bf4	136	ok	<EXTERNAL>::qErrnoWarning
+0x11c00	143	ok	<EXTERNAL>::read
+0x11c0c	152	ok	<EXTERNAL>::QThread::QThread
+0x11c18	159	ok	<EXTERNAL>::fcntl
+0x11c24	168	ok	<EXTERNAL>::ioctl
+0x11c30	177	ok	<EXTERNAL>::open64
+0x11c3c	186	ok	<EXTERNAL>::QString::QString
+0x11c48	193	ok	<EXTERNAL>::QDir::absolutePath
+0x11c54	200	ok	<EXTERNAL>::QString::fromLatin1_helper
+0x11c60	207	ok	<EXTERNAL>::QGuiApplication::keyboardModifiers
+0x11c6c	214	ok	<EXTERNAL>::QThread::wait
+0x11c78	221	ok	<EXTERNAL>::QThread::exec
+0x11c84	228	ok	<EXTERNAL>::QDir::setPath
+0x11ca0	235	ok	<EXTERNAL>::__cxa_guard_acquire
+0x11cac	242	ok	<EXTERNAL>::QSocketNotifier::QSocketNotifier
+0x11cb8	249	ok	<EXTERNAL>::QString::operator=
+0x11cc4	256	ok	<EXTERNAL>::operator.new
+0x11cd4	265	ok	<EXTERNAL>::QListData::dispose
+0x11ce0	272	ok	<EXTERNAL>::QObject::QObject
+0x11cec	279	ok	<EXTERNAL>::QThread::start
+0x11cf8	286	ok	<EXTERNAL>::QGenericPlugin::~QGenericPlugin
+0x11d04	293	ok	<EXTERNAL>::QThread::~QThread
+0x11d10	300	ok	<EXTERNAL>::QObject::connect
+0x11d1c	307	ok	<EXTERNAL>::memcpy
+0x11d28	316	ok	<EXTERNAL>::__cxa_guard_release
+0x11d44	323	ok	<EXTERNAL>::strlen
+0x11d50	332	ok	<EXTERNAL>::QString::split
+0x11d5c	339	ok	<EXTERNAL>::QScreen::geometry
+0x11d68	346	ok	<EXTERNAL>::QDir::entryList
+0x11d84	353	ok	<EXTERNAL>::strcmp
+0x11d90	362	ok	<EXTERNAL>::__errno_location
+0x11d9c	371	ok	<EXTERNAL>::QObject::~QObject
+0x11da8	378	ok	<EXTERNAL>::QString::compare
+0x11db4	385	ok	<EXTERNAL>::QListData::detach_grow
+0x11dc0	392	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x11dcc	399	ok	<EXTERNAL>::QListData::append
+0x11dd8	406	ok	<EXTERNAL>::QDir::~QDir
+0x11df0	413	ok	<EXTERNAL>::QDir::QDir
+0x11dfc	420	ok	<EXTERNAL>::__cxa_finalize
+0x11e08	427	ok	<EXTERNAL>::QObject::setObjectName
+0x11e14	434	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x11e20	441	ok	entry
+0x11e44	448	ok	FUN_00011e44
+0x11e70	454	ok	FUN_00011e70
+0x11ea4	460	ok	_FINI_0
+0x11ee4	471	ok	_INIT_0
+0x11f40	477	ok	FUN_00011f40
+0x11f5c	485	ok	qt_plugin_query_metadata
+0x11f68	491	ok	FUN_00011f68
+0x11f84	505	ok	FUN_00011f84
+0x12028	521	ok	qt_plugin_instance
+0x120e8	549	ok	FUN_000120e8
+0x12100	557	ok	FUN_00012100
+0x12112	565	ok	FUN_00012112
+0x1212c	580	ok	FUN_0001212c
+0x12142	597	ok	FUN_00012142
+0x12182	613	ok	FUN_00012182
+0x1219c	628	ok	FUN_0001219c
+0x121b0	643	ok	FUN_000121b0
+0x121ca	655	ok	FUN_000121ca
+0x12242	684	ok	FUN_00012242
+0x1225c	696	ok	FUN_0001225c
+0x12268	703	ok	FUN_00012268
+0x122b0	736	ok	FUN_000122b0
+0x122ce	752	ok	FUN_000122ce
+0x12300	763	ok	FUN_00012300
+0x12312	771	ok	FUN_00012312
+0x12364	807	ok	FUN_00012364
+0x12534	936	ok	FUN_00012534
+0x12590	971	ok	FUN_00012590
+0x1259c	978	ok	FUN_0001259c
+0x125a8	985	ok	FUN_000125a8
+0x126ec	1053	ok	FUN_000126ec
+0x12778	1108	ok	FUN_00012778
+0x127c4	1129	ok	FUN_000127c4
+0x127d6	1137	ok	FUN_000127d6
+0x128c0	1206	ok	FUN_000128c0
+0x128f0	1218	ok	FUN_000128f0
+0x12b58	1321	ok	FUN_00012b58
+0x12b72	1333	ok	FUN_00012b72
+0x12bf0	1354	ok	FUN_00012bf0
+0x12c18	1363	ok	FUN_00012c18
+0x12c32	1373	ok	FUN_00012c32
+0x12c54	1381	ok	FUN_00012c54
+0x12c66	1389	ok	FUN_00012c66
+0x12db8	1451	ok	FUN_00012db8
+0x12fb8	1550	ok	FUN_00012fb8
+0x12fda	1563	ok	FUN_00012fda
+0x12ff8	1576	ok	FUN_00012ff8
+0x13030	1596	ok	FUN_00013030
+0x13056	1611	ok	FUN_00013056
+0x13174	1631	ok	FUN_00013174
+0x131bc	1672	ok	FUN_000131bc
+0x13228	1690	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::QThread::event
+0x25004		external	<EXTERNAL>::QString::indexOf
+0x25008		external	<EXTERNAL>::QString::toLocal8Bit_helper
+0x2500c		external	<EXTERNAL>::QString::startsWith
+0x25010		external	<EXTERNAL>::QMetaObject::activate
+0x25014		external	<EXTERNAL>::QObject::eventFilter
+0x25018		external	<EXTERNAL>::QObject::childEvent
+0x2501c		external	<EXTERNAL>::QGuiApplication::primaryScreen
+0x25020		external	<EXTERNAL>::QObject::qt_metacall
+0x25024		external	<EXTERNAL>::QThread::quit
+0x25028		external	<EXTERNAL>::QWindowSystemInterface::handleTabletEvent
+0x2502c		external	<EXTERNAL>::QMessageLogger::debug
+0x25034		external	<EXTERNAL>::QThread::qt_metacast
+0x25038		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x2503c		external	<EXTERNAL>::QThread::qt_metacall
+0x25040		external	<EXTERNAL>::QDir::setFilter
+0x25044		external	<EXTERNAL>::QObject::disconnectNotify
+0x2504c		external	<EXTERNAL>::QMessageLogger::warning
+0x25050		external	<EXTERNAL>::QListData::detach
+0x25054		external	<EXTERNAL>::QString::fromLocal8Bit_helper
+0x25058		external	<EXTERNAL>::QWindowSystemInterface::handleTabletEnterProximityEvent
+0x2505c		external	<EXTERNAL>::QString::fromAscii_helper
+0x25060		external	<EXTERNAL>::QObject::customEvent
+0x25064		external	<EXTERNAL>::operator.delete
+0x25068		external	<EXTERNAL>::QGenericPlugin::qt_metacall
+0x2506c		external	<EXTERNAL>::__aeabi_atexit
+0x25070		external	<EXTERNAL>::QGenericPlugin::QGenericPlugin
+0x25074		external	<EXTERNAL>::QObject::timerEvent
+0x25078		external	<EXTERNAL>::QArrayData::deallocate
+0x2507c		external	<EXTERNAL>::close
+0x25084		external	<EXTERNAL>::qErrnoWarning
+0x25088		external	<EXTERNAL>::read
+0x2508c		external	<EXTERNAL>::QThread::QThread
+0x25094		external	<EXTERNAL>::fcntl
+0x25098		external	<EXTERNAL>::ioctl
+0x250a0		external	<EXTERNAL>::open64
+0x250a4		external	<EXTERNAL>::QString::QString
+0x250a8		external	<EXTERNAL>::QDir::absolutePath
+0x250ac		external	<EXTERNAL>::QString::fromLatin1_helper
+0x250b0		external	<EXTERNAL>::QGuiApplication::keyboardModifiers
+0x250b4		external	<EXTERNAL>::QThread::wait
+0x250b8		external	<EXTERNAL>::QThread::exec
+0x250bc		external	<EXTERNAL>::QDir::setPath
+0x250c0		external	<EXTERNAL>::QWindowSystemInterface::handleTabletLeaveProximityEvent
+0x250c4		external	<EXTERNAL>::__cxa_guard_acquire
+0x250c8		external	<EXTERNAL>::QSocketNotifier::QSocketNotifier
+0x250cc		external	<EXTERNAL>::QString::operator=
+0x250d0		external	<EXTERNAL>::operator.new
+0x250d4		external	<EXTERNAL>::QListData::dispose
+0x250dc		external	<EXTERNAL>::QObject::QObject
+0x250e0		external	<EXTERNAL>::QThread::start
+0x250e4		external	<EXTERNAL>::QGenericPlugin::~QGenericPlugin
+0x250e8		external	<EXTERNAL>::QThread::~QThread
+0x250ec		external	<EXTERNAL>::QObject::connect
+0x250f0		external	<EXTERNAL>::memcpy
+0x250f4		external	<EXTERNAL>::__cxa_guard_release
+0x250f8		external	<EXTERNAL>::QObject::qt_metacast
+0x250fc		external	<EXTERNAL>::strlen
+0x25100		external	<EXTERNAL>::QString::split
+0x25104		external	<EXTERNAL>::QScreen::geometry
+0x2510c		external	<EXTERNAL>::QDir::entryList
+0x25110		external	<EXTERNAL>::QGenericPlugin::qt_metacast
+0x25114		external	<EXTERNAL>::strcmp
+0x25118		external	<EXTERNAL>::__errno_location
+0x2511c		external	<EXTERNAL>::QObject::~QObject
+0x25120		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x25124		external	<EXTERNAL>::QString::compare
+0x25128		external	<EXTERNAL>::QObject::connectNotify
+0x2512c		external	<EXTERNAL>::QThread::metaObject
+0x25130		external	<EXTERNAL>::QObject::event
+0x25134		external	<EXTERNAL>::QListData::detach_grow
+0x25138		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x2513c		external	<EXTERNAL>::QListData::append
+0x25144		external	<EXTERNAL>::QDir::~QDir
+0x25148		external	<EXTERNAL>::__gmon_start__
+0x2514c		external	<EXTERNAL>::QDir::QDir
+0x25150		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x25154		external	<EXTERNAL>::__cxa_finalize
+0x25158		external	<EXTERNAL>::QObject::setObjectName
+0x2515c		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef

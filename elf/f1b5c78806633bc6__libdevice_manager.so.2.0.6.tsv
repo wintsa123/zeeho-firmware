@@ -1,0 +1,208 @@
+address	line	status	symbol
+0x14188	1	ok	_DT_INIT
+0x141a8	8	ok	sp_device::SPDeviceManagerImpl::SPDeviceManagerImpl
+0x141b4	15	ok	<EXTERNAL>::android::RefBase::incStrong
+0x141c0	22	ok	sp_device::SPDeviceImpl::SPDeviceImpl
+0x141cc	29	ok	<EXTERNAL>::android::String8::setTo
+0x141d8	36	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::~SortedVector
+0x141e4	45	ok	<EXTERNAL>::android::String8::~String8
+0x141f0	52	ok	<EXTERNAL>::memcmp
+0x141fc	61	ok	<EXTERNAL>::android::String8::String8
+0x14208	68	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x14214	75	ok	<EXTERNAL>::android::String8::String8
+0x14220	82	ok	android::key_value_pair_t<android::String8,android::String8>::~key_value_pair_t
+0x14238	91	ok	sp_device::SPDeviceManagerCallbackWapper::~SPDeviceManagerCallbackWapper
+0x14248	100	ok	sp_device::SPDeviceManagerCallbackWapper::setCB
+0x14254	109	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x14260	116	ok	<EXTERNAL>::std::__throw_length_error
+0x1426c	123	ok	<EXTERNAL>::operator.delete
+0x14278	130	ok	android::sp<device::DeviceItf>::sp
+0x14284	137	ok	android::sp<device::DeviceManager>::operator=
+0x14290	146	ok	android::key_value_pair_t<android::String8,android::String8>::key_value_pair_t
+0x1429c	155	ok	<EXTERNAL>::__assert_fail
+0x142ac	162	ok	<EXTERNAL>::__android_log_print
+0x142b8	169	ok	<EXTERNAL>::__gxx_personality_v0
+0x142c8	176	ok	<EXTERNAL>::pthread_mutex_unlock
+0x142d4	185	ok	sp_device::SPDeviceImpl::~SPDeviceImpl
+0x142f0	192	ok	<EXTERNAL>::pthread_mutex_lock
+0x142fc	201	ok	<EXTERNAL>::strlen
+0x14308	210	ok	<EXTERNAL>::__android_log_assert
+0x14314	217	ok	<EXTERNAL>::memcpy
+0x14320	226	ok	<EXTERNAL>::android::RefBase::decStrong
+0x1432c	233	ok	sp_device::SPDeviceManagerImpl::checkVersion
+0x14338	241	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x14344	248	ok	<EXTERNAL>::strcpy
+0x14350	257	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1435c	264	ok	<EXTERNAL>::pthread_mutex_destroy
+0x14368	273	ok	<EXTERNAL>::pthread_mutex_init
+0x14374	282	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x14380	289	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x1438c	296	ok	sp_device::SPDeviceManagerImpl::~SPDeviceManagerImpl
+0x14398	303	ok	sp_device::SPDeviceManagerCallbackWapper::SPDeviceManagerCallbackWapper
+0x143a4	312	ok	android::sp<device::DeviceItf>::~sp
+0x143b0	319	ok	<EXTERNAL>::android::RefBase::RefBase
+0x143bc	326	ok	<EXTERNAL>::android::VectorImpl::~VectorImpl
+0x143c8	333	ok	android::sp<device::DeviceManagerNotifierItf>::~sp
+0x143d4	341	ok	std::operator==
+0x143e0	348	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x143ec	355	ok	<EXTERNAL>::__dynamic_cast
+0x143f8	362	ok	<EXTERNAL>::std::__throw_logic_error
+0x14408	369	ok	<EXTERNAL>::memmove
+0x14414	378	ok	android::sp<sp_device::SPDeviceManagerCallbackWapper>::~sp
+0x14420	387	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x1443c	394	ok	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x14448	402	ok	<EXTERNAL>::device::DeviceManager::DeviceManager
+0x14454	409	ok	android::Vector<android::sp<device::DeviceItf>>::~Vector
+0x14460	418	ok	<EXTERNAL>::android::String8::String8
+0x1446c	425	ok	android::sp<device::DeviceManager>::~sp
+0x14478	432	ok	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x14484	439	ok	sp_device::SPDeviceManagerCallback::~SPDeviceManagerCallback
+0x14490	447	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x144a0	454	ok	<EXTERNAL>::operator.delete
+0x144ac	461	ok	<EXTERNAL>::operator.new
+0x144b8	470	ok	<EXTERNAL>::strcmp
+0x144c4	479	ok	std::vector<sp_device::SPDevice*,std::allocator<sp_device::SPDevice*>>::_M_realloc_insert<sp_device::SPDevice*>
+0x144d0	488	ok	<EXTERNAL>::android::RefBase::renameRefs
+0x144dc	495	ok	<EXTERNAL>::__cxa_finalize
+0x144e8	502	ok	entry
+0x1450c	509	ok	FUN_0001450c
+0x14538	515	ok	FUN_00014538
+0x1456c	521	ok	_FINI_0
+0x145ac	532	ok	_INIT_0
+0x145b0	538	ok	sp_device::SPDeviceManagerImpl::startup
+0x145b8	547	ok	sp_device::SPDeviceManagerImpl::startup
+0x145ca	554	ok	sp_device::SPDeviceManagerImpl::shutdown
+0x145d2	563	ok	sp_device::SPDeviceManagerImpl::shutdown
+0x145e4	570	ok	android::Vector<android::sp<device::DeviceItf>>::do_construct
+0x145f4	584	ok	sp_device::SPDeviceManagerImpl::getVersion
+0x14630	601	ok	sp_device::SPDeviceManagerImpl::getVersion
+0x14644	610	ok	android::Vector<android::sp<device::DeviceItf>>::~Vector
+0x1466c	621	ok	android::Vector<android::sp<device::DeviceItf>>::~Vector
+0x14680	631	ok	android::ReferenceMover::move_references<device::DeviceItf>(android::sp<device::DeviceItf>*,android::sp<device::DeviceItf>const*,unsigned_int)::Renamer::operator()
+0x146a6	649	ok	sp_device::SPDeviceManagerImpl::HWControllerPath
+0x146ce	664	ok	sp_device::SPDeviceManagerImpl::HWControllerPath
+0x146e0	673	ok	sp_device::SPDeviceManagerImpl::freeDevice
+0x14718	687	ok	sp_device::SPDeviceManagerImpl::freeDevice
+0x1472c	695	ok	sp_device::SPDeviceManagerImpl::UnregisterCallback
+0x1477c	719	ok	sp_device::SPDeviceManagerImpl::UnregisterCallback
+0x14790	728	ok	FUN_00014790
+0x147e4	756	ok	sp_device::SPDeviceManagerCallback::SPDeviceManagerCallback
+0x147fc	764	ok	sp_device::SPDeviceManagerCallback::~SPDeviceManagerCallback
+0x147fe	771	ok	sp_device::SPDeviceManagerCallback::~SPDeviceManagerCallback
+0x14814	780	ok	sp_device::SPDeviceManager::ReleaseInstance
+0x14888	808	ok	android::sp<device::DeviceManagerNotifierItf>::~sp
+0x148a4	821	ok	sp_device::SPDeviceManagerImpl::RegisterCallback
+0x14974	872	ok	sp_device::SPDeviceManagerImpl::RegisterCallback
+0x14986	881	ok	android::sp<device::DeviceItf>::~sp
+0x149a0	893	ok	sp_device::SPDeviceManagerImpl::query
+0x14a1e	921	ok	sp_device::SPDeviceManagerImpl::query
+0x14a30	929	ok	android::Vector<android::sp<device::DeviceItf>>::do_destroy
+0x14a46	943	ok	android::sp<device::DeviceItf>::sp
+0x14a62	957	ok	android::Vector<android::sp<device::DeviceItf>>::do_copy
+0x14a7e	972	ok	android::Vector<android::sp<device::DeviceItf>>::do_splat
+0x14a98	986	ok	std::operator==
+0x14abc	1009	ok	sp_device::SPDeviceManagerImpl::checkVersion
+0x14b58	1036	ok	android::sp<device::DeviceManager>::~sp
+0x14b72	1049	ok	android::sp<sp_device::SPDeviceManagerCallbackWapper>::~sp
+0x14b8c	1063	ok	android::sp<device::DeviceManager>::operator=
+0x14c0c	1081	ok	sp_device::SPDeviceManagerImpl::~SPDeviceManagerImpl
+0x14c14	1099	ok	sp_device::SPDeviceManagerImpl::~SPDeviceManagerImpl
+0x14c1c	1113	ok	sp_device::SPDeviceManagerImpl::~SPDeviceManagerImpl
+0x14cc8	1122	ok	sp_device::SPDeviceManagerImpl::SPDeviceManagerImpl
+0x14cd0	1147	ok	sp_device::SPDeviceManagerImpl::SPDeviceManagerImpl
+0x14cd8	1169	ok	sp_device::SPDeviceManager::create
+0x14d2c	1189	ok	std::vector<sp_device::SPDevice*,std::allocator<sp_device::SPDevice*>>::_M_realloc_insert<sp_device::SPDevice*>
+0x14dc8	1257	ok	sp_device::SPDeviceManagerImpl::parents
+0x14e84	1312	ok	sp_device::SPDeviceManagerImpl::parents
+0x14e98	1319	ok	android::ReferenceMover::move_references<device::DeviceItf>
+0x14ecc	1335	ok	android::Vector<android::sp<device::DeviceItf>>::do_move_backward
+0x14ed6	1344	ok	android::Vector<android::sp<device::DeviceItf>>::do_move_forward
+0x14ee0	1353	ok	sp_device::SPDeviceImpl::path
+0x14ee4	1359	ok	sp_device::SPDeviceImpl::subsystem
+0x14ee8	1365	ok	sp_device::SPDeviceImpl::paramSize
+0x14eec	1371	ok	sp_device::SPDeviceImpl::paramNameAt
+0x14ef4	1377	ok	sp_device::SPDeviceImpl::paramValueAt
+0x14efe	1383	ok	sp_device::SPDeviceManagerCallbackWapper::onEvent
+0x14f02	1389	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_construct
+0x14f28	1404	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_move_forward
+0x14f32	1414	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_move_backward
+0x14f3c	1424	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::~SortedVector
+0x14f64	1435	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::~SortedVector
+0x14f78	1445	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_compare
+0x14f98	1463	ok	sp_device::SPDeviceImpl::~SPDeviceImpl
+0x14fc8	1475	ok	sp_device::SPDeviceManagerCallbackWapper::SPDeviceManagerCallbackWapper
+0x14ff4	1492	ok	sp_device::SPDeviceManagerCallbackWapper::SPDeviceManagerCallbackWapper
+0x1509c	1505	ok	sp_device::SPDeviceManagerCallbackWapper::~SPDeviceManagerCallbackWapper
+0x150a4	1520	ok	sp_device::SPDeviceManagerCallbackWapper::~SPDeviceManagerCallbackWapper
+0x150b6	1529	ok	sp_device::SPDeviceManagerCallbackWapper::~SPDeviceManagerCallbackWapper
+0x150c8	1538	ok	sp_device::SPDeviceManagerCallbackWapper::~SPDeviceManagerCallbackWapper
+0x150dc	1548	ok	sp_device::SPDeviceManagerCallbackWapper::~SPDeviceManagerCallbackWapper
+0x150ee	1557	ok	sp_device::SPDeviceManagerCallbackWapper::~SPDeviceManagerCallbackWapper
+0x15100	1566	ok	sp_device::SPDeviceManagerCallbackWapper::~SPDeviceManagerCallbackWapper
+0x15108	1582	ok	sp_device::SPDeviceManagerCallbackWapper::setCB
+0x15122	1593	ok	sp_device::SPDeviceManagerCallbackWapper::onEvent
+0x15126	1601	ok	android::key_value_pair_t<android::String8,android::String8>::~key_value_pair_t
+0x1513c	1611	ok	sp_device::SPDeviceImpl::SPDeviceImpl
+0x15234	1645	ok	sp_device::SPDeviceManagerCallbackWapper::attach
+0x1527a	1665	ok	sp_device::SPDeviceManagerCallbackWapper::attach
+0x1528c	1673	ok	sp_device::SPDeviceManagerCallbackWapper::detach
+0x152d2	1693	ok	sp_device::SPDeviceManagerCallbackWapper::detach
+0x152e4	1701	ok	sp_device::SPDeviceImpl::param
+0x1536c	1733	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_destroy
+0x15382	1749	ok	android::key_value_pair_t<android::String8,android::String8>::key_value_pair_t
+0x153a4	1759	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_splat
+0x153be	1775	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_copy
+0x153dc	1792	ok	_DT_FINI
+0x28004		external	<EXTERNAL>::android::RefBase::incStrong
+0x28008		external	<EXTERNAL>::android::String8::setTo
+0x2800c		external	<EXTERNAL>::android::String8::~String8
+0x28010		external	<EXTERNAL>::memcmp
+0x28014		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x28018		external	<EXTERNAL>::android::String8::String8
+0x2801c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x28020		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x28024		external	<EXTERNAL>::android::String8::String8
+0x28028		external	<EXTERNAL>::__gmon_start__
+0x2802c		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x28030		external	<EXTERNAL>::std::__throw_length_error
+0x28034		external	<EXTERNAL>::operator.delete
+0x28038		external	<EXTERNAL>::__assert_fail
+0x2803c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x28040		external	<EXTERNAL>::__cxa_pure_virtual
+0x28044		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x28048		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2804c		external	<EXTERNAL>::__android_log_print
+0x28050		external	<EXTERNAL>::__gxx_personality_v0
+0x28054		external	<EXTERNAL>::pthread_mutex_unlock
+0x28058		external	<EXTERNAL>::pthread_mutex_lock
+0x2805c		external	<EXTERNAL>::strlen
+0x28060		external	<EXTERNAL>::__android_log_assert
+0x28064		external	<EXTERNAL>::memcpy
+0x2806c		external	<EXTERNAL>::android::RefBase::decStrong
+0x28070		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x28074		external	<EXTERNAL>::strcpy
+0x28078		external	<EXTERNAL>::__cxa_end_cleanup
+0x2807c		external	<EXTERNAL>::pthread_mutex_destroy
+0x28080		external	<EXTERNAL>::pthread_mutex_init
+0x28084		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x28088		external	<EXTERNAL>::android::RefBase::~RefBase
+0x28094		external	<EXTERNAL>::android::RefBase::RefBase
+0x28098		external	<EXTERNAL>::android::VectorImpl::~VectorImpl
+0x2809c		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x280a0		external	<EXTERNAL>::__dynamic_cast
+0x280a4		external	<EXTERNAL>::std::__throw_logic_error
+0x280a8		external	<EXTERNAL>::memmove
+0x280ac		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x280b0		external	<EXTERNAL>::android::RefBase::renameRefId
+0x280b4		external	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x280b8		external	<EXTERNAL>::device::DeviceManager::DeviceManager
+0x280bc		external	<EXTERNAL>::android::String8::String8
+0x280c0		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x280c4		external	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x280c8		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x280cc		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x280d0		external	<EXTERNAL>::operator.delete
+0x280d4		external	<EXTERNAL>::operator.new
+0x280d8		external	<EXTERNAL>::strcmp
+0x280e0		external	<EXTERNAL>::android::RefBase::renameRefs
+0x280e4		external	<EXTERNAL>::__cxa_finalize

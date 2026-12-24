@@ -1,0 +1,174 @@
+address	line	status	symbol
+0x10028	1	ok	cfcp_device_map_ioctl
+0x10330	209	ok	cfcp_upstream_switch_store
+0x10354	221	ok	xchange_data_print_store
+0x10374	230	ok	ack_times_store
+0x10394	238	ok	is_use_ack_store
+0x103b4	246	ok	queue_log_status_store
+0x103d4	254	ok	send_data_log_status_store
+0x103f4	263	ok	recv_check_log_status_store
+0x10414	272	ok	cfcp_upstream_switch_show
+0x10430	280	ok	xchange_data_print_show
+0x1044c	287	ok	ack_times_show
+0x10468	294	ok	is_use_ack_show
+0x10484	301	ok	queue_log_status_show
+0x104a0	308	ok	send_data_log_status_show
+0x104bc	316	ok	recv_check_log_status_show
+0x104d8	324	ok	cfcp_version_show
+0x104f4	331	ok	cfcp_device_map_release
+0x10548	347	ok	cfcp_device_map_open
+0x105ec	376	ok	get_cfcp_device_common
+0x105f8	382	ok	cfcp_get_mempool_buff
+0x1065c	403	ok	cfcp_ret_mempool_buff
+0x10688	414	ok	cfcp_uio_send_msg
+0x10718	443	ok	cfcp_netlink_write
+0x10784	467	ok	cfcp_uio_exit
+0x1079c	475	ok	check_Header
+0x107d0	497	ok	check_FRAME1
+0x107d4	503	ok	check_LEN
+0x107e4	509	ok	check_CheckSum
+0x1081c	530	ok	check_Tail
+0x10850	552	ok	check_FRAME0
+0x108a4	569	ok	check_CMD
+0x108d4	579	ok	check_DATA
+0x108d8	585	ok	check_response
+0x1091c	609	ok	calc_checksum
+0x1093c	629	ok	check_range
+0x10950	635	ok	get_field_length
+0x10964	641	ok	get_fields_length
+0x10994	662	ok	is_need_ack
+0x109a4	668	ok	get_field_ACK
+0x109ac	674	ok	get_field_type
+0x109b4	680	ok	get_field_is_response
+0x109b8	686	ok	get_FunctionType
+0x109c0	692	ok	get_Direction
+0x109c4	698	ok	set_field_ACK
+0x109d4	705	ok	set_field_type
+0x109e8	712	ok	set_field_is_response
+0x109f8	719	ok	set_FunctionType
+0x10a0c	726	ok	set_Direction
+0x10a10	733	ok	swap_Direction
+0x10a24	740	ok	set_Link
+0x10a34	747	ok	set_LinkDirection
+0x10a48	754	ok	swap_LinkDirection
+0x10a5c	767	ok	check_Direction
+0x10a6c	773	ok	parse_one_fields
+0x10a84	780	ok	dump_fields
+0x10a88	786	ok	parse_fields
+0x10ac4	807	ok	check_fields
+0x10b10	828	ok	construct_one_frame
+0x10cf8	917	ok	timeout_handle
+0x10d00	923	ok	check_error_handle
+0x10d20	941	ok	is_find_head
+0x10de4	1006	ok	get_protocol_min_bytes
+0x10e14	1025	ok	cfcp_protocol_exit
+0x10e18	1031	ok	cfcp_enqueue_fifo
+0x10e48	1044	ok	cfcp_dequeue_addr_fifo
+0x10f58	1114	ok	cfcp_enqueue_addr_fifo
+0x10fd8	1147	ok	FUN_00010fd8
+0x111e0	1226	ok	cfcp_dispatch_q_frame
+0x11208	1241	ok	cfcp_queue_ack_clean
+0x112f0	1275	ok	dispatch_one_frame
+0x11560	1393	ok	cfcp_frame_queue_init
+0x1169c	1449	ok	cfcp_frame_queue_exit
+0x11738	1509	ok	cfcp_wait_ack_add_frame
+0x11808	1549	ok	cfcp_wait_ack_clean_frame
+0x11904	1609	ok	cfcp_ack_q_work_handl
+0x11c0c	1731	ok	get_cfcp_frame_to_package
+0x11cb4	1758	ok	is_filter
+0x11ce8	1770	ok	FUN_00011ce8
+0x11dd4	1857	ok	FUN_00011dd4
+0x11eb4	1899	ok	get_prop_data_length
+0x11f14	1937	ok	prepare_data_for_transceive
+0x11f64	1967	ok	send_upgrade_data
+0x11f80	1980	ok	send_property
+0x1206c	2023	ok	set_property_to_MCU
+0x120a8	2046	ok	cfcp_send_data_to_hal
+0x12118	2076	ok	cfcp_transmission_write
+0x12270	2141	ok	cfcp_transmission_init
+0x1242c	2209	ok	cfcp_transmission_exit
+0x12464	2222	ok	FUN_00012464
+0x125d8	2285	ok	cfcp_parse_package
+0x12ae4	2559	ok	cfcp_device_uart_tcflush
+0x12ae8	2565	ok	cfcp_device_uart_block
+0x12b04	2579	ok	cfcp_device_uart_init
+0x12b3c	2591	ok	cfcp_device_uart_write
+0x12c04	2633	ok	cfcp_device_uart_read
+0x12cb4	2668	ok	cfcp_uart_send_data_to_mcu
+0x12cdc	2684	ok	dequeue_recv_fifo
+0x12ce8	2691	ok	cfcp_write_kthread
+0x12d64	2727	ok	cfcp_read_kthread
+0x12d7c	2735	ok	init_module
+0x12ddc	2756	ok	cleanup_module
+0x12e14	2766	ok	register_cfcp_device
+0x12fc4	2829	ok	unregister_cfcp_device
+0x13058	2858	ok	cfcp_destroy_mempools
+0x130a0	2874	ok	cfcp_create_mempools
+0x13118	2889	ok	cfcp_uio_init
+0x131d4	2915	ok	cfcp_protocol_init
+0x13228	2935	ok	key_handle
+0x132c8	2954	ok	cfcp_thread_init
+0x133b0	2987	ok	cfcp_device_uart_open
+0x13476	3017	ok	cfcp_device_uart_close
+0x134ac	3026	ok	cfcp_device_uart_config
+0x1a000		external	<EXTERNAL>::filp_open
+0x1a004		external	<EXTERNAL>::tty_set_termios
+0x1a008		external	<EXTERNAL>::vfs_write
+0x1a00c		external	<EXTERNAL>::alloc_chrdev_region
+0x1a010		external	<EXTERNAL>::__class_create
+0x1a014		external	<EXTERNAL>::skb_put
+0x1a018		external	<EXTERNAL>::memmove
+0x1a01c		external	<EXTERNAL>::__kfifo_in
+0x1a024		external	<EXTERNAL>::finish_wait
+0x1a028		external	<EXTERNAL>::class_destroy
+0x1a02c		external	<EXTERNAL>::memcpy
+0x1a030		external	<EXTERNAL>::kfree
+0x1a034		external	<EXTERNAL>::__netlink_kernel_create
+0x1a038		external	<EXTERNAL>::prepare_to_wait_event
+0x1a03c		external	<EXTERNAL>::kmem_cache_create
+0x1a040		external	<EXTERNAL>::__kfifo_free
+0x1a044		external	<EXTERNAL>::mempool_free
+0x1a048		external	<EXTERNAL>::tty_write_room
+0x1a04c		external	<EXTERNAL>::wake_up_process
+0x1a050		external	<EXTERNAL>::mempool_create
+0x1a054		external	<EXTERNAL>::schedule_timeout
+0x1a058		external	<EXTERNAL>::queue_delayed_work_on
+0x1a05c		external	<EXTERNAL>::netlink_broadcast
+0x1a060		external	<EXTERNAL>::usleep_range
+0x1a064		external	<EXTERNAL>::__alloc_skb
+0x1a068		external	<EXTERNAL>::kmem_cache_alloc
+0x1a06c		external	<EXTERNAL>::cdev_add
+0x1a070		external	<EXTERNAL>::init_wait_entry
+0x1a07c		external	<EXTERNAL>::device_create
+0x1a080		external	<EXTERNAL>::strstr
+0x1a084		external	<EXTERNAL>::mutex_lock
+0x1a088		external	<EXTERNAL>::strncmp
+0x1a08c		external	<EXTERNAL>::cfcp_key_value_report
+0x1a090		external	<EXTERNAL>::netlink_kernel_release
+0x1a094		external	<EXTERNAL>::sysfs_create_group
+0x1a098		external	<EXTERNAL>::kthread_stop
+0x1a09c		external	<EXTERNAL>::printk
+0x1a0a0		external	<EXTERNAL>::__mutex_init
+0x1a0a4		external	<EXTERNAL>::cancel_delayed_work
+0x1a0a8		external	<EXTERNAL>::memset
+0x1a0ac		external	<EXTERNAL>::__memzero
+0x1a0b0		external	<EXTERNAL>::vfs_read
+0x1a0b8		external	<EXTERNAL>::__init_waitqueue_head
+0x1a0c0		external	<EXTERNAL>::kthread_create_on_node
+0x1a0c4		external	<EXTERNAL>::sprintf
+0x1a0c8		external	<EXTERNAL>::unregister_chrdev_region
+0x1a0cc		external	<EXTERNAL>::mutex_unlock
+0x1a0d0		external	<EXTERNAL>::arm_copy_from_user
+0x1a0d4		external	<EXTERNAL>::init_timer_key
+0x1a0d8		external	<EXTERNAL>::filp_close
+0x1a0dc		external	<EXTERNAL>::mempool_destroy
+0x1a0e0		external	<EXTERNAL>::device_destroy
+0x1a0e4		external	<EXTERNAL>::ktime_get
+0x1a0ec		external	<EXTERNAL>::simple_strtoul
+0x1a0f0		external	<EXTERNAL>::mempool_alloc_reverse
+0x1a0f4		external	<EXTERNAL>::__alloc_workqueue_key
+0x1a0f8		external	<EXTERNAL>::__kfifo_alloc
+0x1a100		external	<EXTERNAL>::__kfifo_out
+0x1a104		external	<EXTERNAL>::cdev_init
+0x1a10c		external	<EXTERNAL>::cdev_del
+0x1a110		external	<EXTERNAL>::kmem_cache_destroy

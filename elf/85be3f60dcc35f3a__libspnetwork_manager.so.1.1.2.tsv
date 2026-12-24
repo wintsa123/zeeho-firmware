@@ -1,0 +1,155 @@
+address	line	status	symbol
+0x12d9c	1	ok	_DT_INIT
+0x12dbc	8	ok	android::Mutex::Autolock::~Autolock
+0x12dc8	15	ok	<EXTERNAL>::android::RefBase::incStrong
+0x12dd4	22	ok	<EXTERNAL>::android::String8::~String8
+0x12de0	29	ok	spnetwork::SPNetworkMsgListenerImpl::SPNetworkMsgListenerImpl
+0x12dec	37	ok	<EXTERNAL>::memcmp
+0x12df8	46	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x12e10	53	ok	android::Mutex::lock
+0x12e1c	60	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x12e28	67	ok	<EXTERNAL>::android::VectorImpl::removeItemsAt
+0x12e34	74	ok	<EXTERNAL>::__assert_fail
+0x12e40	81	ok	spnetwork::SPNetworkManagerImpl::SPNetworkManagerImpl
+0x12e5c	88	ok	<EXTERNAL>::gettimeofday
+0x12e68	97	ok	<EXTERNAL>::__android_log_print
+0x12e74	104	ok	<EXTERNAL>::android::ProcessState::startThreadPool
+0x12e80	111	ok	<EXTERNAL>::__gxx_personality_v0
+0x12e8c	118	ok	<EXTERNAL>::pthread_mutex_unlock
+0x12e98	127	ok	android::sp<network::NetworkMsgListenerItf>::~sp
+0x12ea4	135	ok	<EXTERNAL>::pthread_mutex_lock
+0x12ec0	144	ok	<EXTERNAL>::android::RefBase::decStrong
+0x12ecc	151	ok	<EXTERNAL>::network::NetworkManagerItf::self
+0x12ed8	158	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x12ee4	165	ok	spnetwork::SPNetworkMsgListenerImpl::registNetDevMsgListener
+0x12ef0	174	ok	<EXTERNAL>::__cxa_end_cleanup
+0x12efc	181	ok	<EXTERNAL>::pthread_mutex_destroy
+0x12f08	190	ok	android::sp<network::NetworkManagerItf>::~sp
+0x12f14	197	ok	<EXTERNAL>::android::VectorImpl::clear
+0x12f20	204	ok	<EXTERNAL>::pthread_mutex_init
+0x12f2c	213	ok	spnetwork::SPNetworkMsgListenerImpl::unregistNetDevMsgListener
+0x12f38	222	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x12f44	229	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x12f50	236	ok	spnetwork::SPNetworkMsgListenerImpl::self
+0x12f5c	243	ok	spnetwork::SPNetworkManagerImpl::checkVerion
+0x12f68	251	ok	<EXTERNAL>::android::RefBase::RefBase
+0x12f74	258	ok	spnetwork::SPNetworkMsgListenerImpl::~SPNetworkMsgListenerImpl
+0x12f80	266	ok	std::operator==
+0x12f8c	273	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x12f98	280	ok	<EXTERNAL>::__dynamic_cast
+0x12fb4	287	ok	android::sp<spnetwork::SPNetworkMsgListenerImpl>::~sp
+0x12fc0	295	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x12fcc	302	ok	android::sp<android::ProcessState>::~sp
+0x12fd8	309	ok	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x12fe4	317	ok	<EXTERNAL>::android::String8::String8
+0x12ff0	324	ok	<EXTERNAL>::android::ProcessState::self
+0x12ffc	331	ok	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x13008	338	ok	<EXTERNAL>::operator.delete
+0x13014	345	ok	<EXTERNAL>::operator.new
+0x13020	354	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x1302c	361	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::~SortedVector
+0x13038	370	ok	spnetwork::SPNetworkManagerImpl::~SPNetworkManagerImpl
+0x13044	377	ok	<EXTERNAL>::__cxa_finalize
+0x13050	384	ok	entry
+0x13080	393	ok	FUN_00013080
+0x130a4	400	ok	FUN_000130a4
+0x130d0	406	ok	FUN_000130d0
+0x13104	412	ok	_FINI_0
+0x13144	423	ok	_INIT_0
+0x13148	429	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::do_construct
+0x1314a	436	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::do_destroy
+0x1314c	443	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::do_splat
+0x13168	464	ok	android::sp<spnetwork::SPNetworkMsgListenerImpl>::~sp
+0x13182	477	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::do_move_forward
+0x1318c	487	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::do_move_backward
+0x13196	497	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::do_copy
+0x131a0	507	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::~SortedVector
+0x131c8	518	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::~SortedVector
+0x131dc	528	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPNetDevMsgListener*>>::do_compare
+0x131f4	547	ok	FUN_000131f4
+0x132d8	586	ok	FUN_000132d8
+0x13334	607	ok	spnetwork::SPNetworkManagerImpl::startup
+0x1339c	624	ok	spnetwork::SPNetworkManagerImpl::shutdown
+0x13404	641	ok	spnetwork::SPNetworkManagerImpl::enableNetDevice
+0x13470	661	ok	spnetwork::SPNetworkManagerImpl::disableNetDevice
+0x134dc	681	ok	spnetwork::SPNetworkManagerImpl::getNetDeviceCount
+0x13544	698	ok	spnetwork::SPNetworkManagerImpl::getNetDeviceInfo
+0x135c0	720	ok	spnetwork::SPNetworkManagerImpl::setLocalIpAddr
+0x13630	742	ok	spnetwork::SPNetworkManagerImpl::getLocalIpAddr
+0x136a0	764	ok	spnetwork::SPNetworkManagerImpl::getLocalIpv6Addr
+0x137fc	786	ok	spnetwork::SPNetworkManagerImpl::getVersion
+0x13868	803	ok	android::Mutex::Autolock::~Autolock
+0x13876	810	ok	android::Mutex::lock
+0x13880	819	ok	spnetwork::SPNetworkMsgListenerImpl::attach
+0x13924	850	ok	spnetwork::SPNetworkMsgListenerImpl::detach
+0x139c8	881	ok	spnetwork::SPNetworkMsgListenerImpl::up
+0x13a68	912	ok	spnetwork::SPNetworkMsgListenerImpl::down
+0x13b08	943	ok	spnetwork::SPNetworkManager::ReleaseInstance
+0x13ba4	972	ok	spnetwork::SPNetworkMsgListenerImpl::SPNetworkMsgListenerImpl
+0x13bac	998	ok	spnetwork::SPNetworkMsgListenerImpl::SPNetworkMsgListenerImpl
+0x13bb4	1019	ok	spnetwork::SPNetworkMsgListenerImpl::self
+0x13cd8	1045	ok	spnetwork::SPNetworkMsgListenerImpl::~SPNetworkMsgListenerImpl
+0x13ce0	1061	ok	spnetwork::SPNetworkMsgListenerImpl::~SPNetworkMsgListenerImpl
+0x13cf2	1069	ok	spnetwork::SPNetworkMsgListenerImpl::~SPNetworkMsgListenerImpl
+0x13d06	1078	ok	spnetwork::SPNetworkMsgListenerImpl::~SPNetworkMsgListenerImpl
+0x13d18	1086	ok	spnetwork::SPNetworkMsgListenerImpl::~SPNetworkMsgListenerImpl
+0x13d20	1106	ok	spnetwork::SPNetworkMsgListenerImpl::registNetDevMsgListener
+0x13db8	1139	ok	spnetwork::SPNetworkManagerImpl::registNetDevMsgListener
+0x13e20	1160	ok	spnetwork::SPNetworkMsgListenerImpl::unregistNetDevMsgListener
+0x13e8c	1184	ok	spnetwork::SPNetworkManagerImpl::unregistNetDevMsgListener
+0x13ed4	1199	ok	android::sp<android::ProcessState>::~sp
+0x13eee	1212	ok	android::sp<network::NetworkManagerItf>::~sp
+0x13f08	1225	ok	spnetwork::SPNetworkManagerImpl::~SPNetworkManagerImpl
+0x13f5c	1240	ok	spnetwork::SPNetworkManagerImpl::~SPNetworkManagerImpl
+0x13f70	1249	ok	android::sp<network::NetworkMsgListenerItf>::~sp
+0x13f8c	1262	ok	spnetwork::SPNetworkManagerImpl::SPNetworkManagerImpl
+0x140a8	1310	ok	std::operator==
+0x140cc	1333	ok	spnetwork::SPNetworkManagerImpl::checkVerion
+0x14188	1365	ok	spnetwork::SPNetworkManager::create
+0x14220	1392	ok	_DT_FINI
+0x27004		external	<EXTERNAL>::android::RefBase::incStrong
+0x27008		external	<EXTERNAL>::android::String8::~String8
+0x2700c		external	<EXTERNAL>::memcmp
+0x27010		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x27014		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x27018		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x2701c		external	<EXTERNAL>::__gmon_start__
+0x27020		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x27024		external	<EXTERNAL>::android::VectorImpl::removeItemsAt
+0x27028		external	<EXTERNAL>::__assert_fail
+0x2702c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x27030		external	<EXTERNAL>::__cxa_pure_virtual
+0x27034		external	<EXTERNAL>::__aeabi_atexit
+0x27038		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x2703c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x27040		external	<EXTERNAL>::gettimeofday
+0x27044		external	<EXTERNAL>::__android_log_print
+0x27048		external	<EXTERNAL>::android::ProcessState::startThreadPool
+0x2704c		external	<EXTERNAL>::__gxx_personality_v0
+0x27050		external	<EXTERNAL>::pthread_mutex_unlock
+0x27054		external	<EXTERNAL>::pthread_mutex_lock
+0x27058		external	<EXTERNAL>::memcpy
+0x2705c		external	<EXTERNAL>::android::RefBase::decStrong
+0x27060		external	<EXTERNAL>::network::NetworkManagerItf::self
+0x27064		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x27068		external	<EXTERNAL>::__cxa_end_cleanup
+0x2706c		external	<EXTERNAL>::pthread_mutex_destroy
+0x27070		external	<EXTERNAL>::android::VectorImpl::clear
+0x27074		external	<EXTERNAL>::pthread_mutex_init
+0x27078		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x2707c		external	<EXTERNAL>::android::RefBase::~RefBase
+0x27088		external	<EXTERNAL>::android::RefBase::RefBase
+0x2708c		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x27090		external	<EXTERNAL>::__dynamic_cast
+0x27094		external	<EXTERNAL>::memmove
+0x27098		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x2709c		external	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x270a0		external	<EXTERNAL>::android::String8::String8
+0x270a4		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x270a8		external	<EXTERNAL>::android::ProcessState::self
+0x270ac		external	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x270b0		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x270b4		external	<EXTERNAL>::operator.delete
+0x270b8		external	<EXTERNAL>::operator.new
+0x270bc		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x270c4		external	<EXTERNAL>::__cxa_finalize

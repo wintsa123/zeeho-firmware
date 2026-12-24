@@ -1,0 +1,221 @@
+address	line	status	symbol
+0x12ea8	1	ok	_DT_INIT
+0x12ec8	8	ok	<EXTERNAL>::QPlatformFontDatabase::~QPlatformFontDatabase
+0x12ed4	15	ok	<EXTERNAL>::QString::toLocal8Bit_helper
+0x12ef0	22	ok	<EXTERNAL>::QGuiApplication::primaryScreen
+0x12efc	29	ok	<EXTERNAL>::qEnvironmentVariableIsSet
+0x12f08	36	ok	<EXTERNAL>::QString::arg
+0x12f24	43	ok	<EXTERNAL>::QImage::~QImage
+0x12f30	50	ok	<EXTERNAL>::QWindowSystemInterface::windowSystemEventsQueued
+0x12f3c	57	ok	<EXTERNAL>::QListData::detach
+0x12f48	64	ok	<EXTERNAL>::QString::fromAscii_helper
+0x12f54	71	ok	<EXTERNAL>::QMessageLogger::debug
+0x12f60	78	ok	<EXTERNAL>::operator.delete
+0x12f6c	85	ok	<EXTERNAL>::__aeabi_atexit
+0x12f88	92	ok	<EXTERNAL>::QPlatformBackingStore::QPlatformBackingStore
+0x12f94	100	ok	<EXTERNAL>::QPlatformScreen::~QPlatformScreen
+0x12fa0	107	ok	<EXTERNAL>::QArrayData::deallocate
+0x12fac	114	ok	<EXTERNAL>::QImage::save
+0x12fb8	121	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x12fc4	128	ok	<EXTERNAL>::QTextStream::operator<<
+0x12fd0	135	ok	<EXTERNAL>::QPlatformBackingStore::~QPlatformBackingStore
+0x12fdc	142	ok	<EXTERNAL>::QScreen::handle
+0x12fe8	149	ok	<EXTERNAL>::QPlatformIntegrationPlugin::QPlatformIntegrationPlugin
+0x12ff4	158	ok	<EXTERNAL>::QEventDispatcherUNIX::processEvents
+0x13000	165	ok	<EXTERNAL>::QString::chop
+0x1300c	172	ok	<EXTERNAL>::QImage::size
+0x13018	179	ok	<EXTERNAL>::qt_message_output
+0x13024	186	ok	<EXTERNAL>::QWindowSystemInterface::sendWindowSystemEvents
+0x13030	193	ok	<EXTERNAL>::QPlatformWindow::requestActivateWindow
+0x1303c	200	ok	<EXTERNAL>::QTextStream::operator<<
+0x13068	207	ok	<EXTERNAL>::QEventDispatcherUNIX::QEventDispatcherUNIX
+0x13074	215	ok	<EXTERNAL>::QPlatformIntegrationPlugin::~QPlatformIntegrationPlugin
+0x13080	223	ok	<EXTERNAL>::__cxa_guard_acquire
+0x1309c	230	ok	<EXTERNAL>::operator.new
+0x130a8	239	ok	<EXTERNAL>::QListData::dispose
+0x130b4	246	ok	<EXTERNAL>::QString::endsWith
+0x130c0	253	ok	<EXTERNAL>::QImage::QImage
+0x130cc	260	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x130d8	267	ok	<EXTERNAL>::QString::operator==
+0x130e4	274	ok	<EXTERNAL>::__cxa_guard_release
+0x130f0	281	ok	<EXTERNAL>::QEventDispatcherUNIX::~QEventDispatcherUNIX
+0x130fc	288	ok	<EXTERNAL>::strlen
+0x13108	297	ok	<EXTERNAL>::qgetenv
+0x13114	304	ok	<EXTERNAL>::QPlatformWindow::QPlatformWindow
+0x13140	311	ok	<EXTERNAL>::QTextStream::operator<<
+0x1314c	318	ok	<EXTERNAL>::qGlobalPostedEventsCount
+0x13158	325	ok	<EXTERNAL>::QImage::QImage
+0x13164	332	ok	<EXTERNAL>::strcmp
+0x13170	341	ok	<EXTERNAL>::QString::compare
+0x1317c	348	ok	<EXTERNAL>::QPlatformIntegration::screenAdded
+0x13188	355	ok	<EXTERNAL>::QByteArray::toInt
+0x131a0	362	ok	<EXTERNAL>::__cxa_finalize
+0x131ac	369	ok	<EXTERNAL>::QPlatformScreen::QPlatformScreen
+0x131b8	376	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x131c4	383	ok	entry
+0x131e8	390	ok	FUN_000131e8
+0x13214	396	ok	FUN_00013214
+0x13248	402	ok	_FINI_0
+0x13288	413	ok	_INIT_0
+0x132e0	419	ok	qt_plugin_query_metadata
+0x132ec	425	ok	qt_plugin_instance
+0x133bc	454	ok	FUN_000133bc
+0x133d4	462	ok	FUN_000133d4
+0x133e6	470	ok	FUN_000133e6
+0x13400	485	ok	FUN_00013400
+0x1341a	497	ok	FUN_0001341a
+0x13426	504	ok	FUN_00013426
+0x1347c	542	ok	FUN_0001347c
+0x134ac	552	ok	FUN_000134ac
+0x134be	560	ok	FUN_000134be
+0x13510	570	ok	FUN_00013510
+0x13524	576	ok	FUN_00013524
+0x136d4	655	ok	FUN_000136d4
+0x136f4	663	ok	FUN_000136f4
+0x13708	671	ok	FUN_00013708
+0x13728	679	ok	FUN_00013728
+0x1373a	687	ok	FUN_0001373a
+0x1375c	705	ok	FUN_0001375c
+0x13786	726	ok	FUN_00013786
+0x137d4	751	ok	FUN_000137d4
+0x13998	789	ok	FUN_00013998
+0x139b8	798	ok	FUN_000139b8
+0x139ca	806	ok	FUN_000139ca
+0x13a1c	829	ok	FUN_00013a1c
+0x13a36	841	ok	FUN_00013a36
+0x13a78	861	ok	FUN_00013a78
+0x13ad2	890	ok	FUN_00013ad2
+0x13ae8	900	ok	FUN_00013ae8
+0x13b08	908	ok	FUN_00013b08
+0x13b28	916	ok	FUN_00013b28
+0x13bd0	924	ok	_DT_FINI
+0x26008		external	<EXTERNAL>::QPlatformScreen::cursor
+0x2600c		external	<EXTERNAL>::QPlatformFontDatabase::~QPlatformFontDatabase
+0x26010		external	<EXTERNAL>::QString::toLocal8Bit_helper
+0x26014		external	<EXTERNAL>::QPlatformIntegration::possibleKeys
+0x26018		external	<EXTERNAL>::QPlatformIntegration::createPlatformTheme
+0x2601c		external	<EXTERNAL>::QEventDispatcherUNIX::qt_metacast
+0x26020		external	<EXTERNAL>::QObject::eventFilter
+0x26024		external	<EXTERNAL>::QObject::childEvent
+0x26028		external	<EXTERNAL>::QPlatformScreen::virtualSiblings
+0x2602c		external	<EXTERNAL>::QPlatformIntegration::createPlatformSharedGraphicsCache
+0x26030		external	<EXTERNAL>::QPlatformScreen::nativeOrientation
+0x26034		external	<EXTERNAL>::QPlatformScreen::topLevelAt
+0x26038		external	<EXTERNAL>::QPlatformIntegration::createPlatformPixmap
+0x2603c		external	<EXTERNAL>::QPlatformFontDatabase::standardSizes
+0x26040		external	<EXTERNAL>::QPlatformBackingStore::scroll
+0x26044		external	<EXTERNAL>::QPlatformBackingStore::endPaint
+0x26048		external	<EXTERNAL>::QPlatformIntegration::initialize
+0x2604c		external	<EXTERNAL>::QGuiApplication::primaryScreen
+0x26050		external	<EXTERNAL>::QPlatformScreen::physicalSize
+0x26054		external	<EXTERNAL>::qEnvironmentVariableIsSet
+0x26058		external	<EXTERNAL>::QString::arg
+0x2605c		external	<EXTERNAL>::QPlatformScreen::logicalDpi
+0x26060		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x26064		external	<EXTERNAL>::QImage::~QImage
+0x26068		external	<EXTERNAL>::QObject::disconnectNotify
+0x26070		external	<EXTERNAL>::QWindowSystemInterface::windowSystemEventsQueued
+0x26074		external	<EXTERNAL>::QEventDispatcherUNIX::registerTimer
+0x26078		external	<EXTERNAL>::QPlatformScreen::orientation
+0x2607c		external	<EXTERNAL>::QListData::detach
+0x26080		external	<EXTERNAL>::QPlatformFontDatabase::resolveFontFamilyAlias
+0x26084		external	<EXTERNAL>::QPlatformIntegration::themeNames
+0x2608c		external	<EXTERNAL>::QPlatformFontDatabase::fontDir
+0x26090		external	<EXTERNAL>::QPlatformIntegration::createImagePaintEngine
+0x26094		external	<EXTERNAL>::QString::fromAscii_helper
+0x26098		external	<EXTERNAL>::QPlatformIntegration::styleHint
+0x2609c		external	<EXTERNAL>::QPlatformFontDatabase::populateFamily
+0x260a0		external	<EXTERNAL>::QMessageLogger::debug
+0x260a4		external	<EXTERNAL>::QPlatformFontDatabase::fontsAlwaysScalable
+0x260a8		external	<EXTERNAL>::QObject::customEvent
+0x260ac		external	<EXTERNAL>::QPlatformScreen::setOrientationUpdateMask
+0x260b0		external	<EXTERNAL>::operator.delete
+0x260b4		external	<EXTERNAL>::__aeabi_atexit
+0x260bc		external	<EXTERNAL>::QPlatformIntegration::accessibility
+0x260c0		external	<EXTERNAL>::QPlatformIntegration::fontDatabase
+0x260c4		external	<EXTERNAL>::QPlatformBackingStore::QPlatformBackingStore
+0x260c8		external	<EXTERNAL>::QPlatformScreen::~QPlatformScreen
+0x260cc		external	<EXTERNAL>::QObject::timerEvent
+0x260d0		external	<EXTERNAL>::QArrayData::deallocate
+0x260d4		external	<EXTERNAL>::QImage::save
+0x260d8		external	<EXTERNAL>::QTextStream::~QTextStream
+0x260dc		external	<EXTERNAL>::QTextStream::operator<<
+0x260e0		external	<EXTERNAL>::QPlatformIntegration::nativeInterface
+0x260e8		external	<EXTERNAL>::QPlatformIntegration::createPlatformOffscreenSurface
+0x260ec		external	<EXTERNAL>::QPlatformBackingStore::~QPlatformBackingStore
+0x260f0		external	<EXTERNAL>::QScreen::handle
+0x260f4		external	<EXTERNAL>::QEventDispatcherUNIX::unregisterTimers
+0x260f8		external	<EXTERNAL>::QPlatformScreen::pageFlipper
+0x260fc		external	<EXTERNAL>::QPlatformIntegration::drag
+0x26100		external	<EXTERNAL>::QPlatformIntegrationPlugin::QPlatformIntegrationPlugin
+0x26104		external	<EXTERNAL>::QPlatformIntegration::queryKeyboardModifiers
+0x26108		external	<EXTERNAL>::QEventDispatcherUNIX::processEvents
+0x2610c		external	<EXTERNAL>::QString::chop
+0x26110		external	<EXTERNAL>::QEventDispatcherUNIX::registerSocketNotifier
+0x26114		external	<EXTERNAL>::QImage::size
+0x26118		external	<EXTERNAL>::qt_message_output
+0x2611c		external	<EXTERNAL>::QPlatformFontDatabase::addApplicationFont
+0x26120		external	<EXTERNAL>::QPlatformFontDatabase::invalidate
+0x26124		external	<EXTERNAL>::QWindowSystemInterface::sendWindowSystemEvents
+0x26128		external	<EXTERNAL>::QPlatformWindow::requestActivateWindow
+0x2612c		external	<EXTERNAL>::QAbstractEventDispatcher::closingDown
+0x26134		external	<EXTERNAL>::QPlatformScreen::grabWindow
+0x26138		external	<EXTERNAL>::QTextStream::operator<<
+0x2613c		external	<EXTERNAL>::QPlatformIntegration::hasCapability
+0x26140		external	<EXTERNAL>::QPlatformIntegration::sync
+0x26144		external	<EXTERNAL>::QPlatformScreen::refreshRate
+0x26148		external	<EXTERNAL>::QCoreApplication::sendPostedEvents
+0x2614c		external	<EXTERNAL>::QEventDispatcherUNIX::QEventDispatcherUNIX
+0x26150		external	<EXTERNAL>::QPlatformIntegrationPlugin::~QPlatformIntegrationPlugin
+0x26154		external	<EXTERNAL>::QPlatformFontDatabase::fontEngineMulti
+0x26158		external	<EXTERNAL>::QEventDispatcherUNIX::wakeUp
+0x2615c		external	<EXTERNAL>::QEventDispatcherUNIX::unregisterSocketNotifier
+0x26160		external	<EXTERNAL>::__cxa_guard_acquire
+0x26164		external	<EXTERNAL>::QPlatformIntegration::services
+0x26168		external	<EXTERNAL>::QEventDispatcherUNIX::qt_metacall
+0x2616c		external	<EXTERNAL>::QPlatformBackingStore::beginPaint
+0x26170		external	<EXTERNAL>::operator.new
+0x26174		external	<EXTERNAL>::QListData::dispose
+0x26178		external	<EXTERNAL>::QEventDispatcherUNIX::select
+0x2617c		external	<EXTERNAL>::QPlatformFontDatabase::isPrivateFontFamily
+0x26180		external	<EXTERNAL>::QPlatformIntegration::defaultWindowState
+0x26188		external	<EXTERNAL>::QString::endsWith
+0x2618c		external	<EXTERNAL>::QImage::QImage
+0x26198		external	<EXTERNAL>::QString::fromUtf8_helper
+0x2619c		external	<EXTERNAL>::QString::operator==
+0x261a0		external	<EXTERNAL>::__cxa_guard_release
+0x261a4		external	<EXTERNAL>::QEventDispatcherUNIX::~QEventDispatcherUNIX
+0x261a8		external	<EXTERNAL>::strlen
+0x261ac		external	<EXTERNAL>::qgetenv
+0x261b0		external	<EXTERNAL>::QPlatformWindow::QPlatformWindow
+0x261b4		external	<EXTERNAL>::QPlatformIntegration::createPlatformSessionManager
+0x261b8		external	<EXTERNAL>::QPlatformIntegrationPlugin::qt_metacall
+0x261bc		external	<EXTERNAL>::QPlatformIntegrationPlugin::qt_metacast
+0x261c0		external	<EXTERNAL>::QTextStream::operator<<
+0x261c4		external	<EXTERNAL>::qGlobalPostedEventsCount
+0x261c8		external	<EXTERNAL>::QImage::QImage
+0x261d0		external	<EXTERNAL>::strcmp
+0x261d4		external	<EXTERNAL>::QPlatformFontDatabase::defaultFont
+0x261d8		external	<EXTERNAL>::QPlatformScreen::devicePixelRatio
+0x261dc		external	<EXTERNAL>::QPlatformIntegration::inputContext
+0x261e0		external	<EXTERNAL>::QEventDispatcherUNIX::remainingTime
+0x261e4		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x261e8		external	<EXTERNAL>::QString::compare
+0x261ec		external	<EXTERNAL>::QAbstractEventDispatcher::startingUp
+0x261f0		external	<EXTERNAL>::QPlatformFontDatabase::fallbacksForFamily
+0x261f4		external	<EXTERNAL>::QObject::connectNotify
+0x261f8		external	<EXTERNAL>::QPlatformIntegration::screenAdded
+0x261fc		external	<EXTERNAL>::QEventDispatcherUNIX::interrupt
+0x26200		external	<EXTERNAL>::QObject::event
+0x26204		external	<EXTERNAL>::QPlatformFontDatabase::fontEngine
+0x26208		external	<EXTERNAL>::QByteArray::toInt
+0x2620c		external	<EXTERNAL>::QPlatformFontDatabase::fontEngine
+0x26210		external	<EXTERNAL>::__gmon_start__
+0x26214		external	<EXTERNAL>::QPlatformFontDatabase::releaseHandle
+0x26218		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2621c		external	<EXTERNAL>::__cxa_finalize
+0x26220		external	<EXTERNAL>::QEventDispatcherUNIX::unregisterTimer
+0x26224		external	<EXTERNAL>::QEventDispatcherUNIX::registeredTimers
+0x2622c		external	<EXTERNAL>::QPlatformScreen::QPlatformScreen
+0x26230		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x26234		external	<EXTERNAL>::QPlatformIntegrationPlugin::create

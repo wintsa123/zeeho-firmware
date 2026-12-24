@@ -1,0 +1,773 @@
+address	line	status	symbol
+0x1ce54	1	ok	_DT_INIT
+0x1ce78	8	ok	AudioNormalMalloc
+0x1ce84	15	ok	RemoteCall::RemoteCall
+0x1ce94	22	ok	RemoteCall::callFuncId
+0x1cea0	29	ok	AudioConnection::connect
+0x1ceac	36	ok	<EXTERNAL>::open
+0x1ceb8	45	ok	AudioThread::~AudioThread
+0x1cec4	52	ok	PerformanceChecker::PerformanceChecker
+0x1ced0	62	ok	<EXTERNAL>::strerror
+0x1cedc	71	ok	AudioRingBuffer::updateWriteSize
+0x1cee8	78	ok	AudioAutoDump::_findDumpInfo
+0x1cef4	85	ok	<EXTERNAL>::mmap
+0x1cf00	94	ok	ClientRecordRt::_bytesUsed
+0x1cf1c	101	ok	ClientCodecSetting::~ClientCodecSetting
+0x1cf28	108	ok	<EXTERNAL>::connect
+0x1cf34	117	ok	RemoteCall::callFuncId
+0x1cf40	125	ok	ClientFifoSetting::~ClientFifoSetting
+0x1cf4c	132	ok	<EXTERNAL>::operator.new[]
+0x1cf58	141	ok	asGetBitDepth
+0x1cf64	148	ok	AudioAutoDump::_clearDumpInfoList
+0x1cf70	155	ok	ClientTrack::~ClientTrack
+0x1cf7c	162	ok	AudioGetSysTimeMs
+0x1cf88	169	ok	AudioThread::requestExitAndWait
+0x1cf94	176	ok	<EXTERNAL>::pthread_exit
+0x1cfa0	183	ok	libgcc_s.so.1::__aeabi_ldivmod
+0x1cfac	190	ok	AudioAutoDump::~AudioAutoDump
+0x1cfb8	197	ok	<EXTERNAL>::operator.delete[]
+0x1cfc4	204	ok	ClientMicSetting::~ClientMicSetting
+0x1cfd0	211	ok	<EXTERNAL>::clock_gettime
+0x1cfdc	220	ok	RemoteCall::~RemoteCall
+0x1cfe8	227	ok	<EXTERNAL>::pthread_attr_setschedpolicy
+0x1d000	236	ok	AudioAutoDump::write
+0x1d00c	243	ok	AudioSleep
+0x1d018	250	ok	AudioConnection::AudioConnection
+0x1d024	260	ok	AudioConnection::~AudioConnection
+0x1d030	267	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x1d03c	274	ok	<EXTERNAL>::vsnprintf
+0x1d048	283	ok	AudioThread::run
+0x1d054	290	ok	<EXTERNAL>::strncpy
+0x1d064	299	ok	<EXTERNAL>::fclose
+0x1d070	308	ok	<EXTERNAL>::fgets
+0x1d07c	317	ok	<EXTERNAL>::pthread_condattr_setpshared
+0x1d088	326	ok	<EXTERNAL>::recv
+0x1d094	335	ok	<EXTERNAL>::getenv
+0x1d0a0	344	ok	ClientRecordRt::initShareMem
+0x1d0ac	351	ok	ClientToolSetting::writeMpBin
+0x1d0b8	358	ok	<EXTERNAL>::strchr
+0x1d0c4	367	ok	std::vector<audio::audio_output_src_parameter_t,std::allocator<audio::audio_output_src_parameter_t>>::_M_realloc_insert<audio::audio_output_src_parameter_t_const&>
+0x1d0d0	376	ok	<EXTERNAL>::sem_getvalue
+0x1d0dc	385	ok	<EXTERNAL>::calloc
+0x1d0e8	394	ok	<EXTERNAL>::pthread_cond_wait
+0x1d0f4	403	ok	<EXTERNAL>::std::__throw_length_error
+0x1d100	410	ok	<EXTERNAL>::sem_init
+0x1d10c	419	ok	<EXTERNAL>::fopen
+0x1d118	428	ok	<EXTERNAL>::__cxa_guard_release
+0x1d124	435	ok	<EXTERNAL>::shmat
+0x1d130	444	ok	<EXTERNAL>::sched_get_priority_max
+0x1d13c	453	ok	AudioGetPid
+0x1d148	460	ok	ClientMixerSetting::~ClientMixerSetting
+0x1d154	467	ok	<EXTERNAL>::operator.delete
+0x1d160	474	ok	<EXTERNAL>::memset
+0x1d16c	483	ok	ClientMicSetting::ClientMicSetting
+0x1d178	490	ok	<EXTERNAL>::sem_destroy
+0x1d184	499	ok	<EXTERNAL>::pthread_cond_timedwait
+0x1d190	508	ok	ClientRecordRt::selectMsgDone
+0x1d19c	515	ok	ShareMemory::data
+0x1d1a8	522	ok	ClientSink::processMessage
+0x1d1ac	529	ok	ClientSink::processMessage
+0x1d1bc	536	ok	RemoteCall::callFuncId
+0x1d1c8	543	ok	ClientTrack::setWtPtr
+0x1d1d4	550	ok	<EXTERNAL>::pthread_attr_setschedparam
+0x1d1e0	559	ok	AudioAutoDump::_checkTagType
+0x1d1ec	566	ok	ShareMemory::~ShareMemory
+0x1d1f8	573	ok	ClientRecordRt::unInit
+0x1d204	580	ok	ShareMemory::flush
+0x1d210	587	ok	<EXTERNAL>::shmdt
+0x1d21c	596	ok	RemoteCall::call
+0x1d23c	605	ok	<EXTERNAL>::__aeabi_atexit
+0x1d248	612	ok	AudioRingBuffer::getReadPointer
+0x1d254	619	ok	AudioGetSysTimeUs
+0x1d260	626	ok	ClientToolSetting::ClientToolSetting
+0x1d270	633	ok	<EXTERNAL>::free
+0x1d27c	640	ok	ClientSourceSetting::~ClientSourceSetting
+0x1d288	647	ok	ClientAppSetting::~ClientAppSetting
+0x1d294	654	ok	AudioAutoDump::_storeDumpInfoList
+0x1d2a0	661	ok	<EXTERNAL>::__android_log_print
+0x1d2ac	668	ok	audioPrint
+0x1d2b8	676	ok	ShareMemory::ShareMemory
+0x1d2c4	683	ok	<EXTERNAL>::__gxx_personality_v0
+0x1d2d4	690	ok	<EXTERNAL>::pthread_mutex_unlock
+0x1d2e0	699	ok	AudioAutoDump::AudioAutoDump
+0x1d2ec	707	ok	<EXTERNAL>::ceilf
+0x1d2f8	716	ok	AudioThread::requestExit
+0x1d304	723	ok	<EXTERNAL>::socket
+0x1d310	732	ok	ClientSink::init
+0x1d31c	740	ok	<EXTERNAL>::fflush
+0x1d328	749	ok	<EXTERNAL>::ioctl
+0x1d334	758	ok	ClientRecordRt::init
+0x1d344	766	ok	AudioRingBuffer::getUsedSize
+0x1d350	773	ok	ClientSink::init
+0x1d35c	781	ok	ShareMemory::invalid
+0x1d368	788	ok	AudioRingBuffer::setWritePointer
+0x1d374	795	ok	<EXTERNAL>::pthread_mutex_lock
+0x1d380	804	ok	<EXTERNAL>::strlen
+0x1d38c	813	ok	AudioConnection::disconnect
+0x1d398	820	ok	<EXTERNAL>::pthread_create
+0x1d3a4	830	ok	ClientSink::ClientSink
+0x1d3b0	840	ok	<EXTERNAL>::memcpy
+0x1d3c0	849	ok	AudioRingBuffer::getFreeSize
+0x1d3cc	856	ok	RemoteCall::rcalloc
+0x1d3d8	864	ok	<EXTERNAL>::pthread_cond_signal
+0x1d3e4	873	ok	RemoteCall::rcfree
+0x1d3f0	880	ok	ClientRecordRt::fillSilentData
+0x1d3fc	887	ok	ClientCtrl::ClientCtrl
+0x1d408	894	ok	PerformanceChecker::~PerformanceChecker
+0x1d414	901	ok	<EXTERNAL>::feof
+0x1d420	910	ok	<EXTERNAL>::pthread_attr_setinheritsched
+0x1d42c	919	ok	<EXTERNAL>::strtol
+0x1d43c	928	ok	<EXTERNAL>::strcpy
+0x1d448	937	ok	<EXTERNAL>::sem_post
+0x1d454	946	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1d460	953	ok	<EXTERNAL>::pthread_cond_destroy
+0x1d46c	962	ok	AudioAutoDump::_init
+0x1d478	969	ok	<EXTERNAL>::pthread_mutex_destroy
+0x1d484	978	ok	libgcc_s.so.1::__aeabi_uidiv
+0x1d490	985	ok	ClientSink::getShareMemory
+0x1d49c	992	ok	ClientRecordRt::setRdPtr
+0x1d4a8	999	ok	AudioConnection::send
+0x1d4c4	1006	ok	ClientSink::~ClientSink
+0x1d4d0	1013	ok	ClientCtrl::~ClientCtrl
+0x1d4dc	1020	ok	ClientSink::writeOnce
+0x1d4e8	1027	ok	RemoteCall::notify
+0x1d4f4	1034	ok	ClientToolSetting::initCheck
+0x1d500	1041	ok	<EXTERNAL>::pthread_mutex_init
+0x1d50c	1050	ok	<EXTERNAL>::std::__cxx11::string::_M_replace
+0x1d518	1057	ok	<EXTERNAL>::shutdown
+0x1d524	1066	ok	AudioThread::exitPending
+0x1d530	1073	ok	shrFree
+0x1d53c	1080	ok	AudioThread::setPriority
+0x1d548	1087	ok	<EXTERNAL>::__cxa_guard_acquire
+0x1d554	1094	ok	ClientFifoSetting::setInputSampleRate
+0x1d560	1101	ok	<EXTERNAL>::close
+0x1d56c	1110	ok	<EXTERNAL>::fwrite
+0x1d578	1119	ok	AudioThread::join
+0x1d584	1126	ok	libgcc_s.so.1::__aeabi_uidivmod
+0x1d590	1133	ok	shrShare
+0x1d59c	1140	ok	ShareMemory::size
+0x1d5a8	1147	ok	ShareMemory::isCached
+0x1d5b4	1154	ok	asGetChannelNumber
+0x1d5c0	1161	ok	ClientAppSetting::ClientAppSetting
+0x1d5cc	1168	ok	AudioConnection::recv
+0x1d5d8	1175	ok	<EXTERNAL>::strdup
+0x1d5e4	1184	ok	<EXTERNAL>::malloc
+0x1d5f0	1193	ok	<EXTERNAL>::sched_get_priority_min
+0x1d5fc	1202	ok	<EXTERNAL>::pthread_condattr_destroy
+0x1d608	1211	ok	ClientVolumeSetting::ClientVolumeSetting
+0x1d614	1218	ok	<EXTERNAL>::pthread_attr_init
+0x1d620	1227	ok	ClientVersionSetting::~ClientVersionSetting
+0x1d630	1234	ok	RemoteCall::callFuncId
+0x1d63c	1241	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x1d648	1248	ok	AudioRingBuffer::getWritePointer
+0x1d654	1255	ok	libgcc_s.so.1::__aeabi_uldivmod
+0x1d660	1262	ok	ClientFifoSetting::ClientFifoSetting
+0x1d66c	1269	ok	ClientTrack::init
+0x1d678	1277	ok	ClientTrack::ClientTrack
+0x1d684	1287	ok	<EXTERNAL>::sleep
+0x1d690	1296	ok	AudioRingBuffer::updateReadSize
+0x1d69c	1303	ok	<EXTERNAL>::send
+0x1d6a8	1312	ok	ClientSourceSetting::ClientSourceSetting
+0x1d6b4	1319	ok	RemoteCall::init_audio_param
+0x1d6c0	1329	ok	<EXTERNAL>::memmove
+0x1d6cc	1338	ok	AudioThread::~AudioThread
+0x1d6d8	1345	ok	ClientToolSetting::~ClientToolSetting
+0x1d6e4	1352	ok	ClientToolSetting::initShareMem
+0x1d700	1359	ok	<EXTERNAL>::prctl
+0x1d70c	1368	ok	ClientRecord::~ClientRecord
+0x1d718	1375	ok	ClientMixerSetting::ClientMixerSetting
+0x1d724	1382	ok	ClientCodecSetting::ClientCodecSetting
+0x1d730	1389	ok	AudioThread::AudioThread
+0x1d73c	1396	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string>
+0x1d748	1405	ok	libgcc_s.so.1::__aeabi_idiv
+0x1d754	1412	ok	<EXTERNAL>::shmctl
+0x1d760	1421	ok	<EXTERNAL>::pthread_attr_destroy
+0x1d76c	1430	ok	<EXTERNAL>::pthread_condattr_init
+0x1d778	1439	ok	ClientRecord::ClientRecord
+0x1d784	1448	ok	<EXTERNAL>::munmap
+0x1d790	1457	ok	AudioAutoDump::_deinit
+0x1d79c	1464	ok	ClientRecord::setRdPtr
+0x1d7a8	1471	ok	ClientVolumeSetting::~ClientVolumeSetting
+0x1d7b4	1478	ok	shrUnShare
+0x1d7c0	1485	ok	AudioAutoDump::_updateDumpConfigFile
+0x1d7cc	1492	ok	AudioNormalFree
+0x1d7d8	1499	ok	<EXTERNAL>::snprintf
+0x1d7e4	1508	ok	AudioRingBuffer::getReadBuffer
+0x1d7f0	1515	ok	<EXTERNAL>::pthread_cond_init
+0x1d7fc	1524	ok	<EXTERNAL>::strncmp
+0x1d808	1533	ok	AudioRingBuffer::setReadPointer
+0x1d824	1540	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x1d830	1547	ok	<EXTERNAL>::pthread_condattr_setclock
+0x1d83c	1556	ok	ClientTrack::init
+0x1d848	1564	ok	<EXTERNAL>::operator.delete
+0x1d854	1571	ok	ClientRecordRt::~ClientRecordRt
+0x1d860	1578	ok	<EXTERNAL>::operator.new
+0x1d86c	1587	ok	<EXTERNAL>::setsockopt
+0x1d878	1596	ok	shrMalloc
+0x1d884	1603	ok	<EXTERNAL>::sem_wait
+0x1d890	1612	ok	<EXTERNAL>::strcmp
+0x1d89c	1621	ok	<EXTERNAL>::exit
+0x1d8a8	1628	ok	AudioRingBuffer::AudioRingBuffer
+0x1d8b4	1636	ok	ClientRecord::init
+0x1d8c0	1644	ok	<EXTERNAL>::__errno_location
+0x1d8cc	1653	ok	<EXTERNAL>::pthread_self
+0x1d8d8	1662	ok	<EXTERNAL>::std::terminate
+0x1d8e4	1669	ok	<EXTERNAL>::__cxa_finalize
+0x1d8f0	1676	ok	<EXTERNAL>::pthread_join
+0x1d8fc	1685	ok	AudioRingBuffer::getWriteBuffer
+0x1d908	1692	ok	AudioRingBuffer::~AudioRingBuffer
+0x1d914	1699	ok	<EXTERNAL>::getpagesize
+0x1d920	1708	ok	<EXTERNAL>::shmget
+0x1d92c	1717	ok	entry
+0x1d980	1731	ok	FUN_0001d980
+0x1d9a4	1738	ok	FUN_0001d9a4
+0x1d9d0	1744	ok	FUN_0001d9d0
+0x1da04	1750	ok	_FINI_0
+0x1da44	1761	ok	_INIT_0
+0x1da48	1767	ok	FUN_0001da48
+0x1dae0	1807	ok	ClientAppSetting::setEqualizerType
+0x1dbac	1867	ok	ClientAppSetting::~ClientAppSetting
+0x1dbdc	1881	ok	ClientAppSetting::~ClientAppSetting
+0x1dbf0	1889	ok	ClientAppSetting::setBassManagement
+0x1dcf0	1941	ok	ClientAppSetting::setBassTreble
+0x1ddfc	1995	ok	ClientAppSetting::getBassManagement
+0x1df00	2051	ok	ClientAppSetting::setLoudness
+0x1dff8	2097	ok	ClientAppSetting::setLoudness
+0x1e0e8	2144	ok	ClientAppSetting::setEqualizer
+0x1e1dc	2190	ok	ClientAppSetting::getEqualizer
+0x1e2e4	2241	ok	ClientAppSetting::getEqualizerQValueTable
+0x1e404	2303	ok	ClientAppSetting::getEqualizerCfTable
+0x1e504	2352	ok	ClientAppSetting::getEqualizerSpectrum
+0x1e610	2411	ok	ClientAppSetting::setFilter
+0x1e720	2465	ok	ClientAppSetting::setDpsUserEq
+0x1e840	2526	ok	ClientAppSetting::getDpsUserEq
+0x1e950	2587	ok	ClientAppSetting::getSpeakerDelay
+0x1ea88	2644	ok	ClientAppSetting::getBassTreble
+0x1ebcc	2710	ok	ClientAppSetting::getLoudness
+0x1ecd0	2765	ok	ClientAppSetting::getFilter
+0x1ee08	2834	ok	ClientAppSetting::getOutPutDataEnergy
+0x1ef14	2894	ok	ClientAppSetting::setUplinkConfig
+0x1f010	2941	ok	ClientAppSetting::setEqualizer
+0x1f10c	2988	ok	ClientAppSetting::getEqualizer
+0x1f214	3040	ok	ClientAppSetting::setNLPConfig
+0x1f324	3094	ok	ClientAppSetting::getNLPConfig
+0x1f438	3153	ok	ClientAppSetting::setHandsfreeEQ
+0x1f52c	3200	ok	ClientAppSetting::getHandsfreeEQ
+0x1f630	3252	ok	ClientAppSetting::setDACGainControl
+0x1f78c	3302	ok	ClientAppSetting::enableDps
+0x1f798	3309	ok	ClientAppSetting::disableDps
+0x1f7a4	3316	ok	ClientAppSetting::enableDpsStereoCtrl
+0x1f7b0	3323	ok	ClientAppSetting::disableDpsStereoCtrl
+0x1f7bc	3330	ok	ClientAppSetting::enableByPassMode
+0x1f7c8	3337	ok	ClientAppSetting::disableByPassMode
+0x1f7d4	3344	ok	ClientAppSetting::setDownlinkDelayEstimation
+0x1f7e0	3351	ok	ClientAppSetting::setDpsProfile
+0x1f7ec	3358	ok	ClientAppSetting::setDpsUserGain
+0x1f8b8	3376	ok	ClientAppSetting::setQualityOfAEC
+0x1f8c4	3383	ok	ClientAppSetting::setSurround
+0x1f8d0	3390	ok	ClientAppSetting::setDuplexOfAEC
+0x1f8dc	3397	ok	ClientAppSetting::setNRAttenuation
+0x1f8e8	3404	ok	ClientAppSetting::setReverbMode
+0x1f8f4	3411	ok	ClientAppSetting::getDownlinkDelayEstimation
+0x1f900	3418	ok	ClientAppSetting::getDuplexOfAEC
+0x1f90c	3425	ok	ClientAppSetting::getNRAttenuation
+0x1f918	3432	ok	ClientAppSetting::setBassManagement
+0x1f98c	3457	ok	ClientAppSetting::setBassTreble
+0x1fa08	3484	ok	ClientAppSetting::getBassManagement
+0x1fa94	3520	ok	ClientAppSetting::setEqualizer
+0x1fb28	3566	ok	ClientAppSetting::getEqualizer
+0x1fbd0	3622	ok	ClientAppSetting::setFilter
+0x1fc44	3649	ok	ClientAppSetting::setQualityOfSound
+0x1fce0	3668	ok	ClientAppSetting::setDACSampleRateCtrl
+0x1fd38	3682	ok	ClientAppSetting::getDpsUserGain
+0x1fdf4	3709	ok	ClientAppSetting::getQualityOfAEC
+0x1fe48	3724	ok	ClientAppSetting::getQualityOfSound
+0x1fef0	3750	ok	ClientAppSetting::setSpeakerDelay
+0x1ffac	3770	ok	ClientAppSetting::ClientAppSetting
+0x1fff0	3782	ok	AudioAppSetting::setLoudness
+0x1fff8	3791	ok	AudioAppSetting::getLoudness
+0x20000	3800	ok	AudioCreator::ctreateAudioCtrl
+0x20054	3812	ok	AudioCreator::createAudioAppSetting
+0x200a8	3824	ok	AudioCreator::createAudioCodecSetting
+0x200fc	3836	ok	AudioCreator::createAudioMixerSetting
+0x20150	3848	ok	AudioCreator::createAudioSourceSetting
+0x201a4	3860	ok	AudioCreator::createAudioVolumeSetting
+0x201f8	3872	ok	AudioCreator::createAudioFifoSetting
+0x20254	3884	ok	AudioCreator::createAudioMicSetting
+0x202a8	3896	ok	AudioCreator::createAudioTrack
+0x20320	3909	ok	AudioCreator::createAudioSink
+0x20398	3922	ok	AudioCreator::createAudioRecord
+0x20408	3935	ok	AudioCreator::createAudioToolSetting
+0x204a8	3955	ok	ClientCodecSetting::~ClientCodecSetting
+0x204d8	3969	ok	ClientCodecSetting::~ClientCodecSetting
+0x204ec	3977	ok	ClientCodecSetting::setDacPowerDown
+0x20590	4014	ok	ClientCodecSetting::setDacPowerOn
+0x20634	4051	ok	ClientCodecSetting::setAdcPowerDown
+0x206d4	4088	ok	ClientCodecSetting::setAdcPowerOn
+0x20778	4125	ok	ClientCodecSetting::setInstanBootPowerDown
+0x2081c	4162	ok	ClientCodecSetting::setInstanBootPowerOn
+0x208c0	4199	ok	ClientCodecSetting::setI2SPinOut
+0x20964	4236	ok	ClientCodecSetting::ClientCodecSetting
+0x209a8	4248	ok	ClientCtrl::~ClientCtrl
+0x209d8	4262	ok	ClientCtrl::~ClientCtrl
+0x209ec	4270	ok	ClientCtrl::requestServerExit
+0x20a3c	4284	ok	ClientCtrl::unsetWaterLevel
+0x20a90	4298	ok	ClientCtrl::dumpDataStart
+0x20ae4	4312	ok	ClientCtrl::dumpDataStop
+0x20b38	4326	ok	ClientCtrl::setWaterLevel
+0x20bcc	4349	ok	ClientCtrl::ClientCtrl
+0x20c10	4361	ok	ClientCtrl::initCheck
+0x20c18	4368	ok	ClientFifoSetting::~ClientFifoSetting
+0x20c48	4382	ok	ClientFifoSetting::~ClientFifoSetting
+0x20c5c	4390	ok	ClientFifoSetting::getFifoOutPutSampleCounter
+0x20d48	4443	ok	ClientFifoSetting::setInputSampleRate
+0x20df0	4481	ok	ClientFifoSetting::ClientFifoSetting
+0x20e40	4496	ok	ClientMicSetting::~ClientMicSetting
+0x20e70	4510	ok	ClientMicSetting::~ClientMicSetting
+0x20e84	4518	ok	ClientMicSetting::setUpLinkGain
+0x20f30	4556	ok	ClientMicSetting::ClientMicSetting
+0x20f74	4568	ok	ClientMixerSetting::~ClientMixerSetting
+0x20fa4	4582	ok	ClientMixerSetting::~ClientMixerSetting
+0x20fb8	4590	ok	ClientMixerSetting::setUpMixMode
+0x21060	4628	ok	ClientMixerSetting::getUpMixMode
+0x21110	4669	ok	ClientMixerSetting::mixExtGps
+0x211b8	4707	ok	ClientMixerSetting::setGpsMixerGain
+0x212c4	4757	ok	ClientMixerSetting::setEffectMixerGain
+0x213d4	4807	ok	ClientMixerSetting::setAlternativeAudioMixerGain
+0x214e4	4858	ok	ClientMixerSetting::setGpsMixerGain
+0x21668	4917	ok	ClientMixerSetting::setEffectMixerGain
+0x217f0	4976	ok	ClientMixerSetting::setAlternativeAudioMixerGain
+0x21978	5036	ok	ClientMixerSetting::mixRearAudioWithFrontAudio
+0x21984	5044	ok	ClientMixerSetting::setHwAlternativeAudioMixerWithMain
+0x219e4	5062	ok	ClientMixerSetting::ClientMixerSetting
+0x21a28	5074	ok	ClientRecord::framesUsed
+0x21a40	5085	ok	ClientRecord::getPerLoopSize
+0x21a44	5091	ok	ClientRecord::getTotalBufferSize
+0x21a48	5097	ok	ClientRecord::getReadBuffer
+0x21a54	5103	ok	ClientRecord::updateReader
+0x21a60	5109	ok	ClientRecord::~ClientRecord
+0x21b64	5170	ok	ClientRecord::~ClientRecord
+0x21b78	5178	ok	ClientRecord::getVolume
+0x21c1c	5204	ok	ClientRecord::initCheck
+0x21c70	5218	ok	ClientRecord::start
+0x21d08	5240	ok	ClientRecord::stop
+0x21da0	5263	ok	ClientRecord::clear
+0x21e48	5286	ok	ClientRecord::setVolume
+0x21f40	5319	ok	ClientRecord::bytesUsed
+0x21f8c	5333	ok	ClientRecord::notifierCallbackFunc
+0x22000	5357	ok	ClientRecord::init
+0x22160	5445	ok	ClientRecord::ClientRecord
+0x22304	5505	ok	ClientRecord::getWtPtr
+0x22358	5519	ok	ClientRecord::setRdPtr
+0x223b0	5533	ok	ClientRecord::read
+0x2258c	5614	ok	AudioRecord::read
+0x225a0	5624	ok	ClientRecordRt::getPerLoopSize
+0x225a4	5630	ok	ClientRecordRt::getTotalBufferSize
+0x225a8	5636	ok	ClientRecordRt::framesUsed
+0x225c0	5647	ok	ClientRecordRt::getReadBuffer
+0x225cc	5653	ok	ClientRecordRt::updateReader
+0x225d8	5659	ok	ClientRecordRt::initCheck
+0x2265c	5678	ok	ClientRecordRt::stop
+0x2272c	5709	ok	ClientRecordRt::clear
+0x22804	5742	ok	ClientRecordRt::start
+0x228dc	5771	ok	ClientRecordRt::setVolume
+0x22a08	5809	ok	ClientRecordRt::getVolume
+0x22ad8	5845	ok	ClientRecordRt::~ClientRecordRt
+0x22c7c	5930	ok	ClientRecordRt::~ClientRecordRt
+0x22c90	5938	ok	ClientRecordRt::initShareMem
+0x22dc8	5996	ok	ClientRecordRt::init
+0x22ff0	6134	ok	ClientRecordRt::unInit
+0x230b8	6181	ok	ClientRecordRt::ClientRecordRt
+0x23250	6250	ok	ClientRecordRt::_bytesUsed
+0x23340	6301	ok	ClientRecordRt::bytesUsed
+0x23368	6314	ok	ClientRecordRt::fillSilentData
+0x23538	6416	ok	ClientRecordRt::setRdPtr
+0x23590	6430	ok	ClientRecordRt::read
+0x23be4	6708	ok	ClientRecordRt::selectMsgDone
+0x23c38	6722	ok	ClientRecordRt::notifierCallbackFunc
+0x23d88	6779	ok	ClientSink::getPerLoopSize
+0x23d8c	6785	ok	ClientSink::getTotalBufferSize
+0x23d90	6791	ok	ClientSink::setVolume
+0x23dcc	6801	ok	ClientSink::getVolume
+0x23e08	6810	ok	ClientSink::duck
+0x23e48	6818	ok	ClientSink::unDuck
+0x23e88	6826	ok	ClientSink::initCheck
+0x23ef4	6843	ok	ClientSink::setCallback
+0x23f10	6855	ok	ClientSink::~ClientSink
+0x23fd0	6911	ok	ClientSink::~ClientSink
+0x23fe4	6919	ok	ClientSink::start
+0x2409c	6946	ok	ClientSink::writeDone
+0x24158	6974	ok	ClientSink::deactived
+0x24250	7021	ok	ClientSink::clear
+0x24314	7053	ok	ClientSink::stop
+0x24420	7091	ok	ClientSink::bytesFree
+0x24470	7119	ok	ClientSink::getOutPutSamples
+0x245a8	7187	ok	ClientSink::resetBuffer
+0x245e0	7203	ok	ClientSink::writeOnce
+0x249ec	7348	ok	ClientSink::write
+0x24a70	7381	ok	ClientSink::getPerLoopTime
+0x24a74	7387	ok	ClientSink::getShareMemory
+0x24b78	7456	ok	ClientSink::processMessage
+0x24d58	7536	ok	ClientSink::notifierCallbackFunc
+0x24d5c	7543	ok	ClientSink::init
+0x24ea0	7625	ok	ClientSink::ClientSink
+0x25048	7699	ok	ClientSink::init
+0x251bc	7804	ok	ClientSink::ClientSink
+0x25360	7881	ok	audio::SPAudioTrackCallback::finish
+0x25364	7887	ok	AudioSink::setVolume
+0x2536c	7896	ok	AudioSink::duck
+0x25374	7905	ok	AudioSink::unduck
+0x2537c	7914	ok	ClientSourceSetting::~ClientSourceSetting
+0x253ac	7929	ok	ClientSourceSetting::~ClientSourceSetting
+0x253c0	7938	ok	ClientSourceSetting::setFrontAudioState
+0x2546c	7976	ok	ClientSourceSetting::setRearAudioState
+0x25514	8014	ok	ClientSourceSetting::setAdcMuxPin
+0x255c8	8054	ok	ClientSourceSetting::getAdcMuxPin
+0x256c0	8104	ok	ClientSourceSetting::getHWSignalEnergy
+0x257b8	8154	ok	ClientSourceSetting::selectSource
+0x258b0	8205	ok	ClientSourceSetting::setOutPutSource
+0x259dc	8257	ok	ClientSourceSetting::getOutPutSource
+0x25b24	8329	ok	ClientSourceSetting::setInputDestination
+0x25c54	8381	ok	ClientSourceSetting::getInputDestination
+0x25da0	8453	ok	ClientSourceSetting::dumpOutPutSourceList
+0x25e9c	8500	ok	ClientSourceSetting::dumpInputDestinationList
+0x25f98	8548	ok	ClientSourceSetting::getActivedSourceNumber
+0x26094	8592	ok	ClientSourceSetting::getTrackStreamType
+0x261e8	8675	ok	ClientSourceSetting::setExtAdcEnable
+0x26200	8683	ok	ClientSourceSetting::setMainAudioSpeakerTestPattern
+0x26218	8692	ok	ClientSourceSetting::setDacOutPutMapping
+0x26398	8760	ok	ClientSourceSetting::getDacOutPutMapping
+0x264b0	8826	ok	ClientSourceSetting::setI2sOutPutMapping
+0x26638	8899	ok	ClientSourceSetting::getI2sOutPutMapping
+0x26760	8972	ok	ClientSourceSetting::configurePcmHwInterface
+0x26878	9030	ok	ClientSourceSetting::setI2sFormatAndConfig
+0x26974	9080	ok	ClientSourceSetting::getOutputTrackInfo
+0x26b10	9139	ok	ClientSourceSetting::setAdcLeftRightSwitch
+0x26b1c	9146	ok	ClientSourceSetting::enablePcmHwInterface
+0x26b28	9153	ok	ClientSourceSetting::setSpeakerOutPut
+0x26b34	9160	ok	ClientSourceSetting::setHandsfreeDelay
+0x26b40	9167	ok	ClientSourceSetting::setAdcPrcMode
+0x26b4c	9174	ok	ClientSourceSetting::setAdcPinIntoGPIO
+0x26b58	9181	ok	ClientSourceSetting::setHwAutoRampMode
+0x26b64	9188	ok	ClientSourceSetting::getSpeakerOutPut
+0x26b70	9196	ok	ClientSourceSetting::setMainAudioSpeakerTestPattern
+0x26bd0	9214	ok	ClientSourceSetting::setSamplerateCapability
+0x26c28	9229	ok	ClientSourceSetting::setAlterLatency
+0x26c84	9243	ok	ClientSourceSetting::ClientSourceSetting
+0x26cf0	9277	ok	ClientSourceSetting::getOutPutTrackInfoList
+0x26d7c	9336	ok	ClientSourceSetting::getActiveTracksName
+0x26f50	9451	ok	AudioSourceSetting::setInputMuxPin
+0x26f58	9460	ok	AudioSourceSetting::getInputMuxPin
+0x26f60	9469	ok	std::vector<audio::audio_output_src_parameter_t,std::allocator<audio::audio_output_src_parameter_t>>::_M_realloc_insert<audio::audio_output_src_parameter_t_const&>
+0x27078	9581	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string>
+0x2724c	9737	ok	ClientToolSetting::~ClientToolSetting
+0x27284	9754	ok	ClientToolSetting::~ClientToolSetting
+0x27298	9762	ok	ClientToolSetting::initCheck
+0x272a0	9769	ok	ClientToolSetting::getMpParameter
+0x273fc	9825	ok	ClientToolSetting::getHandsfreeParameters
+0x274f8	9875	ok	ClientToolSetting::ClientToolSetting
+0x27544	9889	ok	ClientToolSetting::initShareMem
+0x276ac	9946	ok	ClientToolSetting::writeMpBin
+0x277a4	9985	ok	ClientToolSetting::setMpParameter
+0x27948	10043	ok	ClientTrack::framesFree
+0x2795c	10053	ok	ClientTrack::getPerLoopSize
+0x27960	10059	ok	ClientTrack::getTotalBufferSize
+0x27964	10065	ok	ClientTrack::getWriteBuffer
+0x27970	10071	ok	ClientTrack::updateWriter
+0x2797c	10077	ok	ClientTrack::setVolume
+0x279b8	10087	ok	ClientTrack::getVolume
+0x279f4	10097	ok	ClientTrack::duck
+0x27a30	10105	ok	ClientTrack::unDuck
+0x27a6c	10113	ok	ClientTrack::setCallback
+0x27a88	10125	ok	ClientTrack::~ClientTrack
+0x27bf0	10214	ok	ClientTrack::~ClientTrack
+0x27c04	10222	ok	ClientTrack::initCheck
+0x27c7c	10245	ok	ClientTrack::stop
+0x27d30	10276	ok	ClientTrack::writeDone
+0x27e24	10311	ok	ClientTrack::clear
+0x27ee8	10345	ok	ClientTrack::start
+0x27fa8	10377	ok	ClientTrack::bytesFree
+0x27fb0	10386	ok	ClientTrack::getOutPutSamples
+0x28134	10468	ok	ClientTrack::setAutoRampDuration
+0x28204	10496	ok	ClientTrack::init
+0x28354	10580	ok	ClientTrack::ClientTrack
+0x28478	10639	ok	ClientTrack::init
+0x285cc	10730	ok	ClientTrack::ClientTrack
+0x28730	10797	ok	ClientTrack::initShareMemory
+0x28870	10871	ok	ClientTrack::notifierCallbackFunc
+0x28988	10985	ok	ClientTrack::getRdPtr
+0x289dc	10999	ok	ClientTrack::setWtPtr
+0x28a30	11013	ok	ClientTrack::write
+0x28eac	11184	ok	AudioTrack::setVolume
+0x28eb4	11193	ok	AudioTrack::duck
+0x28ebc	11202	ok	AudioTrack::unduck
+0x28ec4	11211	ok	AudioTrack::write
+0x28ed8	11221	ok	ClientVersionSetting::~ClientVersionSetting
+0x28f08	11236	ok	ClientVersionSetting::~ClientVersionSetting
+0x28f1c	11245	ok	ClientVersionSetting::initCheck
+0x28f24	11252	ok	ClientVersionSetting::getDspLibVersion
+0x28fd4	11293	ok	ClientVersionSetting::ClientVersionSetting
+0x29018	11306	ok	ClientVolumeSetting::setMainAudioDunkingMode
+0x29058	11314	ok	ClientVolumeSetting::setMainAudioDunkingTargetGain
+0x29098	11323	ok	ClientVolumeSetting::setMainAudioDunkingTargetGain
+0x290d8	11332	ok	ClientVolumeSetting::setMicAnalogGain
+0x29214	11360	ok	ClientVolumeSetting::setFadeBalance
+0x29540	11499	ok	ClientVolumeSetting::~ClientVolumeSetting
+0x29570	11514	ok	ClientVolumeSetting::~ClientVolumeSetting
+0x29584	11523	ok	ClientVolumeSetting::setMasterVolume
+0x2966c	11568	ok	ClientVolumeSetting::getMasterVolume
+0x2975c	11614	ok	ClientVolumeSetting::setChannelGain
+0x29878	11661	ok	ClientVolumeSetting::getChannelGain
+0x29980	11713	ok	ClientVolumeSetting::setStreamVolume
+0x29a70	11760	ok	ClientVolumeSetting::getStreamVolume
+0x29b68	11809	ok	ClientVolumeSetting::setUpLinkGain
+0x29c14	11847	ok	ClientVolumeSetting::setAdcPgaGain
+0x29cd8	11889	ok	ClientVolumeSetting::getAdcPgaGain
+0x29da8	11936	ok	ClientVolumeSetting::setAdcOpGain
+0x29e64	11978	ok	ClientVolumeSetting::getAdcOpGain
+0x29f34	12025	ok	ClientVolumeSetting::setRearVolume
+0x2a024	12070	ok	ClientVolumeSetting::getRearVolume
+0x2a118	12116	ok	ClientVolumeSetting::setSecondAudioVolume
+0x2a230	12161	ok	ClientVolumeSetting::getSecondAudioVolume
+0x2a324	12209	ok	ClientVolumeSetting::setMasterVolume
+0x2a43c	12254	ok	ClientVolumeSetting::getMasterVolume
+0x2a530	12302	ok	ClientVolumeSetting::setAlterAudioVolume
+0x2a620	12347	ok	ClientVolumeSetting::getAlterAudioVolume
+0x2a714	12393	ok	ClientVolumeSetting::setAlterAudioVolume
+0x2a82c	12438	ok	ClientVolumeSetting::getAlterAudioVolume
+0x2a920	12486	ok	ClientVolumeSetting::getUpLinkGain
+0x2aa14	12534	ok	ClientVolumeSetting::getMuteState
+0x2aad4	12577	ok	ClientVolumeSetting::duck
+0x2abc4	12622	ok	ClientVolumeSetting::unduck
+0x2ac68	12659	ok	ClientVolumeSetting::setChannelGain
+0x2ad68	12708	ok	ClientVolumeSetting::getChannelGain
+0x2ae7c	12760	ok	ClientVolumeSetting::getMuteState
+0x2b018	12832	ok	ClientVolumeSetting::setTrackVolume
+0x2b174	12886	ok	ClientVolumeSetting::getTrackVolume
+0x2b2d4	12942	ok	ClientVolumeSetting::setTrackVolume
+0x2b450	12998	ok	ClientVolumeSetting::getTrackVolume
+0x2b5b0	13056	ok	ClientVolumeSetting::setSourceLevel
+0x2b708	13110	ok	ClientVolumeSetting::getSourceLevel
+0x2b844	13166	ok	ClientVolumeSetting::mute
+0x2b85c	13173	ok	ClientVolumeSetting::demute
+0x2b874	13180	ok	ClientVolumeSetting::getMicAnalogGain
+0x2b8d8	13202	ok	ClientVolumeSetting::setVolumeByStreamType
+0x2ba00	13255	ok	ClientVolumeSetting::getVolumeByStreamType
+0x2bb00	13304	ok	ClientVolumeSetting::setGainByStreamType
+0x2bc5c	13357	ok	ClientVolumeSetting::getGainByStreamType
+0x2bd5c	13408	ok	ClientVolumeSetting::setMute
+0x2bd70	13423	ok	ClientVolumeSetting::mute
+0x2bea8	13466	ok	ClientVolumeSetting::demute
+0x2bfe0	13509	ok	ClientVolumeSetting::ClientVolumeSetting
+0x2c024	13521	ok	ClientVolumeSetting::getStreamTypeList
+0x2c1b8	13625	ok	ClientVolumeSetting::setSecondAudioVolume
+0x2c1c0	13634	ok	ClientVolumeSetting::getSecondAudioVolume
+0x2c1c8	13643	ok	asGetBitDepth
+0x2c1e0	13652	ok	asGetChannelNumber
+0x2c1f8	13661	ok	AudioRingBuffer::AudioRingBuffer
+0x2c2d4	13709	ok	AudioRingBuffer::~AudioRingBuffer
+0x2c2e8	13718	ok	AudioRingBuffer::setWritePointer
+0x2c360	13736	ok	AudioRingBuffer::setReadPointer
+0x2c3d8	13754	ok	AudioRingBuffer::getWritePointer
+0x2c45c	13779	ok	AudioRingBuffer::getReadPointer
+0x2c4e0	13804	ok	AudioRingBuffer::getFreeSize
+0x2c584	13848	ok	AudioRingBuffer::getTotalSize
+0x2c5f4	13866	ok	AudioRingBuffer::getUsedSize
+0x2c68c	13905	ok	AudioRingBuffer::updateWriteSize
+0x2c724	13935	ok	AudioRingBuffer::updateReadSize
+0x2c7bc	13965	ok	AudioRingBuffer::getWriteBuffer
+0x2c868	14015	ok	AudioRingBuffer::getReadBuffer
+0x2c928	14081	ok	PerformanceChecker::PerformanceChecker
+0x2c948	14099	ok	PerformanceChecker::~PerformanceChecker
+0x2c9c4	14123	ok	RemoteCall::notifyCbk
+0x2cabc	14159	ok	RemoteCall::notify
+0x2cac8	14171	ok	RemoteCall::init_audio_param
+0x2cb00	14193	ok	RemoteCall::RemoteCall
+0x2cd3c	14256	ok	RemoteCall::~RemoteCall
+0x2ce58	14307	ok	RemoteCall::initCheck
+0x2ce6c	14321	ok	RemoteCall::call
+0x2cf5c	14358	ok	RemoteCall::rcalloc
+0x2d064	14399	ok	RemoteCall::rcfree
+0x2d0e4	14424	ok	RemoteCall::callFuncId
+0x2d1a8	14461	ok	RemoteCall::callFuncId
+0x2d270	14504	ok	RemoteCall::callFuncId
+0x2d338	14545	ok	RemoteCall::callFuncId
+0x2d3f8	14582	ok	RemoteCall::callFuncId
+0x2d4a8	14617	ok	RemoteCallNotifierWorker::~RemoteCallNotifierWorker
+0x2d648	14675	ok	RemoteCallNotifierWorker::~RemoteCallNotifierWorker
+0x2d7ec	14734	ok	RemoteCallNotifierWorker::threadLoop
+0x2d8e4	14784	ok	AudioConnection::connect
+0x2dcc0	14928	ok	AudioConnection::AudioConnection
+0x2dcd8	14942	ok	AudioConnection::send
+0x2ddc0	14978	ok	AudioConnection::recv
+0x2dfa8	15055	ok	AudioConnection::disconnect
+0x2e170	15125	ok	AudioConnection::~AudioConnection
+0x2e17c	15132	ok	SktWorker::threadLoop
+0x2e3c4	15234	ok	SktWorker::~SktWorker
+0x2e3e4	15242	ok	SktWorker::~SktWorker
+0x2e40c	15251	ok	AudioAutoDump::AudioAutoDump
+0x2e4e0	15290	ok	AudioAutoDump::suspend
+0x2e4fc	15299	ok	AudioAutoDump::resume
+0x2e520	15308	ok	AudioAutoDump::write
+0x2e558	15319	ok	AudioAutoDump::_deinit
+0x2e55c	15325	ok	AudioAutoDump::~AudioAutoDump
+0x2e5a4	15343	ok	AudioAutoDump::_checkTagType
+0x2e5f8	15357	ok	AudioAutoDump::_findDumpInfo
+0x2e644	15380	ok	AudioAutoDump::_storeDumpInfoList
+0x2e7c8	15449	ok	AudioAutoDump::_clearDumpInfoList
+0x2e808	15474	ok	AudioAutoDump::_init
+0x2e8d0	15508	ok	AudioAutoDump::AudioAutoDump
+0x2e9bc	15550	ok	AudioAutoDump::_updateDumpConfigFile
+0x2eae8	15597	ok	AudioAutoDump::clearDumpInfo
+0x2eb1c	15607	ok	AudioAutoDump::removeDumpInfo
+0x2ebd0	15653	ok	AudioAutoDump::addDumpInfo
+0x2ec88	15686	ok	AudioMutex::~AudioMutex
+0x2ec94	15693	ok	std::__cxx11::list<AudioDumpInfo*,std::allocator<AudioDumpInfo*>>::~list
+0x2ecb0	15710	ok	FUN_0002ecb0
+0x2ecd8	15724	ok	AudioLogInit
+0x2ecdc	15730	ok	audioLog
+0x2ed20	15754	ok	audioPrint
+0x2ee1c	15785	ok	AudioNormalMalloc
+0x2ee64	15798	ok	AudioNormalFree
+0x2ee6c	15808	ok	AudioNormalRealloc
+0x2ee78	15819	ok	AudioGetPid
+0x2ee7c	15825	ok	shrMalloc
+0x2eef0	15851	ok	shrFree
+0x2ef8c	15877	ok	shrUnShare
+0x2efdc	15895	ok	shrRealloc
+0x2f07c	15914	ok	shrMmap
+0x2f108	15933	ok	shrShare
+0x2f1a4	15954	ok	AudioSleep
+0x2f1e0	15970	ok	AudioThread::readyToRun
+0x2f1e4	15976	ok	AudioThread::requestExit
+0x2f208	15990	ok	AudioThread::run
+0x2f330	16037	ok	AudioThread::AudioThread
+0x2f398	16059	ok	AudioThread::setPriority
+0x2f3b0	16067	ok	AudioThread::isRunning
+0x2f3d4	16078	ok	AudioThread::requestExitAndWait
+0x2f460	16107	ok	AudioThread::exitPending
+0x2f480	16118	ok	AudioThread::_threadLoop
+0x2f59c	16197	ok	AudioThread::join
+0x2f628	16224	ok	AudioThread::~AudioThread
+0x2f664	16238	ok	AudioThread::~AudioThread
+0x2f678	16246	ok	AudioGetSysTimeMs
+0x2f6f0	16266	ok	AudioGetSysTimeUs
+0x2f76c	16286	ok	AudioGetTime
+0x2f7d0	16306	ok	ShareMemory::ShareMemory
+0x2f960	16374	ok	ShareMemory::ShareMemory
+0x2fb0c	16442	ok	ShareMemory::ShareMemory
+0x2fd54	16561	ok	ShareMemory::~ShareMemory
+0x2ff30	16633	ok	ShareMemory::isCached
+0x2ff34	16639	ok	ShareMemory::data
+0x2ff38	16645	ok	ShareMemory::size
+0x2ff3c	16651	ok	ShareMemory::flush
+0x2ffe0	16680	ok	ShareMemory::invalid
+0x30084	16709	ok	ShareMemory::cacheSize
+0x30088	16715	ok	ShareMemory::info
+0x3008c	16721	ok	_DT_FINI
+0x46000		external	<EXTERNAL>::open
+0x46004		external	<EXTERNAL>::strerror
+0x46008		external	<EXTERNAL>::mmap
+0x4600c		external	<EXTERNAL>::connect
+0x46010		external	<EXTERNAL>::operator.new[]
+0x46014		external	<EXTERNAL>::pthread_exit
+0x46018		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x4601c		external	libgcc_s.so.1::__aeabi_ldivmod
+0x46020		external	<EXTERNAL>::operator.delete[]
+0x46024		external	<EXTERNAL>::clock_gettime
+0x46028		external	<EXTERNAL>::pthread_attr_setschedpolicy
+0x4602c		external	<EXTERNAL>::__gmon_start__
+0x46030		external	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x46034		external	<EXTERNAL>::vsnprintf
+0x46038		external	<EXTERNAL>::strncpy
+0x4603c		external	<EXTERNAL>::fclose
+0x46040		external	<EXTERNAL>::fgets
+0x46044		external	<EXTERNAL>::pthread_condattr_setpshared
+0x46048		external	<EXTERNAL>::recv
+0x4604c		external	<EXTERNAL>::getenv
+0x46050		external	<EXTERNAL>::strchr
+0x46054		external	<EXTERNAL>::sem_getvalue
+0x46058		external	<EXTERNAL>::calloc
+0x4605c		external	<EXTERNAL>::pthread_cond_wait
+0x46060		external	<EXTERNAL>::std::__throw_length_error
+0x46064		external	<EXTERNAL>::sem_init
+0x46068		external	<EXTERNAL>::fopen
+0x4606c		external	<EXTERNAL>::__cxa_guard_release
+0x46070		external	<EXTERNAL>::shmat
+0x46074		external	<EXTERNAL>::sched_get_priority_max
+0x46078		external	<EXTERNAL>::operator.delete
+0x4607c		external	<EXTERNAL>::memset
+0x46080		external	<EXTERNAL>::sem_destroy
+0x46084		external	<EXTERNAL>::pthread_cond_timedwait
+0x46088		external	<EXTERNAL>::pthread_attr_setschedparam
+0x4608c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x46090		external	<EXTERNAL>::shmdt
+0x46094		external	<EXTERNAL>::__cxa_pure_virtual
+0x46098		external	<EXTERNAL>::usleep
+0x4609c		external	<EXTERNAL>::__aeabi_atexit
+0x460a0		external	<EXTERNAL>::free
+0x460a4		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x460a8		external	<EXTERNAL>::__android_log_print
+0x460ac		external	<EXTERNAL>::__gxx_personality_v0
+0x460b0		external	<EXTERNAL>::pthread_mutex_unlock
+0x460b4		external	<EXTERNAL>::ceilf
+0x460b8		external	<EXTERNAL>::socket
+0x460bc		external	<EXTERNAL>::fflush
+0x460c0		external	<EXTERNAL>::ioctl
+0x460c4		external	<EXTERNAL>::pthread_mutex_lock
+0x460c8		external	<EXTERNAL>::strlen
+0x460cc		external	<EXTERNAL>::pthread_create
+0x460d0		external	<EXTERNAL>::memcpy
+0x460d4		external	<EXTERNAL>::pthread_cond_signal
+0x460d8		external	<EXTERNAL>::feof
+0x460dc		external	<EXTERNAL>::pthread_attr_setinheritsched
+0x460e0		external	<EXTERNAL>::strtol
+0x460e4		external	<EXTERNAL>::strcpy
+0x460e8		external	<EXTERNAL>::sem_post
+0x460ec		external	<EXTERNAL>::__cxa_end_cleanup
+0x460f0		external	<EXTERNAL>::pthread_cond_destroy
+0x460f4		external	<EXTERNAL>::pthread_mutex_destroy
+0x460f8		external	libgcc_s.so.1::__aeabi_uidiv
+0x460fc		external	<EXTERNAL>::pthread_mutex_init
+0x46100		external	<EXTERNAL>::std::__cxx11::string::_M_replace
+0x46104		external	<EXTERNAL>::shutdown
+0x46108		external	<EXTERNAL>::__cxa_guard_acquire
+0x4610c		external	<EXTERNAL>::close
+0x46110		external	<EXTERNAL>::fwrite
+0x46114		external	libgcc_s.so.1::__aeabi_uidivmod
+0x4611c		external	<EXTERNAL>::strdup
+0x46120		external	<EXTERNAL>::malloc
+0x46124		external	<EXTERNAL>::sched_get_priority_min
+0x46128		external	<EXTERNAL>::pthread_condattr_destroy
+0x4612c		external	<EXTERNAL>::pthread_attr_init
+0x46130		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x46134		external	libgcc_s.so.1::__aeabi_uldivmod
+0x46138		external	<EXTERNAL>::sleep
+0x4613c		external	<EXTERNAL>::send
+0x46140		external	<EXTERNAL>::memmove
+0x46144		external	<EXTERNAL>::prctl
+0x46148		external	libgcc_s.so.1::__aeabi_idiv
+0x4614c		external	<EXTERNAL>::shmctl
+0x46150		external	<EXTERNAL>::pthread_attr_destroy
+0x46154		external	<EXTERNAL>::pthread_condattr_init
+0x46158		external	<EXTERNAL>::munmap
+0x4615c		external	<EXTERNAL>::snprintf
+0x46160		external	<EXTERNAL>::pthread_cond_init
+0x46164		external	<EXTERNAL>::strncmp
+0x46168		external	<EXTERNAL>::realloc
+0x4616c		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x46170		external	<EXTERNAL>::pthread_condattr_setclock
+0x46174		external	<EXTERNAL>::operator.delete
+0x46178		external	<EXTERNAL>::operator.new
+0x4617c		external	<EXTERNAL>::setsockopt
+0x46180		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x46184		external	<EXTERNAL>::sem_wait
+0x46188		external	<EXTERNAL>::strcmp
+0x4618c		external	<EXTERNAL>::exit
+0x46194		external	<EXTERNAL>::__errno_location
+0x46198		external	<EXTERNAL>::pthread_self
+0x4619c		external	<EXTERNAL>::std::terminate
+0x461a0		external	<EXTERNAL>::__cxa_finalize
+0x461a4		external	<EXTERNAL>::pthread_join
+0x461a8		external	<EXTERNAL>::getpagesize
+0x461ac		external	<EXTERNAL>::shmget

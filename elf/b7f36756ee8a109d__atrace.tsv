@@ -1,0 +1,195 @@
+address	line	status	symbol
+0x11cd8	1	ok	_DT_INIT
+0x11cf8	8	ok	<EXTERNAL>::sigemptyset
+0x11d04	17	ok	<EXTERNAL>::strerror
+0x11d10	26	ok	<EXTERNAL>::std::__cxx11::string::string
+0x11d1c	33	ok	<EXTERNAL>::std::__cxx11::string::append
+0x11d28	40	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x11d34	48	ok	<EXTERNAL>::abort
+0x11d40	55	ok	<EXTERNAL>::std::__cxx11::string::find
+0x11d4c	62	ok	<EXTERNAL>::operator.new[]
+0x11d58	71	ok	<EXTERNAL>::__cxa_begin_catch
+0x11d64	78	ok	<EXTERNAL>::__libc_start_main
+0x11d70	85	ok	<EXTERNAL>::__aeabi_ldivmod
+0x11d7c	92	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x11d88	99	ok	<EXTERNAL>::sendfile64
+0x11d94	108	ok	<EXTERNAL>::android::Parcel::~Parcel
+0x11dac	115	ok	<EXTERNAL>::deflate
+0x11db8	122	ok	<EXTERNAL>::deflateInit_
+0x11dc4	129	ok	<EXTERNAL>::systemTime
+0x11dd0	136	ok	<EXTERNAL>::dprintf
+0x11ddc	145	ok	<EXTERNAL>::__cxa_guard_release
+0x11de8	152	ok	<EXTERNAL>::operator.delete
+0x11df4	159	ok	<EXTERNAL>::property_set
+0x11e00	166	ok	<EXTERNAL>::android::defaultServiceManager
+0x11e0c	173	ok	<EXTERNAL>::std::__cxx11::string::find
+0x11e18	180	ok	<EXTERNAL>::std::streambuf::sgetc
+0x11e28	187	ok	<EXTERNAL>::__aeabi_atexit
+0x11e34	194	ok	<EXTERNAL>::std::ifstream::~ifstream
+0x11e40	201	ok	<EXTERNAL>::free
+0x11e4c	208	ok	<EXTERNAL>::read
+0x11e58	217	ok	<EXTERNAL>::__aeabi_l2f
+0x11e64	224	ok	<EXTERNAL>::write
+0x11e70	233	ok	<EXTERNAL>::getopt_long
+0x11e7c	240	ok	<EXTERNAL>::access
+0x11e88	249	ok	<EXTERNAL>::deflateEnd
+0x11e94	256	ok	<EXTERNAL>::__gxx_personality_v0
+0x11ea0	263	ok	<EXTERNAL>::android::String16::~String16
+0x11eac	270	ok	<EXTERNAL>::fflush
+0x11eb8	279	ok	<EXTERNAL>::strlen
+0x11ec4	288	ok	<EXTERNAL>::__cxa_guard_abort
+0x11ed0	295	ok	<EXTERNAL>::android::RefBase::decStrong
+0x11edc	302	ok	<EXTERNAL>::__cxa_end_cleanup
+0x11ee8	309	ok	<EXTERNAL>::printf
+0x11ef4	318	ok	<EXTERNAL>::open64
+0x11f00	327	ok	<EXTERNAL>::atoi
+0x11f0c	336	ok	<EXTERNAL>::__cxa_end_catch
+0x11f18	343	ok	<EXTERNAL>::__cxa_guard_acquire
+0x11f24	350	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x11f30	357	ok	<EXTERNAL>::close
+0x11f3c	366	ok	<EXTERNAL>::android::Parcel::Parcel
+0x11f48	373	ok	<EXTERNAL>::fprintf
+0x11f54	382	ok	<EXTERNAL>::strdup
+0x11f60	391	ok	<EXTERNAL>::android::String16::String16
+0x11f6c	398	ok	<EXTERNAL>::sigaction
+0x11f78	407	ok	<EXTERNAL>::android::VectorImpl::~VectorImpl
+0x11f84	414	ok	<EXTERNAL>::fputc
+0x11f90	423	ok	<EXTERNAL>::strtok
+0x11f9c	432	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x11fa8	439	ok	<EXTERNAL>::android::String16::String16
+0x11fb4	446	ok	<EXTERNAL>::creat64
+0x11fc0	455	ok	<EXTERNAL>::sleep
+0x11fdc	464	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x11fe8	471	ok	<EXTERNAL>::puts
+0x11ff4	480	ok	<EXTERNAL>::std::ifstream::ifstream
+0x12000	487	ok	<EXTERNAL>::std::__cxx11::string::_S_copy
+0x1200c	494	ok	<EXTERNAL>::snprintf
+0x12018	503	ok	<EXTERNAL>::nanosleep
+0x12024	512	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x12030	519	ok	<EXTERNAL>::__cxa_rethrow
+0x1203c	526	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x12048	533	ok	<EXTERNAL>::std::__cxx11::string::append
+0x12054	540	ok	<EXTERNAL>::strcmp
+0x12060	549	ok	<EXTERNAL>::exit
+0x1206c	556	ok	<EXTERNAL>::std::streambuf::sbumpc
+0x12078	563	ok	<EXTERNAL>::__errno_location
+0x12088	572	ok	<EXTERNAL>::fputs
+0x12094	581	ok	FUN_00012094
+0x12d60	1167	ok	_INIT_1
+0x12d98	1177	ok	entry
+0x12dc8	1188	ok	FUN_00012dc8
+0x12dec	1195	ok	FUN_00012dec
+0x12e10	1201	ok	FUN_00012e10
+0x12e3c	1207	ok	_FINI_0
+0x12e54	1217	ok	_INIT_0
+0x12e74	1223	ok	FUN_00012e74
+0x12ea8	1232	ok	android::Vector<android::String16>::~Vector
+0x12ed0	1242	ok	android::Vector<android::String16>::~Vector
+0x12ee2	1251	ok	android::Vector<android::String16>::do_move_forward
+0x12eec	1260	ok	android::Vector<android::String16>::do_move_backward
+0x12ef6	1269	ok	android::Vector<android::String16>::do_copy
+0x12f12	1284	ok	android::Vector<android::String16>::do_splat
+0x12f2c	1298	ok	android::Vector<android::String16>::do_destroy
+0x12f42	1312	ok	android::Vector<android::String16>::do_construct
+0x12f58	1326	ok	FUN_00012f58
+0x12fb0	1340	ok	FUN_00012fb0
+0x12fec	1352	ok	FUN_00012fec
+0x13034	1374	ok	FUN_00013034
+0x1321c	1419	ok	FUN_0001321c
+0x13240	1427	ok	FUN_00013240
+0x13270	1439	ok	FUN_00013270
+0x132a4	1471	ok	FUN_000132a4
+0x132d4	1483	ok	FUN_000132d4
+0x133a8	1520	ok	FUN_000133a8
+0x133b0	1527	ok	FUN_000133b0
+0x133f8	1560	ok	FUN_000133f8
+0x13448	1590	ok	FUN_00013448
+0x134b0	1625	ok	FUN_000134b0
+0x13544	1651	ok	FUN_00013544
+0x13648	1698	ok	FUN_00013648
+0x1373c	1739	ok	android::sp<android::IServiceManager>::~sp
+0x13756	1752	ok	android::sp<android::IBinder>::~sp
+0x13770	1764	ok	FUN_00013770
+0x13780	1773	ok	FUN_00013780
+0x1379e	1784	ok	FUN_0001379e
+0x1389c	1838	ok	FUN_0001389c
+0x139bc	1890	ok	FUN_000139bc
+0x13a00	1907	ok	_DT_FINI
+0x27000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x27004		external	<EXTERNAL>::__gmon_start__
+0x27014		external	<EXTERNAL>::std::__cxx11::string::~string
+0x27024		external	<EXTERNAL>::dprintf
+0x27028		external	<EXTERNAL>::__aeabi_ldivmod
+0x2702c		external	<EXTERNAL>::creat64
+0x27030		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x27034		external	<EXTERNAL>::abort
+0x27038		external	<EXTERNAL>::std::__cxx11::string::find
+0x2703c		external	<EXTERNAL>::std::ifstream::~ifstream
+0x27040		external	<EXTERNAL>::android::VectorImpl::~VectorImpl
+0x27044		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x27048		external	<EXTERNAL>::__cxa_end_catch
+0x2704c		external	<EXTERNAL>::std::__cxx11::string::string
+0x27050		external	<EXTERNAL>::__cxa_begin_catch
+0x27054		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x27058		external	<EXTERNAL>::sigemptyset
+0x2705c		external	<EXTERNAL>::fflush
+0x27060		external	<EXTERNAL>::fputc
+0x27064		external	<EXTERNAL>::__cxa_guard_release
+0x27068		external	<EXTERNAL>::__errno_location
+0x2706c		external	<EXTERNAL>::write
+0x27070		external	<EXTERNAL>::android::String16::String16
+0x27074		external	<EXTERNAL>::__libc_start_main
+0x27078		external	<EXTERNAL>::android::Parcel::~Parcel
+0x2707c		external	<EXTERNAL>::access
+0x27080		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x27084		external	<EXTERNAL>::deflate
+0x27088		external	<EXTERNAL>::android::defaultServiceManager
+0x2708c		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x27090		external	<EXTERNAL>::sendfile64
+0x27094		external	<EXTERNAL>::free
+0x27098		external	<EXTERNAL>::strcmp
+0x2709c		external	<EXTERNAL>::android::String16::String16
+0x270a0		external	<EXTERNAL>::strerror
+0x270a4		external	<EXTERNAL>::memmove
+0x270a8		external	<EXTERNAL>::__aeabi_l2f
+0x270ac		external	<EXTERNAL>::fputs
+0x270b0		external	<EXTERNAL>::__aeabi_atexit
+0x270b4		external	<EXTERNAL>::printf
+0x270b8		external	<EXTERNAL>::__cxa_guard_acquire
+0x270bc		external	<EXTERNAL>::puts
+0x270c0		external	<EXTERNAL>::std::ifstream::ifstream
+0x270c4		external	<EXTERNAL>::systemTime
+0x270c8		external	<EXTERNAL>::sleep
+0x270cc		external	<EXTERNAL>::read
+0x270d0		external	<EXTERNAL>::strdup
+0x270d4		external	<EXTERNAL>::strtok
+0x270d8		external	<EXTERNAL>::android::String16::~String16
+0x270dc		external	<EXTERNAL>::sigaction
+0x270e0		external	<EXTERNAL>::strlen
+0x270e4		external	<EXTERNAL>::open64
+0x270e8		external	<EXTERNAL>::operator.delete
+0x270ec		external	<EXTERNAL>::fprintf
+0x270f0		external	<EXTERNAL>::snprintf
+0x270f4		external	<EXTERNAL>::exit
+0x270f8		external	<EXTERNAL>::operator.new[]
+0x270fc		external	<EXTERNAL>::deflateEnd
+0x27100		external	<EXTERNAL>::__gxx_personality_v0
+0x27104		external	<EXTERNAL>::close
+0x27108		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x2710c		external	<EXTERNAL>::__cxa_end_cleanup
+0x27110		external	<EXTERNAL>::std::__cxx11::string::_S_copy
+0x27114		external	<EXTERNAL>::std::__cxx11::string::compare
+0x27118		external	<EXTERNAL>::android::Parcel::Parcel
+0x2711c		external	<EXTERNAL>::std::__cxx11::string::append
+0x27120		external	<EXTERNAL>::std::__cxx11::string::append
+0x27124		external	<EXTERNAL>::property_set
+0x27128		external	<EXTERNAL>::getopt_long
+0x2712c		external	<EXTERNAL>::__cxa_guard_abort
+0x27130		external	<EXTERNAL>::android::RefBase::decStrong
+0x27134		external	<EXTERNAL>::std::__cxx11::string::find
+0x27138		external	<EXTERNAL>::__cxa_rethrow
+0x2713c		external	<EXTERNAL>::deflateInit_
+0x27140		external	<EXTERNAL>::atoi
+0x27144		external	<EXTERNAL>::nanosleep
+0x27148		external	<EXTERNAL>::std::streambuf::sgetc
+0x2714c		external	<EXTERNAL>::std::streambuf::sbumpc

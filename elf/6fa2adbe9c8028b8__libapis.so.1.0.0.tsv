@@ -1,0 +1,2106 @@
+address	line	status	symbol
+0x2db78	1	ok	_DT_INIT
+0x2db98	8	ok	<EXTERNAL>::QListData::realloc
+0x2dba4	15	ok	apis::socket_l::CmdSocketClient::removeAllDir
+0x2dbb0	22	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::operator=
+0x2dbbc	31	ok	__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::~_Save_errno
+0x2dbc8	41	ok	<EXTERNAL>::QVariant::QVariant
+0x2dbd4	48	ok	OTAControl::stopOTA
+0x2dbe0	55	ok	<EXTERNAL>::MCUCOMModule::sendCustomWallpaperUsedStatusResp
+0x2dbec	62	ok	AudioControl::setAlterVolume
+0x2dbf8	69	ok	CfcpControl::sendBytesVehiclePropValue
+0x2dc04	76	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x2dc08	83	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x2dc14	90	ok	<EXTERNAL>::QString::indexOf
+0x2dc20	97	ok	<EXTERNAL>::curl_easy_perform
+0x2dc3c	104	ok	QLatin1String::QLatin1String
+0x2dc48	111	ok	WifiControlPrivate::upatedStationNetwork
+0x2dc54	118	ok	QMapNode<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::destroySubTree
+0x2dc60	127	ok	QMapData<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::createNode
+0x2dc6c	135	ok	AudioControl::setMasterVolume
+0x2dc78	142	ok	WifiControl::getInstance
+0x2dc84	149	ok	OTAControl::unZIPPackage
+0x2dc90	156	ok	WifiControlPrivate::findStationMap
+0x2dc9c	163	ok	<EXTERNAL>::QFileDevice::close
+0x2dca8	170	ok	apis::socket_l::CmdSocketClient::signalStartVerifyPackBinFile
+0x2dcb4	177	ok	QMapData<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::findNode
+0x2dcc0	186	ok	<EXTERNAL>::QCryptographicHash::addData
+0x2dccc	193	ok	AudioControlPrivate::initQtSpMap
+0x2dcd8	200	ok	QList<QString>::append
+0x2dce4	207	ok	WifiControl::~WifiControl
+0x2dcf0	214	ok	DisplayControlPrivate::DisplayControlPrivate
+0x2dcfc	221	ok	DisplayControl::DisplayControl
+0x2dd08	228	ok	Upgrade::upgradeSystem
+0x2dd14	235	ok	<EXTERNAL>::curl_easy_getinfo
+0x2dd20	242	ok	<EXTERNAL>::round
+0x2dd2c	251	ok	libgcc_s.so.1::__aeabi_uldivmod
+0x2dd58	258	ok	QMapData<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::findNode
+0x2dd64	267	ok	std::vector<char,std::allocator<char>>::push_back
+0x2dd70	276	ok	<EXTERNAL>::rand
+0x2dd7c	285	ok	<EXTERNAL>::cfmakeraw
+0x2dd88	292	ok	<EXTERNAL>::QString::toLocal8Bit_helper
+0x2dd94	299	ok	<EXTERNAL>::pthread_detach
+0x2dda0	308	ok	OTAControl::start_upgrade
+0x2ddbc	315	ok	ChecksumVerifyThread::~ChecksumVerifyThread
+0x2ddc8	322	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,int&,std::__cxx11::string&>
+0x2ddd4	333	ok	QMapData<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::destroy
+0x2dde0	342	ok	<EXTERNAL>::DataSaveControl::saveSettingData
+0x2ddfc	349	ok	QDebug::operator<<
+0x2de08	356	ok	OTAControl::ota_finishedUnZIP
+0x2de14	363	ok	<EXTERNAL>::getpid
+0x2de20	372	ok	CfcpControl::setValue
+0x2de2c	379	ok	<EXTERNAL>::aiot_sysdep_set_portfile
+0x2de38	386	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::~QMap
+0x2de44	395	ok	<EXTERNAL>::fts64_close
+0x2de50	402	ok	<EXTERNAL>::QCryptographicHash::result
+0x2de60	409	ok	<EXTERNAL>::QListData::remove
+0x2de6c	416	ok	<EXTERNAL>::gettimeofday
+0x2de78	425	ok	OTAControl::CFCP_Frame_Checksum
+0x2de84	432	ok	BT936Control::str2dec
+0x2de90	439	ok	<EXTERNAL>::QString::toUtf8_helper
+0x2dea0	446	ok	<EXTERNAL>::QMetaObject::activate
+0x2debc	453	ok	<EXTERNAL>::aiot_bootstrap_setopt
+0x2dec8	460	ok	<EXTERNAL>::QByteArray::clear
+0x2ded4	467	ok	<EXTERNAL>::QByteArray::toHex
+0x2dee0	474	ok	apis::socket_l::CmdSocketClient::checkWallpaperStorage
+0x2defc	481	ok	std::vector<network::SubElement,std::allocator<network::SubElement>>::_M_realloc_insert<network::SubElement_const&>
+0x2df08	490	ok	QList<WifiControl::WifiApP2pInfo>::detach_helper
+0x2df14	497	ok	<EXTERNAL>::QByteArray::resize
+0x2df20	504	ok	<EXTERNAL>::QString::split
+0x2df2c	511	ok	BT936Control::ATResponseERR
+0x2df38	518	ok	apis::socket_l::CmdSocketClient::otaPrepareTransferMessage
+0x2df44	525	ok	BT936Control::ATResponseVersion
+0x2df50	532	ok	<EXTERNAL>::QTimer::start
+0x2df5c	539	ok	<EXTERNAL>::cfsetospeed
+0x2df78	548	ok	WifiControlPrivate::setSupplicantApAttribute
+0x2df84	557	ok	QList<QString>::last
+0x2df90	564	ok	OTAControl::registerDev
+0x2df9c	571	ok	apis::socket_l::CmdSocketClient::slots_factorySeRestoreUser
+0x2dfa8	578	ok	QString::fromStdString
+0x2dfb4	585	ok	AudioControlPrivate::initEqSystemVal16
+0x2dfc0	593	ok	<EXTERNAL>::QTimer::setInterval
+0x2dfcc	600	ok	<EXTERNAL>::getsockopt
+0x2dfd8	609	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x2dfe4	616	ok	AutoPrint::~AutoPrint
+0x2dff0	623	ok	QMapData<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::destroy
+0x2dffc	632	ok	<EXTERNAL>::std::ifstream::~ifstream
+0x2e008	639	ok	<EXTERNAL>::audio::SPAudioSetting::createVolume
+0x2e014	646	ok	<EXTERNAL>::__system_properties_init
+0x2e020	653	ok	<EXTERNAL>::strcasecmp
+0x2e02c	662	ok	<EXTERNAL>::aiot_ota_setopt
+0x2e038	669	ok	std::operator<
+0x2e044	678	ok	BT936Control::ATResponseA2dpStreamStatus
+0x2e050	685	ok	WifiControl::emitWifiState
+0x2e05c	692	ok	<EXTERNAL>::QDateTime::~QDateTime
+0x2e068	699	ok	QString::toLocal8Bit
+0x2e074	706	ok	<EXTERNAL>::neb::CJsonObject::CJsonObject
+0x2e084	713	ok	<EXTERNAL>::QMapDataBase::freeData
+0x2e090	720	ok	CfcpControl::~CfcpControl
+0x2e09c	727	ok	<EXTERNAL>::strtol
+0x2e0a8	736	ok	<EXTERNAL>::QHashData::allocateNode
+0x2e0b4	743	ok	<EXTERNAL>::aiot_bootstrap_recv
+0x2e0c0	750	ok	apis::socket_l::SocketClient::requestMsg
+0x2e0cc	760	ok	<EXTERNAL>::curl_easy_init
+0x2e0d8	767	ok	<EXTERNAL>::free
+0x2e0e4	774	ok	<EXTERNAL>::spnetwork::SPWifiManager::create
+0x2e0f0	781	ok	QList<WifiControl::WifiStaInfo>::QList
+0x2e0fc	789	ok	<EXTERNAL>::QTextStream::operator<<
+0x2e108	796	ok	QMapNode<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::copy
+0x2e114	805	ok	<EXTERNAL>::inet_pton
+0x2e120	814	ok	AudioControlPrivate::setEqGain16
+0x2e12c	822	ok	DisplayControlPrivate::initDisAspectRatio
+0x2e138	829	ok	AudioControl::AudioControl
+0x2e144	836	ok	WifiControl::get_save_wifi_info
+0x2e150	843	ok	apis::socket_l::CmdSocketClient::signalUseWallpaper
+0x2e15c	850	ok	<EXTERNAL>::QString::replace
+0x2e168	857	ok	OTAControl::ota_startUnZIP
+0x2e174	864	ok	WifiControl::change_wifi_info_connect_state_byname
+0x2e180	871	ok	OTAControl::~OTAControl
+0x2e18c	878	ok	<EXTERNAL>::OTAControl::reconnect_mqtt_timeout
+0x2e198	885	ok	network::SoftapConfig::~SoftapConfig
+0x2e1a4	892	ok	AutoPrint::AutoPrint
+0x2e1b0	899	ok	<EXTERNAL>::std::operator<<
+0x2e1bc	908	ok	apis::socket_l::CmdSocketClient::slots_removeAutoShutdownTimeout
+0x2e1c8	916	ok	<EXTERNAL>::QObject::qt_metacall
+0x2e1cc	923	ok	<EXTERNAL>::QObject::qt_metacall
+0x2e1d8	930	ok	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x2e1e4	937	ok	<EXTERNAL>::neb::CJsonObject::ToString[abi:cxx11]
+0x2e1f0	944	ok	<EXTERNAL>::aiot_mqtt_process
+0x2e1fc	951	ok	WifiControl::staConnComplete
+0x2e208	959	ok	BT936Control::ATResponseConnectionStatus
+0x2e214	966	ok	QList<QString>::operator[]
+0x2e220	973	ok	WifiControlPrivate::enableWifiState
+0x2e22c	980	ok	DisplayControlPrivate::videoSourceFromQtToDisplay
+0x2e238	987	ok	operator<<
+0x2e244	994	ok	WifiControlPrivate::disable
+0x2e250	1001	ok	WifiControl::apP2pNetlinkEvent
+0x2e25c	1008	ok	WifiControl::sigGetWifiMacAddr
+0x2e268	1015	ok	WifiControlPrivate::initWifiState
+0x2e274	1022	ok	base64::~base64
+0x2e280	1029	ok	BT936Control::ATResponseCallingStatus
+0x2e29c	1036	ok	DisplayControlPrivate::rectFromDisplayToQt
+0x2e2a8	1043	ok	BT936Control::ATResponseA2DPStatus
+0x2e2b4	1050	ok	<EXTERNAL>::curl_easy_strerror
+0x2e2c0	1057	ok	PlatformControlPrivate::getPlatformMacID
+0x2e2cc	1064	ok	<EXTERNAL>::QTextStream::operator<<
+0x2e2d8	1071	ok	QList<WifiControl::WifiApP2pInfo>::operator[]
+0x2e2e4	1079	ok	<EXTERNAL>::QSemaphore::QSemaphore
+0x2e2f4	1086	ok	QDebug::maybeSpace
+0x2e300	1093	ok	apis::socket_l::CmdSocketClient::otaStartMessage
+0x2e30c	1100	ok	<EXTERNAL>::__cxa_rethrow
+0x2e318	1107	ok	QHash<AudioControl::AudioTag,QString>::findNode
+0x2e324	1116	ok	QDebug::~QDebug
+0x2e340	1123	ok	WifiControlPrivate::clearPasswordStationMap
+0x2e34c	1131	ok	std::__cxx11::string::_M_construct<char_const*>
+0x2e358	1138	ok	OTAControl::updateInfo
+0x2e364	1145	ok	std::_Rb_tree<char,std::pair<char_const,int>,std::_Select1st<std::pair<char_const,int>>,std::less<char>,std::allocator<std::pair<char_const,int>>>::_M_get_insert_unique_pos
+0x2e370	1154	ok	std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)()>>>::~_State_impl
+0x2e37c	1163	ok	QList<QString>::operator=
+0x2e388	1170	ok	<EXTERNAL>::QMutex::QMutex
+0x2e394	1177	ok	OTAControl::getInstance
+0x2e3a0	1184	ok	WifiControl::update_connected_wifi_info_signal
+0x2e3ac	1191	ok	<EXTERNAL>::__gxx_personality_v0
+0x2e3b8	1198	ok	CfcpControl::read
+0x2e3c4	1205	ok	QList<WifiControl::WifiStaInfo>::detach_helper_grow
+0x2e3d0	1214	ok	<EXTERNAL>::curl_slist_append
+0x2e3dc	1221	ok	libgcc_s.so.1::__aeabi_uidivmod
+0x2e3e8	1228	ok	<EXTERNAL>::aiot_mqtt_disconnect
+0x2e3f4	1235	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x2e400	1242	ok	<EXTERNAL>::QCryptographicHash::~QCryptographicHash
+0x2e40c	1249	ok	QByteArray::data
+0x2e418	1256	ok	WifiControlPrivate::WifiControlPrivate
+0x2e424	1263	ok	DisplayControl::~DisplayControl
+0x2e440	1270	ok	BT936Control::ATResponseDiscoverMode
+0x2e44c	1277	ok	<EXTERNAL>::QString::arg
+0x2e468	1284	ok	<EXTERNAL>::QRegExp::~QRegExp
+0x2e474	1291	ok	<EXTERNAL>::operator.new[]
+0x2e480	1300	ok	<EXTERNAL>::QDateTime::currentDateTime
+0x2e48c	1307	ok	AudioControl::setOutputFrontSource
+0x2e498	1315	ok	<EXTERNAL>::QMessageLogger::debug
+0x2e4b4	1322	ok	<EXTERNAL>::neb::CJsonObject::Get
+0x2e4c0	1329	ok	OTAControl::noRegisterDevice
+0x2e4cc	1336	ok	AudioControlPrivate::setEqGain
+0x2e4d8	1344	ok	QList<QString>::detach_helper_grow
+0x2e4e4	1351	ok	<EXTERNAL>::inet_ntop
+0x2e500	1360	ok	WifiControl::startStaWifi
+0x2e50c	1367	ok	OTAControl::reportVersion
+0x2e510	1374	ok	OTAControl::reportVersion
+0x2e51c	1381	ok	<EXTERNAL>::std::ios_base::Init::Init
+0x2e528	1388	ok	<EXTERNAL>::std::__cxx11::string::substr
+0x2e534	1395	ok	QString::toStdString[abi:cxx11]
+0x2e540	1402	ok	WifiControl::wifiApAttrChanged
+0x2e56c	1409	ok	<EXTERNAL>::QThread::qt_metacall
+0x2e578	1416	ok	WifiControl::set_save_wifi_info_to_sys
+0x2e584	1423	ok	OTAControl::checkDeviceRegister
+0x2e5a0	1430	ok	OTAControl::initalOta
+0x2e5ac	1437	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::detach
+0x2e5b8	1446	ok	BT936Control::bt_serial_write
+0x2e5c4	1453	ok	CfcpControl::sendIntVehiclePropValue
+0x2e5d4	1461	ok	<EXTERNAL>::printf
+0x2e5e0	1470	ok	<EXTERNAL>::QString::toInt
+0x2e5ec	1477	ok	<EXTERNAL>::strerror
+0x2e5f8	1486	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
+0x2e604	1494	ok	apis::socket_l::CmdSocketClient::removeZipFile
+0x2e610	1501	ok	<EXTERNAL>::network_pps::NetEventSubscriber::self
+0x2e61c	1508	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::insert
+0x2e628	1516	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::operator[]
+0x2e634	1525	ok	<EXTERNAL>::QJsonValue::type
+0x2e640	1532	ok	swap::scaleDown10ToUp
+0x2e64c	1539	ok	network::SupplicantApConfig::~SupplicantApConfig
+0x2e658	1546	ok	std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_erase
+0x2e664	1557	ok	<EXTERNAL>::spnetwork::SPNetworkManager::create
+0x2e680	1564	ok	<EXTERNAL>::aiot_bootstrap_init
+0x2e68c	1571	ok	QMapData<std::__cxx11::string,WifiControl::WifiType>::findNode
+0x2e698	1580	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
+0x2e6a4	1589	ok	<EXTERNAL>::QString::left
+0x2e6b0	1596	ok	apis::socket_l::CmdSocketClient::otaEndMessage
+0x2e6bc	1603	ok	QMapNode<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::copy
+0x2e6c8	1612	ok	OTAControl::noRegister
+0x2e6d4	1619	ok	<EXTERNAL>::QListData::detach
+0x2e6e0	1626	ok	apis::socket_l::SocketClient::~SocketClient
+0x2e6ec	1633	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x2e6f8	1640	ok	<EXTERNAL>::aiot_bootstrap_deinit
+0x2e714	1647	ok	std::map<int,char,std::less<int>,std::allocator<std::pair<int_const,char>>>::operator[]
+0x2e720	1655	ok	WifiControl::staScanComplete
+0x2e72c	1662	ok	QHash<QString,QString>::insert
+0x2e738	1670	ok	<EXTERNAL>::QTextStream::operator<<
+0x2e744	1677	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x2e750	1684	ok	<EXTERNAL>::strtok
+0x2e75c	1693	ok	QString::fromUtf8
+0x2e76c	1700	ok	DisplayControl::fullScreenChanged
+0x2e778	1707	ok	apis::socket_l::CmdSocketClient::signalDownloadProgress
+0x2e784	1715	ok	OTAControl::emitRegDevFailed
+0x2e7a0	1722	ok	PlatformControlPrivate::getSDKVer
+0x2e7ac	1729	ok	AudioControlPrivate::tagNameFromQtToSp
+0x2e7b8	1736	ok	<EXTERNAL>::aiot_mqtt_setopt
+0x2e7d4	1743	ok	<EXTERNAL>::audio::SPAudioSetting::createApp
+0x2e7e0	1750	ok	<EXTERNAL>::std::__cxx11::string::at
+0x2e7ec	1757	ok	<EXTERNAL>::QProcessEnvironment::~QProcessEnvironment
+0x2e7f8	1764	ok	BT936Control::bt_serial_close
+0x2e804	1771	ok	<EXTERNAL>::atoi
+0x2e810	1780	ok	<EXTERNAL>::QTextStream::operator<<
+0x2e81c	1787	ok	<EXTERNAL>::QVariant::~QVariant
+0x2e828	1794	ok	QString::QString
+0x2e834	1801	ok	<EXTERNAL>::std::__throw_out_of_range
+0x2e840	1808	ok	AudioControl::~AudioControl
+0x2e84c	1815	ok	<EXTERNAL>::QFile::~QFile
+0x2e868	1822	ok	<EXTERNAL>::aiot_mqtt_recv
+0x2e874	1829	ok	WifiControlPrivate::scanStationNetwork
+0x2e880	1836	ok	base64::encode
+0x2e890	1843	ok	DisplayControl::videoContrastChanged
+0x2e89c	1850	ok	std::_Rb_tree<char,std::pair<char_const,int>,std::_Select1st<std::pair<char_const,int>>,std::less<char>,std::allocator<std::pair<char_const,int>>>::_M_erase
+0x2e8a8	1861	ok	PlatformControlPrivate::getCustomerVer
+0x2e8b4	1868	ok	<EXTERNAL>::QString::fromAscii_helper
+0x2e8c0	1875	ok	<EXTERNAL>::std::thread::join
+0x2e8cc	1882	ok	std::thread::thread<void(&)(apis::socket_l::SocketClient*),apis::socket_l::SocketClient*,void>
+0x2e8d8	1892	ok	apis::socket_l::CmdSocketClient::CmdSocketClient
+0x2e8e4	1899	ok	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x2e8f0	1906	ok	apis::socket_l::CmdSocketClient::slots_checkWallpaperSetRequirements
+0x2e90c	1913	ok	QHash<QString,QStringList>::insert
+0x2e928	1922	ok	std::vector<network::SubElement,std::allocator<network::SubElement>>::~vector
+0x2e934	1931	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::insert
+0x2e940	1939	ok	std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_get_insert_unique_pos
+0x2e94c	1948	ok	<EXTERNAL>::std::istream::seekg
+0x2e958	1955	ok	<EXTERNAL>::QMessageLogger::debug
+0x2e964	1962	ok	WifiControlPrivate::getSupplicantApAttribute
+0x2e970	1971	ok	<EXTERNAL>::QJsonValue::toString
+0x2e97c	1978	ok	<EXTERNAL>::execl
+0x2e988	1987	ok	QMapNode<std::__cxx11::string,WifiControl::WifiType>::destroySubTree
+0x2e994	1996	ok	<EXTERNAL>::operator.delete
+0x2e998	2003	ok	<EXTERNAL>::operator.delete
+0x2e9a4	2010	ok	<EXTERNAL>::QJsonValue::toObject
+0x2e9b0	2017	ok	apis::socket_l::CmdSocketClient::md5_file
+0x2e9bc	2024	ok	CfcpControl::CfcpControl
+0x2e9c8	2031	ok	WifiControl::sigWifiApStaStateChanged
+0x2e9d4	2038	ok	BT936Control::bt_serial_open
+0x2e9e0	2045	ok	<EXTERNAL>::nanosleep
+0x2e9ec	2054	ok	QDebug::operator<<
+0x2e9f8	2061	ok	<EXTERNAL>::std::type_info::operator==
+0x2ea08	2068	ok	WifiControlPrivate::staScan
+0x2ea14	2075	ok	<EXTERNAL>::memset
+0x2ea20	2084	ok	apis::socket_l::CmdSocketClient::~CmdSocketClient
+0x2ea30	2091	ok	<EXTERNAL>::__aeabi_atexit
+0x2ea3c	2098	ok	<EXTERNAL>::pthread_self
+0x2ea48	2107	ok	AudioControlPrivate::getSPAudioADCSelectPin
+0x2ea54	2114	ok	<EXTERNAL>::aiot_mqtt_init
+0x2ea60	2121	ok	WifiControl::WifiStaInfo::operator=
+0x2ea6c	2128	ok	QHash<QString,unsigned_char>::detach
+0x2ea78	2135	ok	<EXTERNAL>::QTextStream::readLine
+0x2ea84	2142	ok	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x2ea90	2149	ok	WifiControlPrivate::acquireWifiNotify
+0x2ea9c	2156	ok	DisplayControlPrivate::updateModeFromQtToDisplay
+0x2eaa8	2163	ok	<EXTERNAL>::std::istream::read
+0x2eab4	2170	ok	<EXTERNAL>::recv
+0x2eac0	2179	ok	WifiControlPrivate::updateApP2pInfo
+0x2eadc	2186	ok	<EXTERNAL>::aiot_state_set_logcb
+0x2eaf8	2193	ok	CfcpControl::connect
+0x2eb04	2200	ok	<EXTERNAL>::QString::startsWith
+0x2eb10	2207	ok	PlatformControl::getPlatformMacName
+0x2eb1c	2214	ok	QList<WifiControl::WifiApP2pInfo>::~QList
+0x2eb38	2221	ok	<EXTERNAL>::QMapDataBase::freeNodeAndRebalance
+0x2eb44	2228	ok	QList<WifiControl::WifiStaInfo>::~QList
+0x2eb48	2235	ok	QList<WifiControl::WifiStaInfo>::~QList
+0x2eb54	2242	ok	QHash<QString,QStringList>::value
+0x2eb60	2249	ok	BT936Control::parse_keep
+0x2eb6c	2256	ok	<EXTERNAL>::statfs64
+0x2eb78	2265	ok	WifiControlPrivate::getWifiApAttribute
+0x2eb84	2274	ok	<EXTERNAL>::cfsetispeed
+0x2eba0	2283	ok	<EXTERNAL>::listen
+0x2ebac	2292	ok	<EXTERNAL>::std::__cxx11::string::string
+0x2ebb8	2299	ok	<EXTERNAL>::snprintf
+0x2ebc4	2308	ok	<EXTERNAL>::QArrayData::deallocate
+0x2ebd0	2315	ok	<EXTERNAL>::close
+0x2ebdc	2324	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x2ebe8	2331	ok	QList<int>::detach_helper_grow
+0x2ebf4	2338	ok	std::__shared_ptr<apis::socket_l::CmdSocketClient,(__gnu_cxx::_Lock_policy)2>::operator=
+0x2ec00	2348	ok	apis::socket_l::CmdSocketClient::checkOtaVerifyRequirements
+0x2ec1c	2355	ok	apis::socket_l::SocketClient::setDataRectObserver
+0x2ec28	2362	ok	<EXTERNAL>::QHashData::rehash
+0x2ec34	2369	ok	<EXTERNAL>::MD5_Final
+0x2ec40	2378	ok	apis::socket_l::CmdSocketClient::stopWallPaperVerifyAckTimer
+0x2ec4c	2385	ok	<EXTERNAL>::read
+0x2ec58	2394	ok	<EXTERNAL>::QThread::QThread
+0x2ec64	2401	ok	QHash<QString,QString>::~QHash
+0x2ec70	2408	ok	<EXTERNAL>::QString::toLatin1_helper
+0x2ec7c	2415	ok	<EXTERNAL>::QTextStream::operator<<
+0x2ec88	2422	ok	<EXTERNAL>::aiot_download_report_progress
+0x2ec94	2429	ok	<EXTERNAL>::QIODevice::readAll
+0x2eca0	2436	ok	<EXTERNAL>::QHashData::nextNode
+0x2ecac	2443	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release
+0x2ecb8	2452	ok	<EXTERNAL>::MCUCOMModule::mcucom_get_vehicle_info2
+0x2ecc4	2459	ok	apis::socket_l::CmdSocketClient::signalWifiDisconnected
+0x2ecd0	2466	ok	<EXTERNAL>::QSemaphore::~QSemaphore
+0x2ecdc	2473	ok	<EXTERNAL>::aiot_mqtt_connect
+0x2ece8	2480	ok	BT936Control::ATResponseHFPStatus
+0x2ecf8	2487	ok	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x2ed04	2494	ok	WifiControl::staIgnoreNetwork
+0x2ed10	2501	ok	AudioControlPrivate::getRealAlterNumber
+0x2ed1c	2509	ok	<EXTERNAL>::memmove
+0x2ed28	2518	ok	<EXTERNAL>::audio::SPAudioSetting::createMixer
+0x2ed34	2525	ok	WifiControl::setWifiState
+0x2ed40	2532	ok	OTAControl::regDevFailed
+0x2ed44	2539	ok	OTAControl::regDevFailed
+0x2ed50	2546	ok	<EXTERNAL>::aiot_ota_report_version
+0x2ed5c	2553	ok	apis::socket_l::CmdSocketClient::getWallpaperPath
+0x2ed68	2560	ok	BT936Control::ATResponseScan
+0x2ed74	2567	ok	QHash<QString,QStringList>::findNode
+0x2ed80	2576	ok	WifiControl::sigWifiStateChanged
+0x2ed84	2583	ok	WifiControl::sigWifiStateChanged
+0x2eda0	2590	ok	<EXTERNAL>::aiot_ota_init
+0x2edac	2597	ok	<EXTERNAL>::aiot_bootstrap_send_request
+0x2edb8	2604	ok	CfcpControl::write
+0x2edc4	2611	ok	apis::socket_l::CmdSocketClient::endWallpaperByIndex
+0x2edd4	2618	ok	DisplayControl::panelSaturationChanged
+0x2ede0	2625	ok	QScopedPointerDeleter<WifiControlPrivate>::cleanup
+0x2edfc	2632	ok	apis::socket_l::CmdSocketClient::unZIPPackage
+0x2ee08	2639	ok	QList<QString>::QList
+0x2ee14	2646	ok	<EXTERNAL>::QTimer::QTimer
+0x2ee20	2653	ok	apis::socket_l::CmdSocketClient::checkUserFreeStorage
+0x2ee2c	2660	ok	<EXTERNAL>::std::terminate
+0x2ee38	2667	ok	<EXTERNAL>::neb::CJsonObject::~CJsonObject
+0x2ee44	2674	ok	<EXTERNAL>::ioctl
+0x2ee50	2683	ok	<EXTERNAL>::tcflush
+0x2ee5c	2692	ok	Upgrade::CFCP_Frame_Checksum
+0x2ee68	2699	ok	<EXTERNAL>::neb::CJsonObject::Get
+0x2ee74	2706	ok	<EXTERNAL>::std::ostream::_M_insert<long_long>
+0x2ee80	2715	ok	<EXTERNAL>::system
+0x2ee8c	2724	ok	WifiControlPrivate::getIpAddress
+0x2ee98	2733	ok	apis::socket_l::SocketClient::SocketClient
+0x2eea4	2740	ok	base64::base64
+0x2eeb0	2747	ok	QList<WifiControl::WifiApP2pInfo>::QList
+0x2eebc	2755	ok	<EXTERNAL>::realloc
+0x2eec8	2764	ok	<EXTERNAL>::spplfctrl::SPPlatformControl::GetInstance
+0x2eed4	2771	ok	<EXTERNAL>::QString::mid
+0x2eee0	2778	ok	<EXTERNAL>::strcpy
+0x2eeec	2787	ok	<EXTERNAL>::QTextStream::operator<<
+0x2eef8	2794	ok	QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(WifiControl::*)()>
+0x2ef04	2801	ok	AudioControlPrivate::setEqValue16
+0x2ef10	2809	ok	QJsonValueRef::toString
+0x2ef1c	2816	ok	<EXTERNAL>::std::__cxx11::string::find
+0x2ef28	2823	ok	apis::socket_l::CmdSocketClient::sendCustomWallpaperTransferResp
+0x2ef34	2831	ok	<EXTERNAL>::QString::chop
+0x2ef40	2838	ok	<EXTERNAL>::open64
+0x2ef4c	2847	ok	DisplayControlPrivate::videoSourceFromDisplayToQt
+0x2ef58	2855	ok	<EXTERNAL>::curl_easy_cleanup
+0x2ef64	2862	ok	QMapData<std::__cxx11::string,WifiControl::WifiType>::destroy
+0x2ef70	2871	ok	apis::socket_l::CmdSocketClient::startOta
+0x2ef7c	2878	ok	QString::toLocal8Bit
+0x2ef8c	2885	ok	QtPrivate::RefCount::ref
+0x2ef98	2892	ok	QList<QString>::detach_helper
+0x2efa4	2899	ok	OTAControl::emitDownloadState
+0x2efb0	2906	ok	HexHmacSha1[abi:cxx11]
+0x2efbc	2913	ok	std::__copy_move<false,true,std::random_access_iterator_tag>::__copy_m<unsigned_char>
+0x2efc8	2923	ok	<EXTERNAL>::QString::endsWith
+0x2efd4	2930	ok	OTAControl::regDevSuccess
+0x2efd8	2937	ok	OTAControl::regDevSuccess
+0x2efe4	2944	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x2eff0	2951	ok	<EXTERNAL>::qt_message_output
+0x2f00c	2958	ok	QHash<QString,QStringList>::keys
+0x2f018	2965	ok	<EXTERNAL>::aiot_download_send_request
+0x2f024	2972	ok	<EXTERNAL>::std::__cxx11::string::append
+0x2f040	2979	ok	CfcpControl::parseRxCFCPBuf
+0x2f04c	2986	ok	WifiControl::wifiTypeEnabled
+0x2f058	2993	ok	QList<QString>::removeFirst
+0x2f064	3000	ok	<EXTERNAL>::std::istream::seekg
+0x2f074	3007	ok	DisplayControl::videoBrightnessChanged
+0x2f080	3014	ok	<EXTERNAL>::fts64_read
+0x2f08c	3021	ok	QList<WifiControl::WifiStaInfo>::append
+0x2f098	3029	ok	<EXTERNAL>::bind
+0x2f0a4	3038	ok	<EXTERNAL>::waitpid
+0x2f0b0	3047	ok	<EXTERNAL>::QString::sprintf
+0x2f0bc	3054	ok	<EXTERNAL>::QString::fromLatin1_helper
+0x2f0c8	3061	ok	<EXTERNAL>::aiot_download_setopt
+0x2f0d4	3068	ok	<EXTERNAL>::QThread::wait
+0x2f0e0	3075	ok	<EXTERNAL>::strcat
+0x2f0ec	3084	ok	<EXTERNAL>::QThread::sleep
+0x2f0f8	3091	ok	<EXTERNAL>::QTextStream::operator<<
+0x2f104	3098	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x2f110	3105	ok	CfcpControl::sendIntVectorVehiclePropValue
+0x2f11c	3112	ok	VendorDataControl::saveVendorDataString
+0x2f128	3119	ok	WifiControlPrivate::setWifiApAttribute
+0x2f134	3128	ok	QDebug::operator<<
+0x2f140	3135	ok	<EXTERNAL>::tcsetattr
+0x2f14c	3144	ok	<EXTERNAL>::aiot_mqtt_deinit
+0x2f158	3151	ok	PlatformControlPrivate::~PlatformControlPrivate
+0x2f164	3158	ok	<EXTERNAL>::MCUCOMPlugin::getMCUCOMModule
+0x2f170	3165	ok	<EXTERNAL>::QObject::connectImpl
+0x2f17c	3172	ok	WifiControlPrivate::hexToUtf8String
+0x2f188	3179	ok	AudioControlPrivate::~AudioControlPrivate
+0x2f198	3186	ok	WifiControl::get_save_wifi_info_from_sys
+0x2f1a4	3193	ok	<EXTERNAL>::MD5_Init
+0x2f1b0	3202	ok	<EXTERNAL>::std::ifstream::close
+0x2f1bc	3209	ok	WifiControl::staUpateNetworks
+0x2f1c8	3216	ok	QDebug::operator<<
+0x2f1d4	3223	ok	QList<WifiControl::WifiStaInfo>::prepend
+0x2f1e0	3231	ok	apis::socket_l::CmdSocketClient::wallpaperEndMessage
+0x2f1ec	3238	ok	WifiControlPrivate::channelTurnFrequency
+0x2f1f8	3245	ok	QHash<QString,QString>::findNode
+0x2f204	3253	ok	PlatformControlPrivate::ChecksumVerified
+0x2f210	3260	ok	AudioControlPrivate::trackNameFromSpToQt
+0x2f21c	3269	ok	QDebug::operator<<
+0x2f228	3276	ok	apis::socket_l::CmdSocketClient::signalCancelOtaReq
+0x2f234	3283	ok	<EXTERNAL>::fork
+0x2f240	3292	ok	apis::socket_l::CmdSocketClient::slots_recvWallPaperVerifyAckTimeout
+0x2f24c	3300	ok	<EXTERNAL>::std::ostream::operator<<
+0x2f268	3307	ok	BT936Control::ATResponseBatteryStatus
+0x2f274	3314	ok	<EXTERNAL>::__cxa_guard_abort
+0x2f280	3321	ok	<EXTERNAL>::socket
+0x2f28c	3330	ok	<EXTERNAL>::QString::split
+0x2f298	3337	ok	<EXTERNAL>::std::endl<char,std::char_traits<char>>
+0x2f2a4	3346	ok	QList<int>::count
+0x2f2c0	3353	ok	std::_Vector_base<int,std::allocator<int>>::~_Vector_base
+0x2f2cc	3362	ok	std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::CmdSocketClient*),apis::socket_l::CmdSocketClient*>>>::~_State_impl
+0x2f2d8	3373	ok	QList<WifiControl::WifiStaInfo>::removeAt
+0x2f2e4	3381	ok	<EXTERNAL>::std::ostream::_M_insert<double>
+0x2f2f0	3390	ok	<EXTERNAL>::access
+0x2f2fc	3399	ok	WifiControl::getWifiState
+0x2f308	3406	ok	BT936Control::ATResponseAutoConnectStatus
+0x2f314	3413	ok	std::map<int,char,std::less<int>,std::allocator<std::pair<int_const,char>>>::operator[]
+0x2f320	3421	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x2f32c	3428	ok	WifiControlPrivate::releaseWifiNotify
+0x2f33c	3435	ok	DisplayControl::panelHueChanged
+0x2f348	3442	ok	WifiControl::find_ssid_exit
+0x2f364	3449	ok	<EXTERNAL>::QMetaObject::tr
+0x2f370	3456	ok	WifiControl::WifiApP2pInfo::WifiApP2pInfo
+0x2f380	3464	ok	DisplayControl::videoHueChanged
+0x2f38c	3471	ok	<EXTERNAL>::fts64_open
+0x2f398	3478	ok	<EXTERNAL>::logctrl::removeLog
+0x2f3a4	3485	ok	<EXTERNAL>::mkdir
+0x2f3b0	3494	ok	<EXTERNAL>::QMutex::~QMutex
+0x2f3bc	3501	ok	QList<WifiControl::WifiApP2pInfo>::node_copy
+0x2f3c8	3510	ok	PlatformControl::PlatformControl
+0x2f3d4	3517	ok	QList<QString>::~QList
+0x2f3e0	3524	ok	QHash<QString,unsigned_char>::~QHash
+0x2f3ec	3531	ok	WifiControl::WifiStaInfo::WifiStaInfo
+0x2f3f8	3538	ok	<EXTERNAL>::curl_slist_free_all
+0x2f404	3545	ok	<EXTERNAL>::logctrl::tarLog
+0x2f410	3552	ok	<EXTERNAL>::__cxa_guard_acquire
+0x2f41c	3559	ok	<EXTERNAL>::QProcessEnvironment::systemEnvironment
+0x2f428	3566	ok	<EXTERNAL>::MCUCOMModule::mcucom_set_common_send
+0x2f434	3573	ok	WifiControl::getWifiMacAddr
+0x2f440	3580	ok	BT936Control::ATResponseAVRCPStatus
+0x2f44c	3587	ok	<EXTERNAL>::strstr
+0x2f45c	3596	ok	PlatformControl::ChecksumVerified
+0x2f468	3603	ok	AudioControlPrivate::AudioControlPrivate
+0x2f474	3610	ok	<EXTERNAL>::android::elapsedRealtimeNano
+0x2f490	3617	ok	std::vector<int,std::allocator<int>>::operator=
+0x2f49c	3626	ok	<EXTERNAL>::QJsonObject::~QJsonObject
+0x2f4a8	3633	ok	CfcpControl::rxMsg
+0x2f4b4	3640	ok	PlatformControl::setDimmerLevel
+0x2f4d0	3647	ok	CfcpControl::setIntVehiclePropValue
+0x2f4e0	3655	ok	DisplayControl::videoSaturationChanged
+0x2f4ec	3662	ok	QList<int>::append
+0x2f4f8	3669	ok	OTAControl::reportDownloadState
+0x2f4fc	3676	ok	OTAControl::reportDownloadState
+0x2f508	3683	ok	QHash<QString,unsigned_char>::insert
+0x2f514	3692	ok	QHash<AudioControl::AudioTag,QString>::insert
+0x2f530	3701	ok	<EXTERNAL>::QJsonDocument::isObject
+0x2f53c	3708	ok	<EXTERNAL>::QFile::QFile
+0x2f548	3715	ok	<EXTERNAL>::QString::append
+0x2f554	3722	ok	QMapData<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::createNode
+0x2f560	3730	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared
+0x2f57c	3737	ok	apis::socket_l::CmdSocketClient::slots_AppBondingStatus
+0x2f588	3745	ok	<EXTERNAL>::QString::operator=
+0x2f598	3752	ok	<EXTERNAL>::QTimer::stop
+0x2f5a4	3759	ok	apis::socket_l::CmdSocketClient::signalStartVerifyDownloadMd5File
+0x2f5b0	3767	ok	BT936Control::on_command
+0x2f5bc	3774	ok	OTAControl::OTAControl
+0x2f5c8	3781	ok	apis::socket_l::CmdSocketClient::unZIPWallPaperFile
+0x2f5d4	3788	ok	<EXTERNAL>::operator.new
+0x2f5e0	3797	ok	<EXTERNAL>::operator<<
+0x2f5f0	3804	ok	<EXTERNAL>::QListData::dispose
+0x2f5fc	3811	ok	apis::socket_l::CmdSocketClient::signalFinishedVerifyDownloadMd5File
+0x2f608	3820	ok	<EXTERNAL>::hex
+0x2f614	3827	ok	<EXTERNAL>::QTextStream::operator<<
+0x2f620	3834	ok	<EXTERNAL>::setsockopt
+0x2f62c	3843	ok	std::thread::~thread
+0x2f638	3850	ok	<EXTERNAL>::std::thread::_M_start_thread
+0x2f644	3857	ok	<EXTERNAL>::property_set
+0x2f660	3864	ok	apis::socket_l::CmdSocketClient::signalStartWallpaper
+0x2f66c	3872	ok	WifiControlPrivate::staReset
+0x2f678	3879	ok	QString::append
+0x2f684	3886	ok	<EXTERNAL>::select
+0x2f690	3895	ok	<EXTERNAL>::QTextStream::operator<<
+0x2f69c	3902	ok	<EXTERNAL>::aiot_download_init
+0x2f6a8	3909	ok	BT936Control::BT936Control
+0x2f6b4	3916	ok	std::__cxx11::to_string
+0x2f6c0	3923	ok	WifiControl::WifiStaInfo::~WifiStaInfo
+0x2f6cc	3930	ok	QList<WifiControl::WifiStaInfo>::detach
+0x2f6d8	3937	ok	<EXTERNAL>::std::__cxx11::stringbuf::str
+0x2f6e4	3944	ok	apis::socket_l::CmdSocketClient::signalFinishedUnzip
+0x2f6f0	3952	ok	AudioControlPrivate::trackNameFromQtToSp
+0x2f6fc	3961	ok	<EXTERNAL>::std::__throw_invalid_argument
+0x2f708	3968	ok	<EXTERNAL>::QTextStream::operator<<
+0x2f714	3975	ok	<EXTERNAL>::sleep
+0x2f720	3984	ok	OTAControl::emitDownloadProgress
+0x2f72c	3991	ok	std::__copy_move<false,true,std::random_access_iterator_tag>::__copy_m<int>
+0x2f738	4001	ok	WifiControl::WifiControl
+0x2f744	4008	ok	<EXTERNAL>::QHashData::free_helper
+0x2f750	4015	ok	AudioControlPrivate::initEqSystemVal
+0x2f75c	4023	ok	WifiControlPrivate::transStrToUtf8String
+0x2f768	4030	ok	QSharedPointer<MCUCOMPlugin>::~QSharedPointer
+0x2f778	4037	ok	DisplayControl::secondDispModeChanged
+0x2f784	4044	ok	<EXTERNAL>::QtPrivate::QStringList_contains
+0x2f790	4051	ok	apis::socket_l::CmdSocketClient::get_directory_size_fts
+0x2f79c	4059	ok	apis::socket_l::CmdSocketClient::slots_recvVerifyAckTimeout
+0x2f7a8	4066	ok	libgcc_s.so.1::__aeabi_idivmod
+0x2f7b4	4073	ok	<EXTERNAL>::QJsonValue::~QJsonValue
+0x2f7c0	4080	ok	BT936Control::ATResponseAddr
+0x2f7cc	4087	ok	<EXTERNAL>::QProcessEnvironment::value
+0x2f7d8	4094	ok	<EXTERNAL>::QString::endsWith
+0x2f7e4	4101	ok	<EXTERNAL>::dispctrl::SPDispControl::ReleaseInstance
+0x2f7f0	4108	ok	<EXTERNAL>::QMutex::lock
+0x2f7fc	4115	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x2f808	4122	ok	<EXTERNAL>::__cxa_begin_catch
+0x2f814	4129	ok	DisplayControlPrivate::aspectFromQtToDisplay
+0x2f820	4136	ok	CfcpControl::cfcpInit
+0x2f82c	4143	ok	apis::socket_l::CmdSocketClient::signalTransferDataProgress
+0x2f838	4151	ok	AudioControlPrivate::getAlterNumber
+0x2f844	4158	ok	<EXTERNAL>::HMAC
+0x2f850	4167	ok	apis::socket_l::CmdSocketClient::checkUpgradeRequirements
+0x2f85c	4174	ok	<EXTERNAL>::EVP_sha1
+0x2f868	4183	ok	QDebug::operator<<
+0x2f874	4190	ok	QString::operator==
+0x2f880	4197	ok	<EXTERNAL>::MCUCOMModule::mcucom_set_system_send
+0x2f88c	4204	ok	QBasicAtomicOps<4>::ref<int>
+0x2f898	4213	ok	<EXTERNAL>::connect
+0x2f8a4	4222	ok	BT936Control::ATResponseEnableStatus
+0x2f8b4	4229	ok	QBasicAtomicOps<4>::deref<int>
+0x2f8c0	4238	ok	WifiControlPrivate::enable
+0x2f8cc	4245	ok	<EXTERNAL>::property_get
+0x2f8d8	4252	ok	Upgrade::verifyUpdateFile
+0x2f8e4	4259	ok	CfcpControl::hex_array_printf
+0x2f8f0	4268	ok	<EXTERNAL>::QObject::QObject
+0x2f900	4275	ok	QList<WifiControl::WifiStaInfo>::detach_helper
+0x2f90c	4282	ok	apis::socket_l::SocketClient::proHead
+0x2f918	4289	ok	<EXTERNAL>::MCUCOMModule::mcucom_get_vehicle_info1
+0x2f924	4296	ok	<EXTERNAL>::QThread::start
+0x2f930	4303	ok	qSharedPointerDynamicCast<MCUCOMPlugin,spappframework::Module>
+0x2f93c	4311	ok	<EXTERNAL>::QMapDataBase::freeTree
+0x2f948	4318	ok	<EXTERNAL>::std::__cxx11::string::find_last_not_of
+0x2f964	4325	ok	<EXTERNAL>::std::istream::tellg
+0x2f970	4332	ok	BT936Control::responseAT
+0x2f97c	4339	ok	QDebug::operator<<
+0x2f988	4346	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x2f994	4353	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x2f9a0	4362	ok	QDebug::operator<<
+0x2f9ac	4369	ok	apis::socket_l::CmdSocketClient::wallpaperVerifyMessageAck
+0x2f9b8	4376	ok	AudioControl::setOutputSource
+0x2f9c4	4383	ok	<EXTERNAL>::QThread::~QThread
+0x2f9d0	4390	ok	<EXTERNAL>::QTextStream::QTextStream
+0x2f9dc	4397	ok	CfcpControl::sendStringVehiclePropValue
+0x2f9e8	4404	ok	<EXTERNAL>::neb::CJsonObject::CJsonObject
+0x2f9f4	4411	ok	QByteArray::~QByteArray
+0x2fa00	4418	ok	<EXTERNAL>::QTimer::start
+0x2fa0c	4425	ok	<EXTERNAL>::QObject::connect
+0x2fa18	4432	ok	<EXTERNAL>::curl_easy_setopt
+0x2fa24	4439	ok	QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(apis::socket_l::CmdSocketClient::*)()>
+0x2fa30	4448	ok	<EXTERNAL>::QString::compare
+0x2fa3c	4455	ok	libgcc_s.so.1::__aeabi_idiv
+0x2fa48	4462	ok	QString::operator=
+0x2fa54	4469	ok	<EXTERNAL>::qHash
+0x2fa70	4476	ok	<EXTERNAL>::setvbuf
+0x2fa7c	4485	ok	<EXTERNAL>::fwrite
+0x2fa88	4494	ok	QList<QString>::removeOne
+0x2fa94	4501	ok	<EXTERNAL>::QJsonDocument::~QJsonDocument
+0x2faa0	4508	ok	<EXTERNAL>::sincos
+0x2fab0	4515	ok	AudioControlPrivate::muteAudio
+0x2fabc	4522	ok	DisplayControlPrivate::rectFromQtToDisplay
+0x2fad8	4529	ok	<EXTERNAL>::memcpy
+0x2fae4	4538	ok	apis::socket_l::SocketClient::~SocketClient
+0x2faf0	4545	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x2fafc	4552	ok	WifiControl::set_save_wifi_info
+0x2fb08	4559	ok	BT936Control::ATResponseMusicStatus
+0x2fb14	4566	ok	<EXTERNAL>::__cxa_end_catch
+0x2fb20	4573	ok	<EXTERNAL>::curl_global_init
+0x2fb4c	4580	ok	apis::socket_l::CmdSocketClient::signalStartUnzip
+0x2fb58	4587	ok	QHash<QString,unsigned_char>::value
+0x2fb64	4596	ok	<EXTERNAL>::neb::CJsonObject::Add
+0x2fb70	4603	ok	<EXTERNAL>::__cxa_guard_release
+0x2fb7c	4610	ok	WifiControlPrivate::getServiceState
+0x2fb88	4617	ok	apis::socket_l::CmdSocketClient::signalPreprareTransferData
+0x2fb94	4625	ok	<EXTERNAL>::std::operator<<
+0x2fba0	4634	ok	<EXTERNAL>::malloc
+0x2fbbc	4643	ok	operator==
+0x2fbc8	4650	ok	<EXTERNAL>::QJsonDocument::fromJson
+0x2fbd4	4657	ok	BT936Control::ATResponseOTAMode
+0x2fbe0	4664	ok	<EXTERNAL>::strlen
+0x2fbec	4673	ok	apis::socket_l::CmdSocketClient::startWallpaperByIndex
+0x2fbf8	4680	ok	WifiControlPrivate::initWifiAPconfig
+0x2fc04	4687	ok	<EXTERNAL>::dispctrl::SPDispControl::GetInstance
+0x2fc10	4694	ok	OTAControl::send_bootstrap_request
+0x2fc1c	4704	ok	apis::socket_l::CmdSocketClient::checkWallpaperSetRequirements
+0x2fc28	4711	ok	<EXTERNAL>::QTextStream::operator<<
+0x2fc34	4718	ok	<EXTERNAL>::accept
+0x2fc40	4727	ok	<EXTERNAL>::usleep
+0x2fc50	4736	ok	DisplayControl::panelBrightnessChanged
+0x2fc5c	4743	ok	<EXTERNAL>::fprintf
+0x2fc68	4752	ok	<EXTERNAL>::fclose
+0x2fc74	4761	ok	<EXTERNAL>::MCUCOMModule::mcucom_get_sysState
+0x2fc80	4768	ok	QMap<std::__cxx11::string,WifiControl::WifiType>::insert
+0x2fc8c	4777	ok	<EXTERNAL>::write
+0x2fc98	4786	ok	QList<int>::~QList
+0x2fca4	4793	ok	WifiControl::setWifiStateChanged
+0x2fcb0	4800	ok	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x2fcbc	4807	ok	BT936Control::ATResponseSetVolume
+0x2fcc8	4814	ok	VehiclePropValue::RawValue::~RawValue
+0x2fcd4	4821	ok	AudioControlPrivate::initEqValue16
+0x2fce0	4829	ok	BT936Control::parseResponse
+0x2fcec	4836	ok	QList<QString>::QList
+0x2fcf8	4843	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::operator[]
+0x2fd04	4852	ok	BT936Control::ATResponsePairMode
+0x2fd10	4859	ok	<EXTERNAL>::QJsonObject::operator[]
+0x2fd1c	4866	ok	BT936Control::ATResponsePrimaryDevice
+0x2fd28	4873	ok	AudioControlPrivate::getSPAudioAECQuality
+0x2fd34	4880	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::~QMap
+0x2fd40	4889	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base
+0x2fd4c	4898	ok	<EXTERNAL>::neb::CJsonObject::Add
+0x2fd58	4905	ok	PlatformControlPrivate::getPlatformMacName
+0x2fd64	4912	ok	<EXTERNAL>::sprintf
+0x2fd70	4921	ok	<EXTERNAL>::QJsonDocument::object
+0x2fd7c	4928	ok	QList<QString>::~QList
+0x2fd88	4935	ok	std::operator==
+0x2fd94	4942	ok	<EXTERNAL>::MD5_Update
+0x2fda0	4951	ok	PlatformControl::~PlatformControl
+0x2fdac	4958	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x2fdb8	4965	ok	AudioControlPrivate::getGainVal
+0x2fdc4	4974	ok	<EXTERNAL>::QString::compare_helper
+0x2fdd0	4981	ok	apis::socket_l::CmdSocketClient::updateRemoveAutoShutdownTimer
+0x2fddc	4989	ok	<EXTERNAL>::fcntl64
+0x2fde8	4996	ok	<EXTERNAL>::spnetwork::SPWifiManager::ReleaseInstance
+0x2fdf4	5003	ok	QMap<std::__cxx11::string,WifiControl::WifiType>::~QMap
+0x2fe00	5012	ok	WifiControl::remove_save_wifi_info_by_index
+0x2fe0c	5019	ok	<EXTERNAL>::std::ostream::operator<<
+0x2fe18	5026	ok	<EXTERNAL>::__dynamic_cast
+0x2fe24	5033	ok	AudioControl::setInputDestination
+0x2fe30	5040	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count
+0x2fe3c	5049	ok	<EXTERNAL>::std::__cxx11::string::assign
+0x2fe48	5056	ok	QDebug::operator<<
+0x2fe54	5063	ok	<EXTERNAL>::QMetaObject::normalizedType
+0x2fe64	5070	ok	<EXTERNAL>::QMutex::unlock
+0x2fe70	5077	ok	<EXTERNAL>::QJsonValueRef::toValue
+0x2fe7c	5084	ok	WifiControlPrivate::findStationMap
+0x2fe88	5092	ok	<EXTERNAL>::QString::startsWith
+0x2fe94	5099	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::detach
+0x2fea0	5108	ok	WifiControlPrivate::initSupplicantAPconfig
+0x2feac	5115	ok	<EXTERNAL>::QMetaType::registerNormalizedType
+0x2feb8	5122	ok	QList<WifiControl::WifiStaInfo>::operator[]
+0x2fec4	5130	ok	<EXTERNAL>::std::__cxx11::string::reserve
+0x2fed0	5137	ok	DisplayControlPrivate::~DisplayControlPrivate
+0x2fedc	5144	ok	<EXTERNAL>::QTextStream::operator<<
+0x2fee8	5151	ok	apis::socket_l::CmdSocketClient::signalStartOta
+0x2fef4	5158	ok	<EXTERNAL>::QListData::prepend
+0x2ff00	5165	ok	WifiControl::change_wifi_info_connect_state
+0x2ff10	5172	ok	DisplayControl::panelContrastChanged
+0x2ff1c	5179	ok	<EXTERNAL>::QMapDataBase::createNode
+0x2ff28	5186	ok	OTAControl::reportDownloadProgress
+0x2ff2c	5193	ok	OTAControl::reportDownloadProgress
+0x2ff38	5200	ok	<EXTERNAL>::std::__throw_length_error
+0x2ff44	5207	ok	<EXTERNAL>::std::thread::detach
+0x2ff50	5214	ok	OTAControl::isTrueVin
+0x2ff5c	5221	ok	<EXTERNAL>::pthread_create
+0x2ff68	5231	ok	apis::socket_l::CmdSocketClient::otaVerifyMessageAck
+0x2ff74	5238	ok	QHash<QString,unsigned_char>::findNode
+0x2ff80	5247	ok	OTAControl::downloadFailed
+0x2ff8c	5254	ok	DisplayControlPrivate::aspectFromDisplayToQt
+0x2ff98	5262	ok	<EXTERNAL>::strcmp
+0x2ffa4	5271	ok	<EXTERNAL>::aiot_download_deinit
+0x2ffb0	5278	ok	apis::socket_l::CmdSocketClient::otaVerifyMessage
+0x2ffbc	5285	ok	apis::socket_l::CmdSocketClient::otaCancelOtaReqMessage
+0x2ffc8	5292	ok	apis::socket_l::CmdSocketClient::otaDownloadProgressMessage
+0x2ffd4	5299	ok	WifiControl::slotsGetWifiState
+0x2ffe0	5306	ok	<EXTERNAL>::std::__cxx11::string::string
+0x2ffec	5313	ok	QMapData<std::__cxx11::string,WifiControl::WifiType>::createNode
+0x2fff8	5321	ok	apis::socket_l::set_nonblocking
+0x30004	5328	ok	PlatformControl::getInstance
+0x30010	5335	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x3001c	5342	ok	OTAControl::ota_errorUnZIP
+0x30028	5349	ok	<EXTERNAL>::curl_global_cleanup
+0x30034	5356	ok	BT936Control::ATResponseName
+0x30040	5363	ok	std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_insert_node
+0x3004c	5375	ok	CfcpControl::startReport
+0x30068	5382	ok	<EXTERNAL>::std::__cxx11::ostringstream::ostringstream
+0x30074	5389	ok	<EXTERNAL>::tcgetattr
+0x30080	5398	ok	<EXTERNAL>::__errno_location
+0x3008c	5407	ok	AudioControlPrivate::getSPAudioChannel
+0x30098	5414	ok	std::vector<int,std::allocator<int>>::vector
+0x300a4	5421	ok	PlatformControlPrivate::getSDKBranch
+0x300b0	5428	ok	<EXTERNAL>::send
+0x300bc	5437	ok	WifiControlPrivate::initAccessoryName
+0x300c8	5444	ok	<EXTERNAL>::MCUCOMModule::mcucom_get_power_battery
+0x300d4	5451	ok	<EXTERNAL>::spplfctrl::SPPlatformControl::ReleaseInstance
+0x300e0	5458	ok	__gnu_cxx::__to_xstring<std::__cxx11::string,char>
+0x300ec	5468	ok	<EXTERNAL>::QObject::~QObject
+0x300f8	5475	ok	apis::socket_l::CmdSocketClient::signalFinishedVerifyPackBinFile
+0x30104	5483	ok	DisplayControlPrivate::setDisplayRect
+0x30110	5490	ok	std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::SocketClient*),apis::socket_l::SocketClient*>>>::~_State_impl
+0x3011c	5501	ok	<EXTERNAL>::getline
+0x30138	5510	ok	CfcpControl::isTempDebug
+0x30144	5517	ok	<EXTERNAL>::fopen64
+0x30150	5526	ok	<EXTERNAL>::memcmp
+0x3015c	5535	ok	<EXTERNAL>::QRegExp::QRegExp
+0x30168	5542	ok	<EXTERNAL>::QThread::msleep
+0x30174	5549	ok	WifiControlPrivate::clearStationMap
+0x30180	5556	ok	QList<WifiControl::WifiStaInfo>::node_copy
+0x3018c	5565	ok	apis::socket_l::CmdSocketClient::stopVerifyAckTimer
+0x30198	5572	ok	<EXTERNAL>::QTextStream::operator<<
+0x301a4	5579	ok	OTAControl::updateVersion
+0x301b0	5586	ok	DisplayControlPrivate::displayRect
+0x301bc	5593	ok	BT936Control::ATResponseConnMode
+0x301c8	5600	ok	<EXTERNAL>::__cxa_end_cleanup
+0x301d4	5607	ok	BT936Control::parse
+0x301e0	5614	ok	<EXTERNAL>::strrchr
+0x301f0	5623	ok	<EXTERNAL>::QByteArray::reallocData
+0x301fc	5630	ok	apis::socket_l::CmdSocketClient::wallpaperStartMessage
+0x30208	5637	ok	AudioControlPrivate::changeCurTrackVolume
+0x30214	5644	ok	WifiControlPrivate::~WifiControlPrivate
+0x30224	5651	ok	QString::~QString
+0x30230	5658	ok	QList<QString>::detach
+0x3023c	5665	ok	AudioControlPrivate::getAudioInChannel
+0x30248	5672	ok	<EXTERNAL>::std::__cxx11::ostringstream::~ostringstream
+0x30254	5679	ok	QList<WifiControl::WifiApP2pInfo>::detach_helper_grow
+0x30260	5688	ok	BT936Control::ATResponseProfile
+0x30270	5695	ok	DisplayControl::mainDispModeChanged
+0x3027c	5702	ok	base64::e_three
+0x30288	5709	ok	<EXTERNAL>::QByteArray::QByteArray
+0x30294	5716	ok	<EXTERNAL>::QDateTime::toTime_t
+0x302a0	5723	ok	<EXTERNAL>::QListData::detach_grow
+0x302ac	5730	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x302b8	5737	ok	<EXTERNAL>::QListData::append
+0x302c4	5744	ok	<EXTERNAL>::std::__cxx11::string::erase
+0x302d0	5751	ok	<EXTERNAL>::operator==
+0x302dc	5758	ok	WifiControl::slots_refresh_scan
+0x302e8	5765	ok	QHash<AudioControl::AudioTag,QString>::~QHash
+0x302f4	5773	ok	<EXTERNAL>::std::__throw_logic_error
+0x30300	5780	ok	VehiclePropValue::RawValue::RawValue
+0x3030c	5787	ok	apis::socket_l::CmdSocketClient::stopRemoveAutoShutdownTimer
+0x30318	5794	ok	<EXTERNAL>::getenv
+0x30324	5803	ok	apis::socket_l::CmdSocketClient::wallpaperVerifyMessage
+0x30340	5810	ok	network::SoftapConfig::SoftapConfig
+0x3034c	5817	ok	std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_get_insert_hint_unique_pos
+0x30358	5826	ok	WifiControl::WifiApP2pInfo::~WifiApP2pInfo
+0x30364	5833	ok	apis::socket_l::CmdSocketClient::versionMessage
+0x30370	5840	ok	WifiControlPrivate::findDevicesMap
+0x3037c	5847	ok	<EXTERNAL>::aiot_download_recv
+0x30388	5854	ok	std::_Vector_base<char,std::allocator<char>>::~_Vector_base
+0x30394	5863	ok	<EXTERNAL>::QCryptographicHash::QCryptographicHash
+0x303ac	5870	ok	<EXTERNAL>::QJsonObject::value
+0x303b8	5877	ok	std::_Vector_base<int,std::allocator<int>>::_M_create_storage
+0x303c4	5886	ok	BT936Control::~BT936Control
+0x303d0	5893	ok	BT936Control::ATResponseDeviceAddrName
+0x303dc	5900	ok	OTAControl::emitUpdateInfo
+0x303e8	5907	ok	DisplayControlPrivate::setCvbsOutDisable
+0x303f4	5914	ok	<EXTERNAL>::QString::number
+0x30400	5921	ok	<EXTERNAL>::QHashData::detach_helper
+0x3040c	5930	ok	OTAControl::deinitalOta
+0x30418	5937	ok	<EXTERNAL>::QJsonObject::keys
+0x30424	5944	ok	<EXTERNAL>::std::__cxx11::string::append
+0x30430	5951	ok	BT936Control::ATResponseBLEName
+0x3043c	5958	ok	<EXTERNAL>::srand
+0x30448	5965	ok	<EXTERNAL>::std::__cxx11::stringstream::stringstream
+0x30454	5972	ok	BT936Control::ATResponsePIN
+0x30460	5979	ok	QHashData::firstNode
+0x3046c	5986	ok	QHashData::willGrow
+0x30478	5993	ok	<EXTERNAL>::strchr
+0x30484	6002	ok	<EXTERNAL>::std::thread::_State::~_State
+0x30490	6009	ok	<EXTERNAL>::__cxa_finalize
+0x3049c	6016	ok	PlatformControlPrivate::getSDKVer
+0x304a8	6023	ok	<EXTERNAL>::aiot_ota_deinit
+0x304b4	6030	ok	BT936Control::ATResponseATEMode
+0x304c0	6037	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_M_create_storage
+0x304cc	6046	ok	<EXTERNAL>::QTextStream::operator<<
+0x304d8	6053	ok	QMapNode<std::__cxx11::string,WifiControl::WifiType>::copy
+0x304e4	6062	ok	<EXTERNAL>::QFile::open
+0x304f0	6069	ok	<EXTERNAL>::std::__cxx11::string::insert
+0x304fc	6076	ok	<EXTERNAL>::QMapDataBase::createData
+0x30508	6083	ok	BT936Control::ATResponseStatus
+0x30514	6090	ok	Upgrade::upgradePack
+0x30520	6097	ok	OTAControl::emitRegDevSuccess
+0x3052c	6104	ok	QtPrivate::RefCount::deref
+0x30538	6111	ok	<EXTERNAL>::std::__cxx11::string::append
+0x30544	6118	ok	<EXTERNAL>::std::__basic_file<char>::is_open
+0x30550	6125	ok	<EXTERNAL>::std::__cxx11::stringstream::~stringstream
+0x3055c	6132	ok	WifiControl::getCurrentWifiState
+0x30568	6139	ok	PlatformControlPrivate::getCustomerVer
+0x30574	6147	ok	OTAControl::checkingUpdate
+0x30578	6154	ok	OTAControl::checkingUpdate
+0x30584	6161	ok	QList<WifiControl::WifiApP2pInfo>::append
+0x30590	6170	ok	QDebug::operator<<
+0x3059c	6177	ok	apis::socket_l::CmdSocketClient::endOta
+0x305a8	6184	ok	QByteArray::detach
+0x305b4	6191	ok	PlatformControlPrivate::PlatformControlPrivate
+0x305c0	6198	ok	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x305cc	6205	ok	QMapNode<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::destroySubTree
+0x305d8	6214	ok	__gnu_cxx::__stoa<long,int,char,int>
+0x305e4	6225	ok	<EXTERNAL>::std::ifstream::ifstream
+0x305f0	6232	ok	BT936Control::ATResponsePairListCount
+0x305fc	6239	ok	convert2String[abi:cxx11]
+0x30608	6246	ok	BT936Control::ATResponsePairList
+0x30614	6253	ok	<EXTERNAL>::spappframework::ModuleManager::self
+0x30620	6260	ok	QHash<QString,QStringList>::~QHash
+0x3062c	6267	ok	BT936Control::ATResponseBLEAddr
+0x30638	6274	ok	entry
+0x3067c	6287	ok	_INIT_2
+0x306b4	6295	ok	_INIT_3
+0x306ec	6303	ok	_INIT_4
+0x30724	6311	ok	_INIT_5
+0x307f4	6329	ok	_INIT_6
+0x308d4	6348	ok	_INIT_7
+0x3090c	6356	ok	FUN_0003090c
+0x30930	6363	ok	FUN_00030930
+0x3095c	6369	ok	FUN_0003095c
+0x30990	6375	ok	_FINI_0
+0x309d0	6386	ok	_INIT_0
+0x309d4	6392	ok	FUN_000309d4
+0x30a28	6439	ok	QString::~QString
+0x30a5c	6465	ok	QDebug::operator<<
+0x30a76	6475	ok	QDebug::operator<<
+0x30ac4	6495	ok	BT936Control::BT936Control
+0x30b0c	6509	ok	BT936Control::getInstance
+0x30b84	6523	ok	BT936Control::bt_serial_close
+0x30b9c	6533	ok	BT936Control::~BT936Control
+0x30bcc	6543	ok	BT936Control::~BT936Control
+0x30bde	6551	ok	BT936Control::getThreadRun
+0x30be2	6557	ok	BT936Control::on_command
+0x30c00	6573	ok	BT936Control::count_substr
+0x30c22	6589	ok	BT936Control::remove_substr
+0x30c4a	6603	ok	QDebug::~QDebug
+0x30cb8	6632	ok	BT936Control::bt_serial_open
+0x30dd4	6678	ok	BT936Control::bt_serial_write
+0x30f44	6740	ok	BT936Control::sendATCommand
+0x30ff0	6773	ok	BT936Control::startATResponse
+0x31134	6832	ok	BT936Control::stopATResponse
+0x311fc	6869	ok	BT936Control::parse
+0x312c4	6906	ok	BT936Control::parse_keep
+0x31370	6939	ok	BT936Control::str2dec
+0x31420	6973	ok	BT936Control::parseResponse
+0x32e18	7780	ok	BT936Control::processResponse
+0x32e4c	7796	ok	BT936Control::responseAT
+0x330dc	7918	ok	BT936Control::run
+0x330f0	7927	ok	BT936Control::handle_err_code
+0x3359c	8074	ok	WriteMemoryCallback
+0x335d4	8093	ok	OTAControl::~OTAControl
+0x335fc	8102	ok	OTAControl::demo_bootstrap_event_handler
+0x3361c	8122	ok	OTAControl::demo_bootstrap_recv_handler
+0x33684	8162	ok	QByteArray::data
+0x336be	8184	ok	QString::QString
+0x336e0	8201	ok	QDebug::maybeSpace
+0x336f4	8210	ok	QDebug::operator<<
+0x3371c	8226	ok	QDebug::operator<<
+0x33730	8234	ok	QDebug::operator<<
+0x33744	8242	ok	QDebug::operator<<
+0x33768	8254	ok	QDebug::operator<<
+0x3377c	8262	ok	OTAControl::emitRegDevSuccess
+0x33780	8269	ok	OTAControl::emitRegDevFailed
+0x33784	8276	ok	OTAControl::emitDownloadState
+0x33788	8283	ok	OTAControl::emitDownloadProgress
+0x3378c	8292	ok	OTAControl::emitVersion
+0x33790	8299	ok	OTAControl::emitCheckingUpdate
+0x33794	8308	ok	OTAControl::OTAControl
+0x337f4	8329	ok	OTAControl::~OTAControl
+0x33808	8337	ok	OTAControl::getInstance
+0x33880	8351	ok	OTAControl::getThreadRun
+0x33884	8357	ok	OTAControl::stopDownloadUpdateFile
+0x3388e	8364	ok	OTAControl::CFCP_Frame_Checksum
+0x338aa	8386	ok	__gnu_cxx::__to_xstring<std::__cxx11::string,char>
+0x33914	8414	ok	std::vector<int,std::allocator<int>>::vector
+0x33958	8444	ok	QBasicAtomicOps<4>::ref<int>
+0x33972	8459	ok	QtPrivate::RefCount::ref
+0x33988	8476	ok	QBasicAtomicOps<4>::deref<int>
+0x339a2	8491	ok	QtPrivate::RefCount::deref
+0x339b6	8506	ok	QByteArray::~QByteArray
+0x339d0	8518	ok	QJsonValueRef::toString
+0x33a20	8532	ok	FUN_00033a20
+0x33a4c	8548	ok	QList<QString>::~QList
+0x33a62	8560	ok	FUN_00033a62
+0x33a88	8577	ok	QSharedPointer<MCUCOMPlugin>::~QSharedPointer
+0x33a98	8587	ok	std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_erase
+0x33ab6	8605	ok	std::_Rb_tree<char,std::pair<char_const,int>,std::_Select1st<std::pair<char_const,int>>,std::less<char>,std::allocator<std::pair<char_const,int>>>::_M_erase
+0x33ad4	8623	ok	base64::~base64
+0x33aec	8637	ok	std::_Vector_base<int,std::allocator<int>>::~_Vector_base
+0x33afc	8648	ok	qSharedPointerDynamicCast<MCUCOMPlugin,spappframework::Module>
+0x33ba4	8712	ok	std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_insert_node
+0x33bd2	8739	ok	QList<QString>::detach_helper
+0x33c26	8771	ok	QList<QString>::detach
+0x33c34	8806	ok	QList<QString>::last
+0x33c48	8813	ok	QList<QString>::removeFirst
+0x33c80	8829	ok	std::__cxx11::string::_M_construct<char_const*>
+0x33cc8	8851	ok	FUN_00033cc8
+0x33cf4	8869	ok	HexHmacSha1[abi:cxx11]
+0x33d7c	8919	ok	OTAControl::emitUpdateInfo
+0x33dc0	8933	ok	convert2String[abi:cxx11]
+0x33e20	8953	ok	std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_get_insert_unique_pos
+0x33e70	8996	ok	std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_get_insert_hint_unique_pos
+0x33f00	9062	ok	std::map<int,char,std::less<int>,std::allocator<std::pair<int_const,char>>>::operator[]
+0x33f6c	9108	ok	base64::e_three
+0x33ffc	9136	ok	base64::encode
+0x341ac	9204	ok	std::map<int,char,std::less<int>,std::allocator<std::pair<int_const,char>>>::operator[]
+0x34216	9250	ok	std::_Rb_tree<char,std::pair<char_const,int>,std::_Select1st<std::pair<char_const,int>>,std::less<char>,std::allocator<std::pair<char_const,int>>>::_M_get_insert_unique_pos
+0x34266	9299	ok	base64::base64
+0x34454	9475	ok	OTAControl::demo_state_logcb
+0x344d8	9502	ok	OTAControl::demo_download_recv_handler
+0x34668	9566	ok	OTAControl::demo_ota_recv_handler
+0x34d44	9818	ok	OTAControl::isNewVersion
+0x353d8	10022	ok	OTAControl::demo_mqtt_event_handler
+0x3552c	10085	ok	OTAControl::demo_mqtt_default_recv_handler
+0x3579c	10178	ok	OTAControl::demo_mqtt_process_thread
+0x358ac	10220	ok	OTAControl::send_bootstrap_request
+0x35ff4	10483	ok	OTAControl::initalOta
+0x36fbc	10978	ok	OTAControl::deinitalOta
+0x37078	11014	ok	OTAControl::startOTA
+0x37108	11044	ok	OTAControl::stopOTA
+0x371ac	11078	ok	OTAControl::demo_mqtt_recv_thread
+0x3772c	11263	ok	OTAControl::downloadUpdateFile
+0x37918	11342	ok	OTAControl::verifyUpdateFile
+0x37b28	11418	ok	OTAControl::deleteUpgradeFiles
+0x37ca8	11476	ok	OTAControl::unZIPPackage
+0x37ea0	11544	ok	OTAControl::demo_ota_download_thread
+0x38404	11735	ok	OTAControl::upgradeSystem
+0x38820	11888	ok	OTAControl::checkDeviceRegister
+0x38c04	12016	ok	OTAControl::isTrueVin
+0x38d28	12068	ok	OTAControl::registerDev
+0x39f30	12614	ok	OTAControl::run
+0x3a1b4	12708	ok	OTAControl::checkRegister
+0x3a630	12849	ok	DisplayControlPrivate::~DisplayControlPrivate
+0x3a63e	12857	ok	DisplayControlPrivate::setColorRange
+0x3a648	12868	ok	DisplayControlPrivate::rectFromQtToDisplay
+0x3a670	12879	ok	DisplayControlPrivate::rectFromDisplayToQt
+0x3a698	12890	ok	DisplayControlPrivate::displayRect
+0x3a6e0	12911	ok	DisplayControlPrivate::updateModeFromQtToDisplay
+0x3a6f4	12929	ok	DisplayControlPrivate::aspectFromQtToDisplay
+0x3a704	12938	ok	DisplayControlPrivate::aspectFromDisplayToQt
+0x3a714	12948	ok	DisplayControlPrivate::convertFromQtToDisplay
+0x3a718	12954	ok	DisplayControlPrivate::convertFromDisplayToQt
+0x3a71c	12960	ok	DisplayControlPrivate::videoSourceFromQtToDisplay
+0x3a726	12969	ok	DisplayControlPrivate::videoSourceFromDisplayToQt
+0x3a730	12979	ok	DisplayControlPrivate::initDisAspectRatio
+0x3a73a	12987	ok	DisplayControl::displayRect
+0x3a748	12994	ok	DisplayControl::setBlackLightLvNotSave
+0x3a77e	13021	ok	DisplayControl::getFrontRatio
+0x3a784	13027	ok	DisplayControl::videoBrightness
+0x3a78a	13033	ok	DisplayControl::videoContrast
+0x3a790	13039	ok	DisplayControl::videoHue
+0x3a796	13045	ok	DisplayControl::videoSaturation
+0x3a79e	13051	ok	DisplayControl::panelBrightness
+0x3a7a4	13057	ok	DisplayControl::panelContrast
+0x3a7aa	13063	ok	DisplayControl::panelHue
+0x3a7b0	13069	ok	DisplayControl::panelSaturation
+0x3a7c0	13075	ok	DisplayControl::setColorRange
+0x3a7c6	13082	ok	DisplayControl::cvbsBrightness
+0x3a7cc	13088	ok	DisplayControl::cvbsContrast
+0x3a7d2	13094	ok	DisplayControl::cvbsHue
+0x3a7d8	13100	ok	DisplayControl::cvbsSaturation
+0x3a7e8	13106	ok	DisplayControl::isFullScreen
+0x3a7f0	13112	ok	DisplayControl::nativeSize
+0x3a800	13125	ok	DisplayControlPrivate::DisplayControlPrivate
+0x3ab24	13250	ok	DisplayControlPrivate::setDisplayRect
+0x3ace0	13331	ok	DisplayControlPrivate::mainDisplayMode
+0x3ad78	13367	ok	DisplayControlPrivate::secondDisplayMode
+0x3ae10	13403	ok	DisplayControlPrivate::setMainDisplayVideoSource
+0x3afa8	13470	ok	DisplayControl::startMainDisplay
+0x3afb0	13477	ok	DisplayControlPrivate::setSecondDisplayVideoSource
+0x3b0e0	13533	ok	DisplayControl::startSecondDisplay
+0x3b0e8	13540	ok	DisplayControlPrivate::aspectRatioMode
+0x3b19c	13579	ok	DisplayControl::aspectRatioMode
+0x3b1a4	13586	ok	DisplayControlPrivate::setAspectRatioMode
+0x3b2bc	13634	ok	DisplayControl::setAspectRatioMode
+0x3b2c4	13641	ok	DisplayControlPrivate::setMainDisplayVideoBlack
+0x3b3b4	13681	ok	DisplayControl::setMainDisplayVideoBlack
+0x3b3bc	13688	ok	DisplayControlPrivate::setSecondDisplayVideoBlack
+0x3b4ac	13728	ok	DisplayControl::setSecondDisplayVideoBlack
+0x3b4b4	13735	ok	DisplayControlPrivate::setVideoBrightness
+0x3b624	13797	ok	DisplayControl::setVideoBrightness
+0x3b62c	13804	ok	DisplayControlPrivate::setVideoContrast
+0x3b7a0	13866	ok	DisplayControl::setVideoContrast
+0x3b7a8	13873	ok	DisplayControlPrivate::setVideoHue
+0x3b9c8	13947	ok	DisplayControl::setVideoHue
+0x3b9d0	13954	ok	DisplayControlPrivate::setVideoSaturation
+0x3bbf0	14029	ok	DisplayControl::setVideoSaturation
+0x3bbf8	14036	ok	DisplayControlPrivate::setPanelBrightness
+0x3bcf0	14083	ok	DisplayControl::setPanelBrightness
+0x3bcf8	14090	ok	DisplayControlPrivate::setPanelContrast
+0x3bdf0	14137	ok	DisplayControl::setPanelContrast
+0x3bdf8	14144	ok	DisplayControlPrivate::setPanelHue
+0x3bef0	14191	ok	DisplayControl::setPanelHue
+0x3bef8	14198	ok	DisplayControlPrivate::setPanelSaturation
+0x3c018	14244	ok	DisplayControl::setPanelSaturation
+0x3c020	14253	ok	DisplayControlPrivate::setCvbsBrightness
+0x3c110	14297	ok	DisplayControl::setCvbsBrightness
+0x3c118	14304	ok	DisplayControlPrivate::setCvbsContrast
+0x3c208	14348	ok	DisplayControl::setCvbsContrast
+0x3c210	14355	ok	DisplayControlPrivate::setCvbsHue
+0x3c300	14399	ok	DisplayControl::setCvbsHue
+0x3c308	14406	ok	DisplayControlPrivate::setCvbsSaturation
+0x3c420	14451	ok	DisplayControl::setCvbsSaturation
+0x3c428	14460	ok	DisplayControlPrivate::setCvbsOutDisable
+0x3c534	14504	ok	DisplayControlPrivate::setDisOutRatio
+0x3c60c	14555	ok	DisplayControl::setFrontRatio
+0x3c616	14562	ok	DisplayControl::setRearRatio
+0x3c620	14569	ok	DisplayControl::DisplayControl
+0x3c6d0	14600	ok	DisplayControl::getInstance
+0x3c704	14613	ok	DisplayControl::~DisplayControl
+0x3c798	14645	ok	DisplayControl::~DisplayControl
+0x3c7ac	14653	ok	DisplayControl::setDisplayRect
+0x3c85c	14688	ok	DisplayControl::setBlackLightLv
+0x3c980	14748	ok	DisplayControl::getBlackLightLv
+0x3ca70	14804	ok	DisplayControl::disableMainDisplay
+0x3cb88	14850	ok	DisplayControl::disableSecondDisplay
+0x3cc08	14879	ok	DisplayControl::isMainDisplayDisable
+0x3cd20	14932	ok	DisplayControl::isSecondDisplayDisable
+0x3ce38	14985	ok	DisplayControl::setMainDisplayDisableColor
+0x3cf60	15033	ok	DisplayControl::setSecondDisplayDisableColor
+0x3d088	15082	ok	DisplayControl::updateMainDisplayVideo
+0x3d18c	15130	ok	DisplayControl::updateSecondDisplayVideo
+0x3d290	15178	ok	DisplayControl::setOverscanMode
+0x3d38c	15220	ok	DisplayControl::setCvbsOutDisable
+0x3d424	15258	ok	DisplayControl::setFullScreen
+0x3d560	15313	ok	DisplayControl::setDispCVBSMode
+0x3d680	15366	ok	CfcpControl::isTempDebug
+0x3d6c0	15382	ok	VehiclePropValue::RawValue::RawValue
+0x3d6e8	15403	ok	CfcpControl::stopCFCP
+0x3d734	15422	ok	CfcpControl::getThreadRun
+0x3d738	15428	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base
+0x3d748	15439	ok	CfcpControl::~CfcpControl
+0x3d784	15453	ok	CfcpControl::~CfcpControl
+0x3d796	15461	ok	VehiclePropValue::RawValue::~RawValue
+0x3d7c2	15478	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_M_create_storage
+0x3d7e4	15500	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
+0x3d818	15526	ok	CfcpControl::CfcpControl
+0x3d8bc	15567	ok	CfcpControl::getInstance
+0x3d934	15581	ok	std::_Vector_base<int,std::allocator<int>>::_M_create_storage
+0x3d95a	15601	ok	std::__copy_move<false,true,std::random_access_iterator_tag>::__copy_m<int>
+0x3d976	15611	ok	std::vector<int,std::allocator<int>>::operator=
+0x3d9fe	15658	ok	std::__copy_move<false,true,std::random_access_iterator_tag>::__copy_m<unsigned_char>
+0x3da16	15671	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::operator=
+0x3da90	15715	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
+0x3dab8	15737	ok	CfcpControl::hex_array_printf
+0x3dc54	15806	ok	CfcpControl::parseRxCFCPBuf
+0x3e06c	15992	ok	CfcpControl::read
+0x3e184	16046	ok	CfcpControl::cfcpInit
+0x3e264	16091	ok	CfcpControl::connect
+0x3e52c	16210	ok	CfcpControl::write
+0x3e618	16253	ok	CfcpControl::setValue
+0x3eaa0	16442	ok	CfcpControl::setIntVehiclePropValue
+0x3eb06	16473	ok	CfcpControl::setIntVectorVehiclePropValue
+0x3eb46	16493	ok	CfcpControl::setBytesVehiclePropValue
+0x3eb86	16513	ok	CfcpControl::setStringVehiclePropValue
+0x3ebc8	16532	ok	CfcpControl::startReport
+0x3ed14	16587	ok	CfcpControl::rxMsg
+0x3ee6c	16646	ok	CfcpControl::run
+0x3ee90	16661	ok	CfcpControl::startCFCP
+0x3ef5c	16705	ok	swap::scaleDown10ToUp
+0x3ef7c	16717	ok	swap::speedTurn
+0x3eff4	16755	ok	swap::speedTurnTo6AR9
+0x3f078	16796	ok	swap::km_to_mile
+0x3f0a0	16808	ok	swap::mile_to_km
+0x3f0b8	16814	ok	swap::C_to_F
+0x3f0dc	16829	ok	swap::F_to_C
+0x3f0f4	16835	ok	swap::kmh_to_mph
+0x3f120	16849	ok	swap::mph_to_kmh
+0x3f138	16855	ok	swap::Lkm_to_MPG
+0x3f150	16869	ok	swap::MPG_to_Lkm
+0x3f168	16883	ok	swap::kPa_to_Par
+0x3f17c	16889	ok	swap::kPa_to_Psi
+0x3f194	16895	ok	QByteArray::detach
+0x3f1c2	16918	ok	QLatin1String::QLatin1String
+0x3f1d8	16932	ok	QString::toLocal8Bit
+0x3f1ec	16942	ok	QString::fromUtf8
+0x3f20c	16952	ok	QString::append
+0x3f240	16965	ok	ChecksumVerifyThread::~ChecksumVerifyThread
+0x3f268	16975	ok	ChecksumVerifyThread::~ChecksumVerifyThread
+0x3f27a	16984	ok	QString::operator=
+0x3f29e	16999	ok	PlatformControlPrivate::PlatformControlPrivate
+0x3f2b2	17012	ok	PlatformControlPrivate::~PlatformControlPrivate
+0x3f2c0	17020	ok	PlatformControlPrivate::ChecksumVerified
+0x3f2cc	17028	ok	PlatformControlPrivate::setDimmerLevel
+0x3f3a0	17076	ok	PlatformControlPrivate::setDimmerState
+0x3f3a8	17129	ok	PlatformControlPrivate::getSDKVer
+0x3f3f4	17154	ok	PlatformControlPrivate::getCustomerVer
+0x3f440	17179	ok	PlatformControlPrivate::getSDKBranch
+0x3f48c	17204	ok	PlatformControl::setDimmerLevel
+0x3f492	17211	ok	PlatformControl::setDimmerState
+0x3f498	17218	ok	PlatformControl::getSDKVer
+0x3f4a6	17225	ok	PlatformControl::getCustomerVer
+0x3f4b4	17232	ok	PlatformControl::getSDKBranch
+0x3f4c4	17239	ok	PlatformControl::PlatformControl
+0x3f508	17254	ok	PlatformControl::getInstance
+0x3f53c	17267	ok	PlatformControl::~PlatformControl
+0x3f570	17282	ok	PlatformControl::~PlatformControl
+0x3f582	17290	ok	VendorDataControl::getVendorPosOffset
+0x3f5fc	17361	ok	PlatformControlPrivate::getCustomerVer
+0x3f740	17454	ok	PlatformControl::getCustomerVer
+0x3f750	17461	ok	PlatformControlPrivate::getSDKVer
+0x3f894	17554	ok	PlatformControl::getSDKVer
+0x3f8a4	17561	ok	PlatformControlPrivate::startVerifyChecksum
+0x3f990	17609	ok	PlatformControl::startVerifyChecksum
+0x3f998	17616	ok	ChecksumVerifyThread::run
+0x3fb24	17681	ok	PlatformControlPrivate::softWareReset
+0x3fbbc	17712	ok	PlatformControl::softWareReset
+0x3fbc4	17719	ok	PlatformControlPrivate::getDimmerLevel
+0x3fc70	17753	ok	PlatformControl::getDimmerLevel
+0x3fc78	17760	ok	AutoPrint::AutoPrint
+0x3fda8	17804	ok	AutoPrint::~AutoPrint
+0x3fe84	17846	ok	PlatformControlPrivate::getPlatformMacID
+0x40050	17927	ok	PlatformControl::getPlatformMacID
+0x40060	17934	ok	PlatformControlPrivate::getPlatformMacName
+0x40240	18009	ok	PlatformControl::getPlatformMacName
+0x40250	18016	ok	PlatformControlPrivate::Stop_Animation_Logo
+0x402f4	18048	ok	PlatformControl::Stop_Animation_Logo
+0x402fc	18055	ok	PlatformControl::getUserUpdateData
+0x40530	18173	ok	VendorDataControl::saveVendorDataString
+0x405f4	18210	ok	VendorDataControl::saveLanguageData
+0x40628	18233	ok	VendorDataControl::readVendorDataString
+0x406ec	18270	ok	VendorDataControl::saveVendorDataInt
+0x407d0	18319	ok	VendorDataControl::readVendorDataInt
+0x40a20	18415	ok	FUN_00040a20
+0x40a3c	18431	ok	QHash<QString,unsigned_char>::duplicateNode
+0x40a58	18447	ok	QHash<AudioControl::AudioTag,QString>::duplicateNode
+0x40a6c	18463	ok	QHash<QString,QString>::duplicateNode
+0x40a8e	18481	ok	QString::toLocal8Bit
+0x40aa2	18491	ok	FUN_00040aa2
+0x40ace	18507	ok	QHash<QString,QString>::deleteNode2
+0x40ae4	18515	ok	QHash<QString,unsigned_char>::deleteNode2
+0x40aea	18522	ok	QHash<AudioControl::AudioTag,QString>::deleteNode2
+0x40af0	18529	ok	operator==
+0x40b12	18541	ok	QHashData::willGrow
+0x40b2e	18555	ok	QHashData::firstNode
+0x40b4e	18572	ok	AudioControlPrivate::getGainVal
+0x40b68	18589	ok	AudioControlPrivate::initEqSystemVal
+0x40ba0	18605	ok	AudioControlPrivate::initEqSystemVal16
+0x40c8c	18660	ok	AudioControlPrivate::initEqValue
+0x40cc4	18676	ok	AudioControlPrivate::initEqValue16
+0x40cc8	18731	ok	AudioControlPrivate::trackNameFromSpToQt
+0x40d38	18765	ok	AudioControlPrivate::getSPAudioChannel
+0x40d50	18774	ok	AudioControl::setStepRange
+0x40d56	18781	ok	AudioControl::setAlterMode
+0x40d5a	18788	ok	AudioControl::getAlterMode
+0x40d5e	18794	ok	AudioControl::getMasterStepVolume
+0x40d64	18800	ok	AudioControl::getAlterStepVolume
+0x40d6a	18806	ok	AudioControl::getStepRang
+0x40d70	18812	ok	AudioControl::isMute
+0x40d76	18818	ok	AudioControl::setProfileMode
+0x40d78	18824	ok	QHash<QString,QStringList>::deleteNode2
+0x40d8e	18832	ok	QList<QString>::QList
+0x40dce	18851	ok	QHash<QString,QStringList>::duplicateNode
+0x40e00	18867	ok	QHash<QString,unsigned_char>::~QHash
+0x40e30	18880	ok	QHash<QString,QString>::~QHash
+0x40e60	18892	ok	QHash<AudioControl::AudioTag,QString>::~QHash
+0x40e90	18905	ok	QHash<QString,QStringList>::~QHash
+0x40ec0	18918	ok	AudioControlPrivate::~AudioControlPrivate
+0x40f00	18933	ok	AudioControl::~AudioControl
+0x40f34	18948	ok	AudioControl::~AudioControl
+0x40f46	18956	ok	QList<QString>::operator=
+0x40f6e	18973	ok	QList<int>::count
+0x40f78	18979	ok	QList<int>::~QList
+0x40f90	18991	ok	operator<<
+0x41010	19023	ok	QList<QString>::detach_helper_grow
+0x41088	19052	ok	QList<QString>::append
+0x410d8	19073	ok	QHash<QString,QString>::findNode
+0x41134	19107	ok	QHash<QString,QString>::insert
+0x411f4	19155	ok	AudioControlPrivate::trackNameFromQtToSp
+0x41260	19183	ok	QHash<AudioControl::AudioTag,QString>::findNode
+0x412a4	19214	ok	QHash<AudioControl::AudioTag,QString>::insert
+0x41360	19261	ok	AudioControlPrivate::tagNameFromQtToSp
+0x413cc	19291	ok	QHash<QString,QStringList>::findNode
+0x41428	19326	ok	QHash<QString,QStringList>::value
+0x41468	19343	ok	QHash<QString,QStringList>::insert
+0x41534	19390	ok	AudioControlPrivate::initQtSpMap
+0x41b90	19556	ok	AudioControlPrivate::AudioControlPrivate
+0x41c1c	19573	ok	AudioControl::AudioControl
+0x41c64	19588	ok	AudioControl::getInstance
+0x41c98	19601	ok	QHash<QString,unsigned_char>::detach
+0x41ce8	19619	ok	QHash<QString,unsigned_char>::findNode
+0x41d42	19654	ok	QHash<QString,unsigned_char>::value
+0x41d64	19670	ok	QHash<QString,unsigned_char>::insert
+0x41dd8	19713	ok	QList<int>::detach_helper_grow
+0x41e6a	19747	ok	QList<int>::append
+0x41ea0	19765	ok	AudioControl::getSubGain
+0x41ef8	19790	ok	QList<QString>::detach_helper
+0x41f3c	19812	ok	QHash<QString,QStringList>::keys
+0x41fa0	19837	ok	QList<QString>::removeOne
+0x42028	19878	ok	AudioControlPrivate::setEqGain
+0x42220	19952	ok	AudioControlPrivate::setEqGain16
+0x423c8	20021	ok	AudioControlPrivate::muteAudio
+0x42508	20077	ok	AudioControl::setMute
+0x4254c	20093	ok	AudioControl::setBackEarphone
+0x42560	20102	ok	AudioControl::muteBackEarphone
+0x42570	20111	ok	AudioControlPrivate::getStreamTypeList
+0x426d4	20180	ok	AudioControl::getStreamTypeList
+0x426e0	20187	ok	AudioControlPrivate::getVolumeByStreamType
+0x42924	20269	ok	AudioControl::getVolumeByStreamType
+0x4292c	20276	ok	AudioControlPrivate::setVolumeByStreamType
+0x42b64	20356	ok	AudioControl::setVolumeByStreamType
+0x42b6c	20363	ok	AudioControlPrivate::initTracksVolumes
+0x431f0	20601	ok	AudioControl::initTrackStepVolume
+0x431f8	20608	ok	AudioControlPrivate::getCurTrackVolumeInfo
+0x433e8	20710	ok	AudioControl::getCurMainTrackStepVolumeInfo
+0x433f4	20718	ok	AudioControlPrivate::changeCurTrackVolume
+0x43aa8	20971	ok	AudioControl::changeMainTrackStepVolume
+0x43ac0	20981	ok	AudioControlPrivate::getAlterNumber
+0x43b94	21023	ok	AudioControl::getActivedAlterNumber
+0x43bd8	21039	ok	AudioControlPrivate::getRealAlterNumber
+0x43fe0	21180	ok	AudioControl::getRealActivedAlterNumber
+0x4403c	21200	ok	AudioControlPrivate::getActiveTracksName
+0x442ec	21307	ok	AudioControl::getActiveTracksName
+0x442f4	21314	ok	AudioControlPrivate::getTrackStreamType
+0x44634	21438	ok	AudioControl::getTrackStreamType
+0x4463c	21445	ok	AudioControlPrivate::changeAlterVolume
+0x4482c	21531	ok	AudioControl::changeAlterStepVolume
+0x44834	21538	ok	AudioControlPrivate::setEqValue
+0x44a2c	21612	ok	AudioControlPrivate::setDACGainControl
+0x44cb8	21706	ok	AudioControlPrivate::setEqValue16
+0x44e60	21775	ok	AudioControlPrivate::setFadeBalance
+0x454e8	21979	ok	AudioControl::setFadeBalance
+0x454f0	21986	ok	AudioControlPrivate::getSPAudioADCSelectPin
+0x4559c	22020	ok	AudioControlPrivate::getAudioInChannel
+0x45648	22054	ok	AudioControlPrivate::getSPAudioAECQuality
+0x456fc	22089	ok	AudioControl::setMainAudioDunkingMode
+0x4588c	22157	ok	AudioControl::setMainAudioDunkingTargetGain
+0x45a04	22219	ok	AudioControl::setEqGain
+0x45bac	22299	ok	AudioControl::setEqValue
+0x45d54	22379	ok	AudioControl::getEqInitValue
+0x45df8	22418	ok	AudioControl::getEqGain
+0x45ef0	22465	ok	AudioControl::setEqMode
+0x45fc4	22518	ok	AudioControl::setStreamVolume
+0x462d4	22631	ok	AudioControl::getStreamVolume
+0x4656c	22729	ok	AudioControl::setMasterVolume
+0x46718	22795	ok	AudioControl::getMasterVolume
+0x46828	22842	ok	AudioControl::setAlterVolume
+0x46a3c	22922	ok	AudioControl::setMasterStepVolume
+0x46b0c	22968	ok	AudioControl::setAlterStepVolume
+0x46bd0	23012	ok	AudioControl::setOutputSource
+0x46d58	23075	ok	AudioControl::setOutputSource
+0x46e9c	23127	ok	AudioControl::setOutputFrontSource
+0x47160	23238	ok	AudioControl::setOutputFrontSource
+0x472a8	23291	ok	AudioControl::setInputDestination
+0x47430	23354	ok	AudioControl::setInputDestination
+0x47574	23407	ok	AudioControl::getInputgain
+0x47754	23476	ok	AudioControl::setInputgain
+0x47918	23542	ok	AudioControl::setAuxinChannel
+0x47aa0	23602	ok	AudioControl::getAuxinChannel
+0x47c28	23665	ok	AudioControl::setI2SINChannel
+0x47d38	23711	ok	AudioControl::setMicroPhoneVolume
+0x47f08	23779	ok	AudioControl::setAECQuality
+0x48084	23837	ok	AudioControl::setDpsEnable
+0x481a0	23891	ok	AudioControl::setStereoEnable
+0x482bc	23945	ok	AudioControl::setDpsUserGain
+0x483cc	23990	ok	AudioControl::setFilter
+0x485ac	24114	ok	AudioControl::setSpeakerDelay
+0x486ec	24168	ok	AudioControl::setSpeakerDealy
+0x487b4	24205	ok	AudioControl::getMicrophoneTest
+0x488a4	24254	ok	AudioControl::setMicLeftRightSwitch
+0x489a8	24299	ok	std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)()>>>::~_State_impl
+0x489c8	24309	ok	std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)()>>>::~_State_impl
+0x489da	24319	ok	FUN_000489da
+0x489e4	24331	ok	std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)()>>>::_M_run
+0x489e8	24342	ok	SocketManager::SocketManager
+0x48a60	24364	ok	SocketManager::sendCmd
+0x48a64	24370	ok	SocketManager::initConnect
+0x490f4	24597	ok	apis::socket_l::SocketClient::clientClose
+0x490fc	24604	ok	std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::SocketClient*),apis::socket_l::SocketClient*>>>::~_State_impl
+0x4911c	24617	ok	std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::SocketClient*),apis::socket_l::SocketClient*>>>::~_State_impl
+0x4912e	24630	ok	FUN_0004912e
+0x49138	24642	ok	std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::SocketClient*),apis::socket_l::SocketClient*>>>::_M_run
+0x4913e	24655	ok	std::thread::~thread
+0x4914a	24665	ok	apis::socket_l::SocketClient::proHead
+0x49182	24683	ok	apis::socket_l::SocketClient::requestMsg
+0x49244	24739	ok	std::thread::thread<void(&)(apis::socket_l::SocketClient*),apis::socket_l::SocketClient*,void>
+0x492a0	24760	ok	apis::socket_l::SocketClient::phoneService
+0x492dc	24773	ok	apis::socket_l::SocketClient::clientConnect
+0x49318	24786	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release
+0x49390	24825	ok	apis::socket_l::SocketClient::SocketClient
+0x49410	24847	ok	apis::socket_l::SocketClient::setDataRectObserver
+0x49460	24878	ok	apis::socket_l::SocketClient::~SocketClient
+0x4949c	24893	ok	apis::socket_l::SocketClient::~SocketClient
+0x494b0	24901	ok	apis::socket_l::SocketClient::sendData
+0x496e0	24986	ok	apis::socket_l::set_nonblocking
+0x4980c	25036	ok	apis::socket_l::initClient
+0x49cd0	25254	ok	apis::socket_l::handle_client
+0x49fe8	25383	ok	apis::socket_l::initPhoneService
+0x4a668	25612	ok	std::hex
+0x4a676	25619	ok	std::_Sp_counted_ptr_inplace<apis::socket_l::CmdObserver,std::allocator<apis::socket_l::CmdObserver>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x4a678	25631	ok	std::_Sp_counted_ptr_inplace<apis::socket_l::CmdObserver,std::allocator<apis::socket_l::CmdObserver>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x4a67a	25639	ok	std::_Sp_counted_ptr_inplace<apis::socket_l::CmdObserver,std::allocator<apis::socket_l::CmdObserver>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x4a686	25652	ok	std::_Sp_counted_ptr_inplace<apis::socket_l::CmdObserver,std::allocator<apis::socket_l::CmdObserver>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x4a68c	25663	ok	std::_Sp_counted_ptr_inplace<apis::socket_l::CmdObserver,std::allocator<apis::socket_l::CmdObserver>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x4a6c4	25686	ok	std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::CmdSocketClient*),apis::socket_l::CmdSocketClient*>>>::~_State_impl
+0x4a6e4	25699	ok	std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::CmdSocketClient*),apis::socket_l::CmdSocketClient*>>>::~_State_impl
+0x4a6f6	25712	ok	FUN_0004a6f6
+0x4a700	25724	ok	FUN_0004a700
+0x4a754	25756	ok	FUN_0004a754
+0x4a778	25769	ok	QtPrivate::QSlotObject<void(apis::socket_l::CmdSocketClient::*)(),QtPrivate::List<>,void>::impl
+0x4a7d4	25814	ok	std::thread::_State_impl<std::thread::_Invoker<std::tuple<void(*)(apis::socket_l::CmdSocketClient*),apis::socket_l::CmdSocketClient*>>>::_M_run
+0x4a7da	25827	ok	apis::socket_l::CmdSocketClient::stopVerifyAckTimer
+0x4a7ec	25837	ok	apis::socket_l::CmdSocketClient::stopWallPaperVerifyAckTimer
+0x4a7fe	25847	ok	QDebug::operator<<
+0x4a812	25855	ok	QDebug::operator<<
+0x4a828	25863	ok	apis::socket_l::CmdSocketClient::startLog
+0x4a8a0	25886	ok	apis::socket_l::CmdSocketClient::endOta
+0x4a8b2	25896	ok	apis::socket_l::CmdSocketClient::endWallpaperByIndex
+0x4a8c8	25906	ok	__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::~_Save_errno
+0x4a8dc	25921	ok	__gnu_cxx::__stoa<long,int,char,int>
+0x4a93c	25962	ok	apis::socket_l::CmdSocketClient::getWallpaperPath
+0x4a9a0	25981	ok	std::__cxx11::to_string
+0x4a9d0	25988	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count
+0x4aa4c	26028	ok	QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(apis::socket_l::CmdSocketClient::*)()>
+0x4aaa8	26051	ok	std::operator==
+0x4aacc	26074	ok	apis::socket_l::CmdSocketClient::sendCustomWallpaperTransferResp
+0x4ab64	26124	ok	apis::socket_l::uploadFile
+0x4ace4	26198	ok	apis::socket_l::CmdSocketClient::checkUpgradeRequirements
+0x4af90	26306	ok	apis::socket_l::CmdSocketClient::checkOtaVerifyRequirements
+0x4b1bc	26396	ok	apis::socket_l::CmdSocketClient::unZIPPackage
+0x4b3a4	26464	ok	apis::socket_l::CmdSocketClient::stopRemoveAutoShutdownTimer
+0x4b494	26502	ok	apis::socket_l::CmdSocketClient::updateRemoveAutoShutdownTimer
+0x4b52c	26534	ok	apis::socket_l::CmdSocketClient::slots_removeAutoShutdownTimeout
+0x4b614	26575	ok	apis::socket_l::CmdSocketClient::otaVerifyMessageAck
+0x4b69c	26601	ok	apis::socket_l::CmdSocketClient::wirteOtaData
+0x4b840	26671	ok	apis::socket_l::CmdSocketClient::startOta
+0x4b8f8	26706	ok	apis::socket_l::CmdSocketClient::wifiDisconnectedHandle
+0x4b9b8	26739	ok	apis::socket_l::CmdObserver::disconectedHandle
+0x4b9c0	26746	ok	apis::socket_l::CmdSocketClient::md5_file
+0x4bb44	26810	ok	apis::socket_l::CmdSocketClient::get_directory_size_fts
+0x4bc24	26867	ok	apis::socket_l::CmdSocketClient::checkWallpaperStorage
+0x4bebc	26961	ok	apis::socket_l::CmdSocketClient::checkUserFreeStorage
+0x4c138	27054	ok	apis::socket_l::CmdSocketClient::checkWallpaperSetRequirements
+0x4c264	27104	ok	apis::socket_l::CmdSocketClient::slots_checkWallpaperSetRequirements
+0x4c284	27123	ok	apis::socket_l::CmdSocketClient::removeAllDir
+0x4c4c8	27207	ok	apis::socket_l::CmdSocketClient::slots_factorySeRestoreUser
+0x4c5e8	27251	ok	apis::socket_l::CmdSocketClient::slots_AppBondingStatus
+0x4c78c	27310	ok	apis::socket_l::CmdSocketClient::CmdSocketClient
+0x4cc0c	27500	ok	apis::socket_l::CmdSocketClient::startWallpaperByIndex
+0x4ce54	27579	ok	apis::socket_l::CmdSocketClient::wirtewallpaperData
+0x4cfd8	27645	ok	apis::socket_l::CmdSocketClient::unZIPWallPaperFile
+0x4d340	27756	ok	apis::socket_l::CmdSocketClient::removeZipFile
+0x4d54c	27828	ok	apis::socket_l::CmdSocketClient::wallpaperVerifyMessageAck
+0x4d5d4	27854	ok	apis::socket_l::CmdSocketClient::otaStartMessage
+0x4d9e4	28019	ok	apis::socket_l::CmdSocketClient::otaDownloadProgressMessage
+0x4dbec	28106	ok	apis::socket_l::CmdSocketClient::otaPrepareTransferMessage
+0x4dd94	28171	ok	apis::socket_l::CmdSocketClient::otaVerifyMessage
+0x4de1c	28190	ok	apis::socket_l::CmdSocketClient::slots_recvVerifyAckTimeout
+0x4df8c	28247	ok	apis::socket_l::CmdSocketClient::otaEndMessage
+0x4e578	28443	ok	apis::socket_l::CmdSocketClient::otaCancelOtaReqMessage
+0x4e69c	28487	ok	apis::socket_l::CmdSocketClient::versionMessage
+0x4e974	28592	ok	apis::socket_l::CmdSocketClient::logMessage
+0x4eb04	28649	ok	apis::socket_l::CmdSocketClient::wallpaperStartMessage
+0x4f204	28903	ok	apis::socket_l::CmdSocketClient::wallpaperVerifyMessage
+0x4f28c	28922	ok	apis::socket_l::CmdSocketClient::slots_recvWallPaperVerifyAckTimeout
+0x4f418	28984	ok	apis::socket_l::CmdSocketClient::wallpaperEndMessage
+0x4f87c	29135	ok	apis::socket_l::CmdObserver::rectData
+0x4f9fc	29325	ok	std::_Sp_counted_ptr_inplace<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x4f9fe	29337	ok	std::_Sp_counted_ptr_inplace<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x4fa0c	29350	ok	std::_Sp_counted_ptr_inplace<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x4fa44	29373	ok	std::_Sp_counted_ptr_inplace<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x4fa4c	29386	ok	std::_Sp_counted_ptr_inplace<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x4fa50	29397	ok	apis::socket_l::LinkPhoneManager::disConnectPhone
+0x4fa5c	29409	ok	apis::socket_l::LinkPhoneManager::stopPhoneVerifyAckTimer
+0x4fa8c	29428	ok	apis::socket_l::LinkPhoneManager::LinkPhoneManager
+0x4fac2	29442	ok	std::__shared_ptr<apis::socket_l::CmdSocketClient,(__gnu_cxx::_Lock_policy)2>::operator=
+0x4fae8	29464	ok	apis::socket_l::LinkPhoneManager::getConnectedClientIP[abi:cxx11]
+0x4fb34	29481	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<apis::socket_l::CmdSocketClient,std::allocator<apis::socket_l::CmdSocketClient>,int&,std::__cxx11::string&>
+0x4fba8	29506	ok	apis::socket_l::LinkPhoneManager::initPhoneService
+0x4fbe4	29525	ok	apis::socket_l::LinkPhoneManager::connectPhone
+0x4fc20	29544	ok	Upgrade::CFCP_Frame_Checksum
+0x4fc3c	29566	ok	Upgrade::verifyUpdateFile
+0x4fe40	29642	ok	Upgrade::upgradeSystem
+0x502e0	29825	ok	Upgrade::upgradePack
+0x502ea	29832	ok	FUN_000502ea
+0x50316	29848	ok	QString::operator==
+0x50338	29860	ok	QString::fromStdString
+0x50348	29867	ok	QDebug::operator<<
+0x5036c	29879	ok	network::SupplicantApConfig::~SupplicantApConfig
+0x50390	29890	ok	WifiControl::WifiApP2pInfo::WifiApP2pInfo
+0x503ae	29906	ok	WifiControl::WifiApP2pInfo::~WifiApP2pInfo
+0x503c2	29914	ok	FUN_000503c2
+0x503e4	29930	ok	FUN_000503e4
+0x50406	29939	ok	WifiControlPrivate::acquireWifiNotify
+0x50408	29945	ok	WifiControlPrivate::releaseWifiNotify
+0x5040a	29951	ok	WifiControl::WifiStaInfo::~WifiStaInfo
+0x5043e	29963	ok	FUN_0005043e
+0x50460	29979	ok	FUN_00050460
+0x50482	29988	ok	WifiControl::WifiStaInfo::WifiStaInfo
+0x504e4	30015	ok	FUN_000504e4
+0x50506	30026	ok	std::vector<network::SubElement,std::allocator<network::SubElement>>::~vector
+0x5052c	30044	ok	network::SoftapConfig::SoftapConfig
+0x50648	30087	ok	network::SoftapConfig::~SoftapConfig
+0x50684	30101	ok	WifiControl::WifiStaInfo::operator=
+0x506d6	30115	ok	QList<WifiControl::WifiStaInfo>::~QList
+0x506ec	30128	ok	std::_Vector_base<char,std::allocator<char>>::~_Vector_base
+0x506fc	30139	ok	QList<QString>::operator[]
+0x50764	30172	ok	std::vector<network::SubElement,std::allocator<network::SubElement>>::_M_realloc_insert<network::SubElement_const&>
+0x50894	30253	ok	QList<WifiControl::WifiApP2pInfo>::~QList
+0x508aa	30266	ok	QList<WifiControl::WifiStaInfo>::node_copy
+0x5090a	30285	ok	QList<WifiControl::WifiStaInfo>::QList
+0x50964	30305	ok	std::vector<char,std::allocator<char>>::_M_realloc_insert<char_const&>
+0x509f8	30364	ok	std::vector<char,std::allocator<char>>::push_back
+0x50a1c	30431	ok	WifiControlPrivate::transStrToUtf8String
+0x50c68	30543	ok	WifiControlPrivate::hexToUtf8String
+0x50d0a	30590	ok	QMapNode<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::destroySubTree
+0x50d2e	30608	ok	QMapData<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::destroy
+0x50d4e	30623	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::~QMap
+0x50d64	30638	ok	QMapNode<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::destroySubTree
+0x50d88	30656	ok	QMapData<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::destroy
+0x50da8	30671	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::~QMap
+0x50dc0	30686	ok	WifiControlPrivate::~WifiControlPrivate
+0x50e30	30707	ok	WifiControlPrivate::~WifiControlPrivate
+0x50e38	30714	ok	WifiControlPrivate::~WifiControlPrivate
+0x50e40	30721	ok	WifiControlPrivate::~WifiControlPrivate
+0x50e48	30728	ok	WifiControlPrivate::~WifiControlPrivate
+0x50e50	30735	ok	WifiControlPrivate::~WifiControlPrivate
+0x50e58	30742	ok	WifiControlPrivate::~WifiControlPrivate
+0x50e6a	30750	ok	WifiControlPrivate::~WifiControlPrivate
+0x50e72	30757	ok	WifiControlPrivate::~WifiControlPrivate
+0x50e7a	30764	ok	WifiControlPrivate::~WifiControlPrivate
+0x50e82	30771	ok	WifiControlPrivate::~WifiControlPrivate
+0x50e8a	30778	ok	WifiControlPrivate::~WifiControlPrivate
+0x50e92	30785	ok	QMapData<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::createNode
+0x50efe	30798	ok	QList<WifiControl::WifiStaInfo>::detach_helper_grow
+0x50fc0	30827	ok	QList<WifiControl::WifiStaInfo>::prepend
+0x5101a	30844	ok	QList<WifiControl::WifiStaInfo>::append
+0x51076	30861	ok	QString::toStdString[abi:cxx11]
+0x510b4	30874	ok	FUN_000510b4
+0x510e0	30892	ok	std::operator<
+0x510ea	30901	ok	QMapData<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::findNode
+0x5112c	30934	ok	QMapData<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::findNode
+0x5116e	30967	ok	QMapNode<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::copy
+0x511d6	31011	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::detach
+0x51220	31044	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::insert
+0x512ac	31092	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::operator[]
+0x51300	31113	ok	WifiControlPrivate::staReset
+0x51340	31137	ok	WifiControlPrivate::clearStationMap
+0x513cc	31177	ok	QList<WifiControl::WifiApP2pInfo>::node_copy
+0x51420	31196	ok	QList<WifiControl::WifiApP2pInfo>::QList
+0x5147a	31216	ok	QMapData<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::createNode
+0x514e6	31229	ok	QMapNode<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::copy
+0x5154e	31273	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::detach
+0x51598	31306	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::insert
+0x51624	31354	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::operator[]
+0x51678	31375	ok	QList<WifiControl::WifiApP2pInfo>::detach_helper
+0x516d4	31398	ok	QList<WifiControl::WifiApP2pInfo>::operator[]
+0x516f6	31408	ok	QList<WifiControl::WifiApP2pInfo>::detach_helper_grow
+0x517b8	31437	ok	QList<WifiControl::WifiApP2pInfo>::append
+0x51820	31458	ok	QList<WifiControl::WifiStaInfo>::detach_helper
+0x5187c	31481	ok	QList<WifiControl::WifiStaInfo>::detach
+0x5188c	31491	ok	QList<WifiControl::WifiStaInfo>::removeAt
+0x518cc	31510	ok	QList<WifiControl::WifiStaInfo>::operator[]
+0x518e4	31518	ok	WifiControlPrivate::getIpAddress
+0x51938	31543	ok	WifiControlPrivate::initAccessoryName
+0x51a18	31582	ok	WifiControlPrivate::WifiControlPrivate
+0x51b9c	31637	ok	WifiControlPrivate::initWifiAPconfig
+0x51f88	31798	ok	WifiControlPrivate::initSupplicantAPconfig
+0x52394	31956	ok	WifiControlPrivate::getServiceState
+0x5243c	31999	ok	WifiControlPrivate::initWifiState
+0x5268c	32107	ok	WifiControlPrivate::up
+0x52710	32133	ok	WifiControlPrivate::up
+0x52718	32140	ok	WifiControlPrivate::down
+0x5279c	32166	ok	WifiControlPrivate::down
+0x527a4	32173	ok	WifiControlPrivate::findDevicesMap
+0x5286c	32227	ok	WifiControlPrivate::updateApP2pInfo
+0x529d4	32300	ok	WifiControlPrivate::onNetlinkEvent
+0x52c28	32402	ok	WifiControlPrivate::onNetlinkEvent
+0x52c30	32410	ok	WifiControlPrivate::onWifiApEvent
+0x52d58	32462	ok	WifiControlPrivate::onWifiApEvent
+0x52d60	32470	ok	WifiControlPrivate::onWifiP2pEvent
+0x52fd4	32572	ok	WifiControlPrivate::onWifiP2pEvent
+0x52fdc	32580	ok	WifiControlPrivate::disable
+0x53288	32696	ok	WifiControlPrivate::enableWifiState
+0x5385c	32903	ok	WifiControlPrivate::attach
+0x53938	32943	ok	WifiControlPrivate::attach
+0x53940	32950	ok	WifiControlPrivate::detach
+0x53a14	32985	ok	WifiControlPrivate::detach
+0x53a1c	32992	ok	WifiControlPrivate::enable
+0x53da4	33145	ok	WifiControlPrivate::setWifiApAttribute
+0x53f9c	33236	ok	WifiControlPrivate::getWifiApAttribute
+0x54064	33278	ok	WifiControlPrivate::channelTurnFrequency
+0x54178	33325	ok	WifiControlPrivate::setSupplicantApAttribute
+0x542e4	33391	ok	WifiControlPrivate::getSupplicantApAttribute
+0x543ac	33434	ok	WifiControlPrivate::findStationMap
+0x54474	33488	ok	WifiControlPrivate::findStationMap
+0x5453c	33540	ok	WifiControlPrivate::clearPasswordStationMap
+0x5461c	33596	ok	WifiControlPrivate::upatedStationNetwork
+0x54b90	33872	ok	WifiControlPrivate::staScan
+0x54c68	33913	ok	WifiControlPrivate::staConnect
+0x54dac	33982	ok	WifiControlPrivate::staDisconnect
+0x54e84	34023	ok	WifiControlPrivate::staIgnoreNetwork
+0x54f60	34066	ok	WifiControlPrivate::scanStationNetwork
+0x554d8	34313	ok	WifiControlPrivate::onWifiStaEvent
+0x56578	34908	ok	WifiControlPrivate::onWifiStaEvent
+0x56580	34916	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Destruct
+0x56584	34923	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Construct
+0x5659e	34938	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiType,true>::Destruct
+0x565a0	34945	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiType,true>::Construct
+0x565a8	34955	ok	WifiStaListener::~WifiStaListener
+0x565aa	34961	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiType,true>::Create
+0x565c4	34977	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiType,true>::Delete
+0x565cc	34987	ok	WifiStaListener::~WifiStaListener
+0x565d8	34994	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Delete
+0x565ee	35005	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Create
+0x56622	35024	ok	QtPrivate::QSlotObject<void(WifiControl::*)(),QtPrivate::List<>,void>::impl
+0x5667e	35069	ok	WifiControl::staScan
+0x56684	35078	ok	WifiControl::staConnect
+0x5668a	35085	ok	WifiControl::staDisconnect
+0x56690	35092	ok	WifiControl::setWifiStateChanged
+0x56694	35099	ok	WifiControl::staIgnoreNetwork
+0x5669a	35106	ok	WifiControl::find_ssid_exit
+0x566c2	35125	ok	WifiControl::change_wifi_info_connect_state
+0x566e0	35140	ok	WifiControl::change_wifi_info_connect_state_byname
+0x56710	35159	ok	FUN_00056710
+0x56748	35180	ok	QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(WifiControl::*)()>
+0x567a4	35202	ok	QScopedPointerDeleter<WifiControlPrivate>::cleanup
+0x567ae	35214	ok	QMapData<std::__cxx11::string,WifiControl::WifiType>::createNode
+0x567f2	35226	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<WifiControl::WifiStaInfo>,true>::Destruct
+0x567f6	35234	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<WifiControl::WifiStaInfo>,true>::Delete
+0x5680c	35246	ok	QMapNode<std::__cxx11::string,WifiControl::WifiType>::destroySubTree
+0x56828	35262	ok	QMapData<std::__cxx11::string,WifiControl::WifiType>::destroy
+0x56848	35277	ok	QMap<std::__cxx11::string,WifiControl::WifiType>::~QMap
+0x56860	35292	ok	WifiControl::~WifiControl
+0x568b8	35308	ok	WifiControl::~WifiControl
+0x568ca	35316	ok	QMapData<std::__cxx11::string,WifiControl::WifiType>::findNode
+0x5690c	35349	ok	FUN_0005690c
+0x56930	35360	ok	WifiControl::WifiControl
+0x56ba0	35464	ok	WifiControl::getInstance
+0x56bd4	35477	ok	WifiControl::getCurrentWifiState
+0x56c10	35496	ok	WifiControl::startStaWifi
+0x56d1c	35544	ok	WifiControl::stopStaWifi
+0x56d98	35569	ok	WifiControl::slots_refresh_scan
+0x56dd8	35587	ok	QMapNode<std::__cxx11::string,WifiControl::WifiType>::copy
+0x56e40	35630	ok	QMap<std::__cxx11::string,WifiControl::WifiType>::insert
+0x56eec	35691	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<WifiControl::WifiStaInfo>,true>::Construct
+0x56f10	35704	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<WifiControl::WifiStaInfo>,true>::Create
+0x56f4c	35722	ok	QMap<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::detach_helper
+0x56fa0	35760	ok	WifiControl::enable
+0x56fe4	35779	ok	WifiControl::disable
+0x57024	35796	ok	WifiControl::getWifiApAttribute
+0x57074	35814	ok	WifiControl::setWifiApAttribute
+0x570c4	35832	ok	WifiControl::getSupplicantApAttribute
+0x57114	35851	ok	WifiControl::setSupplicantApAttribute
+0x57164	35870	ok	WifiControl::getIpAddress
+0x571b4	35888	ok	WifiControl::getWifiPassword
+0x572d4	35936	ok	WifiControl::getWifiname
+0x573f4	35984	ok	WifiControl::setWifiState
+0x574ac	36029	ok	WifiControl::getWifiMacAddr
+0x57554	36058	ok	WifiControl::getWifiState
+0x576cc	36127	ok	WifiControl::setWifiPassword
+0x578a8	36210	ok	WifiControl::setWifiChannel
+0x57aa4	36285	ok	WifiControl::initWifiChangeListener
+0x57b94	36325	ok	WifiControl::emitWifiState
+0x57c2c	36364	ok	WifiControl::slotsGetWifiState
+0x57ce0	36404	ok	WifiStaListener::onWifiStaEvent
+0x57d90	36440	ok	WifiControl::set_save_wifi_info_to_sys
+0x58020	36539	ok	WifiControl::get_save_wifi_info_from_sys
+0x58594	36787	ok	WifiControl::setStaState
+0x585c4	36819	ok	WifiControl::set_save_wifi_info
+0x58784	36905	ok	WifiControl::get_save_wifi_info
+0x589c0	36994	ok	WifiControl::remove_save_wifi_info_by_index
+0x58ce8	37109	ok	WifiControl::remove_all_save_wifi_info
+0x58dc0	37144	ok	WifiControl::update_connected_wifi_info_signal
+0x58fb4	37235	ok	BT936Control::metaObject
+0x58fdc	37247	ok	BT936Control::ATResponseERR
+0x58ffc	37254	ok	BT936Control::ATResponseScan
+0x59028	37266	ok	BT936Control::ATResponseName
+0x59054	37278	ok	BT936Control::ATResponseBLEName
+0x59080	37290	ok	BT936Control::ATResponseVersion
+0x590ac	37302	ok	BT936Control::ATResponseAddr
+0x590d8	37314	ok	BT936Control::ATResponseBLEAddr
+0x59104	37326	ok	BT936Control::ATResponsePairList
+0x59130	37338	ok	BT936Control::ATResponseStatus
+0x59160	37352	ok	BT936Control::ATResponseProfile
+0x59190	37366	ok	BT936Control::ATResponsePIN
+0x591bc	37378	ok	BT936Control::ATResponsePairMode
+0x591ec	37392	ok	BT936Control::ATResponseDiscoverMode
+0x5921c	37406	ok	BT936Control::ATResponseConnMode
+0x5924c	37420	ok	BT936Control::ATResponseHFPStatus
+0x59278	37432	ok	BT936Control::ATResponseA2DPStatus
+0x592a4	37444	ok	BT936Control::ATResponseAVRCPStatus
+0x592d4	37458	ok	BT936Control::ATResponseDeviceAddrName
+0x59300	37470	ok	BT936Control::ATResponseMusicStatus
+0x59330	37484	ok	BT936Control::ATResponseConnectionStatus
+0x59360	37494	ok	BT936Control::ATResponseEnableStatus
+0x59390	37508	ok	BT936Control::ATResponseAutoConnectStatus
+0x593bc	37520	ok	BT936Control::ATResponseCallingStatus
+0x593ec	37534	ok	BT936Control::ATResponseBatteryStatus
+0x59418	37546	ok	BT936Control::ATResponsePairListCount
+0x59448	37560	ok	BT936Control::ATResponseA2dpStreamStatus
+0x59478	37574	ok	BT936Control::ATResponseOTAMode
+0x594a8	37588	ok	BT936Control::ATResponsePrimaryDevice
+0x594d8	37598	ok	BT936Control::ATResponseATEMode
+0x59508	37612	ok	BT936Control::ATResponseSetVolume
+0x59538	37626	ok	FUN_00059538
+0x59a4c	37848	ok	BT936Control::qt_metacast
+0x59a7c	37866	ok	BT936Control::qt_metacall
+0x59ab8	37894	ok	OTAControl::metaObject
+0x59ae0	37906	ok	OTAControl::regDevSuccess
+0x59b00	37913	ok	OTAControl::regDevFailed
+0x59b20	37920	ok	OTAControl::downloadFailed
+0x59b40	37927	ok	OTAControl::reportDownloadState
+0x59b70	37941	ok	OTAControl::reportVersion
+0x59ba0	37955	ok	OTAControl::reportDownloadProgress
+0x59bd0	37969	ok	OTAControl::checkingUpdate
+0x59bf0	37976	ok	OTAControl::updateInfo
+0x59c1c	37988	ok	OTAControl::updateVersion
+0x59c48	38000	ok	OTAControl::noRegister
+0x59c7c	38010	ok	OTAControl::noRegisterDevice
+0x59cb0	38020	ok	OTAControl::ota_startUnZIP
+0x59cd0	38027	ok	OTAControl::ota_errorUnZIP
+0x59cf0	38034	ok	OTAControl::ota_finishedUnZIP
+0x59d10	38041	ok	OTAControl::start_upgrade
+0x59d30	38048	ok	FUN_00059d30
+0x59f94	38173	ok	OTAControl::qt_metacast
+0x59fc4	38191	ok	OTAControl::qt_metacall
+0x5a000	38219	ok	DisplayControl::metaObject
+0x5a028	38231	ok	DisplayControl::fullScreenChanged
+0x5a058	38244	ok	DisplayControl::videoBrightnessChanged
+0x5a088	38258	ok	DisplayControl::videoContrastChanged
+0x5a0b8	38272	ok	DisplayControl::videoHueChanged
+0x5a0e8	38286	ok	DisplayControl::videoSaturationChanged
+0x5a118	38300	ok	DisplayControl::panelBrightnessChanged
+0x5a148	38314	ok	DisplayControl::panelContrastChanged
+0x5a178	38328	ok	DisplayControl::panelHueChanged
+0x5a1a8	38342	ok	DisplayControl::panelSaturationChanged
+0x5a1d8	38352	ok	DisplayControl::nativeSizeChanged
+0x5a1f8	38359	ok	DisplayControl::mainDispModeChanged
+0x5a228	38373	ok	DisplayControl::secondDispModeChanged
+0x5a258	38387	ok	FUN_0005a258
+0x5a420	38477	ok	DisplayControl::qt_metacast
+0x5a450	38495	ok	DisplayControl::qt_metacall
+0x5a48c	38523	ok	CfcpControl::metaObject
+0x5a4b4	38535	ok	CfcpControl::sendIntVehiclePropValue
+0x5a4f0	38558	ok	CfcpControl::sendIntVectorVehiclePropValue
+0x5a530	38585	ok	CfcpControl::sendBytesVehiclePropValue
+0x5a570	38612	ok	CfcpControl::sendStringVehiclePropValue
+0x5a5b0	38639	ok	FUN_0005a5b0
+0x5a778	38758	ok	CfcpControl::qt_metacast
+0x5a7a8	38776	ok	CfcpControl::qt_metacall
+0x5a7e4	38804	ok	PlatformControl::metaObject
+0x5a80c	38816	ok	PlatformControl::ChecksumVerified
+0x5a874	38830	ok	PlatformControl::qt_metacast
+0x5a8a0	38848	ok	PlatformControl::qt_metacall
+0x5a8d8	38875	ok	AudioControl::metaObject
+0x5a900	38887	ok	AudioControl::qt_metacast
+0x5a92c	38905	ok	AudioControl::qt_metacall
+0x5a930	38912	ok	apis::socket_l::CmdSocketClient::metaObject
+0x5a958	38924	ok	apis::socket_l::CmdSocketClient::qt_metacast
+0x5a988	38943	ok	apis::socket_l::CmdSocketClient::signalStartOta
+0x5a9b4	38957	ok	apis::socket_l::CmdSocketClient::signalDownloadProgress
+0x5a9e4	38972	ok	apis::socket_l::CmdSocketClient::signalPreprareTransferData
+0x5aa14	38987	ok	apis::socket_l::CmdSocketClient::signalTransferDataProgress
+0x5aa44	39002	ok	apis::socket_l::CmdSocketClient::signalStartVerifyDownloadMd5File
+0x5aa64	39010	ok	apis::socket_l::CmdSocketClient::signalFinishedVerifyDownloadMd5File
+0x5aa94	39026	ok	apis::socket_l::CmdSocketClient::signalStartUnzip
+0x5aab4	39033	ok	apis::socket_l::CmdSocketClient::signalFinishedUnzip
+0x5aae4	39048	ok	apis::socket_l::CmdSocketClient::signalStartVerifyPackBinFile
+0x5ab04	39055	ok	apis::socket_l::CmdSocketClient::signalFinishedVerifyPackBinFile
+0x5ab34	39070	ok	apis::socket_l::CmdSocketClient::signalWifiDisconnected
+0x5ab54	39077	ok	apis::socket_l::CmdSocketClient::signalCancelOtaReq
+0x5ab74	39084	ok	apis::socket_l::CmdSocketClient::signalStartWallpaper
+0x5aba4	39099	ok	apis::socket_l::CmdSocketClient::signalUseWallpaper
+0x5abd0	39112	ok	FUN_0005abd0
+0x5ae2c	39257	ok	apis::socket_l::CmdSocketClient::qt_metacall
+0x5ae68	39286	ok	apis::socket_l::CmdSocketClient::~CmdSocketClient
+0x5aed8	39304	ok	apis::socket_l::CmdSocketClient::~CmdSocketClient
+0x5aeec	39313	ok	WifiControl::metaObject
+0x5af14	39325	ok	WifiControl::wifiApAttrChanged
+0x5af34	39332	ok	WifiControl::wifiTypeEnabled
+0x5af64	39342	ok	WifiControl::sigGetWifiMacAddr
+0x5af94	39352	ok	WifiControl::staUpateNetworks
+0x5afc0	39367	ok	WifiControl::staScanComplete
+0x5aff4	39377	ok	WifiControl::staConnComplete
+0x5b02c	39396	ok	WifiControl::apP2pNetlinkEvent
+0x5b058	39411	ok	WifiControl::sigWifiStateChanged
+0x5b090	39429	ok	WifiControl::sigWifiApStaStateChanged
+0x5b0c8	39447	ok	FUN_0005b0c8
+0x5b2a4	39541	ok	WifiControl::qt_metacast
+0x5b2d4	39559	ok	WifiControl::qt_metacall
+0x5b310	39587	ok	_DT_FINI
+0x180000		external	<EXTERNAL>::QListData::realloc
+0x180004		external	<EXTERNAL>::QVariant::QVariant
+0x180008		external	<EXTERNAL>::MCUCOMModule::sendCustomWallpaperUsedStatusResp
+0x18000c		external	<EXTERNAL>::QThread::event
+0x180010		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x180014		external	<EXTERNAL>::QString::indexOf
+0x180018		external	<EXTERNAL>::curl_easy_perform
+0x18001c		external	<EXTERNAL>::QFileDevice::close
+0x180020		external	<EXTERNAL>::QCryptographicHash::addData
+0x180024		external	<EXTERNAL>::curl_easy_getinfo
+0x180028		external	<EXTERNAL>::round
+0x18002c		external	libgcc_s.so.1::__aeabi_uldivmod
+0x180030		external	<EXTERNAL>::QListData::erase
+0x180034		external	<EXTERNAL>::rand
+0x180038		external	<EXTERNAL>::cfmakeraw
+0x18003c		external	<EXTERNAL>::QString::toLocal8Bit_helper
+0x180040		external	<EXTERNAL>::pthread_detach
+0x180044		external	<EXTERNAL>::DataSaveControl::saveSettingData
+0x180048		external	<EXTERNAL>::getpid
+0x18004c		external	<EXTERNAL>::aiot_sysdep_set_portfile
+0x180050		external	<EXTERNAL>::fts64_close
+0x180054		external	<EXTERNAL>::QCryptographicHash::result
+0x180058		external	<EXTERNAL>::QListData::remove
+0x18005c		external	<EXTERNAL>::gettimeofday
+0x180060		external	<EXTERNAL>::QString::toUtf8_helper
+0x180064		external	<EXTERNAL>::QMetaObject::activate
+0x180068		external	<EXTERNAL>::__cxa_pure_virtual
+0x18006c		external	<EXTERNAL>::aiot_bootstrap_setopt
+0x180070		external	<EXTERNAL>::QByteArray::clear
+0x180078		external	<EXTERNAL>::QByteArray::toHex
+0x18007c		external	<EXTERNAL>::QByteArray::resize
+0x180080		external	<EXTERNAL>::QString::split
+0x180084		external	<EXTERNAL>::QObject::eventFilter
+0x180088		external	<EXTERNAL>::QTimer::start
+0x18008c		external	<EXTERNAL>::cfsetospeed
+0x180090		external	<EXTERNAL>::QObject::childEvent
+0x180094		external	<EXTERNAL>::QTimer::setInterval
+0x180098		external	<EXTERNAL>::getsockopt
+0x18009c		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x1800a0		external	<EXTERNAL>::std::ifstream::~ifstream
+0x1800a4		external	<EXTERNAL>::audio::SPAudioSetting::createVolume
+0x1800a8		external	<EXTERNAL>::__system_properties_init
+0x1800ac		external	<EXTERNAL>::strcasecmp
+0x1800b0		external	<EXTERNAL>::aiot_ota_setopt
+0x1800b4		external	<EXTERNAL>::QDateTime::~QDateTime
+0x1800b8		external	<EXTERNAL>::neb::CJsonObject::CJsonObject
+0x1800bc		external	<EXTERNAL>::QMapDataBase::freeData
+0x1800c0		external	<EXTERNAL>::strtol
+0x1800c4		external	<EXTERNAL>::QHashData::allocateNode
+0x1800cc		external	<EXTERNAL>::aiot_bootstrap_recv
+0x1800d0		external	<EXTERNAL>::curl_easy_init
+0x1800d4		external	<EXTERNAL>::free
+0x1800d8		external	<EXTERNAL>::spnetwork::SPWifiManager::create
+0x1800dc		external	<EXTERNAL>::QTextStream::operator<<
+0x1800e0		external	<EXTERNAL>::inet_pton
+0x1800e4		external	<EXTERNAL>::QString::replace
+0x1800e8		external	<EXTERNAL>::OTAControl::reconnect_mqtt_timeout
+0x1800ec		external	<EXTERNAL>::std::operator<<
+0x1800f0		external	<EXTERNAL>::QObject::qt_metacall
+0x1800f4		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x1800f8		external	<EXTERNAL>::neb::CJsonObject::ToString[abi:cxx11]
+0x1800fc		external	<EXTERNAL>::aiot_mqtt_process
+0x180100		external	<EXTERNAL>::curl_easy_strerror
+0x180104		external	<EXTERNAL>::QTextStream::operator<<
+0x180108		external	<EXTERNAL>::QSemaphore::QSemaphore
+0x18010c		external	<EXTERNAL>::__cxa_rethrow
+0x180110		external	<EXTERNAL>::QMutex::QMutex
+0x180114		external	<EXTERNAL>::__gxx_personality_v0
+0x180118		external	<EXTERNAL>::curl_slist_append
+0x18011c		external	libgcc_s.so.1::__aeabi_uidivmod
+0x180120		external	<EXTERNAL>::aiot_mqtt_disconnect
+0x180124		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x180128		external	<EXTERNAL>::QCryptographicHash::~QCryptographicHash
+0x18012c		external	<EXTERNAL>::QString::arg
+0x180130		external	<EXTERNAL>::QRegExp::~QRegExp
+0x180134		external	<EXTERNAL>::operator.new[]
+0x180138		external	<EXTERNAL>::QDateTime::currentDateTime
+0x18013c		external	<EXTERNAL>::QMessageLogger::debug
+0x180140		external	<EXTERNAL>::neb::CJsonObject::Get
+0x180144		external	<EXTERNAL>::inet_ntop
+0x180148		external	<EXTERNAL>::QThread::qt_metacast
+0x18014c		external	<EXTERNAL>::std::ios_base::Init::Init
+0x180150		external	<EXTERNAL>::std::__cxx11::string::substr
+0x180154		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x180158		external	<EXTERNAL>::QThread::qt_metacall
+0x18015c		external	<EXTERNAL>::QObject::disconnectNotify
+0x180160		external	<EXTERNAL>::printf
+0x180164		external	<EXTERNAL>::QString::toInt
+0x180168		external	<EXTERNAL>::strerror
+0x18016c		external	<EXTERNAL>::network_pps::NetEventSubscriber::self
+0x180170		external	<EXTERNAL>::QJsonValue::type
+0x180178		external	<EXTERNAL>::spnetwork::SPNetworkManager::create
+0x18017c		external	<EXTERNAL>::aiot_bootstrap_init
+0x180180		external	<EXTERNAL>::QString::left
+0x180184		external	<EXTERNAL>::QListData::detach
+0x180188		external	<EXTERNAL>::std::__throw_bad_alloc
+0x18018c		external	<EXTERNAL>::aiot_bootstrap_deinit
+0x180190		external	<EXTERNAL>::puts
+0x180194		external	<EXTERNAL>::QTextStream::operator<<
+0x180198		external	<EXTERNAL>::std::_Rb_tree_increment
+0x18019c		external	<EXTERNAL>::strtok
+0x1801a0		external	<EXTERNAL>::aiot_mqtt_setopt
+0x1801a4		external	<EXTERNAL>::audio::SPAudioSetting::createApp
+0x1801a8		external	<EXTERNAL>::std::__cxx11::string::at
+0x1801ac		external	<EXTERNAL>::QProcessEnvironment::~QProcessEnvironment
+0x1801b0		external	<EXTERNAL>::atoi
+0x1801b4		external	<EXTERNAL>::QTextStream::operator<<
+0x1801b8		external	<EXTERNAL>::QVariant::~QVariant
+0x1801bc		external	<EXTERNAL>::std::__throw_out_of_range
+0x1801c0		external	<EXTERNAL>::QFile::~QFile
+0x1801c4		external	<EXTERNAL>::aiot_mqtt_recv
+0x1801c8		external	<EXTERNAL>::QString::fromAscii_helper
+0x1801cc		external	<EXTERNAL>::std::thread::join
+0x1801d0		external	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x1801d4		external	<EXTERNAL>::std::istream::seekg
+0x1801d8		external	<EXTERNAL>::QMessageLogger::debug
+0x1801dc		external	<EXTERNAL>::QJsonValue::toString
+0x1801e0		external	<EXTERNAL>::execl
+0x1801e4		external	<EXTERNAL>::QObject::customEvent
+0x1801e8		external	<EXTERNAL>::operator.delete
+0x1801ec		external	<EXTERNAL>::QJsonValue::toObject
+0x1801f0		external	<EXTERNAL>::nanosleep
+0x1801f4		external	<EXTERNAL>::std::type_info::operator==
+0x1801f8		external	<EXTERNAL>::memset
+0x1801fc		external	<EXTERNAL>::__aeabi_atexit
+0x180200		external	<EXTERNAL>::pthread_self
+0x180204		external	<EXTERNAL>::aiot_mqtt_init
+0x180208		external	<EXTERNAL>::QTextStream::readLine
+0x18020c		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x180210		external	<EXTERNAL>::std::istream::read
+0x180214		external	<EXTERNAL>::recv
+0x180218		external	<EXTERNAL>::aiot_state_set_logcb
+0x18021c		external	<EXTERNAL>::QString::startsWith
+0x180220		external	<EXTERNAL>::QMapDataBase::freeNodeAndRebalance
+0x180224		external	<EXTERNAL>::statfs64
+0x180228		external	<EXTERNAL>::cfsetispeed
+0x18022c		external	<EXTERNAL>::listen
+0x180230		external	<EXTERNAL>::std::__cxx11::string::string
+0x180234		external	<EXTERNAL>::snprintf
+0x180238		external	<EXTERNAL>::QObject::timerEvent
+0x18023c		external	<EXTERNAL>::QArrayData::deallocate
+0x180240		external	<EXTERNAL>::close
+0x180244		external	<EXTERNAL>::QTextStream::~QTextStream
+0x180248		external	<EXTERNAL>::QHashData::rehash
+0x180250		external	<EXTERNAL>::MD5_Final
+0x180254		external	<EXTERNAL>::read
+0x180258		external	<EXTERNAL>::QThread::QThread
+0x18025c		external	<EXTERNAL>::QString::toLatin1_helper
+0x180260		external	<EXTERNAL>::QTextStream::operator<<
+0x180264		external	<EXTERNAL>::aiot_download_report_progress
+0x180268		external	<EXTERNAL>::QIODevice::readAll
+0x18026c		external	<EXTERNAL>::QHashData::nextNode
+0x180270		external	<EXTERNAL>::MCUCOMModule::mcucom_get_vehicle_info2
+0x180274		external	<EXTERNAL>::QSemaphore::~QSemaphore
+0x180278		external	<EXTERNAL>::aiot_mqtt_connect
+0x180280		external	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x180284		external	<EXTERNAL>::memmove
+0x180288		external	<EXTERNAL>::audio::SPAudioSetting::createMixer
+0x18028c		external	<EXTERNAL>::aiot_ota_report_version
+0x180290		external	<EXTERNAL>::aiot_ota_init
+0x180294		external	<EXTERNAL>::aiot_bootstrap_send_request
+0x180298		external	<EXTERNAL>::QTimer::QTimer
+0x18029c		external	<EXTERNAL>::std::terminate
+0x1802a0		external	<EXTERNAL>::neb::CJsonObject::~CJsonObject
+0x1802a4		external	<EXTERNAL>::ioctl
+0x1802a8		external	<EXTERNAL>::tcflush
+0x1802ac		external	<EXTERNAL>::neb::CJsonObject::Get
+0x1802b0		external	<EXTERNAL>::std::ostream::_M_insert<long_long>
+0x1802b4		external	<EXTERNAL>::system
+0x1802b8		external	<EXTERNAL>::realloc
+0x1802bc		external	<EXTERNAL>::spplfctrl::SPPlatformControl::GetInstance
+0x1802c0		external	<EXTERNAL>::QString::mid
+0x1802c4		external	<EXTERNAL>::strcpy
+0x1802c8		external	<EXTERNAL>::QTextStream::operator<<
+0x1802d0		external	<EXTERNAL>::std::__cxx11::string::find
+0x1802d4		external	<EXTERNAL>::QString::chop
+0x1802d8		external	<EXTERNAL>::open64
+0x1802dc		external	<EXTERNAL>::curl_easy_cleanup
+0x1802e0		external	<EXTERNAL>::QString::endsWith
+0x1802e4		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x1802e8		external	<EXTERNAL>::qt_message_output
+0x1802ec		external	<EXTERNAL>::aiot_download_send_request
+0x1802f0		external	<EXTERNAL>::std::__cxx11::string::append
+0x1802f4		external	<EXTERNAL>::std::istream::seekg
+0x1802f8		external	<EXTERNAL>::__pthread_key_create
+0x1802fc		external	<EXTERNAL>::fts64_read
+0x180300		external	<EXTERNAL>::QObject::metaObject
+0x180304		external	<EXTERNAL>::bind
+0x180308		external	<EXTERNAL>::waitpid
+0x18030c		external	<EXTERNAL>::QString::sprintf
+0x180310		external	<EXTERNAL>::QString::fromLatin1_helper
+0x180314		external	<EXTERNAL>::aiot_download_setopt
+0x180318		external	<EXTERNAL>::QThread::wait
+0x18031c		external	<EXTERNAL>::strcat
+0x180320		external	<EXTERNAL>::QThread::sleep
+0x180324		external	<EXTERNAL>::QTextStream::operator<<
+0x180328		external	<EXTERNAL>::std::__cxx11::string::compare
+0x180330		external	<EXTERNAL>::tcsetattr
+0x180334		external	<EXTERNAL>::aiot_mqtt_deinit
+0x180338		external	<EXTERNAL>::MCUCOMPlugin::getMCUCOMModule
+0x18033c		external	<EXTERNAL>::QObject::connectImpl
+0x180340		external	<EXTERNAL>::MD5_Init
+0x180344		external	<EXTERNAL>::std::ifstream::close
+0x180348		external	<EXTERNAL>::fork
+0x180350		external	<EXTERNAL>::std::ostream::operator<<
+0x180354		external	<EXTERNAL>::__cxa_guard_abort
+0x180358		external	<EXTERNAL>::socket
+0x18035c		external	<EXTERNAL>::QString::split
+0x180360		external	<EXTERNAL>::std::endl<char,std::char_traits<char>>
+0x180364		external	<EXTERNAL>::std::ostream::_M_insert<double>
+0x180368		external	<EXTERNAL>::access
+0x18036c		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x180370		external	<EXTERNAL>::QMetaObject::tr
+0x180374		external	<EXTERNAL>::fts64_open
+0x180378		external	<EXTERNAL>::logctrl::removeLog
+0x18037c		external	<EXTERNAL>::mkdir
+0x180380		external	<EXTERNAL>::QMutex::~QMutex
+0x18038c		external	<EXTERNAL>::curl_slist_free_all
+0x180390		external	<EXTERNAL>::logctrl::tarLog
+0x180394		external	<EXTERNAL>::__cxa_guard_acquire
+0x180398		external	<EXTERNAL>::QProcessEnvironment::systemEnvironment
+0x1803a0		external	<EXTERNAL>::MCUCOMModule::mcucom_set_common_send
+0x1803a4		external	<EXTERNAL>::strstr
+0x1803a8		external	<EXTERNAL>::android::elapsedRealtimeNano
+0x1803ac		external	<EXTERNAL>::QJsonObject::~QJsonObject
+0x1803b0		external	<EXTERNAL>::std::ios_base::Init::~Init
+0x1803b4		external	<EXTERNAL>::QJsonDocument::isObject
+0x1803b8		external	<EXTERNAL>::QFile::QFile
+0x1803bc		external	<EXTERNAL>::QString::append
+0x1803c0		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared
+0x1803c4		external	<EXTERNAL>::QString::operator=
+0x1803c8		external	<EXTERNAL>::QTimer::stop
+0x1803cc		external	<EXTERNAL>::operator.new
+0x1803d0		external	<EXTERNAL>::operator<<
+0x1803d4		external	<EXTERNAL>::QListData::dispose
+0x1803d8		external	<EXTERNAL>::hex
+0x1803dc		external	<EXTERNAL>::QTextStream::operator<<
+0x1803e0		external	<EXTERNAL>::setsockopt
+0x1803e4		external	<EXTERNAL>::std::thread::_M_start_thread
+0x1803e8		external	<EXTERNAL>::property_set
+0x1803ec		external	<EXTERNAL>::select
+0x1803f0		external	<EXTERNAL>::QTextStream::operator<<
+0x1803f4		external	<EXTERNAL>::aiot_download_init
+0x1803f8		external	<EXTERNAL>::std::__cxx11::stringbuf::str
+0x1803fc		external	<EXTERNAL>::std::__throw_invalid_argument
+0x180400		external	<EXTERNAL>::QTextStream::operator<<
+0x180404		external	<EXTERNAL>::sleep
+0x18040c		external	<EXTERNAL>::QHashData::free_helper
+0x180410		external	<EXTERNAL>::QtPrivate::QStringList_contains
+0x180414		external	libgcc_s.so.1::__aeabi_idivmod
+0x180418		external	<EXTERNAL>::QJsonValue::~QJsonValue
+0x18041c		external	<EXTERNAL>::QProcessEnvironment::value
+0x180420		external	<EXTERNAL>::QString::endsWith
+0x180424		external	<EXTERNAL>::dispctrl::SPDispControl::ReleaseInstance
+0x180428		external	<EXTERNAL>::QMutex::lock
+0x18042c		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x180430		external	<EXTERNAL>::__cxa_begin_catch
+0x180434		external	<EXTERNAL>::HMAC
+0x180438		external	<EXTERNAL>::EVP_sha1
+0x18043c		external	<EXTERNAL>::MCUCOMModule::mcucom_set_system_send
+0x180440		external	<EXTERNAL>::connect
+0x180444		external	<EXTERNAL>::property_get
+0x18044c		external	<EXTERNAL>::QObject::QObject
+0x180450		external	<EXTERNAL>::MCUCOMModule::mcucom_get_vehicle_info1
+0x180454		external	<EXTERNAL>::QThread::start
+0x180458		external	<EXTERNAL>::QMapDataBase::freeTree
+0x18045c		external	<EXTERNAL>::std::__cxx11::string::find_last_not_of
+0x180460		external	<EXTERNAL>::std::istream::tellg
+0x180464		external	<EXTERNAL>::QString::fromUtf8_helper
+0x180468		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x18046c		external	<EXTERNAL>::QThread::~QThread
+0x180470		external	<EXTERNAL>::QTextStream::QTextStream
+0x180474		external	<EXTERNAL>::neb::CJsonObject::CJsonObject
+0x180478		external	<EXTERNAL>::QTimer::start
+0x18047c		external	<EXTERNAL>::QObject::connect
+0x180480		external	<EXTERNAL>::curl_easy_setopt
+0x180484		external	libgcc_s.so.1::__aeabi_uidiv
+0x180488		external	<EXTERNAL>::QString::compare
+0x18048c		external	libgcc_s.so.1::__aeabi_idiv
+0x180494		external	<EXTERNAL>::qHash
+0x180498		external	<EXTERNAL>::setvbuf
+0x18049c		external	<EXTERNAL>::fwrite
+0x1804a0		external	<EXTERNAL>::QJsonDocument::~QJsonDocument
+0x1804a4		external	<EXTERNAL>::sincos
+0x1804a8		external	<EXTERNAL>::memcpy
+0x1804ac		external	<EXTERNAL>::std::__cxx11::string::compare
+0x1804b0		external	<EXTERNAL>::__cxa_end_catch
+0x1804b4		external	<EXTERNAL>::curl_global_init
+0x1804b8		external	<EXTERNAL>::std::__cxx11::string::~string
+0x1804bc		external	<EXTERNAL>::neb::CJsonObject::Add
+0x1804c0		external	<EXTERNAL>::__cxa_guard_release
+0x1804c4		external	<EXTERNAL>::std::operator<<
+0x1804c8		external	<EXTERNAL>::malloc
+0x1804cc		external	<EXTERNAL>::QObject::qt_metacast
+0x1804d0		external	<EXTERNAL>::QJsonDocument::fromJson
+0x1804d4		external	<EXTERNAL>::strlen
+0x1804d8		external	<EXTERNAL>::dispctrl::SPDispControl::GetInstance
+0x1804dc		external	<EXTERNAL>::QTextStream::operator<<
+0x1804e0		external	<EXTERNAL>::accept
+0x1804e4		external	<EXTERNAL>::usleep
+0x1804e8		external	<EXTERNAL>::fprintf
+0x1804ec		external	<EXTERNAL>::fclose
+0x1804f0		external	<EXTERNAL>::MCUCOMModule::mcucom_get_sysState
+0x1804f4		external	<EXTERNAL>::write
+0x1804f8		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x1804fc		external	<EXTERNAL>::QJsonObject::operator[]
+0x180500		external	<EXTERNAL>::neb::CJsonObject::Add
+0x180504		external	<EXTERNAL>::sprintf
+0x180508		external	<EXTERNAL>::QJsonDocument::object
+0x18050c		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x180514		external	<EXTERNAL>::MD5_Update
+0x180518		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x18051c		external	<EXTERNAL>::QString::compare_helper
+0x180520		external	<EXTERNAL>::fcntl64
+0x180524		external	<EXTERNAL>::spnetwork::SPWifiManager::ReleaseInstance
+0x180528		external	<EXTERNAL>::std::ostream::operator<<
+0x18052c		external	<EXTERNAL>::__dynamic_cast
+0x180534		external	<EXTERNAL>::std::__cxx11::string::assign
+0x180538		external	<EXTERNAL>::QMetaObject::normalizedType
+0x18053c		external	<EXTERNAL>::QMutex::unlock
+0x180544		external	<EXTERNAL>::QJsonValueRef::toValue
+0x180548		external	<EXTERNAL>::QString::startsWith
+0x18054c		external	<EXTERNAL>::QMetaType::registerNormalizedType
+0x180550		external	<EXTERNAL>::std::__cxx11::string::reserve
+0x180554		external	<EXTERNAL>::QTextStream::operator<<
+0x180558		external	<EXTERNAL>::QListData::prepend
+0x18055c		external	<EXTERNAL>::QMapDataBase::createNode
+0x180560		external	<EXTERNAL>::std::__throw_length_error
+0x180564		external	<EXTERNAL>::std::thread::detach
+0x180568		external	<EXTERNAL>::pthread_create
+0x18056c		external	<EXTERNAL>::strcmp
+0x180570		external	<EXTERNAL>::aiot_download_deinit
+0x180578		external	<EXTERNAL>::std::__cxx11::string::string
+0x18057c		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x180580		external	<EXTERNAL>::curl_global_cleanup
+0x180584		external	<EXTERNAL>::std::__cxx11::ostringstream::ostringstream
+0x180588		external	<EXTERNAL>::tcgetattr
+0x18058c		external	<EXTERNAL>::__errno_location
+0x180590		external	<EXTERNAL>::send
+0x180594		external	<EXTERNAL>::MCUCOMModule::mcucom_get_power_battery
+0x180598		external	<EXTERNAL>::spplfctrl::SPPlatformControl::ReleaseInstance
+0x18059c		external	<EXTERNAL>::QObject::~QObject
+0x1805a0		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x1805a4		external	<EXTERNAL>::getline
+0x1805a8		external	<EXTERNAL>::fopen64
+0x1805ac		external	<EXTERNAL>::memcmp
+0x1805b0		external	<EXTERNAL>::QRegExp::QRegExp
+0x1805b4		external	<EXTERNAL>::QThread::msleep
+0x1805b8		external	<EXTERNAL>::QTextStream::operator<<
+0x1805bc		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x1805c0		external	<EXTERNAL>::QObject::connectNotify
+0x1805c4		external	<EXTERNAL>::QThread::metaObject
+0x1805c8		external	<EXTERNAL>::__cxa_end_cleanup
+0x1805cc		external	<EXTERNAL>::QTimer::timeout
+0x1805d0		external	<EXTERNAL>::strrchr
+0x1805d4		external	<EXTERNAL>::QByteArray::reallocData
+0x1805d8		external	<EXTERNAL>::std::__cxx11::ostringstream::~ostringstream
+0x1805dc		external	<EXTERNAL>::QObject::event
+0x1805e0		external	<EXTERNAL>::QByteArray::QByteArray
+0x1805e4		external	<EXTERNAL>::QDateTime::toTime_t
+0x1805e8		external	<EXTERNAL>::QListData::detach_grow
+0x1805ec		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x1805f0		external	<EXTERNAL>::QListData::append
+0x1805f4		external	<EXTERNAL>::std::__cxx11::string::erase
+0x1805f8		external	<EXTERNAL>::operator==
+0x1805fc		external	<EXTERNAL>::std::__throw_logic_error
+0x180600		external	<EXTERNAL>::getenv
+0x180604		external	<EXTERNAL>::aiot_download_recv
+0x180608		external	<EXTERNAL>::QCryptographicHash::QCryptographicHash
+0x180610		external	<EXTERNAL>::__gmon_start__
+0x180614		external	<EXTERNAL>::QJsonObject::value
+0x180618		external	<EXTERNAL>::QString::number
+0x18061c		external	<EXTERNAL>::QHashData::detach_helper
+0x180620		external	<EXTERNAL>::QJsonObject::keys
+0x180624		external	<EXTERNAL>::std::__cxx11::string::append
+0x180628		external	<EXTERNAL>::srand
+0x18062c		external	<EXTERNAL>::std::__cxx11::stringstream::stringstream
+0x180630		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x180634		external	<EXTERNAL>::strchr
+0x180638		external	<EXTERNAL>::std::thread::_State::~_State
+0x18063c		external	<EXTERNAL>::__cxa_finalize
+0x180640		external	<EXTERNAL>::aiot_ota_deinit
+0x180644		external	<EXTERNAL>::QTextStream::operator<<
+0x180648		external	<EXTERNAL>::QFile::open
+0x18064c		external	<EXTERNAL>::std::__cxx11::string::insert
+0x180650		external	<EXTERNAL>::QMapDataBase::createData
+0x180654		external	<EXTERNAL>::std::__cxx11::string::append
+0x180658		external	<EXTERNAL>::std::__basic_file<char>::is_open
+0x18065c		external	<EXTERNAL>::std::__cxx11::stringstream::~stringstream
+0x180660		external	<EXTERNAL>::vsnprintf
+0x180664		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x180668		external	<EXTERNAL>::std::ifstream::ifstream
+0x18066c		external	<EXTERNAL>::spappframework::ModuleManager::self

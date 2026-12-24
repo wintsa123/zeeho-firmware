@@ -1,0 +1,442 @@
+address	line	status	symbol
+0x1423c	1	ok	_DT_INIT
+0x1425c	8	ok	<EXTERNAL>::QFileDevice::close
+0x14268	15	ok	<EXTERNAL>::QIODevice::read
+0x14280	22	ok	<EXTERNAL>::QMetaObject::activate
+0x1428c	29	ok	<EXTERNAL>::QFile::~QFile
+0x142a8	36	ok	<EXTERNAL>::QAudioInputSelectorControl::QAudioInputSelectorControl
+0x142b4	45	ok	<EXTERNAL>::QString::arg
+0x142c0	52	ok	<EXTERNAL>::QMediaContainerControl::QMediaContainerControl
+0x142cc	60	ok	<EXTERNAL>::QByteArray::fromRawData
+0x142d8	67	ok	<EXTERNAL>::QIODevice::write
+0x142e4	74	ok	<EXTERNAL>::QAudioFormat::~QAudioFormat
+0x142f0	81	ok	<EXTERNAL>::QMediaRecorderControl::QMediaRecorderControl
+0x142fc	89	ok	<EXTERNAL>::QObject::qt_metacall
+0x14308	96	ok	<EXTERNAL>::QAudioDeviceInfo::operator=
+0x14314	103	ok	<EXTERNAL>::QAudioDeviceInfo::availableDevices
+0x14320	110	ok	<EXTERNAL>::QAudioEncoderSettings::setBitRate
+0x1432c	117	ok	<EXTERNAL>::QAudioInput::resume
+0x14338	124	ok	<EXTERNAL>::QAudioFormat::setByteOrder
+0x14344	131	ok	<EXTERNAL>::QMutex::QMutex
+0x14350	138	ok	<EXTERNAL>::QFileInfo::QFileInfo
+0x1435c	145	ok	<EXTERNAL>::QMediaRecorderControl::~QMediaRecorderControl
+0x14368	152	ok	<EXTERNAL>::QAudioFormat::codec
+0x14374	159	ok	<EXTERNAL>::QString::midRef
+0x14380	166	ok	<EXTERNAL>::QString::arg
+0x1438c	173	ok	<EXTERNAL>::QUrl::isRelative
+0x14398	180	ok	<EXTERNAL>::QFileInfo::isRelative
+0x143b4	187	ok	<EXTERNAL>::QAudioEncoderSettingsControl::~QAudioEncoderSettingsControl
+0x143c0	195	ok	<EXTERNAL>::QAudioEncoderSettings::codec
+0x143cc	202	ok	<EXTERNAL>::QDir::homePath
+0x143d8	209	ok	<EXTERNAL>::QMessageLogger::warning
+0x143e4	216	ok	<EXTERNAL>::QAudioEncoderSettings::channelCount
+0x143f0	223	ok	<EXTERNAL>::QListData::detach
+0x143fc	230	ok	<EXTERNAL>::QFile::setFileName
+0x14408	237	ok	<EXTERNAL>::QFileInfo::isWritable
+0x14414	244	ok	<EXTERNAL>::QAudioInputSelectorControl::~QAudioInputSelectorControl
+0x14420	252	ok	<EXTERNAL>::QUrl::QUrl
+0x1442c	259	ok	<EXTERNAL>::QUrl::~QUrl
+0x14438	266	ok	<EXTERNAL>::QAudioFormat::byteOrder
+0x14444	273	ok	<EXTERNAL>::QAudioEncoderSettings::quality
+0x14450	280	ok	<EXTERNAL>::QAudioFormat::setSampleSize
+0x1445c	287	ok	<EXTERNAL>::QString::fromAscii_helper
+0x14468	294	ok	<EXTERNAL>::QAudioFormat::setChannelCount
+0x14478	301	ok	<EXTERNAL>::operator.delete
+0x14484	308	ok	<EXTERNAL>::QAudioEncoderSettings::encodingMode
+0x14490	315	ok	<EXTERNAL>::__aeabi_atexit
+0x1449c	322	ok	<EXTERNAL>::QAudioInput::QAudioInput
+0x144a8	331	ok	<EXTERNAL>::QUrl::operator=
+0x144c4	338	ok	<EXTERNAL>::QAudioFormat::channelCount
+0x144d0	345	ok	<EXTERNAL>::QAudioInput::processedUSecs
+0x144dc	352	ok	<EXTERNAL>::QMediaAudioProbeControl::QMediaAudioProbeControl
+0x144e8	360	ok	<EXTERNAL>::QArrayData::deallocate
+0x144f4	367	ok	<EXTERNAL>::QMediaService::~QMediaService
+0x14500	374	ok	<EXTERNAL>::QAudioEncoderSettings::setEncodingMode
+0x1450c	381	ok	<EXTERNAL>::QAudioEncoderSettings::setSampleRate
+0x14518	388	ok	<EXTERNAL>::QFileDevice::writeData
+0x14524	395	ok	<EXTERNAL>::QAudioEncoderSettingsControl::QAudioEncoderSettingsControl
+0x14530	404	ok	<EXTERNAL>::QAudioDeviceInfo::isNull
+0x1453c	411	ok	<EXTERNAL>::QUrl::isLocalFile
+0x14548	418	ok	<EXTERNAL>::QDir::absoluteFilePath
+0x14554	425	ok	<EXTERNAL>::QAudioFormat::setSampleType
+0x14570	432	ok	<EXTERNAL>::QAudioDeviceInfo::~QAudioDeviceInfo
+0x1457c	439	ok	<EXTERNAL>::QAudioBuffer::QAudioBuffer
+0x14588	448	ok	<EXTERNAL>::QFile::QFile
+0x145a4	455	ok	<EXTERNAL>::QUrl::operator==
+0x145b0	462	ok	<EXTERNAL>::QDir::currentPath
+0x145dc	469	ok	<EXTERNAL>::QString::endsWith
+0x145e8	476	ok	<EXTERNAL>::QAudioDeviceInfo::QAudioDeviceInfo
+0x145f4	483	ok	<EXTERNAL>::QString::fromLatin1_helper
+0x14600	490	ok	<EXTERNAL>::QFile::size
+0x1460c	497	ok	<EXTERNAL>::QDir::filePath
+0x14618	504	ok	<EXTERNAL>::QAudioDeviceInfo::nearestFormat
+0x14634	511	ok	<EXTERNAL>::QUrl::toString
+0x14640	518	ok	<EXTERNAL>::QAudioDeviceInfo::preferredFormat
+0x1464c	525	ok	<EXTERNAL>::__aeabi_ldivmod
+0x14658	532	ok	<EXTERNAL>::QDir::tempPath
+0x14674	539	ok	<EXTERNAL>::QMetaObject::tr
+0x14680	546	ok	<EXTERNAL>::QAudioFormat::setSampleRate
+0x1468c	553	ok	<EXTERNAL>::QMutex::~QMutex
+0x14698	560	ok	<EXTERNAL>::QAudioFormat::QAudioFormat
+0x146a4	567	ok	<EXTERNAL>::__cxa_guard_acquire
+0x146b0	574	ok	<EXTERNAL>::QAudioEncoderSettings::bitRate
+0x146bc	581	ok	<EXTERNAL>::QFileInfo::~QFileInfo
+0x146c8	588	ok	<EXTERNAL>::QAudioInput::stop
+0x146e4	595	ok	<EXTERNAL>::QAudioDeviceInfo::supportedSampleRates
+0x146f0	602	ok	<EXTERNAL>::qstrcmp
+0x146fc	609	ok	<EXTERNAL>::QAudioFormat::isValid
+0x14708	616	ok	<EXTERNAL>::QString::append
+0x14714	623	ok	<EXTERNAL>::QString::operator=
+0x14720	630	ok	<EXTERNAL>::operator.new
+0x1472c	639	ok	<EXTERNAL>::QUrl::toLocalFile
+0x1473c	646	ok	<EXTERNAL>::QListData::dispose
+0x14748	653	ok	<EXTERNAL>::QUrl::isValid
+0x14754	660	ok	<EXTERNAL>::QMetaObject::invokeMethod
+0x14760	667	ok	<EXTERNAL>::QtPrivate::QStringList_contains
+0x1476c	674	ok	<EXTERNAL>::QUrl::isEmpty
+0x14778	681	ok	<EXTERNAL>::QMutex::lock
+0x14794	688	ok	<EXTERNAL>::QObject::QObject
+0x147a0	695	ok	<EXTERNAL>::QMediaServiceProviderFactoryInterface::~QMediaServiceProviderFactoryInterface
+0x147ac	704	ok	<EXTERNAL>::QObject::connect
+0x147d8	711	ok	<EXTERNAL>::QAudioEncoderSettings::QAudioEncoderSettings
+0x147e4	718	ok	<EXTERNAL>::QFileDevice::seek
+0x147f0	725	ok	<EXTERNAL>::QString::compare
+0x147fc	732	ok	<EXTERNAL>::QStringRef::toInt
+0x14808	739	ok	<EXTERNAL>::QAudioDeviceInfo::deviceName
+0x14824	746	ok	<EXTERNAL>::QString::operator==
+0x14830	753	ok	<EXTERNAL>::__cxa_guard_release
+0x1484c	760	ok	<EXTERNAL>::strlen
+0x14858	769	ok	<EXTERNAL>::QAudioFormat::sampleRate
+0x14864	776	ok	<EXTERNAL>::QAudioEncoderSettings::setCodec
+0x14870	783	ok	<EXTERNAL>::QAudioFormat::sampleSize
+0x1488c	790	ok	<EXTERNAL>::QMetaObject::normalizedType
+0x148a8	797	ok	<EXTERNAL>::QMediaContainerControl::~QMediaContainerControl
+0x148b4	804	ok	<EXTERNAL>::QMetaType::registerNormalizedType
+0x148c0	811	ok	<EXTERNAL>::QUrl::fromLocalFile
+0x148cc	818	ok	<EXTERNAL>::QDir::QDir
+0x148d8	825	ok	<EXTERNAL>::QDir::exists
+0x148e4	832	ok	<EXTERNAL>::strcmp
+0x148f0	841	ok	<EXTERNAL>::QAudioInput::start
+0x148fc	848	ok	<EXTERNAL>::QDir::entryList
+0x14908	855	ok	<EXTERNAL>::QAudioEncoderSettings::setChannelCount
+0x14914	862	ok	<EXTERNAL>::QObject::~QObject
+0x14920	869	ok	<EXTERNAL>::QString::compare
+0x1492c	876	ok	<EXTERNAL>::QUrl::operator!=
+0x14938	883	ok	<EXTERNAL>::QAudioBuffer::~QAudioBuffer
+0x14944	890	ok	<EXTERNAL>::QMediaService::QMediaService
+0x14950	897	ok	<EXTERNAL>::QAudioDeviceInfo::defaultInputDevice
+0x1496c	904	ok	<EXTERNAL>::QMediaAudioProbeControl::~QMediaAudioProbeControl
+0x14978	911	ok	<EXTERNAL>::QAudioFormat::QAudioFormat
+0x14984	918	ok	<EXTERNAL>::QListData::detach_grow
+0x14990	925	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x1499c	932	ok	<EXTERNAL>::QListData::append
+0x149a8	939	ok	<EXTERNAL>::operator==
+0x149b4	946	ok	<EXTERNAL>::QAudioFormat::setCodec
+0x149c0	953	ok	<EXTERNAL>::QMetaObject::cast
+0x149cc	960	ok	<EXTERNAL>::QDir::~QDir
+0x149e4	967	ok	<EXTERNAL>::QDir::QDir
+0x149f0	974	ok	<EXTERNAL>::QAudioInputSelectorControl::qt_metacall
+0x149fc	981	ok	<EXTERNAL>::QFileInfo::isDir
+0x14a08	988	ok	<EXTERNAL>::__cxa_finalize
+0x14a14	995	ok	<EXTERNAL>::QUrl::QUrl
+0x14a20	1002	ok	<EXTERNAL>::QFile::open
+0x14a40	1009	ok	<EXTERNAL>::QAudioFormat::operator=
+0x14a4c	1016	ok	<EXTERNAL>::QAudioEncoderSettings::sampleRate
+0x14a58	1023	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x14a64	1030	ok	entry
+0x14a88	1037	ok	FUN_00014a88
+0x14ab4	1043	ok	FUN_00014ab4
+0x14ae8	1049	ok	_FINI_0
+0x14b28	1060	ok	_INIT_0
+0x14b2c	1066	ok	FUN_00014b2c
+0x14b4a	1076	ok	FUN_00014b4a
+0x14b66	1090	ok	FUN_00014b66
+0x14b92	1106	ok	FUN_00014b92
+0x14c70	1121	ok	FUN_00014c70
+0x14dc4	1191	ok	FUN_00014dc4
+0x14dec	1200	ok	FUN_00014dec
+0x14dfe	1208	ok	FUN_00014dfe
+0x14ef4	1241	ok	FUN_00014ef4
+0x15040	1324	ok	FUN_00015040
+0x15088	1338	ok	FUN_00015088
+0x150aa	1356	ok	FUN_000150aa
+0x150d4	1377	ok	FUN_000150d4
+0x150ee	1389	ok	FUN_000150ee
+0x1512e	1405	ok	FUN_0001512e
+0x15144	1417	ok	FUN_00015144
+0x15184	1433	ok	FUN_00015184
+0x151fc	1462	ok	FUN_000151fc
+0x15274	1491	ok	FUN_00015274
+0x152be	1515	ok	FUN_000152be
+0x153c0	1597	ok	FUN_000153c0
+0x153ec	1613	ok	FUN_000153ec
+0x15424	1625	ok	FUN_00015424
+0x15444	1633	ok	FUN_00015444
+0x15456	1641	ok	FUN_00015456
+0x15464	1648	ok	FUN_00015464
+0x15598	1670	ok	FUN_00015598
+0x155ae	1682	ok	FUN_000155ae
+0x155e8	1702	ok	FUN_000155e8
+0x156bc	1731	ok	FUN_000156bc
+0x156dc	1739	ok	FUN_000156dc
+0x156ee	1747	ok	FUN_000156ee
+0x1588c	1754	ok	FUN_0001588c
+0x158ac	1768	ok	FUN_000158ac
+0x158bc	1776	ok	FUN_000158bc
+0x158ee	1791	ok	FUN_000158ee
+0x15928	1802	ok	FUN_00015928
+0x15948	1810	ok	FUN_00015948
+0x159fc	1846	ok	FUN_000159fc
+0x15a68	1871	ok	FUN_00015a68
+0x15ab0	1897	ok	FUN_00015ab0
+0x15b20	1922	ok	FUN_00015b20
+0x15b74	1945	ok	FUN_00015b74
+0x15c5c	1953	ok	FUN_00015c5c
+0x15c70	1964	ok	FUN_00015c70
+0x15cdc	1974	ok	FUN_00015cdc
+0x15cfc	1988	ok	FUN_00015cfc
+0x15da4	2018	ok	FUN_00015da4
+0x15db2	2025	ok	FUN_00015db2
+0x15db8	2032	ok	FUN_00015db8
+0x15df0	2049	ok	FUN_00015df0
+0x15e10	2064	ok	FUN_00015e10
+0x15e1e	2071	ok	FUN_00015e1e
+0x15ea4	2114	ok	FUN_00015ea4
+0x15ec4	2126	ok	FUN_00015ec4
+0x15f6a	2137	ok	FUN_00015f6a
+0x15f82	2158	ok	FUN_00015f82
+0x15f98	2170	ok	FUN_00015f98
+0x16086	2213	ok	FUN_00016086
+0x1608a	2242	ok	FUN_0001608a
+0x161fc	2316	ok	FUN_000161fc
+0x16344	2371	ok	FUN_00016344
+0x16744	2426	ok	FUN_00016744
+0x1677e	2608	ok	FUN_0001677e
+0x167d8	2623	ok	FUN_000167d8
+0x168b8	2631	ok	FUN_000168b8
+0x168da	2648	ok	FUN_000168da
+0x168fa	2662	ok	FUN_000168fa
+0x16914	2673	ok	FUN_00016914
+0x1692c	2685	ok	FUN_0001692c
+0x1695c	2696	ok	FUN_0001695c
+0x1696e	2704	ok	FUN_0001696e
+0x169e6	2733	ok	FUN_000169e6
+0x16a0c	2748	ok	FUN_00016a0c
+0x16b00	2764	ok	FUN_00016b00
+0x16b20	2772	ok	FUN_00016b20
+0x16b40	2780	ok	FUN_00016b40
+0x16b52	2788	ok	FUN_00016b52
+0x16d74	2864	ok	FUN_00016d74
+0x16e68	2882	ok	qt_plugin_query_metadata
+0x16e74	2888	ok	qt_plugin_instance
+0x16f18	2918	ok	FUN_00016f18
+0x16f50	2929	ok	FUN_00016f50
+0x16f78	2938	ok	FUN_00016f78
+0x16fa8	2946	ok	FUN_00016fa8
+0x16fc2	2961	ok	FUN_00016fc2
+0x16fdc	2973	ok	FUN_00016fdc
+0x16fe8	2980	ok	FUN_00016fe8
+0x17050	3018	ok	FUN_00017050
+0x17070	3032	ok	FUN_00017070
+0x17094	3046	ok	FUN_00017094
+0x170b8	3062	ok	FUN_000170b8
+0x170d8	3076	ok	FUN_000170d8
+0x170fc	3086	ok	FUN_000170fc
+0x17102	3093	ok	FUN_00017102
+0x17344	3215	ok	FUN_00017344
+0x173c2	3233	ok	FUN_000173c2
+0x173dc	3249	ok	FUN_000173dc
+0x173f6	3265	ok	FUN_000173f6
+0x17428	3281	ok	FUN_00017428
+0x174a4	3307	ok	_DT_FINI
+0x2a000		external	<EXTERNAL>::QFile::fileName
+0x2a004		external	<EXTERNAL>::QIODevice::waitForReadyRead
+0x2a008		external	<EXTERNAL>::QFileDevice::close
+0x2a00c		external	<EXTERNAL>::QIODevice::read
+0x2a014		external	<EXTERNAL>::QListData::remove
+0x2a018		external	<EXTERNAL>::QMetaObject::activate
+0x2a01c		external	<EXTERNAL>::QFile::~QFile
+0x2a024		external	<EXTERNAL>::QObject::eventFilter
+0x2a028		external	<EXTERNAL>::QMediaRecorderControl::qt_metacast
+0x2a02c		external	<EXTERNAL>::QAudioInputSelectorControl::QAudioInputSelectorControl
+0x2a030		external	<EXTERNAL>::QObject::childEvent
+0x2a034		external	<EXTERNAL>::QString::arg
+0x2a038		external	<EXTERNAL>::QMediaContainerControl::QMediaContainerControl
+0x2a03c		external	<EXTERNAL>::QByteArray::fromRawData
+0x2a040		external	<EXTERNAL>::QFile::qt_metacast
+0x2a044		external	<EXTERNAL>::QIODevice::write
+0x2a048		external	<EXTERNAL>::QAudioFormat::~QAudioFormat
+0x2a04c		external	<EXTERNAL>::QMediaRecorderControl::QMediaRecorderControl
+0x2a050		external	<EXTERNAL>::QFile::metaObject
+0x2a054		external	<EXTERNAL>::QObject::qt_metacall
+0x2a058		external	<EXTERNAL>::QAudioDeviceInfo::operator=
+0x2a05c		external	<EXTERNAL>::QAudioDeviceInfo::availableDevices
+0x2a060		external	<EXTERNAL>::QAudioEncoderSettings::setBitRate
+0x2a064		external	<EXTERNAL>::QAudioInput::resume
+0x2a068		external	<EXTERNAL>::QAudioFormat::setByteOrder
+0x2a06c		external	<EXTERNAL>::QMutex::QMutex
+0x2a070		external	<EXTERNAL>::QFileInfo::QFileInfo
+0x2a074		external	<EXTERNAL>::QMediaRecorderControl::~QMediaRecorderControl
+0x2a078		external	<EXTERNAL>::QAudioFormat::codec
+0x2a07c		external	<EXTERNAL>::QString::midRef
+0x2a080		external	<EXTERNAL>::QString::arg
+0x2a084		external	<EXTERNAL>::QFile::qt_metacall
+0x2a088		external	<EXTERNAL>::QUrl::isRelative
+0x2a090		external	<EXTERNAL>::QFileInfo::isRelative
+0x2a094		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x2a098		external	<EXTERNAL>::QObject::disconnectNotify
+0x2a09c		external	<EXTERNAL>::QAudioEncoderSettingsControl::~QAudioEncoderSettingsControl
+0x2a0a0		external	<EXTERNAL>::QAudioEncoderSettings::codec
+0x2a0a8		external	<EXTERNAL>::QDir::homePath
+0x2a0ac		external	<EXTERNAL>::QMessageLogger::warning
+0x2a0b0		external	<EXTERNAL>::QAudioEncoderSettings::channelCount
+0x2a0b4		external	<EXTERNAL>::QListData::detach
+0x2a0b8		external	<EXTERNAL>::QFile::setFileName
+0x2a0bc		external	<EXTERNAL>::QFileInfo::isWritable
+0x2a0c0		external	<EXTERNAL>::QFileDevice::readData
+0x2a0c4		external	<EXTERNAL>::QAudioInputSelectorControl::~QAudioInputSelectorControl
+0x2a0c8		external	<EXTERNAL>::QUrl::QUrl
+0x2a0cc		external	<EXTERNAL>::QUrl::~QUrl
+0x2a0d0		external	<EXTERNAL>::QAudioFormat::byteOrder
+0x2a0d4		external	<EXTERNAL>::QFile::setPermissions
+0x2a0d8		external	<EXTERNAL>::QAudioEncoderSettings::quality
+0x2a0dc		external	<EXTERNAL>::QAudioFormat::setSampleSize
+0x2a0e0		external	<EXTERNAL>::QString::fromAscii_helper
+0x2a0f4		external	<EXTERNAL>::QObject::customEvent
+0x2a0f8		external	<EXTERNAL>::QFile::permissions
+0x2a0fc		external	<EXTERNAL>::QAudioFormat::setChannelCount
+0x2a100		external	<EXTERNAL>::operator.delete
+0x2a104		external	<EXTERNAL>::QAudioEncoderSettings::encodingMode
+0x2a108		external	<EXTERNAL>::__aeabi_atexit
+0x2a110		external	<EXTERNAL>::QAudioInput::QAudioInput
+0x2a114		external	<EXTERNAL>::QUrl::operator=
+0x2a118		external	<EXTERNAL>::QFile::resize
+0x2a11c		external	<EXTERNAL>::QFileDevice::readLineData
+0x2a120		external	<EXTERNAL>::QAudioEncoderSettingsControl::qt_metacall
+0x2a124		external	<EXTERNAL>::QAudioFormat::channelCount
+0x2a128		external	<EXTERNAL>::QAudioInput::processedUSecs
+0x2a12c		external	<EXTERNAL>::QMediaAudioProbeControl::QMediaAudioProbeControl
+0x2a130		external	<EXTERNAL>::QObject::timerEvent
+0x2a134		external	<EXTERNAL>::QArrayData::deallocate
+0x2a138		external	<EXTERNAL>::QMediaService::~QMediaService
+0x2a13c		external	<EXTERNAL>::QIODevice::reset
+0x2a144		external	<EXTERNAL>::QAudioEncoderSettings::setEncodingMode
+0x2a148		external	<EXTERNAL>::QAudioEncoderSettings::setSampleRate
+0x2a14c		external	<EXTERNAL>::QFileDevice::writeData
+0x2a150		external	<EXTERNAL>::QAudioEncoderSettingsControl::QAudioEncoderSettingsControl
+0x2a158		external	<EXTERNAL>::QAudioDeviceInfo::isNull
+0x2a15c		external	<EXTERNAL>::QUrl::isLocalFile
+0x2a160		external	<EXTERNAL>::QDir::absoluteFilePath
+0x2a164		external	<EXTERNAL>::QAudioFormat::setSampleType
+0x2a168		external	<EXTERNAL>::QMediaServiceProviderPlugin::qt_metacast
+0x2a16c		external	<EXTERNAL>::QAudioDeviceInfo::~QAudioDeviceInfo
+0x2a170		external	<EXTERNAL>::QAudioBuffer::QAudioBuffer
+0x2a174		external	<EXTERNAL>::QFile::QFile
+0x2a178		external	<EXTERNAL>::QAudioInput::suspend
+0x2a17c		external	<EXTERNAL>::QUrl::operator==
+0x2a180		external	<EXTERNAL>::QDir::currentPath
+0x2a188		external	<EXTERNAL>::QAudioInputSelectorControl::qt_metacast
+0x2a18c		external	<EXTERNAL>::QMediaAudioProbeControl::qt_metacall
+0x2a194		external	<EXTERNAL>::QFileDevice::pos
+0x2a198		external	<EXTERNAL>::QString::endsWith
+0x2a19c		external	<EXTERNAL>::QAudioDeviceInfo::QAudioDeviceInfo
+0x2a1a0		external	<EXTERNAL>::QString::fromLatin1_helper
+0x2a1a4		external	<EXTERNAL>::QIODevice::bytesToWrite
+0x2a1a8		external	<EXTERNAL>::QFile::size
+0x2a1ac		external	<EXTERNAL>::QDir::filePath
+0x2a1b0		external	<EXTERNAL>::QAudioDeviceInfo::nearestFormat
+0x2a1b4		external	<EXTERNAL>::QFileDevice::atEnd
+0x2a1b8		external	<EXTERNAL>::QMediaServiceProviderPlugin::qt_metacall
+0x2a1bc		external	<EXTERNAL>::QUrl::toString
+0x2a1c0		external	<EXTERNAL>::QAudioDeviceInfo::preferredFormat
+0x2a1c4		external	<EXTERNAL>::__aeabi_ldivmod
+0x2a1c8		external	<EXTERNAL>::QDir::tempPath
+0x2a1cc		external	<EXTERNAL>::QAudioInputSelectorControl::activeInputChanged
+0x2a1d0		external	<EXTERNAL>::QMetaObject::tr
+0x2a1d8		external	<EXTERNAL>::QAudioFormat::setSampleRate
+0x2a1dc		external	<EXTERNAL>::QMutex::~QMutex
+0x2a1e0		external	<EXTERNAL>::QAudioFormat::QAudioFormat
+0x2a1e4		external	<EXTERNAL>::__cxa_guard_acquire
+0x2a1e8		external	<EXTERNAL>::QAudioEncoderSettings::bitRate
+0x2a1ec		external	<EXTERNAL>::QFileInfo::~QFileInfo
+0x2a1f0		external	<EXTERNAL>::QAudioInput::stop
+0x2a1f8		external	<EXTERNAL>::QMediaService::qt_metacall
+0x2a204		external	<EXTERNAL>::QAudioDeviceInfo::supportedSampleRates
+0x2a208		external	<EXTERNAL>::qstrcmp
+0x2a20c		external	<EXTERNAL>::QAudioFormat::isValid
+0x2a210		external	<EXTERNAL>::QString::append
+0x2a218		external	<EXTERNAL>::QString::operator=
+0x2a21c		external	<EXTERNAL>::operator.new
+0x2a220		external	<EXTERNAL>::QUrl::toLocalFile
+0x2a224		external	<EXTERNAL>::QListData::dispose
+0x2a228		external	<EXTERNAL>::QUrl::isValid
+0x2a22c		external	<EXTERNAL>::QMetaObject::invokeMethod
+0x2a230		external	<EXTERNAL>::QtPrivate::QStringList_contains
+0x2a234		external	<EXTERNAL>::QUrl::isEmpty
+0x2a238		external	<EXTERNAL>::QFileDevice::isSequential
+0x2a23c		external	<EXTERNAL>::QMutex::lock
+0x2a240		external	<EXTERNAL>::QMediaContainerControl::qt_metacall
+0x2a248		external	<EXTERNAL>::QObject::QObject
+0x2a24c		external	<EXTERNAL>::QMediaServiceProviderFactoryInterface::~QMediaServiceProviderFactoryInterface
+0x2a254		external	<EXTERNAL>::QObject::connect
+0x2a258		external	<EXTERNAL>::QMediaRecorderControl::qt_metacall
+0x2a25c		external	<EXTERNAL>::QMediaAudioProbeControl::qt_metacast
+0x2a260		external	<EXTERNAL>::QAudioEncoderSettings::QAudioEncoderSettings
+0x2a264		external	<EXTERNAL>::QFileDevice::seek
+0x2a268		external	<EXTERNAL>::QString::compare
+0x2a26c		external	<EXTERNAL>::QStringRef::toInt
+0x2a270		external	<EXTERNAL>::QAudioDeviceInfo::deviceName
+0x2a274		external	<EXTERNAL>::memcpy
+0x2a278		external	<EXTERNAL>::QString::operator==
+0x2a27c		external	<EXTERNAL>::__cxa_guard_release
+0x2a280		external	<EXTERNAL>::QObject::qt_metacast
+0x2a284		external	<EXTERNAL>::strlen
+0x2a28c		external	<EXTERNAL>::QAudioFormat::sampleRate
+0x2a294		external	<EXTERNAL>::QIODevice::waitForBytesWritten
+0x2a298		external	<EXTERNAL>::QAudioEncoderSettings::setCodec
+0x2a29c		external	<EXTERNAL>::QAudioFormat::sampleSize
+0x2a2a0		external	<EXTERNAL>::QIODevice::bytesAvailable
+0x2a2a4		external	<EXTERNAL>::QAudioEncoderSettingsControl::qt_metacast
+0x2a2a8		external	<EXTERNAL>::QMetaObject::normalizedType
+0x2a2ac		external	<EXTERNAL>::QMutex::unlock
+0x2a2b0		external	<EXTERNAL>::QMediaContainerControl::~QMediaContainerControl
+0x2a2b4		external	<EXTERNAL>::QMetaType::registerNormalizedType
+0x2a2b8		external	<EXTERNAL>::QUrl::fromLocalFile
+0x2a2bc		external	<EXTERNAL>::QDir::QDir
+0x2a2c0		external	<EXTERNAL>::QDir::exists
+0x2a2c4		external	<EXTERNAL>::strcmp
+0x2a2c8		external	<EXTERNAL>::QAudioInput::start
+0x2a2cc		external	<EXTERNAL>::QDir::entryList
+0x2a2d0		external	<EXTERNAL>::QAudioEncoderSettings::setChannelCount
+0x2a2d4		external	<EXTERNAL>::QObject::~QObject
+0x2a2d8		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2a2dc		external	<EXTERNAL>::QString::compare
+0x2a2e0		external	<EXTERNAL>::QUrl::operator!=
+0x2a2e4		external	<EXTERNAL>::QAudioBuffer::~QAudioBuffer
+0x2a2e8		external	<EXTERNAL>::QMediaService::QMediaService
+0x2a2ec		external	<EXTERNAL>::QIODevice::canReadLine
+0x2a2f0		external	<EXTERNAL>::QObject::connectNotify
+0x2a2f4		external	<EXTERNAL>::QAudioDeviceInfo::defaultInputDevice
+0x2a2f8		external	<EXTERNAL>::QObject::event
+0x2a2fc		external	<EXTERNAL>::QMediaContainerControl::qt_metacast
+0x2a300		external	<EXTERNAL>::QMediaAudioProbeControl::~QMediaAudioProbeControl
+0x2a304		external	<EXTERNAL>::QAudioFormat::QAudioFormat
+0x2a308		external	<EXTERNAL>::QListData::detach_grow
+0x2a30c		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x2a310		external	<EXTERNAL>::QListData::append
+0x2a314		external	<EXTERNAL>::operator==
+0x2a318		external	<EXTERNAL>::QAudioFormat::setCodec
+0x2a31c		external	<EXTERNAL>::QMetaObject::cast
+0x2a320		external	<EXTERNAL>::QDir::~QDir
+0x2a324		external	<EXTERNAL>::__gmon_start__
+0x2a328		external	<EXTERNAL>::QDir::QDir
+0x2a32c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2a330		external	<EXTERNAL>::QAudioInputSelectorControl::qt_metacall
+0x2a334		external	<EXTERNAL>::QFileInfo::isDir
+0x2a338		external	<EXTERNAL>::__cxa_finalize
+0x2a33c		external	<EXTERNAL>::QUrl::QUrl
+0x2a340		external	<EXTERNAL>::QFile::open
+0x2a344		external	<EXTERNAL>::QMediaService::qt_metacast
+0x2a348		external	<EXTERNAL>::QAudioFormat::operator=
+0x2a34c		external	<EXTERNAL>::QAudioEncoderSettings::sampleRate
+0x2a350		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef

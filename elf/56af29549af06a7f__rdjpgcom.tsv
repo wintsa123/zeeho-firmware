@@ -1,0 +1,31 @@
+address	line	status	symbol
+0x1065c	1	ok	_DT_INIT
+0x1067c	8	ok	<EXTERNAL>::printf
+0x106ac	17	ok	<EXTERNAL>::__libc_start_main
+0x106b8	24	ok	<EXTERNAL>::__ctype_tolower_loc
+0x106d0	33	ok	<EXTERNAL>::__ctype_b_loc
+0x106dc	42	ok	<EXTERNAL>::exit
+0x1071c	49	ok	<EXTERNAL>::abort
+0x10728	56	ok	<EXTERNAL>::getc
+0x10b54	65	ok	entry
+0x10b84	77	ok	FUN_00010b84
+0x10ba8	84	ok	FUN_00010ba8
+0x10bcc	90	ok	FUN_00010bcc
+0x10bf8	96	ok	_FINI_0
+0x10c10	106	ok	_INIT_0
+0x10eac	112	ok	_DT_FINI
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x2300c		external	<EXTERNAL>::fopen
+0x23010		external	<EXTERNAL>::abort
+0x23014		external	<EXTERNAL>::exit
+0x23018		external	<EXTERNAL>::__ctype_tolower_loc
+0x2301c		external	<EXTERNAL>::__libc_start_main
+0x23020		external	<EXTERNAL>::fprintf
+0x23024		external	<EXTERNAL>::getc
+0x23028		external	<EXTERNAL>::putchar
+0x2302c		external	<EXTERNAL>::__ctype_b_loc
+0x23030		external	<EXTERNAL>::puts
+0x23034		external	<EXTERNAL>::setlocale
+0x23038		external	<EXTERNAL>::putc
+0x2303c		external	<EXTERNAL>::printf
+0x23040		external	<EXTERNAL>::fwrite

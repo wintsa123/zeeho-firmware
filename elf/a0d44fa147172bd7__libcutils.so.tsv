@@ -1,0 +1,357 @@
+address	line	status	symbol
+0x42182e2c	1	ok	_DT_INIT
+0x42182e50	8	ok	<EXTERNAL>::pthread_mutex_unlock
+0x42182e5c	17	ok	<EXTERNAL>::calloc
+0x42182e68	26	ok	<EXTERNAL>::strstr
+0x42182e74	35	ok	str_parms_create
+0x42182e80	42	ok	<EXTERNAL>::raise
+0x42182e8c	51	ok	hashmapPut
+0x42182e98	58	ok	strlen8to16
+0x42182ea4	65	ok	<EXTERNAL>::strcmp
+0x42182eb0	74	ok	<EXTERNAL>::__cxa_finalize
+0x42182ebc	81	ok	<EXTERNAL>::strtol
+0x42182ec8	90	ok	<EXTERNAL>::setsockopt
+0x42182ee4	99	ok	<EXTERNAL>::printf
+0x42182f00	108	ok	<EXTERNAL>::__isoc99_fscanf
+0x42182f0c	115	ok	<EXTERNAL>::read
+0x42182f18	124	ok	<EXTERNAL>::pthread_mutex_destroy
+0x42182f24	133	ok	<EXTERNAL>::memmove
+0x42182f34	142	ok	<EXTERNAL>::free
+0x42182f40	149	ok	config_load
+0x42182f4c	156	ok	__system_property_foreach
+0x42182f58	163	ok	<EXTERNAL>::fgets
+0x42182f64	172	ok	hashmapFree
+0x42182f74	179	ok	<EXTERNAL>::pthread_mutex_lock
+0x42182f80	188	ok	<EXTERNAL>::strndup
+0x42182f8c	197	ok	<EXTERNAL>::memcpy
+0x42182f98	206	ok	<EXTERNAL>::mmap64
+0x42182fa4	215	ok	<EXTERNAL>::pthread_mutex_init
+0x42182fb0	224	ok	klog_vwrite
+0x42182fbc	231	ok	__futex_syscall3
+0x42182fc8	238	ok	<EXTERNAL>::ftruncate64
+0x42182fd4	247	ok	<EXTERNAL>::memcmp
+0x42182fe0	256	ok	<EXTERNAL>::select
+0x42182fec	265	ok	str_parms_destroy
+0x42182ff8	272	ok	<EXTERNAL>::strdup
+0x42183004	281	ok	<EXTERNAL>::pthread_key_create
+0x42183014	290	ok	<EXTERNAL>::unlink
+0x42183030	299	ok	strnlen16to8
+0x4218303c	306	ok	hashmapRemove
+0x42183058	313	ok	<EXTERNAL>::poll
+0x42183078	322	ok	hashmapForEach
+0x42183084	329	ok	<EXTERNAL>::strcat
+0x42183090	338	ok	<EXTERNAL>::getsockopt
+0x421830a0	347	ok	<EXTERNAL>::ioctl
+0x421830ac	356	ok	<EXTERNAL>::lseek64
+0x421830b8	365	ok	<EXTERNAL>::usleep
+0x421830c4	374	ok	<EXTERNAL>::strcpy
+0x421830d0	383	ok	android_atomic_acquire_load
+0x421830dc	390	ok	<EXTERNAL>::creat64
+0x421830e8	399	ok	<EXTERNAL>::strtok_r
+0x421830f4	408	ok	<EXTERNAL>::strtof
+0x42183100	417	ok	<EXTERNAL>::open64
+0x4218310c	426	ok	<EXTERNAL>::getenv
+0x42183118	435	ok	socket_local_server_bind
+0x42183124	442	ok	__system_property_set
+0x42183128	449	ok	__system_property_set
+0x42183134	456	ok	socket_make_sockaddr_un
+0x42183144	463	ok	android_memory_barrier
+0x42183150	470	ok	<EXTERNAL>::malloc
+0x4218315c	479	ok	__system_properties_init
+0x42183168	486	ok	<EXTERNAL>::strerror
+0x42183174	495	ok	<EXTERNAL>::__android_log_print
+0x4218319c	502	ok	<EXTERNAL>::__ctype_b_loc
+0x421831a8	511	ok	<EXTERNAL>::getpid
+0x421831b4	520	ok	__system_property_get
+0x421831c0	527	ok	<EXTERNAL>::strlen
+0x421831cc	536	ok	<EXTERNAL>::strchr
+0x421831d8	545	ok	strncpy16to8
+0x421831e4	552	ok	uevent_kernel_multicast_uid_recv
+0x421831f0	559	ok	<EXTERNAL>::fprintf
+0x421831fc	568	ok	hashmapSize
+0x42183208	575	ok	<EXTERNAL>::__errno_location
+0x42183214	584	ok	config_node
+0x42183220	591	ok	<EXTERNAL>::snprintf
+0x4218322c	600	ok	<EXTERNAL>::bind
+0x42183238	609	ok	klog_init
+0x42183244	616	ok	<EXTERNAL>::memset
+0x42183250	625	ok	<EXTERNAL>::strtoull
+0x42183260	634	ok	strlcpy
+0x4218326c	641	ok	<EXTERNAL>::prctl
+0x42183278	650	ok	__futex_wait
+0x42183284	657	ok	<EXTERNAL>::write
+0x42183290	666	ok	<EXTERNAL>::asprintf
+0x4218329c	675	ok	str_parms_add_str
+0x421832a8	682	ok	<EXTERNAL>::strtoimax
+0x421832b4	691	ok	<EXTERNAL>::fclose
+0x421832c4	700	ok	__system_property_read
+0x421832d0	707	ok	load_file
+0x421832dc	714	ok	<EXTERNAL>::munmap
+0x421832e8	723	ok	<EXTERNAL>::fcntl64
+0x42183304	730	ok	<EXTERNAL>::listen
+0x42183324	739	ok	android_atomic_cas
+0x42183340	746	ok	<EXTERNAL>::vsnprintf
+0x4218334c	755	ok	<EXTERNAL>::atoi
+0x42183358	764	ok	<EXTERNAL>::recvmsg
+0x42183364	773	ok	<EXTERNAL>::fopen64
+0x42183380	782	ok	property_get
+0x4218338c	789	ok	<EXTERNAL>::socket
+0x42183398	798	ok	__system_property_find
+0x421833a4	805	ok	android_compiler_barrier
+0x421833a8	812	ok	android_compiler_barrier
+0x421833b4	819	ok	hashmapCreate
+0x421833c0	826	ok	hashmapGet
+0x421833cc	833	ok	<EXTERNAL>::sync
+0x421833d8	840	ok	socket_local_client_connect
+0x421833e4	847	ok	config_find
+0x421833f0	854	ok	<EXTERNAL>::gethostbyname
+0x421833fc	863	ok	<EXTERNAL>::__xmknod
+0x42183408	872	ok	__futex_wake
+0x42183414	879	ok	<EXTERNAL>::strncmp
+0x42183420	888	ok	<EXTERNAL>::abort
+0x4218342c	895	ok	<EXTERNAL>::close
+0x42183438	904	ok	<EXTERNAL>::send
+0x42183444	913	ok	<EXTERNAL>::connect
+0x42183464	922	ok	android_atomic_release_store
+0x42183470	929	ok	__bionic_memory_barrier
+0x42183490	936	ok	entry
+0x421834b4	943	ok	FUN_421834b4
+0x421834e0	949	ok	FUN_421834e0
+0x42183514	955	ok	_FINI_0
+0x42183554	966	ok	_INIT_0
+0x42183558	972	ok	FUN_42183558
+0x4218360c	1019	ok	android_reboot
+0x42183688	1048	ok	android_compiler_barrier
+0x4218368a	1054	ok	android_memory_barrier
+0x4218368e	1061	ok	android_atomic_acquire_load
+0x4218369a	1071	ok	android_atomic_release_load
+0x421836a6	1078	ok	android_atomic_acquire_store
+0x421836ac	1086	ok	android_atomic_release_store
+0x421836ba	1094	ok	android_atomic_cas
+0x421836da	1117	ok	android_atomic_acquire_cas
+0x421836ea	1127	ok	android_atomic_release_cas
+0x42183704	1135	ok	android_atomic_add
+0x42183720	1149	ok	android_atomic_inc
+0x42183728	1156	ok	android_atomic_dec
+0x42183732	1163	ok	android_atomic_and
+0x4218374e	1177	ok	android_atomic_or
+0x4218376a	1191	ok	native_handle_create
+0x42183784	1203	ok	native_handle_delete
+0x4218379c	1215	ok	native_handle_close
+0x421837c8	1238	ok	set_process_name
+0x42183818	1257	ok	get_process_name
+0x42183824	1263	ok	thread_store_get
+0x42183832	1273	ok	thread_store_set
+0x4218386e	1292	ok	set_sched_policy
+0x42183872	1298	ok	get_sched_policy
+0x4218387c	1305	ok	get_sched_policy_name
+0x421838ac	1320	ok	strlcpy
+0x421838e4	1353	ok	socket_make_sockaddr_un
+0x42183968	1395	ok	socket_local_client_connect
+0x42183998	1409	ok	socket_local_client
+0x421839ca	1426	ok	socket_local_server_bind
+0x42183a14	1446	ok	socket_local_server
+0x42183a5a	1469	ok	FUN_42183a5a
+0x42183aba	1503	ok	FUN_42183aba
+0x42183ad8	1515	ok	hashmapCreate
+0x42183b34	1544	ok	hashmapSize
+0x42183b38	1550	ok	hashmapLock
+0x42183b3e	1557	ok	hashmapUnlock
+0x42183b44	1564	ok	hashmapFree
+0x42183b7c	1585	ok	hashmapHash
+0x42183b94	1597	ok	hashmapPut
+0x42183c10	1638	ok	hashmapGet
+0x42183c4c	1663	ok	hashmapContainsKey
+0x42183c8c	1688	ok	hashmapMemoize
+0x42183d10	1729	ok	hashmapRemove
+0x42183d66	1755	ok	hashmapForEach
+0x42183d9c	1783	ok	hashmapCurrentCapacity
+0x42183da6	1789	ok	hashmapCountCollisions
+0x42183dcc	1806	ok	hashmapIntHash
+0x42183dd0	1812	ok	hashmapIntEquals
+0x42183e3c	1818	ok	FUN_42183e3c
+0x42183eac	1845	ok	str_parms_create
+0x42183ee4	1863	ok	str_parms_del
+0x42183f00	1877	ok	str_parms_destroy
+0x42183f2c	1891	ok	str_parms_create_str
+0x42183ff0	1944	ok	str_parms_add_str
+0x42184064	1983	ok	str_parms_add_int
+0x4218408c	1998	ok	str_parms_add_float
+0x421840bc	2008	ok	str_parms_has_key
+0x421840cc	2017	ok	str_parms_get_str
+0x421840ee	2032	ok	str_parms_get_int
+0x42184128	2063	ok	str_parms_get_float
+0x4218415c	2091	ok	str_parms_to_str
+0x42184194	2108	ok	str_parms_dump
+0x421841a4	2115	ok	strnlen16to8
+0x42184218	2174	ok	strncpy16to8
+0x4218427c	2211	ok	strndup16to8
+0x421842a8	2229	ok	FUN_421842a8
+0x42184310	2262	ok	strlen8to16
+0x4218434c	2293	ok	strcpy8to16
+0x421843b4	2324	ok	strdup8to16
+0x421843e8	2364	ok	strcpylen8to16
+0x42184458	2395	ok	socket_peer_is_trusted
+0x4218445c	2401	ok	socket_inaddr_any_server
+0x421844cc	2441	ok	socket_loopback_client
+0x42184514	2476	ok	socket_loopback_server
+0x42184584	2517	ok	socket_network_client_timeout
+0x421846da	2610	ok	socket_network_client
+0x421846e0	2617	ok	get_cpu_serial_number
+0x421847d0	2680	ok	FUN_421847d0
+0x421848d8	2737	ok	FUN_421848d8
+0x42184a28	2783	ok	atrace_update_tags
+0x42184aa0	2807	ok	atrace_set_debuggable
+0x42184ab0	2815	ok	atrace_set_tracing_enabled
+0x42184ac8	2841	ok	atrace_setup
+0x42184adc	2848	ok	ashmem_create_region
+0x42184b44	2876	ok	ashmem_set_prot_region
+0x42184b50	2883	ok	ashmem_pin_region
+0x42184b68	2897	ok	ashmem_unpin_region
+0x42184b80	2911	ok	ashmem_get_size_region
+0x42184b8c	2918	ok	klog_get_level
+0x42184b98	2924	ok	klog_set_level
+0x42184ba4	2931	ok	klog_init
+0x42184bf0	2945	ok	klog_vwrite
+0x42184c58	2961	ok	klog_write
+0x42184c72	2973	ok	uevent_kernel_multicast_uid_recv
+0x42184cea	3014	ok	uevent_kernel_multicast_recv
+0x42184cfe	3021	ok	uevent_open_socket
+0x42184d78	3064	ok	load_file
+0x42184dfe	3101	ok	FUN_42184dfe
+0x42184ed4	3205	ok	FUN_42184ed4
+0x42184f68	3243	ok	FUN_42184f68
+0x42184fa4	3256	ok	FUN_42184fa4
+0x42185054	3290	ok	config_node
+0x42185094	3313	ok	FUN_42185094
+0x421850b4	3330	ok	config_find
+0x421850d4	3347	ok	FUN_421850d4
+0x4218515a	3388	ok	config_bool
+0x42185180	3405	ok	config_str
+0x42185190	3417	ok	config_set
+0x421851c2	3434	ok	config_load
+0x421851f0	3455	ok	config_load_file
+0x42185218	3474	ok	config_save_file
+0x42185310	3519	ok	config_free
+0x4218533c	3539	ok	FUN_4218533c
+0x4218535c	3550	ok	property_set
+0x42185360	3557	ok	property_get
+0x42185390	3574	ok	property_get_bool
+0x4218544c	3620	ok	FUN_4218544c
+0x42185540	3677	ok	property_get_int64
+0x4218556a	3686	ok	property_get_int32
+0x42185598	3696	ok	property_list
+0x421855b4	3710	ok	FUN_421855b4
+0x421855f4	3730	ok	FUN_421855f4
+0x4218563a	3744	ok	FUN_4218563a
+0x421856a2	3775	ok	__bionic_memory_barrier
+0x421856a4	3781	ok	FUN_421856a4
+0x421856da	3801	ok	FUN_421856da
+0x421857e0	3896	ok	__system_property_set_filename
+0x42185808	3913	ok	__system_property_area_init
+0x421858e4	3954	ok	__system_properties_init
+0x42185a04	4019	ok	__system_property_find
+0x42185a40	4055	ok	__system_property_read
+0x42185aa0	4089	ok	__system_property_get
+0x42185abc	4103	ok	__system_property_set
+0x42185bb8	4177	ok	__system_property_wait
+0x42185c00	4201	ok	__system_property_update
+0x42185c74	4227	ok	__system_property_add
+0x42185cd8	4249	ok	__system_property_serial
+0x42185cdc	4255	ok	__system_property_wait_any
+0x42185d08	4269	ok	__system_property_foreach
+0x42185d2c	4290	ok	__system_property_find_nth
+0x42185d58	4297	ok	__system_property_find_compat
+0x42185db4	4326	ok	__system_property_read_compat
+0x42185dfc	4345	ok	__system_property_foreach_compat
+0x42185e3c	4361	ok	__futex_syscall3
+0x42185e50	4368	ok	__futex_syscall4
+0x42185e54	4375	ok	__futex_wait
+0x42185e74	4382	ok	__futex_wake
+0x42185e90	4389	ok	android_memset16
+0x42185eac	4469	ok	android_memset32
+0x42185f20	4538	ok	FUN_42185f20
+0x421861a4	4564	ok	FUN_421861a4
+0x421861b0	4571	ok	FUN_421861b0
+0x421861cc	4583	ok	_DT_FINI
+0x42199000		external	<EXTERNAL>::pthread_mutex_unlock
+0x42199004		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x42199008		external	<EXTERNAL>::calloc
+0x4219900c		external	<EXTERNAL>::strstr
+0x42199010		external	<EXTERNAL>::raise
+0x42199014		external	<EXTERNAL>::strcmp
+0x42199018		external	<EXTERNAL>::__cxa_finalize
+0x4219901c		external	<EXTERNAL>::strtol
+0x42199020		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x42199024		external	<EXTERNAL>::setsockopt
+0x42199028		external	<EXTERNAL>::printf
+0x4219902c		external	<EXTERNAL>::__isoc99_fscanf
+0x42199030		external	<EXTERNAL>::read
+0x42199034		external	<EXTERNAL>::pthread_mutex_destroy
+0x42199038		external	<EXTERNAL>::memmove
+0x4219903c		external	<EXTERNAL>::free
+0x42199040		external	<EXTERNAL>::fgets
+0x42199044		external	<EXTERNAL>::pthread_mutex_lock
+0x42199048		external	<EXTERNAL>::strndup
+0x4219904c		external	<EXTERNAL>::memcpy
+0x42199050		external	<EXTERNAL>::mmap64
+0x42199054		external	<EXTERNAL>::pthread_mutex_init
+0x42199058		external	<EXTERNAL>::ftruncate64
+0x4219905c		external	<EXTERNAL>::memcmp
+0x42199060		external	<EXTERNAL>::select
+0x42199064		external	<EXTERNAL>::strdup
+0x42199068		external	<EXTERNAL>::pthread_key_create
+0x4219906c		external	<EXTERNAL>::unlink
+0x42199070		external	<EXTERNAL>::reboot
+0x42199074		external	<EXTERNAL>::poll
+0x42199078		external	<EXTERNAL>::__fxstat64
+0x42199080		external	<EXTERNAL>::strcat
+0x42199084		external	<EXTERNAL>::getsockopt
+0x42199088		external	<EXTERNAL>::ioctl
+0x4219908c		external	<EXTERNAL>::lseek64
+0x42199090		external	<EXTERNAL>::usleep
+0x42199094		external	<EXTERNAL>::strcpy
+0x42199098		external	<EXTERNAL>::creat64
+0x4219909c		external	<EXTERNAL>::strtok_r
+0x421990a0		external	<EXTERNAL>::strtof
+0x421990a4		external	<EXTERNAL>::open64
+0x421990a8		external	<EXTERNAL>::getenv
+0x421990ac		external	<EXTERNAL>::malloc
+0x421990b0		external	<EXTERNAL>::strerror
+0x421990b4		external	<EXTERNAL>::__android_log_print
+0x421990b8		external	<EXTERNAL>::pthread_once
+0x421990bc		external	<EXTERNAL>::__gmon_start__
+0x421990c0		external	<EXTERNAL>::__ctype_b_loc
+0x421990c4		external	<EXTERNAL>::getpid
+0x421990c8		external	<EXTERNAL>::strlen
+0x421990cc		external	<EXTERNAL>::strchr
+0x421990d0		external	<EXTERNAL>::fprintf
+0x421990d4		external	<EXTERNAL>::__errno_location
+0x421990d8		external	<EXTERNAL>::snprintf
+0x421990dc		external	<EXTERNAL>::bind
+0x421990e0		external	<EXTERNAL>::memset
+0x421990e4		external	<EXTERNAL>::strtoull
+0x421990e8		external	<EXTERNAL>::prctl
+0x421990ec		external	<EXTERNAL>::write
+0x421990f0		external	<EXTERNAL>::asprintf
+0x421990f4		external	<EXTERNAL>::strtoimax
+0x421990f8		external	<EXTERNAL>::fclose
+0x421990fc		external	<EXTERNAL>::munmap
+0x42199100		external	<EXTERNAL>::fcntl64
+0x42199104		external	<EXTERNAL>::pthread_setspecific
+0x42199108		external	<EXTERNAL>::listen
+0x4219910c		external	<EXTERNAL>::vsnprintf
+0x42199110		external	<EXTERNAL>::atoi
+0x42199114		external	<EXTERNAL>::recvmsg
+0x42199118		external	<EXTERNAL>::fopen64
+0x4219911c		external	<EXTERNAL>::socket
+0x42199120		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x42199124		external	<EXTERNAL>::sync
+0x42199128		external	<EXTERNAL>::gethostbyname
+0x4219912c		external	<EXTERNAL>::__xmknod
+0x42199130		external	<EXTERNAL>::strncmp
+0x42199134		external	<EXTERNAL>::abort
+0x42199138		external	<EXTERNAL>::close
+0x4219913c		external	<EXTERNAL>::send
+0x42199140		external	<EXTERNAL>::connect
+0x42199144		external	<EXTERNAL>::pthread_getspecific

@@ -1,0 +1,319 @@
+address	line	status	symbol
+0x42128550	1	ok	_DT_INIT
+0x42128570	8	ok	DataDefaultPrivate::initEQDefaultSetting
+0x4212857c	15	ok	<EXTERNAL>::QVariant::QVariant
+0x42128588	22	ok	<EXTERNAL>::QVariant::QVariant
+0x42128594	29	ok	<EXTERNAL>::QString::indexOf
+0x421285a0	36	ok	<EXTERNAL>::QFileDevice::close
+0x421285ac	43	ok	QList<QString>::append
+0x421285b8	50	ok	QMapData<QString,QMap<QString,QVariant>>::createNode
+0x421285c4	58	ok	QMapData<QString,QMap<QString,QVariant>>::destroy
+0x421285d0	66	ok	<EXTERNAL>::QTranslator::QTranslator
+0x421285dc	73	ok	QHash<QString,QVariant>::~QHash
+0x421285e8	80	ok	<EXTERNAL>::QSettings::beginGroup
+0x42128604	87	ok	<EXTERNAL>::QSettings::allKeys
+0x42128610	94	ok	<EXTERNAL>::QCoreApplication::installTranslator
+0x4212861c	101	ok	QMapNode<QString,QVariant>::destroySubTree
+0x42128638	108	ok	<EXTERNAL>::QHashData::allocateNode
+0x42128648	115	ok	QList<QString>::clear
+0x42128654	122	ok	<EXTERNAL>::QVariant::QVariant
+0x42128660	129	ok	<EXTERNAL>::QObject::qt_metacall
+0x4212866c	136	ok	<EXTERNAL>::QObject::killTimer
+0x42128678	143	ok	QDebug::maybeSpace
+0x42128684	150	ok	<EXTERNAL>::__cxa_rethrow
+0x42128690	157	ok	QDebug::~QDebug
+0x4212869c	164	ok	<EXTERNAL>::__gxx_personality_v0
+0x421286a8	171	ok	libgcc_s.so.1::__aeabi_uidivmod
+0x421286b4	178	ok	QList<QString>::detach_helper_grow
+0x421286c4	185	ok	<EXTERNAL>::QVariant::operator=
+0x421286d0	192	ok	<EXTERNAL>::operator<
+0x421286ec	199	ok	<EXTERNAL>::QVariant::QVariant
+0x421286f8	206	ok	<EXTERNAL>::QSettings::~QSettings
+0x42128704	213	ok	<EXTERNAL>::QListData::detach
+0x42128710	220	ok	<EXTERNAL>::QTextStream::operator<<
+0x4212871c	227	ok	<EXTERNAL>::QByteArray::operator=
+0x42128728	234	ok	<EXTERNAL>::QSettings::childGroups
+0x42128734	241	ok	<EXTERNAL>::QVariant::~QVariant
+0x42128740	248	ok	QString::QString
+0x4212874c	255	ok	<EXTERNAL>::QFile::~QFile
+0x42128758	262	ok	<EXTERNAL>::QString::fromAscii_helper
+0x42128764	269	ok	<EXTERNAL>::QMessageLogger::debug
+0x42128770	276	ok	<EXTERNAL>::operator.delete
+0x42128780	283	ok	<EXTERNAL>::__aeabi_atexit
+0x4212878c	290	ok	<EXTERNAL>::QMapDataBase::freeNodeAndRebalance
+0x42128798	297	ok	QMapData<QString,QVariant>::createNode
+0x421287a4	305	ok	<EXTERNAL>::qRegisterResourceData
+0x421287b4	312	ok	QHash<QString,QVariant>::insert
+0x421287c0	319	ok	<EXTERNAL>::QArrayData::deallocate
+0x421287cc	326	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x421287d8	333	ok	DataDefaultPrivate::initDisableSetting
+0x421287e4	340	ok	<EXTERNAL>::QHashData::rehash
+0x421287f0	347	ok	<EXTERNAL>::QHashData::nextNode
+0x421287fc	354	ok	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x42128808	361	ok	QList<QString>::QList
+0x42128814	368	ok	<EXTERNAL>::std::terminate
+0x42128820	375	ok	QMap<QString,QMap<QString,QVariant>>::~QMap
+0x4212882c	383	ok	<EXTERNAL>::QSettings::setValue
+0x42128838	390	ok	<EXTERNAL>::QString::chop
+0x42128844	397	ok	QtPrivate::RefCount::ref
+0x42128850	404	ok	FirstFrameMonitor::sendFlushDoneSignal
+0x4212885c	411	ok	<EXTERNAL>::qt_message_output
+0x42128868	418	ok	QMap<QString,QVariant>::~QMap
+0x42128874	425	ok	<EXTERNAL>::QTextStream::operator<<
+0x42128880	432	ok	QHash<QString,QVariant>::operator[]
+0x4212888c	439	ok	QMapData<QString,QVariant>::destroy
+0x42128898	446	ok	<EXTERNAL>::QMetaObject::tr
+0x421288a4	453	ok	<EXTERNAL>::QTextStream::readAll
+0x421288b0	460	ok	QHash<QString,QVariant>::detach
+0x421288bc	467	ok	qInitResources_sysset
+0x421288c8	474	ok	QList<QString>::~QList
+0x421288d8	481	ok	<EXTERNAL>::operator.delete
+0x421288e4	488	ok	QList<EntranceInfo_t>::node_copy
+0x421288f0	497	ok	<EXTERNAL>::QFile::QFile
+0x421288fc	504	ok	<EXTERNAL>::QString::append
+0x42128908	511	ok	<EXTERNAL>::operator.new
+0x42128918	520	ok	<EXTERNAL>::QListData::dispose
+0x42128924	527	ok	QMap<QString,QVariant>::QMap
+0x42128934	534	ok	FirstFrameMonitor::procFlushDone
+0x42128940	541	ok	<EXTERNAL>::QHashData::free_helper
+0x4212894c	548	ok	<EXTERNAL>::QString::endsWith
+0x42128958	555	ok	<EXTERNAL>::__cxa_begin_catch
+0x42128964	562	ok	DataDefaultPrivate::initDefaultSetting
+0x42128968	569	ok	DataDefaultPrivate::initDefaultSetting
+0x42128974	576	ok	QBasicAtomicOps<4>::deref<int>
+0x42128980	585	ok	<EXTERNAL>::QObject::QObject
+0x4212898c	592	ok	<EXTERNAL>::QMapDataBase::freeTree
+0x42128998	599	ok	EntranceInfo_t::~EntranceInfo_t
+0x421289a4	606	ok	QDebug::operator<<
+0x421289b0	613	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x421289bc	620	ok	<EXTERNAL>::QTextStream::QTextStream
+0x421289c8	627	ok	QString::operator=
+0x421289d4	634	ok	<EXTERNAL>::qHash
+0x421289e0	641	ok	<EXTERNAL>::__cxa_end_catch
+0x421289fc	648	ok	QMapNode<QString,QMap<QString,QVariant>>::copy
+0x42128a08	657	ok	<EXTERNAL>::strlen
+0x42128a14	666	ok	qCleanupResources_sysset
+0x42128a20	673	ok	QMapNode<QString,QVariant>::copy
+0x42128a2c	680	ok	DataDefaultPrivate::initAudioSetting
+0x42128a38	687	ok	QMap<QString,QMap<QString,QVariant>>::QMap
+0x42128a44	695	ok	<EXTERNAL>::QObject::startTimer
+0x42128a50	702	ok	<EXTERNAL>::QSettings::QSettings
+0x42128a5c	709	ok	QList<QString>::~QList
+0x42128a68	716	ok	FirstFrameMonitor::FirstFrameMonitor
+0x42128a74	723	ok	<EXTERNAL>::QTextStream::operator<<
+0x42128a80	730	ok	<EXTERNAL>::QMapDataBase::createNode
+0x42128a8c	737	ok	QList<EntranceInfo_t>::append
+0x42128a98	744	ok	QHash<QString,QVariant>::findNode
+0x42128aa4	752	ok	<EXTERNAL>::QVariant::QVariant
+0x42128ab0	759	ok	<EXTERNAL>::strcmp
+0x42128abc	768	ok	<EXTERNAL>::QMapNodeBase::nextNode
+0x42128ac8	775	ok	QMapNode<QString,QMap<QString,QVariant>>::destroySubTree
+0x42128ad4	784	ok	<EXTERNAL>::QCoreApplication::removeTranslator
+0x42128ae0	791	ok	<EXTERNAL>::QTranslator::load
+0x42128aec	798	ok	<EXTERNAL>::QObject::~QObject
+0x42128af8	805	ok	<EXTERNAL>::__cxa_end_cleanup
+0x42128b04	812	ok	FirstFrameMonitor::~FirstFrameMonitor
+0x42128b14	819	ok	QString::~QString
+0x42128b20	826	ok	<EXTERNAL>::QListData::detach_grow
+0x42128b2c	833	ok	<EXTERNAL>::QListData::append
+0x42128b38	840	ok	<EXTERNAL>::operator==
+0x42128b44	847	ok	<EXTERNAL>::QSettings::setPath
+0x42128b50	854	ok	<EXTERNAL>::QSettings::value
+0x42128b68	861	ok	<EXTERNAL>::QHashData::detach_helper
+0x42128b74	870	ok	<EXTERNAL>::__cxa_finalize
+0x42128b80	877	ok	<EXTERNAL>::qUnregisterResourceData
+0x42128b8c	884	ok	<EXTERNAL>::QFile::open
+0x42128b98	891	ok	<EXTERNAL>::QMapDataBase::createData
+0x42128ba4	898	ok	QtPrivate::RefCount::deref
+0x42128bb0	905	ok	<EXTERNAL>::QSettings::endGroup
+0x42128bbc	912	ok	QList<EntranceInfo_t>::detach_helper_grow
+0x42128bc8	920	ok	entry
+0x42128c10	936	ok	_INIT_1
+0x4212aa48	1562	ok	_INIT_2
+0x4212ade8	1626	ok	_INIT_3
+0x4212ae48	1637	ok	_INIT_4
+0x4212ae70	1647	ok	FUN_4212ae70
+0x4212ae94	1654	ok	FUN_4212ae94
+0x4212aec0	1660	ok	FUN_4212aec0
+0x4212aef4	1666	ok	_FINI_0
+0x4212af34	1677	ok	_INIT_0
+0x4212af38	1683	ok	QString::~QString
+0x4212af6c	1709	ok	QtPrivate::RefCount::ref
+0x4212af8e	1727	ok	QString::QString
+0x4212afb0	1744	ok	QtPrivate::RefCount::deref
+0x4212afda	1765	ok	QString::operator=
+0x4212b00e	1783	ok	SysLanguage::SysLanguage
+0x4212b010	1789	ok	SysLanguage::getLanguageCodec
+0x4212b1d0	1877	ok	SysLanguage::exeLanguage
+0x4212b318	1933	ok	QHash<QString,QVariant>::deleteNode2
+0x4212b32e	1941	ok	QHash<QString,QVariant>::duplicateNode
+0x4212b360	1957	ok	DataSaveControl::initQSettingPath
+0x4212b390	1968	ok	QList<QString>::~QList
+0x4212b3c6	1989	ok	QList<QString>::QList
+0x4212b414	2017	ok	QHash<QString,QVariant>::~QHash
+0x4212b444	2029	ok	QHash<QString,QVariant>::detach
+0x4212b494	2047	ok	QHash<QString,QVariant>::findNode
+0x4212b4ee	2081	ok	QMapData<QString,QVariant>::createNode
+0x4212b550	2096	ok	QMapNode<QString,QVariant>::destroySubTree
+0x4212b574	2110	ok	QMapData<QString,QVariant>::destroy
+0x4212b594	2121	ok	QMap<QString,QVariant>::~QMap
+0x4212b5aa	2133	ok	QMapNode<QString,QMap<QString,QVariant>>::destroySubTree
+0x4212b5ce	2150	ok	QMapData<QString,QMap<QString,QVariant>>::destroy
+0x4212b5ee	2164	ok	QMap<QString,QMap<QString,QVariant>>::~QMap
+0x4212b604	2178	ok	QMapNode<QString,QVariant>::copy
+0x4212b66c	2217	ok	QMap<QString,QVariant>::QMap
+0x4212b6b2	2246	ok	QMapData<QString,QMap<QString,QVariant>>::createNode
+0x4212b714	2261	ok	QMapNode<QString,QMap<QString,QVariant>>::copy
+0x4212b77c	2303	ok	QMap<QString,QMap<QString,QVariant>>::QMap
+0x4212b7c4	2333	ok	DataSaveControl::saveSettingData
+0x4212b84c	2352	ok	DataSaveControl::readSettingData
+0x4212b8d8	2370	ok	DataSaveControl::saveResumeData
+0x4212b960	2389	ok	DataSaveControl::readResumeData
+0x4212ba00	2411	ok	DataSaveControl::saveResumeData
+0x4212baec	2454	ok	DataSaveControl::readResumeData
+0x4212bcb0	2533	ok	DataSaveControl::savePluginsInfo
+0x4212bdd8	2588	ok	DataSaveControl::readPluginsInfo
+0x4212c104	2738	ok	DataSaveControl::saveHomeData
+0x4212c17c	2755	ok	DataSaveControl::readHomeData
+0x4212c258	2776	ok	FUN_4212c258
+0x4212c284	2792	ok	FUN_4212c284
+0x4212c2d8	2812	ok	DataDefault::getDefault
+0x4212c334	2845	ok	DataDefault::getDisableList
+0x4212c350	2851	ok	QStringList::~QStringList
+0x4212c35c	2858	ok	QList<QString>::clear
+0x4212c380	2870	ok	DataDefaultPrivate::initDisableSetting
+0x4212c39c	2877	ok	QList<QString>::detach_helper_grow
+0x4212c43a	2921	ok	QList<QString>::append
+0x4212c48c	2942	ok	DataDefault::getDefault
+0x4212c4e4	2973	ok	QHash<QString,QVariant>::insert
+0x4212c548	3000	ok	DataDefault::getGroupDefaultData
+0x4212c8c8	3101	ok	DataDefaultPrivate::initEQDefaultSetting
+0x4212cfa4	3263	ok	DataDefaultPrivate::initAudioSetting
+0x4212d2b4	3346	ok	DataDefaultPrivate::initDefaultSetting
+0x4212da5c	3548	ok	DataDefault::initDataDefault
+0x4212da60	3555	ok	QHash<QString,QVariant>::operator[]
+0x4212dadc	3580	ok	DataDefault::setDefault
+0x4212db24	3601	ok	QDebug::maybeSpace
+0x4212db38	3610	ok	QDebug::operator<<
+0x4212db80	3628	ok	FirstFrameMonitor::FirstFrameMonitor
+0x4212dbc0	3642	ok	FirstFrameMonitor::~FirstFrameMonitor
+0x4212dbe0	3650	ok	FirstFrameMonitor::~FirstFrameMonitor
+0x4212dbf4	3658	ok	FirstFrameMonitor::sendFlushDoneSignal
+0x4212dc04	3669	ok	FirstFrameMonitor::getInstance
+0x4212dc48	3683	ok	FirstFrameMonitor::releaseInstance
+0x4212dc84	3697	ok	QDebug::~QDebug
+0x4212dcf4	3726	ok	FirstFrameMonitor::timerEvent
+0x4212dd94	3757	ok	FirstFrameMonitor::checkFlushDoneState
+0x4212df50	3823	ok	FUN_4212df50
+0x4212df7e	3846	ok	QBasicAtomicOps<4>::deref<int>
+0x4212df98	3861	ok	EntranceInfo_t::~EntranceInfo_t
+0x4212dfb2	3870	ok	FUN_4212dfb2
+0x4212dfd6	3886	ok	FUN_4212dfd6
+0x4212dff8	3895	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<QList<EntranceInfo_t>,QtSharedPointer::NormalDeleter>::deleter
+0x4212e01a	3915	ok	QList<EntranceInfo_t>::node_copy
+0x4212e08a	3947	ok	QList<EntranceInfo_t>::detach_helper_grow
+0x4212e14c	3975	ok	QList<EntranceInfo_t>::append
+0x4212e1a8	3991	ok	EntranceInfo::getEntranceInfos
+0x4212e4c8	4104	ok	qInitResources_sysset
+0x4212e4ec	4111	ok	qCleanupResources_sysset
+0x4212e510	4118	ok	FUN_4212e510
+0x4212e51c	4125	ok	FirstFrameMonitor::metaObject
+0x4212e544	4137	ok	FirstFrameMonitor::procFlushDone
+0x4212e59c	4144	ok	FirstFrameMonitor::qt_metacast
+0x4212e5c8	4162	ok	FirstFrameMonitor::qt_metacall
+0x4212e5fc	4189	ok	_DT_FINI
+0x42149000		external	<EXTERNAL>::QVariant::QVariant
+0x42149004		external	<EXTERNAL>::QVariant::QVariant
+0x42149008		external	<EXTERNAL>::QString::indexOf
+0x4214900c		external	<EXTERNAL>::QFileDevice::close
+0x42149010		external	<EXTERNAL>::QTranslator::QTranslator
+0x42149014		external	<EXTERNAL>::QSettings::beginGroup
+0x42149018		external	<EXTERNAL>::QMetaObject::activate
+0x4214901c		external	<EXTERNAL>::QObject::eventFilter
+0x42149020		external	<EXTERNAL>::QObject::childEvent
+0x42149024		external	<EXTERNAL>::QSettings::allKeys
+0x42149028		external	<EXTERNAL>::QCoreApplication::installTranslator
+0x4214902c		external	<EXTERNAL>::QMapDataBase::freeData
+0x42149030		external	<EXTERNAL>::QHashData::allocateNode
+0x42149038		external	<EXTERNAL>::QVariant::QVariant
+0x4214903c		external	<EXTERNAL>::QObject::qt_metacall
+0x42149040		external	<EXTERNAL>::QObject::killTimer
+0x42149044		external	<EXTERNAL>::__cxa_rethrow
+0x42149048		external	<EXTERNAL>::__gxx_personality_v0
+0x4214904c		external	libgcc_s.so.1::__aeabi_uidivmod
+0x42149050		external	<EXTERNAL>::QVariant::operator=
+0x42149054		external	<EXTERNAL>::operator<
+0x42149058		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x4214905c		external	<EXTERNAL>::QObject::disconnectNotify
+0x42149060		external	<EXTERNAL>::QVariant::QVariant
+0x4214906c		external	<EXTERNAL>::QSettings::~QSettings
+0x42149070		external	<EXTERNAL>::QListData::detach
+0x42149074		external	<EXTERNAL>::QTextStream::operator<<
+0x42149078		external	<EXTERNAL>::QByteArray::operator=
+0x4214907c		external	<EXTERNAL>::QSettings::childGroups
+0x42149080		external	<EXTERNAL>::QVariant::~QVariant
+0x42149084		external	<EXTERNAL>::QFile::~QFile
+0x42149088		external	<EXTERNAL>::QString::fromAscii_helper
+0x4214908c		external	<EXTERNAL>::QMessageLogger::debug
+0x42149090		external	<EXTERNAL>::QObject::customEvent
+0x42149094		external	<EXTERNAL>::operator.delete
+0x42149098		external	<EXTERNAL>::__aeabi_atexit
+0x4214909c		external	<EXTERNAL>::QMapDataBase::freeNodeAndRebalance
+0x421490a0		external	<EXTERNAL>::qRegisterResourceData
+0x421490a4		external	<EXTERNAL>::QArrayData::deallocate
+0x421490a8		external	<EXTERNAL>::QTextStream::~QTextStream
+0x421490ac		external	<EXTERNAL>::QHashData::rehash
+0x421490b4		external	<EXTERNAL>::QHashData::nextNode
+0x421490bc		external	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x421490c0		external	<EXTERNAL>::std::terminate
+0x421490c8		external	<EXTERNAL>::QSettings::setValue
+0x421490cc		external	<EXTERNAL>::QString::chop
+0x421490d0		external	<EXTERNAL>::qt_message_output
+0x421490d4		external	<EXTERNAL>::QTextStream::operator<<
+0x421490d8		external	<EXTERNAL>::QMetaObject::tr
+0x421490dc		external	<EXTERNAL>::QTextStream::readAll
+0x421490e4		external	<EXTERNAL>::operator.delete
+0x421490e8		external	<EXTERNAL>::QFile::QFile
+0x421490ec		external	<EXTERNAL>::QString::append
+0x421490f0		external	<EXTERNAL>::operator.new
+0x421490f4		external	<EXTERNAL>::QListData::dispose
+0x421490f8		external	<EXTERNAL>::QHashData::free_helper
+0x421490fc		external	<EXTERNAL>::QString::endsWith
+0x42149100		external	<EXTERNAL>::__cxa_begin_catch
+0x42149108		external	<EXTERNAL>::QObject::QObject
+0x4214910c		external	<EXTERNAL>::QMapDataBase::freeTree
+0x42149110		external	<EXTERNAL>::QString::fromUtf8_helper
+0x42149114		external	<EXTERNAL>::QTextStream::QTextStream
+0x4214911c		external	<EXTERNAL>::qHash
+0x42149120		external	<EXTERNAL>::__cxa_end_catch
+0x42149124		external	<EXTERNAL>::QObject::qt_metacast
+0x42149128		external	<EXTERNAL>::strlen
+0x4214912c		external	<EXTERNAL>::QObject::startTimer
+0x42149130		external	<EXTERNAL>::QSettings::QSettings
+0x42149134		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x42149138		external	<EXTERNAL>::QTextStream::operator<<
+0x4214913c		external	<EXTERNAL>::QMapDataBase::createNode
+0x42149140		external	<EXTERNAL>::QVariant::QVariant
+0x42149144		external	<EXTERNAL>::strcmp
+0x42149148		external	<EXTERNAL>::QMapNodeBase::nextNode
+0x4214914c		external	<EXTERNAL>::QCoreApplication::removeTranslator
+0x42149150		external	<EXTERNAL>::QTranslator::load
+0x42149154		external	<EXTERNAL>::QObject::~QObject
+0x42149158		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x4214915c		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x42149160		external	<EXTERNAL>::QObject::connectNotify
+0x42149164		external	<EXTERNAL>::__cxa_end_cleanup
+0x42149168		external	<EXTERNAL>::QObject::event
+0x4214916c		external	<EXTERNAL>::QListData::detach_grow
+0x42149170		external	<EXTERNAL>::QListData::append
+0x42149174		external	<EXTERNAL>::operator==
+0x42149178		external	<EXTERNAL>::QSettings::setPath
+0x4214917c		external	<EXTERNAL>::QSettings::value
+0x42149180		external	<EXTERNAL>::__gmon_start__
+0x42149184		external	<EXTERNAL>::QHashData::detach_helper
+0x42149188		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x4214918c		external	<EXTERNAL>::__cxa_finalize
+0x42149190		external	<EXTERNAL>::qUnregisterResourceData
+0x42149194		external	<EXTERNAL>::QFile::open
+0x42149198		external	<EXTERNAL>::QMapDataBase::createData
+0x4214919c		external	<EXTERNAL>::QSettings::endGroup

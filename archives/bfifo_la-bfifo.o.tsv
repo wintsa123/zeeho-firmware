@@ -1,0 +1,7 @@
+address	line	status	symbol
+0x10000	1	partial	FUN_00010000
+0x10038	120	partial	FUN_00010038
+0x10050	241	partial	FUN_00010050
+0x1005a	364	partial	FUN_0001005a
+0x10068	486	ok	FUN_00010068
+0x1007e	493	partial	FUN_0001007e

@@ -1,0 +1,52 @@
+address	line	status	symbol
+0x10728	1	ok	_DT_INIT
+0x10748	8	ok	<EXTERNAL>::__ctype_toupper_loc
+0x10758	17	ok	<EXTERNAL>::memcmp
+0x10770	26	ok	<EXTERNAL>::__isoc99_sscanf
+0x1077c	33	ok	<EXTERNAL>::memset
+0x10788	42	ok	<EXTERNAL>::BT_GL_Malloc
+0x10794	49	ok	<EXTERNAL>::strlen
+0x107a0	58	ok	<EXTERNAL>::strtoul
+0x107c0	67	ok	<EXTERNAL>::printf
+0x107cc	76	ok	<EXTERNAL>::logsystem_get_level
+0x107d8	83	ok	bdcmp
+0x107e8	90	ok	<EXTERNAL>::puts
+0x107f4	99	ok	<EXTERNAL>::__cxa_finalize
+0x10800	106	ok	<EXTERNAL>::sprintf
+0x1080c	115	ok	entry
+0x10830	122	ok	FUN_00010830
+0x1085c	128	ok	FUN_0001085c
+0x10890	134	ok	_FINI_0
+0x108d0	145	ok	_INIT_0
+0x108d4	151	ok	dupbd_t
+0x10928	179	ok	cmpbd_t
+0x10954	196	ok	cpybd_t
+0x10980	217	ok	str2bd_t
+0x109c8	247	ok	bd_t2str
+0x10a14	268	ok	isbd_tnull
+0x10a5c	296	ok	uint2devclass
+0x10a68	305	ok	ascii_2_hex
+0x10ae2	349	ok	bdcmp
+0x10b00	367	ok	bdcpy
+0x10b14	385	ok	bdcmpany
+0x10b38	400	ok	strdup
+0x10b58	416	ok	utf8_chars_filter
+0x10c70	501	ok	string_to_uuid
+0x10ccc	525	ok	uuid_to_string
+0x10d0c	544	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__ctype_toupper_loc
+0x23004		external	<EXTERNAL>::memcmp
+0x23008		external	<EXTERNAL>::__gmon_start__
+0x2300c		external	<EXTERNAL>::__isoc99_sscanf
+0x23010		external	<EXTERNAL>::memset
+0x23014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23018		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2301c		external	<EXTERNAL>::BT_GL_Malloc
+0x23020		external	<EXTERNAL>::strlen
+0x23024		external	<EXTERNAL>::strtoul
+0x23028		external	<EXTERNAL>::memcpy
+0x2302c		external	<EXTERNAL>::printf
+0x23030		external	<EXTERNAL>::logsystem_get_level
+0x23034		external	<EXTERNAL>::puts
+0x23038		external	<EXTERNAL>::__cxa_finalize
+0x2303c		external	<EXTERNAL>::sprintf

@@ -1,0 +1,342 @@
+address	line	status	symbol
+0x421e468c	1	ok	_DT_INIT
+0x421e46ac	8	ok	SvcControl::~SvcControl
+0x421e46c8	15	ok	QList<QString>::append
+0x421e46d4	22	ok	<EXTERNAL>::QString::toLocal8Bit_helper
+0x421e46e0	29	ok	<EXTERNAL>::QListData::remove
+0x421e46ec	36	ok	<EXTERNAL>::QString::toUtf8_helper
+0x421e46fc	43	ok	<EXTERNAL>::QMetaObject::activate
+0x421e4708	50	ok	QSharedPointer<spappframework::ModuleManager>::~QSharedPointer
+0x421e4714	59	ok	<EXTERNAL>::QString::split
+0x421e4720	66	ok	AutoPrint::~AutoPrint
+0x421e472c	73	ok	QString::toLocal8Bit
+0x421e4748	80	ok	<EXTERNAL>::QTextStream::operator<<
+0x421e4754	87	ok	<EXTERNAL>::QVariant::toString
+0x421e4760	94	ok	AutoPrint::AutoPrint
+0x421e476c	101	ok	spappframework::ActivityInfo_::~ActivityInfo_
+0x421e4778	108	ok	<EXTERNAL>::QObject::qt_metacall
+0x421e4784	115	ok	QList<QString>::insert
+0x421e4790	122	ok	<EXTERNAL>::QThread::QThread
+0x421e479c	129	ok	QSharedPointer<_DependModuleInfo>::~QSharedPointer
+0x421e47a8	137	ok	<EXTERNAL>::QThread::currentThread
+0x421e47b8	144	ok	QDebug::maybeSpace
+0x421e47c4	151	ok	<EXTERNAL>::__cxa_rethrow
+0x421e47d0	158	ok	QDebug::~QDebug
+0x421e47dc	165	ok	ExeSvcControl::checkActivityInfo
+0x421e47e8	173	ok	<EXTERNAL>::__gxx_personality_v0
+0x421e47f4	180	ok	<EXTERNAL>::QThread::quit
+0x421e4800	187	ok	<EXTERNAL>::QTime::currentTime
+0x421e480c	194	ok	<EXTERNAL>::spappframework::ServiceManager::self
+0x421e4818	201	ok	QList<QString>::detach_helper_grow
+0x421e4824	208	ok	<EXTERNAL>::operator<
+0x421e4830	215	ok	ExeSvcControl::~ExeSvcControl
+0x421e484c	222	ok	ExeSvcControl::stop
+0x421e4858	229	ok	QList<QString>::at
+0x421e4864	236	ok	<EXTERNAL>::qstrcmp
+0x421e4870	243	ok	<EXTERNAL>::QListData::detach
+0x421e487c	250	ok	<EXTERNAL>::QTextStream::operator<<
+0x421e4888	257	ok	ExeSvcControl::loadModulePlugins
+0x421e4894	264	ok	<EXTERNAL>::QObject::moveToThread
+0x421e48a0	271	ok	QSharedPointer<spappframework::ActivityManager>::~QSharedPointer
+0x421e48ac	280	ok	operator<<
+0x421e48b8	287	ok	<EXTERNAL>::QProcessEnvironment::~QProcessEnvironment
+0x421e48c4	294	ok	<EXTERNAL>::QVariant::~QVariant
+0x421e48d0	301	ok	QString::QString
+0x421e48dc	308	ok	QList<QString>::indexOf
+0x421e48e8	315	ok	<EXTERNAL>::QString::fromAscii_helper
+0x421e48f4	322	ok	ExeSvcControl::_checkServiceState
+0x421e4900	329	ok	<EXTERNAL>::QMessageLogger::debug
+0x421e4930	336	ok	ExeSvcControl::stageReady
+0x421e494c	343	ok	<EXTERNAL>::QArrayData::deallocate
+0x421e4958	350	ok	<EXTERNAL>::DataSaveControl::readResumeData
+0x421e4964	357	ok	<EXTERNAL>::close
+0x421e4970	366	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x421e497c	373	ok	QSharedPointer<spappframework::ServiceManager>::~QSharedPointer
+0x421e4988	382	ok	<EXTERNAL>::read
+0x421e4994	391	ok	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x421e49a0	398	ok	QDebug::operator<<
+0x421e49ac	405	ok	ExeSvcControl::loadActivityPlugins
+0x421e49b8	413	ok	QList<QString>::QList
+0x421e49c4	420	ok	<EXTERNAL>::std::terminate
+0x421e49d0	427	ok	QSharedPointer<_ResumeActivityInfo>::~QSharedPointer
+0x421e49dc	435	ok	<EXTERNAL>::QTextStream::operator<<
+0x421e49e8	442	ok	SvcControl::stop
+0x421e49f4	449	ok	<EXTERNAL>::QListData::insert
+0x421e4a00	456	ok	<EXTERNAL>::QString::chop
+0x421e4a0c	463	ok	<EXTERNAL>::open64
+0x421e4a18	472	ok	ExeSvcControl::ExeSvcControl
+0x421e4a24	479	ok	QtPrivate::RefCount::ref
+0x421e4a30	486	ok	<EXTERNAL>::QThread::currentThreadId
+0x421e4a3c	493	ok	<EXTERNAL>::qt_message_output
+0x421e4a48	500	ok	ExeSvcControl::readResumeActivity
+0x421e4a54	507	ok	QMapData<QString,QSharedPointer<_DependModuleInfo>>::destroy
+0x421e4a70	516	ok	<EXTERNAL>::operator<<
+0x421e4a7c	523	ok	<EXTERNAL>::QTextStream::operator<<
+0x421e4a98	530	ok	QList<spappframework::_ModuleInfo>::~QList
+0x421e4aa4	537	ok	<EXTERNAL>::QListData::move
+0x421e4ac0	544	ok	QList<QString>::~QList
+0x421e4acc	551	ok	ExeSvcControl::parseDependences
+0x421e4ad8	561	ok	<EXTERNAL>::QProcessEnvironment::systemEnvironment
+0x421e4ae8	568	ok	<EXTERNAL>::operator.delete
+0x421e4b04	575	ok	<EXTERNAL>::strstr
+0x421e4b10	584	ok	QSharedPointer<_DependModuleInfo>::QSharedPointer
+0x421e4b1c	593	ok	QDebug::QDebug
+0x421e4b28	600	ok	<EXTERNAL>::QThread::isRunning
+0x421e4b34	607	ok	QMap<QString,QSharedPointer<_DependModuleInfo>>::insert
+0x421e4b40	615	ok	QList<QString>::size
+0x421e4b4c	622	ok	operator<<
+0x421e4b58	629	ok	QMapNode<QString,QSharedPointer<_DependModuleInfo>>::copy
+0x421e4b64	638	ok	<EXTERNAL>::QString::operator=
+0x421e4b70	645	ok	<EXTERNAL>::operator.new
+0x421e4b80	654	ok	<EXTERNAL>::QListData::dispose
+0x421e4b8c	661	ok	<EXTERNAL>::DataSaveControl::saveResumeData
+0x421e4b98	668	ok	<EXTERNAL>::property_set
+0x421e4bb8	675	ok	ExeSvcControl::pfc_server_start
+0x421e4bc4	682	ok	<EXTERNAL>::QtPrivate::QStringList_contains
+0x421e4bd0	689	ok	<EXTERNAL>::QProcessEnvironment::value
+0x421e4bdc	696	ok	<EXTERNAL>::QString::endsWith
+0x421e4be8	703	ok	<EXTERNAL>::__cxa_begin_catch
+0x421e4bf4	710	ok	QDebug::operator<<
+0x421e4c00	717	ok	QBasicAtomicOps<4>::ref<int>
+0x421e4c10	726	ok	QBasicAtomicOps<4>::deref<int>
+0x421e4c1c	735	ok	<EXTERNAL>::property_get
+0x421e4c28	742	ok	QList<spappframework::ActivityInfo_>::~QList
+0x421e4c34	750	ok	<EXTERNAL>::QObject::QObject
+0x421e4c50	757	ok	<EXTERNAL>::QThread::start
+0x421e4c5c	764	ok	<EXTERNAL>::QMapDataBase::freeTree
+0x421e4c68	771	ok	QDebug::operator<<
+0x421e4c74	778	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x421e4c80	785	ok	<EXTERNAL>::spappframework::ActivityManager::self
+0x421e4c8c	792	ok	QByteArray::~QByteArray
+0x421e4c98	799	ok	<EXTERNAL>::QObject::connect
+0x421e4ca4	806	ok	QString::operator=
+0x421e4cb0	813	ok	<EXTERNAL>::__cxa_end_catch
+0x421e4ccc	820	ok	<EXTERNAL>::strlen
+0x421e4ce8	829	ok	QList<QString>::QList
+0x421e4cf4	836	ok	QList<QString>::~QList
+0x421e4d00	843	ok	<EXTERNAL>::QMetaObject::normalizedType
+0x421e4d0c	850	ok	<EXTERNAL>::QMetaType::registerNormalizedType
+0x421e4d18	857	ok	<EXTERNAL>::QTextStream::operator<<
+0x421e4d24	864	ok	<EXTERNAL>::QMapDataBase::createNode
+0x421e4d30	871	ok	<EXTERNAL>::strcmp
+0x421e4d4c	880	ok	<EXTERNAL>::QMapNodeBase::nextNode
+0x421e4d58	887	ok	ExeSvcControl::startDependService
+0x421e4d64	894	ok	QMapNode<QString,QSharedPointer<_DependModuleInfo>>::destroySubTree
+0x421e4d70	903	ok	<EXTERNAL>::QObject::~QObject
+0x421e4d7c	910	ok	QMapData<QString,QSharedPointer<_DependModuleInfo>>::findNode
+0x421e4d88	919	ok	<EXTERNAL>::QThread::msleep
+0x421e4d94	926	ok	<EXTERNAL>::__cxa_end_cleanup
+0x421e4db0	933	ok	QString::~QString
+0x421e4dbc	940	ok	QList<QString>::detach
+0x421e4dc8	947	ok	<EXTERNAL>::QByteArray::QByteArray
+0x421e4dd4	954	ok	<EXTERNAL>::QListData::detach_grow
+0x421e4de0	961	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x421e4dec	968	ok	<EXTERNAL>::QListData::append
+0x421e4df8	975	ok	<EXTERNAL>::operator==
+0x421e4e14	982	ok	ExeSvcControl::stopped
+0x421e4e20	989	ok	<EXTERNAL>::__cxa_finalize
+0x421e4e2c	996	ok	<EXTERNAL>::QMapDataBase::createData
+0x421e4e48	1003	ok	QtPrivate::RefCount::deref
+0x421e4e54	1010	ok	QDebug::operator<<
+0x421e4e60	1017	ok	QByteArray::detach
+0x421e4e6c	1024	ok	<EXTERNAL>::spappframework::ModuleManager::self
+0x421e4e78	1031	ok	entry
+0x421e4e9c	1038	ok	FUN_421e4e9c
+0x421e4ec8	1044	ok	FUN_421e4ec8
+0x421e4efc	1050	ok	_FINI_0
+0x421e4f3c	1061	ok	_INIT_0
+0x421e4f40	1067	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Destruct
+0x421e4f42	1074	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Construct
+0x421e4f4a	1084	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Destruct
+0x421e4f4c	1091	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Construct
+0x421e4f54	1101	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Delete
+0x421e4f5e	1111	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Delete
+0x421e4f68	1122	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Create
+0x421e4f82	1138	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Create
+0x421e4f9c	1155	ok	SvcControl::metaObject
+0x421e4fc4	1167	ok	SvcControl::stageReady
+0x421e4ff0	1181	ok	SvcControl::stopped
+0x421e5010	1188	ok	SvcControl::runStage
+0x421e5040	1202	ok	SvcControl::finished
+0x421e5060	1209	ok	SvcControl::pfc_server_start
+0x421e5080	1216	ok	FUN_421e5080
+0x421e5144	1278	ok	QByteArray::detach
+0x421e5172	1301	ok	QString::toLocal8Bit
+0x421e5186	1311	ok	QString::QString
+0x421e51a8	1328	ok	QDebug::QDebug
+0x421e51b4	1341	ok	QDebug::maybeSpace
+0x421e51c8	1350	ok	QDebug::operator<<
+0x421e51dc	1358	ok	QDebug::operator<<
+0x421e51f0	1366	ok	QDebug::operator<<
+0x421e5214	1378	ok	ExeSvcControl::stop
+0x421e521e	1385	ok	ExeSvcControl::isResumeMode
+0x421e5226	1391	ok	SvcControl::isResumeMode
+0x421e522c	1398	ok	SvcControl::stop
+0x421e5262	1417	ok	QList<QString>::size
+0x421e526c	1423	ok	QList<QString>::at
+0x421e527c	1429	ok	QList<QString>::indexOf
+0x421e52d2	1461	ok	QBasicAtomicOps<4>::ref<int>
+0x421e52ec	1476	ok	QtPrivate::RefCount::ref
+0x421e5302	1493	ok	FUN_421e5302
+0x421e531e	1509	ok	QList<QString>::QList
+0x421e535e	1528	ok	QSharedPointer<_DependModuleInfo>::QSharedPointer
+0x421e537c	1545	ok	QBasicAtomicOps<4>::deref<int>
+0x421e5396	1560	ok	QtPrivate::RefCount::deref
+0x421e53aa	1575	ok	QString::~QString
+0x421e53c4	1587	ok	QDebug::operator<<
+0x421e540c	1605	ok	operator<<
+0x421e5480	1631	ok	operator<<
+0x421e5540	1673	ok	ExeSvcControl::resumeFileClear
+0x421e55b4	1694	ok	QString::operator=
+0x421e55e8	1712	ok	ExeSvcControl::readResumeActivity
+0x421e5674	1739	ok	FUN_421e5674
+0x421e56a0	1755	ok	QByteArray::~QByteArray
+0x421e56ba	1767	ok	QList<QString>::~QList
+0x421e56d0	1779	ok	spappframework::ActivityInfo_::~ActivityInfo_
+0x421e56ea	1788	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<_DependModuleInfo,QtSharedPointer::NormalDeleter>::deleter
+0x421e570a	1805	ok	QList<spappframework::ActivityInfo_>::~QList
+0x421e5752	1832	ok	QList<spappframework::_ModuleInfo>::~QList
+0x421e57b0	1862	ok	FUN_421e57b0
+0x421e57d6	1879	ok	QSharedPointer<spappframework::ServiceManager>::~QSharedPointer
+0x421e57e6	1890	ok	QSharedPointer<spappframework::ModuleManager>::~QSharedPointer
+0x421e57f6	1901	ok	ExeSvcControl::loadModulePlugins
+0x421e5824	1920	ok	QSharedPointer<spappframework::ActivityManager>::~QSharedPointer
+0x421e5834	1931	ok	ExeSvcControl::loadActivityPlugins
+0x421e5862	1951	ok	QSharedPointer<_DependModuleInfo>::~QSharedPointer
+0x421e5872	1961	ok	QSharedPointer<_ResumeActivityInfo>::~QSharedPointer
+0x421e5884	1971	ok	ExeSvcControl::ExeSvcControl
+0x421e58e4	1992	ok	SvcControl::SvcControl
+0x421e5a90	2049	ok	QList<QString>::detach_helper_grow
+0x421e5b08	2078	ok	QList<QString>::append
+0x421e5b58	2099	ok	QList<QString>::insert
+0x421e5ba8	2120	ok	QList<QString>::detach
+0x421e5bf2	2144	ok	QMapData<QString,QSharedPointer<_DependModuleInfo>>::findNode
+0x421e5c2e	2174	ok	QMapNode<QString,QSharedPointer<_DependModuleInfo>>::destroySubTree
+0x421e5c52	2192	ok	QMapData<QString,QSharedPointer<_DependModuleInfo>>::destroy
+0x421e5c72	2207	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<_ResumeActivityInfo,QtSharedPointer::NormalDeleter>::deleter
+0x421e5ca8	2231	ok	QMapNode<QString,QSharedPointer<_DependModuleInfo>>::copy
+0x421e5d20	2279	ok	QMap<QString,QSharedPointer<_DependModuleInfo>>::insert
+0x421e5df8	2357	ok	QDebug::~QDebug
+0x421e5e68	2386	ok	ExeSvcControl::~ExeSvcControl
+0x421e5efc	2416	ok	ExeSvcControl::~ExeSvcControl
+0x421e5f10	2424	ok	AutoPrint::AutoPrint
+0x421e6040	2468	ok	AutoPrint::~AutoPrint
+0x421e611c	2510	ok	ExeSvcControl::parseDependences
+0x421e66b0	2725	ok	ExeSvcControl::checkActivityInfo
+0x421e6e84	3023	ok	ExeSvcControl::prepare4ActivityResume
+0x421e6f5c	3057	ok	ExeSvcControl::startDependService
+0x421e7110	3126	ok	ExeSvcControl::highPriorityStageRun
+0x421e7470	3264	ok	ExeSvcControl::resumeStageRun
+0x421e77e0	3403	ok	ExeSvcControl::_checkServiceState
+0x421e795c	3460	ok	ExeSvcControl::directStageRun
+0x421e83e0	3751	ok	ExeSvcControl::normalStageRun
+0x421e8788	3872	ok	ExeSvcControl::runStage
+0x421e87a6	4517	ok	SvcControl::exeStage
+0x421e87d0	5176	ok	SvcControl::~SvcControl
+0x421e886c	5207	ok	SvcControl::~SvcControl
+0x421e8880	5215	ok	SvcControl::qt_metacast
+0x421e88ac	5233	ok	SvcControl::qt_metacall
+0x421e88e8	5261	ok	ExeSvcControl::metaObject
+0x421e8910	5273	ok	ExeSvcControl::stageReady
+0x421e893c	5287	ok	ExeSvcControl::stopped
+0x421e895c	5294	ok	ExeSvcControl::pfc_server_start
+0x421e897c	5301	ok	FUN_421e897c
+0x421e8a0c	5979	ok	ExeSvcControl::qt_metacast
+0x421e8a38	5997	ok	ExeSvcControl::qt_metacall
+0x421e8a74	6025	ok	_DT_FINI
+0x421fc000		external	<EXTERNAL>::QString::toLocal8Bit_helper
+0x421fc004		external	<EXTERNAL>::QListData::remove
+0x421fc008		external	<EXTERNAL>::QString::toUtf8_helper
+0x421fc00c		external	<EXTERNAL>::QMetaObject::activate
+0x421fc010		external	<EXTERNAL>::QString::split
+0x421fc014		external	<EXTERNAL>::QObject::eventFilter
+0x421fc018		external	<EXTERNAL>::QObject::childEvent
+0x421fc01c		external	<EXTERNAL>::QMapDataBase::freeData
+0x421fc024		external	<EXTERNAL>::QTextStream::operator<<
+0x421fc028		external	<EXTERNAL>::QVariant::toString
+0x421fc02c		external	<EXTERNAL>::QObject::qt_metacall
+0x421fc030		external	<EXTERNAL>::QThread::QThread
+0x421fc034		external	<EXTERNAL>::QThread::currentThread
+0x421fc038		external	<EXTERNAL>::__cxa_rethrow
+0x421fc040		external	<EXTERNAL>::__gxx_personality_v0
+0x421fc044		external	<EXTERNAL>::QThread::quit
+0x421fc048		external	<EXTERNAL>::QTime::currentTime
+0x421fc04c		external	<EXTERNAL>::spappframework::ServiceManager::self
+0x421fc050		external	<EXTERNAL>::operator<
+0x421fc054		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x421fc058		external	<EXTERNAL>::QObject::disconnectNotify
+0x421fc060		external	<EXTERNAL>::qstrcmp
+0x421fc064		external	<EXTERNAL>::QListData::detach
+0x421fc068		external	<EXTERNAL>::QTextStream::operator<<
+0x421fc06c		external	<EXTERNAL>::QObject::moveToThread
+0x421fc070		external	<EXTERNAL>::QProcessEnvironment::~QProcessEnvironment
+0x421fc074		external	<EXTERNAL>::QVariant::~QVariant
+0x421fc078		external	<EXTERNAL>::QString::fromAscii_helper
+0x421fc07c		external	<EXTERNAL>::QMessageLogger::debug
+0x421fc080		external	<EXTERNAL>::QObject::customEvent
+0x421fc084		external	<EXTERNAL>::operator.delete
+0x421fc088		external	<EXTERNAL>::QObject::timerEvent
+0x421fc08c		external	<EXTERNAL>::QArrayData::deallocate
+0x421fc090		external	<EXTERNAL>::DataSaveControl::readResumeData
+0x421fc094		external	<EXTERNAL>::close
+0x421fc098		external	<EXTERNAL>::QTextStream::~QTextStream
+0x421fc0a0		external	<EXTERNAL>::read
+0x421fc0a8		external	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x421fc0ac		external	<EXTERNAL>::std::terminate
+0x421fc0b0		external	<EXTERNAL>::QTextStream::operator<<
+0x421fc0b8		external	<EXTERNAL>::QListData::insert
+0x421fc0bc		external	<EXTERNAL>::QString::chop
+0x421fc0c0		external	<EXTERNAL>::open64
+0x421fc0c4		external	<EXTERNAL>::QThread::currentThreadId
+0x421fc0c8		external	<EXTERNAL>::qt_message_output
+0x421fc0cc		external	<EXTERNAL>::QThread::wait
+0x421fc0d0		external	<EXTERNAL>::operator<<
+0x421fc0d4		external	<EXTERNAL>::QTextStream::operator<<
+0x421fc0dc		external	<EXTERNAL>::QListData::move
+0x421fc0e4		external	<EXTERNAL>::QProcessEnvironment::systemEnvironment
+0x421fc0e8		external	<EXTERNAL>::operator.delete
+0x421fc0ec		external	<EXTERNAL>::strstr
+0x421fc0f0		external	<EXTERNAL>::QThread::isRunning
+0x421fc0f4		external	<EXTERNAL>::QString::operator=
+0x421fc0f8		external	<EXTERNAL>::operator.new
+0x421fc0fc		external	<EXTERNAL>::QListData::dispose
+0x421fc100		external	<EXTERNAL>::DataSaveControl::saveResumeData
+0x421fc104		external	<EXTERNAL>::property_set
+0x421fc108		external	<EXTERNAL>::QtPrivate::QStringList_contains
+0x421fc10c		external	<EXTERNAL>::QProcessEnvironment::value
+0x421fc110		external	<EXTERNAL>::QString::endsWith
+0x421fc114		external	<EXTERNAL>::__cxa_begin_catch
+0x421fc118		external	<EXTERNAL>::property_get
+0x421fc120		external	<EXTERNAL>::QObject::QObject
+0x421fc124		external	<EXTERNAL>::QThread::start
+0x421fc128		external	<EXTERNAL>::QMapDataBase::freeTree
+0x421fc12c		external	<EXTERNAL>::QString::fromUtf8_helper
+0x421fc130		external	<EXTERNAL>::spappframework::ActivityManager::self
+0x421fc134		external	<EXTERNAL>::QObject::connect
+0x421fc138		external	<EXTERNAL>::__cxa_end_catch
+0x421fc13c		external	<EXTERNAL>::QObject::qt_metacast
+0x421fc140		external	<EXTERNAL>::strlen
+0x421fc144		external	<EXTERNAL>::QMetaObject::normalizedType
+0x421fc148		external	<EXTERNAL>::QMetaType::registerNormalizedType
+0x421fc14c		external	<EXTERNAL>::QTextStream::operator<<
+0x421fc150		external	<EXTERNAL>::QMapDataBase::createNode
+0x421fc154		external	<EXTERNAL>::strcmp
+0x421fc158		external	<EXTERNAL>::QMapNodeBase::nextNode
+0x421fc15c		external	<EXTERNAL>::QObject::~QObject
+0x421fc160		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x421fc164		external	<EXTERNAL>::QThread::msleep
+0x421fc168		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x421fc16c		external	<EXTERNAL>::QObject::connectNotify
+0x421fc170		external	<EXTERNAL>::__cxa_end_cleanup
+0x421fc174		external	<EXTERNAL>::QByteArray::reallocData
+0x421fc178		external	<EXTERNAL>::QObject::event
+0x421fc17c		external	<EXTERNAL>::QByteArray::QByteArray
+0x421fc180		external	<EXTERNAL>::QListData::detach_grow
+0x421fc184		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x421fc188		external	<EXTERNAL>::QListData::append
+0x421fc18c		external	<EXTERNAL>::operator==
+0x421fc190		external	<EXTERNAL>::__gmon_start__
+0x421fc194		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x421fc198		external	<EXTERNAL>::__cxa_finalize
+0x421fc19c		external	<EXTERNAL>::QMapDataBase::createData
+0x421fc1a0		external	<EXTERNAL>::spappframework::ModuleManager::self

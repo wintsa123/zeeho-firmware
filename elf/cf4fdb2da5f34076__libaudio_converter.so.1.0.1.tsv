@@ -1,0 +1,78 @@
+address	line	status	symbol
+0x11370	1	ok	_DT_INIT
+0x11390	8	ok	<EXTERNAL>::swr_alloc_set_opts
+0x1139c	15	ok	<EXTERNAL>::swr_free
+0x113a8	22	ok	<EXTERNAL>::av_opt_set_int
+0x113b4	29	ok	std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::at
+0x113cc	40	ok	std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::at
+0x113d8	51	ok	<EXTERNAL>::operator.delete
+0x113e4	58	ok	std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_erase
+0x113f0	69	ok	audio_converter::AudioStreamResampler::ResamplerPriv::getSysTimeMs
+0x113fc	76	ok	std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_get_insert_unique_pos
+0x11408	85	ok	<EXTERNAL>::__aeabi_atexit
+0x11414	92	ok	<EXTERNAL>::gettimeofday
+0x11420	101	ok	<EXTERNAL>::__android_log_print
+0x1142c	108	ok	<EXTERNAL>::std::__throw_out_of_range
+0x11438	115	ok	<EXTERNAL>::__gxx_personality_v0
+0x11444	122	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x11450	131	ok	<EXTERNAL>::memcpy
+0x1145c	140	ok	std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_get_insert_unique_pos
+0x11468	149	ok	<EXTERNAL>::__cxa_end_cleanup
+0x11474	156	ok	libgcc_s.so.1::__aeabi_uidiv
+0x11480	163	ok	std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_erase
+0x1148c	174	ok	<EXTERNAL>::swr_convert
+0x11498	181	ok	std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::map
+0x114a4	190	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x114b0	197	ok	std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::map
+0x114bc	206	ok	<EXTERNAL>::av_get_bytes_per_sample
+0x114c8	213	ok	<EXTERNAL>::swr_init
+0x114d4	220	ok	<EXTERNAL>::operator.new
+0x114e0	229	ok	<EXTERNAL>::av_rescale_rnd
+0x114ec	236	ok	<EXTERNAL>::__cxa_finalize
+0x114f8	243	partial	entry
+0x115b8	261	ok	_INIT_1
+0x115bc	322	ok	FUN_000115bc
+0x115e0	329	ok	FUN_000115e0
+0x1160c	335	ok	FUN_0001160c
+0x11640	341	ok	_FINI_0
+0x11680	352	ok	_INIT_0
+0x11684	358	ok	audio_converter::AudioStreamResampler::~AudioStreamResampler
+0x116a0	371	ok	audio_converter::AudioStreamResampler::resample
+0x1176c	410	ok	audio_converter::AudioStreamResampler::ResamplerPriv::getSysTimeMs
+0x117bc	429	ok	std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::at
+0x117f4	466	ok	std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::at
+0x1182c	503	ok	audio_converter::AudioStreamResampler::AudioStreamResampler
+0x11a44	623	ok	std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_erase
+0x11a62	641	ok	std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::~map
+0x11a70	655	ok	std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_erase
+0x11a8e	673	ok	std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::~map
+0x11a9c	687	ok	std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_get_insert_unique_pos
+0x11aec	731	ok	std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::map
+0x11ba6	800	ok	std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_get_insert_unique_pos
+0x11bf6	844	ok	std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::map
+0x11ca0	904	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::swr_alloc_set_opts
+0x24004		external	<EXTERNAL>::swr_free
+0x24008		external	<EXTERNAL>::av_opt_set_int
+0x2400c		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x24010		external	<EXTERNAL>::__gmon_start__
+0x24014		external	<EXTERNAL>::operator.delete
+0x24018		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2401c		external	<EXTERNAL>::__aeabi_atexit
+0x24020		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x24024		external	<EXTERNAL>::gettimeofday
+0x24028		external	<EXTERNAL>::__android_log_print
+0x2402c		external	<EXTERNAL>::std::__throw_out_of_range
+0x24030		external	<EXTERNAL>::__gxx_personality_v0
+0x24034		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x24038		external	<EXTERNAL>::memcpy
+0x2403c		external	<EXTERNAL>::__cxa_end_cleanup
+0x24040		external	libgcc_s.so.1::__aeabi_uidiv
+0x24044		external	<EXTERNAL>::swr_convert
+0x24048		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x2404c		external	<EXTERNAL>::av_get_bytes_per_sample
+0x24050		external	<EXTERNAL>::swr_init
+0x24054		external	<EXTERNAL>::operator.new
+0x24058		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x2405c		external	<EXTERNAL>::av_rescale_rnd
+0x24060		external	<EXTERNAL>::__cxa_finalize

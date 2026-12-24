@@ -1,0 +1,146 @@
+address	line	status	symbol
+0x12158	1	ok	_DT_INIT
+0x12178	8	ok	<EXTERNAL>::Parameter::read
+0x12184	15	ok	<EXTERNAL>::XOSAL::RemoteCall::RemoteCall
+0x12190	25	ok	video::ClientDecoder::ClientDecoder
+0x1219c	33	ok	video::ClientRender::ClientRender
+0x121a8	40	ok	video::ClientUiRender::~ClientUiRender
+0x121c0	47	ok	<EXTERNAL>::XOSAL::RemoteCall::allocParameter
+0x121cc	54	ok	<EXTERNAL>::Parameter::Parameter
+0x121d8	61	ok	libxosal.so::XOSAL::Mutex::~Mutex
+0x121e4	68	ok	<EXTERNAL>::Parameter::writeByte
+0x121f0	75	ok	<EXTERNAL>::operator.delete
+0x121fc	82	ok	video::ClientRender::~ClientRender
+0x12208	89	ok	<EXTERNAL>::XOSAL::RemoteCall::initCheck
+0x12214	96	ok	video::ClientUiRender::ClientUiRender
+0x12220	105	ok	libxosal.so::XOSAL::Mutex::lock
+0x1222c	112	ok	<EXTERNAL>::Parameter::write
+0x12238	119	ok	<EXTERNAL>::__gxx_personality_v0
+0x12244	126	ok	<EXTERNAL>::Parameter::readInt
+0x12250	133	ok	<EXTERNAL>::Parameter::writeLongLong
+0x1225c	140	ok	<EXTERNAL>::Parameter::readUint
+0x12268	147	ok	libxosal.so::chunkmem_mmap
+0x12274	154	ok	<EXTERNAL>::memcpy
+0x12280	163	ok	<EXTERNAL>::XOSAL::RemoteCall::freeParameter
+0x1228c	170	ok	libxosal.so::chunkmem_close
+0x12298	177	ok	<EXTERNAL>::__cxa_end_cleanup
+0x122a4	184	ok	<EXTERNAL>::Parameter::writeInt
+0x122b0	191	ok	<EXTERNAL>::printf
+0x122bc	200	ok	<EXTERNAL>::open64
+0x122c8	209	ok	<EXTERNAL>::Parameter::readString
+0x122d4	216	ok	video::ClientDecoder::initCheck
+0x122e0	223	ok	libxosal.so::XOSAL::Mutex::Mutex
+0x122ec	230	ok	<EXTERNAL>::close
+0x122f8	239	ok	libxosal.so::chunkmem_open
+0x12304	246	ok	<EXTERNAL>::strdup
+0x12310	255	ok	<EXTERNAL>::mmap64
+0x1231c	264	ok	<EXTERNAL>::XOSAL::RemoteCall::trigger
+0x12328	271	ok	libxosal.so::XOSAL::Mutex::unlock
+0x12334	278	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x12340	285	ok	<EXTERNAL>::Parameter::readByte
+0x1234c	292	ok	<EXTERNAL>::puts
+0x12358	301	ok	<EXTERNAL>::munmap
+0x12364	310	ok	video::ClientRender::initCheck
+0x12370	317	ok	libxosal.so::LogPrint
+0x1237c	324	ok	video::ClientDecoder::~ClientDecoder
+0x12388	331	ok	<EXTERNAL>::operator.delete
+0x12394	338	ok	<EXTERNAL>::operator.new
+0x123a0	347	ok	<EXTERNAL>::exit
+0x123ac	354	ok	<EXTERNAL>::__cxa_finalize
+0x123b8	361	ok	video::ClientUiRender::initCheck
+0x123c4	368	ok	<EXTERNAL>::getpagesize
+0x123d0	377	ok	entry
+0x123f4	384	ok	FUN_000123f4
+0x12420	390	ok	FUN_00012420
+0x12454	396	ok	_FINI_0
+0x12494	407	ok	_INIT_0
+0x12498	413	ok	video::ClientDecoder::~ClientDecoder
+0x125b0	449	ok	video::ClientDecoder::~ClientDecoder
+0x125c4	457	ok	video::ClientDecoder::getVersion
+0x12658	484	ok	video::ClientDecoder::configFrameBuffer
+0x126f4	510	ok	video::ClientDecoder::clearOutFrame
+0x12790	538	ok	video::ClientDecoder::clearDecFrame
+0x12824	563	ok	video::ClientDecoder::setEndOfStream
+0x128c4	591	ok	video::ClientDecoder::getInputBuffer
+0x12a60	655	ok	video::ClientDecoder::getInitialInfo
+0x12b1c	685	ok	video::ClientDecoder::decodeFrame
+0x12bd8	715	ok	video::ClientDecoder::ClientDecoder
+0x12c6c	740	ok	video::ClientDecoder::initCheck
+0x12cbc	754	ok	video::ClientRender::~ClientRender
+0x12dc0	811	ok	video::ClientRender::~ClientRender
+0x12dd4	819	ok	video::ClientRender::getVersion
+0x12ea4	849	ok	video::ClientRender::setDispWin
+0x12fa4	886	ok	video::ClientRender::setSrcWin
+0x130a4	922	ok	video::ClientRender::getDispFbNum
+0x13224	971	ok	video::ClientRender::setHue
+0x13308	1006	ok	video::ClientRender::getHue
+0x133ec	1039	ok	video::ClientRender::putFrame
+0x1350c	1078	ok	video::ClientRender::getFrame
+0x1362c	1117	ok	video::ClientRender::getDispFbAnchor
+0x13778	1163	ok	video::ClientRender::anchor2VirtAddr
+0x138dc	1224	ok	video::ClientRender::setBrightness
+0x139c0	1260	ok	video::ClientRender::setContrast
+0x13aa4	1296	ok	video::ClientRender::setSaturation
+0x13b88	1332	ok	video::ClientRender::getBrightness
+0x13c6c	1366	ok	video::ClientRender::getContrast
+0x13d50	1400	ok	video::ClientRender::getSaturation
+0x13e34	1434	ok	video::ClientRender::ClientRender
+0x13f1c	1470	ok	video::ClientRender::initCheck
+0x13f20	1476	ok	video::ClientUiRender::~ClientUiRender
+0x13f64	1496	ok	video::ClientUiRender::~ClientUiRender
+0x13f78	1504	ok	video::ClientUiRender::getFrameShareBuffer
+0x14160	1581	ok	video::ClientUiRender::control
+0x1427c	1620	ok	video::ClientUiRender::writeFrame
+0x1440c	1683	ok	video::ClientUiRender::ClientUiRender
+0x14510	1727	ok	video::ClientUiRender::initCheck
+0x14514	1733	ok	video::SPVideoDecoder::create
+0x14610	1757	ok	video::SPVideoDecoder::destroy
+0x14688	1772	ok	video::SPVideoRender::create
+0x1478c	1796	ok	video::SPVideoRender::destroy
+0x14804	1811	ok	video::SPVideoUiRender::create
+0x1491c	1844	ok	video::SPVideoUiRender::destroy
+0x14994	1859	ok	_DT_FINI
+0x27000		external	<EXTERNAL>::Parameter::read
+0x27004		external	<EXTERNAL>::XOSAL::RemoteCall::RemoteCall
+0x27008		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2700c		external	<EXTERNAL>::__gmon_start__
+0x27010		external	<EXTERNAL>::XOSAL::RemoteCall::allocParameter
+0x27014		external	<EXTERNAL>::Parameter::Parameter
+0x27018		external	libxosal.so::XOSAL::Mutex::~Mutex
+0x2701c		external	<EXTERNAL>::Parameter::writeByte
+0x27020		external	<EXTERNAL>::operator.delete
+0x27024		external	<EXTERNAL>::XOSAL::RemoteCall::initCheck
+0x27028		external	libxosal.so::XOSAL::Mutex::lock
+0x2702c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x27030		external	<EXTERNAL>::Parameter::write
+0x27034		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x27038		external	<EXTERNAL>::__gxx_personality_v0
+0x2703c		external	<EXTERNAL>::Parameter::readInt
+0x27040		external	<EXTERNAL>::Parameter::writeLongLong
+0x27044		external	<EXTERNAL>::Parameter::readUint
+0x27048		external	libxosal.so::chunkmem_mmap
+0x2704c		external	<EXTERNAL>::memcpy
+0x27050		external	<EXTERNAL>::XOSAL::RemoteCall::freeParameter
+0x27054		external	libxosal.so::chunkmem_close
+0x27058		external	<EXTERNAL>::__cxa_end_cleanup
+0x2705c		external	<EXTERNAL>::Parameter::writeInt
+0x27060		external	<EXTERNAL>::printf
+0x27064		external	<EXTERNAL>::open64
+0x27068		external	<EXTERNAL>::Parameter::readString
+0x2706c		external	libxosal.so::XOSAL::Mutex::Mutex
+0x27070		external	<EXTERNAL>::close
+0x27074		external	libxosal.so::chunkmem_open
+0x2707c		external	<EXTERNAL>::strdup
+0x27080		external	<EXTERNAL>::mmap64
+0x27084		external	<EXTERNAL>::XOSAL::RemoteCall::trigger
+0x27088		external	libxosal.so::XOSAL::Mutex::unlock
+0x2708c		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x27090		external	<EXTERNAL>::Parameter::readByte
+0x27094		external	<EXTERNAL>::puts
+0x27098		external	<EXTERNAL>::munmap
+0x2709c		external	libxosal.so::LogPrint
+0x270a0		external	<EXTERNAL>::operator.delete
+0x270a4		external	<EXTERNAL>::operator.new
+0x270a8		external	<EXTERNAL>::exit
+0x270b0		external	<EXTERNAL>::__cxa_finalize
+0x270b4		external	<EXTERNAL>::getpagesize

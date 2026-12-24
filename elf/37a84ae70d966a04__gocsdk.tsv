@@ -1,0 +1,1874 @@
+address	line	status	symbol
+0x1c7dc	1	ok	_init
+0x1c7fc	10	ok	<EXTERNAL>::signal
+0x1c814	19	ok	<EXTERNAL>::chdir
+0x1c820	28	ok	<EXTERNAL>::std::ostream::put
+0x1c82c	35	ok	<EXTERNAL>::gap_start_le_search
+0x1c848	42	ok	<EXTERNAL>::ptsname_r
+0x1c854	51	ok	<EXTERNAL>::hidd_register_status_callback
+0x1c860	58	ok	<EXTERNAL>::get_serial_socket
+0x1c86c	65	ok	<EXTERNAL>::operator.new
+0x1c87c	74	ok	<EXTERNAL>::CsrPmemFree
+0x1c888	81	ok	<EXTERNAL>::pthread_mutex_lock
+0x1c894	90	ok	<EXTERNAL>::localtime_r
+0x1c8a0	99	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x1c8b8	106	ok	<EXTERNAL>::register_audio_ring_callback
+0x1c8c4	113	ok	<EXTERNAL>::pthread_mutex_init
+0x1c8d0	122	ok	<EXTERNAL>::pbap_set_filter
+0x1c8dc	129	ok	<EXTERNAL>::gattScanRegister
+0x1c8e8	136	ok	<EXTERNAL>::rand
+0x1c8f4	145	ok	<EXTERNAL>::cfmakeraw
+0x1c900	152	ok	<EXTERNAL>::hfp_answer
+0x1c90c	159	ok	<EXTERNAL>::sqrt
+0x1c918	168	ok	<EXTERNAL>::getpid
+0x1c924	177	ok	<EXTERNAL>::audio_track_ringtone_create
+0x1c930	184	ok	<EXTERNAL>::audio_track_impl_get_vol
+0x1c93c	191	ok	<EXTERNAL>::log
+0x1c948	200	ok	<EXTERNAL>::pthread_rwlock_destroy
+0x1c954	209	ok	<EXTERNAL>::hfp_regiter_subscriber_number_info
+0x1c978	216	ok	<EXTERNAL>::gettimeofday
+0x1c984	225	ok	<EXTERNAL>::pthread_cond_destroy
+0x1c990	234	ok	<EXTERNAL>::read_autoconnect
+0x1c9b8	241	ok	<EXTERNAL>::get_log_level
+0x1c9c4	248	ok	<EXTERNAL>::addr_to_str
+0x1c9ec	255	ok	<EXTERNAL>::CsrBtBdAddrEq
+0x1c9f8	262	ok	<EXTERNAL>::gap_reg_uuid_callback
+0x1ca04	269	ok	<EXTERNAL>::default_setting_get_bt_pcm_enable
+0x1ca38	276	ok	<EXTERNAL>::fmax
+0x1ca44	285	ok	<EXTERNAL>::hfp_get_hf_factory
+0x1ca54	292	ok	<EXTERNAL>::strtol
+0x1ca60	301	ok	<EXTERNAL>::hfp_hangup
+0x1ca6c	308	ok	<EXTERNAL>::read_last_addr
+0x1ca78	315	ok	<EXTERNAL>::gap_bond_req
+0x1ca88	322	ok	<EXTERNAL>::free
+0x1ca94	329	ok	<EXTERNAL>::is_ble_hid_by_addr
+0x1caa0	336	ok	<EXTERNAL>::gattWriteValue
+0x1caac	343	ok	<EXTERNAL>::std::ios_base::ios_base
+0x1cab8	350	ok	<EXTERNAL>::gatt_start_scan
+0x1cac4	357	ok	<EXTERNAL>::readdir
+0x1cad0	366	ok	<EXTERNAL>::fseek
+0x1cadc	375	ok	<EXTERNAL>::Client_gattRegister
+0x1cae8	382	ok	<EXTERNAL>::avrcp_play
+0x1cb04	389	ok	<EXTERNAL>::register_av_play_status_ex
+0x1cb10	396	ok	<EXTERNAL>::pthread_mutexattr_init
+0x1cb1c	405	ok	<EXTERNAL>::std::ios_base::~ios_base
+0x1cb2c	412	ok	<EXTERNAL>::hidd_connect
+0x1cb38	419	ok	<EXTERNAL>::audio_track_impl_start
+0x1cb44	426	ok	<EXTERNAL>::qsort
+0x1cb50	433	ok	<EXTERNAL>::pthread_mutexattr_destroy
+0x1cb5c	442	ok	<EXTERNAL>::a2dp_disconnect
+0x1cb68	449	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x1cb74	456	ok	<EXTERNAL>::hidd_is_connected
+0x1cb80	463	ok	<EXTERNAL>::CsrSchedTimerSet
+0x1cb8c	470	ok	<EXTERNAL>::str_to_uuid_full
+0x1cbd4	477	ok	<EXTERNAL>::hfp_disconnect_all
+0x1cbec	484	ok	<EXTERNAL>::pthread_join
+0x1cbf8	493	ok	<EXTERNAL>::avrcp_get_status
+0x1cc14	500	ok	<EXTERNAL>::wait
+0x1cc20	509	ok	<EXTERNAL>::register_app_callback
+0x1cc2c	516	ok	<EXTERNAL>::ceilf
+0x1cc38	525	ok	<EXTERNAL>::closedir
+0x1cc5c	534	ok	<EXTERNAL>::std::endl<char,std::char_traits<char>>
+0x1cc68	543	ok	<EXTERNAL>::read_pair_list_by_index
+0x1cc74	550	ok	<EXTERNAL>::exit
+0x1cc80	557	ok	<EXTERNAL>::printf
+0x1cc8c	566	ok	<EXTERNAL>::strerror
+0x1cc98	575	ok	<EXTERNAL>::pthread_setschedparam
+0x1cca4	584	ok	<EXTERNAL>::cosf
+0x1ccb0	593	ok	<EXTERNAL>::stpcpy
+0x1ccc0	602	ok	<EXTERNAL>::__android_log_print
+0x1cccc	609	ok	<EXTERNAL>::pbap_connect
+0x1ccd8	616	ok	<EXTERNAL>::std::__throw_length_error
+0x1cce4	623	ok	<EXTERNAL>::pthread_cond_timedwait
+0x1ccf0	632	ok	<EXTERNAL>::spp_is_server
+0x1ccfc	639	ok	<EXTERNAL>::regsiter_pbap_download_cancel_callback
+0x1cd08	646	ok	<EXTERNAL>::sigaltstack
+0x1cd14	655	ok	<EXTERNAL>::fmaf
+0x1cd30	664	ok	<EXTERNAL>::spp_disconnect
+0x1cd3c	671	ok	<EXTERNAL>::backtrace_symbols
+0x1cd48	678	ok	<EXTERNAL>::get_hid_enable
+0x1cd54	685	ok	<EXTERNAL>::hfp_get_cgmi_by_device_info
+0x1cd70	692	ok	<EXTERNAL>::hfp_regiter_voice_r_state
+0x1cd7c	699	ok	<EXTERNAL>::strtok
+0x1cd98	708	ok	<EXTERNAL>::perror
+0x1cdb4	715	ok	<EXTERNAL>::gap_debond_req
+0x1cdc0	722	ok	<EXTERNAL>::pbap_get_current_index
+0x1cdcc	729	ok	<EXTERNAL>::print_hex
+0x1cdd8	736	ok	<EXTERNAL>::hfp_get_chldfeature
+0x1cde4	743	ok	<EXTERNAL>::syscall
+0x1cdf0	752	ok	<EXTERNAL>::hfp_hang_up_current_accept_wait
+0x1ce0c	759	ok	<EXTERNAL>::register_send_player_attribute_callback
+0x1ce18	766	ok	<EXTERNAL>::lrint
+0x1ce24	775	ok	<EXTERNAL>::set_avstart_trigger_max
+0x1ce30	782	ok	<EXTERNAL>::CsrUartDrvStop
+0x1ce3c	789	ok	<EXTERNAL>::a2dp_disconnectall
+0x1ce48	796	ok	<EXTERNAL>::cos
+0x1ce54	805	ok	<EXTERNAL>::prctl
+0x1ce60	814	ok	<EXTERNAL>::spp_connect_by_uuid
+0x1ce6c	821	ok	<EXTERNAL>::__cxa_guard_release
+0x1ce78	828	ok	<EXTERNAL>::exp
+0x1cea0	837	ok	<EXTERNAL>::nanosleep
+0x1ceac	846	ok	<EXTERNAL>::memset
+0x1ceb8	855	ok	<EXTERNAL>::read_name_by_addr
+0x1cec4	862	ok	<EXTERNAL>::std::ostream::_M_insert<unsigned_long>
+0x1ced0	871	ok	<EXTERNAL>::write_pairlist
+0x1ceec	878	ok	<EXTERNAL>::std::ostream::flush
+0x1cef8	885	ok	<EXTERNAL>::pthread_self
+0x1cf04	894	ok	<EXTERNAL>::hfp_regiter_cgmx
+0x1cf10	901	ok	<EXTERNAL>::opendir
+0x1cf1c	910	ok	<EXTERNAL>::a2dp_connect
+0x1cf28	917	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x1cf40	924	ok	<EXTERNAL>::std::__throw_logic_error
+0x1cf4c	931	ok	<EXTERNAL>::register_audio_a2dp_callback
+0x1cf58	938	ok	<EXTERNAL>::grantpt
+0x1cf64	947	ok	<EXTERNAL>::register_avdtp_stream_state_callback
+0x1cf70	954	ok	<EXTERNAL>::std::stringbuf::str
+0x1cf7c	961	ok	<EXTERNAL>::fcntl
+0x1cf88	970	ok	<EXTERNAL>::pthread_rwlock_rdlock
+0x1cf98	979	ok	<EXTERNAL>::CsrSchedTimerSetex
+0x1cfa4	986	ok	<EXTERNAL>::pbap_is_connected
+0x1cfb0	993	ok	<EXTERNAL>::snprintf
+0x1cfbc	1002	ok	<EXTERNAL>::default_setting_get_leAdvPower
+0x1cff0	1009	ok	<EXTERNAL>::pthread_mutex_trylock
+0x1cffc	1018	ok	<EXTERNAL>::close
+0x1d008	1027	ok	<EXTERNAL>::audio_recorder_impl_create_uplink
+0x1d014	1034	ok	<EXTERNAL>::pthread_cond_broadcast
+0x1d020	1043	ok	<EXTERNAL>::fopen
+0x1d02c	1052	ok	<EXTERNAL>::operator.new[]
+0x1d038	1061	ok	<EXTERNAL>::hidd_data_send
+0x1d044	1068	ok	<EXTERNAL>::gattClientReadDescriptor
+0x1d050	1075	ok	<EXTERNAL>::read
+0x1d074	1084	ok	<EXTERNAL>::GocSendCommandReq
+0x1d080	1091	ok	<EXTERNAL>::std::string::_Rep::_M_destroy
+0x1d08c	1098	ok	<EXTERNAL>::abort
+0x1d098	1105	ok	<EXTERNAL>::pthread_once
+0x1d0a4	1114	ok	<EXTERNAL>::audio_track_pcm_cfg
+0x1d0b0	1121	ok	<EXTERNAL>::pow
+0x1d0bc	1130	ok	<EXTERNAL>::vfprintf
+0x1d0c8	1139	ok	<EXTERNAL>::is_a2dp_playing_by_addr
+0x1d0d4	1146	ok	<EXTERNAL>::audio_track_pcm_enable
+0x1d0ec	1153	ok	<EXTERNAL>::hfp_get_connection
+0x1d0f8	1160	ok	<EXTERNAL>::memmove
+0x1d104	1169	ok	<EXTERNAL>::audio_recorder_impl_start
+0x1d110	1176	ok	<EXTERNAL>::spp_get_channel_by_connect
+0x1d11c	1183	ok	<EXTERNAL>::log10
+0x1d128	1192	ok	<EXTERNAL>::read_autoanswer
+0x1d134	1199	ok	<EXTERNAL>::ctime
+0x1d140	1208	ok	<EXTERNAL>::gap_set_linkey
+0x1d14c	1215	ok	<EXTERNAL>::hfp_get_signal
+0x1d158	1222	ok	<EXTERNAL>::hfp_get_battchg
+0x1d164	1229	ok	<EXTERNAL>::unlink
+0x1d180	1238	ok	<EXTERNAL>::pbap_set_vcard_decode_type
+0x1d198	1245	ok	<EXTERNAL>::ioctl
+0x1d1a4	1254	ok	<EXTERNAL>::gattSearchService
+0x1d1b0	1261	ok	<EXTERNAL>::default_setting_parse
+0x1d1d4	1268	ok	<EXTERNAL>::system
+0x1d1e0	1277	ok	<EXTERNAL>::register_acl_state_callbackex
+0x1d1ec	1284	ok	<EXTERNAL>::realloc
+0x1d1f8	1293	ok	<EXTERNAL>::pbap_get_current_addr
+0x1d204	1300	ok	<EXTERNAL>::strcpy
+0x1d210	1309	ok	<EXTERNAL>::hfp_add_meeting
+0x1d21c	1316	ok	<EXTERNAL>::pbap_get_download_count
+0x1d228	1323	ok	<EXTERNAL>::audio_track_hfp_audio_create
+0x1d234	1330	ok	<EXTERNAL>::mmap
+0x1d240	1339	ok	<EXTERNAL>::uuid_to_str
+0x1d24c	1346	ok	<EXTERNAL>::hfp_set_call_type
+0x1d258	1353	ok	<EXTERNAL>::sched_setscheduler
+0x1d268	1362	ok	<EXTERNAL>::operator.delete
+0x1d274	1369	ok	<EXTERNAL>::hfp_get_pending_status
+0x1d280	1376	ok	<EXTERNAL>::cabsf
+0x1d28c	1385	ok	<EXTERNAL>::audio_recorder_impl_clear
+0x1d298	1392	ok	<EXTERNAL>::logf
+0x1d2a4	1401	ok	<EXTERNAL>::get_call_list
+0x1d2b0	1408	ok	<EXTERNAL>::__isoc99_sscanf
+0x1d2bc	1415	ok	<EXTERNAL>::hfp_is_audio_connected_by_addr
+0x1d2c8	1422	ok	<EXTERNAL>::delete_pairlistall
+0x1d2d4	1429	ok	<EXTERNAL>::spp_send_data
+0x1d2f8	1436	ok	<EXTERNAL>::std::operator<<
+0x1d304	1445	ok	<EXTERNAL>::ceil
+0x1d310	1454	ok	<EXTERNAL>::gattUnregister
+0x1d31c	1461	ok	<EXTERNAL>::hfp_connect
+0x1d338	1468	ok	<EXTERNAL>::hidd_disconnect
+0x1d344	1475	ok	<EXTERNAL>::gap_set_passkey
+0x1d360	1482	ok	<EXTERNAL>::open
+0x1d36c	1491	ok	<EXTERNAL>::sincosf
+0x1d378	1498	ok	<EXTERNAL>::is_hfp_connected
+0x1d384	1505	ok	<EXTERNAL>::CsrBtSppAppReActive
+0x1d390	1512	ok	<EXTERNAL>::chmod
+0x1d39c	1521	ok	<EXTERNAL>::sc_regiter_oob_cb
+0x1d3a8	1528	ok	<EXTERNAL>::strcat
+0x1d3b4	1537	ok	<EXTERNAL>::pthread_mutex_destroy
+0x1d3c0	1546	ok	<EXTERNAL>::gap_get_passkey
+0x1d3cc	1553	ok	<EXTERNAL>::tcsetattr
+0x1d3d8	1562	ok	<EXTERNAL>::a2dp_get_connection
+0x1d3e4	1569	ok	<EXTERNAL>::backtrace
+0x1d3f0	1576	ok	<EXTERNAL>::write_bt_enable
+0x1d3fc	1583	ok	<EXTERNAL>::Client_gattAddDescrip128
+0x1d418	1590	ok	<EXTERNAL>::fread
+0x1d424	1599	ok	<EXTERNAL>::spp_deactive
+0x1d448	1606	ok	<EXTERNAL>::Bcm_Send_HCI_High_priority_Connection
+0x1d454	1613	ok	<EXTERNAL>::pthread_rwlock_wrlock
+0x1d470	1622	ok	<EXTERNAL>::__stack_chk_fail
+0x1d47c	1629	ok	<EXTERNAL>::fork
+0x1d488	1638	ok	<EXTERNAL>::avrcp_get_addr_by_index
+0x1d494	1645	ok	<EXTERNAL>::std::string::string
+0x1d4a0	1652	ok	<EXTERNAL>::register_pbap_state_callback
+0x1d4ac	1659	ok	<EXTERNAL>::std::ctype<char>::_M_widen_init
+0x1d4b8	1666	ok	<EXTERNAL>::CsrSchedTimerCancel
+0x1d4c4	1673	ok	<EXTERNAL>::register_app_le_callback
+0x1d4d0	1680	ok	<EXTERNAL>::access
+0x1d4dc	1689	ok	<EXTERNAL>::default_setting_get_maxContactsSizePerItem
+0x1d4e8	1696	ok	<EXTERNAL>::str_to_addr
+0x1d510	1703	ok	<EXTERNAL>::profile_supper_callback_reg
+0x1d51c	1710	ok	<EXTERNAL>::is_a2dp_connReqPending
+0x1d528	1717	ok	<EXTERNAL>::write_last_addr
+0x1d534	1724	ok	<EXTERNAL>::mkdir
+0x1d540	1733	ok	<EXTERNAL>::avrcp_get_folder_items
+0x1d55c	1740	ok	<EXTERNAL>::hfp_get_hf_status
+0x1d568	1747	ok	<EXTERNAL>::avrcp_prev
+0x1d584	1754	ok	<EXTERNAL>::strstr
+0x1d590	1763	ok	<EXTERNAL>::sqrtf
+0x1d59c	1772	ok	<EXTERNAL>::gattDisConnect
+0x1d5c0	1779	ok	<EXTERNAL>::audio_track_impl_create
+0x1d5cc	1786	ok	<EXTERNAL>::spp_get_connection_by_addr
+0x1d5d8	1793	ok	<EXTERNAL>::pbap_abort
+0x1d5e4	1800	ok	<EXTERNAL>::read_bt_enable
+0x1d5f0	1807	ok	<EXTERNAL>::audio_track_impl_set_vol
+0x1d5fc	1814	ok	<EXTERNAL>::std::__throw_bad_cast
+0x1d608	1821	ok	<EXTERNAL>::spp_activate
+0x1d614	1828	ok	<EXTERNAL>::setpriority
+0x1d620	1837	ok	<EXTERNAL>::operator.delete[]
+0x1d62c	1844	ok	<EXTERNAL>::gattAdvertiseStop
+0x1d638	1851	ok	<EXTERNAL>::avrcp_pause
+0x1d644	1858	ok	<EXTERNAL>::std::__ostream_insert<char,std::char_traits<char>>
+0x1d650	1868	ok	<EXTERNAL>::std::string::assign
+0x1d65c	1875	ok	<EXTERNAL>::roundf
+0x1d668	1884	ok	<EXTERNAL>::ancs_uninit
+0x1d680	1891	ok	<EXTERNAL>::sleep
+0x1d68c	1900	ok	<EXTERNAL>::__kfifo_in
+0x1d698	1907	ok	<EXTERNAL>::symlink
+0x1d6a4	1916	ok	<EXTERNAL>::gap_sc_get_local_oob_data
+0x1d6b0	1923	ok	<EXTERNAL>::fminf
+0x1d6bc	1932	ok	<EXTERNAL>::raise
+0x1d6c8	1941	ok	<EXTERNAL>::__ctype_b_loc
+0x1d6d4	1950	ok	<EXTERNAL>::pthread_cond_wait
+0x1d6e0	1959	ok	<EXTERNAL>::hidd_sendkey
+0x1d6ec	1966	ok	<EXTERNAL>::str_to_int
+0x1d6f8	1973	ok	<EXTERNAL>::std::ios::init
+0x1d704	1980	ok	<EXTERNAL>::pthread_attr_setstacksize
+0x1d72c	1989	ok	<EXTERNAL>::audio_track_impl_clear
+0x1d738	1996	ok	<EXTERNAL>::CsrBtBdAddrEqZero
+0x1d754	2003	ok	<EXTERNAL>::sigaction
+0x1d760	2012	ok	<EXTERNAL>::__kfifo_init
+0x1d76c	2019	ok	<EXTERNAL>::is_a2dp_connected
+0x1d778	2026	ok	<EXTERNAL>::hidd_register
+0x1d784	2033	ok	<EXTERNAL>::pthread_attr_init
+0x1d790	2042	ok	<EXTERNAL>::audio_track_impl_stop
+0x1d7c0	2049	ok	<EXTERNAL>::ftell
+0x1d7cc	2058	ok	<EXTERNAL>::read_pair_list_count
+0x1d7d8	2065	ok	<EXTERNAL>::std::locale::~locale
+0x1d7e4	2072	ok	<EXTERNAL>::register_app_setting_callback
+0x1d7f0	2079	ok	<EXTERNAL>::hfp_connect_sco
+0x1d7fc	2086	ok	<EXTERNAL>::read_device_info_by_addr
+0x1d808	2093	ok	<EXTERNAL>::get_ble_hid_name
+0x1d814	2100	ok	<EXTERNAL>::hfp_get_connection_addr_by_index
+0x1d820	2107	ok	<EXTERNAL>::is_hfp_connReqPending
+0x1d82c	2114	ok	<EXTERNAL>::fgets
+0x1d838	2123	ok	<EXTERNAL>::__fxstat
+0x1d844	2132	ok	<EXTERNAL>::j0
+0x1d850	2141	ok	<EXTERNAL>::Client_gattAddCharac128
+0x1d85c	2148	ok	<EXTERNAL>::pbap_get_imagename
+0x1d868	2155	ok	<EXTERNAL>::spp_get_connection_by_addr_ex
+0x1d874	2162	ok	<EXTERNAL>::expf
+0x1d880	2171	ok	<EXTERNAL>::unlockpt
+0x1d88c	2180	ok	<EXTERNAL>::gap_set_link_policy
+0x1d898	2187	ok	<EXTERNAL>::fwrite
+0x1d8a4	2196	ok	<EXTERNAL>::powf
+0x1d8c0	2205	ok	<EXTERNAL>::sincos
+0x1d8cc	2212	ok	<EXTERNAL>::dm_acl_disconnect_by_addr
+0x1d8d8	2219	ok	<EXTERNAL>::Client_gattSetEventMask
+0x1d8e4	2226	ok	<EXTERNAL>::read_pair_list
+0x1d8f0	2233	ok	<EXTERNAL>::memcpy
+0x1d8fc	2242	ok	<EXTERNAL>::spp_get_connecting_connection_by_addr
+0x1d908	2249	ok	<EXTERNAL>::get_time_ms
+0x1d914	2256	ok	<EXTERNAL>::spp_get_addr_by_connection
+0x1d920	2263	ok	<EXTERNAL>::malloc
+0x1d930	2272	ok	<EXTERNAL>::audio_track_impl_write
+0x1d93c	2279	ok	<EXTERNAL>::strlen
+0x1d948	2288	ok	<EXTERNAL>::ancs_registe_callback
+0x1d958	2295	ok	<EXTERNAL>::avrcp_connect
+0x1d964	2302	ok	<EXTERNAL>::avrcp_get_media_player_list
+0x1d970	2309	ok	<EXTERNAL>::gocsdk_main
+0x1d97c	2316	ok	<EXTERNAL>::gattAdvertiseStart
+0x1d988	2323	ok	<EXTERNAL>::usleep
+0x1d994	2332	ok	<EXTERNAL>::fclose
+0x1d9a0	2341	ok	<EXTERNAL>::get_gatt_isClient_by_gattid
+0x1d9ac	2348	ok	<EXTERNAL>::write
+0x1d9b8	2357	ok	<EXTERNAL>::gap_is_pair_pending
+0x1d9c4	2364	ok	<EXTERNAL>::gap_stop_search
+0x1d9d0	2371	ok	<EXTERNAL>::std::string::_Rep::_S_create
+0x1d9dc	2378	ok	<EXTERNAL>::default_setting_get_bt_en_node
+0x1d9e8	2385	ok	<EXTERNAL>::sprintf
+0x1d9f4	2394	ok	<EXTERNAL>::gattClientRegisterNotification
+0x1da00	2401	ok	<EXTERNAL>::ctime_r
+0x1da0c	2410	ok	<EXTERNAL>::floorf
+0x1da18	2419	ok	<EXTERNAL>::gatt_stop_scan
+0x1da24	2426	ok	<EXTERNAL>::std::ostream::_M_insert<double>
+0x1da30	2435	ok	<EXTERNAL>::avrcp_get_media_player_list_offset_via_callback
+0x1da48	2442	ok	<EXTERNAL>::a2dp_get_status
+0x1da54	2449	ok	<EXTERNAL>::gap_get_local_name
+0x1da60	2456	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x1da70	2463	ok	<EXTERNAL>::avrcp_get_current_pas_key
+0x1da7c	2470	ok	<EXTERNAL>::std::ostream::_M_insert<bool>
+0x1da88	2479	ok	<EXTERNAL>::hfp_disconnect_sco
+0x1da94	2486	ok	<EXTERNAL>::get_time_s
+0x1daa0	2493	ok	<EXTERNAL>::pthread_rwlock_init
+0x1daac	2502	ok	<EXTERNAL>::Client_gattDbAllocReq
+0x1dab8	2509	ok	<EXTERNAL>::register_a2dp_disconnect_reason_callback
+0x1dae8	2516	ok	<EXTERNAL>::spp_get_uuid
+0x1daf4	2523	ok	<EXTERNAL>::drvier_init
+0x1db00	2530	ok	<EXTERNAL>::hfp_msbc_is_init
+0x1db0c	2537	ok	<EXTERNAL>::csqrtf
+0x1db18	2546	ok	<EXTERNAL>::pthread_create
+0x1db24	2556	ok	<EXTERNAL>::set_default_setting
+0x1db30	2563	ok	<EXTERNAL>::strcmp
+0x1db3c	2572	ok	<EXTERNAL>::av_has_other_connection
+0x1db48	2579	ok	<EXTERNAL>::get_a2dp_audio_dump
+0x1db54	2586	ok	<EXTERNAL>::std::ios::clear
+0x1db60	2593	ok	<EXTERNAL>::CsrPmemAlloc
+0x1db6c	2600	ok	<EXTERNAL>::pthread_mutexattr_settype
+0x1db78	2609	ok	<EXTERNAL>::time
+0x1db84	2618	ok	<EXTERNAL>::avrcp_next
+0x1db90	2625	ok	<EXTERNAL>::hfp_get_roam
+0x1db9c	2632	ok	<EXTERNAL>::std::string::swap
+0x1dba8	2639	ok	<EXTERNAL>::std::ostream::operator<<
+0x1dbb4	2646	ok	<EXTERNAL>::tcgetattr
+0x1dbc0	2655	ok	<EXTERNAL>::__errno_location
+0x1dbcc	2664	ok	<EXTERNAL>::get_remote_device_cod_fromfile
+0x1dbd8	2671	ok	<EXTERNAL>::audio_recorder_impl_destory
+0x1dbf8	2678	ok	<EXTERNAL>::strncpy
+0x1dc04	2687	ok	<EXTERNAL>::fflush
+0x1dc10	2696	ok	<EXTERNAL>::memcmp
+0x1dc28	2705	ok	<EXTERNAL>::audio_recorder_impl_stop
+0x1dc40	2712	ok	<EXTERNAL>::sigemptyset
+0x1dc4c	2721	ok	<EXTERNAL>::__cxa_guard_acquire
+0x1dc90	2728	ok	<EXTERNAL>::strrchr
+0x1dc9c	2737	ok	<EXTERNAL>::Client_gattAddPrimaryService
+0x1dcc4	2744	ok	<EXTERNAL>::profile_driver_version
+0x1dcd0	2751	ok	<EXTERNAL>::sin
+0x1dcdc	2760	ok	<EXTERNAL>::ancs_init
+0x1dcf4	2767	ok	<EXTERNAL>::gbts_version
+0x1dd00	2774	ok	<EXTERNAL>::hfp_send_atcmd
+0x1dd0c	2781	ok	<EXTERNAL>::__libc_start_main
+0x1dd18	2788	ok	<EXTERNAL>::avrcp_get_connection
+0x1dd24	2795	ok	<EXTERNAL>::a2dp_get_addr_by_index
+0x1dd30	2802	ok	<EXTERNAL>::gattIndicationEvent
+0x1dd48	2809	ok	<EXTERNAL>::gattWriteValueEx
+0x1dd58	2816	ok	<EXTERNAL>::pbap_disconnect
+0x1dd64	2823	ok	<EXTERNAL>::hfp_get_active_call
+0x1dd70	2830	ok	<EXTERNAL>::hfp_get_feature
+0x1dd7c	2837	ok	<EXTERNAL>::strchr
+0x1dd88	2846	ok	<EXTERNAL>::__cxa_finalize
+0x1dd94	2853	ok	<EXTERNAL>::pbap_set_pac_max_obex_packet_size
+0x1dda0	2860	ok	<EXTERNAL>::set_log_level
+0x1ddac	2867	ok	<EXTERNAL>::__tls_get_addr
+0x1ddb8	2874	ok	<EXTERNAL>::pthread_mutex_unlock
+0x1ddc4	2883	ok	<EXTERNAL>::audio_track_impl_destory
+0x1ddd0	2890	ok	<EXTERNAL>::vsnprintf
+0x1dddc	2899	ok	<EXTERNAL>::hogh_connect
+0x1ddf4	2906	ok	<EXTERNAL>::gap_get_local_address
+0x1de00	2913	ok	<EXTERNAL>::std::locale::locale
+0x1de0c	2920	ok	<EXTERNAL>::avrcp_disconnect
+0x1de18	2927	ok	<EXTERNAL>::floor
+0x1de28	2936	ok	main
+0x1e3f4	3188	ok	_INIT_1
+0x1e418	3235	ok	_INIT_2
+0x1e440	3280	ok	entry
+0x1e488	3292	ok	FUN_0001e488
+0x1e4ac	3299	ok	FUN_0001e4ac
+0x1e510	3305	ok	_FINI_0
+0x1e550	3316	ok	_INIT_0
+0x1e5bc	3325	ok	FUN_0001e5bc
+0x1e62c	3331	ok	FUN_0001e62c
+0x1e664	3337	ok	FUN_0001e664
+0x1e6d0	3358	ok	FUN_0001e6d0
+0x1e7a8	3379	ok	FUN_0001e7a8
+0x1e97c	3414	ok	FUN_0001e97c
+0x1e9c8	3428	ok	FUN_0001e9c8
+0x1f0e4	3442	ok	FUN_0001f0e4
+0x1f20c	3464	ok	FUN_0001f20c
+0x1f244	3470	ok	FUN_0001f244
+0x1f3a0	3514	ok	FUN_0001f3a0
+0x1f490	3520	ok	FUN_0001f490
+0x1f624	3526	ok	FUN_0001f624
+0x1f65c	3532	ok	FUN_0001f65c
+0x1f794	3538	ok	FUN_0001f794
+0x1f7fc	3544	ok	FUN_0001f7fc
+0x1fa6c	3550	ok	FUN_0001fa6c
+0x1fafc	3556	ok	FUN_0001fafc
+0x1fb9c	3562	ok	FUN_0001fb9c
+0x1fbd8	3568	ok	FUN_0001fbd8
+0x1fc14	3574	ok	FUN_0001fc14
+0x1fcb0	3580	ok	FUN_0001fcb0
+0x1fd18	3586	ok	FUN_0001fd18
+0x1fe48	3612	ok	FUN_0001fe48
+0x1fe84	3628	ok	FUN_0001fe84
+0x1ff20	3658	ok	FUN_0001ff20
+0x1ffbc	3723	ok	FUN_0001ffbc
+0x20d88	3807	ok	FUN_00020d88
+0x20ef8	3813	ok	FUN_00020ef8
+0x20f88	3819	ok	FUN_00020f88
+0x21084	3834	ok	FUN_00021084
+0x21108	3859	ok	FUN_00021108
+0x21418	3865	ok	FUN_00021418
+0x21468	3887	ok	FUN_00021468
+0x21644	3949	ok	FUN_00021644
+0x218ac	4030	ok	start_with
+0x21900	4045	ok	FUN_00021900
+0x21954	4127	ok	FUN_00021954
+0x21aec	4168	ok	FUN_00021aec
+0x21cac	4239	ok	FUN_00021cac
+0x21d84	4289	ok	send_cgmm
+0x21db0	4295	ok	delay_disconnect_sco
+0x2204c	4320	ok	delay_connect_avrcp
+0x220c0	4341	ok	delay_pair_handle
+0x22288	4358	ok	delay_a2dp_connected_handle
+0x22368	4398	ok	FUN_00022368
+0x224cc	4463	ok	FUN_000224cc
+0x226a0	4535	ok	FUN_000226a0
+0x226d8	4541	ok	FUN_000226d8
+0x2278c	4612	ok	FUN_0002278c
+0x22804	4649	ok	FUN_00022804
+0x22898	4673	ok	FUN_00022898
+0x228f0	4679	ok	send_phone_localnumber_ex
+0x22f60	4718	ok	send_a2dp_disconnect_reason
+0x2321c	4745	ok	FUN_0002321c
+0x232d0	4778	ok	FUN_000232d0
+0x233b0	4819	ok	FUN_000233b0
+0x23428	4841	ok	FUN_00023428
+0x234a4	4865	ok	FUN_000234a4
+0x23520	4889	ok	FUN_00023520
+0x23598	4911	ok	FUN_00023598
+0x23628	4938	ok	FUN_00023628
+0x238b0	4965	ok	pbap_connected_callback
+0x239a8	5008	ok	send_avdtp_stream_status
+0x23adc	5036	ok	FUN_00023adc
+0x23c6c	5058	ok	FUN_00023c6c
+0x23d7c	5107	ok	FUN_00023d7c
+0x23e04	5130	ok	FUN_00023e04
+0x23f24	5153	ok	FUN_00023f24
+0x2404c	5197	ok	send_phone_book_cancel
+0x2417c	5246	partial	send_calllog_cancel
+0x2425c	5269	ok	FUN_0002425c
+0x244c8	5355	ok	FUN_000244c8
+0x24a2c	5521	ok	send_voice_r_state
+0x24ab0	5544	ok	FUN_00024ab0
+0x24c18	5567	ok	FUN_00024c18
+0x24ccc	5598	ok	FUN_00024ccc
+0x24dc8	5636	ok	FUN_00024dc8
+0x24e48	5665	ok	FUN_00024e48
+0x25078	5752	ok	delay_send_play_status
+0x250f8	5774	ok	FUN_000250f8
+0x25748	5806	ok	send_supper_callback
+0x25924	5908	ok	FUN_00025924
+0x259d0	5942	ok	send_uuid
+0x25a80	5976	ok	send_oob_data
+0x25cbc	6216	ok	FUN_00025cbc
+0x2608c	6406	ok	FUN_0002608c
+0x26170	6447	ok	FUN_00026170
+0x26318	6514	ok	FUN_00026318
+0x263d8	6540	ok	FUN_000263d8
+0x26490	6566	ok	FUN_00026490
+0x265e0	6620	ok	FUN_000265e0
+0x266a8	6646	ok	FUN_000266a8
+0x267f8	6729	ok	FUN_000267f8
+0x2695c	6814	ok	FUN_0002695c
+0x26ac4	6904	ok	FUN_00026ac4
+0x26b7c	6930	ok	FUN_00026b7c
+0x26c74	6972	ok	FUN_00026c74
+0x26d48	7001	ok	FUN_00026d48
+0x26dd8	7024	ok	FUN_00026dd8
+0x26ee8	7075	ok	FUN_00026ee8
+0x26ff0	7114	ok	FUN_00026ff0
+0x270c0	7141	ok	FUN_000270c0
+0x27168	7165	ok	send_pair_list
+0x27480	7287	ok	send_cgmi
+0x27550	7327	ok	FUN_00027550
+0x275d8	7350	ok	FUN_000275d8
+0x27660	7373	ok	FUN_00027660
+0x276e4	7396	ok	FUN_000276e4
+0x27768	7429	ok	FUN_00027768
+0x27804	7455	ok	FUN_00027804
+0x2787c	7477	ok	FUN_0002787c
+0x278f0	7516	ok	FUN_000278f0
+0x27a48	7570	ok	FUN_00027a48
+0x27bc0	7628	ok	FUN_00027bc0
+0x27d18	7710	ok	FUN_00027d18
+0x27dd4	7741	ok	FUN_00027dd4
+0x27ec4	7777	ok	FUN_00027ec4
+0x27f50	7804	ok	FUN_00027f50
+0x27fdc	7831	ok	FUN_00027fdc
+0x281bc	7896	ok	FUN_000281bc
+0x28270	7932	ok	FUN_00028270
+0x28520	7997	ok	FUN_00028520
+0x28600	8027	ok	FUN_00028600
+0x286e0	8057	ok	FUN_000286e0
+0x2885c	8081	ok	FUN_0002885c
+0x28900	8101	ok	FUN_00028900
+0x289a4	8135	ok	FUN_000289a4
+0x28a70	8158	ok	FUN_00028a70
+0x28bf8	8261	ok	FUN_00028bf8
+0x28e4c	8377	ok	FUN_00028e4c
+0x29008	8505	ok	FUN_00029008
+0x291d4	8586	ok	FUN_000291d4
+0x293b8	8670	ok	FUN_000293b8
+0x29b40	8763	ok	FUN_00029b40
+0x29d1c	8837	ok	FUN_00029d1c
+0x29da0	8860	ok	FUN_00029da0
+0x29e40	8884	ok	FUN_00029e40
+0x29ec8	8907	ok	FUN_00029ec8
+0x29f50	8930	ok	FUN_00029f50
+0x2a0c8	8987	ok	FUN_0002a0c8
+0x2a240	9044	ok	FUN_0002a240
+0x2a3b8	9101	ok	FUN_0002a3b8
+0x2a4e0	9150	ok	FUN_0002a4e0
+0x2a8d0	9199	ok	FUN_0002a8d0
+0x2a948	9221	ok	FUN_0002a948
+0x2aa1c	9263	ok	FUN_0002aa1c
+0x2ab10	9301	ok	FUN_0002ab10
+0x2aba4	9326	ok	FUN_0002aba4
+0x2acc4	9380	ok	FUN_0002acc4
+0x2ad7c	9410	ok	FUN_0002ad7c
+0x2b180	9561	ok	acl_state_callback
+0x2b2d4	9618	ok	FUN_0002b2d4
+0x2b368	9643	ok	FUN_0002b368
+0x2b470	9697	ok	FUN_0002b470
+0x2b5ac	9778	ok	FUN_0002b5ac
+0x2ba58	9871	ok	FUN_0002ba58
+0x2bae0	9894	ok	FUN_0002bae0
+0x2bbac	9939	ok	FUN_0002bbac
+0x2bc7c	9986	ok	FUN_0002bc7c
+0x2bd94	10051	ok	FUN_0002bd94
+0x2be28	10076	ok	FUN_0002be28
+0x2bee0	10103	ok	FUN_0002bee0
+0x2bf98	10130	ok	FUN_0002bf98
+0x2c098	10165	ok	FUN_0002c098
+0x2c198	10200	ok	send_ancs_connected
+0x2c254	10234	ok	send_ancs_disconnected
+0x2c304	10274	ok	send_ancs_init
+0x2c3a0	10299	ok	send_ancs_uninit
+0x2c43c	10324	ok	send_ancs_data
+0x2c558	10381	ok	send_media_info_callback
+0x2c9ec	10627	ok	send_set_current_player
+0x2cb20	10684	ok	FUN_0002cb20
+0x2cc10	10760	ok	ap_send_hid_status
+0x2cd7c	10821	ok	send_folder_info_callback
+0x2cfcc	10943	ok	send_player_info
+0x2d3d0	11101	ok	send_player_attribute_callback
+0x2f070	11134	ok	FUN_0002f070
+0x2f138	11174	ok	delay_send_hidcommand
+0x2f1b8	11195	ok	FUN_0002f1b8
+0x31a9c	11260	ok	send_av_play_status_ex_callback
+0x31b40	11289	ok	FUN_00031b40
+0x341d0	11325	ok	FUN_000341d0
+0x34210	11348	ok	delay_close_bt_handle
+0x34290	11374	ok	FUN_00034290
+0x36bbc	11428	ok	FUN_00036bbc
+0x36cb8	11527	ok	FUN_00036cb8
+0x36ffc	11581	ok	FUN_00036ffc
+0x37064	11602	ok	FUN_00037064
+0x37274	11698	ok	FUN_00037274
+0x372e0	11718	ok	FUN_000372e0
+0x3735c	11743	ok	FUN_0003735c
+0x374c4	11791	ok	FUN_000374c4
+0x374fc	11798	ok	FUN_000374fc
+0x377c4	11926	ok	FUN_000377c4
+0x37960	12140	ok	FUN_00037960
+0x38124	12226	ok	FUN_00038124
+0x38208	12232	ok	FUN_00038208
+0x38288	12263	ok	FUN_00038288
+0x3834c	12285	ok	FUN_0003834c
+0x38440	12333	ok	FUN_00038440
+0x38520	12375	ok	FUN_00038520
+0x385f0	12413	ok	FUN_000385f0
+0x38928	12521	ok	FUN_00038928
+0x38c5c	12572	ok	FUN_00038c5c
+0x38d48	12613	ok	FUN_00038d48
+0x38f44	12679	ok	FUN_00038f44
+0x38f9c	12689	ok	FUN_00038f9c
+0x3919c	12757	ok	FUN_0003919c
+0x39478	12857	ok	FUN_00039478
+0x39a84	12934	ok	FUN_00039a84
+0x39af0	12955	ok	FUN_00039af0
+0x39db8	12961	ok	FUN_00039db8
+0x3a15c	13070	ok	FUN_0003a15c
+0x3a25c	13135	ok	FUN_0003a25c
+0x3a494	13242	ok	FUN_0003a494
+0x3a52c	13276	ok	FUN_0003a52c
+0x3d614	13395	ok	FUN_0003d614
+0x3d680	13413	ok	FUN_0003d680
+0x3dba0	13420	ok	FUN_0003dba0
+0x3e08c	13618	ok	FUN_0003e08c
+0x3e384	13753	ok	FUN_0003e384
+0x3e78c	13911	ok	FUN_0003e78c
+0x3eebc	14127	ok	FUN_0003eebc
+0x3f8e0	14398	ok	FUN_0003f8e0
+0x3fa28	14444	ok	FUN_0003fa28
+0x3fa90	14451	ok	FUN_0003fa90
+0x3fae8	14474	ok	FUN_0003fae8
+0x3fb88	14527	ok	FUN_0003fb88
+0x3fbbc	14541	ok	FUN_0003fbbc
+0x3fca8	14605	ok	FUN_0003fca8
+0x3fd04	14623	ok	FUN_0003fd04
+0x3fdc8	14690	ok	FUN_0003fdc8
+0x3fea0	14739	ok	FUN_0003fea0
+0x40114	14900	ok	FUN_00040114
+0x4020c	14932	ok	FUN_0004020c
+0x40350	14990	ok	FUN_00040350
+0x40438	15015	ok	FUN_00040438
+0x405d0	15084	ok	FUN_000405d0
+0x40900	15275	ok	FUN_00040900
+0x409d8	15297	ok	FUN_000409d8
+0x40a74	15335	ok	FUN_00040a74
+0x40ad4	15361	ok	FUN_00040ad4
+0x40b8c	15402	ok	FUN_00040b8c
+0x40c14	15433	ok	FUN_00040c14
+0x40cd8	15484	ok	FUN_00040cd8
+0x40fbc	15531	ok	FUN_00040fbc
+0x41238	15642	ok	FUN_00041238
+0x41648	15649	ok	FUN_00041648
+0x4192c	15737	ok	FUN_0004192c
+0x41c4c	15832	ok	FUN_00041c4c
+0x4254c	16269	ok	FUN_0004254c
+0x42854	16428	ok	FUN_00042854
+0x42920	16460	ok	thunk_FUN_00042854
+0x42924	16492	ok	thunk_FUN_00042854
+0x42928	16524	ok	FUN_00042928
+0x42a4c	16584	ok	FUN_00042a4c
+0x42a6c	16596	ok	FUN_00042a6c
+0x42a98	16605	ok	FUN_00042a98
+0x42af0	16618	ok	FUN_00042af0
+0x42bb4	16627	ok	FUN_00042bb4
+0x42d00	16673	ok	FUN_00042d00
+0x43064	16732	ok	FUN_00043064
+0x430a0	16742	ok	thunk_FUN_00043064
+0x4321c	16752	ok	FUN_0004321c
+0x432c8	16792	ok	FUN_000432c8
+0x43344	17039	ok	FUN_00043344
+0x43430	17082	ok	FUN_00043430
+0x43b90	17459	ok	FUN_00043b90
+0x43c24	17575	ok	FUN_00043c24
+0x43f28	17705	ok	FUN_00043f28
+0x44420	17878	ok	FUN_00044420
+0x44c28	17990	ok	FUN_00044c28
+0x44c5c	18007	ok	FUN_00044c5c
+0x44cac	18036	ok	FUN_00044cac
+0x44d94	18064	ok	FUN_00044d94
+0x44e9c	18099	ok	FUN_00044e9c
+0x44f7c	18126	ok	FUN_00044f7c
+0x45058	18161	ok	FUN_00045058
+0x457fc	18483	ok	FUN_000457fc
+0x4587c	18508	ok	FUN_0004587c
+0x45a24	18542	ok	FUN_00045a24
+0x45c10	18621	ok	FUN_00045c10
+0x45e3c	18723	ok	FUN_00045e3c
+0x46030	18811	ok	FUN_00046030
+0x460e8	18856	ok	FUN_000460e8
+0x46214	18942	ok	FUN_00046214
+0x4647c	19019	ok	FUN_0004647c
+0x468cc	19232	ok	FUN_000468cc
+0x46938	19252	ok	FUN_00046938
+0x469f8	19280	ok	FUN_000469f8
+0x46ec8	19507	ok	FUN_00046ec8
+0x47060	19595	ok	FUN_00047060
+0x475f8	19719	ok	FUN_000475f8
+0x47680	19747	ok	FUN_00047680
+0x47770	19806	ok	FUN_00047770
+0x477cc	19834	ok	FUN_000477cc
+0x478a0	19874	ok	FUN_000478a0
+0x478ec	19891	ok	FUN_000478ec
+0x47934	19911	ok	FUN_00047934
+0x4797c	19930	ok	FUN_0004797c
+0x47ff8	19957	ok	FUN_00047ff8
+0x480cc	20022	ok	FUN_000480cc
+0x48100	20039	ok	FUN_00048100
+0x48400	20114	ok	FUN_00048400
+0x484e8	20183	ok	FUN_000484e8
+0x48eb8	20633	ok	std::string::_S_construct<char*>
+0x48f84	20672	ok	FUN_00048f84
+0x4937c	20813	ok	FUN_0004937c
+0x49488	20869	ok	FUN_00049488
+0x49e1c	21045	ok	FUN_00049e1c
+0x4a964	21056	ok	FUN_0004a964
+0x4aa24	21096	ok	FUN_0004aa24
+0x4aa48	21104	ok	FUN_0004aa48
+0x4ab4c	21181	ok	FUN_0004ab4c
+0x4abfc	21212	ok	FUN_0004abfc
+0x4ae0c	21287	ok	FUN_0004ae0c
+0x4b120	21383	ok	FUN_0004b120
+0x4b4a8	21564	ok	FUN_0004b4a8
+0x4b720	21735	ok	FUN_0004b720
+0x4b990	21836	ok	FUN_0004b990
+0x4bc10	21884	ok	FUN_0004bc10
+0x4c050	21895	ok	FUN_0004c050
+0x4c128	21939	ok	FUN_0004c128
+0x4c14c	21947	ok	FUN_0004c14c
+0x4c258	22016	ok	thunk_FUN_0005a374
+0x4c59c	22022	ok	FUN_0004c59c
+0x4c638	22047	ok	FUN_0004c638
+0x4c848	22122	ok	FUN_0004c848
+0x4ca28	22206	ok	FUN_0004ca28
+0x4cdbc	22391	ok	FUN_0004cdbc
+0x4d03c	22556	ok	FUN_0004d03c
+0x4dd88	22673	ok	FUN_0004dd88
+0x4de58	22716	ok	FUN_0004de58
+0x4de7c	22724	ok	FUN_0004de7c
+0x4df88	22793	ok	FUN_0004df88
+0x4e050	22827	ok	FUN_0004e050
+0x4e1e8	22894	ok	FUN_0004e1e8
+0x4e434	22978	ok	FUN_0004e434
+0x4e7c0	23164	ok	FUN_0004e7c0
+0x4e8ec	23243	ok	FUN_0004e8ec
+0x4eb10	23310	ok	FUN_0004eb10
+0x4ee74	23398	ok	FUN_0004ee74
+0x4ee88	23405	ok	FUN_0004ee88
+0x4eeb4	23414	ok	FUN_0004eeb4
+0x4f028	23469	ok	FUN_0004f028
+0x4f1fc	23510	ok	FUN_0004f1fc
+0x4f268	23522	ok	FUN_0004f268
+0x4f390	23582	ok	FUN_0004f390
+0x4f3d8	23605	ok	FUN_0004f3d8
+0x4f42c	23631	ok	FUN_0004f42c
+0x4f4e0	23659	ok	FUN_0004f4e0
+0x4f6ac	23711	ok	FUN_0004f6ac
+0x4f71c	23799	ok	FUN_0004f71c
+0x4f854	23893	ok	FUN_0004f854
+0x4fc24	24099	ok	FUN_0004fc24
+0x50480	24515	ok	webrtc::intelligibility::VarianceArray::BlockBasedMovingAverage
+0x50754	24635	ok	FUN_00050754
+0x5079c	24649	ok	FUN_0005079c
+0x507d4	24666	ok	FUN_000507d4
+0x50804	24677	ok	webrtc::intelligibility::VarianceArray::InfiniteStep
+0x50960	24752	ok	webrtc::intelligibility::VarianceArray::DecayStep
+0x50ac8	24819	ok	webrtc::intelligibility::VarianceArray::WindowedStep
+0x50c8c	24923	ok	FUN_00050c8c
+0x50cb8	24933	ok	FUN_00050cb8
+0x50ce0	24943	ok	webrtc::intelligibility::VarianceArray::BlockedStep
+0x50f9c	25061	ok	FUN_00050f9c
+0x517e8	25441	ok	FUN_000517e8
+0x519e8	25500	ok	FUN_000519e8
+0x51a2c	25509	ok	FUN_00051a2c
+0x51c84	25517	ok	FUN_00051c84
+0x51cd8	25528	ok	FUN_00051cd8
+0x51da4	25559	ok	std::ctype<char>::do_widen
+0x51fe4	25565	ok	FUN_00051fe4
+0x52078	25593	ok	FUN_00052078
+0x52334	25606	ok	FUN_00052334
+0x5233c	25612	ok	FUN_0005233c
+0x524fc	25651	ok	FUN_000524fc
+0x5253c	25664	ok	FUN_0005253c
+0x52598	25674	ok	FUN_00052598
+0x525e0	25691	ok	FUN_000525e0
+0x525e8	25697	ok	FUN_000525e8
+0x525f4	25703	ok	FUN_000525f4
+0x525fc	25709	ok	FUN_000525fc
+0x52870	25887	ok	FUN_00052870
+0x529d0	25947	ok	FUN_000529d0
+0x529e4	25955	ok	FUN_000529e4
+0x529e8	25961	ok	FUN_000529e8
+0x529fc	25969	ok	FUN_000529fc
+0x52a4c	25993	ok	FUN_00052a4c
+0x52af4	26018	ok	FUN_00052af4
+0x52b6c	26050	ok	FUN_00052b6c
+0x53174	26094	ok	FUN_00053174
+0x53304	26151	ok	FUN_00053304
+0x53368	26175	ok	FUN_00053368
+0x53458	26219	ok	FUN_00053458
+0x535b8	26273	ok	FUN_000535b8
+0x536ac	26322	ok	FUN_000536ac
+0x5387c	26425	ok	FUN_0005387c
+0x53a64	26496	ok	FUN_00053a64
+0x53aa8	26505	ok	FUN_00053aa8
+0x53f60	26513	ok	FUN_00053f60
+0x53fe0	26530	ok	FUN_00053fe0
+0x5428c	26577	ok	FUN_0005428c
+0x54314	26603	ok	FUN_00054314
+0x54504	26615	ok	FUN_00054504
+0x5468c	26703	ok	FUN_0005468c
+0x546b8	26715	ok	FUN_000546b8
+0x546d8	26723	ok	thunk_FUN_000653b4
+0x546dc	26855	ok	thunk_FUN_000652a0
+0x546e0	26890	ok	thunk_FUN_00066a3c
+0x54918	27672	ok	FUN_00054918
+0x54c40	27783	ok	FUN_00054c40
+0x54d3c	27833	ok	FUN_00054d3c
+0x54e2c	27870	ok	FUN_00054e2c
+0x55170	27993	ok	FUN_00055170
+0x55230	28024	ok	FUN_00055230
+0x5543c	28112	ok	FUN_0005543c
+0x55494	28139	ok	FUN_00055494
+0x55630	28217	ok	FUN_00055630
+0x56e28	29065	ok	FUN_00056e28
+0x56e98	29085	ok	FUN_00056e98
+0x570f0	29154	ok	FUN_000570f0
+0x575f8	29335	ok	FUN_000575f8
+0x57628	29346	ok	FUN_00057628
+0x5773c	29402	ok	FUN_0005773c
+0x57adc	29533	ok	FUN_00057adc
+0x57b44	29552	ok	FUN_00057b44
+0x57b50	29558	ok	FUN_00057b50
+0x57bc8	29613	ok	FUN_00057bc8
+0x57d70	29694	ok	FUN_00057d70
+0x57d7c	29701	ok	FUN_00057d7c
+0x57d88	29707	ok	FUN_00057d88
+0x57db0	29732	ok	FUN_00057db0
+0x57dbc	29738	ok	FUN_00057dbc
+0x57dc8	29744	ok	FUN_00057dc8
+0x57dd4	29751	ok	FUN_00057dd4
+0x57f68	29833	ok	FUN_00057f68
+0x585bc	29965	ok	FUN_000585bc
+0x58694	30005	ok	FUN_00058694
+0x58770	30045	ok	FUN_00058770
+0x58900	30084	ok	FUN_00058900
+0x58974	30098	ok	FUN_00058974
+0x589f0	30114	ok	FUN_000589f0
+0x58acc	30127	ok	FUN_00058acc
+0x58b00	30140	ok	FUN_00058b00
+0x58b80	30173	ok	FUN_00058b80
+0x58bb8	30191	ok	FUN_00058bb8
+0x58ce8	30234	ok	FUN_00058ce8
+0x59428	30571	ok	FUN_00059428
+0x5965c	30594	ok	FUN_0005965c
+0x596a8	30610	ok	FUN_000596a8
+0x59900	30731	ok	FUN_00059900
+0x59928	30753	ok	FUN_00059928
+0x59948	30769	ok	FUN_00059948
+0x59954	30781	ok	FUN_00059954
+0x59980	30793	ok	FUN_00059980
+0x599f4	30817	ok	FUN_000599f4
+0x59a40	30838	ok	FUN_00059a40
+0x59af0	30872	ok	FUN_00059af0
+0x5a0e8	31098	ok	FUN_0005a0e8
+0x5a280	31166	ok	FUN_0005a280
+0x5a374	31203	ok	FUN_0005a374
+0x5a37c	31209	ok	FUN_0005a37c
+0x5a3ec	31231	ok	FUN_0005a3ec
+0x5a468	31253	ok	webrtc::Agc::voice_probability
+0x5a470	31259	ok	FUN_0005a470
+0x5a518	31293	ok	FUN_0005a518
+0x5a5a8	31327	ok	FUN_0005a5a8
+0x5a604	31352	ok	FUN_0005a604
+0x5a9e8	31456	ok	FUN_0005a9e8
+0x5aaf8	31489	ok	FUN_0005aaf8
+0x5ae1c	31582	ok	FUN_0005ae1c
+0x5af6c	31632	ok	FUN_0005af6c
+0x5af8c	31645	ok	FUN_0005af8c
+0x5afc4	31661	ok	FUN_0005afc4
+0x5b20c	31749	ok	FUN_0005b20c
+0x5b48c	31866	ok	FUN_0005b48c
+0x5b638	31918	ok	FUN_0005b638
+0x5b740	31950	ok	FUN_0005b740
+0x5ba10	32119	ok	FUN_0005ba10
+0x5ba6c	32145	ok	FUN_0005ba6c
+0x5baa0	32158	ok	FUN_0005baa0
+0x5bd5c	32293	ok	FUN_0005bd5c
+0x5be10	32327	ok	FUN_0005be10
+0x5be84	32359	ok	FUN_0005be84
+0x5bf68	32416	ok	FUN_0005bf68
+0x5bfc8	32437	ok	FUN_0005bfc8
+0x5c048	32476	ok	FUN_0005c048
+0x5c854	32792	ok	FUN_0005c854
+0x5c9f8	32870	ok	FUN_0005c9f8
+0x5cb20	32910	ok	FUN_0005cb20
+0x5cb40	32921	ok	FUN_0005cb40
+0x5cdb0	33034	ok	FUN_0005cdb0
+0x5d29c	33271	ok	FUN_0005d29c
+0x5d2f0	33293	ok	FUN_0005d2f0
+0x5d338	33314	ok	FUN_0005d338
+0x5d604	33453	ok	FUN_0005d604
+0x5dd40	33826	ok	FUN_0005dd40
+0x5de18	33873	ok	FUN_0005de18
+0x5de3c	33884	ok	FUN_0005de3c
+0x5e09c	34016	ok	FUN_0005e09c
+0x5e0b0	34025	ok	FUN_0005e0b0
+0x5e0cc	34035	ok	FUN_0005e0cc
+0x5e0fc	34048	ok	FUN_0005e0fc
+0x5e134	34062	ok	FUN_0005e134
+0x5e248	34078	ok	FUN_0005e248
+0x5e264	34088	ok	FUN_0005e264
+0x5e294	34101	ok	FUN_0005e294
+0x5e31c	34115	ok	FUN_0005e31c
+0x5e38c	34132	ok	FUN_0005e38c
+0x5e3cc	34144	ok	FUN_0005e3cc
+0x5e5a8	34254	ok	FUN_0005e5a8
+0x5e5c4	34268	ok	FUN_0005e5c4
+0x5e5cc	34274	ok	FUN_0005e5cc
+0x5e5dc	34281	ok	FUN_0005e5dc
+0x5e5e4	34287	ok	FUN_0005e5e4
+0x5e5ec	34294	ok	FUN_0005e5ec
+0x5e5f4	34300	ok	FUN_0005e5f4
+0x5e5fc	34306	ok	FUN_0005e5fc
+0x5e604	34312	ok	FUN_0005e604
+0x5e60c	34318	ok	FUN_0005e60c
+0x5e830	34434	ok	FUN_0005e830
+0x5ea68	34563	ok	FUN_0005ea68
+0x5ec2c	34674	ok	FUN_0005ec2c
+0x5ec3c	34736	ok	FUN_0005ec3c
+0x5ec4c	34798	ok	FUN_0005ec4c
+0x5ec98	34825	ok	FUN_0005ec98
+0x5ed80	34894	ok	FUN_0005ed80
+0x5eedc	34988	ok	FUN_0005eedc
+0x5ef00	34999	ok	FUN_0005ef00
+0x5f4a0	35262	ok	FUN_0005f4a0
+0x5f894	35459	ok	FUN_0005f894
+0x5f908	35465	ok	FUN_0005f908
+0x5f930	35471	ok	FUN_0005f930
+0x5f9b0	35477	ok	FUN_0005f9b0
+0x5fa28	35502	ok	FUN_0005fa28
+0x5fa50	35511	ok	FUN_0005fa50
+0x5fb70	35570	ok	FUN_0005fb70
+0x5fd44	35667	ok	FUN_0005fd44
+0x5fe24	35709	ok	FUN_0005fe24
+0x5fe90	35731	ok	FUN_0005fe90
+0x60038	35797	ok	FUN_00060038
+0x60164	35883	ok	FUN_00060164
+0x6026c	35960	ok	FUN_0006026c
+0x604e8	36066	ok	FUN_000604e8
+0x60708	36145	ok	FUN_00060708
+0x614fc	36646	ok	FUN_000614fc
+0x61724	36753	ok	FUN_00061724
+0x6180c	36822	ok	FUN_0006180c
+0x619d8	36900	ok	FUN_000619d8
+0x61a3c	36929	ok	FUN_00061a3c
+0x61ac0	36957	ok	FUN_00061ac0
+0x61ce8	37083	ok	FUN_00061ce8
+0x61dd0	37152	ok	FUN_00061dd0
+0x621f0	37343	ok	FUN_000621f0
+0x62388	37408	ok	FUN_00062388
+0x6258c	37487	ok	FUN_0006258c
+0x6264c	37536	ok	FUN_0006264c
+0x6271c	37565	ok	FUN_0006271c
+0x62858	37632	ok	FUN_00062858
+0x62b30	37775	ok	FUN_00062b30
+0x62e40	37923	ok	FUN_00062e40
+0x630e8	38053	ok	FUN_000630e8
+0x63140	38079	ok	FUN_00063140
+0x63188	38092	ok	FUN_00063188
+0x63260	38141	ok	FUN_00063260
+0x63300	38181	ok	FUN_00063300
+0x633b0	38229	ok	FUN_000633b0
+0x633e4	38242	ok	FUN_000633e4
+0x63450	38268	ok	FUN_00063450
+0x63490	38280	ok	FUN_00063490
+0x63498	38324	ok	FUN_00063498
+0x634fc	38345	ok	FUN_000634fc
+0x63550	38358	ok	FUN_00063550
+0x63584	38371	ok	FUN_00063584
+0x63600	38397	ok	FUN_00063600
+0x63640	38409	ok	FUN_00063640
+0x63690	38432	ok	FUN_00063690
+0x636b8	38444	ok	FUN_000636b8
+0x636c4	38450	ok	FUN_000636c4
+0x636fc	38470	ok	FUN_000636fc
+0x63738	38480	ok	FUN_00063738
+0x63790	38800	ok	FUN_00063790
+0x637e0	39116	ok	FUN_000637e0
+0x637f8	39125	ok	FUN_000637f8
+0x63b10	39142	ok	FUN_00063b10
+0x64188	39693	ok	FUN_00064188
+0x64488	39814	ok	FUN_00064488
+0x64878	39908	ok	FUN_00064878
+0x6496c	39922	ok	FUN_0006496c
+0x64b44	39961	ok	FUN_00064b44
+0x64be8	39996	ok	FUN_00064be8
+0x64c84	40026	ok	FUN_00064c84
+0x64da4	40077	ok	FUN_00064da4
+0x651f4	40269	ok	FUN_000651f4
+0x652a0	40301	ok	FUN_000652a0
+0x653b4	40336	ok	FUN_000653b4
+0x65764	40468	ok	FUN_00065764
+0x65b34	40668	ok	FUN_00065b34
+0x65d38	40772	ok	FUN_00065d38
+0x660ec	40988	ok	FUN_000660ec
+0x667dc	41306	ok	FUN_000667dc
+0x66a3c	41382	ok	FUN_00066a3c
+0x67bb0	42164	ok	FUN_00067bb0
+0x68898	42564	ok	FUN_00068898
+0x68b88	42682	ok	FUN_00068b88
+0x68b90	42689	ok	FUN_00068b90
+0x68bdc	42701	ok	<EXTERNAL>::free
+0x68be0	42708	ok	FUN_00068be0
+0x68cd0	42754	ok	FUN_00068cd0
+0x68f84	42869	ok	FUN_00068f84
+0x68ffc	42902	ok	FUN_00068ffc
+0x69098	42944	ok	FUN_00069098
+0x6913c	42986	ok	FUN_0006913c
+0x69188	43007	ok	FUN_00069188
+0x691bc	43018	ok	FUN_000691bc
+0x69238	43042	ok	FUN_00069238
+0x695dc	43131	ok	FUN_000695dc
+0x69634	43148	ok	FUN_00069634
+0x69798	43196	ok	FUN_00069798
+0x697dc	43213	ok	FUN_000697dc
+0x69b50	43354	ok	FUN_00069b50
+0x69bdc	43377	ok	FUN_00069bdc
+0x6a364	43766	ok	FUN_0006a364
+0x6a458	43810	ok	FUN_0006a458
+0x6a4e0	43841	ok	FUN_0006a4e0
+0x6a5a0	43887	ok	FUN_0006a5a0
+0x6a824	43955	ok	FUN_0006a824
+0x6a91c	43980	ok	FUN_0006a91c
+0x6aa10	44020	ok	FUN_0006aa10
+0x6aa70	44038	ok	FUN_0006aa70
+0x6aacc	44063	ok	FUN_0006aacc
+0x6ab4c	44098	ok	FUN_0006ab4c
+0x6ab7c	44110	ok	FUN_0006ab7c
+0x6aba4	44126	ok	FUN_0006aba4
+0x6abcc	44137	ok	FUN_0006abcc
+0x6acf8	44167	ok	FUN_0006acf8
+0x6ad20	44177	ok	FUN_0006ad20
+0x6ad3c	44187	ok	FUN_0006ad3c
+0x6ad70	44200	ok	FUN_0006ad70
+0x6ada8	44212	ok	FUN_0006ada8
+0x6ae68	44236	ok	FUN_0006ae68
+0x6aed8	44282	ok	FUN_0006aed8
+0x6af78	44311	ok	FUN_0006af78
+0x6afa0	44319	ok	FUN_0006afa0
+0x6afb4	44332	ok	FUN_0006afb4
+0x6aff8	44342	ok	FUN_0006aff8
+0x6b010	44350	ok	FUN_0006b010
+0x6b058	44375	ok	FUN_0006b058
+0x6b070	44382	ok	FUN_0006b070
+0x6b118	44422	ok	FUN_0006b118
+0x6b298	44501	ok	FUN_0006b298
+0x6b4a4	44625	ok	FUN_0006b4a4
+0x6b50c	44649	ok	FUN_0006b50c
+0x6b544	44661	ok	FUN_0006b544
+0x6b618	44709	ok	FUN_0006b618
+0x6b654	44722	ok	FUN_0006b654
+0x6b69c	44733	ok	FUN_0006b69c
+0x6b6d0	44746	ok	FUN_0006b6d0
+0x6b754	44770	ok	FUN_0006b754
+0x6b7b8	44795	ok	FUN_0006b7b8
+0x6b888	44803	ok	FUN_0006b888
+0x6b8d8	44818	ok	FUN_0006b8d8
+0x6b924	44835	ok	FUN_0006b924
+0x6ba00	44869	ok	FUN_0006ba00
+0x6ba20	44901	ok	FUN_0006ba20
+0x6baa8	44930	ok	FUN_0006baa8
+0x6bbd0	44964	ok	FUN_0006bbd0
+0x6c0f0	44978	ok	FUN_0006c0f0
+0x6c16c	45000	ok	FUN_0006c16c
+0x6c198	45013	ok	FUN_0006c198
+0x6c1e8	45030	ok	FUN_0006c1e8
+0x6c3f0	45114	ok	FUN_0006c3f0
+0x6c424	45132	ok	FUN_0006c424
+0x6c43c	45139	ok	FUN_0006c43c
+0x6c494	45161	ok	FUN_0006c494
+0x6c4e8	45179	ok	FUN_0006c4e8
+0x6c5b8	45221	ok	FUN_0006c5b8
+0x6c6b4	45260	ok	FUN_0006c6b4
+0x6c6f8	45275	ok	FUN_0006c6f8
+0x6c720	45283	ok	FUN_0006c720
+0x6c7d0	45314	ok	FUN_0006c7d0
+0x6c8c0	45353	ok	FUN_0006c8c0
+0x6cab0	45437	ok	FUN_0006cab0
+0x6cbb0	45463	ok	FUN_0006cbb0
+0x6cc38	45490	ok	FUN_0006cc38
+0x6cd28	45526	ok	FUN_0006cd28
+0x6cd6c	45548	ok	FUN_0006cd6c
+0x6cdb0	45557	ok	FUN_0006cdb0
+0x6ce08	45570	ok	FUN_0006ce08
+0x6ce50	45592	ok	FUN_0006ce50
+0x6cebc	45621	ok	FUN_0006cebc
+0x6cf24	45640	ok	FUN_0006cf24
+0x6cf6c	45664	ok	FUN_0006cf6c
+0x6cfe0	45688	ok	FUN_0006cfe0
+0x6d118	45735	ok	FUN_0006d118
+0x6d220	45816	ok	FUN_0006d220
+0x6d27c	45836	ok	FUN_0006d27c
+0x6d684	46001	ok	FUN_0006d684
+0x6d8fc	46133	ok	FUN_0006d8fc
+0x6e780	46813	ok	FUN_0006e780
+0x6e8b0	46885	ok	WebRtcNsx_NoiseEstimationNeon
+0x6ee58	47192	ok	WebRtcNsx_PrepareSpectrumNeon
+0x6f014	47337	ok	WebRtcNsx_SynthesisUpdateNeon
+0x6f18c	47475	ok	WebRtcNsx_AnalysisUpdateNeon
+0x6f26c	47565	ok	WebRtcAecm_CalcLinearEnergiesNeon
+0x6f35c	47635	ok	WebRtcAecm_StoreAdaptiveChannelNeon
+0x6f3d4	47675	ok	WebRtcAecm_ResetAdaptiveChannelNeon
+0x6f440	47715	ok	FUN_0006f440
+0x6f598	47792	ok	FUN_0006f598
+0x6f6e0	47835	ok	FUN_0006f6e0
+0x6f7f8	47907	ok	FUN_0006f7f8
+0x6f878	47931	ok	FUN_0006f878
+0x6faec	48078	ok	FUN_0006faec
+0x6fb00	48084	ok	FUN_0006fb00
+0x6fb60	48093	ok	FUN_0006fb60
+0x6fc04	48116	ok	FUN_0006fc04
+0x6fc14	48126	ok	FUN_0006fc14
+0x6fe00	48188	ok	FUN_0006fe00
+0x6fe30	48204	ok	FUN_0006fe30
+0x70138	48307	ok	FUN_00070138
+0x70154	48317	ok	FUN_00070154
+0x701a4	48332	ok	FUN_000701a4
+0x70230	48348	ok	FUN_00070230
+0x70258	48358	ok	FUN_00070258
+0x703c4	48433	ok	FUN_000703c4
+0x7088c	48583	ok	FUN_0007088c
+0x7090c	48601	ok	FUN_0007090c
+0x70974	48618	ok	FUN_00070974
+0x709d8	48636	ok	FUN_000709d8
+0x70ad4	48698	ok	FUN_00070ad4
+0x70cd0	48755	ok	FUN_00070cd0
+0x70d70	48777	ok	FUN_00070d70
+0x70e2c	48818	ok	FUN_00070e2c
+0x70f74	48860	ok	FUN_00070f74
+0x7112c	48867	ok	FUN_0007112c
+0x71144	48901	ok	FUN_00071144
+0x71150	48934	ok	FUN_00071150
+0x71188	48949	ok	FUN_00071188
+0x711a4	48958	ok	FUN_000711a4
+0x712ec	49001	ok	FUN_000712ec
+0x7132c	49016	ok	FUN_0007132c
+0x71364	49031	ok	FUN_00071364
+0x71424	49063	ok	FUN_00071424
+0x71650	49074	ok	FUN_00071650
+0x716d4	49096	ok	FUN_000716d4
+0x716dc	49102	ok	FUN_000716dc
+0x716e4	49108	ok	FUN_000716e4
+0x716e8	49114	ok	FUN_000716e8
+0x71704	49124	ok	FUN_00071704
+0x71764	49132	ok	FUN_00071764
+0x717e8	49150	ok	FUN_000717e8
+0x71824	49164	ok	FUN_00071824
+0x7186c	49177	ok	FUN_0007186c
+0x718e0	49191	ok	FUN_000718e0
+0x7196c	49220	ok	FUN_0007196c
+0x71990	49228	ok	FUN_00071990
+0x71a0c	49248	ok	FUN_00071a0c
+0x71a8c	49273	ok	FUN_00071a8c
+0x71bcc	49319	ok	FUN_00071bcc
+0x71c3c	49339	ok	FUN_00071c3c
+0x71c58	49349	ok	FUN_00071c58
+0x71ca4	49363	ok	FUN_00071ca4
+0x71ce4	49376	ok	FUN_00071ce4
+0x71e40	49397	ok	FUN_00071e40
+0x71e58	49409	ok	FUN_00071e58
+0x71e98	49422	ok	FUN_00071e98
+0x71f64	49460	ok	thunk_FUN_00072048
+0x71f68	49481	ok	FUN_00071f68
+0x71fd8	49489	ok	FUN_00071fd8
+0x7202c	49507	ok	FUN_0007202c
+0x72048	49516	ok	FUN_00072048
+0x720b4	49537	ok	FUN_000720b4
+0x720dc	49544	ok	FUN_000720dc
+0x72140	49564	ok	FUN_00072140
+0x72144	49570	ok	FUN_00072144
+0x72250	49605	ok	FUN_00072250
+0x724d4	49675	ok	FUN_000724d4
+0x72600	49713	ok	FUN_00072600
+0x72890	49793	ok	FUN_00072890
+0x73080	49934	ok	FUN_00073080
+0x73478	50075	ok	FUN_00073478
+0x73c70	50216	ok	FUN_00073c70
+0x73ce4	50234	ok	FUN_00073ce4
+0x73cf8	50241	ok	<EXTERNAL>::pthread_mutex_lock
+0x73cfc	50250	ok	FUN_00073cfc
+0x73d10	50259	ok	<EXTERNAL>::pthread_mutex_unlock
+0x73d24	50268	ok	FUN_00073d24
+0x73d40	50276	ok	FUN_00073d40
+0x73d58	50283	ok	FUN_00073d58
+0x73da4	50294	ok	FUN_00073da4
+0x73e38	50326	ok	FUN_00073e38
+0x73e6c	50342	ok	FUN_00073e6c
+0x73e88	50350	ok	FUN_00073e88
+0x73ea0	50357	ok	FUN_00073ea0
+0x73ec4	50364	ok	FUN_00073ec4
+0x73fbc	50397	ok	FUN_00073fbc
+0x73fe0	50404	ok	FUN_00073fe0
+0x74250	50411	ok	FUN_00074250
+0x742a0	50429	ok	rtc::PlatformThread::StartThread
+0x745bc	50436	ok	FUN_000745bc
+0x745d8	50444	ok	FUN_000745d8
+0x74600	50454	ok	FUN_00074600
+0x74620	50463	ok	FUN_00074620
+0x747b0	50521	ok	FUN_000747b0
+0x748b0	50561	ok	FUN_000748b0
+0x748c4	50568	ok	FUN_000748c4
+0x748d8	50575	ok	FUN_000748d8
+0x748ec	50582	ok	FUN_000748ec
+0x74924	50593	ok	FUN_00074924
+0x74b08	50642	ok	FUN_00074b08
+0x74b54	50669	ok	FUN_00074b54
+0x74c9c	50710	ok	FUN_00074c9c
+0x74d84	50779	ok	FUN_00074d84
+0x74e6c	50848	ok	FUN_00074e6c
+0x74f80	50888	ok	FUN_00074f80
+0x75014	50933	ok	FUN_00075014
+0x75090	50961	ok	FUN_00075090
+0x75100	50996	ok	FUN_00075100
+0x75164	51022	ok	FUN_00075164
+0x75bf0	51522	ok	FUN_00075bf0
+0x75c48	51545	ok	FUN_00075c48
+0x75d30	51614	ok	FUN_00075d30
+0x75e40	51665	ok	FUN_00075e40
+0x75f24	51702	ok	FUN_00075f24
+0x760d8	51739	ok	FUN_000760d8
+0x762b4	51778	ok	FUN_000762b4
+0x76348	51816	ok	FUN_00076348
+0x7638c	51842	ok	FUN_0007638c
+0x763d0	51868	ok	FUN_000763d0
+0x76450	51904	ok	FUN_00076450
+0x7670c	52051	ok	FUN_0007670c
+0x76780	52093	ok	FUN_00076780
+0x7679c	52101	ok	FUN_0007679c
+0x767b0	52108	ok	FUN_000767b0
+0x7680c	52136	ok	FUN_0007680c
+0x76828	52144	ok	FUN_00076828
+0x7683c	52151	ok	FUN_0007683c
+0x76bbc	52330	ok	FUN_00076bbc
+0x76ef4	52475	ok	FUN_00076ef4
+0x77418	52678	ok	FUN_00077418
+0x775c0	52779	ok	FUN_000775c0
+0x77e44	53039	ok	FUN_00077e44
+0x77ea4	53052	ok	FUN_00077ea4
+0x77f48	53093	ok	FUN_00077f48
+0x77f5c	53100	ok	FUN_00077f5c
+0x78520	53108	ok	FUN_00078520
+0x78b50	53280	ok	FUN_00078b50
+0x78b7c	53291	ok	FUN_00078b7c
+0x78c28	53317	ok	FUN_00078c28
+0x78c84	53326	ok	FUN_00078c84
+0x79110	53466	ok	FUN_00079110
+0x7935c	53511	ok	FUN_0007935c
+0x794e4	53588	ok	FUN_000794e4
+0x795b0	53619	ok	FUN_000795b0
+0x798b4	53650	ok	FUN_000798b4
+0x79cec	53746	ok	FUN_00079cec
+0x79ee4	53841	ok	FUN_00079ee4
+0x79f58	53854	ok	FUN_00079f58
+0x7a114	53877	ok	FUN_0007a114
+0x7a26c	53926	ok	FUN_0007a26c
+0x7a318	53956	ok	FUN_0007a318
+0x7a35c	53977	ok	FUN_0007a35c
+0x7a408	54017	ok	FUN_0007a408
+0x7ac70	54392	ok	FUN_0007ac70
+0x7aca4	54403	ok	FUN_0007aca4
+0x7acfc	54416	ok	FUN_0007acfc
+0x7bd28	54902	ok	FUN_0007bd28
+0x7bdb8	54921	ok	FUN_0007bdb8
+0x7be08	54944	ok	FUN_0007be08
+0x7c088	55032	ok	FUN_0007c088
+0x7c1e8	55100	ok	FUN_0007c1e8
+0x7c204	55112	ok	FUN_0007c204
+0x7c244	55123	ok	FUN_0007c244
+0x7c370	55153	ok	FUN_0007c370
+0x7c398	55163	ok	FUN_0007c398
+0x7c410	55188	ok	FUN_0007c410
+0x7c434	55199	ok	FUN_0007c434
+0x7c464	55216	ok	FUN_0007c464
+0x7c488	55230	ok	FUN_0007c488
+0x7c53c	55266	ok	FUN_0007c53c
+0x7c5b0	55300	ok	FUN_0007c5b0
+0x7c684	55347	ok	FUN_0007c684
+0x7c69c	55361	ok	FUN_0007c69c
+0x7c6f0	55375	ok	FUN_0007c6f0
+0x7c708	55382	ok	FUN_0007c708
+0x7c724	55394	ok	FUN_0007c724
+0x7c740	55406	ok	FUN_0007c740
+0x7c7c8	55418	ok	FUN_0007c7c8
+0x7c840	55435	ok	FUN_0007c840
+0x7c918	55484	ok	FUN_0007c918
+0x7c96c	55508	ok	FUN_0007c96c
+0x7caf0	55605	ok	FUN_0007caf0
+0x7cb4c	55615	ok	FUN_0007cb4c
+0x7cb80	55634	ok	FUN_0007cb80
+0x7cbac	55649	ok	FUN_0007cbac
+0x7cbb8	55659	ok	FUN_0007cbb8
+0x7cc94	55697	ok	FUN_0007cc94
+0x7cdc0	55747	ok	FUN_0007cdc0
+0x7ce90	55801	ok	FUN_0007ce90
+0x7cfa8	55853	ok	FUN_0007cfa8
+0x7d098	55887	ok	FUN_0007d098
+0x7d0c4	55908	ok	FUN_0007d0c4
+0x7d280	55971	ok	FUN_0007d280
+0x7d2a4	55988	ok	FUN_0007d2a4
+0x7d394	56022	ok	FUN_0007d394
+0x7d3d0	56050	ok	FUN_0007d3d0
+0x7d3fc	56071	ok	FUN_0007d3fc
+0x7d4e4	56100	ok	FUN_0007d4e4
+0x7d5d4	56134	ok	FUN_0007d5d4
+0x7d6a8	56175	ok	FUN_0007d6a8
+0x7d6e4	56184	ok	FUN_0007d6e4
+0x7d7b8	56225	ok	FUN_0007d7b8
+0x7d7f4	56234	ok	FUN_0007d7f4
+0x7d8e0	56276	ok	FUN_0007d8e0
+0x7d92c	56286	ok	FUN_0007d92c
+0x7da6c	56328	ok	FUN_0007da6c
+0x7dc3c	56418	ok	FUN_0007dc3c
+0x7dde4	56513	ok	FUN_0007dde4
+0x7df64	56616	ok	FUN_0007df64
+0x7e088	56688	ok	FUN_0007e088
+0x7e1a0	56759	ok	FUN_0007e1a0
+0x7e2a4	56830	ok	FUN_0007e2a4
+0x7e424	56931	ok	FUN_0007e424
+0x7e66c	57050	ok	FUN_0007e66c
+0x7e88c	57169	ok	FUN_0007e88c
+0x7e95c	57223	ok	FUN_0007e95c
+0x7ea8c	57253	ok	FUN_0007ea8c
+0x7ec30	57293	ok	FUN_0007ec30
+0x7ee74	57321	ok	FUN_0007ee74
+0x7ee90	57328	ok	FUN_0007ee90
+0x7eef8	57345	ok	FUN_0007eef8
+0x7f000	57406	ok	FUN_0007f000
+0x7f34c	57622	ok	FUN_0007f34c
+0x7f528	57714	ok	FUN_0007f528
+0x7f8c0	57802	ok	FUN_0007f8c0
+0x7f910	57825	ok	WebRtcSpl_ScaleAndAddVectorsWithRoundC
+0x7f990	57854	ok	FUN_0007f990
+0x7fb3c	57946	ok	FUN_0007fb3c
+0x7fd48	58048	ok	FUN_0007fd48
+0x7fd6c	58059	ok	<EXTERNAL>::free
+0x7fd70	58066	ok	thunk_FUN_000822e8
+0x7fd74	58163	ok	FUN_0007fd74
+0x7fd94	58175	ok	FUN_0007fd94
+0x7fe10	58206	ok	FUN_0007fe10
+0x7fef0	58239	ok	FUN_0007fef0
+0x800c0	58306	ok	FUN_000800c0
+0x80420	58410	ok	FUN_00080420
+0x80798	58466	ok	FUN_00080798
+0x80868	58552	ok	FUN_00080868
+0x80b48	58661	ok	FUN_00080b48
+0x80e9c	58789	ok	FUN_00080e9c
+0x80ff8	58836	ok	FUN_00080ff8
+0x810c8	58868	ok	WebRtcSpl_MaxAbsValueW16Neon
+0x81160	58916	ok	WebRtcSpl_MaxAbsValueW32Neon
+0x811ec	58962	ok	WebRtcSpl_MaxValueW16Neon
+0x81254	59003	ok	WebRtcSpl_MaxValueW32Neon
+0x812c4	59044	ok	WebRtcSpl_MinValueW16Neon
+0x8132c	59085	ok	WebRtcSpl_MinValueW32Neon
+0x8139c	59126	ok	WebRtcSpl_CrossCorrelationNeon
+0x8149c	59199	ok	WebRtcSpl_DownsampleFastNeon
+0x81888	59572	ok	FUN_00081888
+0x818f0	59608	ok	FUN_000818f0
+0x81d4c	59861	ok	FUN_00081d4c
+0x82110	60037	ok	FUN_00082110
+0x822e8	60096	ok	FUN_000822e8
+0x824a8	60193	ok	FUN_000824a8
+0x82e80	60585	ok	FUN_00082e80
+0x82f64	60612	ok	FUN_00082f64
+0x82ff8	60630	ok	FUN_00082ff8
+0x8306c	60646	ok	FUN_0008306c
+0x830c8	60669	ok	FUN_000830c8
+0x8314c	60693	ok	FUN_0008314c
+0x832ac	60763	ok	FUN_000832ac
+0x83584	60836	ok	FUN_00083584
+0x8361c	60860	ok	FUN_0008361c
+0x836dc	60890	ok	FUN_000836dc
+0x83ab0	61055	ok	FUN_00083ab0
+0x83b18	61086	ok	FUN_00083b18
+0x83b60	61155	ok	FUN_00083b60
+0x83bd0	61196	ok	FUN_00083bd0
+0x83c18	61223	ok	FUN_00083c18
+0x83ef0	61344	ok	FUN_00083ef0
+0x83f50	61375	ok	FUN_00083f50
+0x84060	61409	ok	FUN_00084060
+0x840e8	61437	ok	FUN_000840e8
+0x84148	61465	ok	FUN_00084148
+0x84664	61667	ok	FUN_00084664
+0x84900	61737	ok	FUN_00084900
+0x849b8	61806	ok	FUN_000849b8
+0x84a24	61847	ok	FUN_00084a24
+0x84b68	61877	ok	FUN_00084b68
+0x84c10	61958	ok	FUN_00084c10
+0x84d68	62050	ok	FUN_00084d68
+0x85b60	62114	ok	FUN_00085b60
+0x85c58	62169	ok	FUN_00085c58
+0x86cc8	62921	ok	FUN_00086cc8
+0x87348	63182	ok	FUN_00087348
+0x876a0	63338	ok	FUN_000876a0
+0x87af8	63554	ok	FUN_00087af8
+0x87b2c	63562	ok	FUN_00087b2c
+0x87b60	63570	ok	FUN_00087b60
+0x87b8c	63578	ok	FUN_00087b8c
+0x87bc0	63586	ok	FUN_00087bc0
+0x87e1c	63612	ok	FUN_00087e1c
+0x87e38	63623	ok	FUN_00087e38
+0x87e3e	63672	ok	FUN_00087e3e
+0x880cc	63717	ok	FUN_000880cc
+0x883fc	63728	ok	FUN_000883fc
+0x88458	63850	ok	FUN_00088458
+0x88518	63885	ok	FUN_00088518
+0x88898	63891	ok	FUN_00088898
+0x88b28	63912	ok	FUN_00088b28
+0x88c40	64008	ok	__libc_csu_init
+0x88c80	64024	ok	__libc_csu_fini
+0x88c84	64030	ok	FUN_00088c84
+0x88ca0	64037	ok	_fini
+0xce000		external	<EXTERNAL>::signal
+0xce004		external	<EXTERNAL>::pthread_cond_init
+0xce008		external	<EXTERNAL>::chdir
+0xce00c		external	<EXTERNAL>::std::ostream::put
+0xce010		external	<EXTERNAL>::gap_start_le_search
+0xce014		external	<EXTERNAL>::avrcp_set_current_player
+0xce018		external	<EXTERNAL>::ptsname_r
+0xce01c		external	<EXTERNAL>::hidd_register_status_callback
+0xce020		external	<EXTERNAL>::get_serial_socket
+0xce024		external	<EXTERNAL>::operator.new
+0xce028		external	<EXTERNAL>::CsrPmemFree
+0xce02c		external	<EXTERNAL>::pthread_mutex_lock
+0xce030		external	<EXTERNAL>::localtime_r
+0xce034		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0xce038		external	<EXTERNAL>::pan_connect
+0xce03c		external	<EXTERNAL>::register_audio_ring_callback
+0xce040		external	<EXTERNAL>::pthread_mutex_init
+0xce044		external	<EXTERNAL>::pbap_set_filter
+0xce048		external	<EXTERNAL>::gattScanRegister
+0xce04c		external	<EXTERNAL>::rand
+0xce050		external	<EXTERNAL>::cfmakeraw
+0xce054		external	<EXTERNAL>::hfp_answer
+0xce058		external	<EXTERNAL>::sqrt
+0xce05c		external	<EXTERNAL>::getpid
+0xce060		external	<EXTERNAL>::audio_track_ringtone_create
+0xce064		external	<EXTERNAL>::audio_track_impl_get_vol
+0xce068		external	<EXTERNAL>::log
+0xce06c		external	<EXTERNAL>::pthread_rwlock_destroy
+0xce070		external	<EXTERNAL>::hfp_regiter_subscriber_number_info
+0xce074		external	<EXTERNAL>::pbap_download
+0xce078		external	<EXTERNAL>::pan_disconnect
+0xce07c		external	<EXTERNAL>::gettimeofday
+0xce080		external	<EXTERNAL>::pthread_cond_destroy
+0xce084		external	<EXTERNAL>::read_autoconnect
+0xce08c		external	<EXTERNAL>::mapc_list_messages
+0xce090		external	<EXTERNAL>::avrcp_set_folder_down
+0xce094		external	<EXTERNAL>::get_log_level
+0xce098		external	<EXTERNAL>::addr_to_str
+0xce09c		external	<EXTERNAL>::hogh_disconnect
+0xce0a0		external	<EXTERNAL>::is_paired_by_addr
+0xce0a4		external	<EXTERNAL>::CsrBtBdAddrEq
+0xce0a8		external	<EXTERNAL>::gap_reg_uuid_callback
+0xce0ac		external	<EXTERNAL>::default_setting_get_bt_pcm_enable
+0xce0b0		external	<EXTERNAL>::mapc_connect
+0xce0b4		external	<EXTERNAL>::hfp_dtmf
+0xce0b8		external	<EXTERNAL>::fdopen
+0xce0c0		external	<EXTERNAL>::fmax
+0xce0c4		external	<EXTERNAL>::hfp_get_hf_factory
+0xce0c8		external	<EXTERNAL>::strtol
+0xce0cc		external	<EXTERNAL>::hfp_hangup
+0xce0d0		external	<EXTERNAL>::read_last_addr
+0xce0d4		external	<EXTERNAL>::gap_bond_req
+0xce0d8		external	<EXTERNAL>::free
+0xce0dc		external	<EXTERNAL>::is_ble_hid_by_addr
+0xce0e0		external	<EXTERNAL>::gattWriteValue
+0xce0e4		external	<EXTERNAL>::std::ios_base::ios_base
+0xce0e8		external	<EXTERNAL>::gatt_start_scan
+0xce0ec		external	<EXTERNAL>::readdir
+0xce0f0		external	<EXTERNAL>::fseek
+0xce0f4		external	<EXTERNAL>::Client_gattRegister
+0xce0f8		external	<EXTERNAL>::avrcp_play
+0xce0fc		external	<EXTERNAL>::hfp_redial
+0xce100		external	<EXTERNAL>::register_av_play_status_ex
+0xce108		external	<EXTERNAL>::pthread_mutexattr_init
+0xce10c		external	<EXTERNAL>::std::ios_base::~ios_base
+0xce110		external	<EXTERNAL>::hidd_connect
+0xce114		external	<EXTERNAL>::audio_track_impl_start
+0xce118		external	<EXTERNAL>::qsort
+0xce11c		external	<EXTERNAL>::pthread_mutexattr_destroy
+0xce120		external	<EXTERNAL>::a2dp_disconnect
+0xce124		external	<EXTERNAL>::std::__throw_bad_alloc
+0xce128		external	<EXTERNAL>::hidd_is_connected
+0xce12c		external	<EXTERNAL>::CsrSchedTimerSet
+0xce130		external	<EXTERNAL>::str_to_uuid_full
+0xce134		external	<EXTERNAL>::gattRegister
+0xce138		external	<EXTERNAL>::gap_anser_paired
+0xce13c		external	<EXTERNAL>::avrcp_passthrough_control
+0xce140		external	<EXTERNAL>::avrcp_get_folder_items_offset_via_callback
+0xce144		external	<EXTERNAL>::Client_gattAddPrimaryService128
+0xce148		external	<EXTERNAL>::hfp_disconnect_all
+0xce14c		external	<EXTERNAL>::ancs_disconnect
+0xce154		external	<EXTERNAL>::pthread_join
+0xce158		external	<EXTERNAL>::avrcp_get_status
+0xce15c		external	<EXTERNAL>::write_dualmode
+0xce160		external	<EXTERNAL>::wait
+0xce164		external	<EXTERNAL>::register_app_callback
+0xce168		external	<EXTERNAL>::ceilf
+0xce16c		external	<EXTERNAL>::closedir
+0xce170		external	<EXTERNAL>::dm_acl_disconnect_all
+0xce174		external	<EXTERNAL>::spp_activate_callback
+0xce178		external	<EXTERNAL>::std::endl<char,std::char_traits<char>>
+0xce17c		external	<EXTERNAL>::read_pair_list_by_index
+0xce180		external	<EXTERNAL>::exit
+0xce184		external	<EXTERNAL>::printf
+0xce188		external	<EXTERNAL>::strerror
+0xce18c		external	<EXTERNAL>::pthread_setschedparam
+0xce190		external	<EXTERNAL>::cosf
+0xce194		external	<EXTERNAL>::stpcpy
+0xce198		external	<EXTERNAL>::__android_log_print
+0xce19c		external	<EXTERNAL>::pbap_connect
+0xce1a0		external	<EXTERNAL>::std::__throw_length_error
+0xce1a4		external	<EXTERNAL>::pthread_cond_timedwait
+0xce1a8		external	<EXTERNAL>::spp_is_server
+0xce1ac		external	<EXTERNAL>::regsiter_pbap_download_cancel_callback
+0xce1b0		external	<EXTERNAL>::sigaltstack
+0xce1b4		external	<EXTERNAL>::fmaf
+0xce1b8		external	<EXTERNAL>::register_audio_apm_callback
+0xce1bc		external	<EXTERNAL>::spp_disconnect
+0xce1c0		external	<EXTERNAL>::backtrace_symbols
+0xce1c4		external	<EXTERNAL>::get_hid_enable
+0xce1c8		external	<EXTERNAL>::hfp_get_cgmi_by_device_info
+0xce1cc		external	<EXTERNAL>::mapc_disconnect
+0xce1d0		external	<EXTERNAL>::hfp_regiter_voice_r_state
+0xce1d4		external	<EXTERNAL>::strtok
+0xce1d8		external	<EXTERNAL>::le_advertise_setparam
+0xce1dc		external	<EXTERNAL>::perror
+0xce1e0		external	<EXTERNAL>::pbap_download_by_offset
+0xce1e4		external	<EXTERNAL>::gap_debond_req
+0xce1e8		external	<EXTERNAL>::pbap_get_current_index
+0xce1ec		external	<EXTERNAL>::print_hex
+0xce1f0		external	<EXTERNAL>::hfp_get_chldfeature
+0xce1f4		external	<EXTERNAL>::syscall
+0xce1f8		external	<EXTERNAL>::hfp_hang_up_current_accept_wait
+0xce1fc		external	<EXTERNAL>::avrcp_set_pas_key
+0xce200		external	<EXTERNAL>::register_send_player_attribute_callback
+0xce204		external	<EXTERNAL>::lrint
+0xce208		external	<EXTERNAL>::set_avstart_trigger_max
+0xce20c		external	<EXTERNAL>::CsrUartDrvStop
+0xce210		external	<EXTERNAL>::a2dp_disconnectall
+0xce214		external	<EXTERNAL>::cos
+0xce218		external	<EXTERNAL>::prctl
+0xce21c		external	<EXTERNAL>::spp_connect_by_uuid
+0xce224		external	<EXTERNAL>::__cxa_guard_release
+0xce228		external	<EXTERNAL>::exp
+0xce22c		external	<EXTERNAL>::__kfifo_out
+0xce230		external	<EXTERNAL>::avrcp_set_folder_up
+0xce234		external	<EXTERNAL>::nanosleep
+0xce238		external	<EXTERNAL>::memset
+0xce23c		external	<EXTERNAL>::read_name_by_addr
+0xce240		external	<EXTERNAL>::std::ostream::_M_insert<unsigned_long>
+0xce244		external	<EXTERNAL>::write_pairlist
+0xce248		external	<EXTERNAL>::le_advertise_enable
+0xce24c		external	<EXTERNAL>::std::ostream::flush
+0xce250		external	<EXTERNAL>::pthread_self
+0xce254		external	<EXTERNAL>::hfp_regiter_cgmx
+0xce258		external	<EXTERNAL>::opendir
+0xce25c		external	<EXTERNAL>::a2dp_connect
+0xce260		external	<EXTERNAL>::std::_Rb_tree_increment
+0xce264		external	<EXTERNAL>::le_advertise_setadvdata
+0xce268		external	<EXTERNAL>::std::__throw_logic_error
+0xce26c		external	<EXTERNAL>::register_audio_a2dp_callback
+0xce270		external	<EXTERNAL>::grantpt
+0xce274		external	<EXTERNAL>::register_avdtp_stream_state_callback
+0xce278		external	<EXTERNAL>::std::stringbuf::str
+0xce27c		external	<EXTERNAL>::fcntl
+0xce280		external	<EXTERNAL>::pthread_rwlock_rdlock
+0xce284		external	<EXTERNAL>::CsrSchedTimerSetex
+0xce288		external	<EXTERNAL>::pbap_is_connected
+0xce28c		external	<EXTERNAL>::snprintf
+0xce290		external	<EXTERNAL>::default_setting_get_leAdvPower
+0xce294		external	<EXTERNAL>::write_dualcall
+0xce298		external	<EXTERNAL>::gattConnect
+0xce29c		external	<EXTERNAL>::Client_gattAddCharac
+0xce2a0		external	<EXTERNAL>::pthread_mutex_trylock
+0xce2a4		external	<EXTERNAL>::close
+0xce2a8		external	<EXTERNAL>::audio_recorder_impl_create_uplink
+0xce2ac		external	<EXTERNAL>::pthread_cond_broadcast
+0xce2b0		external	<EXTERNAL>::fopen
+0xce2b4		external	<EXTERNAL>::operator.new[]
+0xce2b8		external	<EXTERNAL>::hidd_data_send
+0xce2bc		external	<EXTERNAL>::gattClientReadDescriptor
+0xce2c0		external	<EXTERNAL>::read
+0xce2c4		external	<EXTERNAL>::delete_pairlist_by_addr
+0xce2c8		external	<EXTERNAL>::gap_set_local_name
+0xce2cc		external	<EXTERNAL>::GocSendCommandReq
+0xce2d0		external	<EXTERNAL>::std::string::_Rep::_M_destroy
+0xce2d4		external	<EXTERNAL>::abort
+0xce2d8		external	<EXTERNAL>::pthread_once
+0xce2dc		external	<EXTERNAL>::audio_track_pcm_cfg
+0xce2e0		external	<EXTERNAL>::pow
+0xce2e4		external	<EXTERNAL>::vfprintf
+0xce2e8		external	<EXTERNAL>::is_a2dp_playing_by_addr
+0xce2ec		external	<EXTERNAL>::audio_track_pcm_enable
+0xce2f0		external	<EXTERNAL>::hfp_get_audio_connection
+0xce2f4		external	<EXTERNAL>::hfp_get_connection
+0xce2f8		external	<EXTERNAL>::memmove
+0xce2fc		external	<EXTERNAL>::audio_recorder_impl_start
+0xce300		external	<EXTERNAL>::spp_get_channel_by_connect
+0xce304		external	<EXTERNAL>::log10
+0xce308		external	<EXTERNAL>::read_autoanswer
+0xce30c		external	<EXTERNAL>::ctime
+0xce310		external	<EXTERNAL>::gap_set_linkey
+0xce314		external	<EXTERNAL>::hfp_get_signal
+0xce318		external	<EXTERNAL>::hfp_get_battchg
+0xce31c		external	<EXTERNAL>::unlink
+0xce320		external	<EXTERNAL>::mapc_set_folder_up
+0xce324		external	<EXTERNAL>::pbap_set_vcard_decode_type
+0xce328		external	<EXTERNAL>::write_device_info_by_addr
+0xce32c		external	<EXTERNAL>::ioctl
+0xce330		external	<EXTERNAL>::gattSearchService
+0xce334		external	<EXTERNAL>::default_setting_parse
+0xce338		external	<EXTERNAL>::gap_read_service
+0xce33c		external	<EXTERNAL>::gap_start_search
+0xce340		external	<EXTERNAL>::system
+0xce344		external	<EXTERNAL>::register_acl_state_callbackex
+0xce348		external	<EXTERNAL>::realloc
+0xce34c		external	<EXTERNAL>::pbap_get_current_addr
+0xce350		external	<EXTERNAL>::strcpy
+0xce354		external	<EXTERNAL>::hfp_add_meeting
+0xce358		external	<EXTERNAL>::pbap_get_download_count
+0xce35c		external	<EXTERNAL>::audio_track_hfp_audio_create
+0xce360		external	<EXTERNAL>::mmap
+0xce364		external	<EXTERNAL>::uuid_to_str
+0xce368		external	<EXTERNAL>::hfp_set_call_type
+0xce36c		external	<EXTERNAL>::sched_setscheduler
+0xce370		external	<EXTERNAL>::operator.delete
+0xce374		external	<EXTERNAL>::hfp_get_pending_status
+0xce378		external	<EXTERNAL>::cabsf
+0xce37c		external	<EXTERNAL>::audio_recorder_impl_clear
+0xce380		external	<EXTERNAL>::logf
+0xce384		external	<EXTERNAL>::get_call_list
+0xce388		external	<EXTERNAL>::__isoc99_sscanf
+0xce38c		external	<EXTERNAL>::hfp_is_audio_connected_by_addr
+0xce390		external	<EXTERNAL>::delete_pairlistall
+0xce394		external	<EXTERNAL>::spp_send_data
+0xce398		external	<EXTERNAL>::hfp_voice_recognition
+0xce39c		external	<EXTERNAL>::str_to_uuid
+0xce3a0		external	<EXTERNAL>::std::operator<<
+0xce3a4		external	<EXTERNAL>::ceil
+0xce3a8		external	<EXTERNAL>::gattUnregister
+0xce3ac		external	<EXTERNAL>::hfp_connect
+0xce3b0		external	<EXTERNAL>::sched_get_priority_min
+0xce3b4		external	<EXTERNAL>::hidd_disconnect
+0xce3b8		external	<EXTERNAL>::gap_set_passkey
+0xce3bc		external	<EXTERNAL>::__pthread_key_create
+0xce3c0		external	<EXTERNAL>::avrcp_get_current_pas_key_cb
+0xce3c4		external	<EXTERNAL>::open
+0xce3c8		external	<EXTERNAL>::sincosf
+0xce3cc		external	<EXTERNAL>::is_hfp_connected
+0xce3d0		external	<EXTERNAL>::CsrBtSppAppReActive
+0xce3d4		external	<EXTERNAL>::chmod
+0xce3d8		external	<EXTERNAL>::sc_regiter_oob_cb
+0xce3dc		external	<EXTERNAL>::strcat
+0xce3e0		external	<EXTERNAL>::pthread_mutex_destroy
+0xce3e8		external	<EXTERNAL>::gap_get_passkey
+0xce3ec		external	<EXTERNAL>::tcsetattr
+0xce3f0		external	<EXTERNAL>::a2dp_get_connection
+0xce3f4		external	<EXTERNAL>::backtrace
+0xce3f8		external	<EXTERNAL>::write_bt_enable
+0xce3fc		external	<EXTERNAL>::Client_gattAddDescrip128
+0xce400		external	<EXTERNAL>::gattClientWriteDescriptor
+0xce404		external	<EXTERNAL>::fread
+0xce408		external	<EXTERNAL>::spp_deactive
+0xce40c		external	<EXTERNAL>::avrcp_set_absolute_volume
+0xce410		external	<EXTERNAL>::pthread_rwlock_unlock
+0xce414		external	<EXTERNAL>::Bcm_Send_HCI_High_priority_Connection
+0xce418		external	<EXTERNAL>::pthread_rwlock_wrlock
+0xce41c		external	<EXTERNAL>::mapc_send_message
+0xce420		external	<EXTERNAL>::__stack_chk_fail
+0xce424		external	<EXTERNAL>::fork
+0xce428		external	<EXTERNAL>::avrcp_get_addr_by_index
+0xce42c		external	<EXTERNAL>::std::string::string
+0xce430		external	<EXTERNAL>::register_pbap_state_callback
+0xce438		external	<EXTERNAL>::std::ctype<char>::_M_widen_init
+0xce43c		external	<EXTERNAL>::CsrSchedTimerCancel
+0xce440		external	<EXTERNAL>::register_app_le_callback
+0xce444		external	<EXTERNAL>::access
+0xce448		external	<EXTERNAL>::default_setting_get_maxContactsSizePerItem
+0xce44c		external	<EXTERNAL>::str_to_addr
+0xce450		external	<EXTERNAL>::le_browser_get_unused_connection
+0xce454		external	<EXTERNAL>::_Jv_RegisterClasses
+0xce458		external	<EXTERNAL>::sc_read_oob_data
+0xce45c		external	<EXTERNAL>::profile_supper_callback_reg
+0xce460		external	<EXTERNAL>::is_a2dp_connReqPending
+0xce464		external	<EXTERNAL>::write_last_addr
+0xce468		external	<EXTERNAL>::mkdir
+0xce46c		external	<EXTERNAL>::avrcp_get_folder_items
+0xce470		external	<EXTERNAL>::mapc_get_folder_items
+0xce474		external	<EXTERNAL>::hfp_get_hf_status
+0xce478		external	<EXTERNAL>::avrcp_prev
+0xce47c		external	<EXTERNAL>::__cxa_atexit
+0xce480		external	<EXTERNAL>::strstr
+0xce484		external	<EXTERNAL>::sqrtf
+0xce488		external	<EXTERNAL>::gattDisConnect
+0xce48c		external	<EXTERNAL>::Client_gattAddDescrip
+0xce490		external	<EXTERNAL>::hfp_hold_current_accept_wait
+0xce494		external	<EXTERNAL>::audio_track_impl_create
+0xce498		external	<EXTERNAL>::spp_get_connection_by_addr
+0xce49c		external	<EXTERNAL>::pbap_abort
+0xce4a0		external	<EXTERNAL>::read_bt_enable
+0xce4a4		external	<EXTERNAL>::audio_track_impl_set_vol
+0xce4a8		external	<EXTERNAL>::std::__throw_bad_cast
+0xce4ac		external	<EXTERNAL>::spp_activate
+0xce4b0		external	<EXTERNAL>::setpriority
+0xce4b4		external	<EXTERNAL>::operator.delete[]
+0xce4b8		external	<EXTERNAL>::gattAdvertiseStop
+0xce4bc		external	<EXTERNAL>::avrcp_pause
+0xce4c0		external	<EXTERNAL>::std::__ostream_insert<char,std::char_traits<char>>
+0xce4c4		external	<EXTERNAL>::std::string::assign
+0xce4c8		external	<EXTERNAL>::roundf
+0xce4cc		external	<EXTERNAL>::ancs_uninit
+0xce4d0		external	<EXTERNAL>::pthread_attr_destroy
+0xce4d8		external	<EXTERNAL>::sleep
+0xce4dc		external	<EXTERNAL>::__kfifo_in
+0xce4e0		external	<EXTERNAL>::symlink
+0xce4e4		external	<EXTERNAL>::gap_sc_get_local_oob_data
+0xce4e8		external	<EXTERNAL>::fminf
+0xce4ec		external	<EXTERNAL>::raise
+0xce4f0		external	<EXTERNAL>::__ctype_b_loc
+0xce4f4		external	<EXTERNAL>::pthread_cond_wait
+0xce4f8		external	<EXTERNAL>::hidd_sendkey
+0xce4fc		external	<EXTERNAL>::str_to_int
+0xce500		external	<EXTERNAL>::std::ios::init
+0xce504		external	<EXTERNAL>::pthread_attr_setstacksize
+0xce508		external	<EXTERNAL>::le_advertise_stop
+0xce50c		external	<EXTERNAL>::a2dp_get_playing_addr
+0xce510		external	<EXTERNAL>::audio_track_impl_clear
+0xce514		external	<EXTERNAL>::CsrBtBdAddrEqZero
+0xce518		external	<EXTERNAL>::audio_recorder_impl_read
+0xce51c		external	<EXTERNAL>::sigaction
+0xce520		external	<EXTERNAL>::__kfifo_init
+0xce524		external	<EXTERNAL>::is_a2dp_connected
+0xce528		external	<EXTERNAL>::hidd_register
+0xce52c		external	<EXTERNAL>::pthread_attr_init
+0xce530		external	<EXTERNAL>::audio_track_impl_stop
+0xce534		external	<EXTERNAL>::hfp_hang_up_wait
+0xce538		external	<EXTERNAL>::gattGetGattDb
+0xce53c		external	<EXTERNAL>::avrcp_play_folder_item
+0xce540		external	<EXTERNAL>::ftell
+0xce544		external	<EXTERNAL>::read_pair_list_count
+0xce548		external	<EXTERNAL>::std::locale::~locale
+0xce54c		external	<EXTERNAL>::register_app_setting_callback
+0xce550		external	<EXTERNAL>::hfp_connect_sco
+0xce554		external	<EXTERNAL>::read_device_info_by_addr
+0xce558		external	<EXTERNAL>::get_ble_hid_name
+0xce55c		external	<EXTERNAL>::hfp_get_connection_addr_by_index
+0xce560		external	<EXTERNAL>::is_hfp_connReqPending
+0xce564		external	<EXTERNAL>::fgets
+0xce568		external	<EXTERNAL>::__fxstat
+0xce56c		external	<EXTERNAL>::j0
+0xce570		external	<EXTERNAL>::Client_gattAddCharac128
+0xce574		external	<EXTERNAL>::pbap_get_imagename
+0xce578		external	<EXTERNAL>::spp_get_connection_by_addr_ex
+0xce57c		external	<EXTERNAL>::expf
+0xce580		external	<EXTERNAL>::unlockpt
+0xce584		external	<EXTERNAL>::gap_set_link_policy
+0xce588		external	<EXTERNAL>::fwrite
+0xce58c		external	<EXTERNAL>::powf
+0xce590		external	<EXTERNAL>::hidd_unregister
+0xce594		external	<EXTERNAL>::sincos
+0xce598		external	<EXTERNAL>::dm_acl_disconnect_by_addr
+0xce59c		external	<EXTERNAL>::Client_gattSetEventMask
+0xce5a0		external	<EXTERNAL>::read_pair_list
+0xce5a4		external	<EXTERNAL>::memcpy
+0xce5a8		external	<EXTERNAL>::spp_get_connecting_connection_by_addr
+0xce5ac		external	<EXTERNAL>::get_time_ms
+0xce5b4		external	<EXTERNAL>::spp_get_addr_by_connection
+0xce5b8		external	<EXTERNAL>::malloc
+0xce5bc		external	<EXTERNAL>::audio_track_impl_write
+0xce5c0		external	<EXTERNAL>::strlen
+0xce5c4		external	<EXTERNAL>::ancs_registe_callback
+0xce5c8		external	<EXTERNAL>::avrcp_connect
+0xce5cc		external	<EXTERNAL>::avrcp_get_media_player_list
+0xce5d0		external	<EXTERNAL>::gocsdk_main
+0xce5d4		external	<EXTERNAL>::gattAdvertiseStart
+0xce5dc		external	<EXTERNAL>::usleep
+0xce5e0		external	<EXTERNAL>::fclose
+0xce5e4		external	<EXTERNAL>::get_gatt_isClient_by_gattid
+0xce5e8		external	<EXTERNAL>::write
+0xce5ec		external	<EXTERNAL>::gap_is_pair_pending
+0xce5f0		external	<EXTERNAL>::gap_stop_search
+0xce5f4		external	<EXTERNAL>::std::string::_Rep::_S_create
+0xce5f8		external	<EXTERNAL>::default_setting_get_bt_en_node
+0xce5fc		external	<EXTERNAL>::sprintf
+0xce600		external	<EXTERNAL>::gattClientRegisterNotification
+0xce604		external	<EXTERNAL>::ctime_r
+0xce608		external	<EXTERNAL>::floorf
+0xce60c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0xce610		external	<EXTERNAL>::gatt_stop_scan
+0xce614		external	<EXTERNAL>::std::ostream::_M_insert<double>
+0xce618		external	<EXTERNAL>::avrcp_get_media_player_list_offset_via_callback
+0xce61c		external	<EXTERNAL>::is_avrcp_connected
+0xce620		external	<EXTERNAL>::a2dp_get_status
+0xce624		external	<EXTERNAL>::gap_get_local_name
+0xce62c		external	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0xce630		external	<EXTERNAL>::avrcp_get_current_pas_key
+0xce634		external	<EXTERNAL>::std::ostream::_M_insert<bool>
+0xce638		external	<EXTERNAL>::hfp_disconnect_sco
+0xce63c		external	<EXTERNAL>::get_time_s
+0xce640		external	<EXTERNAL>::pthread_rwlock_init
+0xce644		external	<EXTERNAL>::Client_gattDbAllocReq
+0xce648		external	<EXTERNAL>::register_a2dp_disconnect_reason_callback
+0xce64c		external	<EXTERNAL>::write_autoconnect
+0xce650		external	<EXTERNAL>::hfp_disconnect
+0xce654		external	<EXTERNAL>::sched_get_priority_max
+0xce658		external	<EXTERNAL>::spp_get_uuid
+0xce65c		external	<EXTERNAL>::drvier_init
+0xce660		external	<EXTERNAL>::hfp_msbc_is_init
+0xce664		external	<EXTERNAL>::csqrtf
+0xce668		external	<EXTERNAL>::pthread_create
+0xce66c		external	<EXTERNAL>::set_default_setting
+0xce670		external	<EXTERNAL>::strcmp
+0xce674		external	<EXTERNAL>::av_has_other_connection
+0xce678		external	<EXTERNAL>::get_a2dp_audio_dump
+0xce67c		external	<EXTERNAL>::std::ios::clear
+0xce680		external	<EXTERNAL>::CsrPmemAlloc
+0xce684		external	<EXTERNAL>::pthread_mutexattr_settype
+0xce688		external	<EXTERNAL>::time
+0xce68c		external	<EXTERNAL>::avrcp_next
+0xce690		external	<EXTERNAL>::hfp_get_roam
+0xce694		external	<EXTERNAL>::std::string::swap
+0xce698		external	<EXTERNAL>::std::ostream::operator<<
+0xce69c		external	<EXTERNAL>::tcgetattr
+0xce6a0		external	<EXTERNAL>::__errno_location
+0xce6a4		external	<EXTERNAL>::get_remote_device_cod_fromfile
+0xce6a8		external	<EXTERNAL>::audio_recorder_impl_destory
+0xce6ac		external	<EXTERNAL>::avrcp_get_music_info
+0xce6b0		external	<EXTERNAL>::strncpy
+0xce6b4		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0xce6b8		external	<EXTERNAL>::fflush
+0xce6bc		external	<EXTERNAL>::memcmp
+0xce6c0		external	<EXTERNAL>::spp_get_connection_by_channel
+0xce6c4		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0xce6c8		external	<EXTERNAL>::audio_recorder_impl_stop
+0xce6cc		external	<EXTERNAL>::avrcp_stop
+0xce6d0		external	<EXTERNAL>::sigemptyset
+0xce6d4		external	<EXTERNAL>::__cxa_guard_acquire
+0xce6d8		external	<EXTERNAL>::set_pts_test
+0xce6dc		external	<EXTERNAL>::hidh_connect
+0xce6e0		external	<EXTERNAL>::mapc_set_folder_down
+0xce6e4		external	<EXTERNAL>::hfp_set_speaker_volume
+0xce6e8		external	<EXTERNAL>::strrchr
+0xce6ec		external	<EXTERNAL>::Client_gattAddPrimaryService
+0xce6f0		external	<EXTERNAL>::hfp_dial
+0xce6f4		external	<EXTERNAL>::mapc_get_message
+0xce6f8		external	<EXTERNAL>::profile_driver_version
+0xce6fc		external	<EXTERNAL>::sin
+0xce700		external	<EXTERNAL>::ancs_init
+0xce704		external	<EXTERNAL>::hfp_reject
+0xce708		external	<EXTERNAL>::gbts_version
+0xce70c		external	<EXTERNAL>::hfp_send_atcmd
+0xce710		external	<EXTERNAL>::__libc_start_main
+0xce714		external	<EXTERNAL>::avrcp_get_connection
+0xce718		external	<EXTERNAL>::a2dp_get_addr_by_index
+0xce71c		external	<EXTERNAL>::gattIndicationEvent
+0xce720		external	<EXTERNAL>::__gmon_start__
+0xce724		external	<EXTERNAL>::__cxa_pure_virtual
+0xce728		external	<EXTERNAL>::gattWriteValueEx
+0xce72c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0xce730		external	<EXTERNAL>::pbap_disconnect
+0xce734		external	<EXTERNAL>::hfp_get_active_call
+0xce738		external	<EXTERNAL>::hfp_get_feature
+0xce73c		external	<EXTERNAL>::strchr
+0xce740		external	<EXTERNAL>::__cxa_finalize
+0xce744		external	<EXTERNAL>::pbap_set_pac_max_obex_packet_size
+0xce748		external	<EXTERNAL>::set_log_level
+0xce74c		external	<EXTERNAL>::__tls_get_addr
+0xce750		external	<EXTERNAL>::pthread_mutex_unlock
+0xce754		external	<EXTERNAL>::audio_track_impl_destory
+0xce758		external	<EXTERNAL>::vsnprintf
+0xce75c		external	<EXTERNAL>::hogh_connect
+0xce760		external	<EXTERNAL>::avrcp_volume_down
+0xce764		external	<EXTERNAL>::gap_get_local_address
+0xce768		external	<EXTERNAL>::std::locale::locale
+0xce76c		external	<EXTERNAL>::avrcp_disconnect
+0xce770		external	<EXTERNAL>::floor

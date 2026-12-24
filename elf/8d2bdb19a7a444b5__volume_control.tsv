@@ -1,0 +1,74 @@
+address	line	status	symbol
+0x10cc8	1	ok	_DT_INIT
+0x10ce8	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x10cf4	15	ok	<EXTERNAL>::strerror
+0x10d00	24	ok	<EXTERNAL>::abort
+0x10d0c	31	ok	<EXTERNAL>::android::RefBase::onFirstRef
+0x10d18	38	ok	<EXTERNAL>::__libc_start_main
+0x10d30	45	ok	<EXTERNAL>::memset
+0x10d3c	54	ok	<EXTERNAL>::__cxa_pure_virtual
+0x10d48	61	ok	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x10d54	68	ok	<EXTERNAL>::getopt_long
+0x10d60	75	ok	<EXTERNAL>::__gxx_personality_v0
+0x10d6c	82	ok	<EXTERNAL>::volume::VolumeManager::VolumeManager
+0x10d78	89	ok	<EXTERNAL>::android::RefBase::decStrong
+0x10d84	96	ok	<EXTERNAL>::__cxa_end_cleanup
+0x10d90	103	ok	<EXTERNAL>::atoi
+0x10d9c	112	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x10dac	119	ok	<EXTERNAL>::fprintf
+0x10db8	128	ok	<EXTERNAL>::android::RefBase::RefBase
+0x10dc4	135	ok	<EXTERNAL>::sigaction
+0x10dd0	144	ok	<EXTERNAL>::sleep
+0x10ddc	153	ok	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x10de8	160	ok	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x10df4	167	ok	<EXTERNAL>::operator.delete
+0x10e00	174	ok	<EXTERNAL>::operator.new
+0x10e0c	183	ok	<EXTERNAL>::exit
+0x10e18	190	ok	<EXTERNAL>::__errno_location
+0x10e28	199	ok	<EXTERNAL>::fputs
+0x10e34	208	ok	FUN_00010e34
+0x11114	336	ok	entry
+0x11144	348	ok	FUN_00011144
+0x11168	355	ok	FUN_00011168
+0x1118c	361	ok	FUN_0001118c
+0x111b8	367	ok	_FINI_0
+0x111d0	377	ok	_INIT_0
+0x111fc	383	ok	FUN_000111fc
+0x11370	419	ok	FUN_00011370
+0x1149c	427	ok	FUN_0001149c
+0x114c4	436	ok	FUN_000114c4
+0x114e0	446	ok	FUN_000114e0
+0x114fa	458	ok	android::sp<volume::VolumeManagerNotifierItf>::~sp
+0x11514	471	ok	android::sp<volume::VolumeItf>::~sp
+0x11530	483	ok	FUN_00011530
+0x1158c	519	ok	FUN_0001158c
+0x11614	526	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x23018		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x2301c		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x23020		external	<EXTERNAL>::memset
+0x23024		external	<EXTERNAL>::abort
+0x23028		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x2302c		external	<EXTERNAL>::__cxa_pure_virtual
+0x23030		external	<EXTERNAL>::atoi
+0x23034		external	<EXTERNAL>::android::RefBase::~RefBase
+0x23038		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x2303c		external	<EXTERNAL>::exit
+0x23040		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x23044		external	<EXTERNAL>::android::RefBase::decStrong
+0x23048		external	<EXTERNAL>::android::RefBase::RefBase
+0x2304c		external	<EXTERNAL>::__libc_start_main
+0x23050		external	<EXTERNAL>::__gxx_personality_v0
+0x23054		external	<EXTERNAL>::__cxa_end_cleanup
+0x23058		external	<EXTERNAL>::fprintf
+0x2305c		external	<EXTERNAL>::volume::VolumeManager::VolumeManager
+0x23060		external	<EXTERNAL>::sigaction
+0x23064		external	<EXTERNAL>::__errno_location
+0x23068		external	<EXTERNAL>::getopt_long
+0x2306c		external	<EXTERNAL>::android::RefBase::incStrong
+0x23070		external	<EXTERNAL>::sleep
+0x23074		external	<EXTERNAL>::operator.new
+0x23078		external	<EXTERNAL>::strerror
+0x2307c		external	<EXTERNAL>::operator.delete
+0x23080		external	<EXTERNAL>::fputs

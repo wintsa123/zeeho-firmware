@@ -1,0 +1,104 @@
+address	line	status	symbol
+0x10d7c	1	ok	_DT_INIT
+0x10d9c	8	ok	<EXTERNAL>::dfb_rectangle_intersect
+0x10da8	15	ok	<EXTERNAL>::open
+0x10db4	24	ok	<EXTERNAL>::dfb_surface_set_field
+0x10dc0	31	ok	<EXTERNAL>::mmap
+0x10dcc	40	ok	<EXTERNAL>::dfb_surface_lock_buffer
+0x10dd8	47	ok	<EXTERNAL>::direct_thread_destroy
+0x10df0	54	ok	<EXTERNAL>::sched_yield
+0x10dfc	63	ok	<EXTERNAL>::dfb_primary_layer_pixelformat
+0x10e08	70	ok	<EXTERNAL>::getenv
+0x10e14	79	ok	<EXTERNAL>::direct_thread_join
+0x10e20	86	ok	<EXTERNAL>::dfb_surface_unlock_buffer
+0x10e2c	93	ok	<EXTERNAL>::fusion_reactor_attach
+0x10e38	100	ok	<EXTERNAL>::direct_messages_error
+0x10e44	107	ok	<EXTERNAL>::direct_util_recursive_pthread_mutex_init
+0x10e60	114	ok	<EXTERNAL>::direct_thread_create
+0x10e6c	121	ok	<EXTERNAL>::pthread_mutex_unlock
+0x10e78	130	ok	<EXTERNAL>::fusion_reactor_detach
+0x10e84	137	ok	<EXTERNAL>::ioctl
+0x10e90	146	ok	<EXTERNAL>::dfb_gfxcard_memory_physical
+0x10e9c	153	ok	<EXTERNAL>::fusion_ref_down
+0x10ea8	160	ok	<EXTERNAL>::dfb_core_cleanup_remove
+0x10eb4	167	ok	<EXTERNAL>::pthread_mutex_lock
+0x10ec0	176	ok	<EXTERNAL>::fusion_ref_up
+0x10ecc	183	ok	<EXTERNAL>::direct_messages_perror
+0x10ed8	190	ok	<EXTERNAL>::pthread_mutex_destroy
+0x10ee4	199	ok	<EXTERNAL>::raise
+0x10ef0	208	ok	<EXTERNAL>::direct_calloc
+0x10efc	215	ok	<EXTERNAL>::direct_messages_warn
+0x10f08	222	ok	<EXTERNAL>::select
+0x10f14	231	ok	<EXTERNAL>::close
+0x10f20	240	ok	<EXTERNAL>::direct_strdup
+0x10f2c	247	ok	<EXTERNAL>::errno2result
+0x10f48	254	ok	<EXTERNAL>::dfb_core_cleanup_add
+0x10f64	261	ok	<EXTERNAL>::munmap
+0x10f70	270	ok	<EXTERNAL>::strncmp
+0x10f7c	279	ok	<EXTERNAL>::__errno_location
+0x10f88	288	ok	<EXTERNAL>::direct_messages_info
+0x10f94	295	ok	<EXTERNAL>::__cxa_finalize
+0x10fa0	302	ok	<EXTERNAL>::direct_free
+0x10fb0	309	ok	IDirectFBVideoProvider_V4L_dtor
+0x10fbc	316	ok	IDirectFBVideoProvider_V4L_ctor
+0x10fc8	323	ok	FUN_00010fc8
+0x10fec	330	ok	FUN_00010fec
+0x11018	336	ok	FUN_00011018
+0x1104c	342	ok	_FINI_0
+0x1108c	353	ok	_INIT_0
+0x11214	359	ok	FUN_00011214
+0x11230	370	ok	FUN_00011230
+0x11540	433	ok	FUN_00011540
+0x11648	484	ok	FUN_00011648
+0x119f8	626	ok	FUN_000119f8
+0x11a3c	651	ok	FUN_00011a3c
+0x11b08	669	ok	FUN_00011b08
+0x12160	986	ok	FUN_00012160
+0x123e4	1012	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::dfb_rectangle_intersect
+0x24004		external	<EXTERNAL>::open
+0x24008		external	<EXTERNAL>::dfb_surface_set_field
+0x2400c		external	<EXTERNAL>::mmap
+0x24010		external	<EXTERNAL>::dfb_surface_lock_buffer
+0x24014		external	<EXTERNAL>::direct_thread_destroy
+0x24018		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2401c		external	<EXTERNAL>::__gmon_start__
+0x24020		external	<EXTERNAL>::sched_yield
+0x24024		external	<EXTERNAL>::dfb_primary_layer_pixelformat
+0x24028		external	<EXTERNAL>::getenv
+0x2402c		external	<EXTERNAL>::direct_thread_join
+0x24030		external	<EXTERNAL>::dfb_surface_unlock_buffer
+0x24034		external	<EXTERNAL>::fusion_reactor_attach
+0x24038		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2403c		external	<EXTERNAL>::direct_messages_error
+0x24040		external	<EXTERNAL>::direct_util_recursive_pthread_mutex_init
+0x24044		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x24048		external	<EXTERNAL>::DirectUnregisterInterface
+0x2404c		external	<EXTERNAL>::direct_thread_create
+0x24050		external	<EXTERNAL>::pthread_mutex_unlock
+0x24054		external	<EXTERNAL>::fusion_reactor_detach
+0x24058		external	<EXTERNAL>::ioctl
+0x2405c		external	<EXTERNAL>::dfb_gfxcard_memory_physical
+0x24060		external	<EXTERNAL>::fusion_ref_down
+0x24064		external	<EXTERNAL>::dfb_core_cleanup_remove
+0x24068		external	<EXTERNAL>::pthread_mutex_lock
+0x2406c		external	<EXTERNAL>::fusion_ref_up
+0x24070		external	<EXTERNAL>::direct_messages_perror
+0x24074		external	<EXTERNAL>::pthread_mutex_destroy
+0x24078		external	<EXTERNAL>::raise
+0x2407c		external	<EXTERNAL>::direct_calloc
+0x24080		external	<EXTERNAL>::direct_messages_warn
+0x24084		external	<EXTERNAL>::select
+0x24088		external	<EXTERNAL>::close
+0x2408c		external	<EXTERNAL>::direct_strdup
+0x24090		external	<EXTERNAL>::errno2result
+0x24094		external	<EXTERNAL>::direct_messages_bug
+0x24098		external	<EXTERNAL>::dfb_core_cleanup_add
+0x240a0		external	<EXTERNAL>::DirectRegisterInterface
+0x240a4		external	<EXTERNAL>::munmap
+0x240ac		external	<EXTERNAL>::strncmp
+0x240b0		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x240b4		external	<EXTERNAL>::__errno_location
+0x240b8		external	<EXTERNAL>::direct_messages_info
+0x240bc		external	<EXTERNAL>::__cxa_finalize
+0x240c0		external	<EXTERNAL>::direct_free

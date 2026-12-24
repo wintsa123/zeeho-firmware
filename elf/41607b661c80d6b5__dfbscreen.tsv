@@ -1,0 +1,58 @@
+address	line	status	symbol
+0x10808	1	ok	_DT_INIT
+0x10828	8	ok	<EXTERNAL>::abort
+0x10834	15	ok	<EXTERNAL>::__libc_start_main
+0x10840	22	ok	<EXTERNAL>::strchr
+0x1084c	31	ok	<EXTERNAL>::putchar
+0x10858	40	ok	<EXTERNAL>::strcasecmp
+0x10874	49	ok	<EXTERNAL>::direct_messages_derror
+0x10880	56	ok	<EXTERNAL>::DirectFBCreate
+0x1088c	63	ok	<EXTERNAL>::strlen
+0x10898	72	ok	<EXTERNAL>::strtoul
+0x108a4	81	ok	<EXTERNAL>::memcpy
+0x108b0	90	ok	<EXTERNAL>::printf
+0x108bc	99	ok	<EXTERNAL>::__monstartup
+0x108c8	106	ok	<EXTERNAL>::strncasecmp
+0x108d4	115	ok	<EXTERNAL>::fprintf
+0x108e4	124	ok	<EXTERNAL>::fputc
+0x108f0	133	ok	<EXTERNAL>::DirectFBInit
+0x108fc	140	ok	<EXTERNAL>::strcmp
+0x10908	149	ok	<EXTERNAL>::__gnu_mcount_nc
+0x10914	156	ok	<EXTERNAL>::fputs
+0x10920	165	ok	FUN_00010920
+0x10e5c	488	ok	_INIT_1
+0x10e6c	494	ok	entry
+0x10eb4	506	ok	__gmon_start__
+0x10ef4	519	ok	FUN_00010ef4
+0x10f18	532	ok	FUN_00010f18
+0x10f3c	538	ok	FUN_00010f3c
+0x10f68	544	ok	_FINI_0
+0x10f80	554	ok	_INIT_0
+0x10f84	560	ok	FUN_00010f84
+0x10fd4	588	ok	FUN_00010fd4
+0x110b0	655	ok	FUN_000110b0
+0x1113c	680	ok	FUN_0001113c
+0x11184	712	ok	FUN_00011184
+0x11278	794	ok	FUN_00011278
+0x112d8	811	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::_mcleanup
+0x2400c		external	<EXTERNAL>::strchr
+0x24010		external	<EXTERNAL>::__cxa_atexit
+0x24014		external	<EXTERNAL>::strncasecmp
+0x24018		external	<EXTERNAL>::abort
+0x2401c		external	<EXTERNAL>::direct_messages_derror
+0x24020		external	<EXTERNAL>::__monstartup
+0x24024		external	<EXTERNAL>::__libc_start_main
+0x24028		external	<EXTERNAL>::DirectFBCreate
+0x2402c		external	<EXTERNAL>::strtoul
+0x24030		external	<EXTERNAL>::fprintf
+0x24034		external	<EXTERNAL>::putchar
+0x24038		external	<EXTERNAL>::strcasecmp
+0x2403c		external	<EXTERNAL>::strlen
+0x24040		external	<EXTERNAL>::strcmp
+0x24044		external	<EXTERNAL>::memcpy
+0x24048		external	<EXTERNAL>::DirectFBInit
+0x2404c		external	<EXTERNAL>::fputs
+0x24050		external	<EXTERNAL>::printf
+0x24054		external	<EXTERNAL>::fputc
+0x24058		external	<EXTERNAL>::__gnu_mcount_nc

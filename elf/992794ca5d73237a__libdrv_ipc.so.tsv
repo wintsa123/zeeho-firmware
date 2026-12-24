@@ -1,0 +1,82 @@
+address	line	status	symbol
+0x10aac	1	ok	_DT_INIT
+0x10acc	8	ok	ipc_mmap
+0x10ad8	15	ok	rpc_write_new
+0x10af0	22	ok	<EXTERNAL>::memset
+0x10afc	31	ok	IPC_RegFunc
+0x10b08	38	ok	<EXTERNAL>::usleep
+0x10b24	47	ok	<EXTERNAL>::read
+0x10b30	56	ok	<EXTERNAL>::write
+0x10b3c	65	ok	<EXTERNAL>::pthread_mutex_unlock
+0x10b48	74	ok	rpc_read
+0x10b58	81	ok	<EXTERNAL>::ioctl
+0x10b64	90	ok	rpc_write
+0x10b70	97	ok	<EXTERNAL>::pthread_mutex_lock
+0x10b7c	106	ok	ipc_trace_cmd
+0x10b88	113	ok	<EXTERNAL>::memcpy
+0x10b94	122	ok	<EXTERNAL>::strcpy
+0x10ba0	131	ok	<EXTERNAL>::printf
+0x10bac	140	ok	<EXTERNAL>::open64
+0x10bc8	149	ok	<EXTERNAL>::fprintf
+0x10bd4	158	ok	<EXTERNAL>::malloc
+0x10be0	167	ok	<EXTERNAL>::mmap64
+0x10bec	176	ok	ipc_print_block
+0x10bf8	183	ok	<EXTERNAL>::puts
+0x10c14	192	ok	<EXTERNAL>::__errno_location
+0x10c20	201	ok	<EXTERNAL>::__cxa_finalize
+0x10c2c	208	ok	<EXTERNAL>::sprintf
+0x10c38	217	ok	<EXTERNAL>::getpagesize
+0x10c44	226	ok	entry
+0x10c68	233	ok	FUN_00010c68
+0x10c94	239	ok	FUN_00010c94
+0x10cc8	245	ok	_FINI_0
+0x10d08	256	ok	_INIT_0
+0x10d0c	262	ok	FUN_00010d0c
+0x10d50	271	ok	sp_ipc_debug_mode
+0x10d70	284	ok	ipc_trace_cmd
+0x10d90	293	ok	ipc_trace_data
+0x10db0	302	ok	ipc_trace_status
+0x10dd0	311	ok	ipc_print_block
+0x10e80	346	ok	rpc_read
+0x10eaa	375	ok	rpc_write
+0x1102c	404	ok	rpc_write_new
+0x11056	433	ok	ipc_mmap
+0x1109e	452	ok	ipc_munmap
+0x110c0	463	ok	rpc_suspend_srv
+0x110ec	482	ok	rpc_resume_srv
+0x11118	512	ok	rpc_unreg_srv
+0x11144	542	ok	IPC_ServerIsReady
+0x1116c	559	ok	IPC_Init
+0x1117c	624	ok	IPC_Finalize
+0x1119c	638	ok	IPC_RegFunc
+0x111ec	660	ok	IPC_TestInit
+0x1124c	732	ok	IPC_UnregFunc
+0x1128c	749	ok	IPC_MBFunctionCall
+0x1130c	776	ok	IPC_FunctionCall
+0x113b8	812	ok	IPC_FunctionCall_timeout
+0x11420	847	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x23004		external	<EXTERNAL>::memset
+0x23008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2300c		external	<EXTERNAL>::usleep
+0x23010		external	<EXTERNAL>::free
+0x23014		external	<EXTERNAL>::read
+0x23018		external	<EXTERNAL>::write
+0x2301c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23020		external	<EXTERNAL>::pthread_mutex_unlock
+0x23024		external	<EXTERNAL>::ioctl
+0x23028		external	<EXTERNAL>::pthread_mutex_lock
+0x2302c		external	<EXTERNAL>::memcpy
+0x23030		external	<EXTERNAL>::strcpy
+0x23034		external	<EXTERNAL>::printf
+0x23038		external	<EXTERNAL>::open64
+0x2303c		external	<EXTERNAL>::close
+0x23040		external	<EXTERNAL>::fprintf
+0x23044		external	<EXTERNAL>::malloc
+0x23048		external	<EXTERNAL>::mmap64
+0x2304c		external	<EXTERNAL>::puts
+0x23054		external	<EXTERNAL>::munmap
+0x23058		external	<EXTERNAL>::__errno_location
+0x2305c		external	<EXTERNAL>::__cxa_finalize
+0x23060		external	<EXTERNAL>::sprintf
+0x23064		external	<EXTERNAL>::getpagesize

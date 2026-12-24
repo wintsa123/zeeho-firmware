@@ -1,0 +1,67 @@
+address	line	status	symbol
+0x109cc	1	ok	_DT_INIT
+0x109ec	8	ok	<EXTERNAL>::open
+0x109f8	17	ok	<EXTERNAL>::mmap
+0x10a04	26	ok	<EXTERNAL>::dfb_surface_write_buffer
+0x10a1c	33	ok	<EXTERNAL>::direct_messages_error
+0x10a28	40	ok	<EXTERNAL>::read
+0x10a34	49	ok	<EXTERNAL>::direct_messages_derror
+0x10a50	56	ok	<EXTERNAL>::IDirectFBFont_Destruct
+0x10a5c	63	ok	<EXTERNAL>::dfb_pixelformat_name
+0x10a68	70	ok	<EXTERNAL>::fusion_ref_down
+0x10a74	77	ok	<EXTERNAL>::direct_messages_perror
+0x10a80	84	ok	<EXTERNAL>::dfb_font_destroy
+0x10a8c	91	ok	<EXTERNAL>::direct_calloc
+0x10a98	98	ok	<EXTERNAL>::direct_messages_warn
+0x10aa4	105	ok	<EXTERNAL>::close
+0x10ab0	114	ok	<EXTERNAL>::errno2result
+0x10abc	121	ok	<EXTERNAL>::IDirectFBFont_Construct
+0x10ad8	128	ok	<EXTERNAL>::dfb_font_create
+0x10ae4	135	ok	<EXTERNAL>::munmap
+0x10af0	144	ok	<EXTERNAL>::__fxstat
+0x10afc	153	ok	<EXTERNAL>::direct_hash_insert
+0x10b08	160	ok	<EXTERNAL>::CoreDFB_CreateSurface
+0x10b14	167	ok	<EXTERNAL>::__errno_location
+0x10b20	176	ok	<EXTERNAL>::__cxa_finalize
+0x10b2c	183	ok	<EXTERNAL>::direct_free
+0x10b38	190	ok	IDirectFBFont_DGIFF_dtor
+0x10b44	197	ok	IDirectFBFont_DGIFF_ctor
+0x10b50	204	ok	FUN_00010b50
+0x10b74	211	ok	FUN_00010b74
+0x10ba0	217	ok	FUN_00010ba0
+0x10bd4	223	ok	_FINI_0
+0x10c14	234	ok	_INIT_0
+0x10c94	240	ok	FUN_00010c94
+0x1112c	485	ok	FUN_0001112c
+0x11234	529	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::open
+0x23004		external	<EXTERNAL>::mmap
+0x23008		external	<EXTERNAL>::dfb_surface_write_buffer
+0x2300c		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x23010		external	<EXTERNAL>::__gmon_start__
+0x23014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23018		external	<EXTERNAL>::direct_messages_error
+0x2301c		external	<EXTERNAL>::read
+0x23020		external	<EXTERNAL>::direct_messages_derror
+0x23024		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23028		external	<EXTERNAL>::DirectUnregisterInterface
+0x2302c		external	<EXTERNAL>::IDirectFBFont_Destruct
+0x23030		external	<EXTERNAL>::dfb_pixelformat_name
+0x23034		external	<EXTERNAL>::fusion_ref_down
+0x23038		external	<EXTERNAL>::direct_messages_perror
+0x2303c		external	<EXTERNAL>::dfb_font_destroy
+0x23040		external	<EXTERNAL>::direct_calloc
+0x23044		external	<EXTERNAL>::direct_messages_warn
+0x23048		external	<EXTERNAL>::close
+0x2304c		external	<EXTERNAL>::errno2result
+0x23054		external	<EXTERNAL>::IDirectFBFont_Construct
+0x23058		external	<EXTERNAL>::DirectRegisterInterface
+0x2305c		external	<EXTERNAL>::dfb_font_create
+0x23060		external	<EXTERNAL>::munmap
+0x23064		external	<EXTERNAL>::__fxstat
+0x23068		external	<EXTERNAL>::direct_hash_insert
+0x2306c		external	<EXTERNAL>::CoreDFB_CreateSurface
+0x23070		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x23074		external	<EXTERNAL>::__errno_location
+0x23078		external	<EXTERNAL>::__cxa_finalize
+0x2307c		external	<EXTERNAL>::direct_free

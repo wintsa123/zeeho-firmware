@@ -1,0 +1,233 @@
+address	line	status	symbol
+0x12ce0	1	ok	_DT_INIT
+0x12d00	8	ok	<EXTERNAL>::hwmem_deinit
+0x12d0c	15	ok	ZepRender::start
+0x12d18	22	ok	PE_ES_Control
+0x12d24	29	ok	video::VideoUiRender::~VideoUiRender
+0x12d40	36	ok	PE_ES_GetVersion
+0x12d44	43	ok	PE_ES_GetVersion
+0x12d54	50	ok	PE_ES_GetInitialInfo
+0x12d60	57	ok	EIPC_Init
+0x12d6c	64	ok	PE_VPP_Close
+0x12d84	71	ok	<EXTERNAL>::XOSAL::Mutex::~Mutex
+0x12d90	78	ok	video::VideoDecoder::close
+0x12d9c	85	ok	<EXTERNAL>::calloc
+0x12da8	94	ok	<EXTERNAL>::sem_init
+0x12db4	103	ok	<EXTERNAL>::sincos
+0x12dc0	110	ok	<EXTERNAL>::operator.delete
+0x12dd0	117	ok	<EXTERNAL>::memset
+0x12ddc	126	ok	<EXTERNAL>::IPC_RegFunc
+0x12de8	133	ok	<EXTERNAL>::sem_destroy
+0x12df4	142	ok	PE_ES_DeInit
+0x12e00	149	ok	<EXTERNAL>::hwmem_cache_clean
+0x12e1c	156	ok	<EXTERNAL>::XOSAL::Mutex::lock
+0x12e38	163	ok	ZepRender::~ZepRender
+0x12e54	170	ok	<EXTERNAL>::free
+0x12e60	177	ok	<EXTERNAL>::gettimeofday
+0x12e7c	186	ok	<EXTERNAL>::__gxx_personality_v0
+0x12e88	193	ok	<EXTERNAL>::pthread_mutex_unlock
+0x12e94	202	ok	PE_ES_Stop
+0x12ea0	209	ok	PE_VPP_AjustChroma
+0x12eac	216	ok	ZepRender::getFrameShareBuffer
+0x12eb8	224	ok	<EXTERNAL>::IPC_Init
+0x12ec4	231	ok	<EXTERNAL>::pthread_mutex_lock
+0x12ed0	240	ok	<EXTERNAL>::pthread_create
+0x12eec	250	ok	<EXTERNAL>::memcpy
+0x12ef8	259	ok	ZepRender::writeStreamHeader
+0x12f08	266	ok	<EXTERNAL>::IPC_FunctionCall
+0x12f24	273	ok	PE_ES_Feed
+0x12f30	280	ok	<EXTERNAL>::sem_post
+0x12f3c	289	ok	<EXTERNAL>::__cxa_end_cleanup
+0x12f48	296	ok	<EXTERNAL>::pthread_mutex_destroy
+0x12f54	305	ok	PE_ES_Start
+0x12f60	312	ok	<EXTERNAL>::printf
+0x12f6c	321	ok	<EXTERNAL>::open64
+0x12f78	330	ok	ZepRender::writeFrame
+0x12f84	337	ok	PE_VPP_Open
+0x12f90	344	ok	PE_ES_Open
+0x12f9c	351	ok	PE_ES_Init
+0x12fa8	358	ok	<EXTERNAL>::XOSAL::Mutex::Mutex
+0x12fb4	365	ok	<EXTERNAL>::pthread_mutex_init
+0x12fc0	374	ok	<EXTERNAL>::close
+0x12fdc	383	ok	ZepRender::control
+0x12fe8	390	ok	<EXTERNAL>::IPC_UnregFunc
+0x12ff4	397	ok	EIPC_FunctionCall
+0x13000	404	ok	<EXTERNAL>::hwmem_alloc
+0x1300c	411	ok	<EXTERNAL>::malloc
+0x13018	420	ok	<EXTERNAL>::mmap64
+0x13034	429	ok	ZepRender::ZepRender
+0x13040	436	ok	PE_VPP_GetVersion
+0x13044	443	ok	PE_VPP_GetVersion
+0x13050	450	ok	<EXTERNAL>::XOSAL::Mutex::unlock
+0x1305c	457	ok	<EXTERNAL>::IPC_Finalize
+0x13068	464	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x13088	471	ok	PE_VPP_AjustLuma
+0x13094	478	ok	video::VideoDecoder::open
+0x130a0	485	ok	<EXTERNAL>::puts
+0x130ac	494	ok	PE_ES_Update_PCR
+0x130b8	501	ok	<EXTERNAL>::munmap
+0x130c4	510	ok	video::VideoRender::~VideoRender
+0x130d0	517	ok	<EXTERNAL>::LogPrint
+0x130dc	524	ok	<EXTERNAL>::operator.delete
+0x130f8	531	ok	<EXTERNAL>::operator.new
+0x13104	540	ok	<EXTERNAL>::hwmem_init
+0x13110	547	ok	<EXTERNAL>::sem_wait
+0x1311c	556	ok	<EXTERNAL>::exit
+0x13128	563	ok	<EXTERNAL>::hwmem_free
+0x13134	570	ok	<EXTERNAL>::__cxa_finalize
+0x13140	577	ok	video::VideoDecoder::~VideoDecoder
+0x1314c	584	ok	<EXTERNAL>::getpagesize
+0x13158	593	ok	PE_ES_Close
+0x13168	600	ok	entry
+0x1318c	607	ok	FUN_0001318c
+0x131b8	613	ok	FUN_000131b8
+0x131ec	619	ok	_FINI_0
+0x1322c	630	ok	_INIT_0
+0x13230	636	ok	video::VideoRender::getBrightness
+0x13238	643	ok	video::VideoRender::getContrast
+0x13240	650	ok	video::VideoRender::getHue
+0x13248	657	ok	video::VideoRender::getSaturation
+0x13250	664	ok	video::VideoRender::setBrightness
+0x1325c	672	ok	video::VideoRender::setContrast
+0x13268	680	ok	video::VideoRender::setHue
+0x13308	702	ok	video::VideoRender::setSaturation
+0x133a8	726	ok	video::VideoRender::~VideoRender
+0x13518	789	ok	video::VideoRender::~VideoRender
+0x1352c	797	ok	video::VideoRender::getVersion
+0x13530	804	ok	video::VideoRender::setDispWin
+0x13538	811	ok	video::VideoRender::setSrcWin
+0x13540	818	ok	video::VideoRender::putFrame
+0x13548	825	ok	video::VideoRender::getFrame
+0x13550	832	ok	video::VideoRender::getDispFbNum
+0x13558	839	ok	video::VideoRender::getDispFbAnchor
+0x13560	847	ok	video::VideoRender::anchor2VirtAddr
+0x136bc	908	ok	video::VideoRender::VideoRender
+0x137c8	943	ok	video::VideoRender::init
+0x13838	959	ok	video::VideoRender::deInit
+0x138a4	977	ok	video::VideoRender::initCheck
+0x138ac	983	ok	video::VideoUiRender::~VideoUiRender
+0x139c8	1015	ok	video::VideoUiRender::~VideoUiRender
+0x139dc	1023	ok	video::VideoUiRender::getFrameShareBuffer
+0x13b6c	1071	ok	video::VideoUiRender::writeFrame
+0x13d6c	1121	ok	video::VideoUiRender::control
+0x13e44	1145	ok	video::VideoUiRender::VideoUiRender
+0x14044	1214	ok	video::VideoUiRender::init
+0x140ec	1237	ok	video::VideoUiRender::deInit
+0x1419c	1261	ok	video::VideoUiRender::initCheck
+0x141a0	1267	ok	ZepRender::init
+0x141c0	1279	ok	ZepRender::ZepRender
+0x141ec	1296	ok	ZepRender::ZepRender
+0x14214	1315	ok	ZepRender::~ZepRender
+0x1423c	1330	ok	ZepRender::writeStreamHeader
+0x14530	1526	ok	ZepRender::writePCR
+0x1455c	1543	ok	ZepRender::getFrameShareBuffer
+0x145a4	1570	ok	ZepRender::writeFrame
+0x14714	1659	ok	ZepRender::start
+0x14740	1675	ok	ZepRender::stop
+0x1476c	1691	ok	ZepRender::control
+0x147cc	1716	ok	ZepRender::sleep
+0x14808	1732	ok	ZepRender::getNow
+0x14864	1745	ok	video::VideoDecoder::configFrameBuffer
+0x14868	1751	ok	video::VideoDecoder::getVersion
+0x1486c	1758	ok	video::VideoDecoder::getInitialInfo
+0x14898	1770	ok	video::VideoDecoder::decodeFrame
+0x148c4	1817	ok	video::VideoDecoder::clearOutFrame
+0x148cc	1824	ok	video::VideoDecoder::clearDecFrame
+0x148d4	1831	ok	video::VideoDecoder::setEndOfStream
+0x148dc	1838	ok	video::VideoDecoder::getInputBuffer
+0x14910	1864	ok	video::VideoDecoder::open
+0x14944	1886	ok	video::VideoDecoder::VideoDecoder
+0x14a00	1908	ok	video::VideoDecoder::initCheck
+0x14a04	1914	ok	video::VideoDecoder::init
+0x14aac	1937	ok	video::VideoDecoder::deInit
+0x14b5c	1961	ok	video::VideoDecoder::close
+0x14bb4	1976	ok	video::VideoDecoder::~VideoDecoder
+0x14c18	1986	ok	video::VideoDecoder::~VideoDecoder
+0x14c2c	1994	ok	FUN_00014c2c
+0x14cec	2030	ok	EIPC_Init
+0x14d80	2058	ok	EIPC_FunctionCall
+0x14e80	2106	ok	EIPC_Finalize
+0x14ec8	2120	ok	PE_VPP_Init
+0x14ef4	2140	ok	PE_VPP_GetVersion
+0x14f00	2146	ok	PE_VPP_Open
+0x14f7c	2182	ok	PE_VPP_SetWin
+0x14fd8	2215	ok	PE_VPP_SetSrcWin
+0x15034	2248	ok	PE_VPP_PutFrame
+0x1508c	2273	ok	PE_VPP_GetFrame
+0x150e4	2300	ok	PE_VPP_DispFbGetNum
+0x15148	2338	ok	PE_VPP_DispFbGetAnchor
+0x151b8	2380	ok	PE_VPP_Close
+0x15204	2399	ok	PE_VPP_DeInit
+0x15250	2420	ok	PE_VPP_AjustLuma
+0x152ac	2441	ok	PE_VPP_AjustChroma
+0x15314	2474	ok	PE_VPP_GetLuma
+0x15374	2503	ok	PE_VPP_GetChroma
+0x153e4	2538	ok	PE_ES_Init
+0x15440	2569	ok	PE_ES_GetVersion
+0x1544c	2575	ok	PE_ES_Open
+0x154e0	2626	ok	PE_ES_GetInitialInfo
+0x15564	2667	ok	PE_ES_Update_PCR
+0x15598	2691	ok	PE_ES_Start
+0x155c4	2711	ok	PE_ES_Stop
+0x155f0	2731	ok	PE_ES_Control
+0x15632	2759	ok	PE_ES_Feed
+0x1569c	2810	ok	PE_ES_ConfigFrameBuffer
+0x156c4	2818	ok	PE_ES_DecodeFrame
+0x15722	2857	ok	PE_ES_ClearOutFrame
+0x15752	2875	ok	PE_ES_ClearDecFrame
+0x1577e	2895	ok	PE_ES_SetEndOfStream
+0x157ae	2913	ok	PE_ES_Close
+0x157e2	2936	ok	PE_ES_DeInit
+0x15810	2956	ok	_DT_FINI
+0x28000		external	<EXTERNAL>::hwmem_deinit
+0x28004		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x28008		external	<EXTERNAL>::__gmon_start__
+0x2800c		external	<EXTERNAL>::XOSAL::Mutex::~Mutex
+0x28010		external	<EXTERNAL>::calloc
+0x28014		external	<EXTERNAL>::sem_init
+0x28018		external	<EXTERNAL>::sincos
+0x2801c		external	<EXTERNAL>::operator.delete
+0x28020		external	<EXTERNAL>::memset
+0x28024		external	<EXTERNAL>::IPC_RegFunc
+0x28028		external	<EXTERNAL>::sem_destroy
+0x2802c		external	<EXTERNAL>::hwmem_cache_clean
+0x28030		external	<EXTERNAL>::XOSAL::Mutex::lock
+0x28034		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x28038		external	<EXTERNAL>::usleep
+0x2803c		external	<EXTERNAL>::free
+0x28040		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x28044		external	<EXTERNAL>::gettimeofday
+0x28048		external	<EXTERNAL>::__gxx_personality_v0
+0x2804c		external	<EXTERNAL>::pthread_mutex_unlock
+0x28050		external	<EXTERNAL>::IPC_Init
+0x28054		external	<EXTERNAL>::pthread_mutex_lock
+0x28058		external	<EXTERNAL>::pthread_create
+0x2805c		external	<EXTERNAL>::memcpy
+0x28060		external	<EXTERNAL>::IPC_FunctionCall
+0x28064		external	<EXTERNAL>::sem_post
+0x28068		external	<EXTERNAL>::__cxa_end_cleanup
+0x2806c		external	<EXTERNAL>::pthread_mutex_destroy
+0x28070		external	<EXTERNAL>::printf
+0x28074		external	<EXTERNAL>::open64
+0x28078		external	<EXTERNAL>::XOSAL::Mutex::Mutex
+0x2807c		external	<EXTERNAL>::pthread_mutex_init
+0x28080		external	<EXTERNAL>::close
+0x28084		external	<EXTERNAL>::IPC_UnregFunc
+0x2808c		external	<EXTERNAL>::hwmem_alloc
+0x28090		external	<EXTERNAL>::malloc
+0x28094		external	<EXTERNAL>::mmap64
+0x28098		external	<EXTERNAL>::XOSAL::Mutex::unlock
+0x2809c		external	<EXTERNAL>::IPC_Finalize
+0x280a0		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x280a4		external	<EXTERNAL>::puts
+0x280a8		external	<EXTERNAL>::munmap
+0x280ac		external	<EXTERNAL>::LogPrint
+0x280b0		external	<EXTERNAL>::operator.delete
+0x280b4		external	<EXTERNAL>::operator.new
+0x280b8		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x280bc		external	<EXTERNAL>::hwmem_init
+0x280c0		external	<EXTERNAL>::sem_wait
+0x280c4		external	<EXTERNAL>::exit
+0x280cc		external	<EXTERNAL>::hwmem_free
+0x280d0		external	<EXTERNAL>::__cxa_finalize
+0x280d4		external	<EXTERNAL>::getpagesize

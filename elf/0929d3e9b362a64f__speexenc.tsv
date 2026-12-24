@@ -1,0 +1,146 @@
+address	line	status	symbol
+0x8fc8	1	ok	_init
+0x8fe8	10	ok	<EXTERNAL>::calloc
+0x8ff4	19	ok	<EXTERNAL>::raise
+0x9000	28	ok	<EXTERNAL>::speex_bits_destroy
+0x900c	35	ok	<EXTERNAL>::strcmp
+0x9018	44	ok	<EXTERNAL>::ogg_stream_clear
+0x9024	51	ok	<EXTERNAL>::speex_encoder_destroy
+0x9030	58	ok	<EXTERNAL>::printf
+0x903c	67	ok	<EXTERNAL>::fopen
+0x9048	76	ok	<EXTERNAL>::speex_bits_pack
+0x9054	83	ok	<EXTERNAL>::free
+0x9060	90	ok	<EXTERNAL>::memcpy
+0x906c	99	ok	<EXTERNAL>::time
+0x9078	108	ok	<EXTERNAL>::memcmp
+0x9084	117	ok	<EXTERNAL>::ogg_stream_flush
+0x9090	124	ok	<EXTERNAL>::speex_encode_stereo_int
+0x909c	131	ok	<EXTERNAL>::ogg_stream_packetin
+0x90a8	138	ok	<EXTERNAL>::speex_lib_get_mode
+0x90b4	145	ok	<EXTERNAL>::speex_encoder_init
+0x90c0	152	ok	<EXTERNAL>::realloc
+0x90cc	161	ok	<EXTERNAL>::perror
+0x90d8	168	ok	<EXTERNAL>::fwrite
+0x90e4	177	ok	<EXTERNAL>::speex_encoder_ctl
+0x90f0	184	ok	<EXTERNAL>::speex_init_header
+0x90fc	191	ok	<EXTERNAL>::speex_encode_int
+0x9108	198	ok	<EXTERNAL>::speex_bits_write
+0x9114	205	ok	<EXTERNAL>::fread
+0x9120	214	ok	<EXTERNAL>::puts
+0x912c	223	ok	<EXTERNAL>::malloc
+0x9138	232	ok	<EXTERNAL>::__libc_start_main
+0x9144	239	ok	<EXTERNAL>::speex_bits_reset
+0x915c	246	ok	<EXTERNAL>::getopt_long
+0x9168	253	ok	<EXTERNAL>::exit
+0x9174	260	ok	<EXTERNAL>::feof
+0x9180	269	ok	<EXTERNAL>::strlen
+0x918c	278	ok	<EXTERNAL>::strchr
+0x9198	287	ok	<EXTERNAL>::srand
+0x91a4	294	ok	<EXTERNAL>::fprintf
+0x91b0	303	ok	<EXTERNAL>::snprintf
+0x91bc	312	ok	<EXTERNAL>::memset
+0x91c8	321	ok	<EXTERNAL>::putchar
+0x91d4	330	ok	<EXTERNAL>::fgetc
+0x91e0	339	ok	<EXTERNAL>::rand
+0x91ec	348	ok	<EXTERNAL>::speex_lib_ctl
+0x91f8	355	ok	<EXTERNAL>::fclose
+0x9204	364	ok	<EXTERNAL>::speex_bits_init
+0x9210	371	ok	<EXTERNAL>::ogg_stream_init
+0x921c	378	ok	<EXTERNAL>::speex_bits_insert_terminator
+0x9228	385	ok	<EXTERNAL>::fputc
+0x9234	394	ok	<EXTERNAL>::speex_header_to_packet
+0x9240	401	ok	<EXTERNAL>::atoi
+0x924c	410	ok	<EXTERNAL>::atof
+0x9258	419	ok	<EXTERNAL>::strncmp
+0x9264	428	ok	<EXTERNAL>::abort
+0x9270	435	ok	<EXTERNAL>::ogg_stream_pageout
+0x927c	442	ok	entry
+0x92b8	450	ok	FUN_000092b8
+0x92dc	457	ok	FUN_000092dc
+0x9354	463	ok	_FINI_0
+0x937c	474	ok	_INIT_0
+0x93b0	480	ok	FUN_000093b0
+0x9434	491	ok	FUN_00009434
+0x9848	571	ok	FUN_00009848
+0x98ac	593	ok	FUN_000098ac
+0x995c	621	ok	FUN_0000995c
+0x99a0	632	ok	FUN_000099a0
+0x99e4	643	ok	FUN_000099e4
+0x9c18	697	ok	FUN_00009c18
+0xc478	1498	ok	FUN_0000c478
+0xc60c	1525	ok	FUN_0000c60c
+0xc96c	1573	ok	FUN_0000c96c
+0xc990	1579	ok	FUN_0000c990
+0xcf7c	1684	ok	FUN_0000cf7c
+0xd15c	1714	ok	FUN_0000d15c
+0xd1e0	1725	ok	FUN_0000d1e0
+0xd2ec	1750	ok	FUN_0000d2ec
+0xd404	1789	ok	FUN_0000d404
+0xd588	1831	ok	FUN_0000d588
+0xd678	1881	ok	FUN_0000d678
+0xd798	1926	ok	FUN_0000d798
+0xd800	1964	ok	FUN_0000d800
+0xd868	2002	ok	FUN_0000d868
+0xd8b4	2014	ok	FUN_0000d8b4
+0xd940	2031	ok	FUN_0000d940
+0xd948	2253	ok	FUN_0000d948
+0xdb60	2471	ok	FUN_0000db60
+0xdb90	2482	ok	FUN_0000db90
+0xdbf8	2499	ok	_fini
+0x18000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x18004		external	<EXTERNAL>::calloc
+0x18008		external	<EXTERNAL>::raise
+0x1800c		external	<EXTERNAL>::speex_bits_destroy
+0x18010		external	<EXTERNAL>::strcmp
+0x18014		external	<EXTERNAL>::ogg_stream_clear
+0x18018		external	<EXTERNAL>::speex_encoder_destroy
+0x18020		external	<EXTERNAL>::printf
+0x18024		external	<EXTERNAL>::fopen
+0x18028		external	<EXTERNAL>::speex_bits_pack
+0x1802c		external	<EXTERNAL>::free
+0x18030		external	<EXTERNAL>::memcpy
+0x18034		external	<EXTERNAL>::time
+0x18038		external	<EXTERNAL>::memcmp
+0x1803c		external	<EXTERNAL>::ogg_stream_flush
+0x18040		external	<EXTERNAL>::speex_encode_stereo_int
+0x18044		external	<EXTERNAL>::ogg_stream_packetin
+0x18048		external	<EXTERNAL>::speex_lib_get_mode
+0x1804c		external	<EXTERNAL>::speex_encoder_init
+0x18050		external	<EXTERNAL>::realloc
+0x18054		external	<EXTERNAL>::perror
+0x18058		external	<EXTERNAL>::fwrite
+0x1805c		external	<EXTERNAL>::speex_encoder_ctl
+0x18060		external	<EXTERNAL>::speex_init_header
+0x18064		external	<EXTERNAL>::speex_encode_int
+0x18068		external	<EXTERNAL>::speex_bits_write
+0x1806c		external	<EXTERNAL>::fread
+0x18070		external	<EXTERNAL>::puts
+0x18074		external	<EXTERNAL>::malloc
+0x18078		external	<EXTERNAL>::__libc_start_main
+0x1807c		external	<EXTERNAL>::speex_bits_reset
+0x18080		external	<EXTERNAL>::__gmon_start__
+0x18084		external	<EXTERNAL>::getopt_long
+0x18088		external	<EXTERNAL>::exit
+0x1808c		external	<EXTERNAL>::feof
+0x18090		external	<EXTERNAL>::strlen
+0x18094		external	<EXTERNAL>::strchr
+0x18098		external	<EXTERNAL>::srand
+0x1809c		external	<EXTERNAL>::fprintf
+0x180a0		external	<EXTERNAL>::snprintf
+0x180a4		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x180a8		external	<EXTERNAL>::memset
+0x180ac		external	<EXTERNAL>::putchar
+0x180b0		external	<EXTERNAL>::fgetc
+0x180b4		external	<EXTERNAL>::rand
+0x180b8		external	<EXTERNAL>::speex_lib_ctl
+0x180bc		external	<EXTERNAL>::fclose
+0x180c0		external	<EXTERNAL>::speex_bits_init
+0x180c4		external	<EXTERNAL>::ogg_stream_init
+0x180c8		external	<EXTERNAL>::speex_bits_insert_terminator
+0x180cc		external	<EXTERNAL>::fputc
+0x180d0		external	<EXTERNAL>::speex_header_to_packet
+0x180d8		external	<EXTERNAL>::atoi
+0x180dc		external	<EXTERNAL>::atof
+0x180e4		external	<EXTERNAL>::strncmp
+0x180e8		external	<EXTERNAL>::abort
+0x180ec		external	<EXTERNAL>::ogg_stream_pageout

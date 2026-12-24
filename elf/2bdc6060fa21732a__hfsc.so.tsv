@@ -1,0 +1,47 @@
+address	line	status	symbol
+0x105e8	1	ok	_DT_INIT
+0x10608	8	ok	<EXTERNAL>::strstr
+0x10618	17	ok	<EXTERNAL>::nl_cli_tc_register
+0x10624	24	ok	<EXTERNAL>::__cxa_finalize
+0x10630	31	ok	<EXTERNAL>::nl_cli_fatal
+0x1063c	38	ok	<EXTERNAL>::free
+0x10648	45	ok	<EXTERNAL>::nl_cli_parse_u32
+0x10654	52	ok	<EXTERNAL>::rtnl_qdisc_hfsc_set_defcls
+0x10660	59	ok	<EXTERNAL>::strdup
+0x1066c	68	ok	<EXTERNAL>::rtnl_class_hfsc_set_usc
+0x10678	75	ok	<EXTERNAL>::puts
+0x10684	84	ok	<EXTERNAL>::rtnl_class_hfsc_set_rsc
+0x1069c	91	ok	<EXTERNAL>::getopt_long
+0x106a8	98	ok	<EXTERNAL>::strtoul
+0x106b4	107	ok	<EXTERNAL>::strchr
+0x106c0	116	ok	<EXTERNAL>::rtnl_class_hfsc_set_fsc
+0x106d0	123	ok	<EXTERNAL>::nl_cli_tc_unregister
+0x106dc	130	ok	entry
+0x106fc	138	ok	_INIT_1
+0x1071c	146	ok	FUN_0001071c
+0x10740	153	ok	FUN_00010740
+0x1076c	159	ok	FUN_0001076c
+0x107a0	165	ok	_FINI_0
+0x107e0	176	ok	_INIT_0
+0x107e4	182	ok	FUN_000107e4
+0x108cc	239	ok	FUN_000108cc
+0x10ab0	353	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::strstr
+0x22004		external	<EXTERNAL>::nl_cli_tc_register
+0x22008		external	<EXTERNAL>::__cxa_finalize
+0x2200c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x22010		external	<EXTERNAL>::nl_cli_fatal
+0x22014		external	<EXTERNAL>::free
+0x22018		external	<EXTERNAL>::nl_cli_parse_u32
+0x2201c		external	<EXTERNAL>::rtnl_qdisc_hfsc_set_defcls
+0x22020		external	<EXTERNAL>::strdup
+0x22024		external	<EXTERNAL>::rtnl_class_hfsc_set_usc
+0x22028		external	<EXTERNAL>::puts
+0x2202c		external	<EXTERNAL>::rtnl_class_hfsc_set_rsc
+0x22030		external	<EXTERNAL>::__gmon_start__
+0x22034		external	<EXTERNAL>::getopt_long
+0x22038		external	<EXTERNAL>::strtoul
+0x2203c		external	<EXTERNAL>::strchr
+0x22040		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x22044		external	<EXTERNAL>::rtnl_class_hfsc_set_fsc
+0x22048		external	<EXTERNAL>::nl_cli_tc_unregister

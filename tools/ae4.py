@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-"""AE4 Max MY25 SW.1.00.65 离线固件构建。"""
+"""AE4 Max MY25 SW.1.00.88 离线固件构建。"""
 import argparse
 import hashlib
 import io
@@ -16,9 +16,9 @@ from vendor.ae5i_studio.firmware import Firmware, atomic_bytes, digest, write_js
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / 'build'
-VERSION = 'SW.1.00.65'
-STOCK = 'bf76e8c3afed43f5f997e8e62dd748c1b3c95803869724b5c791d53d489caaa6'
-SIZE = 121705472
+VERSION = 'SW.1.00.88'
+STOCK = 'ad8bb42eef0f3d919294db52182480c3bff7e2f94e7c324a0c5d0d199c3fc0ae'
+SIZE = 126167040
 NAME = f'GEMINI_PACK_{VERSION}.BIN'
 PARTS = ('rootfs.', 'spsdk.', 'spapp.')
 MODULE = '/bin/ae4-info'
@@ -73,7 +73,7 @@ def original(work):
         return verified(path, stock=True)
     source = work / NAME
     for url in (f'https://zeeho-firmware.pages.dev/download/{NAME}',
-                f'https://github.com/wintsa123/zeeho-firmware/releases/download/ae4max-my25-sw-1.00.65/{NAME}'):
+                f'https://github.com/wintsa123/zeeho-firmware/releases/download/ae4max-my25-sw-1.00.88/{NAME}'):
         try:
             subprocess.run(['curl', '--proto', '=https', '-fsSL', '--connect-timeout', '15',
                             '--max-time', '600', '--max-filesize', str(SIZE), '-o', source, url], check=True)

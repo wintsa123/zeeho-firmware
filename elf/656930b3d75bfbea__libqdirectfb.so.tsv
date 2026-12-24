@@ -1,0 +1,898 @@
+address	line	status	symbol
+0x18d24	1	ok	_DT_INIT
+0x18d44	8	ok	<EXTERNAL>::FT_Stroker_Export
+0x18d50	15	ok	<EXTERNAL>::FT_New_Memory_Face
+0x18d5c	22	ok	<EXTERNAL>::FT_Matrix_Multiply
+0x18d68	29	ok	<EXTERNAL>::QSupportedWritingSystems::~QSupportedWritingSystems
+0x18d74	36	ok	QFontEngineFT::QFontEngineFT
+0x18d80	43	ok	<EXTERNAL>::QImage::bits
+0x18d8c	50	ok	<EXTERNAL>::QPlatformFontDatabase::registerFont
+0x18d98	57	ok	<EXTERNAL>::QFileDevice::close
+0x18da4	64	ok	<EXTERNAL>::QWindowSystemInterface::handleEnterEvent
+0x18db0	71	ok	<EXTERNAL>::QPlatformFontDatabase::~QPlatformFontDatabase
+0x18dbc	78	ok	<EXTERNAL>::QIODevice::read
+0x18dc8	85	ok	<EXTERNAL>::QWindow::isVisible
+0x18dd4	92	ok	<EXTERNAL>::FT_Load_Sfnt_Table
+0x18de0	99	ok	<EXTERNAL>::QImage::copy
+0x18dec	106	ok	<EXTERNAL>::QString::toLocal8Bit_helper
+0x18df8	113	ok	QFontEngineFT::lockFace
+0x18e04	120	ok	<EXTERNAL>::QImage::QImage
+0x18e20	127	ok	<EXTERNAL>::QCursor::hotSpot
+0x18e2c	134	ok	<EXTERNAL>::QString::toUtf8_helper
+0x18e38	141	ok	<EXTERNAL>::FT_Stroker_GetCounts
+0x18e44	148	ok	<EXTERNAL>::qt_fontdata_from_index
+0x18e50	155	ok	<EXTERNAL>::QFontEngine::loadKerningPairs
+0x18e5c	162	ok	<EXTERNAL>::QWindow::screen
+0x18e68	169	ok	<EXTERNAL>::QHashData::allocateNode
+0x18e74	176	ok	<EXTERNAL>::free
+0x18e80	183	ok	<EXTERNAL>::FT_Load_Glyph
+0x18e8c	190	ok	<EXTERNAL>::QFontEngine::harfbuzzFace
+0x18e98	197	ok	<EXTERNAL>::QVariant::toInt
+0x18ea4	204	ok	<EXTERNAL>::QWindow::geometry
+0x18eb0	211	ok	<EXTERNAL>::QPixmap::handle
+0x18ebc	218	ok	<EXTERNAL>::FT_Stroker_ParseOutline
+0x18ec8	225	ok	QFontEngineFT::loadGlyphFor
+0x18ed4	232	ok	<EXTERNAL>::QBlittable::unlock
+0x18ee0	239	ok	<EXTERNAL>::QPlatformWindow::QPlatformWindow
+0x18eec	246	ok	<EXTERNAL>::QMutex::QMutex
+0x18ef8	253	ok	<EXTERNAL>::QPlatformCursorImage::set
+0x18f04	260	ok	<EXTERNAL>::QString::reallocData
+0x18f10	267	ok	<EXTERNAL>::FT_Stroker_Done
+0x18f1c	274	ok	<EXTERNAL>::QFileInfo::QFileInfo
+0x18f28	281	ok	<EXTERNAL>::__aeabi_uidivmod
+0x18f34	288	ok	<EXTERNAL>::QDir::operator[]
+0x18f40	295	ok	QFontEngineFT::QGlyphSet::~QGlyphSet
+0x18f4c	302	ok	<EXTERNAL>::QSupportedWritingSystems::setSupported
+0x18f58	309	ok	<EXTERNAL>::FT_Set_Transform
+0x18f64	316	ok	<EXTERNAL>::QPlatformWindow::setGeometry
+0x18f70	323	ok	<EXTERNAL>::operator.delete[]
+0x18f7c	330	ok	<EXTERNAL>::operator.new[]
+0x18f88	339	ok	<EXTERNAL>::QMessageLogger::debug
+0x18f94	346	ok	<EXTERNAL>::QWindowSystemInterface::handleKeyEvent
+0x18fe0	353	ok	<EXTERNAL>::QImage::~QImage
+0x18fec	360	ok	<EXTERNAL>::QSupportedWritingSystems::operator=
+0x18ff8	369	ok	<EXTERNAL>::QPixmap::fromImage
+0x19004	376	ok	<EXTERNAL>::QRegion::boundingRect
+0x19010	383	ok	<EXTERNAL>::exit
+0x1901c	390	ok	<EXTERNAL>::QRegion::QRegion
+0x19028	397	ok	<EXTERNAL>::printf
+0x19034	406	ok	<EXTERNAL>::QString::toInt
+0x19040	413	ok	<EXTERNAL>::QRegion::isEmpty
+0x1904c	420	ok	<EXTERNAL>::qstrdup
+0x19058	427	ok	<EXTERNAL>::QColor::alpha
+0x19064	434	ok	<EXTERNAL>::QWindowSystemInterface::windowSystemEventsQueued
+0x19070	441	ok	<EXTERNAL>::FT_Outline_Transform
+0x1907c	448	ok	<EXTERNAL>::FT_Get_Postscript_Name
+0x19088	455	ok	<EXTERNAL>::QMessageLogger::warning
+0x19094	462	ok	<EXTERNAL>::QListData::detach
+0x190a0	469	ok	<EXTERNAL>::QThreadStorageData::get
+0x190ac	476	ok	<EXTERNAL>::puts
+0x190b8	485	ok	<EXTERNAL>::QHashData::freeNode
+0x190c4	492	ok	<EXTERNAL>::QTextStream::operator<<
+0x190d0	499	ok	<EXTERNAL>::QString::fromLocal8Bit_helper
+0x190dc	506	ok	<EXTERNAL>::QCoreApplication::arguments
+0x190e8	513	ok	<EXTERNAL>::QByteArray::operator=
+0x190f4	520	ok	<EXTERNAL>::QBlittable::QBlittable
+0x19100	527	ok	<EXTERNAL>::QBlittablePlatformPixmap::~QBlittablePlatformPixmap
+0x1910c	534	ok	<EXTERNAL>::QVariant::~QVariant
+0x19118	541	ok	<EXTERNAL>::QFile::~QFile
+0x19124	548	ok	<EXTERNAL>::QPlatformCursor::QPlatformCursor
+0x19130	555	ok	<EXTERNAL>::QString::indexOf
+0x1913c	562	ok	QFontEngineFT::QFontEngineFT
+0x19148	569	ok	QFontEngineFT::init
+0x19154	576	ok	<EXTERNAL>::QTransform::translate
+0x19160	583	ok	<EXTERNAL>::QMessageLogger::fatal
+0x1916c	590	ok	<EXTERNAL>::QMessageLogger::debug
+0x19178	597	ok	<EXTERNAL>::QImage::QImage
+0x19184	604	ok	<EXTERNAL>::DirectFBCreate
+0x19194	611	ok	<EXTERNAL>::operator.delete
+0x191a0	618	ok	<EXTERNAL>::QThreadStorageData::QThreadStorageData
+0x191ac	626	ok	<EXTERNAL>::QFileInfo::isNativePath
+0x191b8	633	ok	<EXTERNAL>::FT_Get_PS_Font_Info
+0x191c4	640	ok	<EXTERNAL>::putchar
+0x191d0	649	ok	<EXTERNAL>::memset
+0x191dc	658	ok	<EXTERNAL>::__aeabi_atexit
+0x191e8	665	ok	<EXTERNAL>::FT_Init_FreeType
+0x191f4	672	ok	QFontEngineFT::loadGlyph
+0x19200	679	ok	<EXTERNAL>::QString::QString
+0x1920c	686	ok	<EXTERNAL>::FT_GlyphSlot_Embolden
+0x19218	693	ok	<EXTERNAL>::FT_Outline_Render
+0x19224	700	ok	QFontEngineFT::Glyph::~Glyph
+0x19230	707	ok	<EXTERNAL>::QTransform::QTransform
+0x1923c	714	ok	<EXTERNAL>::QFontEngine::~QFontEngine
+0x19248	721	ok	<EXTERNAL>::QPlatformBackingStore::QPlatformBackingStore
+0x19254	729	ok	<EXTERNAL>::QFile::exists
+0x19260	736	ok	<EXTERNAL>::QPlatformScreen::~QPlatformScreen
+0x1926c	743	ok	<EXTERNAL>::QArrayData::deallocate
+0x1927c	750	ok	<EXTERNAL>::close
+0x19288	759	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x19294	766	ok	<EXTERNAL>::QPlatformFontDatabase::writingSystemsFromTrueTypeBits
+0x192a0	773	ok	<EXTERNAL>::QThreadStorageData::~QThreadStorageData
+0x192ac	780	ok	<EXTERNAL>::QPixmap::setColorTable
+0x192bc	787	ok	<EXTERNAL>::QHashData::rehash
+0x192c8	794	ok	<EXTERNAL>::QPixmap::QPixmap
+0x192d4	801	ok	<EXTERNAL>::FT_Get_Char_Index
+0x192e0	808	ok	<EXTERNAL>::QThread::QThread
+0x192ec	815	ok	<EXTERNAL>::QIODevice::readAll
+0x192f8	822	ok	<EXTERNAL>::QHashData::nextNode
+0x19304	829	ok	QFontEngineFT::QGlyphSet::QGlyphSet
+0x19310	836	ok	<EXTERNAL>::QPlatformPixmap::fromFile
+0x1931c	843	ok	<EXTERNAL>::QDir::absoluteFilePath
+0x19328	850	ok	<EXTERNAL>::FT_Select_Size
+0x19334	857	ok	<EXTERNAL>::QString::resize
+0x19340	864	ok	<EXTERNAL>::QPlatformBackingStore::~QPlatformBackingStore
+0x1934c	871	ok	QFontEngineFT::shouldUseDesignMetrics
+0x19358	878	ok	<EXTERNAL>::FT_Outline_Get_Bitmap
+0x19374	885	ok	<EXTERNAL>::QPlatformWindow::window
+0x19390	892	ok	<EXTERNAL>::QPlatformIntegrationPlugin::QPlatformIntegrationPlugin
+0x1939c	901	ok	<EXTERNAL>::QRegion::rects
+0x193a8	908	ok	<EXTERNAL>::QPlatformWindow::~QPlatformWindow
+0x193b4	915	ok	<EXTERNAL>::system
+0x193c0	924	ok	<EXTERNAL>::FT_Outline_New
+0x193d0	931	ok	<EXTERNAL>::DirectFBError
+0x193dc	938	ok	<EXTERNAL>::mmap
+0x193e8	947	ok	<EXTERNAL>::QEventDispatcherUNIX::processEvents
+0x193f4	954	ok	<EXTERNAL>::qt_addBitmapToPath
+0x19400	962	ok	<EXTERNAL>::QString::chop
+0x1940c	969	ok	<EXTERNAL>::QFileDevice::pos
+0x19418	976	ok	<EXTERNAL>::qt_message_output
+0x19424	983	ok	<EXTERNAL>::QByteArray::startsWith
+0x19430	990	ok	<EXTERNAL>::QWindowSystemInterface::sendWindowSystemEvents
+0x1943c	997	ok	<EXTERNAL>::QImage::scanLine
+0x19448	1004	ok	<EXTERNAL>::open
+0x19454	1013	ok	<EXTERNAL>::QColor::blue
+0x19460	1020	ok	<EXTERNAL>::DirectFBErrorFatal
+0x1946c	1027	ok	<EXTERNAL>::QString::fromLatin1_helper
+0x19478	1034	ok	<EXTERNAL>::QWindowSystemInterface::handleLeaveEvent
+0x19484	1041	ok	<EXTERNAL>::QSupportedWritingSystems::QSupportedWritingSystems
+0x19490	1048	ok	<EXTERNAL>::QWindowSystemInterface::handleWheelEvent
+0x1949c	1055	ok	<EXTERNAL>::QThread::wait
+0x194a8	1062	ok	<EXTERNAL>::QPainterPath::moveTo
+0x194b4	1069	ok	<EXTERNAL>::QTextStream::operator<<
+0x194c0	1076	ok	<EXTERNAL>::FT_Stroker_Set
+0x194cc	1083	ok	<EXTERNAL>::getpagesize
+0x194e8	1092	ok	<EXTERNAL>::QFontEngine::getGlyphPositions
+0x194f4	1099	ok	QFontEngineFT::QGlyphSet::setGlyph
+0x19500	1106	ok	<EXTERNAL>::QEventDispatcherUNIX::QEventDispatcherUNIX
+0x1950c	1114	ok	<EXTERNAL>::QPlatformIntegrationPlugin::~QPlatformIntegrationPlugin
+0x19518	1122	ok	<EXTERNAL>::QDir::refresh
+0x19524	1129	ok	<EXTERNAL>::QFontEngine::convertToPostscriptFontFamilyName
+0x19530	1136	ok	<EXTERNAL>::QImage::setColorTable
+0x1953c	1143	ok	<EXTERNAL>::QPainterPath::cubicTo
+0x19548	1150	ok	<EXTERNAL>::FT_Set_Charmap
+0x19554	1157	ok	<EXTERNAL>::QPainterPath::closeSubpath
+0x19560	1164	ok	<EXTERNAL>::QRasterPlatformPixmap::QRasterPlatformPixmap
+0x1957c	1171	ok	<EXTERNAL>::QByteArray::append
+0x19588	1178	ok	<EXTERNAL>::QMutex::~QMutex
+0x19594	1185	ok	<EXTERNAL>::__cxa_guard_acquire
+0x195a0	1192	ok	<EXTERNAL>::sqrtf
+0x195ac	1201	ok	<EXTERNAL>::QFileInfo::~QFileInfo
+0x195b8	1208	ok	<EXTERNAL>::QIODevice::read
+0x195c4	1215	ok	<EXTERNAL>::FT_Outline_Get_CBox
+0x195d0	1222	ok	<EXTERNAL>::FT_Get_Sfnt_Table
+0x195ec	1229	ok	<EXTERNAL>::QWindowSystemInterface::handleGeometryChange
+0x195f8	1236	ok	QFontEngineFT::~QFontEngineFT
+0x19604	1243	ok	<EXTERNAL>::QPaintDevice::QPaintDevice
+0x19610	1250	ok	<EXTERNAL>::QFile::QFile
+0x1961c	1257	ok	<EXTERNAL>::QString::operator=
+0x19628	1264	ok	<EXTERNAL>::operator.new
+0x19638	1273	ok	<EXTERNAL>::QListData::dispose
+0x19644	1280	ok	<EXTERNAL>::QVariant::QVariant
+0x19650	1287	ok	<EXTERNAL>::hex
+0x1965c	1294	ok	<EXTERNAL>::QUuid::createUuid
+0x19668	1301	ok	<EXTERNAL>::QHashData::free_helper
+0x19674	1308	ok	<EXTERNAL>::QBlittable::~QBlittable
+0x19680	1315	ok	<EXTERNAL>::QDir::setNameFilters
+0x1968c	1322	ok	<EXTERNAL>::QString::endsWith
+0x19698	1329	ok	<EXTERNAL>::QMutex::lock
+0x196a4	1336	ok	<EXTERNAL>::FT_MulDiv
+0x196b0	1343	ok	<EXTERNAL>::QImage::QImage
+0x196bc	1350	ok	<EXTERNAL>::QBlittablePlatformPixmap::blittable
+0x196c8	1357	ok	<EXTERNAL>::FT_Outline_Translate
+0x196d4	1364	ok	<EXTERNAL>::QWindow::handle
+0x196e0	1371	ok	<EXTERNAL>::QFontEngine::alphaMapForGlyph
+0x196fc	1378	ok	QFontEngineFT::loadFlags
+0x19708	1385	ok	<EXTERNAL>::QFontEngine::QFontEngine
+0x19714	1392	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x19720	1399	ok	<EXTERNAL>::QPlatformCursorImage::set
+0x1973c	1407	ok	<EXTERNAL>::QThread::~QThread
+0x19748	1414	ok	<EXTERNAL>::FT_Vector_Transform
+0x19754	1421	ok	<EXTERNAL>::QDir::toNativeSeparators
+0x19760	1428	ok	<EXTERNAL>::__aeabi_uidiv
+0x1976c	1435	ok	<EXTERNAL>::QFileDevice::seek
+0x19778	1442	ok	<EXTERNAL>::__aeabi_idiv
+0x19788	1449	ok	QFontEngineFT::unlockFace
+0x19794	1456	ok	<EXTERNAL>::QCursor::pixmap
+0x197a0	1463	ok	<EXTERNAL>::QColor::red
+0x197ac	1470	ok	<EXTERNAL>::memcpy
+0x197bc	1479	ok	<EXTERNAL>::QBlittablePlatformPixmap::setBlittable
+0x197c8	1486	ok	<EXTERNAL>::__cxa_guard_release
+0x197d4	1493	ok	<EXTERNAL>::QDir::count
+0x197e0	1500	ok	<EXTERNAL>::QRegion::~QRegion
+0x197ec	1507	ok	<EXTERNAL>::QEventDispatcherUNIX::~QEventDispatcherUNIX
+0x197f8	1514	ok	<EXTERNAL>::QByteArray::operator=
+0x19804	1521	ok	<EXTERNAL>::strlen
+0x19810	1530	ok	QFontEngineFT::loadTransformedGlyphSet
+0x1981c	1537	ok	<EXTERNAL>::munmap
+0x19828	1546	ok	<EXTERNAL>::QPixmap::QPixmap
+0x19834	1553	ok	<EXTERNAL>::FT_Outline_Done
+0x19844	1560	ok	<EXTERNAL>::QArrayData::allocate
+0x19850	1567	ok	<EXTERNAL>::QUuid::toByteArray
+0x1985c	1574	ok	<EXTERNAL>::QPixmap::colorTable
+0x19868	1581	ok	<EXTERNAL>::qgetenv
+0x19874	1588	ok	<EXTERNAL>::FT_Done_FreeType
+0x19890	1595	ok	<EXTERNAL>::QWindowSystemInterface::handleExposeEvent
+0x198ac	1602	ok	<EXTERNAL>::FT_Stroker_New
+0x198b8	1609	ok	QFontEngineFT::~QFontEngineFT
+0x198c4	1616	ok	QFontEngineFT::QGlyphSet::clear
+0x198d0	1623	ok	<EXTERNAL>::QFontEngine::addOutlineToPath
+0x198dc	1630	ok	QFontEngineFT::initFromFontEngine
+0x198f8	1637	ok	<EXTERNAL>::QColor::green
+0x19914	1644	ok	<EXTERNAL>::QString::startsWith
+0x19920	1651	ok	<EXTERNAL>::FT_Set_Char_Size
+0x1992c	1658	ok	<EXTERNAL>::QTextStream::operator<<
+0x19938	1665	ok	<EXTERNAL>::qGlobalPostedEventsCount
+0x19944	1672	ok	<EXTERNAL>::QListData::prepend
+0x19950	1679	ok	QFontEngineFT::init
+0x1995c	1686	ok	<EXTERNAL>::strcmp
+0x19968	1695	ok	<EXTERNAL>::QFontEngine::alphaRGBMapForGlyph
+0x19974	1702	ok	<EXTERNAL>::FT_GlyphSlot_Oblique
+0x199a0	1709	ok	<EXTERNAL>::QPixmap::~QPixmap
+0x199ac	1716	ok	<EXTERNAL>::QObject::~QObject
+0x199b8	1723	ok	<EXTERNAL>::QString::compare
+0x199c4	1730	ok	<EXTERNAL>::DirectFBInit
+0x199d0	1737	ok	<EXTERNAL>::QTransform::type
+0x199dc	1744	ok	<EXTERNAL>::FT_New_Face
+0x199e8	1751	ok	<EXTERNAL>::memcmp
+0x199f4	1760	ok	<EXTERNAL>::QFontEngine::lockedAlphaMapForGlyph
+0x19a10	1767	ok	<EXTERNAL>::QByteArray::reallocData
+0x19a1c	1774	ok	<EXTERNAL>::QWindow::isTopLevel
+0x19a28	1781	ok	<EXTERNAL>::QWindowSystemInterface::handleNativeEvent
+0x19a34	1789	ok	<EXTERNAL>::QListData::detach_grow
+0x19a40	1796	ok	<EXTERNAL>::QListData::append
+0x19a4c	1803	ok	<EXTERNAL>::FT_Done_Face
+0x19a58	1810	ok	<EXTERNAL>::QByteArray::toInt
+0x19a64	1817	ok	<EXTERNAL>::QPainterPath::lineTo
+0x19a70	1824	ok	<EXTERNAL>::QByteArray::remove
+0x19a7c	1831	ok	<EXTERNAL>::qHash
+0x19a88	1838	ok	<EXTERNAL>::QDir::~QDir
+0x19aa0	1845	ok	<EXTERNAL>::QCursor::shape
+0x19aac	1852	ok	<EXTERNAL>::QThreadStorageData::set
+0x19ab8	1859	ok	<EXTERNAL>::QHashData::detach_helper
+0x19ac4	1868	ok	<EXTERNAL>::QDir::QDir
+0x19ad0	1875	ok	<EXTERNAL>::__cxa_finalize
+0x19adc	1882	ok	<EXTERNAL>::QWindowSystemInterface::handleMouseEvent
+0x19ae8	1889	ok	<EXTERNAL>::QFile::open
+0x19af4	1896	ok	<EXTERNAL>::QBlittablePlatformPixmap::QBlittablePlatformPixmap
+0x19b00	1903	ok	<EXTERNAL>::QRegion::rectCount
+0x19b0c	1910	ok	<EXTERNAL>::QPlatformScreen::QPlatformScreen
+0x19b18	1917	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x19b28	1924	ok	entry
+0x19b4c	1938	ok	FUN_00019b4c
+0x19b70	1945	ok	FUN_00019b70
+0x19b9c	1951	ok	FUN_00019b9c
+0x19bd0	1957	ok	_FINI_0
+0x19c10	1968	ok	_INIT_0
+0x19c68	1974	ok	qt_plugin_query_metadata
+0x19c74	1980	ok	qt_plugin_instance
+0x19d44	2009	ok	FUN_00019d44
+0x19d5c	2017	ok	FUN_00019d5c
+0x19d6e	2025	ok	FUN_00019d6e
+0x19d88	2040	ok	FUN_00019d88
+0x19da2	2052	ok	FUN_00019da2
+0x19dae	2059	ok	FUN_00019dae
+0x19e60	2097	ok	FUN_00019e60
+0x19e9c	2113	ok	FUN_00019e9c
+0x19eba	2124	ok	FUN_00019eba
+0x1a014	2195	ok	FUN_0001a014
+0x1a060	2213	ok	FUN_0001a060
+0x1a072	2221	ok	FUN_0001a072
+0x1a094	2234	ok	FUN_0001a094
+0x1a0be	2255	ok	FUN_0001a0be
+0x1a0c6	2267	ok	FUN_0001a0c6
+0x1a0d0	2279	ok	FUN_0001a0d0
+0x1a0e0	2291	ok	FUN_0001a0e0
+0x1a13e	2316	ok	FUN_0001a13e
+0x1a176	2333	ok	FUN_0001a176
+0x1a210	2367	ok	FUN_0001a210
+0x1a42c	2492	ok	FUN_0001a42c
+0x1a4ba	2534	ok	FUN_0001a4ba
+0x1a570	2579	ok	FUN_0001a570
+0x1a5a4	2605	ok	FUN_0001a5a4
+0x1a5ae	2617	ok	FUN_0001a5ae
+0x1a5b8	2629	ok	FUN_0001a5b8
+0x1a5e0	2639	ok	FUN_0001a5e0
+0x1a622	2647	ok	FUN_0001a622
+0x1a778	2754	ok	FUN_0001a778
+0x1a7b8	2772	ok	FUN_0001a7b8
+0x1a7f8	2781	ok	FUN_0001a7f8
+0x1a89c	2840	ok	FUN_0001a89c
+0x1a930	2894	ok	FUN_0001a930
+0x1acc4	2972	ok	FUN_0001acc4
+0x1acf4	2983	ok	FUN_0001acf4
+0x1ad06	2991	ok	FUN_0001ad06
+0x1ad80	3023	ok	FUN_0001ad80
+0x1ae10	3054	ok	FUN_0001ae10
+0x1ae28	3062	ok	FUN_0001ae28
+0x1ae3a	3070	ok	FUN_0001ae3a
+0x1ae7e	3085	ok	FUN_0001ae7e
+0x1aec2	3104	ok	FUN_0001aec2
+0x1aee0	3116	ok	FUN_0001aee0
+0x1aefa	3126	ok	FUN_0001aefa
+0x1af02	3138	ok	FUN_0001af02
+0x1af0c	3150	ok	FUN_0001af0c
+0x1afcc	3202	ok	FUN_0001afcc
+0x1b008	3221	ok	FUN_0001b008
+0x1b078	3244	ok	FUN_0001b078
+0x1b0a4	3268	ok	FUN_0001b0a4
+0x1b14c	3335	ok	FUN_0001b14c
+0x1b152	3341	ok	FUN_0001b152
+0x1b178	3355	ok	FUN_0001b178
+0x1b190	3370	ok	FUN_0001b190
+0x1b1b8	3393	ok	FUN_0001b1b8
+0x1b1fa	3428	ok	FUN_0001b1fa
+0x1b208	3434	ok	FUN_0001b208
+0x1b216	3442	ok	thunk_FUN_0001cde4
+0x1b21a	3448	ok	FUN_0001b21a
+0x1c0ba	4009	ok	FUN_0001c0ba
+0x1c0f8	4022	ok	FUN_0001c0f8
+0x1c112	4034	ok	FUN_0001c112
+0x1c158	4063	ok	FUN_0001c158
+0x1c214	4105	ok	FUN_0001c214
+0x1c268	4124	ok	FUN_0001c268
+0x1c272	4134	ok	FUN_0001c272
+0x1c2aa	4161	ok	FUN_0001c2aa
+0x1c2be	4172	ok	FUN_0001c2be
+0x1c2d2	4182	ok	FUN_0001c2d2
+0x1c312	4208	ok	FUN_0001c312
+0x1c36c	4235	ok	FUN_0001c36c
+0x1c44c	4290	ok	FUN_0001c44c
+0x1c490	4314	ok	FUN_0001c490
+0x1c530	4362	ok	FUN_0001c530
+0x1c5e8	4402	ok	FUN_0001c5e8
+0x1c67c	4434	ok	FUN_0001c67c
+0x1c758	4492	ok	FUN_0001c758
+0x1c788	4506	ok	FUN_0001c788
+0x1c7d8	4525	ok	FUN_0001c7d8
+0x1c81c	4554	ok	FUN_0001c81c
+0x1c83c	4568	ok	FUN_0001c83c
+0x1c8b0	4604	ok	FUN_0001c8b0
+0x1c8b8	4616	ok	FUN_0001c8b8
+0x1c8f8	4635	ok	FUN_0001c8f8
+0x1c940	4666	ok	FUN_0001c940
+0x1c990	4687	ok	FUN_0001c990
+0x1ca4e	4741	ok	FUN_0001ca4e
+0x1ca64	4752	ok	FUN_0001ca64
+0x1ca98	4762	ok	FUN_0001ca98
+0x1cb56	4770	ok	FUN_0001cb56
+0x1cb78	4781	ok	FUN_0001cb78
+0x1cb7c	4787	ok	FUN_0001cb7c
+0x1cba4	4801	ok	FUN_0001cba4
+0x1cbd8	4813	ok	FUN_0001cbd8
+0x1cbea	4821	ok	FUN_0001cbea
+0x1ccf8	4912	ok	FUN_0001ccf8
+0x1cddc	4956	ok	FUN_0001cddc
+0x1cde4	4968	ok	FUN_0001cde4
+0x1cde8	4974	ok	FUN_0001cde8
+0x1cf0c	5025	ok	FUN_0001cf0c
+0x1cf18	5037	ok	FUN_0001cf18
+0x1cf48	5049	ok	FUN_0001cf48
+0x1cfac	5057	ok	FUN_0001cfac
+0x1d010	5086	ok	FUN_0001d010
+0x1d04c	5094	ok	FUN_0001d04c
+0x1d064	5102	ok	FUN_0001d064
+0x1d076	5110	ok	FUN_0001d076
+0x1d08e	5121	ok	FUN_0001d08e
+0x1d314	5137	ok	FUN_0001d314
+0x1d5dc	5306	ok	FUN_0001d5dc
+0x1d7bc	5379	ok	FUN_0001d7bc
+0x1da7e	5530	ok	FUN_0001da7e
+0x1da98	5537	ok	FUN_0001da98
+0x1dab0	5545	ok	FUN_0001dab0
+0x1dac2	5553	ok	FUN_0001dac2
+0x1dae4	5571	ok	FUN_0001dae4
+0x1daf8	5578	ok	FUN_0001daf8
+0x1db0c	5585	ok	FUN_0001db0c
+0x1db2e	5598	ok	FUN_0001db2e
+0x1db48	5610	ok	FUN_0001db48
+0x1db62	5620	ok	FUN_0001db62
+0x1dba4	5640	ok	FUN_0001dba4
+0x1dbb8	5648	ok	FUN_0001dbb8
+0x1dbce	5660	ok	FUN_0001dbce
+0x1dc6c	5701	ok	FUN_0001dc6c
+0x1dca4	5721	ok	FUN_0001dca4
+0x1dd00	5750	ok	FUN_0001dd00
+0x1dd1c	5760	ok	QFontEngineFT::setDefaultHintStyle
+0x1dd22	5767	ok	QFontEngineFT::emSquareSize
+0x1dd3a	5783	ok	QFontEngineFT::synthesized
+0x1dd92	5803	ok	QFontEngineFT::ascent
+0x1dd98	5809	ok	QFontEngineFT::descent
+0x1dda0	5815	ok	QFontEngineFT::leading
+0x1ddb2	5821	ok	QFontEngineFT::maxCharWidth
+0x1ddc2	5831	ok	QFontEngineFT::minLeftBearing
+0x1dde6	5843	ok	QFontEngineFT::minRightBearing
+0x1de5c	5877	ok	QFontEngineFT::lineThickness
+0x1de62	5883	ok	QFontEngineFT::underlinePosition
+0x1de68	5889	ok	QFontEngineFT::boundingBox
+0x1de80	5896	ok	FUN_0001de80
+0x1dea0	5906	ok	QFontEngineFT::supportsTransformation
+0x1deb2	5915	ok	FUN_0001deb2
+0x1df4c	5957	ok	QFontEngineFT::glyphIndex
+0x1dff0	5989	ok	QFontEngineFT::getSfntTableData
+0x1dff8	6009	ok	FUN_0001dff8
+0x1e012	6019	ok	QFontEngineFT::stringToCMap
+0x1e17a	6122	ok	FUN_0001e17a
+0x1e224	6160	ok	FUN_0001e224
+0x1e238	6172	ok	FUN_0001e238
+0x1e24a	6186	ok	FUN_0001e24a
+0x1e294	6215	ok	FUN_0001e294
+0x1e2b8	6227	ok	FUN_0001e2b8
+0x1e404	6321	ok	FUN_0001e404
+0x1e540	6410	ok	FUN_0001e540
+0x1e96c	6618	ok	FUN_0001e96c
+0x1e9cc	6639	ok	QFontEngineFT::Glyph::~Glyph
+0x1e9dc	6648	ok	QFontEngineFT::loadFlags
+0x1ea4a	6696	ok	QFontEngineFT::shouldUseDesignMetrics
+0x1ea6c	6711	ok	QFontEngineFT::lockFace
+0x1eb20	6761	ok	QFontEngineFT::unlockFace
+0x1eb2c	6768	ok	QFontEngineFT::getUnscaledGlyph
+0x1ebba	6812	ok	QFontEngineFT::addGlyphsToPath
+0x1ec3c	6839	ok	QFontEngineFT::glyphCount
+0x1ec58	6857	ok	QFontEngineFT::getPointInOutline
+0x1ecb0	6876	ok	QFontEngineFT::unlockAlphaMapForGlyph
+0x1ecd4	6892	ok	QFontEngineFT::non_locked_face
+0x1ecdc	6898	ok	QFontEngineFT::QGlyphSet::QGlyphSet
+0x1ed24	6912	ok	FUN_0001ed24
+0x1ed56	6919	ok	QFontEngineFT::faceId
+0x1ed66	6926	ok	QFontEngineFT::properties
+0x1edcc	6952	ok	QFontEngineFT::init
+0x1f088	7111	ok	QFontEngineFT::initFromFontEngine
+0x1f12c	7139	ok	QFontEngineFT::QGlyphSet::clear
+0x1f1c0	7187	ok	QFontEngineFT::QGlyphSet::~QGlyphSet
+0x1f1d4	7195	ok	FUN_0001f1d4
+0x1f20c	7216	ok	FUN_0001f20c
+0x1f280	7251	ok	FUN_0001f280
+0x1f332	7298	ok	QFontEngineFT::~QFontEngineFT
+0x1f384	7317	ok	QFontEngineFT::~QFontEngineFT
+0x1f396	7325	ok	QFontEngineFT::QGlyphSet::setGlyph
+0x1f3cc	7348	ok	QFontEngineFT::loadGlyph
+0x1ffd0	8053	ok	QFontEngineFT::loadGlyphs
+0x2008c	8104	ok	QFontEngineFT::recalcAdvances
+0x20190	8185	ok	QFontEngineFT::boundingBox
+0x20360	8292	ok	QFontEngineFT::boundingBox
+0x20448	8349	ok	QFontEngineFT::loadGlyphFor
+0x20472	8370	ok	QFontEngineFT::QGlyphSet::removeGlyphFromCache
+0x20500	8424	ok	QFontEngineFT::removeGlyphFromCache
+0x20508	8431	ok	FUN_00020508
+0x206d4	8463	ok	QFontEngineFT::loadTransformedGlyphSet
+0x206fe	8543	ok	QFontEngineFT::alphaMapBoundingBox
+0x20934	8671	ok	FUN_00020934
+0x20bcc	8814	ok	QFontEngineFT::init
+0x20c08	8829	ok	QFontEngineFT::QFontEngineFT
+0x20e74	8959	ok	QFontEngineFT::cloneWithSize
+0x20ef8	9000	ok	QFontEngineFT::xHeight
+0x20f4a	9019	ok	QFontEngineFT::averageCharWidth
+0x20f9c	9038	ok	QFontEngineFT::doKerning
+0x21008	9068	ok	QFontEngineFT::addOutlineToPath
+0x210e8	9117	ok	QFontEngineFT::lockedAlphaMapForGlyph
+0x2134c	9256	ok	QFontEngineFT::alphaMapForGlyph
+0x214b8	9347	ok	QFontEngineFT::alphaRGBMapForGlyph
+0x215aa	9390	ok	FUN_000215aa
+0x215e2	9413	ok	FUN_000215e2
+0x21600	9419	ok	FUN_00021600
+0x21650	9442	ok	FUN_00021650
+0x2166a	9457	ok	FUN_0002166a
+0x2168c	9469	ok	FUN_0002168c
+0x216ac	9482	ok	FUN_000216ac
+0x21700	9507	ok	FUN_00021700
+0x21730	9519	ok	FUN_00021730
+0x21760	9531	ok	FUN_00021760
+0x2177a	9543	ok	FUN_0002177a
+0x217d6	9572	ok	FUN_000217d6
+0x21810	9597	ok	FUN_00021810
+0x21860	9616	ok	FUN_00021860
+0x21876	9627	ok	FUN_00021876
+0x21922	9680	ok	FUN_00021922
+0x219a0	9717	ok	FUN_000219a0
+0x219c2	9729	ok	FUN_000219c2
+0x219d8	9740	ok	FUN_000219d8
+0x219e4	9747	ok	FUN_000219e4
+0x21a1c	9766	ok	FUN_00021a1c
+0x21a80	9798	ok	FUN_00021a80
+0x21ad0	9817	ok	FUN_00021ad0
+0x21b50	9855	ok	FUN_00021b50
+0x21b72	9869	ok	FUN_00021b72
+0x21bbc	9893	ok	FUN_00021bbc
+0x21bd6	9901	ok	FUN_00021bd6
+0x21bee	9908	ok	FUN_00021bee
+0x21c66	9937	ok	FUN_00021c66
+0x21cc8	9968	ok	FUN_00021cc8
+0x21cf8	9986	ok	FUN_00021cf8
+0x21d18	9994	ok	FUN_00021d18
+0x21d38	10002	ok	FUN_00021d38
+0x21de0	10010	ok	_DT_FINI
+0x35000		external	<EXTERNAL>::FT_Stroker_Export
+0x35004		external	<EXTERNAL>::FT_New_Memory_Face
+0x3500c		external	<EXTERNAL>::QThread::event
+0x35010		external	<EXTERNAL>::FT_Matrix_Multiply
+0x35018		external	<EXTERNAL>::QSupportedWritingSystems::~QSupportedWritingSystems
+0x3501c		external	<EXTERNAL>::QImage::bits
+0x35020		external	<EXTERNAL>::QPlatformFontDatabase::registerFont
+0x35024		external	<EXTERNAL>::QBlittablePlatformPixmap::toImage
+0x35028		external	<EXTERNAL>::QFileDevice::close
+0x3502c		external	<EXTERNAL>::QWindowSystemInterface::handleEnterEvent
+0x35030		external	<EXTERNAL>::QPlatformFontDatabase::~QPlatformFontDatabase
+0x35034		external	<EXTERNAL>::QIODevice::read
+0x35038		external	<EXTERNAL>::QWindow::isVisible
+0x3503c		external	<EXTERNAL>::FT_Load_Sfnt_Table
+0x35040		external	<EXTERNAL>::QImage::copy
+0x35044		external	<EXTERNAL>::QString::toLocal8Bit_helper
+0x35048		external	<EXTERNAL>::QPlatformIntegration::possibleKeys
+0x3504c		external	<EXTERNAL>::QImage::QImage
+0x35050		external	<EXTERNAL>::QPlatformIntegration::createPlatformTheme
+0x35054		external	<EXTERNAL>::QEventDispatcherUNIX::qt_metacast
+0x35058		external	<EXTERNAL>::QCursor::hotSpot
+0x3505c		external	<EXTERNAL>::QString::toUtf8_helper
+0x35060		external	<EXTERNAL>::QPlatformWindow::startSystemResize
+0x35064		external	<EXTERNAL>::FT_Stroker_GetCounts
+0x3506c		external	<EXTERNAL>::QObject::eventFilter
+0x35070		external	<EXTERNAL>::qt_fontdata_from_index
+0x35074		external	<EXTERNAL>::QObject::childEvent
+0x35078		external	<EXTERNAL>::QPlatformWindow::devicePixelRatio
+0x3507c		external	<EXTERNAL>::QPlatformScreen::virtualSiblings
+0x35080		external	<EXTERNAL>::QFontEngine::loadKerningPairs
+0x35084		external	<EXTERNAL>::QWindow::screen
+0x35088		external	<EXTERNAL>::QPlatformIntegration::createPlatformSharedGraphicsCache
+0x3508c		external	<EXTERNAL>::QHashData::allocateNode
+0x35090		external	<EXTERNAL>::QBlittablePlatformPixmap::resize
+0x35094		external	<EXTERNAL>::free
+0x35098		external	<EXTERNAL>::QPlatformScreen::nativeOrientation
+0x3509c		external	<EXTERNAL>::QPlatformScreen::topLevelAt
+0x350a0		external	<EXTERNAL>::QPlatformFontDatabase::standardSizes
+0x350a4		external	<EXTERNAL>::QPlatformBackingStore::endPaint
+0x350a8		external	<EXTERNAL>::QPlatformPixmap::transformed
+0x350ac		external	<EXTERNAL>::QPlatformWindow::setWindowTitle
+0x350b0		external	<EXTERNAL>::QPlatformIntegration::initialize
+0x350b4		external	<EXTERNAL>::QObject::qt_metacall
+0x350b8		external	<EXTERNAL>::QBlittablePlatformPixmap::setDevicePixelRatio
+0x350bc		external	<EXTERNAL>::FT_Load_Glyph
+0x350c0		external	<EXTERNAL>::QFontEngine::harfbuzzFace
+0x350c4		external	<EXTERNAL>::QVariant::toInt
+0x350c8		external	<EXTERNAL>::QWindow::geometry
+0x350cc		external	<EXTERNAL>::QPixmap::handle
+0x350d0		external	<EXTERNAL>::FT_Stroker_ParseOutline
+0x350d4		external	<EXTERNAL>::QBlittable::unlock
+0x350d8		external	<EXTERNAL>::QPlatformWindow::QPlatformWindow
+0x350dc		external	<EXTERNAL>::QMutex::QMutex
+0x350e0		external	<EXTERNAL>::QPlatformCursorImage::set
+0x350e4		external	<EXTERNAL>::QString::reallocData
+0x350e8		external	<EXTERNAL>::FT_Stroker_Done
+0x350ec		external	<EXTERNAL>::QFileInfo::QFileInfo
+0x350f0		external	<EXTERNAL>::__aeabi_uidivmod
+0x350f4		external	<EXTERNAL>::QDir::operator[]
+0x350f8		external	<EXTERNAL>::QSupportedWritingSystems::setSupported
+0x350fc		external	<EXTERNAL>::FT_Set_Transform
+0x35100		external	<EXTERNAL>::QPlatformWindow::setGeometry
+0x35104		external	<EXTERNAL>::operator.delete[]
+0x35108		external	<EXTERNAL>::operator.new[]
+0x35110		external	<EXTERNAL>::QMessageLogger::debug
+0x35114		external	<EXTERNAL>::QPlatformScreen::logicalDpi
+0x35118		external	<EXTERNAL>::QWindowSystemInterface::handleKeyEvent
+0x3511c		external	<EXTERNAL>::QThread::qt_metacast
+0x35120		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x35124		external	<EXTERNAL>::QThread::qt_metacall
+0x35128		external	<EXTERNAL>::QFontEngine::averageCharWidth
+0x3512c		external	<EXTERNAL>::QImage::~QImage
+0x35130		external	<EXTERNAL>::QBlittablePlatformPixmap::fill
+0x35134		external	<EXTERNAL>::QSupportedWritingSystems::operator=
+0x35138		external	<EXTERNAL>::QObject::disconnectNotify
+0x3513c		external	<EXTERNAL>::QPixmap::fromImage
+0x35140		external	<EXTERNAL>::QRegion::boundingRect
+0x35144		external	<EXTERNAL>::exit
+0x35148		external	<EXTERNAL>::QRegion::QRegion
+0x3514c		external	<EXTERNAL>::printf
+0x35150		external	<EXTERNAL>::QString::toInt
+0x35154		external	<EXTERNAL>::QRegion::isEmpty
+0x35158		external	<EXTERNAL>::qstrdup
+0x35160		external	<EXTERNAL>::QColor::alpha
+0x35164		external	<EXTERNAL>::QWindowSystemInterface::windowSystemEventsQueued
+0x35168		external	<EXTERNAL>::QEventDispatcherUNIX::registerTimer
+0x3516c		external	<EXTERNAL>::QPlatformScreen::orientation
+0x35170		external	<EXTERNAL>::FT_Outline_Transform
+0x35174		external	<EXTERNAL>::FT_Get_Postscript_Name
+0x35178		external	<EXTERNAL>::QMessageLogger::warning
+0x3517c		external	<EXTERNAL>::QListData::detach
+0x35180		external	<EXTERNAL>::QThreadStorageData::get
+0x35184		external	<EXTERNAL>::QPlatformFontDatabase::resolveFontFamilyAlias
+0x35188		external	<EXTERNAL>::puts
+0x3518c		external	<EXTERNAL>::QHashData::freeNode
+0x35190		external	<EXTERNAL>::QTextStream::operator<<
+0x35194		external	<EXTERNAL>::QString::fromLocal8Bit_helper
+0x35198		external	<EXTERNAL>::QCoreApplication::arguments
+0x3519c		external	<EXTERNAL>::QByteArray::operator=
+0x351a0		external	<EXTERNAL>::QBlittable::QBlittable
+0x351a4		external	<EXTERNAL>::QPlatformIntegration::themeNames
+0x351ac		external	<EXTERNAL>::QPlatformFontDatabase::fontDir
+0x351b0		external	<EXTERNAL>::QBlittablePlatformPixmap::~QBlittablePlatformPixmap
+0x351b4		external	<EXTERNAL>::QVariant::~QVariant
+0x351b8		external	<EXTERNAL>::QFile::~QFile
+0x351bc		external	<EXTERNAL>::QPlatformCursor::QPlatformCursor
+0x351c0		external	<EXTERNAL>::QPlatformIntegration::createImagePaintEngine
+0x351c4		external	<EXTERNAL>::QString::indexOf
+0x351c8		external	<EXTERNAL>::QTransform::translate
+0x351cc		external	<EXTERNAL>::QPlatformIntegration::styleHint
+0x351d0		external	<EXTERNAL>::QMessageLogger::fatal
+0x351d4		external	<EXTERNAL>::QPlatformFontDatabase::populateFamily
+0x351d8		external	<EXTERNAL>::QMessageLogger::debug
+0x351dc		external	<EXTERNAL>::QPlatformFontDatabase::fontsAlwaysScalable
+0x351e0		external	<EXTERNAL>::QImage::QImage
+0x351e4		external	<EXTERNAL>::DirectFBCreate
+0x351e8		external	<EXTERNAL>::QObject::customEvent
+0x351ec		external	<EXTERNAL>::QPlatformScreen::setOrientationUpdateMask
+0x351f0		external	<EXTERNAL>::operator.delete
+0x351f4		external	<EXTERNAL>::QThreadStorageData::QThreadStorageData
+0x351f8		external	<EXTERNAL>::QBlittablePlatformPixmap::hasAlphaChannel
+0x351fc		external	<EXTERNAL>::QPlatformWindow::setFrameStrutEventsEnabled
+0x35200		external	<EXTERNAL>::QFileInfo::isNativePath
+0x35204		external	<EXTERNAL>::QPlatformWindow::normalGeometry
+0x35208		external	<EXTERNAL>::QPlatformPixmap::fromData
+0x3520c		external	<EXTERNAL>::FT_Get_PS_Font_Info
+0x35210		external	<EXTERNAL>::putchar
+0x35214		external	<EXTERNAL>::memset
+0x35218		external	<EXTERNAL>::__aeabi_atexit
+0x35220		external	<EXTERNAL>::QPlatformIntegration::accessibility
+0x35224		external	<EXTERNAL>::FT_Init_FreeType
+0x35228		external	<EXTERNAL>::QString::QString
+0x3522c		external	<EXTERNAL>::FT_GlyphSlot_Embolden
+0x35230		external	<EXTERNAL>::FT_Outline_Render
+0x35234		external	<EXTERNAL>::QPlatformWindow::mapToGlobal
+0x35238		external	<EXTERNAL>::QTransform::QTransform
+0x3523c		external	<EXTERNAL>::QFontEngine::~QFontEngine
+0x35240		external	<EXTERNAL>::QPlatformPixmap::scroll
+0x35244		external	<EXTERNAL>::QPlatformBackingStore::QPlatformBackingStore
+0x35248		external	<EXTERNAL>::QFile::exists
+0x3524c		external	<EXTERNAL>::QPlatformScreen::~QPlatformScreen
+0x35250		external	<EXTERNAL>::QObject::timerEvent
+0x35254		external	<EXTERNAL>::QArrayData::deallocate
+0x35258		external	<EXTERNAL>::close
+0x3525c		external	<EXTERNAL>::QTextStream::~QTextStream
+0x35260		external	<EXTERNAL>::QPlatformFontDatabase::writingSystemsFromTrueTypeBits
+0x35264		external	<EXTERNAL>::QThreadStorageData::~QThreadStorageData
+0x35268		external	<EXTERNAL>::QPixmap::setColorTable
+0x3526c		external	<EXTERNAL>::QHashData::rehash
+0x35270		external	<EXTERNAL>::QPixmap::QPixmap
+0x35274		external	<EXTERNAL>::FT_Get_Char_Index
+0x3527c		external	<EXTERNAL>::QThread::QThread
+0x35280		external	<EXTERNAL>::QPlatformIntegration::nativeInterface
+0x35284		external	<EXTERNAL>::QIODevice::readAll
+0x35288		external	<EXTERNAL>::QHashData::nextNode
+0x35290		external	<EXTERNAL>::QPlatformPixmap::fromFile
+0x35294		external	<EXTERNAL>::QFontEngine::alphaMapForGlyph
+0x35298		external	<EXTERNAL>::QDir::absoluteFilePath
+0x3529c		external	<EXTERNAL>::QPlatformIntegration::createPlatformOffscreenSurface
+0x352a0		external	<EXTERNAL>::FT_Select_Size
+0x352a4		external	<EXTERNAL>::QString::resize
+0x352a8		external	<EXTERNAL>::QPlatformWindow::setMask
+0x352ac		external	<EXTERNAL>::QPlatformBackingStore::~QPlatformBackingStore
+0x352b0		external	<EXTERNAL>::QPlatformPixmap::createCompatiblePlatformPixmap
+0x352b4		external	<EXTERNAL>::QPlatformWindow::setWindowModified
+0x352b8		external	<EXTERNAL>::FT_Outline_Get_Bitmap
+0x352bc		external	<EXTERNAL>::QScreen::handle
+0x352c0		external	<EXTERNAL>::QPlatformWindow::window
+0x352c4		external	<EXTERNAL>::QWindowSystemInterface::handleWindowActivated
+0x352c8		external	<EXTERNAL>::QEventDispatcherUNIX::unregisterTimers
+0x352cc		external	<EXTERNAL>::QPlatformScreen::pageFlipper
+0x352d0		external	<EXTERNAL>::QPlatformWindow::isActive
+0x352d4		external	<EXTERNAL>::QPlatformIntegration::drag
+0x352d8		external	<EXTERNAL>::QPlatformIntegrationPlugin::QPlatformIntegrationPlugin
+0x352dc		external	<EXTERNAL>::QRegion::rects
+0x352e0		external	<EXTERNAL>::QPlatformWindow::~QPlatformWindow
+0x352e4		external	<EXTERNAL>::QPlatformIntegration::queryKeyboardModifiers
+0x352e8		external	<EXTERNAL>::QFontEngine::getGlyphBearings
+0x352ec		external	<EXTERNAL>::system
+0x352f0		external	<EXTERNAL>::FT_Outline_New
+0x352f4		external	<EXTERNAL>::DirectFBError
+0x352f8		external	<EXTERNAL>::QFontEngine::hasUnreliableGlyphOutline
+0x352fc		external	<EXTERNAL>::mmap
+0x35300		external	<EXTERNAL>::QEventDispatcherUNIX::processEvents
+0x35304		external	<EXTERNAL>::qt_addBitmapToPath
+0x35308		external	<EXTERNAL>::QString::chop
+0x3530c		external	<EXTERNAL>::QEventDispatcherUNIX::registerSocketNotifier
+0x35310		external	<EXTERNAL>::QFileDevice::pos
+0x35314		external	<EXTERNAL>::qt_message_output
+0x35318		external	<EXTERNAL>::QBlittablePlatformPixmap::metric
+0x3531c		external	<EXTERNAL>::QPlatformWindow::frameMargins
+0x35320		external	<EXTERNAL>::QPlatformFontDatabase::invalidate
+0x35324		external	<EXTERNAL>::QByteArray::startsWith
+0x35328		external	<EXTERNAL>::QWindowSystemInterface::sendWindowSystemEvents
+0x3532c		external	<EXTERNAL>::QPlatformWindow::requestActivateWindow
+0x35330		external	<EXTERNAL>::QAbstractEventDispatcher::closingDown
+0x35334		external	<EXTERNAL>::QImage::scanLine
+0x35338		external	<EXTERNAL>::open
+0x3533c		external	<EXTERNAL>::QColor::blue
+0x35340		external	<EXTERNAL>::DirectFBErrorFatal
+0x35344		external	<EXTERNAL>::QObject::metaObject
+0x3534c		external	<EXTERNAL>::QPlatformScreen::grabWindow
+0x35350		external	<EXTERNAL>::QString::fromLatin1_helper
+0x35354		external	<EXTERNAL>::QWindowSystemInterface::handleLeaveEvent
+0x35358		external	<EXTERNAL>::QSupportedWritingSystems::QSupportedWritingSystems
+0x3535c		external	<EXTERNAL>::QWindowSystemInterface::handleWheelEvent
+0x35360		external	<EXTERNAL>::QThread::wait
+0x35364		external	<EXTERNAL>::QPainterPath::moveTo
+0x35368		external	<EXTERNAL>::QBlittablePlatformPixmap::devicePixelRatio
+0x3536c		external	<EXTERNAL>::QTextStream::operator<<
+0x35370		external	<EXTERNAL>::FT_Stroker_Set
+0x35374		external	<EXTERNAL>::QPlatformIntegration::hasCapability
+0x3537c		external	<EXTERNAL>::getpagesize
+0x35380		external	<EXTERNAL>::QPlatformIntegration::sync
+0x35384		external	<EXTERNAL>::QPlatformScreen::refreshRate
+0x35388		external	<EXTERNAL>::QCoreApplication::sendPostedEvents
+0x3538c		external	<EXTERNAL>::QFontEngine::getGlyphPositions
+0x35390		external	<EXTERNAL>::QPlatformWindow::windowEvent
+0x35398		external	<EXTERNAL>::QEventDispatcherUNIX::QEventDispatcherUNIX
+0x3539c		external	<EXTERNAL>::QPlatformIntegrationPlugin::~QPlatformIntegrationPlugin
+0x353a0		external	<EXTERNAL>::QDir::refresh
+0x353a4		external	<EXTERNAL>::QFontEngine::convertToPostscriptFontFamilyName
+0x353a8		external	<EXTERNAL>::QPlatformWindow::isExposed
+0x353ac		external	<EXTERNAL>::QImage::setColorTable
+0x353b0		external	<EXTERNAL>::QPainterPath::cubicTo
+0x353b4		external	<EXTERNAL>::FT_Set_Charmap
+0x353b8		external	<EXTERNAL>::QPlatformWindow::mapFromGlobal
+0x353bc		external	<EXTERNAL>::QPainterPath::closeSubpath
+0x353c0		external	<EXTERNAL>::QRasterPlatformPixmap::QRasterPlatformPixmap
+0x353c4		external	<EXTERNAL>::QPlatformWindow::setWindowFilePath
+0x353c8		external	<EXTERNAL>::QPlatformFontDatabase::fontEngineMulti
+0x353cc		external	<EXTERNAL>::QEventDispatcherUNIX::wakeUp
+0x353d0		external	<EXTERNAL>::QEventDispatcherUNIX::unregisterSocketNotifier
+0x353d4		external	<EXTERNAL>::QListData::move
+0x353d8		external	<EXTERNAL>::QByteArray::append
+0x353dc		external	<EXTERNAL>::QMutex::~QMutex
+0x353e0		external	<EXTERNAL>::__cxa_guard_acquire
+0x353e4		external	<EXTERNAL>::sqrtf
+0x353e8		external	<EXTERNAL>::QFileInfo::~QFileInfo
+0x353ec		external	<EXTERNAL>::QIODevice::read
+0x353f0		external	<EXTERNAL>::QPlatformPixmap::toImage
+0x353f4		external	<EXTERNAL>::FT_Outline_Get_CBox
+0x353f8		external	<EXTERNAL>::QPlatformIntegration::services
+0x353fc		external	<EXTERNAL>::FT_Get_Sfnt_Table
+0x35400		external	<EXTERNAL>::QEventDispatcherUNIX::qt_metacall
+0x35404		external	<EXTERNAL>::QWindowSystemInterface::handleGeometryChange
+0x35408		external	<EXTERNAL>::QPaintDevice::QPaintDevice
+0x3540c		external	<EXTERNAL>::QFile::QFile
+0x35410		external	<EXTERNAL>::QPlatformWindow::isAlertState
+0x35414		external	<EXTERNAL>::QString::operator=
+0x35418		external	<EXTERNAL>::QPlatformBackingStore::beginPaint
+0x3541c		external	<EXTERNAL>::operator.new
+0x35420		external	<EXTERNAL>::QListData::dispose
+0x35424		external	<EXTERNAL>::QVariant::QVariant
+0x35428		external	<EXTERNAL>::QPlatformWindow::isEmbedded
+0x3542c		external	<EXTERNAL>::QEventDispatcherUNIX::select
+0x35430		external	<EXTERNAL>::QFontEngine::alphaMapForGlyph
+0x35434		external	<EXTERNAL>::hex
+0x35438		external	<EXTERNAL>::QUuid::createUuid
+0x3543c		external	<EXTERNAL>::QHashData::free_helper
+0x35440		external	<EXTERNAL>::QBlittable::~QBlittable
+0x35444		external	<EXTERNAL>::QDir::setNameFilters
+0x35448		external	<EXTERNAL>::QPlatformFontDatabase::isPrivateFontFamily
+0x3544c		external	<EXTERNAL>::QPlatformIntegration::defaultWindowState
+0x35450		external	<EXTERNAL>::QFontEngine::subPixelPositionForX
+0x35454		external	<EXTERNAL>::QString::endsWith
+0x35458		external	<EXTERNAL>::QMutex::lock
+0x3545c		external	<EXTERNAL>::FT_MulDiv
+0x35460		external	<EXTERNAL>::QImage::QImage
+0x35464		external	<EXTERNAL>::QBlittablePlatformPixmap::blittable
+0x35468		external	<EXTERNAL>::QFontEngine::canRender
+0x3546c		external	<EXTERNAL>::FT_Outline_Translate
+0x35470		external	<EXTERNAL>::QWindow::handle
+0x35478		external	<EXTERNAL>::QFontEngine::alphaMapForGlyph
+0x35480		external	<EXTERNAL>::QThread::start
+0x35484		external	<EXTERNAL>::QPlatformWindow::frameStrutEventsEnabled
+0x35488		external	<EXTERNAL>::QPlatformWindow::handleContentOrientationChange
+0x35490		external	<EXTERNAL>::QFontEngine::QFontEngine
+0x35494		external	<EXTERNAL>::QString::fromUtf8_helper
+0x35498		external	<EXTERNAL>::QPlatformWindow::geometry
+0x3549c		external	<EXTERNAL>::QPlatformWindow::setWindowIcon
+0x354a0		external	<EXTERNAL>::QBlittablePlatformPixmap::fromImage
+0x354a4		external	<EXTERNAL>::QPlatformCursorImage::set
+0x354a8		external	<EXTERNAL>::QFontEngine::doKerning
+0x354b0		external	<EXTERNAL>::QPlatformWindow::setWindowState
+0x354b4		external	<EXTERNAL>::QThread::~QThread
+0x354b8		external	<EXTERNAL>::FT_Vector_Transform
+0x354bc		external	<EXTERNAL>::QDir::toNativeSeparators
+0x354c0		external	<EXTERNAL>::__aeabi_uidiv
+0x354c4		external	<EXTERNAL>::QFileDevice::seek
+0x354c8		external	<EXTERNAL>::__aeabi_idiv
+0x354cc		external	<EXTERNAL>::QCursor::pixmap
+0x354d4		external	<EXTERNAL>::QColor::red
+0x354d8		external	<EXTERNAL>::memcpy
+0x354dc		external	<EXTERNAL>::QPlatformWindow::format
+0x354e0		external	<EXTERNAL>::QBlittablePlatformPixmap::setBlittable
+0x354e4		external	<EXTERNAL>::__cxa_guard_release
+0x354e8		external	<EXTERNAL>::QDir::count
+0x354ec		external	<EXTERNAL>::QObject::qt_metacast
+0x354f0		external	<EXTERNAL>::QRegion::~QRegion
+0x354f4		external	<EXTERNAL>::QEventDispatcherUNIX::~QEventDispatcherUNIX
+0x354f8		external	<EXTERNAL>::QByteArray::operator=
+0x354fc		external	<EXTERNAL>::strlen
+0x35500		external	<EXTERNAL>::QPlatformWindow::propagateSizeHints
+0x35504		external	<EXTERNAL>::munmap
+0x35508		external	<EXTERNAL>::QPixmap::QPixmap
+0x3550c		external	<EXTERNAL>::FT_Outline_Done
+0x35510		external	<EXTERNAL>::QArrayData::allocate
+0x35514		external	<EXTERNAL>::QUuid::toByteArray
+0x35518		external	<EXTERNAL>::QPixmap::colorTable
+0x3551c		external	<EXTERNAL>::qgetenv
+0x35524		external	<EXTERNAL>::FT_Done_FreeType
+0x35528		external	<EXTERNAL>::QFontEngine::xHeight
+0x35530		external	<EXTERNAL>::QPlatformIntegration::createPlatformSessionManager
+0x35534		external	<EXTERNAL>::QWindowSystemInterface::handleExposeEvent
+0x35538		external	<EXTERNAL>::QPlatformIntegrationPlugin::qt_metacall
+0x3553c		external	<EXTERNAL>::FT_Stroker_New
+0x35540		external	<EXTERNAL>::QPlatformWindow::setAlertState
+0x35544		external	<EXTERNAL>::QPlatformCursor::pos
+0x35548		external	<EXTERNAL>::QFontEngine::addOutlineToPath
+0x3554c		external	<EXTERNAL>::QMutex::unlock
+0x35550		external	<EXTERNAL>::QColor::green
+0x35554		external	<EXTERNAL>::QPlatformWindow::setParent
+0x35558		external	<EXTERNAL>::QPlatformIntegrationPlugin::qt_metacast
+0x3555c		external	<EXTERNAL>::QString::startsWith
+0x35560		external	<EXTERNAL>::FT_Set_Char_Size
+0x35564		external	<EXTERNAL>::QTextStream::operator<<
+0x35568		external	<EXTERNAL>::QFontEngine::bitmapForGlyph
+0x3556c		external	<EXTERNAL>::qGlobalPostedEventsCount
+0x35570		external	<EXTERNAL>::QListData::prepend
+0x35578		external	<EXTERNAL>::strcmp
+0x3557c		external	<EXTERNAL>::QPlatformFontDatabase::defaultFont
+0x35580		external	<EXTERNAL>::QPlatformScreen::devicePixelRatio
+0x35584		external	<EXTERNAL>::QFontEngine::alphaRGBMapForGlyph
+0x35588		external	<EXTERNAL>::FT_GlyphSlot_Oblique
+0x3558c		external	<EXTERNAL>::QPlatformIntegration::inputContext
+0x35590		external	<EXTERNAL>::QWindowSystemInterface::handleCloseEvent
+0x35594		external	<EXTERNAL>::QPixmap::~QPixmap
+0x35598		external	<EXTERNAL>::QObject::~QObject
+0x3559c		external	<EXTERNAL>::QEventDispatcherUNIX::remainingTime
+0x355a0		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x355a4		external	<EXTERNAL>::QString::compare
+0x355a8		external	<EXTERNAL>::DirectFBInit
+0x355ac		external	<EXTERNAL>::QTransform::type
+0x355b0		external	<EXTERNAL>::FT_New_Face
+0x355b4		external	<EXTERNAL>::memcmp
+0x355b8		external	<EXTERNAL>::QFontEngine::lockedAlphaMapForGlyph
+0x355bc		external	<EXTERNAL>::QAbstractEventDispatcher::startingUp
+0x355c4		external	<EXTERNAL>::QObject::connectNotify
+0x355c8		external	<EXTERNAL>::QPlatformIntegration::screenAdded
+0x355cc		external	<EXTERNAL>::QPlatformPixmap::copy
+0x355d0		external	<EXTERNAL>::QEventDispatcherUNIX::interrupt
+0x355d4		external	<EXTERNAL>::QByteArray::reallocData
+0x355d8		external	<EXTERNAL>::QWindow::isTopLevel
+0x355dc		external	<EXTERNAL>::QBlittablePlatformPixmap::buffer
+0x355e0		external	<EXTERNAL>::QObject::event
+0x355e4		external	<EXTERNAL>::QWindowSystemInterface::handleNativeEvent
+0x355e8		external	<EXTERNAL>::QListData::detach_grow
+0x355ec		external	<EXTERNAL>::QListData::append
+0x355f0		external	<EXTERNAL>::FT_Done_Face
+0x355f4		external	<EXTERNAL>::QByteArray::toInt
+0x355f8		external	<EXTERNAL>::QPainterPath::lineTo
+0x355fc		external	<EXTERNAL>::QByteArray::remove
+0x35600		external	<EXTERNAL>::qHash
+0x35604		external	<EXTERNAL>::QPlatformCursor::setPos
+0x35608		external	<EXTERNAL>::QDir::~QDir
+0x3560c		external	<EXTERNAL>::__gmon_start__
+0x35610		external	<EXTERNAL>::QCursor::shape
+0x35614		external	<EXTERNAL>::QThreadStorageData::set
+0x35618		external	<EXTERNAL>::QHashData::detach_helper
+0x3561c		external	<EXTERNAL>::QDir::QDir
+0x35620		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x35624		external	<EXTERNAL>::__cxa_finalize
+0x35628		external	<EXTERNAL>::QWindowSystemInterface::handleMouseEvent
+0x3562c		external	<EXTERNAL>::QFile::open
+0x35630		external	<EXTERNAL>::QEventDispatcherUNIX::unregisterTimer
+0x35634		external	<EXTERNAL>::QEventDispatcherUNIX::registeredTimers
+0x35638		external	<EXTERNAL>::QBlittablePlatformPixmap::QBlittablePlatformPixmap
+0x3563c		external	<EXTERNAL>::QBlittablePlatformPixmap::paintEngine
+0x35640		external	<EXTERNAL>::QRegion::rectCount
+0x35648		external	<EXTERNAL>::QPlatformScreen::QPlatformScreen
+0x3564c		external	<EXTERNAL>::QPlatformWindow::invalidateSurface
+0x35650		external	<EXTERNAL>::QPlatformPixmap::fromImageReader
+0x35654		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x35658		external	<EXTERNAL>::QPlatformIntegrationPlugin::create

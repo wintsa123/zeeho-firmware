@@ -1,0 +1,1404 @@
+address	line	status	symbol
+0x41fe4d64	1	ok	_DT_INIT
+0x41fe4d84	8	ok	SpLockButton::setShowMode
+0x41fe4d90	15	ok	SpDisLabel::setDisplayMode
+0x41fe4d9c	22	ok	QList<QPixmap>::node_copy
+0x41fe4da8	30	ok	SpIconButton::longPressSlot
+0x41fe4db4	37	ok	SpMultipleButton::setNormalImage3
+0x41fe4dc0	44	ok	SpLockButton::setImageAlpha
+0x41fe4dcc	51	ok	QVector<unsigned_int>::~QVector
+0x41fe4ddc	58	ok	<EXTERNAL>::QWidget::mouseReleaseEvent
+0x41fe4de8	65	ok	<EXTERNAL>::QWidget::setGraphicsEffect
+0x41fe4e04	72	ok	SpHorStrButton::setDisablePixmap
+0x41fe4e10	79	ok	<EXTERNAL>::QFileDevice::close
+0x41fe4e1c	86	ok	SpSetupSlider::sliderHSize
+0x41fe4e28	93	ok	<EXTERNAL>::QDateTime::toString
+0x41fe4e34	100	ok	SpHomeIcon::itemPress
+0x41fe4e40	107	ok	SpDisLabel::holdMouseEvent
+0x41fe4e4c	114	ok	SpIconButton::btnPressed
+0x41fe4e5c	121	ok	SpLockButton::setDisableImage
+0x41fe4e68	128	ok	SpHorStrButton::clicked
+0x41fe4e74	135	ok	SpVerStrButton::pressPixmap
+0x41fe4e80	142	ok	<EXTERNAL>::QWidget::mouseMoveEvent
+0x41fe4e84	149	ok	<EXTERNAL>::QWidget::mouseMoveEvent
+0x41fe4e90	156	ok	SpLockButton::disableTextColor
+0x41fe4e9c	163	ok	SpIconButton::setImageAlpha
+0x41fe4eb8	170	ok	SpSetupSlider::maxValue
+0x41fe4ec8	177	ok	<EXTERNAL>::QWidget::update
+0x41fe4ed8	184	ok	<EXTERNAL>::QMetaObject::activate
+0x41fe4ee4	191	ok	<EXTERNAL>::QPainter::drawPixmap
+0x41fe4ef0	198	ok	SpIconButton::btnReleased
+0x41fe4efc	205	ok	SpMultipleButton::backgroundImage
+0x41fe4f18	212	ok	<EXTERNAL>::QTimer::start
+0x41fe4f24	219	ok	SpDisLabel::setPressBackgroundColor
+0x41fe4f30	226	ok	SpMultipleButton::normalImage3
+0x41fe4f3c	233	ok	SpDisLabel::isLock
+0x41fe4f48	240	ok	<EXTERNAL>::QString::remove
+0x41fe4f54	247	ok	SpTableList::useDefaultStyle
+0x41fe4f60	254	ok	<EXTERNAL>::QTimer::setInterval
+0x41fe4f6c	261	ok	<EXTERNAL>::QTableView::setShowGrid
+0x41fe4f78	268	ok	<EXTERNAL>::QGradient::setColorAt
+0x41fe4f84	275	ok	SpSetupSlider::setTouchPos
+0x41fe4f90	282	ok	<EXTERNAL>::QAbstractItemView::mouseMoveEvent
+0x41fe4f9c	289	ok	<EXTERNAL>::QFont::QFont
+0x41fe4fa8	296	ok	SpMultipleButton::setCurrentValue
+0x41fe4fb4	303	ok	SpSetupSlider::setCurrentValue
+0x41fe4fc0	310	ok	<EXTERNAL>::QDateTime::~QDateTime
+0x41fe4fcc	317	ok	SpVerStrButton::isDown
+0x41fe4fd8	324	ok	QPainter::drawPixmap
+0x41fe4fe4	331	ok	QRect::setSize
+0x41fe4ff0	338	ok	SpTableList::setTailFontSize
+0x41fe4ffc	345	ok	SpMultipleButton::currentValue
+0x41fe5008	352	ok	QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id
+0x41fe5014	359	ok	SpMultipleButton::normalImage0
+0x41fe5020	366	ok	SpMultipleButton::setNormalImage7
+0x41fe502c	373	ok	SpHorStrButton::buttonId
+0x41fe5038	380	ok	SpSetupSliderContainer::saveDataSlot
+0x41fe5044	387	ok	SpMultipleButton::totalValue
+0x41fe5060	394	ok	<EXTERNAL>::QVariant::toString
+0x41fe506c	401	ok	SpLockButton::setPressTextColor
+0x41fe5078	408	ok	SpLockButton::displayText
+0x41fe5084	415	ok	<EXTERNAL>::QPainter::drawImage
+0x41fe50a0	422	ok	SpLockButton::setDisableState
+0x41fe50ac	429	ok	SpHomeIcon::itemRelease
+0x41fe50b8	436	ok	SpSetupSlider::setCurrentYDeviation
+0x41fe50d4	443	ok	SpTableList::setHightColor
+0x41fe50e0	450	ok	SpMultipleButton::buttonId
+0x41fe50ec	457	ok	<EXTERNAL>::QVariant::toInt
+0x41fe50f8	464	ok	SpMultipleButton::normalImage4
+0x41fe5104	471	ok	<EXTERNAL>::QPainter::QPainter
+0x41fe5120	478	ok	<EXTERNAL>::__cxa_rethrow
+0x41fe512c	485	ok	QDebug::~QDebug
+0x41fe5138	492	ok	SpSetupSlider::setMaxValue
+0x41fe5144	499	ok	SpSetupSlider::setSliderYDeviation
+0x41fe5150	506	ok	<EXTERNAL>::QPainter::setCompositionMode
+0x41fe515c	513	ok	SpLockButton::pressTextColor
+0x41fe5168	520	ok	<EXTERNAL>::QAbstractItemView::setItemDelegate
+0x41fe5174	527	ok	QtPrivate::QVariantValueHelper<QPixmap>::metaType
+0x41fe5180	536	ok	SpSetupSlider::setTouchPos
+0x41fe5190	543	ok	SpTableList::itemClicked
+0x41fe519c	550	ok	SpHomeIcon::setFontColor
+0x41fe51a8	557	ok	<EXTERNAL>::__gxx_personality_v0
+0x41fe51b4	564	ok	SpSetupSliderContainer::valueChangeSig
+0x41fe51c0	571	ok	<EXTERNAL>::QAbstractSlider::maximum
+0x41fe51cc	578	ok	<EXTERNAL>::QAbstractSlider::minimum
+0x41fe51dc	585	ok	PlayButton::clicked
+0x41fe51e8	592	ok	SpTableList::itemHeight
+0x41fe51f4	599	ok	SpLockButton::normalImage
+0x41fe5200	606	ok	<EXTERNAL>::QFont::setPixelSize
+0x41fe520c	613	ok	SpLockButton::showMode
+0x41fe5218	620	ok	SpHomeIcon::setItemIndex
+0x41fe5224	627	ok	SpHomeIcon::setIconText
+0x41fe5230	634	ok	SpHorStrButton::setButtonId
+0x41fe523c	641	ok	QList<int>::QList
+0x41fe5248	648	ok	<EXTERNAL>::QDateTime::currentDateTime
+0x41fe5254	655	ok	SpMaskBackground::~SpMaskBackground
+0x41fe5260	662	ok	SpHorStrButton::setDisplayString
+0x41fe526c	669	ok	SpIconButton::setDisableAlpha
+0x41fe5278	676	ok	SpTableList::itemClicked
+0x41fe5284	683	ok	QString::clear
+0x41fe5290	690	ok	SpBackgroundImage::~SpBackgroundImage
+0x41fe529c	697	ok	SpSetupSlider::setItemID
+0x41fe52a8	704	ok	<EXTERNAL>::std::ios_base::Init::Init
+0x41fe52c4	711	ok	<EXTERNAL>::QPen::QPen
+0x41fe52d0	718	ok	<EXTERNAL>::QColor::QColor
+0x41fe52dc	725	ok	SpVerStrButton::normalColor
+0x41fe52e8	732	ok	<EXTERNAL>::QTableView::horizontalHeader
+0x41fe52f4	739	ok	<EXTERNAL>::QImage::~QImage
+0x41fe5300	746	ok	SpMultipleButton::disableState
+0x41fe530c	753	ok	<EXTERNAL>::QGraphicsOpacityEffect::QGraphicsOpacityEffect
+0x41fe5318	761	ok	SpIconButton::btnClicked
+0x41fe5324	768	ok	QList<QPointF>::~QList
+0x41fe5330	775	ok	<EXTERNAL>::QPainter::setFont
+0x41fe533c	782	ok	<EXTERNAL>::QAbstractItemView::setVerticalScrollMode
+0x41fe5348	789	ok	<EXTERNAL>::QString::toInt
+0x41fe5354	796	ok	SpMultipleButton::normalImage2
+0x41fe5360	803	ok	SpTableList::hightColor
+0x41fe536c	810	ok	SpLockButton::disableState
+0x41fe5378	817	ok	SpHomeIcon::~SpHomeIcon
+0x41fe5384	824	ok	<EXTERNAL>::QPainter::drawLines
+0x41fe5390	831	ok	SpSetupSlider::setSliderHSize
+0x41fe539c	838	ok	QList<QPixmap>::insert
+0x41fe53a8	845	ok	SpVerStrButton::normalPixmap
+0x41fe53b4	852	ok	SpSetupSliderContainer::setTotalNumber
+0x41fe53c0	859	ok	QPixmap::operator=
+0x41fe53cc	866	ok	<EXTERNAL>::QString::left
+0x41fe53d8	873	ok	SpHorStrButton::~SpHorStrButton
+0x41fe53e4	880	ok	SpSetupSlider::sliderNormalImage
+0x41fe53f0	887	ok	<EXTERNAL>::QListData::detach
+0x41fe53fc	894	ok	SpVerStrButton::setButtonId
+0x41fe5408	901	ok	SpLockButton::imageAlpha
+0x41fe5414	908	ok	SpSetupSlider::currentValue
+0x41fe5420	915	ok	styleDelegate::setUseIt
+0x41fe542c	922	ok	<EXTERNAL>::QPainter::restore
+0x41fe5438	929	ok	SpMultipleButton::setPressImage2
+0x41fe5444	936	ok	<EXTERNAL>::QStyledItemDelegate::QStyledItemDelegate
+0x41fe5450	943	ok	SpVerStrButton::setDisplayString
+0x41fe545c	950	ok	SpHomeIcon::itemMove
+0x41fe5468	957	ok	SpBackgroundImage::setFitPixmapSize
+0x41fe5474	964	ok	SpLockButton::isDown
+0x41fe5480	971	ok	<EXTERNAL>::QLabel::setText
+0x41fe548c	978	ok	SpDisLabel::setFontColor
+0x41fe5498	985	ok	<EXTERNAL>::QPainter::setBrush
+0x41fe54a4	992	ok	SpBackgroundImage::pixmap
+0x41fe54b0	999	ok	<EXTERNAL>::QVariant::~QVariant
+0x41fe54bc	1006	ok	QString::QString
+0x41fe54c8	1013	ok	SpTableList::setItemWidth
+0x41fe54d4	1020	ok	<EXTERNAL>::QFile::~QFile
+0x41fe54f0	1027	ok	SpVerStrButton::stringHeight
+0x41fe54fc	1034	ok	<EXTERNAL>::QString::fromAscii_helper
+0x41fe5508	1041	ok	<EXTERNAL>::QByteArray::append
+0x41fe5514	1048	ok	SpSetupSlider::changeColor
+0x41fe5520	1055	ok	<EXTERNAL>::QMetaType::unregisterConverterFunction
+0x41fe552c	1062	ok	SpHorStrButton::setPressPixmap
+0x41fe5538	1069	ok	SpSetupSliderContainer::totalNumber
+0x41fe5544	1076	ok	<EXTERNAL>::QColor::setRgb
+0x41fe5550	1083	ok	SpMultipleButton::setTotalValue
+0x41fe555c	1090	ok	<EXTERNAL>::QWidget::pos
+0x41fe5568	1097	ok	<EXTERNAL>::QPainter::setPen
+0x41fe5574	1104	ok	SpDisLabel::displayMode
+0x41fe5584	1111	ok	SpSetupSlider::saveDataSig
+0x41fe5590	1118	ok	SpDisLabel::normalBackgroundColor
+0x41fe559c	1125	ok	<EXTERNAL>::QFontMetrics::QFontMetrics
+0x41fe55a8	1132	ok	SpVerStrButton::setNormalPixmap
+0x41fe55b8	1139	ok	<EXTERNAL>::QWidget::setGeometry
+0x41fe55c4	1146	ok	<EXTERNAL>::QMessageLogger::debug
+0x41fe55d0	1153	ok	SpSetupSlider::isChangeColor
+0x41fe55dc	1160	ok	SpVerStrButton::buttonId
+0x41fe55e8	1167	ok	SpTableList::setUseDefaultStyle
+0x41fe55f8	1174	ok	<EXTERNAL>::QFont::setPointSize
+0x41fe5604	1181	ok	<EXTERNAL>::QAbstractItemView::setSelectionMode
+0x41fe5610	1188	ok	SpMultipleButton::setPressImage1
+0x41fe5630	1195	ok	<EXTERNAL>::__aeabi_atexit
+0x41fe563c	1202	ok	QList<QPointF>::detach_helper
+0x41fe5648	1209	ok	SpVerStrButton::setDisable
+0x41fe5654	1216	ok	<EXTERNAL>::QPainter::drawText
+0x41fe5660	1223	ok	SpMultipleButton::setButtonId
+0x41fe566c	1230	ok	SpMultipleButton::pressImage0
+0x41fe5678	1237	ok	SpMultipleButton::setPressImage5
+0x41fe5684	1244	ok	<EXTERNAL>::QObject::sender
+0x41fe56a0	1251	ok	SpDisLabel::setholdMouseEvent
+0x41fe56ac	1258	ok	SpVerStrButton::disable
+0x41fe56b8	1265	ok	<EXTERNAL>::QPainter::drawPath
+0x41fe56c4	1272	ok	SpMaskBackground::holdMouseEvent
+0x41fe56d0	1279	ok	SpIconButton::SpIconButton
+0x41fe56dc	1286	ok	SpDisLabel::isDown
+0x41fe56e8	1293	ok	QList<QPointF>::detach_helper_grow
+0x41fe56f4	1300	ok	<EXTERNAL>::QWidget::setFixedSize
+0x41fe5700	1307	ok	<EXTERNAL>::QFont::~QFont
+0x41fe570c	1314	ok	SpSetupSliderContainer::saveDataSig
+0x41fe5710	1321	ok	SpSetupSliderContainer::saveDataSig
+0x41fe571c	1328	ok	<EXTERNAL>::QArrayData::deallocate
+0x41fe5728	1335	ok	QList<QPixmap>::at
+0x41fe5734	1342	ok	<EXTERNAL>::QLabel::QLabel
+0x41fe5740	1349	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x41fe574c	1356	ok	SpMultipleButton::pressImage1
+0x41fe5758	1363	ok	QMetaTypeId<QList<int>>::qt_metatype_id
+0x41fe5764	1370	ok	SpLockButton::setIsDown
+0x41fe5770	1377	ok	<EXTERNAL>::QStyledItemDelegate::~QStyledItemDelegate
+0x41fe577c	1384	ok	QList<int>::detach_helper_grow
+0x41fe5788	1391	ok	SpIconButton::disableImage
+0x41fe5794	1398	ok	<EXTERNAL>::QPixmap::isNull
+0x41fe57a0	1405	ok	<EXTERNAL>::QPixmap::setColorTable
+0x41fe57ac	1412	ok	SpIconButton::normalImage
+0x41fe57b8	1419	ok	<EXTERNAL>::QPixmap::QPixmap
+0x41fe57c4	1426	ok	SpIconButton::supportLongPress
+0x41fe57d0	1433	ok	SpHomeIcon::setNormalImage
+0x41fe57dc	1440	ok	<EXTERNAL>::QIODevice::readAll
+0x41fe57e8	1447	ok	QList<QPixmap>::append
+0x41fe57f4	1454	ok	<EXTERNAL>::QImage::height
+0x41fe5800	1461	ok	SpHomeIcon::normalImage
+0x41fe580c	1468	ok	SpSetupSlider::setTopValue
+0x41fe5818	1475	ok	QList<QPointF>::node_copy
+0x41fe5824	1483	ok	SpSetupSlider::sliderPressImage
+0x41fe5830	1490	ok	SpVerStrButton::pressColor
+0x41fe583c	1497	ok	SpRollingText::text
+0x41fe5848	1504	ok	SpSetupSlider::pointNormalImage
+0x41fe5854	1511	ok	SpLockButton::setButtonID
+0x41fe5860	1518	ok	SpMaskBackground::setRoundX
+0x41fe586c	1525	ok	SpRollingText::setFontSize
+0x41fe5878	1532	ok	<EXTERNAL>::QPainter::end
+0x41fe5888	1539	ok	<EXTERNAL>::QFont::pointSize
+0x41fe5894	1546	ok	SpDisLabel::iconSize
+0x41fe58a0	1553	ok	SpMultipleButton::pressImage5
+0x41fe58ac	1560	ok	SpMultipleButton::normalImage1
+0x41fe58b8	1567	ok	<EXTERNAL>::QTimer::QTimer
+0x41fe58c4	1574	ok	<EXTERNAL>::std::terminate
+0x41fe58d0	1581	ok	SpIconButton::setDisableMode
+0x41fe58dc	1588	ok	SpHomeIcon::setIconSize
+0x41fe58e8	1595	ok	SpHomeIcon::imageAlpha
+0x41fe58f4	1602	ok	<EXTERNAL>::QAbstractItemDelegate::elidedText
+0x41fe5900	1609	ok	<EXTERNAL>::QString::mid
+0x41fe590c	1616	ok	SpMultipleButton::setNormalImage2
+0x41fe5918	1623	ok	PlayButton::~PlayButton
+0x41fe5924	1630	ok	SpDisLabel::fontColor
+0x41fe5930	1637	ok	<EXTERNAL>::QListData::insert
+0x41fe593c	1644	ok	SpSetupSlider::setPointNormalImage
+0x41fe5948	1651	ok	QPainter::drawPixmap
+0x41fe5954	1658	ok	<EXTERNAL>::QString::chop
+0x41fe5960	1665	ok	SpMultipleButton::setPressImage4
+0x41fe597c	1672	ok	SpIconButton::setPressTextColor
+0x41fe5988	1679	ok	<EXTERNAL>::QPainter::QPainter
+0x41fe5994	1686	ok	<EXTERNAL>::QMetaType::hasRegisteredConverterFunction
+0x41fe59a0	1693	ok	QList<QPixmap>::detach_helper_grow
+0x41fe59ac	1700	ok	SpSetupSlider::~SpSetupSlider
+0x41fe59b8	1707	ok	SpDisLabel::setNormalBackgroundColor
+0x41fe59c4	1714	ok	<EXTERNAL>::QFontMetrics::~QFontMetrics
+0x41fe59d0	1721	ok	QtPrivate::RefCount::ref
+0x41fe59dc	1728	ok	<EXTERNAL>::QImage::width
+0x41fe59f8	1735	ok	<EXTERNAL>::QLabel::setAlignment
+0x41fe5a04	1742	ok	SpTableList::centerFontSize
+0x41fe5a10	1749	ok	SpTableList::~SpTableList
+0x41fe5a1c	1756	ok	<EXTERNAL>::qt_message_output
+0x41fe5a28	1763	ok	<EXTERNAL>::QVariant::convert
+0x41fe5a34	1770	ok	<EXTERNAL>::QVariant::userType
+0x41fe5a40	1777	ok	SpDisLabel::SpDisLabel
+0x41fe5a4c	1784	ok	SpIconButton::showMode
+0x41fe5a58	1791	ok	SpTableList::tailFontSize
+0x41fe5a68	1798	ok	<EXTERNAL>::QPixmap::operator=
+0x41fe5a74	1805	ok	<EXTERNAL>::QLinearGradient::QLinearGradient
+0x41fe5a80	1814	ok	<EXTERNAL>::QPainter::drawRoundedRect
+0x41fe5a8c	1821	ok	SpIconButton::buttonID
+0x41fe5a98	1828	ok	<EXTERNAL>::QByteArray::endsWith
+0x41fe5aa4	1835	ok	SpIconButton::disableAlpha
+0x41fe5ab0	1842	ok	SpSetupSlider::initWidget
+0x41fe5ac0	1849	ok	SpRollingText::paintFinish
+0x41fe5acc	1856	ok	SpIconButton::setPressImage
+0x41fe5ad8	1863	ok	<EXTERNAL>::QWidget::qt_metacall
+0x41fe5ae4	1870	ok	SpIconButton::setButtonID
+0x41fe5af0	1877	ok	SpMaskBackground::roundX
+0x41fe5b0c	1884	ok	<EXTERNAL>::QTableView::verticalHeader
+0x41fe5b18	1891	ok	QList<QPointF>::append
+0x41fe5b24	1898	ok	SpTableList::itemWidth
+0x41fe5b30	1905	ok	SpLockButton::pressImage
+0x41fe5b3c	1912	ok	<EXTERNAL>::QTextStream::operator<<
+0x41fe5b48	1919	ok	styleDelegate::setItemPressed
+0x41fe5b54	1926	ok	<EXTERNAL>::QAbstractItemView::mouseReleaseEvent
+0x41fe5b60	1933	ok	QList<QPointF>::operator[]
+0x41fe5b6c	1940	ok	SpIconButton::disableState
+0x41fe5b78	1947	ok	SpIconButton::setSupportLongPress
+0x41fe5b84	1954	ok	<EXTERNAL>::QPixmap::size
+0x41fe5b90	1961	ok	SpMultipleButton::pressImage7
+0x41fe5b9c	1968	ok	SpSetupSlider::itemID
+0x41fe5ba8	1975	ok	SpMultipleButton::setPressImage6
+0x41fe5bb4	1982	ok	SpDisLabel::setPressFontColor
+0x41fe5bc0	1989	ok	<EXTERNAL>::QPainterPath::QPainterPath
+0x41fe5bcc	1996	ok	SpHorStrButton::normalPixmap
+0x41fe5bd8	2003	ok	SpIconButton::disableTextColor
+0x41fe5be4	2010	ok	<EXTERNAL>::QPainter::begin
+0x41fe5bf0	2017	ok	<EXTERNAL>::QPainterPath::cubicTo
+0x41fe5bfc	2024	ok	SpIconButton::setTimerInterval
+0x41fe5c08	2031	ok	SpRollingText::setText
+0x41fe5c14	2038	ok	SpMultipleButton::setPressImage3
+0x41fe5c20	2045	ok	SpMultipleButton::pressImage4
+0x41fe5c2c	2052	ok	<EXTERNAL>::QWidget::move
+0x41fe5c38	2059	ok	SpIconButton::pressTextColor
+0x41fe5c44	2066	ok	SpMultipleButton::setNormalImage1
+0x41fe5c50	2073	ok	<EXTERNAL>::QMetaObject::tr
+0x41fe5c5c	2080	ok	SpSetupSlider::pointPressImage
+0x41fe5c78	2087	ok	SpLockButton::~SpLockButton
+0x41fe5c84	2094	ok	<EXTERNAL>::QWidget::mapToGlobal
+0x41fe5c90	2101	ok	<EXTERNAL>::QPixmap::QPixmap
+0x41fe5c9c	2108	ok	<EXTERNAL>::QTableView::QTableView
+0x41fe5ca8	2115	ok	<EXTERNAL>::QGraphicsOpacityEffect::setOpacity
+0x41fe5cb4	2122	ok	SpMultipleButton::setNormalImage0
+0x41fe5cc0	2129	ok	<EXTERNAL>::QPainter::save
+0x41fe5ccc	2136	ok	SpMultipleButton::pressImage6
+0x41fe5cd8	2143	ok	<EXTERNAL>::__cxa_guard_acquire
+0x41fe5ce8	2150	ok	<EXTERNAL>::operator.delete
+0x41fe5cf4	2157	ok	SpLockButton::setNormalTextColor
+0x41fe5d00	2164	ok	SpHomeIcon::hideText
+0x41fe5d0c	2171	ok	SpMaskBackground::painterColor
+0x41fe5d18	2178	ok	QList<QPointF>::QList
+0x41fe5d24	2185	ok	QList<int>::append
+0x41fe5d30	2192	ok	<EXTERNAL>::QAbstractItemView::setSelectionBehavior
+0x41fe5d3c	2199	ok	<EXTERNAL>::QFile::QFile
+0x41fe5d48	2206	ok	QPointF::toPoint
+0x41fe5d54	2213	ok	<EXTERNAL>::QString::append
+0x41fe5d60	2220	ok	SpHorStrButton::displayString
+0x41fe5d6c	2227	ok	qRound
+0x41fe5d78	2234	ok	SpDisLabel::setIconSize
+0x41fe5d84	2241	ok	SpHomeIcon::setIconName
+0x41fe5d94	2248	ok	<EXTERNAL>::QString::operator=
+0x41fe5da0	2255	ok	<EXTERNAL>::QTimer::stop
+0x41fe5dac	2262	ok	<EXTERNAL>::QMetaType::typeName
+0x41fe5db8	2269	ok	<EXTERNAL>::operator.new
+0x41fe5dc8	2278	ok	<EXTERNAL>::QListData::dispose
+0x41fe5dd4	2285	ok	SpSetupSlider::sliderYDeviation
+0x41fe5de0	2292	ok	SpVerStrButton::~SpVerStrButton
+0x41fe5dec	2299	ok	<EXTERNAL>::QLabel::setPixmap
+0x41fe5df8	2306	ok	<EXTERNAL>::QWidget::QWidget
+0x41fe5e04	2313	ok	SpDisLabel::text
+0x41fe5e10	2320	ok	SpBackgroundImage::setholdMouseEvent
+0x41fe5e1c	2327	ok	SpDisLabel::setText
+0x41fe5e28	2334	ok	SpHomeIcon::setImageAlpha
+0x41fe5e34	2341	ok	SpMaskBackground::setholdMouseEvent
+0x41fe5e40	2348	ok	<EXTERNAL>::QTableView::~QTableView
+0x41fe5e4c	2355	ok	SpIconButton::~SpIconButton
+0x41fe5e58	2362	ok	<EXTERNAL>::QAbstractSlider::setValue
+0x41fe5e64	2369	ok	SpLockButton::setDisableMode
+0x41fe5e70	2376	ok	SpMultipleButton::setNormalImage5
+0x41fe5e7c	2383	ok	SpHomeIcon::setHideText
+0x41fe5e88	2390	ok	SpIconButton::disableMode
+0x41fe5e94	2397	ok	SpIconButton::btnLongRelease
+0x41fe5ea0	2404	ok	SpVerStrButton::setIsDown
+0x41fe5eac	2411	ok	SpMultipleButton::normalImage6
+0x41fe5eb8	2418	ok	SpHorStrButton::setStringPosition
+0x41fe5ec8	2425	ok	<EXTERNAL>::QWidget::mousePressEvent
+0x41fe5ed4	2432	ok	<EXTERNAL>::QStyledItemDelegate::qt_metacall
+0x41fe5ed8	2439	ok	<EXTERNAL>::QStyledItemDelegate::qt_metacall
+0x41fe5ee4	2446	ok	<EXTERNAL>::QString::endsWith
+0x41fe5ef0	2453	ok	<EXTERNAL>::__cxa_begin_catch
+0x41fe5efc	2460	ok	SpLockButton::setDisplayText
+0x41fe5f18	2467	ok	<EXTERNAL>::QTableView::qt_metacall
+0x41fe5f24	2474	ok	<EXTERNAL>::QPen::~QPen
+0x41fe5f30	2481	ok	SpLockButton::btnReleased
+0x41fe5f3c	2488	ok	SpSetupSlider::setTopYDeviation
+0x41fe5f48	2495	ok	SpDisLabel::pressFontColor
+0x41fe5f54	2502	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x41fe5f60	2509	ok	SpSetupSliderContainer::~SpSetupSliderContainer
+0x41fe5f6c	2516	ok	QtPrivate::ValueTypeIsMetaType<QList<int>,true>::registerConverter
+0x41fe5f78	2523	ok	SpLockButton::setDisableTextColor
+0x41fe5f84	2530	ok	<EXTERNAL>::QVariant::constData
+0x41fe5f90	2537	ok	QByteArray::~QByteArray
+0x41fe5f9c	2544	ok	<EXTERNAL>::QObject::connect
+0x41fe5fa8	2551	ok	SpSetupSlider::setSliderPressImage
+0x41fe5fb4	2558	ok	SpMultipleButton::setPressImage7
+0x41fe5fc0	2565	ok	<EXTERNAL>::QBrush::~QBrush
+0x41fe5fcc	2572	ok	SpMultipleButton::pressImage2
+0x41fe5fd8	2579	ok	libgcc_s.so.1::__aeabi_idiv
+0x41fe5fe4	2586	ok	SpHorStrButton::disablePixmap
+0x41fe5ff0	2593	ok	SpVerStrButton::isLock
+0x41fe5ffc	2600	ok	SpDisLabel::setIsDown
+0x41fe6008	2607	ok	<EXTERNAL>::QApplication::font
+0x41fe6014	2614	ok	styleDelegate::styleDelegate
+0x41fe6020	2621	ok	SpVerStrButton::setPressColor
+0x41fe602c	2628	ok	SpHomeIcon::itemClick
+0x41fe6038	2635	ok	SpDisLabel::~SpDisLabel
+0x41fe6044	2642	ok	SpSetupSlider::setSliderNormalImage
+0x41fe6060	2649	ok	<EXTERNAL>::__cxa_end_catch
+0x41fe606c	2656	ok	SpIconButton::setDisableTextColor
+0x41fe6078	2663	ok	SpRollingText::fontSize
+0x41fe6084	2670	ok	QList<QPixmap>::clear
+0x41fe6090	2677	ok	<EXTERNAL>::__cxa_guard_release
+0x41fe609c	2684	ok	SpLockButton::setNormalImage
+0x41fe60ac	2691	ok	SpMultipleButton::clicked
+0x41fe60b8	2698	ok	SpSetupSlider::valueChangeSig
+0x41fe60c4	2705	ok	<EXTERNAL>::QPainter::drawPixmap
+0x41fe60d0	2712	ok	<EXTERNAL>::QByteArray::append
+0x41fe60dc	2719	ok	SpLockButton::btnPressed
+0x41fe60e8	2726	ok	<EXTERNAL>::strlen
+0x41fe60f4	2735	ok	SpDisLabel::setIsLock
+0x41fe6100	2742	ok	SpMaskBackground::setPainterColor
+0x41fe610c	2749	ok	SpMultipleButton::setNormalImage4
+0x41fe6118	2756	ok	<EXTERNAL>::QWidget::setFixedSize
+0x41fe6124	2763	ok	<EXTERNAL>::QBrush::QBrush
+0x41fe6130	2770	ok	<EXTERNAL>::QPainter::drawRects
+0x41fe613c	2777	ok	<EXTERNAL>::QFont::QFont
+0x41fe6148	2784	ok	SpLockButton::disableAlpha
+0x41fe6154	2791	ok	SpTableList::setItemHeight
+0x41fe6160	2798	ok	<EXTERNAL>::QPixmap::colorTable
+0x41fe616c	2805	ok	SpIconButton::btnLongPress
+0x41fe6178	2812	ok	QList<int>::~QList
+0x41fe617c	2819	ok	QList<int>::~QList
+0x41fe6188	2826	ok	SpHomeIcon::itemIndex
+0x41fe6194	2833	ok	SpIconButton::setDisplayText
+0x41fe61a0	2840	ok	SpIconButton::setStartTimer
+0x41fe61ac	2847	ok	<EXTERNAL>::QFontMetrics::width
+0x41fe61b8	2854	ok	SpLockButton::disableImage
+0x41fe61c4	2861	ok	SpMaskBackground::setRoundY
+0x41fe61d0	2868	ok	SpDisLabel::icon
+0x41fe61dc	2875	ok	QList<QPixmap>::detach_helper
+0x41fe61e8	2882	ok	<EXTERNAL>::QPainter::~QPainter
+0x41fe61f4	2889	ok	SpRollingText::~SpRollingText
+0x41fe6200	2896	ok	SpVerStrButton::setWidgetGain
+0x41fe620c	2903	ok	SpHomeIcon::fontColor
+0x41fe6218	2910	ok	SpMultipleButton::setBackgroundImage
+0x41fe6224	2917	ok	<EXTERNAL>::__dynamic_cast
+0x41fe6230	2924	ok	<EXTERNAL>::QMetaObject::normalizedType
+0x41fe623c	2931	ok	SpDisLabel::pressBackgroundColor
+0x41fe6258	2938	ok	SpTableList::getCurrentTime
+0x41fe6264	2945	ok	<EXTERNAL>::QMetaType::registerNormalizedType
+0x41fe6270	2952	ok	<EXTERNAL>::QAbstractScrollArea::horizontalScrollBar
+0x41fe627c	2959	ok	<EXTERNAL>::QTextStream::operator<<
+0x41fe6288	2966	ok	SpMultipleButton::normalImage7
+0x41fe6294	2973	ok	styleDelegate::~styleDelegate
+0x41fe62a0	2980	ok	<EXTERNAL>::QWidget::~QWidget
+0x41fe62ac	2987	ok	SpHorStrButton::setNormalPixmap
+0x41fe62b8	2994	ok	SpSetupSlider::setPointPressImage
+0x41fe62c4	3001	ok	<EXTERNAL>::strcmp
+0x41fe62d0	3010	ok	<EXTERNAL>::QPixmap::toImage
+0x41fe62dc	3017	ok	<EXTERNAL>::QVariant::toBool
+0x41fe62e8	3024	ok	SpLockButton::setDisableAlpha
+0x41fe62f4	3031	ok	SpHorStrButton::pressPixmap
+0x41fe6300	3038	ok	SpIconButton::setDisableState
+0x41fe630c	3045	ok	SpMaskBackground::roundY
+0x41fe6318	3052	ok	SpHomeIcon::iconSize
+0x41fe6334	3059	ok	<EXTERNAL>::QAbstractSlider::value
+0x41fe6340	3066	ok	<EXTERNAL>::QBrush::QBrush
+0x41fe634c	3073	ok	<EXTERNAL>::QWidget::setStyleSheet
+0x41fe6358	3080	ok	<EXTERNAL>::QPainterPath::~QPainterPath
+0x41fe6364	3087	ok	<EXTERNAL>::QAbstractItemView::mousePressEvent
+0x41fe6370	3094	ok	SpLockButton::normalTextColor
+0x41fe637c	3101	ok	SpVerStrButton::setIsLock
+0x41fe6388	3108	ok	MultipleStateButton::~MultipleStateButton
+0x41fe6398	3115	ok	SpIconButton::setDisableImage
+0x41fe63a4	3122	ok	SpLockButton::disableMode
+0x41fe63b0	3129	ok	SpLockButton::setPressImage
+0x41fe63bc	3136	ok	QList<QPixmap>::removeAt
+0x41fe63c8	3143	ok	<EXTERNAL>::QPixmap::~QPixmap
+0x41fe63d4	3150	ok	SpMultipleButton::setDisableState
+0x41fe63e0	3157	ok	<EXTERNAL>::QPainter::fillRect
+0x41fe63ec	3164	ok	SpVerStrButton::setDisablePixmap
+0x41fe63f8	3171	ok	SpIconButton::isLock
+0x41fe6404	3178	ok	<EXTERNAL>::QString::append
+0x41fe6420	3185	ok	SpBackgroundImage::holdMouseEvent
+0x41fe642c	3192	ok	<EXTERNAL>::QPixmap::width
+0x41fe6438	3199	ok	SpMultipleButton::~SpMultipleButton
+0x41fe6448	3206	ok	SpLockButton::setPressImageAlpha
+0x41fe6454	3214	ok	SpSetupSliderContainer::valueChangeSlot
+0x41fe6460	3221	ok	<EXTERNAL>::operator<<
+0x41fe646c	3228	ok	SpVerStrButton::widgetGain
+0x41fe6478	3235	ok	SpIconButton::setNormalImage
+0x41fe6484	3242	ok	<EXTERNAL>::QWidget::setFont
+0x41fe6494	3249	ok	SpHomeIcon::setPressImageAlpha
+0x41fe64a0	3257	ok	SpIconButton::setNormalTextColor
+0x41fe64ac	3264	ok	<EXTERNAL>::QPainter::setRenderHint
+0x41fe64b8	3271	ok	SpIconButton::normalTextColor
+0x41fe64c4	3278	ok	<EXTERNAL>::QPixmap::QPixmap
+0x41fe64d0	3285	ok	<EXTERNAL>::__cxa_end_cleanup
+0x41fe64dc	3292	ok	SpMultipleButton::pressImage3
+0x41fe64e8	3299	ok	SpIconButton::setShowMode
+0x41fe64f4	3306	ok	<EXTERNAL>::QByteArray::reallocData
+0x41fe6500	3313	ok	SpDisLabel::setIcon
+0x41fe650c	3320	ok	QString::~QString
+0x41fe6518	3327	ok	SpVerStrButton::disablePixmap
+0x41fe6524	3334	ok	SpBackgroundImage::setPixmap
+0x41fe6530	3341	ok	SpTableList::setCenterFontSize
+0x41fe653c	3348	ok	<EXTERNAL>::packPixmap
+0x41fe6548	3355	ok	QRectF::QRectF
+0x41fe6554	3362	ok	SpIconButton::displayText
+0x41fe6560	3369	ok	SpSetupSlider::topYDeviation
+0x41fe656c	3376	ok	<EXTERNAL>::QListData::detach_grow
+0x41fe6578	3383	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x41fe6584	3390	ok	QPainter::drawImage
+0x41fe6590	3397	ok	<EXTERNAL>::QListData::append
+0x41fe659c	3404	ok	SpVerStrButton::setStringHeight
+0x41fe65a8	3411	ok	SpHomeIcon::iconName
+0x41fe65b4	3418	ok	SpIconButton::pressImage
+0x41fe65c0	3425	ok	<EXTERNAL>::QPixmap::height
+0x41fe65cc	3432	ok	SpMultipleButton::setNormalImage6
+0x41fe65d8	3439	ok	QWidget::setGeometry
+0x41fe65e4	3446	ok	<EXTERNAL>::QPainterPath::lineTo
+0x41fe65f4	3453	ok	MultipleStateButton::clicked
+0x41fe6604	3460	ok	<EXTERNAL>::QWidget::setMinimumSize
+0x41fe6610	3467	ok	<EXTERNAL>::QWidget::hide
+0x41fe661c	3474	ok	QList<QPixmap>::~QList
+0x41fe6634	3481	ok	SpHomeIcon::iconText
+0x41fe6640	3488	ok	<EXTERNAL>::QString::number
+0x41fe664c	3495	ok	SpHorStrButton::stringPosition
+0x41fe6658	3502	ok	<EXTERNAL>::QAbstractScrollArea::verticalScrollBar
+0x41fe6664	3509	ok	SpBackgroundImage::fitPixmapSize
+0x41fe6670	3516	ok	<EXTERNAL>::__cxa_finalize
+0x41fe667c	3523	ok	<EXTERNAL>::QPainter::setPen
+0x41fe6688	3530	ok	<EXTERNAL>::QFile::open
+0x41fe6694	3537	ok	SpVerStrButton::displayString
+0x41fe66a0	3544	ok	QtPrivate::RefCount::deref
+0x41fe66ac	3551	ok	SpVerStrButton::setPressPixmap
+0x41fe66b8	3558	ok	SpIconButton::imageAlpha
+0x41fe66c4	3565	ok	SpMultipleButton::normalImage5
+0x41fe66d0	3572	ok	SpMultipleButton::setPressImage0
+0x41fe66e0	3579	ok	<EXTERNAL>::QColor::operator=
+0x41fe66ec	3586	ok	SpVerStrButton::setNormalColor
+0x41fe66f8	3593	ok	SpSetupSlider::topValue
+0x41fe6704	3600	ok	SpSetupSlider::currentYDeviation
+0x41fe6710	3607	ok	SpLockButton::buttonID
+0x41fe671c	3614	ok	SpIconButton::timerInterval
+0x41fe6728	3621	ok	entry
+0x41fe6784	3632	ok	_INIT_2
+0x41fe67bc	3640	ok	FUN_41fe67bc
+0x41fe67e0	3647	ok	FUN_41fe67e0
+0x41fe680c	3653	ok	FUN_41fe680c
+0x41fe6840	3659	ok	_FINI_0
+0x41fe6880	3670	ok	_INIT_0
+0x41fe6884	3676	ok	qRound
+0x41fe68c8	3691	ok	SpMaskBackground::SpMaskBackground
+0x41fe6914	3706	ok	SpMaskBackground::~SpMaskBackground
+0x41fe693c	3715	ok	SpMaskBackground::~SpMaskBackground
+0x41fe6944	3722	ok	SpMaskBackground::~SpMaskBackground
+0x41fe6958	3730	ok	SpMaskBackground::~SpMaskBackground
+0x41fe6960	3737	ok	SpMaskBackground::painterColor
+0x41fe6978	3754	ok	SpMaskBackground::setPainterColor
+0x41fe698c	3762	ok	SpMaskBackground::roundX
+0x41fe6990	3768	ok	SpMaskBackground::setRoundX
+0x41fe6998	3776	ok	SpMaskBackground::roundY
+0x41fe699c	3782	ok	SpMaskBackground::setRoundY
+0x41fe69a4	3790	ok	SpMaskBackground::holdMouseEvent
+0x41fe69aa	3796	ok	SpMaskBackground::setholdMouseEvent
+0x41fe69b2	3803	ok	SpMaskBackground::paintEvent
+0x41fe6a74	3839	ok	SpMaskBackground::mousePressEvent
+0x41fe6aac	3853	ok	SpMaskBackground::mouseMoveEvent
+0x41fe6ab8	3863	ok	SpMaskBackground::mouseReleaseEvent
+0x41fe6af0	3877	ok	QtPrivate::RefCount::ref
+0x41fe6b12	3895	ok	QString::QString
+0x41fe6b34	3912	ok	QString::~QString
+0x41fe6b68	3938	ok	QPointF::toPoint
+0x41fe6b88	3953	ok	QPainter::drawPixmap
+0x41fe6be2	3980	ok	SpHomeIcon::normalImage
+0x41fe6bf0	3990	ok	SpHomeIcon::imageAlpha
+0x41fe6bf4	3996	ok	SpHomeIcon::iconText
+0x41fe6c04	4009	ok	SpHomeIcon::setIconText
+0x41fe6c18	4017	ok	SpHomeIcon::iconName
+0x41fe6c28	4030	ok	SpHomeIcon::setIconName
+0x41fe6c2e	4037	ok	SpHomeIcon::iconSize
+0x41fe6c3c	4050	ok	SpHomeIcon::setIconSize
+0x41fe6c4e	4062	ok	SpHomeIcon::fontColor
+0x41fe6c66	4079	ok	SpHomeIcon::setFontColor
+0x41fe6c7a	4087	ok	SpHomeIcon::itemIndex
+0x41fe6c7e	4093	ok	SpHomeIcon::setItemIndex
+0x41fe6c84	4100	ok	SpHomeIcon::hideText
+0x41fe6c88	4106	ok	SpHomeIcon::setHideText
+0x41fe6c90	4114	ok	SpHomeIcon::paintEvent
+0x41fe6d58	4164	ok	SpHomeIcon::SpHomeIcon
+0x41fe6e68	4192	ok	SpHomeIcon::~SpHomeIcon
+0x41fe6eb4	4205	ok	SpHomeIcon::~SpHomeIcon
+0x41fe6ebc	4212	ok	SpHomeIcon::~SpHomeIcon
+0x41fe6ed0	4220	ok	SpHomeIcon::~SpHomeIcon
+0x41fe6ed8	4227	ok	SpHomeIcon::setPressImageAlpha
+0x41fe6fa8	4263	ok	SpHomeIcon::setNormalImage
+0x41fe6ffe	4283	ok	SpHomeIcon::setImageAlpha
+0x41fe700e	4294	ok	SpHomeIcon::mousePressEvent
+0x41fe7054	4311	ok	SpHomeIcon::mouseMoveEvent
+0x41fe70cc	4345	ok	SpHomeIcon::mouseReleaseEvent
+0x41fe7116	4366	ok	QRectF::QRectF
+0x41fe715a	4391	ok	QPainter::drawImage
+0x41fe71b0	4414	ok	SpIconButton::ReleaseInstance
+0x41fe71ba	4426	ok	SpIconButton::showMode
+0x41fe71be	4432	ok	SpIconButton::setShowMode
+0x41fe71c4	4439	ok	SpIconButton::disableMode
+0x41fe71c8	4445	ok	SpIconButton::normalImage
+0x41fe71d6	4455	ok	SpIconButton::setNormalImage
+0x41fe721c	4473	ok	SpIconButton::pressImage
+0x41fe722a	4483	ok	SpIconButton::setPressImage
+0x41fe7238	4493	ok	SpIconButton::disableImage
+0x41fe7246	4503	ok	SpIconButton::setDisableImage
+0x41fe725a	4511	ok	SpIconButton::setDisableMode
+0x41fe7266	4519	ok	SpIconButton::imageAlpha
+0x41fe726a	4525	ok	SpIconButton::setImageAlpha
+0x41fe7270	4532	ok	SpIconButton::disableAlpha
+0x41fe7274	4538	ok	SpIconButton::setDisableAlpha
+0x41fe727a	4545	ok	SpIconButton::disableState
+0x41fe7280	4551	ok	SpIconButton::setDisableState
+0x41fe728a	4559	ok	SpIconButton::isDown
+0x41fe7290	4565	ok	SpIconButton::setIsDown
+0x41fe7298	4573	ok	SpIconButton::isLock
+0x41fe729e	4579	ok	SpIconButton::setIsLock
+0x41fe72a4	4586	ok	SpIconButton::supportLongPress
+0x41fe72aa	4592	ok	SpIconButton::setSupportLongPress
+0x41fe72b0	4599	ok	SpIconButton::timerInterval
+0x41fe72c0	4608	ok	SpIconButton::setTimerInterval
+0x41fe72cc	4617	ok	SpIconButton::setStartTimer
+0x41fe7348	4642	ok	SpIconButton::buttonID
+0x41fe735a	4655	ok	SpIconButton::setButtonID
+0x41fe7360	4662	ok	SpIconButton::displayText
+0x41fe7372	4675	ok	SpIconButton::setDisplayText
+0x41fe7378	4682	ok	SpIconButton::normalTextColor
+0x41fe7392	4699	ok	SpIconButton::setNormalTextColor
+0x41fe7398	4706	ok	SpIconButton::pressTextColor
+0x41fe73b2	4723	ok	SpIconButton::setPressTextColor
+0x41fe73b8	4730	ok	SpIconButton::disableTextColor
+0x41fe73d2	4747	ok	SpIconButton::setDisableTextColor
+0x41fe73d8	4754	ok	SpIconButton::longPressSlot
+0x41fe740c	4768	ok	SpIconButton::getAlphaOpacity
+0x41fe7440	4781	ok	SpIconButton::SpIconButton
+0x41fe75a4	4817	ok	SpIconButton::GetInstance
+0x41fe75c8	4827	ok	SpIconButton::~SpIconButton
+0x41fe761c	4841	ok	SpIconButton::~SpIconButton
+0x41fe7624	4848	ok	SpIconButton::~SpIconButton
+0x41fe7638	4856	ok	SpIconButton::~SpIconButton
+0x41fe7640	4863	ok	SpIconButton::paintEvent
+0x41fe794e	5013	ok	SpIconButton::mousePressEvent
+0x41fe7998	5031	ok	SpIconButton::mouseMoveEvent
+0x41fe799c	5038	ok	SpIconButton::mouseReleaseEvent
+0x41fe7a20	5071	ok	SpDisLabel::SpDisLabel
+0x41fe7b00	5097	ok	SpDisLabel::GetInstance
+0x41fe7b22	5107	ok	SpDisLabel::ReleaseInstance
+0x41fe7b2c	5119	ok	SpDisLabel::displayMode
+0x41fe7b30	5125	ok	SpDisLabel::setDisplayMode
+0x41fe7b36	5132	ok	SpDisLabel::fontColor
+0x41fe7b4e	5149	ok	SpDisLabel::setFontColor
+0x41fe7b62	5157	ok	SpDisLabel::pressFontColor
+0x41fe7b7a	5174	ok	SpDisLabel::setPressFontColor
+0x41fe7b80	5181	ok	SpDisLabel::normalBackgroundColor
+0x41fe7b98	5198	ok	SpDisLabel::setNormalBackgroundColor
+0x41fe7b9e	5205	ok	SpDisLabel::pressBackgroundColor
+0x41fe7bb6	5222	ok	SpDisLabel::setPressBackgroundColor
+0x41fe7bbc	5229	ok	SpDisLabel::text
+0x41fe7bdc	5251	ok	SpDisLabel::setText
+0x41fe7bf0	5259	ok	SpDisLabel::icon
+0x41fe7bfe	5269	ok	SpDisLabel::setIcon
+0x41fe7c40	5286	ok	SpDisLabel::iconSize
+0x41fe7c4e	5299	ok	SpDisLabel::setIconSize
+0x41fe7c6e	5312	ok	SpDisLabel::isDown
+0x41fe7c74	5318	ok	SpDisLabel::setIsDown
+0x41fe7c7c	5326	ok	SpDisLabel::isLock
+0x41fe7c82	5332	ok	SpDisLabel::setIsLock
+0x41fe7c88	5339	ok	SpDisLabel::holdMouseEvent
+0x41fe7c8e	5345	ok	SpDisLabel::setholdMouseEvent
+0x41fe7c96	5352	ok	SpDisLabel::paintEvent
+0x41fe7de0	5429	ok	SpDisLabel::~SpDisLabel
+0x41fe7e1c	5440	ok	SpDisLabel::~SpDisLabel
+0x41fe7e24	5447	ok	SpDisLabel::~SpDisLabel
+0x41fe7e38	5455	ok	SpDisLabel::~SpDisLabel
+0x41fe7e40	5462	ok	SpDisLabel::mousePressEvent
+0x41fe7e68	5476	ok	SpDisLabel::mouseMoveEvent
+0x41fe7e74	5486	ok	SpDisLabel::mouseReleaseEvent
+0x41fe7ea2	5505	ok	SpHorStrButton::getButtonId
+0x41fe7eb2	5518	ok	SpHorStrButton::setBtnDisable
+0x41fe7eba	5526	ok	SpHorStrButton::stringPosition
+0x41fe7ebe	5532	ok	SpHorStrButton::setStringPosition
+0x41fe7ec4	5539	ok	SpHorStrButton::buttonId
+0x41fe7ed4	5552	ok	SpHorStrButton::setButtonId
+0x41fe7eda	5559	ok	SpHorStrButton::displayString
+0x41fe7eea	5572	ok	SpHorStrButton::setDisplayString
+0x41fe7efe	5580	ok	SpHorStrButton::normalPixmap
+0x41fe7f0c	5590	ok	SpHorStrButton::setNormalPixmap
+0x41fe7f48	5607	ok	SpHorStrButton::pressPixmap
+0x41fe7f56	5617	ok	SpHorStrButton::setPressPixmap
+0x41fe7f5c	5624	ok	SpHorStrButton::disablePixmap
+0x41fe7f6a	5634	ok	SpHorStrButton::setDisablePixmap
+0x41fe7f70	5641	ok	SpHorStrButton::paintEvent
+0x41fe8086	5710	ok	SpHorStrButton::mousePressEvent
+0x41fe8096	5720	ok	SpHorStrButton::mouseMoveEvent
+0x41fe8098	5726	ok	SpHorStrButton::mouseReleaseEvent
+0x41fe80d4	5742	ok	SpHorStrButton::SpHorStrButton
+0x41fe81ec	5771	ok	SpHorStrButton::~SpHorStrButton
+0x41fe8240	5785	ok	SpHorStrButton::~SpHorStrButton
+0x41fe8248	5792	ok	SpHorStrButton::~SpHorStrButton
+0x41fe825c	5800	ok	SpHorStrButton::~SpHorStrButton
+0x41fe8264	5807	ok	QDebug::~QDebug
+0x41fe82d4	5836	ok	SpHorStrButton::SpHorStrButton
+0x41fe845c	5903	ok	SpVerStrButton::normalPixmap
+0x41fe846a	5913	ok	SpVerStrButton::setNormalPixmap
+0x41fe84b2	5931	ok	SpVerStrButton::pressPixmap
+0x41fe84c0	5941	ok	SpVerStrButton::setPressPixmap
+0x41fe84d4	5949	ok	SpVerStrButton::disablePixmap
+0x41fe84e2	5959	ok	SpVerStrButton::setDisablePixmap
+0x41fe84e8	5966	ok	SpVerStrButton::displayString
+0x41fe8508	5988	ok	SpVerStrButton::setDisplayString
+0x41fe851c	5996	ok	SpVerStrButton::normalColor
+0x41fe8534	6013	ok	SpVerStrButton::setNormalColor
+0x41fe853a	6020	ok	SpVerStrButton::pressColor
+0x41fe8552	6037	ok	SpVerStrButton::setPressColor
+0x41fe8558	6044	ok	SpVerStrButton::buttonId
+0x41fe855e	6050	ok	SpVerStrButton::setButtonId
+0x41fe8564	6057	ok	SpVerStrButton::widgetGain
+0x41fe856a	6063	ok	SpVerStrButton::setWidgetGain
+0x41fe8570	6070	ok	SpVerStrButton::stringHeight
+0x41fe8576	6076	ok	SpVerStrButton::setStringHeight
+0x41fe857c	6083	ok	SpVerStrButton::disable
+0x41fe8582	6089	ok	SpVerStrButton::setDisable
+0x41fe8588	6096	ok	SpVerStrButton::isDown
+0x41fe858e	6102	ok	SpVerStrButton::setIsDown
+0x41fe8596	6110	ok	SpVerStrButton::isLock
+0x41fe859c	6116	ok	SpVerStrButton::setIsLock
+0x41fe85a2	6123	ok	SpVerStrButton::mousePressEvent
+0x41fe85c6	6142	ok	SpVerStrButton::mouseMoveEvent
+0x41fe85c8	6148	ok	SpVerStrButton::mouseReleaseEvent
+0x41fe85f4	6171	ok	SpVerStrButton::SpVerStrButton
+0x41fe871c	6203	ok	SpVerStrButton::~SpVerStrButton
+0x41fe8768	6216	ok	SpVerStrButton::~SpVerStrButton
+0x41fe8770	6223	ok	SpVerStrButton::~SpVerStrButton
+0x41fe8784	6231	ok	SpVerStrButton::~SpVerStrButton
+0x41fe878c	6238	ok	SpVerStrButton::paintEvent
+0x41fe88d8	6307	ok	SpBackgroundImage::SpBackgroundImage
+0x41fe8918	6319	ok	SpBackgroundImage::pixmap
+0x41fe8926	6329	ok	SpBackgroundImage::setPixmap
+0x41fe892c	6336	ok	SpBackgroundImage::holdMouseEvent
+0x41fe8932	6342	ok	SpBackgroundImage::setholdMouseEvent
+0x41fe893a	6349	ok	SpBackgroundImage::fitPixmapSize
+0x41fe8940	6355	ok	SpBackgroundImage::setFitPixmapSize
+0x41fe897c	6373	ok	SpBackgroundImage::paintEvent
+0x41fe89f8	6409	ok	QVector<unsigned_int>::~QVector
+0x41fe8a2c	6435	ok	SpBackgroundImage::~SpBackgroundImage
+0x41fe8a60	6445	ok	SpBackgroundImage::~SpBackgroundImage
+0x41fe8a68	6452	ok	SpBackgroundImage::~SpBackgroundImage
+0x41fe8a7c	6460	ok	SpBackgroundImage::~SpBackgroundImage
+0x41fe8a84	6467	ok	SpBackgroundImage::setLut8Pixmap
+0x41fe8ad8	6490	ok	SpBackgroundImage::mousePressEvent
+0x41fe8ae4	6500	ok	SpBackgroundImage::mouseMoveEvent
+0x41fe8af0	6510	ok	SpBackgroundImage::mouseReleaseEvent
+0x41fe8afc	6520	ok	QtPrivate::RefCount::deref
+0x41fe8b26	6541	ok	QByteArray::~QByteArray
+0x41fe8b40	6553	ok	QRect::setSize
+0x41fe8b58	6561	ok	styleDelegate::styleDelegate
+0x41fe8b80	6570	ok	styleDelegate::~styleDelegate
+0x41fe8ba0	6578	ok	styleDelegate::~styleDelegate
+0x41fe8bb4	6586	ok	styleDelegate::setItemPressed
+0x41fe8bb8	6593	ok	styleDelegate::setUseIt
+0x41fe8bbc	6600	ok	SpTableList::~SpTableList
+0x41fe8be4	6609	ok	SpTableList::~SpTableList
+0x41fe8bec	6616	ok	SpTableList::~SpTableList
+0x41fe8c00	6624	ok	SpTableList::~SpTableList
+0x41fe8c08	6631	ok	SpTableList::itemHeight
+0x41fe8c0c	6637	ok	SpTableList::setItemHeight
+0x41fe8c22	6648	ok	SpTableList::itemWidth
+0x41fe8c26	6654	ok	SpTableList::setItemWidth
+0x41fe8c3c	6665	ok	SpTableList::centerFontSize
+0x41fe8c48	6672	ok	SpTableList::setCenterFontSize
+0x41fe8c58	6679	ok	SpTableList::tailFontSize
+0x41fe8c64	6686	ok	SpTableList::setTailFontSize
+0x41fe8c74	6693	ok	SpTableList::hightColor
+0x41fe8c94	6708	ok	SpTableList::setHightColor
+0x41fe8ca0	6715	ok	SpTableList::useDefaultStyle
+0x41fe8ca6	6721	ok	SpTableList::setUseDefaultStyle
+0x41fe8cbc	6731	ok	SpTableList::getCurrentTime
+0x41fe8d6c	6757	ok	QtPrivate::QVariantValueHelper<QPixmap>::metaType
+0x41fe8dc8	6785	ok	styleDelegate::paint
+0x41fe9280	6982	ok	SpTableList::SpTableList
+0x41fe93e0	7050	ok	SpTableList::mousePressEvent
+0x41fe943c	7077	ok	SpTableList::mouseMoveEvent
+0x41fe94d8	7120	ok	SpTableList::mouseReleaseEvent
+0x41fe95bc	7171	ok	FUN_41fe95bc
+0x41fe95e0	7182	ok	FUN_41fe95e0
+0x41fe95fc	7194	ok	FUN_41fe95fc
+0x41fe961e	7203	ok	QWidget::setGeometry
+0x41fe963e	7210	ok	QPainter::drawPixmap
+0x41fe9666	7225	ok	PlayButton::getButtonId
+0x41fe966a	7231	ok	PlayButton::setButtonDisable
+0x41fe9670	7238	ok	PlayButton::mousePressEvent
+0x41fe9688	7249	ok	PlayButton::mouseReleaseEvent
+0x41fe96ae	7261	ok	PlayButton::paintEvent
+0x41fe9718	7283	ok	MultipleStateButton::getButtonId
+0x41fe971c	7289	ok	MultipleStateButton::getButtonValue
+0x41fe9720	7295	ok	MultipleStateButton::setButtonValue
+0x41fe9742	7306	ok	MultipleStateButton::setButtonDisable
+0x41fe974a	7313	ok	MultipleStateButton::mousePressEvent
+0x41fe9762	7324	ok	MultipleStateButton::mouseReleaseEvent
+0x41fe979e	7343	ok	QPixmap::operator=
+0x41fe97d8	7364	ok	QList<QPixmap>::~QList
+0x41fe97ee	7376	ok	QList<QPixmap>::at
+0x41fe97fc	7382	ok	MultipleStateButton::paintEvent
+0x41fe98c8	7431	ok	QList<QPixmap>::node_copy
+0x41fe9924	7448	ok	QList<QPixmap>::detach_helper_grow
+0x41fe99e6	7475	ok	QList<QPixmap>::append
+0x41fe9a44	7491	ok	PlayButton::PlayButton
+0x41fe9b58	7530	ok	PlayButton::~PlayButton
+0x41fe9b94	7541	ok	PlayButton::~PlayButton
+0x41fe9b9c	7548	ok	PlayButton::~PlayButton
+0x41fe9bb0	7556	ok	PlayButton::~PlayButton
+0x41fe9bb8	7563	ok	MultipleStateButton::MultipleStateButton
+0x41fe9d8c	7643	ok	MultipleStateButton::~MultipleStateButton
+0x41fe9dd0	7656	ok	MultipleStateButton::~MultipleStateButton
+0x41fe9dd8	7663	ok	MultipleStateButton::~MultipleStateButton
+0x41fe9dec	7672	ok	MultipleStateButton::~MultipleStateButton
+0x41fe9df4	7679	ok	FUN_41fe9df4
+0x41fe9e18	7690	ok	FUN_41fe9e18
+0x41fe9e56	7702	ok	SpMultipleButton::buttonId
+0x41fe9e5a	7708	ok	SpMultipleButton::setButtonId
+0x41fe9e5e	7715	ok	SpMultipleButton::totalValue
+0x41fe9e62	7721	ok	SpMultipleButton::currentValue
+0x41fe9e66	7727	ok	SpMultipleButton::setCurrentValue
+0x41fe9e82	7742	ok	SpMultipleButton::disableState
+0x41fe9e88	7748	ok	SpMultipleButton::backgroundImage
+0x41fe9e96	7758	ok	SpMultipleButton::setBackgroundImage
+0x41fe9eca	7774	ok	SpMultipleButton::setAutoChange
+0x41fe9ed0	7781	ok	SpMultipleButton::mousePressEvent
+0x41fe9ee8	7792	ok	SpMultipleButton::mouseReleaseEvent
+0x41fe9f30	7815	ok	QList<QPixmap>::clear
+0x41fe9f54	7827	ok	SpMultipleButton::normalImage0
+0x41fe9f6e	7839	ok	SpMultipleButton::normalImage1
+0x41fe9f88	7851	ok	SpMultipleButton::normalImage2
+0x41fe9fa2	7863	ok	SpMultipleButton::normalImage3
+0x41fe9fbc	7875	ok	SpMultipleButton::normalImage4
+0x41fe9fd6	7887	ok	SpMultipleButton::normalImage5
+0x41fe9ff0	7899	ok	SpMultipleButton::normalImage6
+0x41fea00a	7911	ok	SpMultipleButton::normalImage7
+0x41fea024	7923	ok	SpMultipleButton::pressImage0
+0x41fea03e	7935	ok	SpMultipleButton::pressImage1
+0x41fea058	7947	ok	SpMultipleButton::pressImage2
+0x41fea072	7959	ok	SpMultipleButton::pressImage3
+0x41fea08c	7971	ok	SpMultipleButton::pressImage4
+0x41fea0a6	7983	ok	SpMultipleButton::pressImage5
+0x41fea0c0	7995	ok	SpMultipleButton::pressImage6
+0x41fea0da	8007	ok	SpMultipleButton::pressImage7
+0x41fea0f4	8019	ok	SpMultipleButton::checkData
+0x41fea15e	8049	ok	SpMultipleButton::setTotalValue
+0x41fea174	8083	ok	SpMultipleButton::setDisableState
+0x41fea17c	8114	ok	SpMultipleButton::paintEvent
+0x41fea26c	8173	ok	QList<QPixmap>::insert
+0x41fea2c6	8189	ok	QList<QPixmap>::detach_helper
+0x41fea322	8212	ok	QList<QPixmap>::removeAt
+0x41fea364	8232	ok	SpMultipleButton::setNormalImage0
+0x41fea38a	8264	ok	SpMultipleButton::setNormalImage1
+0x41fea3b0	8296	ok	SpMultipleButton::setNormalImage2
+0x41fea3d6	8328	ok	SpMultipleButton::setNormalImage3
+0x41fea3fc	8360	ok	SpMultipleButton::setNormalImage4
+0x41fea422	8392	ok	SpMultipleButton::setNormalImage5
+0x41fea448	8424	ok	SpMultipleButton::setNormalImage6
+0x41fea46e	8456	ok	SpMultipleButton::setNormalImage7
+0x41fea494	8488	ok	SpMultipleButton::setPressImage0
+0x41fea4fc	8533	ok	SpMultipleButton::setPressImage1
+0x41fea522	8565	ok	SpMultipleButton::setPressImage2
+0x41fea548	8597	ok	SpMultipleButton::setPressImage3
+0x41fea56e	8629	ok	SpMultipleButton::setPressImage4
+0x41fea594	8661	ok	SpMultipleButton::setPressImage5
+0x41fea5ba	8693	ok	SpMultipleButton::setPressImage6
+0x41fea5e0	8725	ok	SpMultipleButton::setPressImage7
+0x41fea608	8757	ok	SpMultipleButton::SpMultipleButton
+0x41fea6f8	8795	ok	SpMultipleButton::~SpMultipleButton
+0x41fea73c	8807	ok	SpMultipleButton::~SpMultipleButton
+0x41fea744	8814	ok	SpMultipleButton::~SpMultipleButton
+0x41fea758	8822	ok	SpMultipleButton::~SpMultipleButton
+0x41fea760	8829	ok	SpMultipleButton::setPixmapList
+0x41fea810	8859	ok	SpSetupSlider::sliderNormalImage
+0x41fea81e	8869	ok	SpSetupSlider::setSliderNormalImage
+0x41fea824	8876	ok	SpSetupSlider::sliderPressImage
+0x41fea832	8886	ok	SpSetupSlider::setSliderPressImage
+0x41fea838	8893	ok	SpSetupSlider::pointNormalImage
+0x41fea846	8903	ok	SpSetupSlider::setPointNormalImage
+0x41fea84c	8910	ok	SpSetupSlider::pointPressImage
+0x41fea85a	8920	ok	SpSetupSlider::itemID
+0x41fea85e	8926	ok	SpSetupSlider::setItemID
+0x41fea862	8933	ok	SpSetupSlider::maxValue
+0x41fea866	8939	ok	SpSetupSlider::setMaxValue
+0x41fea86a	8946	ok	SpSetupSlider::currentValue
+0x41fea86e	8952	ok	SpSetupSlider::topValue
+0x41fea874	8958	ok	SpSetupSlider::setTopValue
+0x41fea8d0	8978	ok	SpSetupSlider::topYDeviation
+0x41fea8d4	8984	ok	SpSetupSlider::setTopYDeviation
+0x41fea8f6	9001	ok	SpSetupSlider::currentYDeviation
+0x41fea8fa	9007	ok	SpSetupSlider::setCurrentYDeviation
+0x41fea92a	9030	ok	SpSetupSlider::isChangeColor
+0x41fea930	9036	ok	SpSetupSlider::changeColor
+0x41fea9c4	9065	ok	SpSetupSlider::sliderHSize
+0x41fea9c8	9071	ok	SpSetupSlider::setSliderHSize
+0x41feaa26	9095	ok	SpSetupSlider::sliderYDeviation
+0x41feaa2a	9101	ok	SpSetupSlider::setSliderYDeviation
+0x41feaa88	9125	ok	SpSetupSlider::getTouchPos
+0x41feaace	9142	ok	SpSetupSlider::paintEvent
+0x41feab18	9165	ok	SpSetupSlider::mouseReleaseEvent
+0x41feab48	9187	ok	SpSetupSlider::setTouchPos
+0x41feabcc	9202	ok	SpSetupSlider::setCurrentValue
+0x41feac40	9226	ok	SpSetupSlider::initWidget
+0x41feadf4	9299	ok	SpSetupSlider::setPointPressImage
+0x41feae10	9308	ok	SpSetupSlider::setTouchPos
+0x41feaf20	9354	ok	SpSetupSlider::mousePressEvent
+0x41feaf70	9374	ok	SpSetupSlider::mouseMoveEvent
+0x41feafac	9389	ok	SpSetupSlider::SpSetupSlider
+0x41feb0a0	9431	ok	SpSetupSlider::~SpSetupSlider
+0x41feb0ec	9444	ok	SpSetupSlider::~SpSetupSlider
+0x41feb0f4	9451	ok	SpSetupSlider::~SpSetupSlider
+0x41feb108	9459	ok	SpSetupSlider::~SpSetupSlider
+0x41feb110	9466	ok	FUN_41feb110
+0x41feb12e	9476	ok	FUN_41feb12e
+0x41feb160	9494	ok	SpSetupSliderContainer::totalNumber
+0x41feb164	9500	ok	SpSetupSliderContainer::saveDataSlot
+0x41feb168	9509	ok	QList<QPointF>::~QList
+0x41feb17e	9521	ok	QList<int>::~QList
+0x41feb194	9533	ok	QList<int>::QList
+0x41feb1d4	9552	ok	SpSetupSliderContainer::getValueList
+0x41feb1e4	9560	ok	SpSetupSliderContainer::setValueList
+0x41feb22c	9579	ok	QList<int>::detach_helper_grow
+0x41feb2a4	9608	ok	QList<int>::append
+0x41feb2da	9626	ok	QList<QPointF>::node_copy
+0x41feb32c	9647	ok	QList<QPointF>::QList
+0x41feb386	9666	ok	SpSetupSliderContainer::getPointList
+0x41feb394	9676	ok	SpSetupSliderContainer::setPointList
+0x41feb3e0	9696	ok	QList<QPointF>::detach_helper_grow
+0x41feb4b2	9723	ok	QList<QPointF>::append
+0x41feb51c	9745	ok	SpSetupSliderContainer::SpSetupSliderContainer
+0x41feb634	9786	ok	SpSetupSliderContainer::setTotalNumber
+0x41feb6a8	9813	ok	QList<QPointF>::detach_helper
+0x41feb704	9835	ok	QList<QPointF>::operator[]
+0x41feb726	9844	ok	SpSetupSliderContainer::paintEvent
+0x41feb950	9940	ok	SpSetupSliderContainer::valueChangeSlot
+0x41feba60	9993	ok	SpLockButton::showMode
+0x41feba64	9999	ok	SpLockButton::setShowMode
+0x41feba6a	10006	ok	SpLockButton::disableMode
+0x41feba6e	10012	ok	SpLockButton::normalImage
+0x41feba7c	10022	ok	SpLockButton::pressImage
+0x41feba8a	10032	ok	SpLockButton::setPressImage
+0x41feba98	10042	ok	SpLockButton::disableImage
+0x41febaa6	10052	ok	SpLockButton::imageAlpha
+0x41febaaa	10058	ok	SpLockButton::disableAlpha
+0x41febaae	10064	ok	SpLockButton::disableState
+0x41febab4	10070	ok	SpLockButton::setDisableState
+0x41febabe	10078	ok	SpLockButton::isDown
+0x41febac4	10084	ok	SpLockButton::setIsDown
+0x41febacc	10092	ok	SpLockButton::buttonID
+0x41febadc	10105	ok	SpLockButton::setButtonID
+0x41febae2	10112	ok	SpLockButton::displayText
+0x41febaf4	10125	ok	SpLockButton::setDisplayText
+0x41febafa	10132	ok	SpLockButton::normalTextColor
+0x41febb14	10149	ok	SpLockButton::setNormalTextColor
+0x41febb1a	10156	ok	SpLockButton::pressTextColor
+0x41febb34	10173	ok	SpLockButton::setPressTextColor
+0x41febb3a	10180	ok	SpLockButton::disableTextColor
+0x41febb54	10197	ok	SpLockButton::setDisableTextColor
+0x41febb5a	10204	ok	SpLockButton::paintEvent
+0x41febce0	10284	ok	SpLockButton::SpLockButton
+0x41febe30	10317	ok	SpLockButton::~SpLockButton
+0x41febe84	10331	ok	SpLockButton::~SpLockButton
+0x41febe8c	10338	ok	SpLockButton::~SpLockButton
+0x41febea0	10346	ok	SpLockButton::~SpLockButton
+0x41febea8	10353	ok	SpLockButton::setPressImageAlpha
+0x41febf78	10389	ok	SpLockButton::setNormalImage
+0x41febfd0	10411	ok	SpLockButton::setDisableImage
+0x41fec00a	10428	ok	SpLockButton::setDisableMode
+0x41fec016	10436	ok	SpLockButton::setDisableAlpha
+0x41fec022	10444	ok	SpLockButton::setImageAlpha
+0x41fec038	10458	ok	SpLockButton::mousePressEvent
+0x41fec07e	10475	ok	SpLockButton::mouseMoveEvent
+0x41fec082	10482	ok	SpLockButton::mouseReleaseEvent
+0x41fec0b8	10497	ok	QString::clear
+0x41fec0e0	10511	ok	SpRollingText::SpRollingText
+0x41fec20c	10543	ok	SpRollingText::~SpRollingText
+0x41fec258	10556	ok	SpRollingText::~SpRollingText
+0x41fec260	10563	ok	SpRollingText::~SpRollingText
+0x41fec274	10571	ok	SpRollingText::~SpRollingText
+0x41fec27c	10578	ok	SpRollingText::setText
+0x41fec3e8	10648	ok	SpRollingText::text
+0x41fec408	10670	ok	SpRollingText::setFontSize
+0x41fec440	10686	ok	SpRollingText::fontSize
+0x41fec444	10692	ok	SpRollingText::clear
+0x41fec474	10706	ok	SpRollingText::setWaitRoll
+0x41fec492	10723	ok	SpRollingText::updateIndex
+0x41fec4aa	10734	ok	SpRollingText::paintFinishSlot
+0x41fec548	10769	ok	SpRollingText::paintEvent
+0x41fec608	10810	ok	SpMaskBackground::metaObject
+0x41fec630	10822	ok	SpMaskBackground::pressMask
+0x41fec660	10831	ok	SpMaskBackground::releaseMask
+0x41fec690	10840	ok	FUN_41fec690
+0x41fec6fc	10874	ok	SpMaskBackground::qt_metacast
+0x41fec728	10892	ok	SpMaskBackground::qt_metacall
+0x41fec808	10970	ok	SpHomeIcon::metaObject
+0x41fec830	10982	ok	SpHomeIcon::itemPress
+0x41fec85c	10996	ok	SpHomeIcon::itemMove
+0x41fec88c	11010	ok	SpHomeIcon::itemRelease
+0x41fec8bc	11024	ok	SpHomeIcon::itemClick
+0x41fec8e8	11036	ok	FUN_41fec8e8
+0x41fec9c0	11091	ok	SpHomeIcon::qt_metacast
+0x41fec9ec	11109	ok	SpHomeIcon::qt_metacall
+0x41fecb64	11221	ok	SpIconButton::metaObject
+0x41fecb8c	11233	ok	SpIconButton::btnPressed
+0x41fecbb4	11245	ok	SpIconButton::btnReleased
+0x41fecbe0	11257	ok	SpIconButton::btnClicked
+0x41fecc0c	11269	ok	SpIconButton::btnLongPress
+0x41fecc38	11281	ok	SpIconButton::btnLongRelease
+0x41fecc64	11293	ok	FUN_41fecc64
+0x41fecd8c	11366	ok	SpIconButton::qt_metacast
+0x41fecdbc	11384	ok	SpIconButton::qt_metacall
+0x41fecfdc	11542	ok	SpDisLabel::metaObject
+0x41fed004	11554	ok	SpDisLabel::pressed
+0x41fed024	11561	ok	SpDisLabel::released
+0x41fed044	11568	ok	FUN_41fed044
+0x41fed0a4	11601	ok	SpDisLabel::qt_metacast
+0x41fed0d4	11619	ok	SpDisLabel::qt_metacall
+0x41fed294	11748	ok	SpHorStrButton::metaObject
+0x41fed2bc	11760	ok	SpHorStrButton::clicked
+0x41fed2e4	11772	ok	FUN_41fed2e4
+0x41fed350	11802	ok	SpHorStrButton::qt_metacast
+0x41fed37c	11820	ok	SpHorStrButton::qt_metacall
+0x41fed4c0	11917	ok	SpVerStrButton::metaObject
+0x41fed4e8	11929	ok	SpVerStrButton::pressed
+0x41fed514	11943	ok	SpVerStrButton::clicked
+0x41fed544	11957	ok	FUN_41fed544
+0x41fed5ac	11995	ok	SpVerStrButton::qt_metacast
+0x41fed5dc	12013	ok	SpVerStrButton::qt_metacall
+0x41fed7bc	12149	ok	SpBackgroundImage::metaObject
+0x41fed7e4	12161	ok	SpBackgroundImage::qt_metacast
+0x41fed810	12179	ok	SpBackgroundImage::qt_metacall
+0x41fed8c4	12236	ok	styleDelegate::metaObject
+0x41fed8ec	12248	ok	SpTableList::metaObject
+0x41fed914	12260	ok	SpTableList::itemClicked
+0x41fed948	12279	ok	SpTableList::itemClicked
+0x41fed978	12293	ok	FUN_41fed978
+0x41fed9e0	12322	ok	styleDelegate::qt_metacast
+0x41feda0c	12340	ok	styleDelegate::qt_metacall
+0x41feda10	12347	ok	SpTableList::qt_metacast
+0x41feda3c	12365	ok	SpTableList::qt_metacall
+0x41fedb40	12455	ok	PlayButton::metaObject
+0x41fedb68	12467	ok	MultipleStateButton::metaObject
+0x41fedb90	12479	ok	PlayButton::clicked
+0x41fedbc4	12497	ok	MultipleStateButton::clicked
+0x41fedc78	12515	ok	PlayButton::qt_metacast
+0x41fedca4	12533	ok	MultipleStateButton::qt_metacast
+0x41fedcd0	12552	ok	PlayButton::qt_metacall
+0x41fedd0a	12578	ok	MultipleStateButton::qt_metacall
+0x41fedd44	12605	ok	SpMultipleButton::metaObject
+0x41fedd6c	12617	ok	SpMultipleButton::clicked
+0x41fedde0	12635	ok	SpMultipleButton::qt_metacast
+0x41fede10	12653	ok	SpMultipleButton::qt_metacall
+0x41fee200	12875	ok	SpSetupSlider::metaObject
+0x41fee228	12887	ok	SpSetupSlider::valueChangeSig
+0x41fee26c	12911	ok	SpSetupSlider::saveDataSig
+0x41fee28c	12918	ok	SpSetupSlider::btnPressed
+0x41fee2c8	12936	ok	FUN_41fee2c8
+0x41fee360	12987	ok	SpSetupSlider::qt_metacast
+0x41fee390	13005	ok	SpSetupSlider::qt_metacall
+0x41fee560	13143	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Destruct
+0x41fee562	13150	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Construct
+0x41fee5a4	13203	ok	QtPrivate::ConverterFunctor<QList<int>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<QList<int>>>::convert
+0x41fee61c	13233	ok	QtMetaTypePrivate::IteratorOwner<QList<int>::const_iterator>::equal
+0x41fee62c	13240	ok	QtMetaTypePrivate::QSequentialIterableImpl::getImpl<QList<int>>
+0x41fee63a	13254	ok	QtMetaTypePrivate::QSequentialIterableImpl::sizeImpl<QList<int>>
+0x41fee644	13260	ok	QtMetaTypePrivate::IteratorOwner<QList<int>::const_iterator>::assign
+0x41fee65a	13274	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Delete
+0x41fee664	13285	ok	QtMetaTypePrivate::IteratorOwner<QList<int>::const_iterator>::destroy
+0x41fee670	13295	ok	SpSetupSliderContainer::metaObject
+0x41fee698	13307	ok	SpSetupSliderContainer::valueChangeSig
+0x41fee6c0	13320	ok	SpSetupSliderContainer::saveDataSig
+0x41fee6e0	13327	ok	QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<QList<int>>
+0x41fee6fc	13343	ok	FUN_41fee6fc
+0x41fee706	13350	ok	QtMetaTypePrivate::IteratorOwner<QList<int>::const_iterator>::advance
+0x41fee70c	13358	ok	QtMetaTypePrivate::QSequentialIterableImpl::atImpl<QList<int>>
+0x41fee72a	13372	ok	QtMetaTypePrivate::QSequentialIterableImpl::moveToBeginImpl<QList<int>>
+0x41fee746	13388	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Create
+0x41fee794	13445	ok	QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id
+0x41fee820	13473	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<int>,true>::Construct
+0x41fee844	13486	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<int>,true>::Create
+0x41fee884	13502	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<int>,true>::Destruct
+0x41fee888	13509	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QList<int>,true>::Delete
+0x41fee8a0	13520	ok	SpSetupSliderContainer::~SpSetupSliderContainer
+0x41fee908	13548	ok	SpSetupSliderContainer::~SpSetupSliderContainer
+0x41fee910	13555	ok	SpSetupSliderContainer::~SpSetupSliderContainer
+0x41fee924	13564	ok	SpSetupSliderContainer::~SpSetupSliderContainer
+0x41fee92c	13571	ok	QtPrivate::ValueTypeIsMetaType<QList<int>,true>::registerConverter
+0x41fee9b4	13604	ok	QMetaTypeId<QList<int>>::qt_metatype_id
+0x41feeadc	13666	ok	FUN_41feeadc
+0x41feeb9c	13716	ok	QtPrivate::ConverterFunctor<QList<int>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<QList<int>>>::~ConverterFunctor
+0x41feebb8	13733	ok	SpSetupSliderContainer::qt_metacast
+0x41feebe4	13752	ok	SpSetupSliderContainer::qt_metacall
+0x41feec64	13798	ok	SpLockButton::metaObject
+0x41feec8c	13810	ok	SpLockButton::btnPressed
+0x41feecb4	13822	ok	SpLockButton::btnReleased
+0x41feece0	13834	ok	FUN_41feece0
+0x41feed6c	13872	ok	SpLockButton::qt_metacast
+0x41feed9c	13890	ok	SpLockButton::qt_metacall
+0x41feefa8	14040	ok	SpRollingText::metaObject
+0x41feefd0	14052	ok	SpRollingText::paintFinish
+0x41feeff0	14059	ok	FUN_41feeff0
+0x41fef040	14120	ok	SpRollingText::qt_metacast
+0x41fef06c	14138	ok	SpRollingText::qt_metacall
+0x41fef150	14222	ok	_DT_FINI
+0x42006000		external	<EXTERNAL>::QAbstractItemView::horizontalScrollbarValueChanged
+0x42006004		external	<EXTERNAL>::QAbstractItemDelegate::helpEvent
+0x42006008		external	<EXTERNAL>::QWidget::mouseReleaseEvent
+0x4200600c		external	<EXTERNAL>::QWidget::setGraphicsEffect
+0x42006010		external	<EXTERNAL>::QTableView::qt_metacast
+0x42006014		external	<EXTERNAL>::QFileDevice::close
+0x42006018		external	<EXTERNAL>::QWidget::mouseDoubleClickEvent
+0x4200601c		external	<EXTERNAL>::QDateTime::toString
+0x42006020		external	<EXTERNAL>::QWidget::metric
+0x42006024		external	<EXTERNAL>::QWidget::heightForWidth
+0x4200602c		external	<EXTERNAL>::QTableView::timerEvent
+0x42006030		external	<EXTERNAL>::QStyledItemDelegate::eventFilter
+0x42006034		external	<EXTERNAL>::QWidget::mouseMoveEvent
+0x42006038		external	<EXTERNAL>::QListData::remove
+0x4200603c		external	<EXTERNAL>::QWidget::update
+0x42006040		external	<EXTERNAL>::QMetaObject::activate
+0x42006044		external	<EXTERNAL>::QPainter::drawPixmap
+0x42006048		external	<EXTERNAL>::QWidget::sizeHint
+0x4200604c		external	<EXTERNAL>::QWidget::tabletEvent
+0x42006050		external	<EXTERNAL>::QObject::eventFilter
+0x42006054		external	<EXTERNAL>::QTimer::start
+0x42006058		external	<EXTERNAL>::QTableView::visualRect
+0x4200605c		external	<EXTERNAL>::QObject::childEvent
+0x42006060		external	<EXTERNAL>::QString::remove
+0x42006064		external	<EXTERNAL>::QTimer::setInterval
+0x42006068		external	<EXTERNAL>::QTableView::setShowGrid
+0x4200606c		external	<EXTERNAL>::QGradient::setColorAt
+0x42006070		external	<EXTERNAL>::QAbstractItemView::mouseMoveEvent
+0x42006074		external	<EXTERNAL>::QFont::QFont
+0x42006078		external	<EXTERNAL>::QDateTime::~QDateTime
+0x42006080		external	<EXTERNAL>::QWidget::moveEvent
+0x42006084		external	<EXTERNAL>::QAbstractItemView::dragEnterEvent
+0x42006088		external	<EXTERNAL>::QAbstractItemView::updateEditorData
+0x4200608c		external	<EXTERNAL>::QStyledItemDelegate::qt_metacast
+0x42006090		external	<EXTERNAL>::QAbstractItemView::keyboardSearch
+0x42006094		external	<EXTERNAL>::QVariant::toString
+0x42006098		external	<EXTERNAL>::QTableView::indexAt
+0x4200609c		external	<EXTERNAL>::QPainter::drawImage
+0x420060a0		external	<EXTERNAL>::QWidget::qt_metacast
+0x420060a4		external	<EXTERNAL>::QTableView::paintEvent
+0x420060a8		external	<EXTERNAL>::QVariant::toInt
+0x420060ac		external	<EXTERNAL>::QPainter::QPainter
+0x420060b0		external	<EXTERNAL>::QWidget::dragEnterEvent
+0x420060b4		external	<EXTERNAL>::__cxa_rethrow
+0x420060b8		external	<EXTERNAL>::QPainter::setCompositionMode
+0x420060bc		external	<EXTERNAL>::QAbstractItemView::setItemDelegate
+0x420060c0		external	<EXTERNAL>::__gxx_personality_v0
+0x420060c4		external	<EXTERNAL>::QAbstractSlider::maximum
+0x420060c8		external	<EXTERNAL>::QAbstractSlider::minimum
+0x420060cc		external	<EXTERNAL>::QWidget::closeEvent
+0x420060d0		external	<EXTERNAL>::QFont::setPixelSize
+0x420060d8		external	<EXTERNAL>::QWidget::dragLeaveEvent
+0x420060dc		external	<EXTERNAL>::QDateTime::currentDateTime
+0x420060e0		external	<EXTERNAL>::QAbstractItemView::selectAll
+0x420060e4		external	<EXTERNAL>::std::ios_base::Init::Init
+0x420060e8		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x420060ec		external	<EXTERNAL>::QPen::QPen
+0x420060f0		external	<EXTERNAL>::QColor::QColor
+0x420060f4		external	<EXTERNAL>::QTableView::horizontalHeader
+0x420060f8		external	<EXTERNAL>::QImage::~QImage
+0x420060fc		external	<EXTERNAL>::QGraphicsOpacityEffect::QGraphicsOpacityEffect
+0x42006100		external	<EXTERNAL>::QObject::disconnectNotify
+0x42006104		external	<EXTERNAL>::QPainter::setFont
+0x42006108		external	<EXTERNAL>::QAbstractItemView::setVerticalScrollMode
+0x4200610c		external	<EXTERNAL>::QTableView::doItemsLayout
+0x42006110		external	<EXTERNAL>::QString::toInt
+0x42006114		external	<EXTERNAL>::QPainter::drawLines
+0x42006118		external	<EXTERNAL>::QWidget::inputMethodQuery
+0x4200611c		external	<EXTERNAL>::QAbstractItemView::focusInEvent
+0x42006124		external	<EXTERNAL>::QStyledItemDelegate::sizeHint
+0x42006128		external	<EXTERNAL>::QAbstractItemView::reset
+0x4200612c		external	<EXTERNAL>::QString::left
+0x42006130		external	<EXTERNAL>::QStyledItemDelegate::editorEvent
+0x42006134		external	<EXTERNAL>::QListData::detach
+0x42006138		external	<EXTERNAL>::QAbstractItemView::inputMethodEvent
+0x4200613c		external	<EXTERNAL>::QStyledItemDelegate::initStyleOption
+0x42006140		external	<EXTERNAL>::QTableView::updateGeometries
+0x42006144		external	<EXTERNAL>::QPainter::restore
+0x42006148		external	<EXTERNAL>::QStyledItemDelegate::QStyledItemDelegate
+0x4200614c		external	<EXTERNAL>::QWidget::keyReleaseEvent
+0x42006150		external	<EXTERNAL>::QLabel::setText
+0x42006154		external	<EXTERNAL>::QPainter::setBrush
+0x42006158		external	<EXTERNAL>::QVariant::~QVariant
+0x4200615c		external	<EXTERNAL>::QAbstractItemView::updateEditorGeometries
+0x42006160		external	<EXTERNAL>::QFile::~QFile
+0x42006164		external	<EXTERNAL>::QWidget::redirected
+0x42006168		external	<EXTERNAL>::QMetaType::registerConverterFunction
+0x4200616c		external	<EXTERNAL>::QWidget::enterEvent
+0x42006170		external	<EXTERNAL>::QString::fromAscii_helper
+0x42006174		external	<EXTERNAL>::QByteArray::append
+0x42006178		external	<EXTERNAL>::QMetaType::unregisterConverterFunction
+0x4200617c		external	<EXTERNAL>::QColor::setRgb
+0x42006180		external	<EXTERNAL>::QWidget::pos
+0x42006184		external	<EXTERNAL>::QPainter::setPen
+0x42006188		external	<EXTERNAL>::QFontMetrics::QFontMetrics
+0x4200618c		external	<EXTERNAL>::QWidget::setGeometry
+0x42006190		external	<EXTERNAL>::QMessageLogger::debug
+0x42006194		external	<EXTERNAL>::QObject::customEvent
+0x42006198		external	<EXTERNAL>::QFont::setPointSize
+0x4200619c		external	<EXTERNAL>::QAbstractItemView::setSelectionMode
+0x420061a0		external	<EXTERNAL>::QAbstractItemDelegate::paintingRoles
+0x420061a4		external	<EXTERNAL>::__aeabi_atexit
+0x420061a8		external	<EXTERNAL>::QPainter::drawText
+0x420061ac		external	<EXTERNAL>::QObject::sender
+0x420061b0		external	<EXTERNAL>::QWidget::actionEvent
+0x420061b4		external	<EXTERNAL>::QPainter::drawPath
+0x420061b8		external	<EXTERNAL>::QWidget::hideEvent
+0x420061bc		external	<EXTERNAL>::QWidget::setFixedSize
+0x420061c0		external	<EXTERNAL>::QWidget::initPainter
+0x420061c4		external	<EXTERNAL>::QFont::~QFont
+0x420061c8		external	<EXTERNAL>::QObject::timerEvent
+0x420061cc		external	<EXTERNAL>::QArrayData::deallocate
+0x420061d0		external	<EXTERNAL>::QWidget::leaveEvent
+0x420061d4		external	<EXTERNAL>::QLabel::QLabel
+0x420061d8		external	<EXTERNAL>::QTextStream::~QTextStream
+0x420061dc		external	<EXTERNAL>::QStyledItemDelegate::~QStyledItemDelegate
+0x420061e0		external	<EXTERNAL>::QAbstractItemView::editorDestroyed
+0x420061e4		external	<EXTERNAL>::QPixmap::isNull
+0x420061e8		external	<EXTERNAL>::QPixmap::setColorTable
+0x420061ec		external	<EXTERNAL>::QWidget::hasHeightForWidth
+0x420061f0		external	<EXTERNAL>::QPixmap::QPixmap
+0x420061f8		external	<EXTERNAL>::QAbstractItemView::inputMethodQuery
+0x420061fc		external	<EXTERNAL>::QTableView::scrollContentsBy
+0x42006200		external	<EXTERNAL>::QIODevice::readAll
+0x42006204		external	<EXTERNAL>::QImage::height
+0x4200620c		external	<EXTERNAL>::QTableView::setSelectionModel
+0x42006210		external	<EXTERNAL>::QWidget::sharedPainter
+0x42006214		external	<EXTERNAL>::QAbstractItemView::mouseDoubleClickEvent
+0x42006218		external	<EXTERNAL>::QWidget::resizeEvent
+0x4200621c		external	<EXTERNAL>::QWidget::paintEngine
+0x42006224		external	<EXTERNAL>::QPainter::end
+0x42006228		external	<EXTERNAL>::QFont::pointSize
+0x4200622c		external	<EXTERNAL>::QAbstractItemView::selectionCommand
+0x42006230		external	<EXTERNAL>::QWidget::setVisible
+0x42006234		external	<EXTERNAL>::QWidget::devType
+0x42006238		external	<EXTERNAL>::QTimer::QTimer
+0x4200623c		external	<EXTERNAL>::std::terminate
+0x42006240		external	<EXTERNAL>::QAbstractItemView::closeEditor
+0x42006244		external	<EXTERNAL>::QAbstractItemView::startDrag
+0x42006248		external	<EXTERNAL>::QStyledItemDelegate::updateEditorGeometry
+0x4200624c		external	<EXTERNAL>::QAbstractItemDelegate::elidedText
+0x42006250		external	<EXTERNAL>::QString::mid
+0x42006254		external	<EXTERNAL>::QWidget::nativeEvent
+0x4200625c		external	<EXTERNAL>::QListData::insert
+0x42006260		external	<EXTERNAL>::QString::chop
+0x42006264		external	<EXTERNAL>::QPainter::QPainter
+0x42006268		external	<EXTERNAL>::QMetaType::hasRegisteredConverterFunction
+0x4200626c		external	<EXTERNAL>::QTableView::setSelection
+0x42006270		external	<EXTERNAL>::QFontMetrics::~QFontMetrics
+0x42006274		external	<EXTERNAL>::QImage::width
+0x42006278		external	<EXTERNAL>::QHeaderView::setDefaultSectionSize
+0x4200627c		external	<EXTERNAL>::QLabel::setAlignment
+0x42006280		external	<EXTERNAL>::qt_message_output
+0x42006284		external	<EXTERNAL>::QWidget::focusOutEvent
+0x42006288		external	<EXTERNAL>::QVariant::convert
+0x4200628c		external	<EXTERNAL>::QWidget::focusInEvent
+0x42006290		external	<EXTERNAL>::QVariant::userType
+0x42006294		external	<EXTERNAL>::QWidget::devType
+0x42006298		external	<EXTERNAL>::QPixmap::operator=
+0x4200629c		external	<EXTERNAL>::QLinearGradient::QLinearGradient
+0x420062a0		external	<EXTERNAL>::QPainter::drawRoundedRect
+0x420062a4		external	<EXTERNAL>::QByteArray::endsWith
+0x420062a8		external	<EXTERNAL>::QWidget::qt_metacall
+0x420062ac		external	<EXTERNAL>::QTableView::sizeHintForColumn
+0x420062b0		external	<EXTERNAL>::QWidget::scroll
+0x420062b4		external	<EXTERNAL>::QTableView::verticalHeader
+0x420062b8		external	<EXTERNAL>::QWidget::changeEvent
+0x420062bc		external	<EXTERNAL>::QTextStream::operator<<
+0x420062c0		external	<EXTERNAL>::QAbstractItemView::mouseReleaseEvent
+0x420062c4		external	<EXTERNAL>::QAbstractItemView::verticalScrollbarValueChanged
+0x420062c8		external	<EXTERNAL>::QTableView::verticalScrollbarAction
+0x420062cc		external	<EXTERNAL>::QPixmap::size
+0x420062d0		external	<EXTERNAL>::QTableView::visualRegionForSelection
+0x420062d4		external	<EXTERNAL>::QAbstractScrollArea::sizeHint
+0x420062d8		external	<EXTERNAL>::QAbstractItemView::commitData
+0x420062dc		external	<EXTERNAL>::QTableView::setModel
+0x420062e0		external	<EXTERNAL>::QAbstractItemView::focusNextPrevChild
+0x420062e4		external	<EXTERNAL>::QPainterPath::QPainterPath
+0x420062e8		external	<EXTERNAL>::QAbstractItemView::event
+0x420062ec		external	<EXTERNAL>::QWidget::dragMoveEvent
+0x420062f0		external	<EXTERNAL>::QWidget::sharedPainter
+0x420062f4		external	<EXTERNAL>::QPainter::begin
+0x420062f8		external	<EXTERNAL>::QPainterPath::cubicTo
+0x420062fc		external	<EXTERNAL>::QWidget::move
+0x42006300		external	<EXTERNAL>::QTableView::selectedIndexes
+0x42006304		external	<EXTERNAL>::QMetaObject::tr
+0x42006308		external	<EXTERNAL>::QTableView::currentChanged
+0x4200630c		external	<EXTERNAL>::QAbstractItemDelegate::destroyEditor
+0x42006310		external	<EXTERNAL>::QWidget::mapToGlobal
+0x42006314		external	<EXTERNAL>::QPixmap::QPixmap
+0x42006318		external	<EXTERNAL>::QTableView::isIndexHidden
+0x4200631c		external	<EXTERNAL>::QTableView::QTableView
+0x42006320		external	<EXTERNAL>::QGraphicsOpacityEffect::setOpacity
+0x42006328		external	<EXTERNAL>::QPainter::save
+0x4200632c		external	<EXTERNAL>::__cxa_guard_acquire
+0x42006330		external	<EXTERNAL>::operator.delete
+0x42006334		external	<EXTERNAL>::QTableView::selectionChanged
+0x42006338		external	<EXTERNAL>::QAbstractItemView::setSelectionBehavior
+0x4200633c		external	<EXTERNAL>::std::ios_base::Init::~Init
+0x42006340		external	<EXTERNAL>::QFile::QFile
+0x42006344		external	<EXTERNAL>::QStyledItemDelegate::setEditorData
+0x42006348		external	<EXTERNAL>::QString::append
+0x4200634c		external	<EXTERNAL>::QString::operator=
+0x42006350		external	<EXTERNAL>::QTimer::stop
+0x42006354		external	<EXTERNAL>::QMetaType::typeName
+0x4200635c		external	<EXTERNAL>::operator.new
+0x42006360		external	<EXTERNAL>::QListData::dispose
+0x42006364		external	<EXTERNAL>::QLabel::setPixmap
+0x42006368		external	<EXTERNAL>::QWidget::QWidget
+0x4200636c		external	<EXTERNAL>::QStyledItemDelegate::createEditor
+0x42006370		external	<EXTERNAL>::QWidget::paintEngine
+0x42006374		external	<EXTERNAL>::QTableView::~QTableView
+0x42006378		external	<EXTERNAL>::QAbstractSlider::setValue
+0x4200637c		external	<EXTERNAL>::QTableView::horizontalOffset
+0x42006380		external	<EXTERNAL>::QWidget::mousePressEvent
+0x42006384		external	<EXTERNAL>::QStyledItemDelegate::qt_metacall
+0x42006388		external	<EXTERNAL>::QString::endsWith
+0x4200638c		external	<EXTERNAL>::__cxa_begin_catch
+0x42006390		external	<EXTERNAL>::QAbstractItemView::dragLeaveEvent
+0x42006394		external	<EXTERNAL>::QAbstractItemView::viewportEvent
+0x42006398		external	<EXTERNAL>::QTableView::qt_metacall
+0x4200639c		external	<EXTERNAL>::QPen::~QPen
+0x420063a4		external	<EXTERNAL>::QTableView::moveCursor
+0x420063a8		external	<EXTERNAL>::QTableView::viewportSizeHint
+0x420063ac		external	<EXTERNAL>::QString::fromUtf8_helper
+0x420063b0		external	<EXTERNAL>::QAbstractItemView::rowsInserted
+0x420063b4		external	<EXTERNAL>::QVariant::constData
+0x420063b8		external	<EXTERNAL>::QObject::connect
+0x420063bc		external	<EXTERNAL>::QBrush::~QBrush
+0x420063c0		external	<EXTERNAL>::QWidget::redirected
+0x420063c4		external	libgcc_s.so.1::__aeabi_idiv
+0x420063c8		external	<EXTERNAL>::QStyledItemDelegate::displayText
+0x420063cc		external	<EXTERNAL>::QApplication::font
+0x420063d0		external	<EXTERNAL>::QAbstractScrollArea::setupViewport
+0x420063d8		external	<EXTERNAL>::memcpy
+0x420063dc		external	<EXTERNAL>::QWidget::focusNextPrevChild
+0x420063e0		external	<EXTERNAL>::__cxa_end_catch
+0x420063e4		external	<EXTERNAL>::__cxa_guard_release
+0x420063e8		external	<EXTERNAL>::QPainter::drawPixmap
+0x420063ec		external	<EXTERNAL>::QByteArray::append
+0x420063f0		external	<EXTERNAL>::strlen
+0x420063f4		external	<EXTERNAL>::QWidget::event
+0x420063f8		external	<EXTERNAL>::QWidget::setFixedSize
+0x420063fc		external	<EXTERNAL>::QAbstractItemView::edit
+0x42006400		external	<EXTERNAL>::QBrush::QBrush
+0x42006404		external	<EXTERNAL>::QPainter::drawRects
+0x42006408		external	<EXTERNAL>::QFont::QFont
+0x4200640c		external	<EXTERNAL>::QPixmap::colorTable
+0x42006410		external	<EXTERNAL>::QWidget::showEvent
+0x42006414		external	<EXTERNAL>::QFontMetrics::width
+0x42006418		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x4200641c		external	<EXTERNAL>::QAbstractItemView::focusOutEvent
+0x42006420		external	<EXTERNAL>::QPainter::~QPainter
+0x42006424		external	<EXTERNAL>::__dynamic_cast
+0x42006428		external	<EXTERNAL>::QMetaObject::normalizedType
+0x4200642c		external	<EXTERNAL>::QStyledItemDelegate::setModelData
+0x42006430		external	<EXTERNAL>::QTableView::verticalOffset
+0x42006434		external	<EXTERNAL>::QMetaType::registerNormalizedType
+0x42006438		external	<EXTERNAL>::QAbstractScrollArea::horizontalScrollBar
+0x4200643c		external	<EXTERNAL>::QTextStream::operator<<
+0x42006440		external	<EXTERNAL>::QWidget::~QWidget
+0x42006444		external	<EXTERNAL>::strcmp
+0x42006448		external	<EXTERNAL>::QFrame::changeEvent
+0x4200644c		external	<EXTERNAL>::QAbstractItemView::dragMoveEvent
+0x42006450		external	<EXTERNAL>::QPixmap::toImage
+0x42006454		external	<EXTERNAL>::QVariant::toBool
+0x42006458		external	<EXTERNAL>::QAbstractSlider::value
+0x4200645c		external	<EXTERNAL>::QBrush::QBrush
+0x42006460		external	<EXTERNAL>::QWidget::setStyleSheet
+0x42006464		external	<EXTERNAL>::QPainterPath::~QPainterPath
+0x42006468		external	<EXTERNAL>::QAbstractItemView::mousePressEvent
+0x4200646c		external	<EXTERNAL>::QPixmap::~QPixmap
+0x42006470		external	<EXTERNAL>::QAbstractScrollArea::minimumSizeHint
+0x42006474		external	<EXTERNAL>::QPainter::fillRect
+0x42006478		external	<EXTERNAL>::QAbstractItemView::keyPressEvent
+0x4200647c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x42006480		external	<EXTERNAL>::QString::append
+0x42006484		external	<EXTERNAL>::QColor::invalidate
+0x42006488		external	<EXTERNAL>::QPixmap::width
+0x4200648c		external	<EXTERNAL>::QTableView::setRootIndex
+0x42006490		external	<EXTERNAL>::operator<<
+0x42006494		external	<EXTERNAL>::QWidget::setFont
+0x42006498		external	<EXTERNAL>::QWidget::keyPressEvent
+0x4200649c		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x420064a0		external	<EXTERNAL>::QObject::connectNotify
+0x420064a4		external	<EXTERNAL>::QPainter::setRenderHint
+0x420064a8		external	<EXTERNAL>::QWidget::dropEvent
+0x420064ac		external	<EXTERNAL>::QPixmap::QPixmap
+0x420064b0		external	<EXTERNAL>::__cxa_end_cleanup
+0x420064b4		external	<EXTERNAL>::QTableView::horizontalScrollbarAction
+0x420064b8		external	<EXTERNAL>::QAbstractScrollArea::eventFilter
+0x420064bc		external	<EXTERNAL>::QByteArray::reallocData
+0x420064c0		external	<EXTERNAL>::QObject::event
+0x420064c4		external	<EXTERNAL>::packPixmap
+0x420064c8		external	<EXTERNAL>::QWidget::initPainter
+0x420064cc		external	<EXTERNAL>::QListData::detach_grow
+0x420064d0		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x420064d4		external	<EXTERNAL>::QListData::append
+0x420064d8		external	<EXTERNAL>::QPixmap::height
+0x420064dc		external	<EXTERNAL>::QPainterPath::lineTo
+0x420064e0		external	<EXTERNAL>::QWidget::setMinimumSize
+0x420064e4		external	<EXTERNAL>::QWidget::metric
+0x420064e8		external	<EXTERNAL>::QWidget::hide
+0x420064ec		external	<EXTERNAL>::__gmon_start__
+0x420064f0		external	<EXTERNAL>::QAbstractItemView::resizeEvent
+0x420064f4		external	<EXTERNAL>::QTableView::scrollTo
+0x420064f8		external	<EXTERNAL>::QAbstractItemView::rowsAboutToBeRemoved
+0x420064fc		external	<EXTERNAL>::QString::number
+0x42006500		external	<EXTERNAL>::QTableView::viewOptions
+0x42006504		external	<EXTERNAL>::QAbstractScrollArea::verticalScrollBar
+0x42006508		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x4200650c		external	<EXTERNAL>::__cxa_finalize
+0x42006510		external	<EXTERNAL>::QPainter::setPen
+0x42006514		external	<EXTERNAL>::QFile::open
+0x42006518		external	<EXTERNAL>::QWidget::minimumSizeHint
+0x4200651c		external	<EXTERNAL>::QColor::operator=
+0x42006520		external	<EXTERNAL>::QAbstractItemView::dataChanged
+0x42006524		external	<EXTERNAL>::QTableView::sizeHintForRow
+0x42006528		external	<EXTERNAL>::QAbstractItemView::dropEvent
+0x4200652c		external	<EXTERNAL>::QWidget::inputMethodEvent

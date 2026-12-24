@@ -1,0 +1,22 @@
+address	line	status	symbol
+0x103e4	1	ok	_DT_INIT
+0x10404	8	ok	<EXTERNAL>::crc32
+0x10410	15	ok	<EXTERNAL>::__libc_start_main
+0x10428	22	ok	<EXTERNAL>::putc
+0x10434	31	ok	<EXTERNAL>::abort
+0x10440	38	ok	<EXTERNAL>::getc
+0x1044c	47	ok	FUN_0001044c
+0x106a8	191	ok	entry
+0x106d8	202	ok	FUN_000106d8
+0x106fc	209	ok	FUN_000106fc
+0x10720	215	ok	FUN_00010720
+0x1074c	221	ok	_FINI_0
+0x10764	231	ok	_INIT_0
+0x10768	237	ok	FUN_00010768
+0x107ac	254	ok	_DT_FINI
+0x22004		external	<EXTERNAL>::__gmon_start__
+0x2200c		external	<EXTERNAL>::crc32
+0x22010		external	<EXTERNAL>::abort
+0x22014		external	<EXTERNAL>::__libc_start_main
+0x22018		external	<EXTERNAL>::putc
+0x2201c		external	<EXTERNAL>::getc

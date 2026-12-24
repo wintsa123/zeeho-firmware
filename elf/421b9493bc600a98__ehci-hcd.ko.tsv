@@ -1,0 +1,212 @@
+address	line	status	symbol
+0x10024	1	ok	ehci_handshake
+0x1007c	19	ok	ehci_reset
+0x10150	73	ok	ehci_disable_ASE
+0x1017c	88	ok	ehci_disable_PSE
+0x101a8	103	ok	persist_enabled_on_companion
+0x101cc	112	ok	ehci_port_handed_over
+0x101e4	119	ok	FUN_000101e4
+0x1023c	144	ok	FUN_0001023c
+0x10348	226	ok	ehci_init_driver
+0x10440	264	ok	show_usb_role
+0x10444	270	ok	FUN_00010444
+0x104a4	301	ok	ehci_relinquish_port
+0x104b8	308	ok	ehci_hub_status_data
+0x105cc	387	ok	ehci_get_frame
+0x10608	410	ok	FUN_00010608
+0x1069c	451	ok	FUN_0001069c
+0x10710	487	ok	FUN_00010710
+0x10750	501	ok	FUN_00010750
+0x10818	545	ok	ehci_remove_device
+0x108ac	607	ok	FUN_000108ac
+0x108d4	630	ok	FUN_000108d4
+0x108f0	643	ok	FUN_000108f0
+0x109a0	706	ok	FUN_000109a0
+0x10a98	790	ok	FUN_00010a98
+0x10bd4	898	ok	FUN_00010bd4
+0x10c44	922	ok	ehci_hrtimer_func
+0x10cd0	957	ok	FUN_00010cd0
+0x10d04	976	ok	FUN_00010d04
+0x10d7c	1007	ok	ehci_get_port_status_from_register
+0x10d9c	1018	ok	ehci_shutdown
+0x10dd8	1034	ok	store_uframe_periodic_max
+0x10ea0	1081	ok	show_uframe_periodic_max
+0x10ebc	1088	ok	show_companion
+0x10f14	1122	ok	store_companion
+0x10f88	1159	ok	ehci_run
+0x110f8	1231	ok	store_usb_rx_clk_invert
+0x11194	1260	ok	store_usb_sqct_level
+0x11220	1287	ok	store_usb_disconnect_level
+0x112c0	1315	ok	store_usb_swing
+0x11390	1340	ok	store_usb_role
+0x11440	1368	ok	show_usb_sqct_level
+0x114c0	1393	ok	show_usb_disconnect_level
+0x11554	1418	ok	show_usb_speed
+0x115c4	1437	ok	store_usb_speed
+0x11738	1497	ok	ehci_notifier_call
+0x117a8	1524	ok	store_usb_ctrl_reset
+0x11934	1584	ok	ehci_reset_thread
+0x11d9c	1826	ok	ehci_irq_tasklet
+0x11df8	1847	ok	FUN_00011df8
+0x11e9c	1891	ok	ehci_hub_control
+0x12694	2300	ok	ehci_bus_resume
+0x12a94	2521	ok	FUN_00012a94
+0x12ba8	2605	ok	ehci_adjust_port_wakeup_flags
+0x12bc8	2615	ok	ehci_platform_resume
+0x12be4	2628	ok	ehci_platform_suspend
+0x12c14	2646	ok	ehci_resume
+0x12d20	2708	ok	ehci_suspend
+0x12dc0	2753	ok	FUN_00012dc0
+0x12e48	2808	ok	FUN_00012e48
+0x131f0	3046	ok	FUN_000131f0
+0x13228	3070	ok	FUN_00013228
+0x1330c	3115	ok	FUN_0001330c
+0x1332c	3124	ok	end_free_itds
+0x1340c	3178	ok	ehci_stop
+0x13478	3205	ok	FUN_00013478
+0x134b0	3220	ok	ehci_poll_PSS
+0x13540	3255	ok	FUN_00013540
+0x13558	3264	ok	FUN_00013558
+0x13680	3371	ok	ehci_poll_ASS
+0x13710	3406	ok	FUN_00013710
+0x13798	3440	ok	ehci_clear_tt_buffer_complete
+0x137d8	3455	ok	show_usb_rx_clk_invert
+0x137dc	3461	ok	FUN_000137dc
+0x13a7c	3599	ok	FUN_00013a7c
+0x13e6c	3851	ok	FUN_00013e6c
+0x13eac	3873	ok	FUN_00013eac
+0x13f24	3920	ok	FUN_00013f24
+0x141c8	4116	ok	ehci_setup
+0x14558	4299	ok	ehci_platform_reset
+0x145f4	4336	ok	FUN_000145f4
+0x1462c	4353	ok	FUN_0001462c
+0x14988	4591	ok	end_unlink_async
+0x14b58	4690	ok	FUN_00014b58
+0x14bb8	4711	ok	FUN_00014bb8
+0x14c04	4738	ok	unlink_empty_async
+0x14ca0	4782	ok	FUN_00014ca0
+0x14cd4	4796	ok	ehci_iaa_watchdog
+0x14d28	4817	ok	FUN_00014d28
+0x14e1c	4898	ok	FUN_00014e1c
+0x14f30	4978	ok	ehci_handle_intr_unlinks
+0x15030	5029	ok	FUN_00015030
+0x15200	5180	ok	ehci_handle_start_intr_unlinks
+0x15270	5213	ok	FUN_00015270
+0x1585c	5604	ok	ehci_work
+0x15878	5616	ok	ehci_handle_controller_death
+0x15908	5651	ok	ehci_irq
+0x15b44	5776	ok	ehci_endpoint_reset
+0x15be4	5817	ok	ehci_endpoint_disable
+0x15d28	5899	ok	ehci_urb_dequeue
+0x15d94	5930	ok	ehci_bus_suspend
+0x16054	6087	ok	ehci_urb_enqueue
+0x16918	6588	ok	Ehci_Init_var
+0x16bac	6728	ok	Ehci_unInit_var
+0x16be8	6739	ok	ehci_platform_remove
+0x16c88	6767	ok	show_usb_swing
+0x16d44	6790	ok	USB_transfer
+0x16e62	6835	ok	Test_FEATURE_EHCI
+0x16f10	6870	ok	ehci_usb_logo_test
+0x17174	6975	ok	ehci_platform_probe
+0x17388	7078	ok	init_module
+0x17408	7115	ok	cleanup_module
+0x1b004		external	<EXTERNAL>::usb_for_each_dev
+0x1b008		external	<EXTERNAL>::dma_pool_create
+0x1b010		external	<EXTERNAL>::usb_hcd_resume_root_hub
+0x1b014		external	<EXTERNAL>::_clear_bit
+0x1b018		external	<EXTERNAL>::usb_hcd_unlink_urb_from_ep
+0x1b01c		external	<EXTERNAL>::usb_hcd_start_port_resume
+0x1b020		external	<EXTERNAL>::platform_driver_unregister
+0x1b024		external	<EXTERNAL>::usb_hc_died
+0x1b02c		external	<EXTERNAL>::platform_get_irq
+0x1b030		external	<EXTERNAL>::ctrl_rx_squelch
+0x1b034		external	<EXTERNAL>::complete
+0x1b038		external	<EXTERNAL>::_set_bit
+0x1b040		external	<EXTERNAL>::dev_warn
+0x1b044		external	<EXTERNAL>::finish_wait
+0x1b04c		external	<EXTERNAL>::usb_switch
+0x1b050		external	<EXTERNAL>::scnprintf
+0x1b054		external	<EXTERNAL>::up
+0x1b058		external	<EXTERNAL>::iounmap
+0x1b05c		external	<EXTERNAL>::hrtimer_init
+0x1b060		external	<EXTERNAL>::memcpy
+0x1b064		external	<EXTERNAL>::kstrtouint
+0x1b068		external	<EXTERNAL>::kfree
+0x1b06c		external	<EXTERNAL>::enable_irq
+0x1b070		external	<EXTERNAL>::warn_slowpath_fmt
+0x1b074		external	<EXTERNAL>::usb_disabled
+0x1b078		external	<EXTERNAL>::gpio_set_first
+0x1b07c		external	<EXTERNAL>::prepare_to_wait_event
+0x1b080		external	<EXTERNAL>::kthread_should_stop
+0x1b084		external	<EXTERNAL>::__wake_up
+0x1b088		external	<EXTERNAL>::msleep_interruptible
+0x1b08c		external	<EXTERNAL>::__release_region
+0x1b090		external	<EXTERNAL>::wake_up_process
+0x1b094		external	<EXTERNAL>::dma_pool_alloc
+0x1b098		external	<EXTERNAL>::schedule
+0x1b0a0		external	<EXTERNAL>::usleep_range
+0x1b0a8		external	<EXTERNAL>::kmem_cache_alloc
+0x1b0ac		external	<EXTERNAL>::_dev_info
+0x1b0b4		external	<EXTERNAL>::usb_psu_handle
+0x1b0b8		external	<EXTERNAL>::usb_hcd_check_unlink_urb
+0x1b0bc		external	<EXTERNAL>::usb_unregister_notify
+0x1b0c0		external	<EXTERNAL>::device_create_file
+0x1b0c8		external	<EXTERNAL>::synchronize_irq
+0x1b0cc		external	<EXTERNAL>::dma_alloc_from_coherent
+0x1b0d0		external	<EXTERNAL>::kobject_uevent_env
+0x1b0d4		external	<EXTERNAL>::init_wait_entry
+0x1b0d8		external	<EXTERNAL>::__aeabi_idiv
+0x1b0dc		external	<EXTERNAL>::down_write
+0x1b0e0		external	<EXTERNAL>::up_write
+0x1b0e4		external	<EXTERNAL>::usb_hcd_end_port_resume
+0x1b0ec		external	<EXTERNAL>::dma_release_from_coherent
+0x1b0f4		external	<EXTERNAL>::dma_pool_free
+0x1b0fc		external	<EXTERNAL>::mod_timer
+0x1b100		external	<EXTERNAL>::tasklet_init
+0x1b104		external	<EXTERNAL>::reset_usb_powerx
+0x1b108		external	<EXTERNAL>::platform_get_resource
+0x1b10c		external	<EXTERNAL>::down
+0x1b110		external	<EXTERNAL>::usb_calc_bus_time
+0x1b114		external	<EXTERNAL>::warn_slowpath_null
+0x1b11c		external	<EXTERNAL>::gpio_set_oe
+0x1b124		external	<EXTERNAL>::__tasklet_schedule
+0x1b128		external	<EXTERNAL>::ioremap
+0x1b12c		external	<EXTERNAL>::sscanf
+0x1b130		external	<EXTERNAL>::printk
+0x1b134		external	<EXTERNAL>::dev_err
+0x1b138		external	<EXTERNAL>::usb_hcd_link_urb_to_ep
+0x1b13c		external	<EXTERNAL>::gpio_set_out
+0x1b140		external	<EXTERNAL>::memset
+0x1b144		external	<EXTERNAL>::hrtimer_start_range_ns
+0x1b148		external	<EXTERNAL>::__memzero
+0x1b14c		external	<EXTERNAL>::__aeabi_uidiv
+0x1b150		external	<EXTERNAL>::gpio_set_master
+0x1b154		external	<EXTERNAL>::__init_waitqueue_head
+0x1b15c		external	<EXTERNAL>::usb_put_hcd
+0x1b160		external	<EXTERNAL>::usb_hub_clear_tt_buffer
+0x1b168		external	<EXTERNAL>::__platform_driver_register
+0x1b16c		external	<EXTERNAL>::kthread_create_on_node
+0x1b170		external	<EXTERNAL>::sprintf
+0x1b174		external	<EXTERNAL>::dma_pool_destroy
+0x1b178		external	<EXTERNAL>::usb_hcd_giveback_urb
+0x1b184		external	<EXTERNAL>::sg_next
+0x1b188		external	<EXTERNAL>::ktime_get
+0x1b18c		external	<EXTERNAL>::_find_next_bit_le
+0x1b190		external	<EXTERNAL>::__aeabi_uidivmod
+0x1b194		external	<EXTERNAL>::usb_hcd_poll_rh_status
+0x1b198		external	<EXTERNAL>::hrtimer_cancel
+0x1b19c		external	<EXTERNAL>::usb_create_hcd
+0x1b1a4		external	<EXTERNAL>::usb_register_notify
+0x1b1a8		external	<EXTERNAL>::schedule_timeout_uninterruptible
+0x1b1ac		external	<EXTERNAL>::usb_remove_hcd
+0x1b1c0		external	<EXTERNAL>::usb_add_hcd
+0x1b1c4		external	<EXTERNAL>::__aeabi_idivmod
+0x1b1c8		external	<EXTERNAL>::msleep
+0x1b1cc		external	<EXTERNAL>::ktime_get_with_offset
+0x1b1d0		external	<EXTERNAL>::__kmalloc
+0x1b1d8		external	<EXTERNAL>::detech_start
+0x1b1dc		external	<EXTERNAL>::__request_region
+0x1b1e0		external	<EXTERNAL>::device_remove_file
+0x1b1e4		external	<EXTERNAL>::usb_root_hub_lost_power
+0x1b1e8		external	<EXTERNAL>::disable_irq
+0x1b1ec		external	<EXTERNAL>::_find_first_bit_le

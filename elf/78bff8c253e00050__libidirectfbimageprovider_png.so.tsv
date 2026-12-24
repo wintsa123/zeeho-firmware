@@ -1,0 +1,99 @@
+address	line	status	symbol
+0x10da0	1	ok	_DT_INIT
+0x10dc0	8	ok	<EXTERNAL>::png_progressive_combine_row
+0x10dcc	15	ok	<EXTERNAL>::qsort
+0x10dd8	22	ok	<EXTERNAL>::direct_messages_once
+0x10de4	29	ok	<EXTERNAL>::dfb_surface_lock_buffer
+0x10df0	36	ok	<EXTERNAL>::png_set_bgr
+0x10dfc	43	ok	<EXTERNAL>::png_get_IHDR
+0x10e08	50	ok	<EXTERNAL>::png_destroy_read_struct
+0x10e14	57	ok	<EXTERNAL>::png_set_progressive_read_fn
+0x10e2c	64	ok	<EXTERNAL>::png_get_tRNS
+0x10e38	71	ok	<EXTERNAL>::dfb_primary_layer_pixelformat
+0x10e44	78	ok	<EXTERNAL>::png_set_interlace_handling
+0x10e50	85	ok	<EXTERNAL>::dfb_surface_unlock_buffer
+0x10e5c	92	ok	<EXTERNAL>::png_set_gray_to_rgb
+0x10e68	99	ok	<EXTERNAL>::direct_messages_error
+0x10e74	106	ok	<EXTERNAL>::png_read_update_info
+0x10e90	113	ok	<EXTERNAL>::dfb_scale_linear_32
+0x10e9c	120	ok	<EXTERNAL>::_setjmp
+0x10ea8	129	ok	<EXTERNAL>::png_set_longjmp_fn
+0x10eb4	136	ok	<EXTERNAL>::png_get_valid
+0x10ec0	143	ok	<EXTERNAL>::png_set_strip_16
+0x10ecc	150	ok	<EXTERNAL>::png_get_PLTE
+0x10ed8	157	ok	<EXTERNAL>::png_create_read_struct
+0x10ee4	164	ok	<EXTERNAL>::dfb_rectangle_intersect_by_region
+0x10ef0	171	ok	<EXTERNAL>::png_create_info_struct
+0x10efc	178	ok	<EXTERNAL>::raise
+0x10f08	187	ok	<EXTERNAL>::direct_calloc
+0x10f14	194	ok	<EXTERNAL>::direct_messages_warn
+0x10f20	201	ok	<EXTERNAL>::png_set_filler
+0x10f2c	208	ok	<EXTERNAL>::png_sig_cmp
+0x10f38	215	ok	<EXTERNAL>::png_get_bit_depth
+0x10f54	222	ok	<EXTERNAL>::dfb_clip_rectangle
+0x10f60	229	ok	<EXTERNAL>::png_get_progressive_ptr
+0x10f6c	236	ok	<EXTERNAL>::png_process_data
+0x10f78	243	ok	<EXTERNAL>::direct_malloc
+0x10f84	250	ok	<EXTERNAL>::__cxa_finalize
+0x10f94	257	ok	<EXTERNAL>::direct_free
+0x10fa0	264	ok	IDirectFBImageProvider_PNG_dtor
+0x10fac	271	ok	IDirectFBImageProvider_PNG_ctor
+0x10fb8	278	ok	FUN_00010fb8
+0x10fdc	285	ok	FUN_00010fdc
+0x11008	291	ok	FUN_00011008
+0x1103c	297	ok	_FINI_0
+0x1107c	308	ok	_INIT_0
+0x110f4	314	ok	FUN_000110f4
+0x110fc	320	ok	FUN_000110fc
+0x1111c	334	ok	FUN_0001111c
+0x11138	345	ok	FUN_00011138
+0x111b8	384	ok	FUN_000111b8
+0x113c8	492	ok	FUN_000113c8
+0x118f0	858	ok	FUN_000118f0
+0x11b0c	914	ok	FUN_00011b0c
+0x122f8	1202	ok	FUN_000122f8
+0x125b4	1251	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::png_progressive_combine_row
+0x24004		external	<EXTERNAL>::qsort
+0x24008		external	<EXTERNAL>::direct_messages_once
+0x2400c		external	<EXTERNAL>::dfb_surface_lock_buffer
+0x24010		external	<EXTERNAL>::png_set_bgr
+0x24014		external	<EXTERNAL>::png_get_IHDR
+0x24018		external	<EXTERNAL>::png_destroy_read_struct
+0x2401c		external	<EXTERNAL>::png_set_progressive_read_fn
+0x24020		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x24024		external	<EXTERNAL>::__gmon_start__
+0x24028		external	<EXTERNAL>::png_get_tRNS
+0x2402c		external	<EXTERNAL>::dfb_primary_layer_pixelformat
+0x24030		external	<EXTERNAL>::png_set_interlace_handling
+0x24034		external	<EXTERNAL>::dfb_surface_unlock_buffer
+0x24038		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2403c		external	<EXTERNAL>::png_set_gray_to_rgb
+0x24040		external	<EXTERNAL>::direct_messages_error
+0x24044		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x24048		external	<EXTERNAL>::png_read_update_info
+0x2404c		external	<EXTERNAL>::DirectUnregisterInterface
+0x24050		external	<EXTERNAL>::dfb_scale_linear_32
+0x24054		external	<EXTERNAL>::_setjmp
+0x24058		external	<EXTERNAL>::png_set_longjmp_fn
+0x2405c		external	<EXTERNAL>::png_get_valid
+0x24060		external	<EXTERNAL>::png_set_strip_16
+0x24064		external	<EXTERNAL>::png_get_PLTE
+0x24068		external	<EXTERNAL>::png_create_read_struct
+0x2406c		external	<EXTERNAL>::dfb_rectangle_intersect_by_region
+0x24070		external	<EXTERNAL>::png_create_info_struct
+0x24074		external	<EXTERNAL>::raise
+0x24078		external	<EXTERNAL>::direct_calloc
+0x2407c		external	<EXTERNAL>::longjmp
+0x24080		external	<EXTERNAL>::direct_messages_warn
+0x24084		external	<EXTERNAL>::png_set_filler
+0x24088		external	<EXTERNAL>::png_sig_cmp
+0x24090		external	<EXTERNAL>::png_get_bit_depth
+0x24094		external	<EXTERNAL>::DirectRegisterInterface
+0x24098		external	<EXTERNAL>::dfb_clip_rectangle
+0x2409c		external	<EXTERNAL>::png_get_progressive_ptr
+0x240a0		external	<EXTERNAL>::png_process_data
+0x240a8		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x240ac		external	<EXTERNAL>::direct_malloc
+0x240b0		external	<EXTERNAL>::__cxa_finalize
+0x240b4		external	<EXTERNAL>::direct_free

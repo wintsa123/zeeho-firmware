@@ -1,0 +1,241 @@
+address	line	status	symbol
+0x118a0	1	ok	_DT_INIT
+0x118c0	8	ok	plist_access_pathv
+0x118d0	15	ok	<EXTERNAL>::calloc
+0x118dc	24	ok	<EXTERNAL>::strstr
+0x118e8	33	ok	plist_get_parent
+0x118f4	40	ok	<EXTERNAL>::raise
+0x11900	49	ok	plist_dict_set_item
+0x11904	56	ok	plist_dict_set_item
+0x11914	63	ok	<EXTERNAL>::strcmp
+0x11920	72	ok	<EXTERNAL>::__cxa_finalize
+0x1192c	79	ok	<EXTERNAL>::printf
+0x11938	88	ok	<EXTERNAL>::mktime
+0x11944	97	ok	<EXTERNAL>::memmove
+0x11950	106	ok	<EXTERNAL>::free
+0x11954	113	ok	<EXTERNAL>::free
+0x11964	120	ok	<EXTERNAL>::memcpy
+0x11970	129	ok	plist_dict_next_item
+0x11980	136	ok	<EXTERNAL>::memcmp
+0x1198c	145	ok	<EXTERNAL>::strdup
+0x11998	154	ok	plist_dict_get_item
+0x119a4	161	ok	<EXTERNAL>::realloc
+0x119b0	170	ok	<EXTERNAL>::strptime
+0x119bc	179	ok	<EXTERNAL>::localtime_r
+0x119d8	188	ok	plist_get_real_val
+0x119e8	195	ok	<EXTERNAL>::puts
+0x119f4	204	ok	<EXTERNAL>::malloc
+0x11a00	213	ok	<EXTERNAL>::strftime
+0x11a28	222	ok	plist_get_uid_val
+0x11a38	229	ok	plist_free
+0x11a48	236	ok	plist_get_key_val
+0x11a54	243	ok	<EXTERNAL>::strlen
+0x11a60	252	ok	<EXTERNAL>::__errno_location
+0x11a6c	261	ok	<EXTERNAL>::snprintf
+0x11a78	270	ok	<EXTERNAL>::putchar
+0x11a84	279	ok	<EXTERNAL>::strncpy
+0x11a90	288	ok	<EXTERNAL>::strtoull
+0x11a9c	297	ok	plist_copy
+0x11aa8	304	ok	<EXTERNAL>::strtod
+0x11ab4	313	ok	plist_array_append_item
+0x11ad0	320	ok	plist_dict_new_iter
+0x11adc	327	ok	plist_get_uint_val
+0x11ae8	334	ok	plist_get_node_type
+0x11af4	341	ok	<EXTERNAL>::fmin
+0x11b00	350	ok	<EXTERNAL>::sprintf
+0x11b0c	359	ok	plist_array_get_item
+0x11b18	366	ok	plist_get_date_val
+0x11b24	373	ok	plist_is_binary
+0x11b30	380	ok	<EXTERNAL>::memmem
+0x11b3c	389	ok	plist_get_bool_val
+0x11b4c	396	ok	<EXTERNAL>::strncmp
+0x11b58	405	ok	<EXTERNAL>::__assert_fail
+0x11b68	412	ok	entry
+0x11b80	419	ok	_INIT_1
+0x11b94	426	ok	FUN_00011b94
+0x11bb8	433	ok	FUN_00011bb8
+0x11be4	439	ok	FUN_00011be4
+0x11c18	445	ok	_FINI_0
+0x11c58	456	ok	_INIT_0
+0x11c5c	462	ok	FUN_00011c5c
+0x11d2c	529	ok	FUN_00011d2c
+0x11e2c	625	ok	FUN_00011e2c
+0x11e60	646	ok	FUN_00011e60
+0x11e7c	659	ok	FUN_00011e7c
+0x11eb0	681	ok	FUN_00011eb0
+0x11ef0	704	ok	FUN_00011ef0
+0x11f34	723	ok	FUN_00011f34
+0x11f80	755	ok	FUN_00011f80
+0x11fec	791	ok	FUN_00011fec
+0x12034	815	ok	FUN_00012034
+0x120a8	861	ok	FUN_000120a8
+0x120d4	879	ok	FUN_000120d4
+0x12150	892	ok	FUN_00012150
+0x12158	916	ok	FUN_00012158
+0x121a8	949	ok	FUN_000121a8
+0x121d0	977	ok	FUN_000121d0
+0x121ec	992	ok	FUN_000121ec
+0x121f0	998	ok	FUN_000121f0
+0x1252c	1099	ok	FUN_0001252c
+0x126bc	1183	ok	FUN_000126bc
+0x12958	1307	ok	FUN_00012958
+0x12c3c	1357	ok	FUN_00012c3c
+0x131b4	1631	ok	FUN_000131b4
+0x13398	1713	ok	FUN_00013398
+0x136b0	1945	ok	FUN_000136b0
+0x139f8	2149	ok	FUN_000139f8
+0x13a40	2167	ok	FUN_00013a40
+0x13a60	2187	ok	FUN_00013a60
+0x13ac0	2223	ok	FUN_00013ac0
+0x13b1c	2269	ok	FUN_00013b1c
+0x13db8	2433	ok	FUN_00013db8
+0x1463c	2860	ok	plist_to_xml
+0x146ac	2884	ok	plist_to_xml_free
+0x146b0	2891	ok	plist_from_xml
+0x151e4	3576	ok	FUN_000151e4
+0x15244	3610	ok	FUN_00015244
+0x152a8	3657	ok	FUN_000152a8
+0x15324	3696	ok	FUN_00015324
+0x1537c	3722	ok	FUN_0001537c
+0x153f4	3753	ok	FUN_000153f4
+0x15f58	4566	ok	plist_from_bin
+0x160ac	4665	ok	plist_to_bin
+0x16b94	5329	ok	plist_to_bin_free
+0x16b98	5336	ok	FUN_00016b98
+0x16bf0	5364	ok	FUN_00016bf0
+0x16c54	5414	ok	FUN_00016c54
+0x16d64	5469	ok	FUN_00016d64
+0x16df4	5509	ok	plist_is_binary
+0x16e14	5521	ok	plist_from_memory
+0x16e44	6305	ok	FUN_00016e44
+0x16e4c	6312	ok	FUN_00016e4c
+0x16e54	6324	ok	FUN_00016e54
+0x16e5c	6331	ok	FUN_00016e5c
+0x16ea8	6356	ok	FUN_00016ea8
+0x16ee8	6378	ok	plist_new_dict
+0x16f04	6391	ok	plist_new_array
+0x16f20	6404	ok	plist_new_string
+0x16f54	6423	ok	plist_new_bool
+0x16f78	6437	ok	plist_new_uint
+0x16fa4	6452	ok	plist_new_uid
+0x16fd0	6467	ok	plist_new_real
+0x17004	6482	ok	plist_new_data
+0x1703c	6499	ok	plist_new_date
+0x17090	6518	ok	plist_free
+0x17098	6528	ok	plist_array_new_iter
+0x170b8	6544	ok	plist_dict_new_iter
+0x170d8	6560	ok	plist_get_parent
+0x170e0	6572	ok	plist_get_node_type
+0x170f0	6581	ok	FUN_000170f0
+0x1728c	6673	ok	plist_copy
+0x17294	6683	ok	plist_array_get_size
+0x172b4	6700	ok	plist_array_get_item
+0x172fc	6736	ok	plist_array_get_item_index
+0x17320	6754	ok	plist_array_set_item
+0x173a0	6779	ok	plist_array_append_item
+0x173e0	6828	ok	plist_array_insert_item
+0x17434	6887	ok	plist_array_remove_item
+0x17480	6907	ok	plist_array_item_remove
+0x174b4	6933	ok	plist_array_next_item
+0x174e0	6954	ok	plist_dict_get_size
+0x17504	6971	ok	plist_dict_item_get_key
+0x17524	6986	ok	plist_dict_get_item
+0x175c0	7030	ok	plist_dict_set_item
+0x176d0	7090	ok	plist_dict_insert_item
+0x176d4	7097	ok	plist_dict_remove_item
+0x17718	7121	ok	plist_access_pathv
+0x1776c	7151	ok	plist_access_path
+0x17788	7158	ok	plist_get_key_val
+0x177f8	7183	ok	plist_dict_next_item
+0x1783c	7213	ok	plist_dict_merge
+0x178c8	7250	ok	plist_dict_get_item_key
+0x178ec	7268	ok	plist_get_string_val
+0x1795c	7293	ok	plist_get_string_ptr
+0x17984	7319	ok	plist_get_bool_val
+0x179e4	7340	ok	plist_get_uint_val
+0x17a4c	7363	ok	plist_get_uid_val
+0x17ab0	7384	ok	plist_get_real_val
+0x17b14	7405	ok	plist_get_data_val
+0x17b50	7418	ok	plist_get_data_ptr
+0x17b7c	7442	ok	plist_get_date_val
+0x17c4c	7479	ok	plist_compare_node_value
+0x17c64	7491	ok	plist_set_key_val
+0x17c98	7509	ok	plist_set_string_val
+0x17cbc	7519	ok	plist_set_bool_val
+0x17cdc	7529	ok	plist_set_uint_val
+0x17cf8	7541	ok	plist_set_uid_val
+0x17d14	7553	ok	plist_set_real_val
+0x17d30	7562	ok	plist_set_data_val
+0x17d48	7569	ok	plist_set_date_val
+0x17d88	7583	ok	plist_bool_val_is_true
+0x17dc4	7601	ok	plist_uint_val_compare
+0x17e08	7625	ok	plist_uid_val_compare
+0x17e4c	7649	ok	plist_real_val_compare
+0x17f40	7689	ok	plist_date_val_compare
+0x17f9c	7721	ok	plist_string_val_compare
+0x17fc8	7737	ok	plist_string_val_compare_with_size
+0x17ff8	7753	ok	plist_string_val_contains
+0x18024	7770	ok	plist_key_val_compare
+0x18050	7786	ok	plist_key_val_compare_with_size
+0x18080	7802	ok	plist_key_val_contains
+0x180ac	7819	ok	plist_data_val_compare
+0x180f4	7848	ok	plist_data_val_compare_with_size
+0x18130	7866	ok	plist_data_val_contains
+0x18168	7884	ok	FUN_00018168
+0x181e4	7929	ok	FUN_000181e4
+0x1821c	7953	ok	FUN_0001821c
+0x18254	7974	ok	FUN_00018254
+0x1829c	7997	ok	FUN_0001829c
+0x182c0	8012	ok	FUN_000182c0
+0x18308	8033	ok	FUN_00018308
+0x1832c	8045	ok	FUN_0001832c
+0x18338	8057	ok	FUN_00018338
+0x18340	8069	ok	FUN_00018340
+0x18348	8081	ok	FUN_00018348
+0x18370	8103	ok	FUN_00018370
+0x183ac	8128	ok	<EXTERNAL>::free
+0x183b0	8135	ok	FUN_000183b0
+0x183c4	8149	ok	FUN_000183c4
+0x183f4	8171	ok	FUN_000183f4
+0x18460	8225	ok	FUN_00018460
+0x187d8	8270	ok	FUN_000187d8
+0x18834	8393	ok	FUN_00018834
+0x188d4	8428	ok	FUN_000188d4
+0x18910	8439	ok	FUN_00018910
+0x18940	8454	ok	FUN_00018940
+0x18988	8468	ok	FUN_00018988
+0x18a9c	8564	ok	_DT_FINI
+0x2b000		external	<EXTERNAL>::calloc
+0x2b004		external	<EXTERNAL>::strstr
+0x2b008		external	<EXTERNAL>::raise
+0x2b00c		external	<EXTERNAL>::strcmp
+0x2b010		external	<EXTERNAL>::__cxa_finalize
+0x2b014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2b018		external	<EXTERNAL>::printf
+0x2b01c		external	<EXTERNAL>::mktime
+0x2b020		external	<EXTERNAL>::memmove
+0x2b024		external	<EXTERNAL>::free
+0x2b028		external	<EXTERNAL>::memcpy
+0x2b02c		external	<EXTERNAL>::memcmp
+0x2b030		external	<EXTERNAL>::strdup
+0x2b034		external	<EXTERNAL>::realloc
+0x2b038		external	<EXTERNAL>::strptime
+0x2b03c		external	<EXTERNAL>::localtime_r
+0x2b040		external	<EXTERNAL>::puts
+0x2b044		external	<EXTERNAL>::malloc
+0x2b048		external	<EXTERNAL>::strftime
+0x2b04c		external	<EXTERNAL>::pthread_once
+0x2b050		external	<EXTERNAL>::__gmon_start__
+0x2b054		external	<EXTERNAL>::strlen
+0x2b058		external	<EXTERNAL>::__errno_location
+0x2b05c		external	<EXTERNAL>::snprintf
+0x2b060		external	<EXTERNAL>::putchar
+0x2b064		external	<EXTERNAL>::strncpy
+0x2b068		external	<EXTERNAL>::strtoull
+0x2b06c		external	<EXTERNAL>::strtod
+0x2b070		external	<EXTERNAL>::fmin
+0x2b074		external	<EXTERNAL>::sprintf
+0x2b078		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2b07c		external	<EXTERNAL>::memmem
+0x2b080		external	<EXTERNAL>::strncmp
+0x2b084		external	<EXTERNAL>::__assert_fail

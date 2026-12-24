@@ -1,0 +1,305 @@
+address	line	status	symbol
+0x132e0	1	ok	_DT_INIT
+0x13300	8	ok	XOSAL::Semaphore::Semaphore
+0x1330c	15	ok	<EXTERNAL>::strerror
+0x13318	24	ok	XOSAL::Thread::setPriority
+0x13324	31	ok	<EXTERNAL>::connect
+0x13330	40	ok	XOSAL::Condition::Condition
+0x1333c	47	ok	XOSAL::Condition::wait
+0x13348	54	ok	<EXTERNAL>::pthread_exit
+0x13354	61	ok	<EXTERNAL>::__aeabi_ldivmod
+0x13360	68	ok	<EXTERNAL>::clock_gettime
+0x1336c	77	ok	<EXTERNAL>::signal
+0x13378	86	ok	<EXTERNAL>::epoll_create
+0x13384	95	ok	<EXTERNAL>::pthread_attr_setschedpolicy
+0x1339c	104	ok	<EXTERNAL>::vsnprintf
+0x133a8	113	ok	<EXTERNAL>::fgets
+0x133b4	122	ok	<EXTERNAL>::recv
+0x133c0	131	ok	XOSAL::Mutex::~Mutex
+0x133cc	138	ok	<EXTERNAL>::sem_getvalue
+0x133d8	147	ok	<EXTERNAL>::listen
+0x133e4	156	ok	<EXTERNAL>::calloc
+0x133f0	165	ok	<EXTERNAL>::pthread_cond_wait
+0x133fc	174	ok	<EXTERNAL>::sem_init
+0x13408	183	ok	<EXTERNAL>::dlclose
+0x13414	190	ok	<EXTERNAL>::shmat
+0x13420	199	ok	<EXTERNAL>::sched_get_priority_max
+0x1342c	208	ok	<EXTERNAL>::memset
+0x13438	217	ok	XOSAL::Thread::requestExitAndWait
+0x13444	224	ok	XOSAL::Thread::run
+0x13450	231	ok	<EXTERNAL>::sem_destroy
+0x1345c	240	ok	<EXTERNAL>::pthread_cond_timedwait
+0x13468	249	ok	<EXTERNAL>::pthread_attr_setschedparam
+0x13474	258	ok	<EXTERNAL>::perror
+0x13480	265	ok	XOSAL::Thread::~Thread
+0x1348c	272	ok	<EXTERNAL>::dlopen
+0x134a8	279	ok	XOSAL::Semaphore::wait
+0x134b4	286	ok	XOSAL::Mutex::lock
+0x134c0	293	ok	<EXTERNAL>::backtrace_symbols
+0x134cc	300	ok	<EXTERNAL>::shmdt
+0x134dc	309	ok	<EXTERNAL>::usleep
+0x134f8	318	ok	<EXTERNAL>::pthread_mutex_trylock
+0x13508	327	ok	<EXTERNAL>::free
+0x13514	334	ok	<EXTERNAL>::gettimeofday
+0x13520	343	ok	<EXTERNAL>::fseek
+0x1352c	352	ok	XOSAL::Connection::connect
+0x13538	359	ok	<EXTERNAL>::accept
+0x13544	368	ok	<EXTERNAL>::__gxx_personality_v0
+0x13554	375	ok	<EXTERNAL>::pthread_mutex_unlock
+0x13560	384	ok	<EXTERNAL>::socket
+0x1356c	393	ok	<EXTERNAL>::ioctl
+0x13578	402	ok	XOSAL::Thread::join
+0x13584	409	ok	<EXTERNAL>::epoll_wait
+0x13590	418	ok	<EXTERNAL>::pthread_mutex_lock
+0x1359c	427	ok	<EXTERNAL>::strlen
+0x135a8	436	ok	<EXTERNAL>::unlink
+0x135b4	445	ok	<EXTERNAL>::pthread_create
+0x135c0	455	ok	<EXTERNAL>::memcpy
+0x135cc	464	ok	<EXTERNAL>::fopen64
+0x135e8	473	ok	<EXTERNAL>::ftell
+0x135f4	482	ok	XOSAL::Condition::~Condition
+0x13600	489	ok	<EXTERNAL>::sem_post
+0x1360c	498	ok	<EXTERNAL>::__cxa_end_cleanup
+0x13618	505	ok	<EXTERNAL>::backtrace
+0x13624	512	ok	<EXTERNAL>::pthread_cond_destroy
+0x13630	521	ok	<EXTERNAL>::pthread_mutex_destroy
+0x1363c	530	ok	<EXTERNAL>::printf
+0x13648	539	ok	<EXTERNAL>::open64
+0x13654	548	ok	XOSAL::Sleep::sleep
+0x13660	555	ok	XOSAL::Mutex::Mutex
+0x1366c	562	ok	<EXTERNAL>::pthread_mutex_init
+0x13678	571	ok	XOSAL::Thread::exitPending
+0x13684	578	ok	<EXTERNAL>::shutdown
+0x13690	587	ok	<EXTERNAL>::bind
+0x1369c	596	ok	<EXTERNAL>::close
+0x136a8	605	ok	<EXTERNAL>::fwrite
+0x136b4	614	ok	XOSAL::Thread::~Thread
+0x136c0	621	ok	<EXTERNAL>::fprintf
+0x136cc	630	ok	<EXTERNAL>::strdup
+0x136d8	639	ok	<EXTERNAL>::malloc
+0x136e4	648	ok	<EXTERNAL>::mmap64
+0x136f0	657	ok	<EXTERNAL>::sched_get_priority_min
+0x136fc	666	ok	<EXTERNAL>::sigaction
+0x13708	675	ok	<EXTERNAL>::sem_timedwait
+0x13714	684	ok	XOSAL::Mutex::unlock
+0x13720	691	ok	<EXTERNAL>::pthread_attr_init
+0x13730	700	ok	<EXTERNAL>::sleep
+0x1373c	709	ok	<EXTERNAL>::send
+0x1374c	718	ok	<EXTERNAL>::puts
+0x13758	727	ok	<EXTERNAL>::prctl
+0x13764	736	ok	XOSAL::Condition::signal
+0x13770	743	ok	XOSAL::Semaphore::~Semaphore
+0x1377c	750	ok	XOSAL::Connection::disconnect
+0x13788	757	ok	<EXTERNAL>::shmctl
+0x13794	766	ok	<EXTERNAL>::pthread_attr_destroy
+0x137a0	775	ok	<EXTERNAL>::munmap
+0x137ac	784	ok	XOSAL::Semaphore::signal
+0x137b8	791	ok	LogPrint
+0x137c4	798	ok	SystemTime::getUs
+0x137d0	805	ok	<EXTERNAL>::pthread_cond_init
+0x137dc	814	ok	<EXTERNAL>::epoll_ctl
+0x137e8	823	ok	<EXTERNAL>::operator.delete
+0x137f4	830	ok	<EXTERNAL>::operator.new
+0x13800	839	ok	<EXTERNAL>::setsockopt
+0x1380c	848	ok	<EXTERNAL>::sem_wait
+0x13818	857	ok	<EXTERNAL>::exit
+0x13824	864	ok	<EXTERNAL>::__errno_location
+0x13830	873	ok	<EXTERNAL>::pthread_self
+0x1383c	882	ok	XOSAL::Thread::Thread
+0x13858	889	ok	<EXTERNAL>::__cxa_finalize
+0x13864	896	ok	<EXTERNAL>::pthread_join
+0x13870	905	ok	<EXTERNAL>::getpagesize
+0x1387c	914	ok	<EXTERNAL>::shmget
+0x13888	923	ok	entry
+0x138bc	933	ok	FUN_000138bc
+0x138e0	940	ok	FUN_000138e0
+0x1390c	946	ok	FUN_0001390c
+0x13940	952	ok	_FINI_0
+0x13980	963	ok	_INIT_0
+0x13984	969	ok	XOSAL::Condition::Condition
+0x139dc	986	ok	XOSAL::Condition::~Condition
+0x139f0	994	ok	XOSAL::Condition::wait
+0x13a00	1003	ok	XOSAL::Condition::wait
+0x13a10	1012	ok	XOSAL::Condition::wait
+0x13ae8	1051	ok	XOSAL::Condition::wait
+0x13bbc	1090	ok	XOSAL::Condition::signal
+0x13bc4	1097	ok	XOSAL::Condition::broadcast
+0x13bcc	1104	ok	ConnectionSktWorker::threadLoop
+0x13f68	1254	ok	ConnectionSktWorker::~ConnectionSktWorker
+0x13f88	1263	ok	ConnectionSktWorker::~ConnectionSktWorker
+0x13fb0	1273	ok	XOSAL::Connection::connect
+0x143a8	1431	ok	XOSAL::Connection::Connection
+0x143c0	1445	ok	XOSAL::Connection::send
+0x144b0	1489	ok	XOSAL::Connection::recv
+0x147f4	1618	ok	XOSAL::Connection::disconnect
+0x1493c	1685	ok	XOSAL::Connection::~Connection
+0x14948	1692	ok	XOSAL::LibraryLoader::LibraryLoader
+0x1495c	1702	ok	XOSAL::LibraryLoader::getSymbol
+0x14968	1712	ok	XOSAL::LibraryLoader::~LibraryLoader
+0x14978	1721	ok	ListenerSktWorker::~ListenerSktWorker
+0x14a9c	1768	ok	ListenerSktWorker::threadLoop
+0x14fc0	1988	ok	ListenerSktWorker::~ListenerSktWorker
+0x150ec	2036	ok	XOSAL::Listener::msgName
+0x1512c	2053	ok	XOSAL::Listener::Listener
+0x1513c	2064	ok	XOSAL::Listener::~Listener
+0x15184	2076	ok	XOSAL::Listener::setMsgCbk
+0x151d4	2091	ok	XOSAL::Listener::run
+0x15590	2218	ok	XOSAL::Listener::stall
+0x157f4	2312	ok	XOSAL::Listener::response
+0x15980	2377	ok	XOSAL::Listener::notify
+0x15aa8	2429	ok	XOSAL::Listener::notify
+0x15c78	2498	ok	XOSAL::Listener::closeClient
+0x15ee8	2572	ok	FUN_00015ee8
+0x15f10	2586	ok	LogInit
+0x15f74	2605	ok	LogPrint
+0x16064	2638	ok	XOSAL::Mutex::Mutex
+0x160bc	2655	ok	XOSAL::Mutex::Mutex
+0x16118	2672	ok	XOSAL::Mutex::~Mutex
+0x1612c	2680	ok	XOSAL::Mutex::lock
+0x16138	2689	ok	XOSAL::Mutex::unlock
+0x16140	2696	ok	XOSAL::Mutex::tryLock
+0x1614c	2705	ok	XOSAL::Semaphore::Semaphore
+0x161e4	2728	ok	XOSAL::Semaphore::~Semaphore
+0x161f8	2736	ok	XOSAL::Semaphore::wait
+0x16208	2745	ok	XOSAL::Semaphore::wait
+0x16320	2788	ok	XOSAL::Semaphore::signal
+0x16384	2805	ok	XOSAL::Semaphore::post
+0x163d8	2821	ok	XOSAL::ShareMemory::ShareMemory
+0x16614	2901	ok	XOSAL::ShareMemory::ShareMemory
+0x167c0	2969	ok	XOSAL::ShareMemory::ShareMemory
+0x16ac0	3102	ok	XOSAL::ShareMemory::~ShareMemory
+0x16d14	3179	ok	XOSAL::ShareMemory::isCached
+0x16d18	3185	ok	XOSAL::ShareMemory::data
+0x16d1c	3191	ok	XOSAL::ShareMemory::size
+0x16d20	3197	ok	XOSAL::ShareMemory::flush
+0x16d2c	3203	ok	XOSAL::ShareMemory::invalid
+0x16d38	3209	ok	XOSAL::ShareMemory::cacheSize
+0x16d3c	3215	ok	XOSAL::ShareMemory::info
+0x16e18	3221	ok	signal_proc_init
+0x16ee4	3273	ok	XOSAL::Sleep::sleepSecond
+0x16ef0	3283	ok	XOSAL::Sleep::sleepUs
+0x16efc	3293	ok	XOSAL::Sleep::sleep
+0x16f38	3309	ok	SystemTime::getMs
+0x16fac	3326	ok	SystemTime::getUs
+0x17014	3343	ok	SystemTime::get
+0x1707c	3364	ok	XOSAL::Thread::readyToRun
+0x17088	3370	ok	XOSAL::Thread::requestExit
+0x170f4	3393	ok	XOSAL::Thread::run
+0x172d0	3468	ok	XOSAL::Thread::Thread
+0x17378	3499	ok	XOSAL::Thread::setPriority
+0x1737c	3505	ok	XOSAL::Thread::isRunning
+0x173a0	3518	ok	XOSAL::Thread::requestExitAndWait
+0x17428	3549	ok	XOSAL::Thread::exitPending
+0x1744c	3562	ok	XOSAL::Thread::_threadLoop
+0x1759c	3656	ok	XOSAL::Thread::join
+0x1765c	3692	ok	XOSAL::Thread::~Thread
+0x176bc	3723	ok	XOSAL::Thread::~Thread
+0x176d0	3731	ok	VsnPrinter::printf
+0x176f0	3741	ok	hwmem_alloc
+0x17770	3769	ok	hwmem_noncache_alloc
+0x177f0	3797	ok	hwmem_free
+0x17840	3816	ok	hwmem_init
+0x17a14	3874	ok	hwmem_deinit
+0x17b04	3918	ok	hwmem_phys2virt
+0x17b4c	3938	ok	hwmem_free_virt
+0x17b90	3957	ok	hwmem_cache_clean
+0x17be8	3980	ok	hwmem_cache_invalidate
+0x17c40	4003	ok	chunkmem_open
+0x17c6c	4016	ok	chunkmem_mmap
+0x17ccc	4042	ok	chunkmem_close
+0x17d14	4062	ok	_DT_FINI
+0x2b000		external	<EXTERNAL>::strerror
+0x2b004		external	<EXTERNAL>::connect
+0x2b008		external	<EXTERNAL>::pthread_exit
+0x2b00c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2b010		external	<EXTERNAL>::__aeabi_ldivmod
+0x2b014		external	<EXTERNAL>::clock_gettime
+0x2b018		external	<EXTERNAL>::signal
+0x2b01c		external	<EXTERNAL>::epoll_create
+0x2b020		external	<EXTERNAL>::pthread_attr_setschedpolicy
+0x2b024		external	<EXTERNAL>::__gmon_start__
+0x2b028		external	<EXTERNAL>::vsnprintf
+0x2b02c		external	<EXTERNAL>::fgets
+0x2b030		external	<EXTERNAL>::recv
+0x2b034		external	<EXTERNAL>::sem_getvalue
+0x2b038		external	<EXTERNAL>::listen
+0x2b03c		external	<EXTERNAL>::calloc
+0x2b040		external	<EXTERNAL>::pthread_cond_wait
+0x2b044		external	<EXTERNAL>::sem_init
+0x2b048		external	<EXTERNAL>::dlclose
+0x2b04c		external	<EXTERNAL>::shmat
+0x2b050		external	<EXTERNAL>::sched_get_priority_max
+0x2b054		external	<EXTERNAL>::memset
+0x2b058		external	<EXTERNAL>::sem_destroy
+0x2b05c		external	<EXTERNAL>::pthread_cond_timedwait
+0x2b060		external	<EXTERNAL>::pthread_attr_setschedparam
+0x2b064		external	<EXTERNAL>::perror
+0x2b068		external	<EXTERNAL>::dlopen
+0x2b06c		external	<EXTERNAL>::pthread_cond_broadcast
+0x2b070		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2b074		external	<EXTERNAL>::backtrace_symbols
+0x2b078		external	<EXTERNAL>::shmdt
+0x2b07c		external	<EXTERNAL>::__cxa_pure_virtual
+0x2b080		external	<EXTERNAL>::usleep
+0x2b084		external	<EXTERNAL>::__aeabi_atexit
+0x2b088		external	<EXTERNAL>::pthread_mutex_trylock
+0x2b08c		external	<EXTERNAL>::free
+0x2b090		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2b094		external	<EXTERNAL>::gettimeofday
+0x2b098		external	<EXTERNAL>::fseek
+0x2b09c		external	<EXTERNAL>::accept
+0x2b0a0		external	<EXTERNAL>::__gxx_personality_v0
+0x2b0a4		external	<EXTERNAL>::pthread_mutex_unlock
+0x2b0a8		external	<EXTERNAL>::socket
+0x2b0ac		external	<EXTERNAL>::ioctl
+0x2b0b0		external	<EXTERNAL>::epoll_wait
+0x2b0b4		external	<EXTERNAL>::pthread_mutex_lock
+0x2b0b8		external	<EXTERNAL>::strlen
+0x2b0bc		external	<EXTERNAL>::unlink
+0x2b0c0		external	<EXTERNAL>::pthread_create
+0x2b0c4		external	<EXTERNAL>::memcpy
+0x2b0c8		external	<EXTERNAL>::fopen64
+0x2b0cc		external	<EXTERNAL>::pthread_cond_signal
+0x2b0d0		external	<EXTERNAL>::ftell
+0x2b0d4		external	<EXTERNAL>::sem_post
+0x2b0d8		external	<EXTERNAL>::__cxa_end_cleanup
+0x2b0dc		external	<EXTERNAL>::backtrace
+0x2b0e0		external	<EXTERNAL>::pthread_cond_destroy
+0x2b0e4		external	<EXTERNAL>::pthread_mutex_destroy
+0x2b0e8		external	<EXTERNAL>::printf
+0x2b0ec		external	<EXTERNAL>::open64
+0x2b0f0		external	<EXTERNAL>::pthread_mutex_init
+0x2b0f4		external	<EXTERNAL>::shutdown
+0x2b0f8		external	<EXTERNAL>::bind
+0x2b0fc		external	<EXTERNAL>::close
+0x2b100		external	<EXTERNAL>::fwrite
+0x2b108		external	<EXTERNAL>::fprintf
+0x2b10c		external	<EXTERNAL>::strdup
+0x2b110		external	<EXTERNAL>::malloc
+0x2b114		external	<EXTERNAL>::mmap64
+0x2b118		external	<EXTERNAL>::sched_get_priority_min
+0x2b11c		external	<EXTERNAL>::sigaction
+0x2b120		external	<EXTERNAL>::sem_timedwait
+0x2b124		external	<EXTERNAL>::pthread_attr_init
+0x2b128		external	<EXTERNAL>::sleep
+0x2b12c		external	<EXTERNAL>::send
+0x2b130		external	<EXTERNAL>::puts
+0x2b134		external	<EXTERNAL>::prctl
+0x2b138		external	<EXTERNAL>::shmctl
+0x2b13c		external	<EXTERNAL>::pthread_attr_destroy
+0x2b144		external	<EXTERNAL>::munmap
+0x2b148		external	<EXTERNAL>::pthread_cond_init
+0x2b14c		external	<EXTERNAL>::epoll_ctl
+0x2b150		external	<EXTERNAL>::operator.delete
+0x2b154		external	<EXTERNAL>::operator.new
+0x2b158		external	<EXTERNAL>::setsockopt
+0x2b15c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x2b160		external	<EXTERNAL>::sem_wait
+0x2b164		external	<EXTERNAL>::exit
+0x2b16c		external	<EXTERNAL>::__errno_location
+0x2b170		external	<EXTERNAL>::pthread_self
+0x2b174		external	<EXTERNAL>::dlsym
+0x2b178		external	<EXTERNAL>::__cxa_finalize
+0x2b17c		external	<EXTERNAL>::pthread_join
+0x2b180		external	<EXTERNAL>::getpagesize
+0x2b184		external	<EXTERNAL>::shmget

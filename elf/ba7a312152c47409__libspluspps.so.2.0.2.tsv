@@ -1,0 +1,216 @@
+address	line	status	symbol
+0x12ce4	1	ok	_DT_INIT
+0x12d04	8	ok	<EXTERNAL>::std::__cxx11::string::string
+0x12d10	15	ok	<EXTERNAL>::std::__cxx11::string::append
+0x12d1c	22	ok	<EXTERNAL>::android::String8::~String8
+0x12d28	29	ok	<EXTERNAL>::__cxa_begin_catch
+0x12d34	36	ok	splus_pps::SubscriptionItem::SubscriptionItem
+0x12d40	44	ok	splus_pps::SubscriberImpl::start
+0x12d4c	51	ok	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x12d58	58	ok	splus_pps::SubscriberImpl::AutoLock::~AutoLock
+0x12d74	65	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x12d8c	72	ok	splus_pps::SubscriberImpl::parseNotification
+0x12d98	80	ok	<EXTERNAL>::std::__cxx11::string::string
+0x12da4	87	ok	<EXTERNAL>::system
+0x12db0	96	ok	<EXTERNAL>::std::__throw_length_error
+0x12dbc	103	ok	<EXTERNAL>::__cxa_guard_release
+0x12dcc	110	ok	<EXTERNAL>::operator.delete
+0x12dd8	117	ok	<EXTERNAL>::memset
+0x12de4	126	ok	splus_pps::SubscriberImpl::handleInotifyEvent
+0x12df0	134	ok	<EXTERNAL>::__assert_fail
+0x12dfc	141	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::_M_erase
+0x12e08	152	ok	<EXTERNAL>::__aeabi_atexit
+0x12e14	159	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::find
+0x12e20	170	ok	std::vector<splus_pps::PPSAttribute,std::allocator<splus_pps::PPSAttribute>>::_M_realloc_insert<splus_pps::PPSAttribute_const&>
+0x12e2c	179	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::_M_emplace_unique<std::pair<std::__cxx11::string,int>>
+0x12e38	188	ok	<EXTERNAL>::free
+0x12e44	195	ok	<EXTERNAL>::read
+0x12e50	204	ok	<EXTERNAL>::write
+0x12e5c	213	ok	<EXTERNAL>::access
+0x12e68	222	ok	splus_pps::SubscriptionItem::~SubscriptionItem
+0x12e74	229	ok	<EXTERNAL>::gettimeofday
+0x12e80	238	ok	<EXTERNAL>::__android_log_print
+0x12e8c	245	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x12e98	252	ok	<EXTERNAL>::__gxx_personality_v0
+0x12ea4	259	ok	<EXTERNAL>::pthread_mutex_unlock
+0x12eb0	268	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x12ebc	277	ok	splus_pps::PPSAttribute::PPSAttribute
+0x12ec8	284	ok	splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::operator=
+0x12ed4	293	ok	std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<splus_pps::SubscriptionItem_const*,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,splus_pps::SubscriptionItem*>
+0x12ee0	306	ok	<EXTERNAL>::pthread_mutex_lock
+0x12eec	315	ok	<EXTERNAL>::strlen
+0x12ef8	324	ok	splus_pps::SubscriberImpl::stop
+0x12f04	331	ok	<EXTERNAL>::unlink
+0x12f10	340	ok	<EXTERNAL>::pthread_create
+0x12f1c	350	ok	std::__uninitialized_copy<false>::__uninit_copy<splus_pps::SubscriptionItem_const*,splus_pps::SubscriptionItem*>
+0x12f28	363	ok	<EXTERNAL>::__cxa_guard_abort
+0x12f34	370	ok	splus_pps::PublisherImpl::PublisherImpl
+0x12f40	377	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x12f4c	384	ok	std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::~vector
+0x12f58	393	ok	<EXTERNAL>::__cxa_end_cleanup
+0x12f64	400	ok	<EXTERNAL>::pthread_mutex_destroy
+0x12f70	409	ok	<EXTERNAL>::open64
+0x12f7c	418	ok	<EXTERNAL>::pthread_mutex_init
+0x12f88	427	ok	splus_pps::PublisherImpl::publish_priv
+0x12f94	434	ok	<EXTERNAL>::__cxa_end_catch
+0x12fa0	441	ok	<EXTERNAL>::__cxa_guard_acquire
+0x12fac	448	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x12fb8	455	ok	<EXTERNAL>::close
+0x12fc4	464	ok	std::_Rb_tree<int,std::pair<int_const,splus_pps::SubscriptionItem>,std::_Select1st<std::pair<int_const,splus_pps::SubscriptionItem>>,std::less<int>,std::allocator<std::pair<int_const,splus_pps::SubscriptionItem>>>::_M_emplace_unique<std::pair<int,splus_pps::SubscriptionItem>>
+0x12fd0	473	ok	<EXTERNAL>::remove
+0x12fdc	482	ok	std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::push_back
+0x12ff8	492	ok	splus_pps::SubscriberImpl::inotifyAdd
+0x13004	500	ok	<EXTERNAL>::malloc
+0x13010	509	ok	std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::_M_erase
+0x1301c	520	ok	splus_pps::PPSAttribute::~PPSAttribute
+0x13028	527	ok	<EXTERNAL>::poll
+0x13034	536	ok	splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::putRef
+0x13040	545	ok	<EXTERNAL>::inotify_rm_watch
+0x1304c	554	ok	<EXTERNAL>::std::__throw_logic_error
+0x13058	561	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x13064	568	ok	std::_Rb_tree<int,std::pair<int_const,splus_pps::SubscriptionItem>,std::_Select1st<std::pair<int_const,splus_pps::SubscriptionItem>>,std::less<int>,std::allocator<std::pair<int_const,splus_pps::SubscriptionItem>>>::_M_erase
+0x13070	579	ok	std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::find
+0x1307c	590	ok	splus_pps::PPSObject::~PPSObject
+0x13088	597	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x13094	604	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x130a0	611	ok	splus_pps::SubscriberImpl::inotifyClear
+0x130ac	618	ok	<EXTERNAL>::inotify_add_watch
+0x130b8	627	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x130c4	634	ok	<EXTERNAL>::android::String8::String8
+0x130d0	641	ok	splus_pps::SubscriberImpl::SubscriberImpl
+0x130dc	648	ok	<EXTERNAL>::link
+0x130e8	657	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x130f4	664	ok	<EXTERNAL>::operator.delete
+0x13100	671	ok	<EXTERNAL>::__cxa_rethrow
+0x13110	678	ok	<EXTERNAL>::operator.new
+0x1311c	687	ok	<EXTERNAL>::inotify_init
+0x13128	696	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x13134	703	ok	std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::_M_emplace_unique<std::pair<int,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>
+0x13140	715	ok	<EXTERNAL>::std::__cxx11::string::append
+0x1314c	722	ok	std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::operator=
+0x13158	732	ok	std::_Destroy_aux<false>::__destroy<splus_pps::SubscriptionItem*>
+0x13164	740	ok	splus_pps::SubscriberImpl::inotifyRm
+0x13170	747	ok	<EXTERNAL>::__cxa_finalize
+0x1317c	754	ok	<EXTERNAL>::sprintf
+0x13188	763	ok	<EXTERNAL>::pthread_join
+0x13194	772	ok	entry
+0x131b8	779	ok	FUN_000131b8
+0x131e4	785	ok	FUN_000131e4
+0x13218	791	ok	_FINI_0
+0x13258	802	ok	_INIT_0
+0x1325c	808	ok	splus_pps::PublisherImpl::publish_priv
+0x133ac	878	ok	splus_pps::PublisherImpl::publish
+0x133f8	896	ok	splus_pps::PublisherImpl::publish
+0x13490	925	ok	splus_pps::PublisherImpl::PublisherImpl
+0x13504	945	ok	splus_pps::Publisher::self
+0x13550	958	ok	FUN_00013550
+0x13564	973	ok	FUN_00013564
+0x1356c	983	ok	FUN_0001356c
+0x135c0	1016	ok	FUN_000135c0
+0x135dc	1026	ok	FUN_000135dc
+0x13650	1051	ok	splus_pps::SubscriberImpl::AutoLock::~AutoLock
+0x1365e	1058	ok	splus_pps::PPSAttribute::~PPSAttribute
+0x13672	1066	ok	splus_pps::PPSObject::~PPSObject
+0x1369a	1083	ok	splus_pps::SubscriptionItem::SubscriptionItem
+0x136b8	1098	ok	splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::putRef
+0x13704	1140	ok	splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::operator=
+0x1371e	1155	ok	splus_pps::SubscriptionItem::~SubscriptionItem
+0x13732	1164	ok	std::_Rb_tree<int,std::pair<int_const,splus_pps::SubscriptionItem>,std::_Select1st<std::pair<int_const,splus_pps::SubscriptionItem>>,std::less<int>,std::allocator<std::pair<int_const,splus_pps::SubscriptionItem>>>::_M_emplace_unique<std::pair<int,splus_pps::SubscriptionItem>>
+0x137ea	1240	ok	std::_Rb_tree<int,std::pair<int_const,splus_pps::SubscriptionItem>,std::_Select1st<std::pair<int_const,splus_pps::SubscriptionItem>>,std::less<int>,std::allocator<std::pair<int_const,splus_pps::SubscriptionItem>>>::_M_erase
+0x13810	1259	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::_M_erase
+0x13836	1278	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::find
+0x13872	1322	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::_M_emplace_unique<std::pair<std::__cxx11::string,int>>
+0x1392c	1396	ok	std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::find
+0x13956	1433	ok	splus_pps::PPSAttribute::PPSAttribute
+0x1397c	1442	ok	std::vector<splus_pps::PPSAttribute,std::allocator<splus_pps::PPSAttribute>>::_M_realloc_insert<splus_pps::PPSAttribute_const&>
+0x13ac0	1519	ok	splus_pps::SubscriberImpl::parseNotification
+0x13cc4	1652	ok	std::_Destroy_aux<false>::__destroy<splus_pps::SubscriptionItem*>
+0x13cda	1662	ok	std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::~vector
+0x13cf0	1673	ok	std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::_M_emplace_unique<std::pair<int,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>
+0x13d9e	1755	ok	std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::_M_erase
+0x13dc4	1776	ok	splus_pps::SubscriberImpl::inotifyClear
+0x13e24	1810	ok	splus_pps::SubscriberImpl::stop
+0x13e70	1829	ok	splus_pps::SubscriberImpl::~SubscriberImpl
+0x13ebc	1851	ok	splus_pps::SubscriberImpl::inotifyRm
+0x13fd8	1930	ok	splus_pps::SubscriberImpl::unsubscribe
+0x14048	1972	ok	std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<splus_pps::SubscriptionItem_const*,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,splus_pps::SubscriptionItem*>
+0x14080	1985	ok	std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::operator=
+0x141c4	2080	ok	splus_pps::SubscriberImpl::handleInotifyEvent
+0x14358	2168	ok	splus_pps::SubscriberImpl::listener
+0x143ca	2201	ok	std::__uninitialized_copy<false>::__uninit_copy<splus_pps::SubscriptionItem_const*,splus_pps::SubscriptionItem*>
+0x14404	2214	ok	std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::_M_realloc_insert<splus_pps::SubscriptionItem_const&>
+0x144d4	2276	ok	std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>::push_back
+0x144fc	2344	ok	splus_pps::SubscriberImpl::inotifyAdd
+0x14614	2431	ok	splus_pps::SubscriberImpl::subscribe
+0x14764	2498	ok	splus_pps::SubscriberImpl::subscribe
+0x14864	2555	ok	splus_pps::SubscriberImpl::start
+0x148d8	2579	ok	splus_pps::SubscriberImpl::SubscriberImpl
+0x149c8	2619	ok	splus_pps::Subscriber::self
+0x14a40	2634	ok	FUN_00014a40
+0x14a4c	2641	ok	_DT_FINI
+0x27000		external	<EXTERNAL>::std::__cxx11::string::string
+0x27004		external	<EXTERNAL>::std::__cxx11::string::append
+0x27008		external	<EXTERNAL>::android::String8::~String8
+0x2700c		external	<EXTERNAL>::__cxa_begin_catch
+0x27010		external	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x27014		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x27018		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x2701c		external	<EXTERNAL>::__gmon_start__
+0x27020		external	<EXTERNAL>::std::__cxx11::string::string
+0x27024		external	<EXTERNAL>::system
+0x27028		external	<EXTERNAL>::std::__throw_length_error
+0x2702c		external	<EXTERNAL>::__cxa_guard_release
+0x27030		external	<EXTERNAL>::operator.delete
+0x27034		external	<EXTERNAL>::memset
+0x27038		external	<EXTERNAL>::__assert_fail
+0x2703c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x27040		external	<EXTERNAL>::__aeabi_atexit
+0x27044		external	<EXTERNAL>::free
+0x27048		external	<EXTERNAL>::read
+0x2704c		external	<EXTERNAL>::write
+0x27050		external	<EXTERNAL>::access
+0x27054		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x27058		external	<EXTERNAL>::gettimeofday
+0x2705c		external	<EXTERNAL>::__android_log_print
+0x27060		external	<EXTERNAL>::std::__cxx11::string::compare
+0x27064		external	<EXTERNAL>::__gxx_personality_v0
+0x27068		external	<EXTERNAL>::pthread_mutex_unlock
+0x2706c		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x27070		external	<EXTERNAL>::pthread_mutex_lock
+0x27074		external	<EXTERNAL>::strlen
+0x27078		external	<EXTERNAL>::unlink
+0x2707c		external	<EXTERNAL>::pthread_create
+0x27080		external	<EXTERNAL>::__cxa_guard_abort
+0x27084		external	<EXTERNAL>::std::__throw_bad_alloc
+0x27088		external	<EXTERNAL>::__cxa_end_cleanup
+0x2708c		external	<EXTERNAL>::pthread_mutex_destroy
+0x27090		external	<EXTERNAL>::open64
+0x27094		external	<EXTERNAL>::pthread_mutex_init
+0x27098		external	<EXTERNAL>::__cxa_end_catch
+0x2709c		external	<EXTERNAL>::__cxa_guard_acquire
+0x270a0		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x270a4		external	<EXTERNAL>::close
+0x270a8		external	<EXTERNAL>::remove
+0x270b0		external	<EXTERNAL>::__xstat64
+0x270b4		external	<EXTERNAL>::malloc
+0x270b8		external	<EXTERNAL>::poll
+0x270bc		external	<EXTERNAL>::inotify_rm_watch
+0x270c0		external	<EXTERNAL>::std::__throw_logic_error
+0x270c4		external	<EXTERNAL>::std::_Rb_tree_increment
+0x270c8		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x270cc		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x270d0		external	<EXTERNAL>::inotify_add_watch
+0x270d4		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x270d8		external	<EXTERNAL>::android::String8::String8
+0x270dc		external	<EXTERNAL>::link
+0x270e0		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x270e4		external	<EXTERNAL>::operator.delete
+0x270e8		external	<EXTERNAL>::__cxa_rethrow
+0x270ec		external	<EXTERNAL>::operator.new
+0x270f0		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x270f4		external	<EXTERNAL>::inotify_init
+0x270f8		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x270fc		external	<EXTERNAL>::std::__cxx11::string::append
+0x27104		external	<EXTERNAL>::__cxa_finalize
+0x27108		external	<EXTERNAL>::sprintf
+0x2710c		external	<EXTERNAL>::pthread_join

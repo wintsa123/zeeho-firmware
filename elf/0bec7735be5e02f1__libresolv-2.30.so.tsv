@@ -1,0 +1,250 @@
+address	line	status	symbol
+0x120d4	1	ok	_DT_INIT
+0x120f4	8	ok	<EXTERNAL>::raise
+0x12100	17	ok	<EXTERNAL>::setbuf
+0x1210c	24	ok	<EXTERNAL>::__cxa_finalize
+0x12118	31	ok	<EXTERNAL>::setsockopt
+0x12124	40	ok	<EXTERNAL>::fopen
+0x12130	49	ok	<EXTERNAL>::read
+0x1213c	58	ok	<EXTERNAL>::memmove
+0x1214c	67	ok	<EXTERNAL>::free
+0x12158	74	ok	<EXTERNAL>::fgets
+0x12164	83	ok	<EXTERNAL>::__poll
+0x12170	90	ok	<EXTERNAL>::inet_pton
+0x1217c	99	ok	<EXTERNAL>::memcpy
+0x12188	108	ok	<EXTERNAL>::memcmp
+0x12194	117	ok	<EXTERNAL>::recvfrom
+0x121a0	126	ok	<EXTERNAL>::strdup
+0x121ac	135	ok	<EXTERNAL>::rewind
+0x121b8	142	ok	<EXTERNAL>::strcasecmp
+0x121c4	151	ok	<EXTERNAL>::__rawmemchr
+0x121d4	158	ok	<EXTERNAL>::__res_iclose
+0x121e0	165	ok	<EXTERNAL>::fwrite
+0x121ec	174	ok	<EXTERNAL>::ioctl
+0x121f8	183	ok	<EXTERNAL>::strcpy
+0x12204	192	ok	<EXTERNAL>::gettimeofday
+0x12210	201	ok	<EXTERNAL>::__resolv_context_get_preinit
+0x1221c	208	ok	<EXTERNAL>::__gmtime_r
+0x12228	215	ok	<EXTERNAL>::__resolv_context_get_override
+0x12234	222	ok	<EXTERNAL>::getenv
+0x12240	231	ok	<EXTERNAL>::malloc
+0x1224c	240	ok	<EXTERNAL>::strerror
+0x12258	249	ok	<EXTERNAL>::__ctype_tolower_loc
+0x12264	258	ok	<EXTERNAL>::__ctype_toupper_loc
+0x1227c	267	ok	<EXTERNAL>::inet_nsap_ntoa
+0x12288	276	ok	<EXTERNAL>::__ctype_b_loc
+0x12294	285	ok	<EXTERNAL>::__clock_gettime
+0x122a0	292	ok	<EXTERNAL>::strlen
+0x122ac	301	ok	<EXTERNAL>::strchr
+0x122b8	310	ok	<EXTERNAL>::fprintf
+0x122c4	319	ok	<EXTERNAL>::__resolv_context_get
+0x122d0	326	ok	<EXTERNAL>::strncasecmp
+0x122dc	335	ok	<EXTERNAL>::snprintf
+0x122e8	344	ok	<EXTERNAL>::strncpy
+0x122f4	353	ok	<EXTERNAL>::__sendmmsg
+0x12300	360	ok	<EXTERNAL>::__resolv_context_put
+0x1230c	367	ok	<EXTERNAL>::writev
+0x12318	376	ok	<EXTERNAL>::fclose
+0x12324	385	ok	<EXTERNAL>::fputc
+0x12330	394	ok	<EXTERNAL>::sprintf
+0x12340	403	ok	<EXTERNAL>::putc
+0x1234c	412	ok	<EXTERNAL>::getpeername
+0x12358	421	ok	<EXTERNAL>::strpbrk
+0x12364	430	ok	<EXTERNAL>::inet_ntop
+0x12370	439	ok	<EXTERNAL>::socket
+0x1237c	448	ok	<EXTERNAL>::fputs
+0x12388	457	ok	<EXTERNAL>::abort
+0x12394	464	ok	<EXTERNAL>::send
+0x123a0	473	ok	<EXTERNAL>::connect
+0x123ac	482	ok	<EXTERNAL>::__assert_fail
+0x123b8	489	ok	entry
+0x123dc	496	ok	FUN_000123dc
+0x12408	502	ok	FUN_00012408
+0x1243c	508	ok	_FINI_0
+0x1247c	519	ok	_INIT_0
+0x12480	525	ok	FUN_00012480
+0x124c0	562	ok	__dn_expand
+0x124e0	574	ok	__dn_comp
+0x124e4	587	ok	__dn_skipname
+0x12500	601	ok	__res_hnok
+0x12544	630	ok	__res_ownok
+0x1259c	669	ok	__res_mailok
+0x125e4	704	ok	__res_dnok
+0x12614	726	ok	__putlong
+0x12618	736	ok	__putshort
+0x1261c	744	ok	_getlong
+0x12620	753	ok	_getshort
+0x1262c	762	ok	FUN_0001262c
+0x12690	772	ok	FUN_00012690
+0x128b8	932	ok	FUN_000128b8
+0x1296c	1001	ok	FUN_0001296c
+0x129d0	1030	ok	FUN_000129d0
+0x12c3c	1147	ok	__fp_nquery
+0x13004	1277	ok	__fp_query
+0x1300c	1284	ok	__p_query
+0x13024	1291	ok	__p_cdnname
+0x1306c	1313	ok	__p_cdname
+0x13074	1320	ok	__p_fqnname
+0x130c4	1348	ok	__p_fqname
+0x130f0	1361	ok	__sym_ston
+0x13124	1389	ok	__sym_ntos
+0x13174	1415	ok	__sym_ntop
+0x131bc	1440	ok	__p_type
+0x1320c	1463	ok	__p_class
+0x1325c	1486	ok	__p_option
+0x13394	1551	ok	__fp_resstat
+0x133f0	1577	ok	__p_time
+0x13428	1589	ok	__p_rcode
+0x13478	1612	ok	__loc_aton
+0x13758	1800	ok	__loc_ntoa
+0x13974	1893	ok	__dn_count_labels
+0x139b0	1923	ok	__p_secstodate
+0x13a3c	1961	ok	__res_close
+0x13a5c	1976	ok	FUN_00013a5c
+0x13bb0	2065	ok	__res_nmkquery
+0x13c08	2097	ok	__res_mkquery
+0x13c60	2129	ok	FUN_00013c60
+0x13cd8	2178	ok	__res_context_query
+0x14150	2472	ok	FUN_00014150
+0x14218	2514	ok	__res_nquery
+0x14280	2539	ok	__res_query
+0x142ec	2564	ok	__res_nquerydomain
+0x14358	2589	ok	__res_querydomain
+0x143c8	2614	ok	__res_context_hostalias
+0x144b4	2669	ok	__res_context_search
+0x149c8	2927	ok	__res_nsearch
+0x14a30	2952	ok	__res_search
+0x14a9c	2977	ok	__res_hostalias
+0x14aec	3000	ok	__hostalias
+0x14b40	3021	ok	FUN_00014b40
+0x14b6c	3039	ok	FUN_00014b6c
+0x14b90	3046	ok	FUN_00014b90
+0x14cc8	3127	ok	FUN_00014cc8
+0x14d40	3160	ok	FUN_00014d40
+0x1515c	3437	ok	FUN_0001515c
+0x15238	3492	ok	__res_isourserver
+0x15250	3504	ok	__res_nameinquery
+0x152e0	3536	ok	__res_queriesmatch
+0x15388	3581	ok	FUN_00015388
+0x15e80	4256	ok	FUN_00015e80
+0x15edc	4277	ok	__res_nsend
+0x15efc	4287	ok	__res_send
+0x15f1c	4297	ok	inet_net_ntop
+0x1604c	4380	ok	inet_net_pton
+0x16358	4578	ok	inet_neta
+0x163e4	4626	ok	__b64_ntop
+0x16530	4718	ok	__b64_pton
+0x167b4	4939	ok	ns_msg_getflag
+0x167e4	4948	ok	ns_skiprr
+0x16844	4980	ok	ns_initparse
+0x16910	5062	ok	ns_parserr
+0x16a98	5181	ok	ns_name_ntop
+0x16c0c	5269	ok	ns_name_pton
+0x16d2c	5367	ok	ns_name_ntol
+0x16dcc	5424	ok	ns_name_unpack
+0x16ec8	5494	ok	ns_name_pack
+0x17120	5670	ok	ns_name_uncompress
+0x17154	5684	ok	ns_name_compress
+0x17180	5697	ok	ns_name_rollback
+0x171ac	5720	ok	ns_name_skip
+0x1721c	5767	ok	ns_get16
+0x17224	5773	ok	ns_get32
+0x1722c	5782	ok	ns_put16
+0x17238	5790	ok	ns_put32
+0x17248	5800	ok	FUN_00017248
+0x17290	5822	ok	ns_format_ttl
+0x173e8	5906	ok	ns_parse_ttl
+0x174d0	5979	ok	FUN_000174d0
+0x17524	6025	ok	FUN_00017524
+0x17548	6032	ok	FUN_00017548
+0x17594	6059	ok	FUN_00017594
+0x1767c	6109	ok	FUN_0001767c
+0x17748	6165	ok	FUN_00017748
+0x177bc	6203	ok	ns_sprintrrf
+0x18b4c	6944	ok	ns_sprintrr
+0x18b9c	6961	ok	ns_samedomain
+0x18c78	7037	ok	ns_makecanon
+0x18d08	7095	ok	ns_samename
+0x18d54	7113	ok	ns_subdomain
+0x18d78	7133	ok	FUN_00018d78
+0x18dcc	7166	ok	ns_datetosecs
+0x18f74	7232	ok	FUN_00018f74
+0x18fd0	7255	ok	res_send_setqhook
+0x18fe8	7267	ok	res_send_setrhook
+0x19000	7279	ok	FUN_00019000
+0x1901c	7293	ok	_sethtent
+0x19054	7306	ok	_gethtent
+0x1920c	7392	ok	_gethtbyname2
+0x19254	7420	ok	_gethtbyname
+0x19258	7427	ok	_gethtbyaddr
+0x1928c	7443	ok	FUN_0001928c
+0x19370	7531	ok	FUN_00019370
+0x19854	7777	ok	FUN_00019854
+0x19a44	7870	ok	res_gethostbyaddr
+0x19a84	7891	ok	FUN_00019a84
+0x19cc4	8009	ok	res_gethostbyname2
+0x19cfc	8029	ok	res_gethostbyname
+0x19d38	8049	ok	FUN_00019d38
+0x19f94	8075	ok	FUN_00019f94
+0x19fb0	8086	ok	FUN_00019fb0
+0x1a26c	8135	ok	_DT_FINI
+0x2f000		external	<EXTERNAL>::raise
+0x2f004		external	<EXTERNAL>::setbuf
+0x2f008		external	<EXTERNAL>::__cxa_finalize
+0x2f00c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2f010		external	<EXTERNAL>::setsockopt
+0x2f014		external	<EXTERNAL>::fopen
+0x2f018		external	<EXTERNAL>::read
+0x2f01c		external	<EXTERNAL>::memmove
+0x2f020		external	<EXTERNAL>::free
+0x2f024		external	<EXTERNAL>::fgets
+0x2f028		external	<EXTERNAL>::__poll
+0x2f02c		external	<EXTERNAL>::inet_pton
+0x2f030		external	<EXTERNAL>::memcpy
+0x2f034		external	<EXTERNAL>::memcmp
+0x2f038		external	<EXTERNAL>::recvfrom
+0x2f03c		external	<EXTERNAL>::strdup
+0x2f040		external	<EXTERNAL>::rewind
+0x2f044		external	<EXTERNAL>::strcasecmp
+0x2f048		external	<EXTERNAL>::__rawmemchr
+0x2f04c		external	<EXTERNAL>::__res_iclose
+0x2f050		external	<EXTERNAL>::fwrite
+0x2f054		external	<EXTERNAL>::ioctl
+0x2f058		external	<EXTERNAL>::strcpy
+0x2f05c		external	<EXTERNAL>::gettimeofday
+0x2f060		external	<EXTERNAL>::__resolv_context_get_preinit
+0x2f064		external	<EXTERNAL>::__gmtime_r
+0x2f068		external	<EXTERNAL>::__resolv_context_get_override
+0x2f06c		external	<EXTERNAL>::getenv
+0x2f070		external	<EXTERNAL>::malloc
+0x2f074		external	<EXTERNAL>::strerror
+0x2f078		external	<EXTERNAL>::__ctype_tolower_loc
+0x2f07c		external	<EXTERNAL>::__ctype_toupper_loc
+0x2f080		external	<EXTERNAL>::__gmon_start__
+0x2f084		external	<EXTERNAL>::inet_nsap_ntoa
+0x2f088		external	<EXTERNAL>::__ctype_b_loc
+0x2f08c		external	<EXTERNAL>::__clock_gettime
+0x2f090		external	<EXTERNAL>::strlen
+0x2f094		external	<EXTERNAL>::strchr
+0x2f098		external	<EXTERNAL>::fprintf
+0x2f09c		external	<EXTERNAL>::__resolv_context_get
+0x2f0a0		external	<EXTERNAL>::strncasecmp
+0x2f0a4		external	<EXTERNAL>::snprintf
+0x2f0a8		external	<EXTERNAL>::strncpy
+0x2f0ac		external	<EXTERNAL>::__sendmmsg
+0x2f0b0		external	<EXTERNAL>::__resolv_context_put
+0x2f0b8		external	<EXTERNAL>::writev
+0x2f0bc		external	<EXTERNAL>::fclose
+0x2f0c0		external	<EXTERNAL>::fputc
+0x2f0c8		external	<EXTERNAL>::sprintf
+0x2f0cc		external	<EXTERNAL>::putc
+0x2f0d0		external	<EXTERNAL>::getpeername
+0x2f0d4		external	<EXTERNAL>::strpbrk
+0x2f0d8		external	<EXTERNAL>::inet_ntop
+0x2f0dc		external	<EXTERNAL>::socket
+0x2f0e0		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2f0e4		external	<EXTERNAL>::fputs
+0x2f0e8		external	<EXTERNAL>::abort
+0x2f0ec		external	<EXTERNAL>::send
+0x2f0f0		external	<EXTERNAL>::connect
+0x2f0f4		external	<EXTERNAL>::__assert_fail

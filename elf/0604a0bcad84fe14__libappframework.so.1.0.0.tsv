@@ -1,0 +1,1311 @@
+address	line	status	symbol
+0x41f95ea4	1	ok	_DT_INIT
+0x41f95ec4	8	ok	QList<QSharedPointer<spappframework::Notify>>::detach_helper
+0x41f95ed0	15	ok	spappframework::UIManagerIpml::getNotifyManagerObj
+0x41f95edc	22	ok	<EXTERNAL>::QVariant::QVariant
+0x41f95ee8	29	ok	QMapData<QString,int>::findNode
+0x41f95ef4	36	ok	<EXTERNAL>::QVariant::QVariant
+0x41f95f00	43	ok	<EXTERNAL>::QSemaphore::acquire
+0x41f95f0c	50	ok	QSharedPointer<spappframework::ModuleManagerImpl>::~QSharedPointer
+0x41f95f18	59	ok	spappframework::Animation::animationErr
+0x41f95f24	66	ok	spappframework::ActivityManagerImpl::unloadPlugin
+0x41f95f30	75	ok	spappframework::ImplicitRuleManagerImpl::getTargetIndex
+0x41f95f3c	83	ok	QMap<QString,QSharedPointer<QStringList>>::~QMap
+0x41f95f48	91	ok	<EXTERNAL>::pthread_mutex_lock
+0x41f95f4c	100	ok	<EXTERNAL>::pthread_mutex_lock
+0x41f95f58	109	ok	spappframework::NotifyEventInfo::getTimeout
+0x41f95f64	116	ok	spappframework::ActivityManagerImpl::checkPluginsInfo
+0x41f95f70	123	ok	spappframework::NotifyManager::~NotifyManager
+0x41f95f7c	130	ok	QList<QString>::append
+0x41f95f88	137	ok	<EXTERNAL>::pthread_mutex_init
+0x41f95f94	146	ok	spappframework::ServiceManagerImpl::initial
+0x41f95fa0	153	ok	QMapData<QString,QMap<QString,QVariant>>::createNode
+0x41f95fac	161	ok	<EXTERNAL>::QListData::erase
+0x41f95fb8	168	ok	QMapData<QString,QMap<QString,QVariant>>::destroy
+0x41f95fc4	176	ok	<EXTERNAL>::QString::toLocal8Bit_helper
+0x41f95fd0	183	ok	spappframework::ActivityManagerImpl::activityRunNameQuePop
+0x41f95fdc	190	ok	QList<spappframework::_ModuleInfo>::node_copy
+0x41f95fe8	199	ok	<EXTERNAL>::QVariantAnimation::setEndValue
+0x41f95ff4	206	ok	QMapNode<int,QSharedPointer<spappframework::ImplicitRule>>::copy
+0x41f96000	215	ok	QMapNode<int,QSharedPointer<spappframework::ImplicitRule>>::destroySubTree
+0x41f9600c	224	ok	QMap<QString,QSharedPointer<spappframework::Module>>::QMap
+0x41f96018	233	ok	QList<QString>::count
+0x41f96024	240	ok	<EXTERNAL>::QListData::remove
+0x41f96030	247	ok	spappframework::ModuleManagerImpl::ModuleManagerImpl
+0x41f9603c	254	ok	spappframework::ServiceManagerImpl::ServiceManagerImpl
+0x41f9604c	261	ok	<EXTERNAL>::QMetaObject::activate
+0x41f96058	268	ok	<EXTERNAL>::QPropertyAnimation::setTargetObject
+0x41f96064	275	ok	spappframework::Notify::~Notify
+0x41f96070	282	ok	spappframework::AnimationPrivate::setAnimationInfo
+0x41f9607c	289	ok	<EXTERNAL>::QApplication::desktop
+0x41f96088	296	ok	<EXTERNAL>::QParallelAnimationGroup::QParallelAnimationGroup
+0x41f960a4	304	ok	std::_Destroy_aux<false>::__destroy<QSharedPointer<spappframework::WorkItem>*>
+0x41f960b0	312	ok	QVector<QSharedPointer<spappframework::ActivityDispInfo>>::reallocData
+0x41f960bc	319	ok	spappframework::ActivityManager::~ActivityManager
+0x41f960c8	326	ok	<EXTERNAL>::QPluginLoader::setLoadHints
+0x41f960d4	333	ok	AutoPrint::~AutoPrint
+0x41f960e0	340	ok	<EXTERNAL>::__system_properties_init
+0x41f960f0	347	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared
+0x41f960fc	354	ok	QMapNode<QString,QVariant>::destroySubTree
+0x41f96108	361	ok	QSharedPointer<spappframework::ActivityManagerImpl>::~QSharedPointer
+0x41f96114	370	ok	spappframework::ActivityManagerImpl::setMainActivity
+0x41f96120	378	ok	QString::toLocal8Bit
+0x41f9613c	385	ok	spappframework::Thread::yield
+0x41f96158	392	ok	<EXTERNAL>::QHashData::allocateNode
+0x41f96164	399	ok	spappframework::UIManagerIpml::initNotifyManager
+0x41f96170	406	ok	spappframework::ImplicitRule::getImplicitEvent
+0x41f9617c	413	ok	SysEvent::SysEvent
+0x41f96188	420	ok	QMap<QString,QVariant>::operator[]
+0x41f96194	427	ok	<EXTERNAL>::QTextStream::operator<<
+0x41f961a0	434	ok	spappframework::UIManagerIpml::getDesktopRect
+0x41f961ac	441	ok	QMap<QString,spappframework::_ModulePriority>::~QMap
+0x41f961b8	450	ok	EventPrivateData::~EventPrivateData
+0x41f961c4	457	ok	<EXTERNAL>::QVariant::QVariant
+0x41f961d0	464	ok	<EXTERNAL>::QVariant::toString
+0x41f961dc	471	ok	AutoPrint::AutoPrint
+0x41f961e8	478	ok	spappframework::UIManagerIpml::~UIManagerIpml
+0x41f961f4	485	ok	spappframework::Notify::getNType
+0x41f96200	492	ok	spappframework::ActivityInfo_::~ActivityInfo_
+0x41f9620c	499	ok	QMapData<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::destroy
+0x41f96218	508	ok	<EXTERNAL>::QObject::qt_metacall
+0x41f9621c	515	ok	<EXTERNAL>::QObject::qt_metacall
+0x41f96228	522	ok	QSharedPointer<spappframework::Notify>::~QSharedPointer
+0x41f96238	531	ok	QSharedPointer<spappframework::Activity>::QSharedPointer
+0x41f96244	540	ok	QList<QString>::insert
+0x41f96250	547	ok	spappframework::ModuleManagerImpl::writeModuleInfo
+0x41f9626c	554	ok	SysEvent::getPriData
+0x41f96278	561	ok	spappframework::ActivityManagerImpl::loadActivityInstanceByName
+0x41f96284	570	ok	<EXTERNAL>::QPluginLoader::instance
+0x41f96290	577	ok	<EXTERNAL>::QSemaphore::QSemaphore
+0x41f9629c	584	ok	spappframework::ImplicitRule::getReason
+0x41f962ac	591	ok	QDebug::maybeSpace
+0x41f962b8	598	ok	<EXTERNAL>::__cxa_rethrow
+0x41f962c4	605	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::contains
+0x41f962d0	614	ok	QSharedPointer<spappframework::ImplicitRuleManagerImpl>::~QSharedPointer
+0x41f962dc	623	ok	QDebug::~QDebug
+0x41f962e8	630	ok	spappframework::Mutex::~Mutex
+0x41f962f4	637	ok	spappframework::ActivityManagerImpl::self
+0x41f96300	644	ok	spappframework::ImplicitRuleManagerImpl::self
+0x41f9630c	651	ok	QVector<QSharedPointer<spappframework::ActivityDispInfo>>::append
+0x41f96318	658	ok	spappframework::ActivityDispInfo::~ActivityDispInfo
+0x41f96324	665	ok	QList<QSharedPointer<spappframework::Notify>>::removeOne
+0x41f96330	674	ok	<EXTERNAL>::QMutex::QMutex
+0x41f9633c	681	ok	spappframework::ActivityManagerImpl::getActivityRunNameQueLast
+0x41f96348	688	ok	<EXTERNAL>::__gxx_personality_v0
+0x41f96354	695	ok	spappframework::ActivityManagerImpl::getCurActivityPeriod
+0x41f96360	702	ok	libgcc_s.so.1::__aeabi_uidivmod
+0x41f9636c	709	ok	<EXTERNAL>::QVariant::QVariant
+0x41f96378	716	ok	QVector<QString>::detach
+0x41f96388	723	ok	spappframework::ModuleManagerImpl::moduleStateChanged
+0x41f96394	730	ok	<EXTERNAL>::pthread_join
+0x41f963a0	739	ok	<EXTERNAL>::QTimer::~QTimer
+0x41f963bc	746	ok	QSharedPointer<spappframework::ActivityDispInfo>::~QSharedPointer
+0x41f963c8	755	ok	QSharedPointer<spappframework::ActivityProperty>::~QSharedPointer
+0x41f963d4	764	ok	spappframework::MoveAnimationAction::MoveAnimationAction
+0x41f963e0	771	ok	QMap<QString,QSharedPointer<spappframework::Module>>::detach
+0x41f963fc	780	ok	<EXTERNAL>::operator.new[]
+0x41f96408	789	ok	spappframework::ImplicitRuleManagerImpl::generateSourceKey
+0x41f96414	798	ok	<EXTERNAL>::QPluginLoader::errorString
+0x41f96420	805	ok	QMapData<int,QSharedPointer<spappframework::ImplicitRule>>::findNode
+0x41f9642c	814	ok	QList<QString>::detach_helper_grow
+0x41f9643c	821	ok	<EXTERNAL>::QVariant::operator=
+0x41f96448	828	ok	<EXTERNAL>::QPluginLoader::isLoaded
+0x41f96454	835	ok	<EXTERNAL>::operator<
+0x41f96470	842	ok	QList<spappframework::_ModuleInfo>::detach_helper_grow
+0x41f9647c	851	ok	<EXTERNAL>::DataSaveControl::readPluginsInfo
+0x41f96488	858	ok	<EXTERNAL>::pthread_setschedparam
+0x41f96494	867	ok	QList<QString>::at
+0x41f964a0	874	ok	QSharedPointer<QPoint>::QSharedPointer
+0x41f964ac	881	ok	<EXTERNAL>::QVariant::QVariant
+0x41f964b8	888	ok	QList<spappframework::ActivityInfo_>::detach_helper_grow
+0x41f964c4	897	ok	<EXTERNAL>::pthread_attr_setschedpolicy
+0x41f964d0	906	ok	spappframework::ModuleManagerImpl::prepareInitList
+0x41f964dc	913	ok	spappframework::AnimationPrivate::AnimationPrivate
+0x41f964e8	920	ok	QWeakPointer<QObject>::isNull
+0x41f964f4	927	ok	spappframework::ImplicitRuleManagerImpl::ImplicitRuleManagerImpl
+0x41f96500	935	ok	QSharedPointer<QPluginLoader>::~QSharedPointer
+0x41f9650c	942	ok	spappframework::ModuleProperty::getPriority
+0x41f96518	949	ok	spappframework::ModuleProperty::getName
+0x41f96524	956	ok	spappframework::WorkQueue::dequeueWork
+0x41f96530	963	ok	spappframework::WorkQueue::start
+0x41f9653c	970	ok	<EXTERNAL>::QVariant::cmp
+0x41f96548	977	ok	<EXTERNAL>::QListData::detach
+0x41f96554	984	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x41f96560	991	ok	QSharedPointer<spappframework::Activity>::~QSharedPointer
+0x41f9656c	1000	ok	QMapNode<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::destroySubTree
+0x41f96578	1009	ok	<EXTERNAL>::QHashData::freeNode
+0x41f96584	1016	ok	<EXTERNAL>::QTextStream::operator<<
+0x41f96590	1023	ok	QString::fromUtf8
+0x41f9659c	1030	ok	spappframework::ActivityManagerImpl::activityOnDestory
+0x41f965a0	1037	ok	spappframework::ActivityManagerImpl::activityOnDestory
+0x41f965ac	1044	ok	QMap<QString,QSharedPointer<spappframework::Module>>::~QMap
+0x41f965b8	1053	ok	<EXTERNAL>::QPropertyAnimation::setPropertyName
+0x41f965c4	1060	ok	QSharedPointer<spappframework::Notify>::clear
+0x41f965d0	1067	ok	QMap<int,QSharedPointer<spappframework::ImplicitRule>>::begin
+0x41f965dc	1076	ok	spappframework::ImplicitRuleTriggerImpl::ImplicitRuleTriggerImpl
+0x41f965e8	1084	ok	spappframework::NotifyManagerPrivate::updateDispPos
+0x41f965f4	1091	ok	<EXTERNAL>::QVariant::~QVariant
+0x41f96600	1098	ok	QString::QString
+0x41f9660c	1105	ok	QList<QString>::indexOf
+0x41f96618	1112	ok	<EXTERNAL>::QString::fromAscii_helper
+0x41f96624	1119	ok	QMap<int,QSharedPointer<spappframework::ImplicitRule>>::insert
+0x41f96630	1129	ok	QSharedPointer<spappframework::UIManagerIpml>::~QSharedPointer
+0x41f9663c	1138	ok	QList<QSharedPointer<spappframework::Notify>>::node_copy
+0x41f96648	1148	ok	spappframework::Animation::~Animation
+0x41f96654	1155	ok	spappframework::ActivityInfo_::ActivityInfo_
+0x41f96660	1163	ok	spappframework::ImplicitRule::getSource
+0x41f9666c	1170	ok	<EXTERNAL>::QWidget::setGeometry
+0x41f96678	1177	ok	<EXTERNAL>::QMessageLogger::debug
+0x41f96688	1184	ok	<EXTERNAL>::operator.delete
+0x41f96694	1191	ok	spappframework::ImplicitSource::getSource
+0x41f966a0	1198	ok	spappframework::WorkQueue::shutdown
+0x41f966ac	1205	ok	<EXTERNAL>::memset
+0x41f966bc	1214	ok	<EXTERNAL>::__aeabi_atexit
+0x41f966c8	1221	ok	<EXTERNAL>::QEasingCurve::~QEasingCurve
+0x41f966d4	1228	ok	spappframework::NotifyManager::NotifyManager
+0x41f966e0	1235	ok	spappframework::ActivityManagerImpl::postEvent
+0x41f966ec	1242	ok	spappframework::ActivityDispInfo::getName
+0x41f96708	1249	ok	<EXTERNAL>::QMapDataBase::freeNodeAndRebalance
+0x41f96714	1256	ok	spappframework::NotifyManagerPrivate::updateNotifyLayer
+0x41f96720	1263	ok	spappframework::ModuleManagerImpl::finalModule
+0x41f9672c	1270	ok	QMapData<QString,QVariant>::createNode
+0x41f96738	1278	ok	<EXTERNAL>::QFile::exists
+0x41f96744	1285	ok	<EXTERNAL>::snprintf
+0x41f96750	1294	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::detach
+0x41f9675c	1303	ok	QWeakPointer<QObject>::assign<QObject>
+0x41f96768	1313	ok	QSharedPointer<spappframework::ImplicitRule>::QSharedPointer
+0x41f96778	1322	ok	<EXTERNAL>::QArrayData::deallocate
+0x41f96784	1329	ok	QSharedPointer<QPluginLoader>::QSharedPointer
+0x41f96790	1338	ok	<EXTERNAL>::DataSaveControl::readResumeData
+0x41f9679c	1345	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x41f967a8	1352	ok	spappframework::Notify::isNotiyValid
+0x41f967b4	1359	ok	spappframework::ImplicitRuleManagerImpl::getSourceIndex
+0x41f967c0	1366	ok	QMapData<QString,QMap<QString,QVariant>>::findNode
+0x41f967cc	1375	ok	spappframework::Animation::finished
+0x41f967d8	1382	ok	QForeachContainer<QHash<QString,QSharedPointer<spappframework::Activity>>>::QForeachContainer
+0x41f967e4	1392	ok	<EXTERNAL>::QHashData::rehash
+0x41f967f0	1399	ok	QString::operator!=
+0x41f967fc	1406	ok	QList<QString>::operator==
+0x41f96808	1413	ok	spappframework::MoveAnimationAction::~MoveAnimationAction
+0x41f96814	1420	ok	spappframework::ActivityManagerImpl::setDefaultActivity
+0x41f96820	1428	ok	QMap<int,QSharedPointer<spappframework::ImplicitRule>>::~QMap
+0x41f9682c	1437	ok	QSharedPointer<spappframework::Module>::QSharedPointer
+0x41f96838	1446	ok	<EXTERNAL>::QHashData::nextNode
+0x41f96854	1453	ok	<EXTERNAL>::QSemaphore::~QSemaphore
+0x41f96860	1460	ok	spappframework::ActivityManagerImpl::entryChanged
+0x41f9686c	1467	ok	QForeachContainer<QStringList>::QForeachContainer
+0x41f9687c	1474	ok	AnimationAction::finished
+0x41f96888	1481	ok	spappframework::Notify::start
+0x41f96894	1488	ok	spappframework::NotifyManagerPrivate::getTimeoutTime
+0x41f968a0	1495	ok	spappframework::ActivityManagerImpl::getMainActivity
+0x41f968ac	1502	ok	<EXTERNAL>::QSemaphore::release
+0x41f968bc	1509	ok	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x41f968c8	1516	ok	spappframework::NonAnimationAction::NonAnimationAction
+0x41f968d4	1524	ok	spappframework::ModuleManagerImpl::loadModuleByName
+0x41f968e0	1532	ok	spappframework::NotifyEventInfo::getNotifyType
+0x41f968ec	1539	ok	<EXTERNAL>::memmove
+0x41f968f8	1548	ok	SysEvent::setRetVal
+0x41f96904	1555	ok	<EXTERNAL>::QDir::absoluteFilePath
+0x41f96910	1562	ok	QVector<QString>::~QVector
+0x41f9691c	1569	ok	spappframework::ActivityDispInfo::~ActivityDispInfo
+0x41f96928	1576	ok	spappframework::ImplicitRule::getValue
+0x41f96934	1583	ok	spappframework::ActivityManagerImpl::~ActivityManagerImpl
+0x41f96940	1590	ok	spappframework::activityRuningInfo::activityRuningInfo
+0x41f9694c	1599	ok	spappframework::NotifyManagerPrivate::NotifyManagerPrivate
+0x41f96958	1607	ok	QList<QString>::QList
+0x41f96964	1614	ok	<EXTERNAL>::QTimer::QTimer
+0x41f96970	1621	ok	std::_Deque_base<QSharedPointer<spappframework::WorkItem>,std::allocator<QSharedPointer<spappframework::WorkItem>>>::~_Deque_base
+0x41f9697c	1632	ok	<EXTERNAL>::std::terminate
+0x41f96988	1639	ok	QSharedPointer<spappframework::ModuleProperty>::~QSharedPointer
+0x41f96994	1648	ok	spappframework::ImplicitRuleManagerImpl::allocTargetIndex
+0x41f969a0	1655	ok	spappframework::ImplicitRuleManagerImpl::getTargetIndex
+0x41f969ac	1662	ok	spappframework::ActivityManagerImpl::getCurUiObj
+0x41f969b8	1669	ok	QSharedPointer<spappframework::ImplicitRule>::~QSharedPointer
+0x41f969c4	1678	ok	<EXTERNAL>::QVariant::toPoint
+0x41f969d0	1685	ok	spappframework::ImplicitRuleManagerImpl::~ImplicitRuleManagerImpl
+0x41f969dc	1693	ok	QWeakPointer<QObject>::internalSet
+0x41f969e8	1702	ok	QMap<QString,QMap<QString,QVariant>>::~QMap
+0x41f969f4	1710	ok	<EXTERNAL>::QListData::insert
+0x41f96a00	1717	ok	spappframework::ImplicitSource::getImplicitEvent
+0x41f96a0c	1724	ok	<EXTERNAL>::QString::chop
+0x41f96a18	1731	ok	QMapData<QString,QVariant>::findNode
+0x41f96a24	1739	ok	SysEvent::getEventIdx
+0x41f96a30	1746	ok	QSharedPointer<spappframework::WorkItem>::~QSharedPointer
+0x41f96a3c	1755	ok	<EXTERNAL>::QAbstractAnimation::start
+0x41f96a48	1762	ok	spappframework::ActivityManagerImpl::writeActivityInfo
+0x41f96a54	1769	ok	QMapData<QString,QSharedPointer<spappframework::Module>>::destroy
+0x41f96a60	1778	ok	spappframework::ActivityManagerImpl::pushCurActivityInRunQue
+0x41f96a6c	1786	ok	spappframework::ModuleManagerImpl::loadDefaultModule
+0x41f96a78	1793	ok	QtPrivate::RefCount::ref
+0x41f96a84	1800	ok	spappframework::ActivityManagerImpl::getCurUiAnimation
+0x41f96a90	1807	ok	spappframework::ModuleProperty::getDependServices
+0x41f96a9c	1814	ok	QList<QString>::begin
+0x41f96aac	1821	ok	QVector<QString>::erase
+0x41f96ab8	1828	ok	<EXTERNAL>::qt_message_output
+0x41f96ac4	1835	ok	QMap<QString,QMap<QString,QVariant>>::insert
+0x41f96ad0	1842	ok	QMapNode<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::copy
+0x41f96adc	1852	ok	<EXTERNAL>::qBadAlloc
+0x41f96ae8	1859	ok	QList<QString>::removeFirst
+0x41f96af4	1866	ok	QSharedPointer<spappframework::Module>::~QSharedPointer
+0x41f96b00	1875	ok	spappframework::ImplicitSource::getReason
+0x41f96b0c	1882	ok	QMap<QString,int>::~QMap
+0x41f96b18	1889	ok	spappframework::ActivityManagerImpl::setCurActivityPeriod
+0x41f96b24	1896	ok	QMap<QString,QMap<QString,QVariant>>::detach
+0x41f96b30	1904	ok	QMap<QString,QVariant>::~QMap
+0x41f96b3c	1911	ok	<EXTERNAL>::QDesktopWidget::availableGeometry
+0x41f96b48	1918	ok	spappframework::ImplicitRuleManagerImpl::copyRule
+0x41f96b54	1925	ok	<EXTERNAL>::QEvent::~QEvent
+0x41f96b60	1932	ok	<EXTERNAL>::pthread_mutex_destroy
+0x41f96b6c	1941	ok	<EXTERNAL>::QTextStream::operator<<
+0x41f96b78	1948	ok	QMap<QString,QVariant>::detach
+0x41f96b84	1955	ok	QMap<QString,QMap<QString,QVariant>>::operator[]
+0x41f96b90	1964	ok	spappframework::WorkQueueThread::~WorkQueueThread
+0x41f96b9c	1971	ok	spappframework::ActivityManager::~ActivityManager
+0x41f96ba8	1978	ok	<EXTERNAL>::QPluginLoader::QPluginLoader
+0x41f96bb4	1985	ok	spappframework::ActivityManagerImpl::getCurActivityName
+0x41f96bc4	1992	ok	spappframework::ModuleManagerImpl::initial
+0x41f96bd4	1999	ok	spappframework::AnimationPrivate::animFinished
+0x41f96be0	2006	ok	spappframework::ActivityManagerImpl::stopActivity
+0x41f96bec	2014	ok	spappframework::WorkQueue::queueWork
+0x41f96bf8	2021	ok	spappframework::ActivityManagerImpl::getCurActivityPriority
+0x41f96c04	2028	ok	spappframework::ActivityManagerImpl::loadDefaultActivity
+0x41f96c10	2035	ok	spappframework::ImplicitRuleManagerImpl::trigger
+0x41f96c1c	2044	ok	QDebug::operator<<
+0x41f96c28	2051	ok	QMapData<QString,QVariant>::destroy
+0x41f96c34	2058	ok	QMapNode<QString,int>::destroySubTree
+0x41f96c40	2065	ok	<EXTERNAL>::QObject::deleteLater
+0x41f96c4c	2072	ok	QMap<QString,QSharedPointer<QPluginLoader>>::~QMap
+0x41f96c58	2081	ok	spappframework::ImplicitRuleManagerImpl::generateRuleKey
+0x41f96c64	2090	ok	spappframework::ServiceManagerImpl::~ServiceManagerImpl
+0x41f96c80	2097	ok	spappframework::ModuleManagerImpl::initAllModules
+0x41f96c9c	2104	ok	<EXTERNAL>::QWidget::move
+0x41f96ca8	2111	ok	spappframework::UIManagerIpml::self
+0x41f96cb4	2118	ok	std::deque<QSharedPointer<spappframework::WorkItem>,std::allocator<QSharedPointer<spappframework::WorkItem>>>::~deque
+0x41f96cc0	2129	ok	spappframework::ImplicitRule::getTarget
+0x41f96ccc	2136	ok	spappframework::ActivityManagerImpl::checkActivityExist
+0x41f96cd8	2143	ok	<EXTERNAL>::QPropertyAnimation::QPropertyAnimation
+0x41f96ce4	2150	ok	spappframework::ModuleManagerImpl::unloadModuleByName
+0x41f96cf0	2158	ok	QMapNode<QString,spappframework::_ModulePriority>::copy
+0x41f96cfc	2167	ok	<EXTERNAL>::QListData::move
+0x41f96d08	2174	ok	<EXTERNAL>::QMutex::~QMutex
+0x41f96d14	2181	ok	QList<QString>::~QList
+0x41f96d20	2188	ok	spappframework::ImplicitRuleWorkItem::~ImplicitRuleWorkItem
+0x41f96d2c	2196	ok	spappframework::ActivityProperty::~ActivityProperty
+0x41f96d38	2203	ok	QSharedPointer<EventPrivateData>::~QSharedPointer
+0x41f96d44	2211	ok	SysEvent::~SysEvent
+0x41f96d50	2218	ok	QMapNode<QString,QSharedPointer<QPluginLoader>>::copy
+0x41f96d60	2227	ok	<EXTERNAL>::operator.delete
+0x41f96d6c	2234	ok	QList<QString>::QList
+0x41f96d78	2241	ok	spappframework::Mutex::unlock
+0x41f96d84	2248	ok	spappframework::ActivityManagerImpl::checkActivityIsCur
+0x41f96d90	2256	ok	QMap<QString,QSharedPointer<QPluginLoader>>::detach
+0x41f96d9c	2265	ok	QMapData<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::createNode
+0x41f96da8	2273	ok	spappframework::UIManagerIpml::initHierarchy
+0x41f96db4	2280	ok	spappframework::ImplicitRule::getParam
+0x41f96dc0	2287	ok	spappframework::ImplicitRule::ImplicitRule
+0x41f96dcc	2294	ok	spappframework::NotifyEventInfo::getParam
+0x41f96dd8	2301	ok	QList<spappframework::_ModuleInfo>::append
+0x41f96de4	2310	ok	operator<<
+0x41f96df0	2317	ok	QMapData<QString,int>::destroy
+0x41f96dfc	2324	ok	QMapData<QString,QSharedPointer<QPluginLoader>>::findNode
+0x41f96e08	2333	ok	<EXTERNAL>::QString::append
+0x41f96e14	2340	ok	QMapData<int,QSharedPointer<spappframework::ImplicitRule>>::destroy
+0x41f96e20	2349	ok	spappframework::ActivityManagerImpl::ActivityManagerImpl
+0x41f96e2c	2356	ok	QMap<QString,QSharedPointer<QPluginLoader>>::insert
+0x41f96e38	2363	ok	<EXTERNAL>::QVariantAnimation::setDuration
+0x41f96e48	2370	ok	<EXTERNAL>::QString::operator=
+0x41f96e54	2377	ok	<EXTERNAL>::QTimer::stop
+0x41f96e60	2384	ok	spappframework::ModuleProperty::getDependName
+0x41f96e6c	2391	ok	<EXTERNAL>::operator.new
+0x41f96e78	2400	ok	spappframework::UIManagerIpml::setRightDrive
+0x41f96e88	2407	ok	<EXTERNAL>::QListData::dispose
+0x41f96e94	2414	ok	QMap<QString,QVariant>::QMap
+0x41f96ea0	2421	ok	QList<QSharedPointer<spappframework::Notify>>::detach_helper_grow
+0x41f96eac	2430	ok	spappframework::activityRuningInfo::activityRuningInfo
+0x41f96eb8	2437	ok	<EXTERNAL>::DataSaveControl::saveResumeData
+0x41f96ec4	2444	ok	spappframework::Animation::set
+0x41f96ed4	2451	ok	QVector<QString>::reallocData
+0x41f96ef0	2458	ok	spappframework::Thread::~Thread
+0x41f96efc	2465	ok	spappframework::activityRuningInfo::~activityRuningInfo
+0x41f96f08	2472	ok	spappframework::ModuleManagerImpl::unloadPlugin
+0x41f96f14	2481	ok	QMapData<QString,QSharedPointer<QStringList>>::destroy
+0x41f96f20	2490	ok	spappframework::ModuleManagerImpl::~ModuleManagerImpl
+0x41f96f2c	2497	ok	<EXTERNAL>::QHashData::free_helper
+0x41f96f38	2504	ok	<EXTERNAL>::QtPrivate::QStringList_contains
+0x41f96f44	2511	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::insert
+0x41f96f50	2521	ok	QMapIterator<QString,QMap<QString,QVariant>>::QMapIterator
+0x41f96f5c	2530	ok	QMapData<QString,QSharedPointer<QPluginLoader>>::destroy
+0x41f96f68	2539	ok	spappframework::UIManager::getDeskTopRect
+0x41f96f74	2546	ok	<EXTERNAL>::QString::endsWith
+0x41f96f80	2553	ok	<EXTERNAL>::QMutex::lock
+0x41f96f8c	2560	ok	spappframework::ImplicitRuleManagerImpl::allocSourceIndex
+0x41f96f98	2567	ok	<EXTERNAL>::__cxa_begin_catch
+0x41f96fa4	2574	ok	spappframework::ModuleManagerImpl::initialModule
+0x41f96fa8	2581	ok	spappframework::ModuleManagerImpl::initialModule
+0x41f96fb4	2588	ok	QDebug::operator<<
+0x41f96fc0	2595	ok	QString::operator==
+0x41f96fd0	2602	ok	QBasicAtomicOps<4>::ref<int>
+0x41f96fe0	2611	ok	QBasicAtomicOps<4>::deref<int>
+0x41f96fec	2620	ok	<EXTERNAL>::property_get
+0x41f96ff8	2627	ok	spappframework::NotifyEventInfo::getUIObj
+0x41f97004	2634	ok	QVector<QString>::end
+0x41f97014	2641	ok	spappframework::AnimationPrivate::isRunning
+0x41f97020	2648	ok	<EXTERNAL>::pthread_attr_init
+0x41f9702c	2657	ok	<EXTERNAL>::QObject::QObject
+0x41f97038	2664	ok	spappframework::NotifyManagerPrivate::notifyProcess
+0x41f97044	2673	ok	QMapNode<QString,spappframework::_ModulePriority>::destroySubTree
+0x41f97050	2682	ok	<EXTERNAL>::QMapDataBase::freeTree
+0x41f9705c	2689	ok	QSharedPointer<spappframework::ImplicitRuleTrigger>::~QSharedPointer
+0x41f97068	2698	ok	spappframework::ActivityManagerImpl::addActivity
+0x41f97074	2707	ok	QDebug::operator<<
+0x41f97080	2714	ok	<EXTERNAL>::QAnimationGroup::addAnimation
+0x41f9708c	2721	ok	spappframework::ModuleManagerImpl::checkPluginsInfo
+0x41f97098	2728	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x41f970a4	2735	ok	spappframework::Thread::~Thread
+0x41f970b0	2742	ok	QSharedPointer<spappframework::ImplicitRuleManagerImpl>::QSharedPointer<spappframework::ImplicitRuleManagerImpl>
+0x41f970bc	2752	ok	QSharedPointer<spappframework::Activity>::operator=
+0x41f970c8	2761	ok	spappframework::ServiceManager::qt_metacall
+0x41f970cc	2768	ok	spappframework::ServiceManager::qt_metacall
+0x41f970d8	2775	ok	QByteArray::~QByteArray
+0x41f970e8	2782	ok	<EXTERNAL>::QTimer::start
+0x41f970f4	2789	ok	<EXTERNAL>::QObject::connect
+0x41f97100	2796	ok	QSharedPointer<spappframework::ActivityInfo_>::~QSharedPointer
+0x41f9710c	2805	ok	spappframework::ActivityManagerImpl::setCurActivityInfo
+0x41f97118	2812	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::remove
+0x41f97124	2821	ok	QString::operator=
+0x41f97130	2828	ok	spappframework::ActivityManagerImpl::checkCurAnimation
+0x41f9713c	2835	ok	<EXTERNAL>::qHash
+0x41f97148	2842	ok	QList<QString>::removeOne
+0x41f97154	2849	ok	spappframework::ActivityManagerImpl::activityOnStop
+0x41f97160	2857	ok	QForeachContainer<QHash<QString,QSharedPointer<spappframework::Activity>>>::condition
+0x41f9716c	2866	ok	<EXTERNAL>::memcpy
+0x41f97178	2875	ok	<EXTERNAL>::__cxa_end_catch
+0x41f97184	2882	ok	QSharedPointer<QStringList>::~QSharedPointer
+0x41f97190	2889	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::~QHash
+0x41f9719c	2898	ok	QWeakPointer<QObject>::data
+0x41f971a8	2905	ok	spappframework::Notify::Notify
+0x41f971b4	2912	ok	SysEvent::getParameterData
+0x41f971d4	2919	ok	spappframework::AnimationPrivate::start
+0x41f971e0	2926	ok	QMapNode<QString,QMap<QString,QVariant>>::copy
+0x41f971ec	2935	ok	<EXTERNAL>::strlen
+0x41f971f8	2944	ok	QMapNode<QString,QSharedPointer<QPluginLoader>>::destroySubTree
+0x41f97204	2953	ok	QSharedPointer<SysEvent>::~QSharedPointer
+0x41f97210	2960	ok	QMapNode<QString,QVariant>::copy
+0x41f9721c	2967	ok	spappframework::Mutex::lock
+0x41f97228	2974	ok	QWeakPointer<spappframework::ModuleProperty>::~QWeakPointer
+0x41f97234	2983	ok	spappframework::AnimationPrivate::getAniAction
+0x41f97240	2990	ok	<EXTERNAL>::QArrayData::allocate
+0x41f9724c	2997	ok	QMapNode<QString,QSharedPointer<QStringList>>::copy
+0x41f97258	3006	ok	QSharedPointer<QPoint>::clear
+0x41f97264	3013	ok	spappframework::Animation::Animation
+0x41f97270	3020	ok	<EXTERNAL>::QVariant::toStringList
+0x41f97280	3027	ok	spappframework::ActivityManagerImpl::activityOnCreat
+0x41f9728c	3034	ok	<EXTERNAL>::QWidget::show
+0x41f97298	3041	ok	QSharedPointer<QStringList>::operator=
+0x41f972a4	3049	ok	spappframework::Thread::start
+0x41f972b0	3056	ok	spappframework::ActivityManagerImpl::activityOnStart
+0x41f972bc	3063	ok	QMap<QString,QMap<QString,QVariant>>::QMap
+0x41f972c8	3071	ok	spappframework::Mutex::Mutex
+0x41f972d4	3078	ok	QList<QString>::QList
+0x41f972e0	3085	ok	QMapData<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::findNode
+0x41f972ec	3094	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::findNode
+0x41f972f8	3104	ok	spappframework::UIManagerIpml::UIManagerIpml
+0x41f97304	3111	ok	QList<spappframework::ActivityInfo_>::node_copy
+0x41f97310	3120	ok	QMap<QString,QVariant>::insert
+0x41f9731c	3128	ok	<EXTERNAL>::QVariant::type
+0x41f97328	3135	ok	QList<QString>::~QList
+0x41f97334	3142	ok	spappframework::ActivityManagerImpl::activityRunNameQueClear
+0x41f97340	3151	ok	spappframework::ActivityProperty::getActivityType
+0x41f97350	3158	ok	spappframework::Notify::notifyFinished
+0x41f9735c	3165	ok	<EXTERNAL>::QEasingCurve::QEasingCurve
+0x41f97368	3172	ok	<EXTERNAL>::QCoreApplication::postEvent
+0x41f97374	3179	ok	<EXTERNAL>::QString::compare_helper
+0x41f97380	3186	ok	<EXTERNAL>::QEvent::registerEventType
+0x41f9738c	3193	ok	QMapNode<QString,QSharedPointer<QStringList>>::destroySubTree
+0x41f97398	3202	ok	spappframework::UIManagerIpml::getMainAreaRect
+0x41f973a4	3209	ok	EventPrivateData::~EventPrivateData
+0x41f973b0	3216	ok	spappframework::Autolock::Autolock
+0x41f973bc	3223	ok	spappframework::ActivityManagerImpl::startActivity
+0x41f973c8	3230	ok	spappframework::ActivityManagerImpl::activityRunNameQuePush
+0x41f973d4	3237	ok	<EXTERNAL>::QAbstractAnimation::stop
+0x41f973e0	3244	ok	<EXTERNAL>::__dynamic_cast
+0x41f973ec	3251	ok	<EXTERNAL>::QMetaObject::normalizedType
+0x41f973f8	3258	ok	spappframework::NonAnimationAction::~NonAnimationAction
+0x41f97404	3265	ok	<EXTERNAL>::QMutex::unlock
+0x41f97410	3272	ok	spappframework::UIManagerIpml::getSystemViewRect
+0x41f9741c	3279	ok	spappframework::UIManager::getUIHerarchy
+0x41f97428	3286	ok	AnimationAction::qt_metacall
+0x41f9742c	3293	ok	AnimationAction::qt_metacall
+0x41f97438	3300	ok	spappframework::_ModuleInfo::_ModuleInfo
+0x41f97444	3307	ok	spappframework::UIManagerIpml::getSystemBarRect
+0x41f97450	3314	ok	spappframework::ActivityManagerImpl::animationFinished
+0x41f9745c	3321	ok	QMapNode<QString,QSharedPointer<spappframework::Module>>::copy
+0x41f97468	3330	ok	spappframework::AnimationPrivate::~AnimationPrivate
+0x41f97474	3337	ok	spappframework::NotifyEventInfo::~NotifyEventInfo
+0x41f97480	3344	ok	<EXTERNAL>::QDir::entryList
+0x41f9748c	3351	ok	QSharedPointer<QPoint>::~QSharedPointer
+0x41f97498	3358	ok	<EXTERNAL>::QAnimationGroup::clear
+0x41f974a4	3365	ok	<EXTERNAL>::QMetaType::registerNormalizedType
+0x41f974b0	3372	ok	<EXTERNAL>::QTextStream::operator<<
+0x41f974bc	3379	ok	<EXTERNAL>::QAbstractAnimation::setCurrentTime
+0x41f974c8	3386	ok	<EXTERNAL>::QMapDataBase::createNode
+0x41f974d4	3393	ok	<EXTERNAL>::std::__throw_length_error
+0x41f974e0	3400	ok	QWeakPointer<QObject>::~QWeakPointer
+0x41f974ec	3407	ok	<EXTERNAL>::pthread_create
+0x41f974f8	3417	ok	QSharedPointer<spappframework::Notify>::QSharedPointer
+0x41f97504	3426	ok	spappframework::Animation::isRunning
+0x41f97510	3433	ok	<EXTERNAL>::QVariant::QVariant
+0x41f9751c	3440	ok	<EXTERNAL>::strcmp
+0x41f97528	3449	ok	EventPrivateData::EventPrivateData
+0x41f97534	3456	ok	spappframework::Autolock::~Autolock
+0x41f97540	3463	ok	spappframework::ModuleManagerImpl::moduleStartup
+0x41f9754c	3471	ok	<EXTERNAL>::QMapNodeBase::nextNode
+0x41f97558	3478	ok	<EXTERNAL>::QVariant::toBool
+0x41f97564	3485	ok	QSharedPointer<spappframework::ModuleProperty>::QSharedPointer<spappframework::ModuleProperty>
+0x41f97570	3494	ok	spappframework::ActivityManagerImpl::getActivityByName
+0x41f9757c	3501	ok	spappframework::UIManagerIpml::getUIHerarchy
+0x41f97588	3508	ok	spappframework::ActivityManagerImpl::runDefaultTimeout
+0x41f97594	3515	ok	spappframework::ActivityDispInfo::ActivityDispInfo
+0x41f975a0	3524	ok	QMapNode<QString,QMap<QString,QVariant>>::destroySubTree
+0x41f975bc	3533	ok	QMapNode<QString,QSharedPointer<spappframework::Module>>::destroySubTree
+0x41f975c8	3542	ok	spappframework::NotifyManagerPrivate::~NotifyManagerPrivate
+0x41f975d4	3550	ok	QSharedPointer<spappframework::ServiceManagerImpl>::~QSharedPointer
+0x41f975e0	3559	ok	spappframework::ImplicitRuleManagerImpl::getSourceKey
+0x41f975ec	3567	ok	<EXTERNAL>::QObject::~QObject
+0x41f975fc	3574	ok	spappframework::ModuleManagerImpl::moduleFinalBegin
+0x41f97608	3581	ok	<EXTERNAL>::pthread_attr_setschedparam
+0x41f97614	3590	ok	std::operator-
+0x41f97620	3597	ok	spappframework::WorkQueue::~WorkQueue
+0x41f9762c	3604	ok	<EXTERNAL>::QWidget::setAttribute
+0x41f97638	3611	ok	<EXTERNAL>::QWidget::setWindowFlags
+0x41f97644	3618	ok	QMap<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::~QMap
+0x41f97650	3627	ok	<EXTERNAL>::__cxa_end_cleanup
+0x41f9765c	3634	ok	<EXTERNAL>::operator.delete[]
+0x41f97668	3641	ok	spappframework::ModuleManagerImpl::finalAllModules4PowerOff
+0x41f9766c	3648	ok	spappframework::ModuleManagerImpl::finalAllModules4PowerOff
+0x41f97678	3655	ok	<EXTERNAL>::DataSaveControl::savePluginsInfo
+0x41f97684	3662	ok	QMapData<QString,QSharedPointer<spappframework::Module>>::findNode
+0x41f97690	3671	ok	QList<QSharedPointer<spappframework::Notify>>::append
+0x41f976a0	3680	ok	QString::~QString
+0x41f976ac	3687	ok	QList<QString>::detach
+0x41f976b8	3694	ok	<EXTERNAL>::QVariantAnimation::setStartValue
+0x41f976c4	3701	ok	QMap<int,QSharedPointer<spappframework::ImplicitRule>>::QMap
+0x41f976e0	3710	ok	QMap<int,QSharedPointer<spappframework::ImplicitRule>>::detach
+0x41f976ec	3719	ok	spappframework::ActivityManagerImpl::activityResumeRead
+0x41f976f8	3727	ok	QVector<QString>::takeLast
+0x41f97704	3734	ok	spappframework::NotifyManagerPrivate::checkNotifyType
+0x41f97710	3741	ok	<EXTERNAL>::QWidget::QWidget
+0x41f9771c	3748	ok	<EXTERNAL>::QByteArray::QByteArray
+0x41f97728	3755	ok	<EXTERNAL>::QEvent::QEvent
+0x41f97734	3762	ok	<EXTERNAL>::QListData::detach_grow
+0x41f97740	3769	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x41f9774c	3776	ok	QMap<QString,int>::insert
+0x41f97758	3783	ok	<EXTERNAL>::QListData::append
+0x41f97764	3790	ok	<EXTERNAL>::QPluginLoader::unload
+0x41f97770	3797	ok	<EXTERNAL>::QVariantAnimation::setEasingCurve
+0x41f9777c	3804	ok	<EXTERNAL>::operator==
+0x41f97788	3811	ok	spappframework::ImplicitSource::getSysEventInfo
+0x41f97794	3818	ok	spappframework::ModuleManagerImpl::reorderbyDependency
+0x41f977a0	3827	ok	std::swap<QVariant::Private>
+0x41f977ac	3834	ok	<EXTERNAL>::QWidget::hide
+0x41f977b8	3841	ok	<EXTERNAL>::QDir::~QDir
+0x41f977d0	3848	ok	QList<spappframework::ActivityInfo_>::append
+0x41f977dc	3857	ok	spappframework::Thread::setPriority
+0x41f977e8	3864	ok	<EXTERNAL>::QHashData::detach_helper
+0x41f977f4	3873	ok	<EXTERNAL>::QAbstractAnimation::state
+0x41f97800	3880	ok	<EXTERNAL>::QDir::QDir
+0x41f9780c	3887	ok	QSharedPointer<spappframework::ModuleProperty>::internalSet
+0x41f97818	3897	ok	<EXTERNAL>::__cxa_finalize
+0x41f97824	3904	ok	QMapNode<QString,int>::copy
+0x41f97830	3911	ok	spappframework::_ModuleInfo::~_ModuleInfo
+0x41f9783c	3918	ok	<EXTERNAL>::QMapDataBase::createData
+0x41f97848	3925	ok	QMapData<QString,spappframework::_ModulePriority>::destroy
+0x41f97854	3934	ok	<EXTERNAL>::pthread_mutex_unlock
+0x41f97858	3943	ok	<EXTERNAL>::pthread_mutex_unlock
+0x41f97864	3952	ok	QtPrivate::RefCount::deref
+0x41f97870	3959	ok	spappframework::NotifyEventInfo::getDispPos
+0x41f9787c	3966	ok	QSharedPointer<spappframework::Module>::operator=
+0x41f97888	3975	ok	spappframework::ActivityManagerImpl::unloadActivityInstanceByName
+0x41f97894	3984	ok	QDebug::operator<<
+0x41f978a0	3991	ok	spappframework::Thread::join
+0x41f978ac	3998	ok	QMap<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::insert
+0x41f978b8	4008	ok	spappframework::Animation::start
+0x41f978c4	4015	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x41f978d0	4022	ok	<EXTERNAL>::sched_yield
+0x41f978d4	4031	ok	<EXTERNAL>::sched_yield
+0x41f978e0	4040	ok	entry
+0x41f97948	4051	ok	_INIT_2
+0x41f9797c	4061	ok	_INIT_3
+0x41f979e0	4075	ok	_INIT_4
+0x41f97a14	4085	ok	_INIT_5
+0x41f97a48	4096	ok	_INIT_6
+0x41f97a7c	4107	ok	_INIT_7
+0x41f97ab0	4117	ok	FUN_41f97ab0
+0x41f97ad4	4124	ok	FUN_41f97ad4
+0x41f97b00	4130	ok	FUN_41f97b00
+0x41f97b34	4136	ok	_FINI_0
+0x41f97b74	4147	ok	_INIT_0
+0x41f97b78	4153	ok	spappframework::Mutex::Mutex
+0x41f97b86	4160	ok	spappframework::Mutex::~Mutex
+0x41f97b92	4167	ok	spappframework::Mutex::lock
+0x41f97b96	4174	ok	spappframework::Mutex::unlock
+0x41f97b9a	4181	ok	spappframework::Autolock::Autolock
+0x41f97baa	4189	ok	spappframework::Autolock::~Autolock
+0x41f97bb8	4196	ok	spappframework::Thread::callback
+0x41f97bc4	4203	ok	spappframework::Thread::~Thread
+0x41f97bc6	4209	ok	spappframework::Thread::~Thread
+0x41f97bdc	4217	ok	spappframework::Thread::start
+0x41f97c2c	4235	ok	spappframework::Thread::join
+0x41f97c4a	4252	ok	spappframework::Thread::id
+0x41f97c4e	4258	ok	spappframework::Thread::yield
+0x41f97c52	4265	ok	spappframework::Thread::setPriority
+0x41f97c74	4280	ok	spappframework::WorkQueueThread::~WorkQueueThread
+0x41f97c94	4289	ok	spappframework::WorkQueueThread::~WorkQueueThread
+0x41f97ca8	4298	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::WorkItem,QtSharedPointer::NormalDeleter>::deleter
+0x41f97cb4	4312	ok	spappframework::WorkQueue::start
+0x41f97d48	4354	ok	spappframework::WorkQueue::shutdown
+0x41f97dbc	4381	ok	QBasicAtomicOps<4>::ref<int>
+0x41f97dd6	4396	ok	FUN_41f97dd6
+0x41f97dec	4404	ok	QBasicAtomicOps<4>::deref<int>
+0x41f97e06	4419	ok	QSharedPointer<spappframework::WorkItem>::~QSharedPointer
+0x41f97e2e	4441	ok	std::_Deque_base<QSharedPointer<spappframework::WorkItem>,std::allocator<QSharedPointer<spappframework::WorkItem>>>::~_Deque_base
+0x41f97e54	4463	ok	std::operator-
+0x41f97e76	4471	ok	spappframework::WorkQueue::dequeueWork
+0x41f97f14	4526	ok	spappframework::WorkQueueThread::run
+0x41f97f5c	4549	ok	spappframework::WorkQueue::queueWork
+0x41f980b8	4655	ok	std::_Destroy_aux<false>::__destroy<QSharedPointer<spappframework::WorkItem>*>
+0x41f980ce	4666	ok	std::deque<QSharedPointer<spappframework::WorkItem>,std::allocator<QSharedPointer<spappframework::WorkItem>>>::~deque
+0x41f9814e	4704	ok	spappframework::WorkQueue::~WorkQueue
+0x41f9816a	4716	ok	EventPrivateData::getEventData
+0x41f98178	4726	ok	EventPrivateData::setEventData
+0x41f9817e	4733	ok	SysEvent::getEventIdx
+0x41f98182	4739	ok	SysEvent::getParameterData
+0x41f98190	4749	ok	SysEvent::setRetVal
+0x41f98194	4756	ok	SysEvent::getRetVal
+0x41f98198	4762	ok	QtPrivate::RefCount::ref
+0x41f981ae	4779	ok	EventPrivateData::getEventName
+0x41f981c0	4792	ok	SysEvent::SysEvent
+0x41f98220	4816	ok	SysEvent::getPriData
+0x41f9823e	4833	ok	QString::~QString
+0x41f98264	4847	ok	EventPrivateData::EventPrivateData
+0x41f982a0	4861	ok	EventPrivateData::~EventPrivateData
+0x41f982c8	4870	ok	EventPrivateData::~EventPrivateData
+0x41f982dc	4878	ok	ModeSwitchInfo::ModeSwitchInfo
+0x41f9830c	4888	ok	ModePreActiveInfo::ModePreActiveInfo
+0x41f9833c	4898	ok	ModeMainUIChange::ModeMainUIChange
+0x41f9836c	4908	ok	StorageStateChange::StorageStateChange
+0x41f983a0	4920	ok	SysEvent::~SysEvent
+0x41f983ec	4943	ok	SysEvent::~SysEvent
+0x41f98400	4951	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Destruct
+0x41f98402	4958	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Construct
+0x41f9840a	4968	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Create
+0x41f98424	4985	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Delete
+0x41f9842e	4996	ok	FUN_41f9842e
+0x41f98440	5011	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleManagerImpl,QtSharedPointer::NormalDeleter>::deleter
+0x41f9844c	5025	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Module,QtSharedPointer::NormalDeleter>::deleter
+0x41f98458	5039	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<QPluginLoader,QtSharedPointer::NormalDeleter>::deleter
+0x41f98464	5053	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<QTimer,QtSharedPointer::NormalDeleter>::deleter
+0x41f98470	5066	ok	QString::toLocal8Bit
+0x41f98484	5076	ok	QString::fromUtf8
+0x41f984a4	5086	ok	QString::QString
+0x41f984c6	5103	ok	QString::operator==
+0x41f984e8	5115	ok	QString::operator!=
+0x41f9850a	5127	ok	QDebug::maybeSpace
+0x41f98520	5136	ok	QDebug::operator<<
+0x41f98548	5152	ok	QDebug::operator<<
+0x41f9855c	5160	ok	QDebug::operator<<
+0x41f98580	5172	ok	QList<QString>::at
+0x41f98590	5178	ok	QList<QString>::count
+0x41f9859a	5184	ok	QList<QString>::indexOf
+0x41f985f0	5216	ok	FUN_41f985f0
+0x41f98606	5224	ok	QSharedPointer<spappframework::Module>::QSharedPointer
+0x41f9861e	5240	ok	QSharedPointer<QPluginLoader>::QSharedPointer
+0x41f98636	5256	ok	FUN_41f98636
+0x41f98652	5272	ok	QList<QString>::QList
+0x41f98692	5291	ok	QtPrivate::RefCount::deref
+0x41f986a6	5306	ok	QByteArray::~QByteArray
+0x41f986c0	5318	ok	QDebug::operator<<
+0x41f986f4	5333	ok	operator<<
+0x41f98770	5366	ok	spappframework::ModuleManagerImpl::loadDefaultModule
+0x41f987a4	5380	ok	FUN_41f987a4
+0x41f987e8	5394	ok	QString::operator=
+0x41f9880c	5409	ok	FUN_41f9880c
+0x41f98838	5425	ok	QList<QString>::~QList
+0x41f9884e	5437	ok	spappframework::_ModuleInfo::~_ModuleInfo
+0x41f98870	5447	ok	FUN_41f98870
+0x41f98894	5463	ok	QWeakPointer<spappframework::ModuleProperty>::~QWeakPointer
+0x41f988ae	5478	ok	FUN_41f988ae
+0x41f988d4	5495	ok	QSharedPointer<spappframework::Module>::~QSharedPointer
+0x41f988e4	5506	ok	QSharedPointer<spappframework::Module>::operator=
+0x41f9890c	5529	ok	QSharedPointer<spappframework::ModuleProperty>::~QSharedPointer
+0x41f9891c	5540	ok	QSharedPointer<QStringList>::~QSharedPointer
+0x41f9892c	5550	ok	QSharedPointer<QPluginLoader>::~QSharedPointer
+0x41f9893c	5560	ok	QSharedPointer<spappframework::ModuleManagerImpl>::~QSharedPointer
+0x41f9894c	5571	ok	QList<QString>::detach_helper_grow
+0x41f989c4	5600	ok	QList<QString>::insert
+0x41f98a14	5621	ok	QList<QString>::append
+0x41f98a64	5642	ok	std::swap<QVariant::Private>
+0x41f98a8e	5661	ok	QMapData<QString,QVariant>::createNode
+0x41f98af0	5676	ok	QMapData<QString,QSharedPointer<spappframework::Module>>::findNode
+0x41f98b2c	5706	ok	QForeachContainer<QStringList>::QForeachContainer
+0x41f98b52	5721	ok	QMapData<QString,QMap<QString,QVariant>>::findNode
+0x41f98b8e	5751	ok	QMapData<QString,QVariant>::findNode
+0x41f98bca	5780	ok	QList<QString>::operator==
+0x41f98c10	5810	ok	QMapData<QString,QSharedPointer<QPluginLoader>>::findNode
+0x41f98c4c	5840	ok	QMapNode<QString,QVariant>::copy
+0x41f98caa	5871	ok	QMap<QString,QVariant>::QMap
+0x41f98cf0	5900	ok	QMapData<QString,QMap<QString,QVariant>>::createNode
+0x41f98d52	5915	ok	spappframework::_ModuleInfo::_ModuleInfo
+0x41f98da4	5933	ok	FUN_41f98da4
+0x41f98dc8	5944	ok	QMapNode<QString,QVariant>::destroySubTree
+0x41f98dec	5958	ok	QMapData<QString,QVariant>::destroy
+0x41f98e0c	5969	ok	QMap<QString,QVariant>::~QMap
+0x41f98e22	5981	ok	QMap<QString,QVariant>::detach
+0x41f98e6c	6009	ok	QMap<QString,QVariant>::insert
+0x41f98ee0	6043	ok	QMap<QString,QVariant>::operator[]
+0x41f98f28	6063	ok	QSharedPointer<spappframework::ModuleProperty>::internalSet
+0x41f98f7a	6115	ok	QSharedPointer<spappframework::ModuleProperty>::QSharedPointer<spappframework::ModuleProperty>
+0x41f98f90	6126	ok	QList<QString>::detach_helper
+0x41f98fd4	6148	ok	QList<QString>::detach
+0x41f98fe2	6173	ok	QList<QString>::begin
+0x41f99000	6184	ok	QList<QString>::removeFirst
+0x41f99042	6206	ok	QList<QString>::removeOne
+0x41f9908a	6228	ok	QMapNode<QString,spappframework::_ModulePriority>::destroySubTree
+0x41f990a6	6244	ok	QMapData<QString,spappframework::_ModulePriority>::destroy
+0x41f990c6	6259	ok	QMap<QString,spappframework::_ModulePriority>::~QMap
+0x41f990dc	6274	ok	QMapNode<QString,QSharedPointer<QStringList>>::destroySubTree
+0x41f99100	6291	ok	QMapData<QString,QSharedPointer<QStringList>>::destroy
+0x41f99120	6306	ok	QMap<QString,QSharedPointer<QStringList>>::~QMap
+0x41f99136	6320	ok	QMapNode<QString,QSharedPointer<spappframework::Module>>::destroySubTree
+0x41f9915a	6338	ok	QMapData<QString,QSharedPointer<spappframework::Module>>::destroy
+0x41f9917a	6353	ok	QMap<QString,QSharedPointer<spappframework::Module>>::~QMap
+0x41f99190	6368	ok	QMapNode<QString,QMap<QString,QVariant>>::copy
+0x41f991ee	6403	ok	QMap<QString,QMap<QString,QVariant>>::QMap
+0x41f99234	6433	ok	QMapIterator<QString,QMap<QString,QVariant>>::QMapIterator
+0x41f99254	6454	ok	QMapNode<QString,QMap<QString,QVariant>>::destroySubTree
+0x41f99278	6471	ok	QMapData<QString,QMap<QString,QVariant>>::destroy
+0x41f99298	6485	ok	QMap<QString,QMap<QString,QVariant>>::detach
+0x41f992e2	6517	ok	QMap<QString,QMap<QString,QVariant>>::insert
+0x41f99370	6560	ok	QMap<QString,QMap<QString,QVariant>>::operator[]
+0x41f993c4	6580	ok	QMap<QString,QMap<QString,QVariant>>::~QMap
+0x41f993da	6594	ok	QList<spappframework::_ModuleInfo>::node_copy
+0x41f9943e	6613	ok	QList<spappframework::_ModuleInfo>::detach_helper_grow
+0x41f99514	6644	ok	QList<spappframework::_ModuleInfo>::append
+0x41f99570	6662	ok	QMapNode<QString,QSharedPointer<QPluginLoader>>::destroySubTree
+0x41f99594	6679	ok	QMapData<QString,QSharedPointer<QPluginLoader>>::destroy
+0x41f995b4	6694	ok	QMap<QString,QSharedPointer<QPluginLoader>>::~QMap
+0x41f995ca	6709	ok	QMapNode<QString,QSharedPointer<spappframework::Module>>::copy
+0x41f9963a	6752	ok	QMap<QString,QSharedPointer<spappframework::Module>>::QMap
+0x41f99680	6784	ok	QMap<QString,QSharedPointer<spappframework::Module>>::detach
+0x41f996ca	6817	ok	spappframework::ModuleManagerImpl::finalModule
+0x41f99708	6840	ok	spappframework::ModuleManagerImpl::~ModuleManagerImpl
+0x41f9977c	6863	ok	spappframework::ModuleManagerImpl::~ModuleManagerImpl
+0x41f99790	6872	ok	QMapNode<QString,spappframework::_ModulePriority>::copy
+0x41f997f8	6914	ok	QMapNode<QString,QSharedPointer<QStringList>>::copy
+0x41f9986e	6959	ok	QMapNode<QString,QSharedPointer<QPluginLoader>>::copy
+0x41f998de	6999	ok	QMap<QString,QSharedPointer<QPluginLoader>>::detach
+0x41f99928	7032	ok	QMap<QString,QSharedPointer<QPluginLoader>>::insert
+0x41f999c6	7086	ok	QDebug::~QDebug
+0x41f99a34	7115	ok	spappframework::ModuleManagerImpl::getModule
+0x41f99b40	7180	ok	spappframework::ModuleManagerImpl::initAllModules
+0x41f99cfc	7257	ok	spappframework::ModuleManagerImpl::finalAllModules4PowerOff
+0x41f99e78	7331	ok	spappframework::ModuleManagerImpl::powerOff
+0x41f99e7c	7340	ok	spappframework::ModuleManagerImpl::reorderbyDependency
+0x41f9a12c	7471	ok	spappframework::ModuleManagerImpl::prepareInitList
+0x41f9a6a8	7759	ok	spappframework::ModuleManagerImpl::loadModuleByName
+0x41f9a8f0	7850	ok	spappframework::ModuleManagerImpl::unloadPlugin
+0x41f9a9b0	7894	ok	AutoPrint::AutoPrint
+0x41f9aae0	7938	ok	AutoPrint::~AutoPrint
+0x41f9abbc	7980	ok	spappframework::ModuleManagerImpl::writeModuleInfo
+0x41f9ac1c	7997	ok	spappframework::ModuleManagerImpl::loadModule
+0x41f9acf4	8038	ok	spappframework::ModuleManagerImpl::unloadModuleByName
+0x41f9b170	8220	ok	spappframework::ModuleManagerImpl::loadModule
+0x41f9bf40	8689	ok	spappframework::ModuleManagerImpl::loadModules
+0x41f9c224	8804	ok	spappframework::ModuleManagerImpl::readModuleInfo
+0x41f9c544	8959	ok	spappframework::ModuleManagerImpl::checkPluginsInfo
+0x41f9c948	9103	ok	spappframework::ModuleManagerImpl::ModuleManagerImpl
+0x41f9ca2c	9131	ok	spappframework::ModuleManagerImpl::moduleStartup
+0x41f9cc20	9220	ok	spappframework::ModuleManagerImpl::initialModule
+0x41f9cc5c	9236	ok	spappframework::ModuleManagerImpl::autoQueueInit
+0x41f9ccf8	9275	ok	spappframework::ModuleManagerImpl::initial
+0x41f9ccfc	9282	ok	spappframework::ModuleManager::self
+0x41f9ce08	9344	ok	spappframework::ModuleManager::initModule
+0x41f9ce24	9354	ok	spappframework::ModuleManagerImpl::startupNextModule
+0x41f9ceac	9398	ok	spappframework::ModuleManagerImpl::enableModule
+0x41f9d438	9581	ok	spappframework::ModuleManagerImpl::disableModule
+0x41f9d828	9719	ok	spappframework::ModuleProperty::getPriority
+0x41f9d82c	9725	ok	spappframework::ModuleProperty::getName
+0x41f9d844	9742	ok	FUN_41f9d844
+0x41f9d85a	9750	ok	spappframework::ModuleProperty::getDependName
+0x41f9d872	9766	ok	spappframework::ModuleProperty::getDependServices
+0x41f9d88a	9782	ok	FUN_41f9d88a
+0x41f9d8b0	9799	ok	QSharedPointer<QStringList>::operator=
+0x41f9d8e0	9822	ok	spappframework::ModuleProperty::ModuleProperty
+0x41f9d960	9840	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ACTIVITY_STATE,true>::Destruct
+0x41f9d962	9847	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ACTIVITY_STATE,true>::Construct
+0x41f9d96a	9857	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ACTIVITY_STATE,true>::Delete
+0x41f9d974	9868	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ACTIVITY_STATE,true>::Create
+0x41f9d98e	9885	ok	FUN_41f9d98e
+0x41f9d99a	9891	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<EventPrivateData,QtSharedPointer::NormalDeleter>::deleter
+0x41f9d9a6	9905	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Activity,QtSharedPointer::NormalDeleter>::deleter
+0x41f9d9b2	9919	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ActivityManagerImpl,QtSharedPointer::NormalDeleter>::deleter
+0x41f9d9be	9933	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Animation,QtSharedPointer::NormalDeleter>::deleter
+0x41f9d9ca	9947	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::activityRuningInfo,QtSharedPointer::NormalDeleter>::deleter
+0x41f9d9d6	9961	ok	spappframework::ActivityManager::~ActivityManager
+0x41f9d9d8	9968	ok	spappframework::ActivityManager::~ActivityManager
+0x41f9d9ec	9977	ok	spappframework::ActivityManagerImpl::initObject
+0x41f9d9f0	9985	ok	spappframework::ActivityManagerImpl::initObject
+0x41f9d9f4	9993	ok	spappframework::ActivityManagerImpl::setDefaultActivity
+0x41f9d9fa	10001	ok	spappframework::ActivityManagerImpl::checkCurAnimation
+0x41f9da12	10021	ok	QForeachContainer<QHash<QString,QSharedPointer<spappframework::Activity>>>::condition
+0x41f9da2a	10036	ok	spappframework::ActivityManagerImpl::getMainActivity
+0x41f9da4c	10052	ok	FUN_41f9da4c
+0x41f9da68	10068	ok	FUN_41f9da68
+0x41f9da7e	10076	ok	QSharedPointer<spappframework::Activity>::QSharedPointer
+0x41f9da96	10092	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::duplicateNode
+0x41f9dabc	10111	ok	spappframework::activityRuningInfo::activityRuningInfo
+0x41f9db30	10131	ok	spappframework::activityRuningInfo::activityRuningInfo
+0x41f9dbb0	10155	ok	spappframework::activityRuningInfo::~activityRuningInfo
+0x41f9dbd8	10165	ok	spappframework::activityRuningInfo::~activityRuningInfo
+0x41f9dbec	10174	ok	FUN_41f9dbec
+0x41f9dc30	10188	ok	spappframework::ActivityManagerImpl::activityResumeSave
+0x41f9dca4	10208	ok	spappframework::ActivityManagerImpl::loadDefaultActivity
+0x41f9dcd8	10222	ok	spappframework::ActivityManagerImpl::activityResumeRead
+0x41f9dd90	10250	ok	FUN_41f9dd90
+0x41f9ddbc	10264	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::~QHash
+0x41f9ddec	10278	ok	spappframework::ActivityInfo_::~ActivityInfo_
+0x41f9de06	10287	ok	FUN_41f9de06
+0x41f9de2a	10303	ok	QVector<QString>::~QVector
+0x41f9de40	10315	ok	FUN_41f9de40
+0x41f9de66	10332	ok	QSharedPointer<spappframework::ActivityManagerImpl>::~QSharedPointer
+0x41f9de78	10343	ok	spappframework::ActivityManagerImpl::setCurActivityInfo
+0x41f9dee4	10374	ok	QSharedPointer<spappframework::Activity>::~QSharedPointer
+0x41f9def4	10385	ok	QSharedPointer<spappframework::Activity>::operator=
+0x41f9df1c	10408	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::deleteNode2
+0x41f9df32	10417	ok	QSharedPointer<spappframework::ActivityProperty>::~QSharedPointer
+0x41f9df42	10428	ok	QSharedPointer<spappframework::ActivityInfo_>::~QSharedPointer
+0x41f9df52	10439	ok	QSharedPointer<spappframework::ActivityDispInfo>::~QSharedPointer
+0x41f9df62	10450	ok	FUN_41f9df62
+0x41f9df7c	10465	ok	FUN_41f9df7c
+0x41f9df9e	10474	ok	QSharedPointer<EventPrivateData>::~QSharedPointer
+0x41f9dfb0	10484	ok	spappframework::ActivityManagerImpl::stop
+0x41f9e030	10505	ok	spappframework::ActivityManagerImpl::stop
+0x41f9e038	10513	ok	QList<QString>::QList
+0x41f9e0b4	10539	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::findNode
+0x41f9e10e	10576	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::contains
+0x41f9e124	10587	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::detach
+0x41f9e174	10607	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::remove
+0x41f9e226	10652	ok	QHash<QString,QSharedPointer<spappframework::Activity>>::insert
+0x41f9e2ac	10697	ok	QForeachContainer<QHash<QString,QSharedPointer<spappframework::Activity>>>::QForeachContainer
+0x41f9e2f0	10730	ok	QVector<QSharedPointer<spappframework::ActivityDispInfo>>::reallocData
+0x41f9e468	10835	ok	QVector<QSharedPointer<spappframework::ActivityDispInfo>>::append
+0x41f9e4e8	10887	ok	spappframework::ActivityManagerImpl::getDsplInfo
+0x41f9e670	10978	ok	spappframework::ActivityInfo_::ActivityInfo_
+0x41f9e6a8	10994	ok	FUN_41f9e6a8
+0x41f9e6cc	11005	ok	spappframework::ActivityManagerImpl::~ActivityManagerImpl
+0x41f9e758	11034	ok	spappframework::ActivityManagerImpl::~ActivityManagerImpl
+0x41f9e760	11041	ok	spappframework::ActivityManagerImpl::~ActivityManagerImpl
+0x41f9e774	11050	ok	spappframework::ActivityManagerImpl::~ActivityManagerImpl
+0x41f9e77c	11057	ok	QList<spappframework::ActivityInfo_>::node_copy
+0x41f9e7e0	11076	ok	QList<spappframework::ActivityInfo_>::detach_helper_grow
+0x41f9e8b6	11107	ok	QList<spappframework::ActivityInfo_>::append
+0x41f9e914	11125	ok	QVector<QString>::reallocData
+0x41f9eaa4	11223	ok	QVector<QString>::detach
+0x41f9ead6	11241	ok	QVector<QString>::erase
+0x41f9eb46	11270	ok	spappframework::ActivityManagerImpl::activityRunNameQueClear
+0x41f9eb96	11305	ok	spappframework::ActivityManagerImpl::entryChanged
+0x41f9eca2	11368	ok	QVector<QString>::end
+0x41f9ecb4	11376	ok	spappframework::ActivityManagerImpl::getActivityRunNameQueLast
+0x41f9ecf4	11396	ok	QVector<QString>::append
+0x41f9ed5e	11437	ok	spappframework::ActivityManagerImpl::activityRunNameQuePush
+0x41f9ed76	11481	ok	QVector<QString>::takeLast
+0x41f9edc8	11507	ok	spappframework::ActivityManagerImpl::activityRunNameQuePop
+0x41f9ee48	11545	ok	spappframework::ActivityManagerImpl::startRunDefaultTimer
+0x41f9ef0c	11578	ok	spappframework::ActivityManagerImpl::startRunDefaultTimer
+0x41f9ef14	11586	ok	spappframework::ActivityManagerImpl::start
+0x41f9f060	11645	ok	spappframework::ActivityManagerImpl::start
+0x41f9f068	11652	ok	spappframework::ActivityManagerImpl::unloadPlugin
+0x41f9f128	11697	ok	spappframework::ActivityManagerImpl::writeActivityInfo
+0x41f9f188	11714	ok	spappframework::ActivityManagerImpl::loadActivityInstances
+0x41f9f490	11835	ok	spappframework::ActivityManagerImpl::loadActivityInstances
+0x41f9f498	11844	ok	spappframework::ActivityManagerImpl::loadActivityInstanceByName
+0x41f9f6e4	11937	ok	spappframework::ActivityManagerImpl::unloadActivityInstanceByName
+0x41f9fbac	12130	ok	spappframework::ActivityManagerImpl::enableActivity
+0x41f9fe7c	12230	ok	spappframework::ActivityManagerImpl::enableActivity
+0x41f9fe84	12239	ok	spappframework::ActivityManagerImpl::disableActivity
+0x41fa0154	12339	ok	spappframework::ActivityManagerImpl::disableActivity
+0x41fa015c	12348	ok	spappframework::ActivityManagerImpl::setMainActivity
+0x41fa01e0	12375	ok	spappframework::ActivityManagerImpl::addActivity
+0x41fa0a70	12721	ok	spappframework::ActivityManagerImpl::loadActivityInstance
+0x41fa0cb0	12810	ok	spappframework::ActivityManagerImpl::loadActivityInstance
+0x41fa0cb8	12819	ok	spappframework::ActivityManagerImpl::getActivityByName
+0x41fa0db8	12879	ok	spappframework::ActivityManagerImpl::getActivitySpecialInfo
+0x41fa0e48	12917	ok	spappframework::ActivityManagerImpl::getCurActivityPriority
+0x41fa0ea0	12949	ok	spappframework::ActivityManagerImpl::activityOnCreat
+0x41fa0f04	12979	ok	spappframework::ActivityManagerImpl::activityRunDefault
+0x41fa0f10	12986	ok	spappframework::ActivityManager::runDefaultActivty
+0x41fa0f2c	12997	ok	spappframework::ActivityManagerImpl::activityOnDestory
+0x41fa0f62	13016	ok	spappframework::ActivityManagerImpl::animationFinished
+0x41fa0f66	13023	ok	spappframework::ActivityManagerImpl::activityOnStart
+0x41fa0f9c	13042	ok	spappframework::ActivityManagerImpl::readActivityInfo
+0x41fa11e8	13151	ok	spappframework::ActivityManagerImpl::readActivityInfo
+0x41fa11f0	13159	ok	spappframework::ActivityManagerImpl::checkPluginsInfo
+0x41fa15fc	13297	ok	spappframework::ActivityManagerImpl::ActivityManagerImpl
+0x41fa1784	13354	ok	spappframework::ActivityManagerImpl::self
+0x41fa186c	13405	ok	spappframework::ActivityManager::self
+0x41fa1898	13429	ok	spappframework::ActivityManagerImpl::enableDelayDestroy
+0x41fa1938	13468	ok	spappframework::ActivityManagerImpl::enableDelayDestroy
+0x41fa1940	13476	ok	spappframework::ActivityManagerImpl::checkActivityExist
+0x41fa1a00	13510	ok	spappframework::ActivityManagerImpl::getCurActivityName
+0x41fa1aa4	13545	ok	spappframework::ActivityManagerImpl::getCurUiObj
+0x41fa1af6	13571	ok	spappframework::ActivityManagerImpl::noifytActivityGetFocus
+0x41fa1b0a	13586	ok	spappframework::ActivityManagerImpl::noifytActivityGetFocus
+0x41fa1b12	13594	ok	spappframework::ActivityManagerImpl::getCurUiAnimation
+0x41fa1b68	13622	ok	spappframework::ActivityManagerImpl::runDefaultTimeout
+0x41fa1cdc	13683	ok	spappframework::ActivityManagerImpl::postEvent
+0x41fa1eb4	13764	ok	spappframework::ActivityManagerImpl::checkActivityIsCur
+0x41fa1f58	13798	ok	spappframework::ActivityManagerImpl::getCurActivityPeriod
+0x41fa1ff4	13834	ok	spappframework::ActivityManagerImpl::pushCurActivityInRunQue
+0x41fa2030	13857	ok	spappframework::ActivityManagerImpl::setCurActivityPeriod
+0x41fa20c8	13892	ok	spappframework::ActivityManagerImpl::activityOnStop
+0x41fa2188	13934	ok	spappframework::ActivityManagerImpl::startActivity
+0x41fa2424	14045	ok	spappframework::ActivityManagerImpl::runActivity
+0x41fa25cc	14108	ok	spappframework::ActivityManagerImpl::runActivity
+0x41fa25d4	14116	ok	spappframework::ActivityManagerImpl::stopActivity
+0x41fa2844	14219	ok	spappframework::ActivityManagerImpl::customEvent
+0x41fa28fa	14250	ok	spappframework::ActivityProperty::setUiObj
+0x41fa28fe	14257	ok	spappframework::ActivityProperty::getUiObj
+0x41fa2902	14263	ok	spappframework::ActivityProperty::setPriority
+0x41fa2906	14271	ok	spappframework::ActivityProperty::getPriority
+0x41fa290a	14277	ok	spappframework::ActivityProperty::getAnmType
+0x41fa290e	14283	ok	spappframework::ActivityProperty::needPowerResume
+0x41fa2912	14289	ok	spappframework::ActivityProperty::getActivitySpecialInfo
+0x41fa291e	14297	ok	spappframework::ActivityProperty::getActivityType
+0x41fa2922	14303	ok	spappframework::ActivityDispInfo::getName
+0x41fa2932	14316	ok	spappframework::ActivityDispInfo::getDispIcon
+0x41fa2940	14323	ok	spappframework::ActivityProperty::getCbk
+0x41fa2960	14340	ok	spappframework::ActivityDispInfo::ActivityDispInfo
+0x41fa299c	14355	ok	spappframework::ActivityProperty::ActivityProperty
+0x41fa29ec	14382	ok	spappframework::ActivityDispInfo::~ActivityDispInfo
+0x41fa2a3c	14406	ok	spappframework::ActivityDispInfo::~ActivityDispInfo
+0x41fa2a50	14415	ok	spappframework::ActivityProperty::~ActivityProperty
+0x41fa2b28	14462	ok	spappframework::ActivityProperty::~ActivityProperty
+0x41fa2b3c	14471	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ServiceManagerImpl,QtSharedPointer::NormalDeleter>::deleter
+0x41fa2b48	14485	ok	spappframework::ServiceManagerImpl::ServiceManagerImpl
+0x41fa2b6c	14494	ok	spappframework::ServiceManagerImpl::~ServiceManagerImpl
+0x41fa2b8c	14503	ok	spappframework::ServiceManagerImpl::~ServiceManagerImpl
+0x41fa2ba0	14512	ok	spappframework::ServiceManagerImpl::startService
+0x41fa2bac	14519	ok	spappframework::ServiceManagerImpl::stopService
+0x41fa2bb8	14526	ok	spappframework::ServiceManagerImpl::isServiceRunning
+0x41fa2c68	14589	ok	QSharedPointer<spappframework::ServiceManagerImpl>::~QSharedPointer
+0x41fa2c90	14611	ok	spappframework::ServiceManagerImpl::initial
+0x41fa2d44	14645	ok	spappframework::ServiceManager::self
+0x41fa2df8	14696	ok	spappframework::ImplicitRuleManagerImpl::generateSourceKey
+0x41fa2e08	14704	ok	spappframework::ImplicitRuleManagerImpl::generateRuleKey
+0x41fa2e10	14712	ok	spappframework::ImplicitRuleManagerImpl::getSourceKey
+0x41fa2e14	14719	ok	spappframework::ImplicitRuleManagerImpl::getTargetIndex
+0x41fa2e18	14726	ok	spappframework::ImplicitRuleManagerImpl::allocSourceIndex
+0x41fa2e24	14734	ok	FUN_41fa2e24
+0x41fa2e28	14741	ok	spappframework::ImplicitRuleManagerImpl::allocTargetIndex
+0x41fa2e38	14748	ok	FUN_41fa2e38
+0x41fa2e4e	14756	ok	QSharedPointer<spappframework::ImplicitRule>::QSharedPointer
+0x41fa2e66	14772	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ImplicitRule,QtSharedPointer::NormalDeleter>::deleter
+0x41fa2e88	14789	ok	spappframework::ImplicitRuleManagerImpl::copyRule
+0x41fa2f3c	14824	ok	FUN_41fa2f3c
+0x41fa2f64	14841	ok	spappframework::ImplicitRuleWorkItem::~ImplicitRuleWorkItem
+0x41fa2f9c	14859	ok	spappframework::ImplicitRuleWorkItem::~ImplicitRuleWorkItem
+0x41fa2fb0	14868	ok	QSharedPointer<spappframework::ImplicitRuleManagerImpl>::QSharedPointer<spappframework::ImplicitRuleManagerImpl>
+0x41fa3008	14925	ok	QSharedPointer<spappframework::ImplicitRuleManagerImpl>::~QSharedPointer
+0x41fa3018	14936	ok	QSharedPointer<spappframework::ImplicitRule>::~QSharedPointer
+0x41fa3028	14947	ok	spappframework::ImplicitRuleManagerImpl::trigger
+0x41fa30b0	14987	ok	QSharedPointer<SysEvent>::~QSharedPointer
+0x41fa30c0	14997	ok	QMapData<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::findNode
+0x41fa30e6	15030	ok	QMapNode<int,QSharedPointer<spappframework::ImplicitRule>>::copy
+0x41fa3158	15076	ok	QMap<int,QSharedPointer<spappframework::ImplicitRule>>::QMap
+0x41fa319e	15108	ok	FUN_41fa319e
+0x41fa31be	15125	ok	QMapData<int,QSharedPointer<spappframework::ImplicitRule>>::findNode
+0x41fa31e4	15158	ok	QMapData<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::createNode
+0x41fa3238	15172	ok	QMapData<QString,int>::findNode
+0x41fa3274	15200	ok	QMapNode<int,QSharedPointer<spappframework::ImplicitRule>>::destroySubTree
+0x41fa3290	15217	ok	QMapData<int,QSharedPointer<spappframework::ImplicitRule>>::destroy
+0x41fa32b0	15232	ok	QMap<int,QSharedPointer<spappframework::ImplicitRule>>::~QMap
+0x41fa32c6	15247	ok	QMap<int,QSharedPointer<spappframework::ImplicitRule>>::detach
+0x41fa3310	15280	ok	QMap<int,QSharedPointer<spappframework::ImplicitRule>>::begin
+0x41fa3326	15298	ok	QMap<int,QSharedPointer<spappframework::ImplicitRule>>::insert
+0x41fa33a6	15351	ok	QMapNode<QString,int>::destroySubTree
+0x41fa33c2	15364	ok	QMapData<QString,int>::destroy
+0x41fa33e2	15375	ok	QMap<QString,int>::~QMap
+0x41fa33f8	15387	ok	QMapNode<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::destroySubTree
+0x41fa3414	15405	ok	QMapData<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::destroy
+0x41fa3434	15421	ok	QMap<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::~QMap
+0x41fa344c	15436	ok	spappframework::ImplicitRuleManagerImpl::~ImplicitRuleManagerImpl
+0x41fa3498	15451	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ImplicitRuleManagerImpl,QtSharedPointer::NormalDeleter>::deleter
+0x41fa34b2	15467	ok	QMapNode<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::copy
+0x41fa351a	15511	ok	QMap<int,QMap<int,QSharedPointer<spappframework::ImplicitRule>>>::insert
+0x41fa35c8	15579	ok	QMapNode<QString,int>::copy
+0x41fa3638	15622	ok	QMap<QString,int>::insert
+0x41fa36ec	15674	ok	spappframework::ImplicitRuleManagerImpl::getSourceIndex
+0x41fa3728	15697	ok	spappframework::ImplicitRuleManagerImpl::getTargetIndex
+0x41fa3764	15720	ok	spappframework::ImplicitRuleManagerImpl::ImplicitRuleManagerImpl
+0x41fa3888	15768	ok	spappframework::ImplicitRuleManagerImpl::self
+0x41fa38fc	15808	ok	spappframework::ImplicitRuleManager::self
+0x41fa3924	15829	ok	spappframework::ImplicitRuleManagerImpl::registerImplicitRule
+0x41fa3b0c	15921	ok	spappframework::ImplicitRuleManagerImpl::unregisterImplicitRule
+0x41fa3ce0	16010	ok	spappframework::ImplicitRuleManagerImpl::changeImplicitRule
+0x41fa3eb0	16094	ok	spappframework::ImplicitRuleWorkItem::run
+0x41fa4734	16418	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ImplicitRuleTrigger,QtSharedPointer::NormalDeleter>::deleter
+0x41fa4740	16430	ok	spappframework::ImplicitRuleTriggerImpl::ImplicitRuleTriggerImpl
+0x41fa4758	16438	ok	spappframework::ImplicitRuleTriggerImpl::~ImplicitRuleTriggerImpl
+0x41fa475a	16445	ok	FUN_41fa475a
+0x41fa4780	16462	ok	spappframework::ImplicitRuleTriggerImpl::trigger
+0x41fa47b6	16483	ok	QSharedPointer<spappframework::ImplicitRuleTrigger>::~QSharedPointer
+0x41fa47c8	16494	ok	spappframework::ImplicitRuleTrigger::self
+0x41fa4860	16541	ok	spappframework::ImplicitSource::getImplicitEvent
+0x41fa4864	16547	ok	spappframework::ImplicitSource::getReason
+0x41fa4868	16553	ok	spappframework::ImplicitSource::getSource
+0x41fa4878	16566	ok	spappframework::ImplicitSource::ImplicitSource
+0x41fa48a8	16592	ok	spappframework::ImplicitSource::getSysEventInfo
+0x41fa48c6	16609	ok	spappframework::ImplicitRule::ImplicitRule
+0x41fa48f0	16630	ok	spappframework::ImplicitRule::getSource
+0x41fa4900	16643	ok	spappframework::ImplicitRule::getImplicitEvent
+0x41fa4904	16649	ok	spappframework::ImplicitRule::getReason
+0x41fa4908	16655	ok	spappframework::ImplicitRule::getTarget
+0x41fa4918	16668	ok	spappframework::ImplicitRule::getValue
+0x41fa491c	16674	ok	spappframework::ImplicitRule::getParam
+0x41fa4920	16680	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<QWidget,QtSharedPointer::NormalDeleter>::deleter
+0x41fa492c	16693	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<QObject,QtSharedPointer::NormalDeleter>::deleter
+0x41fa4938	16706	ok	spappframework::UIManager::isRightDrive
+0x41fa494c	16712	ok	spappframework::UIManagerIpml::getUIHerarchy
+0x41fa496c	16730	ok	spappframework::UIManagerIpml::getDesktopRect
+0x41fa497c	16749	ok	spappframework::UIManagerIpml::getSystemBarRect
+0x41fa498c	16768	ok	spappframework::UIManagerIpml::getSystemViewRect
+0x41fa499c	16787	ok	spappframework::UIManagerIpml::getMainAreaRect
+0x41fa49ac	16806	ok	spappframework::UIManagerIpml::setRightDrive
+0x41fa4a08	16852	ok	spappframework::UIManagerIpml::getNotifyManagerObj
+0x41fa4a0c	16858	ok	FUN_41fa4a0c
+0x41fa4a34	16875	ok	spappframework::UIManagerIpml::initHierarchy
+0x41fa4b48	16926	ok	spappframework::UIManagerIpml::~UIManagerIpml
+0x41fa4b60	16938	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::UIManagerIpml,QtSharedPointer::NormalDeleter>::deleter
+0x41fa4b7c	16954	ok	spappframework::UIManagerIpml::initNotifyManager
+0x41fa4bd0	16980	ok	spappframework::UIManagerIpml::UIManagerIpml
+0x41fa4c64	17020	ok	QSharedPointer<spappframework::UIManagerIpml>::~QSharedPointer
+0x41fa4c74	17031	ok	spappframework::UIManagerIpml::self
+0x41fa4cf0	17072	ok	spappframework::UIManager::getUIHerarchy
+0x41fa4d20	17091	ok	spappframework::UIManager::getDeskTopRect
+0x41fa4d5a	17113	ok	spappframework::UIManager::getSystemBarRect
+0x41fa4d94	17135	ok	spappframework::UIManager::getSystemViewRect
+0x41fa4dd0	17157	ok	spappframework::UIManager::setRightDrive
+0x41fa4e14	17181	ok	spappframework::UIManager::getMainAreaRect
+0x41fa4e4e	17203	ok	spappframework::UIManager::getNotifyManagerObj
+0x41fa4e7a	17221	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::Notify,QtSharedPointer::NormalDeleter>::deleter
+0x41fa4e86	17235	ok	spappframework::NotifyEventInfo::getNotifyType
+0x41fa4e8a	17241	ok	spappframework::NotifyEventInfo::getTimeout
+0x41fa4e8e	17247	ok	spappframework::NotifyEventInfo::getDispPos
+0x41fa4e92	17253	ok	spappframework::NotifyEventInfo::getParam
+0x41fa4e96	17259	ok	spappframework::Notify::getNType
+0x41fa4e9a	17265	ok	spappframework::NotifyManagerPrivate::getTimeoutTime
+0x41fa4ec8	17288	ok	QSharedPointer<spappframework::Notify>::QSharedPointer
+0x41fa4ee6	17305	ok	spappframework::NotifyEventInfo::getUIObj
+0x41fa4efc	17321	ok	spappframework::NotifyEventInfo::NotifyEventInfo
+0x41fa4f88	17353	ok	QWeakPointer<QObject>::~QWeakPointer
+0x41fa4fa4	17366	ok	spappframework::NotifyEventInfo::~NotifyEventInfo
+0x41fa4fcc	17376	ok	spappframework::NotifyEventInfo::~NotifyEventInfo
+0x41fa4fe0	17385	ok	FUN_41fa4fe0
+0x41fa5006	17402	ok	spappframework::NotifyManagerPrivate::~NotifyManagerPrivate
+0x41fa5016	17412	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::NotifyManagerPrivate,QtSharedPointer::NormalDeleter>::deleter
+0x41fa5030	17428	ok	spappframework::NotifyManagerPrivate::NotifyManagerPrivate
+0x41fa508c	17456	ok	spappframework::NotifyManager::NotifyManager
+0x41fa50ec	17479	ok	QSharedPointer<spappframework::Notify>::~QSharedPointer
+0x41fa50fc	17490	ok	FUN_41fa50fc
+0x41fa5120	17506	ok	FUN_41fa5120
+0x41fa5142	17515	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<QList<QSharedPointer<spappframework::Notify>>,QtSharedPointer::NormalDeleter>::deleter
+0x41fa5164	17535	ok	QSharedPointer<spappframework::Notify>::clear
+0x41fa5180	17550	ok	spappframework::NotifyManager::~NotifyManager
+0x41fa51ac	17561	ok	spappframework::NotifyManager::~NotifyManager
+0x41fa51c0	17569	ok	QWeakPointer<QObject>::isNull
+0x41fa51d6	17578	ok	spappframework::Notify::isNotiyValid
+0x41fa51f0	17593	ok	QWeakPointer<QObject>::data
+0x41fa51fe	17605	ok	spappframework::Notify::start
+0x41fa522e	17622	ok	spappframework::Notify::notifyFinished
+0x41fa524e	17636	ok	spappframework::NotifyManagerPrivate::updateNotifyLayer
+0x41fa5274	17653	ok	spappframework::NotifyManagerPrivate::updateDispPos
+0x41fa52d2	17679	ok	QList<QSharedPointer<spappframework::Notify>>::node_copy
+0x41fa5328	17700	ok	QList<QSharedPointer<spappframework::Notify>>::detach_helper_grow
+0x41fa53ea	17729	ok	QList<QSharedPointer<spappframework::Notify>>::append
+0x41fa5452	17750	ok	QList<QSharedPointer<spappframework::Notify>>::detach_helper
+0x41fa54ae	17773	ok	QList<QSharedPointer<spappframework::Notify>>::removeOne
+0x41fa553c	17818	ok	spappframework::NotifyManagerPrivate::checkNotifyType
+0x41fa55fc	17883	ok	spappframework::Notify::Notify
+0x41fa5694	17908	ok	spappframework::NotifyManagerPrivate::notifyProcess
+0x41fa57f4	17981	ok	spappframework::NotifyManager::customEvent
+0x41fa583c	17999	ok	spappframework::Notify::~Notify
+0x41fa5884	18018	ok	spappframework::Notify::~Notify
+0x41fa5898	18026	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::AnimationPrivate,QtSharedPointer::NormalDeleter>::deleter
+0x41fa58a4	18040	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<AnimationAction,QtSharedPointer::NormalDeleter>::deleter
+0x41fa58b0	18054	ok	FUN_41fa58b0
+0x41fa58e8	18075	ok	spappframework::Animation::setDispRect
+0x41fa5908	18090	ok	spappframework::AnimationPrivate::AnimationPrivate
+0x41fa594c	18108	ok	spappframework::AnimationPrivate::start
+0x41fa596e	18123	ok	spappframework::Animation::start
+0x41fa5974	18132	ok	spappframework::AnimationPrivate::stop
+0x41fa5980	18144	ok	spappframework::Animation::stop
+0x41fa5986	18151	ok	spappframework::AnimationPrivate::isRunning
+0x41fa5992	18163	ok	spappframework::Animation::isRunning
+0x41fa5998	18170	ok	spappframework::AnimationPrivate::getAniAction
+0x41fa59e2	18189	ok	FUN_41fa59e2
+0x41fa5a08	18206	ok	spappframework::AnimationPrivate::setAnimationInfo
+0x41fa5acc	18254	ok	spappframework::Animation::set
+0x41fa5b12	18281	ok	spappframework::Animation::start
+0x41fa5b5e	18309	ok	spappframework::AnimationPrivate::animFinished
+0x41fa5ba4	18337	ok	spappframework::Animation::~Animation
+0x41fa5bd0	18348	ok	spappframework::Animation::~Animation
+0x41fa5be4	18356	ok	spappframework::AnimationPrivate::~AnimationPrivate
+0x41fa5c1c	18370	ok	spappframework::AnimationPrivate::~AnimationPrivate
+0x41fa5c30	18379	ok	QWeakPointer<QObject>::assign<QObject>
+0x41fa5c78	18414	ok	spappframework::Animation::Animation
+0x41fa5d08	18449	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<QPoint,QtSharedPointer::NormalDeleter>::deleter
+0x41fa5d14	18460	ok	spappframework::NonAnimationAction::NonAnimationAction
+0x41fa5d48	18475	ok	spappframework::NonAnimationAction::~NonAnimationAction
+0x41fa5d68	18484	ok	spappframework::NonAnimationAction::~NonAnimationAction
+0x41fa5d7c	18493	ok	spappframework::NonAnimationAction::setTargetObj
+0x41fa5d82	18503	ok	spappframework::NonAnimationAction::setStartEnd
+0x41fa5d84	18509	ok	spappframework::NonAnimationAction::setDispRect
+0x41fa5da2	18521	ok	spappframework::NonAnimationAction::start
+0x41fa5dc0	18534	ok	spappframework::NonAnimationAction::stop
+0x41fa5dc2	18540	ok	spappframework::NonAnimationAction::isRunning
+0x41fa5dc8	18546	ok	QSharedPointer<QPoint>::QSharedPointer
+0x41fa5dfc	18568	ok	QSharedPointer<QPoint>::~QSharedPointer
+0x41fa5e24	18589	ok	spappframework::MoveAnimationAction::setStartEnd
+0x41fa5eb2	18634	ok	spappframework::MoveAnimationAction::defaultStartEndValue
+0x41fa5f68	18714	ok	QSharedPointer<QPoint>::clear
+0x41fa5f84	18729	ok	spappframework::MoveAnimationAction::setDispRect
+0x41fa5fc0	18810	ok	spappframework::MoveAnimationAction::~MoveAnimationAction
+0x41fa6014	18825	ok	spappframework::MoveAnimationAction::~MoveAnimationAction
+0x41fa6028	18834	ok	QWeakPointer<QObject>::internalSet
+0x41fa6064	18860	ok	spappframework::MoveAnimationAction::MoveAnimationAction
+0x41fa6148	18901	ok	spappframework::MoveAnimationAction::stop
+0x41fa6194	18926	ok	spappframework::MoveAnimationAction::isRunning
+0x41fa61b8	18944	ok	spappframework::MoveAnimationAction::setTargetObj
+0x41fa633c	19024	ok	spappframework::MoveAnimationAction::start
+0x41fa6434	19075	ok	spappframework::ModuleManagerImpl::metaObject
+0x41fa645c	19087	ok	spappframework::ModuleManagerImpl::moduleStateChanged
+0x41fa648c	19097	ok	spappframework::ModuleManagerImpl::moduleFinalBegin
+0x41fa64ac	19104	ok	FUN_41fa64ac
+0x41fa6518	19175	ok	spappframework::ModuleManagerImpl::qt_metacast
+0x41fa6544	19194	ok	spappframework::ModuleManagerImpl::qt_metacall
+0x41fa6580	19223	ok	spappframework::ActivityManagerImpl::metaObject
+0x41fa65a8	19235	ok	FUN_41fa65a8
+0x41fa65fc	19268	ok	spappframework::ActivityManagerImpl::qt_metacast
+0x41fa6640	19293	ok	spappframework::ActivityManagerImpl::qt_metacall
+0x41fa667c	19322	ok	spappframework::ServiceManager::metaObject
+0x41fa66a4	19334	ok	spappframework::ServiceManager::qt_metacast
+0x41fa66d0	19353	ok	spappframework::ServiceManager::qt_metacall
+0x41fa66d8	19360	ok	spappframework::ServiceManagerImpl::metaObject
+0x41fa6700	19372	ok	spappframework::ServiceManagerImpl::qt_metacast
+0x41fa672c	19399	ok	spappframework::ServiceManagerImpl::qt_metacall
+0x41fa673c	19406	ok	spappframework::Notify::metaObject
+0x41fa6764	19418	ok	spappframework::Notify::qt_metacast
+0x41fa6790	19436	ok	spappframework::Notify::qt_metacall
+0x41fa67c4	19462	ok	spappframework::NotifyManager::metaObject
+0x41fa67ec	19474	ok	spappframework::NotifyManager::qt_metacast
+0x41fa6818	19493	ok	spappframework::NotifyManager::qt_metacall
+0x41fa6828	19500	ok	spappframework::AnimationPrivate::metaObject
+0x41fa6850	19512	ok	spappframework::AnimationPrivate::qt_metacast
+0x41fa687c	19531	ok	spappframework::AnimationPrivate::qt_metacall
+0x41fa68b0	19558	ok	spappframework::Animation::metaObject
+0x41fa68d8	19570	ok	spappframework::Animation::finished
+0x41fa6900	19582	ok	spappframework::Animation::animationErr
+0x41fa6930	19592	ok	FUN_41fa6930
+0x41fa69c4	19634	ok	spappframework::Animation::qt_metacast
+0x41fa69f0	19652	ok	spappframework::Animation::qt_metacall
+0x41fa6a2c	19681	ok	AnimationAction::metaObject
+0x41fa6a54	19693	ok	AnimationAction::finished
+0x41fa6aac	19700	ok	AnimationAction::qt_metacast
+0x41fa6ad8	19718	ok	AnimationAction::qt_metacall
+0x41fa6b0c	19745	ok	spappframework::MoveAnimationAction::metaObject
+0x41fa6b34	19757	ok	spappframework::NonAnimationAction::metaObject
+0x41fa6b60	19769	ok	spappframework::MoveAnimationAction::qt_metacast
+0x41fa6b8c	19796	ok	spappframework::NonAnimationAction::qt_metacast
+0x41fa6bb8	19823	ok	spappframework::MoveAnimationAction::qt_metacall
+0x41fa6bbc	19830	ok	spappframework::NonAnimationAction::qt_metacall
+0x41fa6bc0	19837	ok	_DT_FINI
+0x41fbf000		external	<EXTERNAL>::QVariant::QVariant
+0x41fbf004		external	<EXTERNAL>::QVariant::QVariant
+0x41fbf008		external	<EXTERNAL>::QSemaphore::acquire
+0x41fbf00c		external	<EXTERNAL>::pthread_mutex_lock
+0x41fbf010		external	<EXTERNAL>::pthread_mutex_init
+0x41fbf014		external	<EXTERNAL>::QListData::erase
+0x41fbf018		external	<EXTERNAL>::QString::toLocal8Bit_helper
+0x41fbf01c		external	<EXTERNAL>::QVariantAnimation::setEndValue
+0x41fbf020		external	<EXTERNAL>::QListData::remove
+0x41fbf024		external	<EXTERNAL>::QMetaObject::activate
+0x41fbf028		external	<EXTERNAL>::QPropertyAnimation::setTargetObject
+0x41fbf02c		external	<EXTERNAL>::__cxa_pure_virtual
+0x41fbf030		external	<EXTERNAL>::QApplication::desktop
+0x41fbf034		external	<EXTERNAL>::QParallelAnimationGroup::QParallelAnimationGroup
+0x41fbf038		external	<EXTERNAL>::QWidget::stackUnder
+0x41fbf03c		external	<EXTERNAL>::QObject::eventFilter
+0x41fbf040		external	<EXTERNAL>::QObject::childEvent
+0x41fbf044		external	<EXTERNAL>::QPluginLoader::setLoadHints
+0x41fbf048		external	<EXTERNAL>::__system_properties_init
+0x41fbf04c		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared
+0x41fbf050		external	<EXTERNAL>::QMapDataBase::freeData
+0x41fbf054		external	<EXTERNAL>::QHashData::allocateNode
+0x41fbf05c		external	<EXTERNAL>::QTextStream::operator<<
+0x41fbf060		external	<EXTERNAL>::QVariant::QVariant
+0x41fbf064		external	<EXTERNAL>::QVariant::toString
+0x41fbf068		external	<EXTERNAL>::QObject::qt_metacall
+0x41fbf06c		external	<EXTERNAL>::QPluginLoader::instance
+0x41fbf070		external	<EXTERNAL>::QSemaphore::QSemaphore
+0x41fbf074		external	<EXTERNAL>::__cxa_rethrow
+0x41fbf07c		external	<EXTERNAL>::QMutex::QMutex
+0x41fbf080		external	<EXTERNAL>::__gxx_personality_v0
+0x41fbf084		external	libgcc_s.so.1::__aeabi_uidivmod
+0x41fbf088		external	<EXTERNAL>::QVariant::QVariant
+0x41fbf08c		external	<EXTERNAL>::pthread_join
+0x41fbf090		external	<EXTERNAL>::QTimer::~QTimer
+0x41fbf094		external	<EXTERNAL>::QWidget::setFocus
+0x41fbf098		external	<EXTERNAL>::operator.new[]
+0x41fbf09c		external	<EXTERNAL>::QPluginLoader::errorString
+0x41fbf0a0		external	<EXTERNAL>::QVariant::operator=
+0x41fbf0a4		external	<EXTERNAL>::QPluginLoader::isLoaded
+0x41fbf0a8		external	<EXTERNAL>::operator<
+0x41fbf0ac		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x41fbf0b0		external	<EXTERNAL>::QObject::disconnectNotify
+0x41fbf0b4		external	<EXTERNAL>::DataSaveControl::readPluginsInfo
+0x41fbf0b8		external	<EXTERNAL>::pthread_setschedparam
+0x41fbf0bc		external	<EXTERNAL>::QVariant::QVariant
+0x41fbf0c0		external	<EXTERNAL>::pthread_attr_setschedpolicy
+0x41fbf0c8		external	<EXTERNAL>::QVariant::cmp
+0x41fbf0cc		external	<EXTERNAL>::QListData::detach
+0x41fbf0d0		external	<EXTERNAL>::std::__throw_bad_alloc
+0x41fbf0d4		external	<EXTERNAL>::QHashData::freeNode
+0x41fbf0d8		external	<EXTERNAL>::QTextStream::operator<<
+0x41fbf0dc		external	<EXTERNAL>::QPropertyAnimation::setPropertyName
+0x41fbf0e0		external	<EXTERNAL>::QVariant::~QVariant
+0x41fbf0e4		external	<EXTERNAL>::QString::fromAscii_helper
+0x41fbf0e8		external	<EXTERNAL>::QWidget::setGeometry
+0x41fbf0ec		external	<EXTERNAL>::QMessageLogger::debug
+0x41fbf0f0		external	<EXTERNAL>::QObject::customEvent
+0x41fbf0f4		external	<EXTERNAL>::operator.delete
+0x41fbf0f8		external	<EXTERNAL>::memset
+0x41fbf0fc		external	<EXTERNAL>::__aeabi_atexit
+0x41fbf100		external	<EXTERNAL>::QEasingCurve::~QEasingCurve
+0x41fbf104		external	<EXTERNAL>::QMapDataBase::freeNodeAndRebalance
+0x41fbf108		external	<EXTERNAL>::QFile::exists
+0x41fbf10c		external	<EXTERNAL>::snprintf
+0x41fbf110		external	<EXTERNAL>::QObject::timerEvent
+0x41fbf114		external	<EXTERNAL>::QArrayData::deallocate
+0x41fbf118		external	<EXTERNAL>::DataSaveControl::readResumeData
+0x41fbf11c		external	<EXTERNAL>::QTextStream::~QTextStream
+0x41fbf120		external	<EXTERNAL>::QHashData::rehash
+0x41fbf128		external	<EXTERNAL>::QHashData::nextNode
+0x41fbf12c		external	<EXTERNAL>::QSemaphore::~QSemaphore
+0x41fbf134		external	<EXTERNAL>::QSemaphore::release
+0x41fbf138		external	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x41fbf13c		external	<EXTERNAL>::memmove
+0x41fbf140		external	<EXTERNAL>::QDir::absoluteFilePath
+0x41fbf144		external	<EXTERNAL>::QTimer::QTimer
+0x41fbf148		external	<EXTERNAL>::std::terminate
+0x41fbf14c		external	<EXTERNAL>::QVariant::toPoint
+0x41fbf154		external	<EXTERNAL>::QListData::insert
+0x41fbf158		external	<EXTERNAL>::QString::chop
+0x41fbf15c		external	<EXTERNAL>::QAbstractAnimation::start
+0x41fbf160		external	<EXTERNAL>::qt_message_output
+0x41fbf164		external	<EXTERNAL>::qBadAlloc
+0x41fbf168		external	<EXTERNAL>::QObject::metaObject
+0x41fbf16c		external	<EXTERNAL>::QDesktopWidget::availableGeometry
+0x41fbf170		external	<EXTERNAL>::QEvent::~QEvent
+0x41fbf174		external	<EXTERNAL>::pthread_mutex_destroy
+0x41fbf178		external	<EXTERNAL>::QTextStream::operator<<
+0x41fbf17c		external	<EXTERNAL>::QPluginLoader::QPluginLoader
+0x41fbf184		external	<EXTERNAL>::QObject::deleteLater
+0x41fbf188		external	<EXTERNAL>::QWidget::move
+0x41fbf18c		external	<EXTERNAL>::QPropertyAnimation::QPropertyAnimation
+0x41fbf190		external	<EXTERNAL>::QListData::move
+0x41fbf194		external	<EXTERNAL>::QMutex::~QMutex
+0x41fbf1a0		external	<EXTERNAL>::operator.delete
+0x41fbf1a4		external	<EXTERNAL>::QString::append
+0x41fbf1a8		external	<EXTERNAL>::QVariantAnimation::setDuration
+0x41fbf1b0		external	<EXTERNAL>::QString::operator=
+0x41fbf1b4		external	<EXTERNAL>::QTimer::stop
+0x41fbf1b8		external	<EXTERNAL>::operator.new
+0x41fbf1bc		external	<EXTERNAL>::QListData::dispose
+0x41fbf1c0		external	<EXTERNAL>::DataSaveControl::saveResumeData
+0x41fbf1c4		external	<EXTERNAL>::property_set
+0x41fbf1c8		external	<EXTERNAL>::QHashData::free_helper
+0x41fbf1cc		external	<EXTERNAL>::QtPrivate::QStringList_contains
+0x41fbf1d0		external	<EXTERNAL>::QString::endsWith
+0x41fbf1d4		external	<EXTERNAL>::QMutex::lock
+0x41fbf1d8		external	<EXTERNAL>::__cxa_begin_catch
+0x41fbf1dc		external	<EXTERNAL>::property_get
+0x41fbf1e4		external	<EXTERNAL>::pthread_attr_init
+0x41fbf1e8		external	<EXTERNAL>::QObject::QObject
+0x41fbf1ec		external	<EXTERNAL>::QMapDataBase::freeTree
+0x41fbf1f0		external	<EXTERNAL>::QAnimationGroup::addAnimation
+0x41fbf1f4		external	<EXTERNAL>::QString::fromUtf8_helper
+0x41fbf1f8		external	<EXTERNAL>::QTimer::start
+0x41fbf1fc		external	<EXTERNAL>::QObject::connect
+0x41fbf204		external	<EXTERNAL>::qHash
+0x41fbf208		external	<EXTERNAL>::memcpy
+0x41fbf20c		external	<EXTERNAL>::__cxa_end_catch
+0x41fbf210		external	<EXTERNAL>::QObject::qt_metacast
+0x41fbf214		external	<EXTERNAL>::strlen
+0x41fbf218		external	<EXTERNAL>::QArrayData::allocate
+0x41fbf21c		external	<EXTERNAL>::QVariant::toStringList
+0x41fbf220		external	<EXTERNAL>::QWidget::show
+0x41fbf224		external	<EXTERNAL>::QVariant::type
+0x41fbf228		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x41fbf22c		external	<EXTERNAL>::QEasingCurve::QEasingCurve
+0x41fbf230		external	<EXTERNAL>::QCoreApplication::postEvent
+0x41fbf234		external	<EXTERNAL>::QString::compare_helper
+0x41fbf238		external	<EXTERNAL>::QEvent::registerEventType
+0x41fbf23c		external	<EXTERNAL>::QAbstractAnimation::stop
+0x41fbf240		external	<EXTERNAL>::__dynamic_cast
+0x41fbf244		external	<EXTERNAL>::QMetaObject::normalizedType
+0x41fbf248		external	<EXTERNAL>::QMutex::unlock
+0x41fbf250		external	<EXTERNAL>::QDir::entryList
+0x41fbf254		external	<EXTERNAL>::QAnimationGroup::clear
+0x41fbf258		external	<EXTERNAL>::QMetaType::registerNormalizedType
+0x41fbf25c		external	<EXTERNAL>::QTextStream::operator<<
+0x41fbf260		external	<EXTERNAL>::QAbstractAnimation::setCurrentTime
+0x41fbf264		external	<EXTERNAL>::QMapDataBase::createNode
+0x41fbf268		external	<EXTERNAL>::std::__throw_length_error
+0x41fbf26c		external	<EXTERNAL>::pthread_create
+0x41fbf270		external	<EXTERNAL>::QVariant::QVariant
+0x41fbf274		external	<EXTERNAL>::strcmp
+0x41fbf278		external	<EXTERNAL>::QMapNodeBase::nextNode
+0x41fbf27c		external	<EXTERNAL>::QVariant::toBool
+0x41fbf280		external	<EXTERNAL>::QObject::~QObject
+0x41fbf284		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x41fbf288		external	<EXTERNAL>::pthread_attr_setschedparam
+0x41fbf28c		external	<EXTERNAL>::QWidget::setAttribute
+0x41fbf290		external	<EXTERNAL>::QWidget::setWindowFlags
+0x41fbf294		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x41fbf298		external	<EXTERNAL>::QObject::connectNotify
+0x41fbf29c		external	<EXTERNAL>::__cxa_end_cleanup
+0x41fbf2a0		external	<EXTERNAL>::operator.delete[]
+0x41fbf2a4		external	<EXTERNAL>::DataSaveControl::savePluginsInfo
+0x41fbf2a8		external	<EXTERNAL>::QVariantAnimation::setStartValue
+0x41fbf2ac		external	<EXTERNAL>::QObject::event
+0x41fbf2b0		external	<EXTERNAL>::QWidget::QWidget
+0x41fbf2b4		external	<EXTERNAL>::QByteArray::QByteArray
+0x41fbf2b8		external	<EXTERNAL>::QEvent::QEvent
+0x41fbf2bc		external	<EXTERNAL>::QListData::detach_grow
+0x41fbf2c0		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x41fbf2c4		external	<EXTERNAL>::QListData::append
+0x41fbf2c8		external	<EXTERNAL>::QPluginLoader::unload
+0x41fbf2cc		external	<EXTERNAL>::QVariantAnimation::setEasingCurve
+0x41fbf2d0		external	<EXTERNAL>::operator==
+0x41fbf2d4		external	<EXTERNAL>::QWidget::hide
+0x41fbf2d8		external	<EXTERNAL>::QDir::~QDir
+0x41fbf2dc		external	<EXTERNAL>::__gmon_start__
+0x41fbf2e0		external	<EXTERNAL>::QHashData::detach_helper
+0x41fbf2e4		external	<EXTERNAL>::QAbstractAnimation::state
+0x41fbf2e8		external	<EXTERNAL>::QDir::QDir
+0x41fbf2ec		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x41fbf2f0		external	<EXTERNAL>::__cxa_finalize
+0x41fbf2f4		external	<EXTERNAL>::QMapDataBase::createData
+0x41fbf2f8		external	<EXTERNAL>::pthread_mutex_unlock
+0x41fbf2fc		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x41fbf300		external	<EXTERNAL>::sched_yield

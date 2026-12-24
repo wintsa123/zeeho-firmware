@@ -1,0 +1,34 @@
+address	line	status	symbol
+0x1056c	1	ok	_DT_INIT
+0x1058c	8	ok	<EXTERNAL>::controller_module_deinit
+0x10598	15	ok	<EXTERNAL>::controller_module_enable
+0x105b0	22	ok	<EXTERNAL>::controller_module_init
+0x105bc	29	ok	<EXTERNAL>::printf
+0x105c8	38	ok	<EXTERNAL>::logsystem_get_level
+0x105d4	45	ok	<EXTERNAL>::puts
+0x105e0	54	ok	<EXTERNAL>::controller_module_ioctl
+0x105ec	61	ok	<EXTERNAL>::controller_module_disable
+0x105f8	68	ok	<EXTERNAL>::__cxa_finalize
+0x10604	75	ok	entry
+0x10628	82	ok	FUN_00010628
+0x10654	88	ok	FUN_00010654
+0x10688	94	ok	_FINI_0
+0x106c8	105	ok	_INIT_0
+0x106cc	111	ok	controller_init
+0x10730	141	ok	controller_enable
+0x1076c	166	ok	controller_disable
+0x107a8	191	ok	controller_deinit
+0x107e4	216	ok	controller_ioctl
+0x10828	241	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::controller_module_deinit
+0x22004		external	<EXTERNAL>::controller_module_enable
+0x22008		external	<EXTERNAL>::__gmon_start__
+0x2200c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x22010		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x22014		external	<EXTERNAL>::controller_module_init
+0x22018		external	<EXTERNAL>::printf
+0x2201c		external	<EXTERNAL>::logsystem_get_level
+0x22020		external	<EXTERNAL>::puts
+0x22024		external	<EXTERNAL>::controller_module_ioctl
+0x22028		external	<EXTERNAL>::controller_module_disable
+0x2202c		external	<EXTERNAL>::__cxa_finalize

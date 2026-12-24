@@ -1,0 +1,414 @@
+address	line	status	symbol
+0x10024	1	ok	mmc_set_data_timeout
+0x10148	68	ok	mmc_align_data_size
+0x10150	74	ok	mmc_regulator_get_supply
+0x10160	82	ok	FUN_00010160
+0x10254	148	ok	mmc_can_discard
+0x10260	154	ok	mmc_erase_group_aligned
+0x10288	169	ok	mmc_is_req_done
+0x102a0	181	ok	mmc_request_done
+0x10348	226	ok	FUN_00010348
+0x10360	241	ok	mmc_hw_reset
+0x10404	305	ok	FUN_00010404
+0x104a8	346	ok	FUN_000104a8
+0x10540	393	ok	mmc_wait_data_done
+0x10558	404	ok	mmc_wait_done
+0x10564	411	ok	__mmc_claim_host
+0x1068c	464	ok	mmc_get_card
+0x106a4	472	ok	mmc_release_host
+0x10714	494	ok	mmc_interrupt_hpi
+0x107e8	556	ok	mmc_wait_for_req_done
+0x108b8	610	ok	mmc_wait_for_req
+0x1095c	645	ok	mmc_wait_for_cmd
+0x109ac	663	ok	mmc_set_blocklen
+0x10a00	686	ok	mmc_set_blockcount
+0x10a34	705	ok	mmc_read_bkops_status
+0x10a70	722	ok	mmc_put_card
+0x10a94	731	ok	mmc_detect_change
+0x10ab4	742	ok	mmc_command_done
+0x10ad4	758	ok	mmc_vddrange_to_ocrmask
+0x10b60	799	ok	FUN_00010b60
+0x10dcc	948	ok	mmc_erase
+0x10f1c	1041	ok	mmc_can_secure_erase_trim
+0x10f38	1053	ok	mmc_stop_bkops
+0x10f68	1073	ok	mmc_start_bkops
+0x11050	1137	ok	mmc_start_req
+0x1136c	1318	ok	mmc_flush_cache
+0x113bc	1337	ok	FUN_000113bc
+0x11410	1360	ok	mmc_detect_card_removed
+0x114c8	1416	ok	FUN_000114c8
+0x11638	1517	ok	mmc_calc_max_discard
+0x1168c	1546	ok	mmc_can_trim
+0x116a8	1558	ok	mmc_can_sanitize
+0x116e0	1572	ok	mmc_can_erase
+0x11708	1586	ok	mmc_set_chip_select
+0x11720	1594	ok	mmc_set_clock
+0x11760	1608	ok	mmc_execute_tuning
+0x117a4	1642	ok	mmc_set_bus_mode
+0x117bc	1650	ok	mmc_set_bus_width
+0x117d4	1658	ok	mmc_set_initial_state
+0x11838	1686	ok	FUN_00011838
+0x11868	1698	ok	mmc_power_save_host
+0x118f4	1762	ok	mmc_of_find_child_device
+0x118f8	1768	ok	__mmc_set_signal_voltage
+0x11920	1788	ok	mmc_set_timing
+0x11938	1796	ok	mmc_set_driver_type
+0x11950	1804	ok	mmc_select_drive_strength
+0x11994	1837	ok	mmc_power_up
+0x11a2c	1874	ok	mmc_power_restore_host
+0x11ab8	1930	ok	mmc_power_off
+0x11ac8	1940	ok	mmc_power_cycle
+0x11afc	1952	ok	mmc_select_voltage
+0x11b90	1983	ok	mmc_set_signal_voltage
+0x11cd8	2076	ok	mmc_attach_bus
+0x11d34	2113	ok	mmc_detach_bus
+0x11da8	2145	ok	mmc_init_erase
+0x11e78	2207	ok	_mmc_detect_card_removed
+0x11e94	2220	ok	mmc_rescan
+0x120c4	2352	ok	mmc_start_host
+0x12138	2380	ok	mmc_stop_host
+0x12218	2459	ok	mmc_init_context_info
+0x12240	2468	ok	mmc_bus_match
+0x12244	2474	ok	mmc_bus_probe
+0x12254	2481	ok	mmc_bus_remove
+0x12264	2488	ok	mmc_runtime_suspend
+0x12274	2495	ok	mmc_runtime_resume
+0x12284	2502	ok	mmc_bus_shutdown
+0x122c0	2527	ok	mmc_register_driver
+0x122d4	2535	ok	mmc_unregister_driver
+0x122e8	2543	ok	mmc_release_card
+0x12308	2552	ok	mmc_bus_uevent
+0x12358	2568	ok	type_show
+0x123c8	2593	ok	mmc_register_bus
+0x123d8	2600	ok	mmc_unregister_bus
+0x123e8	2607	ok	mmc_alloc_card
+0x12438	2627	ok	mmc_add_card
+0x12690	2769	ok	mmc_remove_card
+0x126f4	2797	ok	mmc_retune_timer
+0x12704	2806	ok	mmc_host_classdev_release
+0x12724	2814	ok	mmc_retune_timer_stop
+0x12730	2821	ok	mmc_of_parse
+0x12be8	3004	ok	mmc_free_host
+0x12bf4	3011	ok	mmc_alloc_host
+0x12d48	3066	ok	mmc_remove_host
+0x12d60	3075	ok	mmc_add_host
+0x12da4	3092	ok	mmc_retune_pause
+0x12ddc	3111	ok	mmc_retune_unpause
+0x12e0c	3128	ok	mmc_register_host_class
+0x12e24	3136	ok	mmc_unregister_host_class
+0x12e34	3143	ok	mmc_retune_enable
+0x12e64	3157	ok	mmc_retune_disable
+0x12ebc	3176	ok	mmc_retune_hold
+0x12ed8	3186	ok	mmc_retune_release
+0x12ef8	3197	ok	mmc_retune
+0x12f7c	3238	ok	add_quirk
+0x12f88	3245	ok	mmc_can_reset
+0x12f9c	3251	ok	FUN_00012f9c
+0x12fd4	3276	ok	mmc_alive
+0x12fe4	3283	ok	FUN_00012fe4
+0x13000	3296	ok	FUN_00013000
+0x13124	3353	ok	FUN_00013124
+0x1317c	3375	ok	mmc_resume
+0x1318c	3382	ok	mmc_dsr_show
+0x131cc	3396	ok	mmc_ocr_show
+0x131e8	3403	ok	mmc_rel_sectors_show
+0x13200	3410	ok	mmc_raw_rpmb_size_mult_show
+0x13218	3417	ok	mmc_enhanced_area_size_show
+0x13230	3424	ok	mmc_enhanced_area_offset_show
+0x13248	3431	ok	mmc_serial_show
+0x13264	3438	ok	mmc_prv_show
+0x1327c	3445	ok	mmc_oemid_show
+0x13298	3452	ok	mmc_name_show
+0x132b0	3459	ok	mmc_manfid_show
+0x132c8	3466	ok	mmc_hwrev_show
+0x132e0	3473	ok	mmc_ffu_capable_show
+0x132fc	3480	ok	mmc_preferred_erase_size_show
+0x13314	3487	ok	mmc_erase_size_show
+0x1332c	3494	ok	mmc_date_show
+0x13348	3502	ok	mmc_csd_show
+0x13378	3510	ok	mmc_cid_show
+0x133a8	3518	ok	FUN_000133a8
+0x133d8	3534	ok	FUN_000133d8
+0x135f8	3613	ok	FUN_000135f8
+0x14924	4543	ok	mmc_reset
+0x14990	4563	ok	FUN_00014990
+0x14b80	4695	ok	mmc_remove
+0x14ba0	4714	ok	mmc_runtime_suspend
+0x14bd8	4734	ok	mmc_suspend
+0x14c08	4748	ok	mmc_detect
+0x14c54	4777	ok	mmc_fwrev_show
+0x14c88	4788	ok	FUN_00014c88
+0x14cec	4816	ok	mmc_shutdown
+0x14d20	4829	ok	mmc_runtime_resume
+0x14d50	4846	ok	mmc_hs200_to_hs400
+0x14d58	4853	ok	mmc_hs400_to_hs200
+0x14e3c	4888	ok	mmc_attach_mmc
+0x14f28	4944	ok	FUN_00014f28
+0x14fb8	4993	ok	FUN_00014fb8
+0x15134	5094	ok	mmc_send_tuning
+0x15220	5164	ok	FUN_00015220
+0x15260	5240	ok	FUN_00015260
+0x152b0	5293	ok	FUN_000152b0
+0x152e8	5315	ok	mmc_get_ext_csd
+0x15358	5345	ok	mmc_send_status
+0x153a4	5373	ok	mmc_select_card
+0x153b4	5387	ok	mmc_deselect_cards
+0x153c0	5394	ok	mmc_set_dsr
+0x153f0	5408	ok	mmc_go_idle
+0x1548c	5437	ok	mmc_send_op_cond
+0x1550c	5488	ok	mmc_all_send_cid
+0x15558	5521	ok	mmc_set_relative_addr
+0x1558c	5542	ok	mmc_send_csd
+0x1560c	5577	ok	mmc_send_cid
+0x15694	5615	ok	mmc_spi_read_ocr
+0x156d4	5638	ok	mmc_spi_set_crc
+0x1570c	5658	ok	mmc_switch_status_error
+0x1572c	5676	ok	__mmc_switch
+0x159a4	5833	ok	mmc_switch
+0x159c0	5840	ok	mmc_bus_test
+0x159f8	5865	ok	mmc_send_hpi_cmd
+0x15a88	5910	ok	mmc_can_ext_csd
+0x15a98	5927	ok	mmc_dsr_show
+0x15ad8	5941	ok	mmc_ocr_show
+0x15af4	5948	ok	mmc_serial_show
+0x15b10	5955	ok	mmc_oemid_show
+0x15b2c	5962	ok	mmc_name_show
+0x15b44	5969	ok	mmc_manfid_show
+0x15b5c	5976	ok	mmc_hwrev_show
+0x15b74	5983	ok	mmc_fwrev_show
+0x15b8c	5990	ok	mmc_preferred_erase_size_show
+0x15ba4	5997	ok	mmc_erase_size_show
+0x15bbc	6004	ok	mmc_date_show
+0x15bd8	6012	ok	mmc_ssr_show
+0x15c48	6025	ok	mmc_scr_show
+0x15c68	6032	ok	mmc_csd_show
+0x15c98	6040	ok	mmc_cid_show
+0x15cc8	6048	ok	mmc_sd_alive
+0x15cd8	6055	ok	mmc_sd_resume
+0x15cec	6062	ok	mmc_sd_remove
+0x15d0c	6081	ok	FUN_00015d0c
+0x15d68	6111	ok	mmc_sd_runtime_suspend
+0x15d9c	6130	ok	mmc_sd_suspend
+0x15dc8	6144	ok	mmc_sd_detect
+0x15e14	6173	ok	mmc_decode_cid
+0x15e78	6200	ok	mmc_sd_switch_hs
+0x15f28	6245	ok	mmc_sd_get_cid
+0x16044	6331	ok	mmc_sd_get_csd
+0x16238	6422	ok	mmc_sd_setup_card
+0x16564	6611	ok	FUN_00016564
+0x16a7c	6902	ok	mmc_sd_reset
+0x16a9c	6910	ok	mmc_sd_runtime_resume
+0x16b1c	6949	ok	mmc_sd_get_max_clock
+0x16b34	6963	ok	mmc_attach_sd
+0x16c1c	7021	ok	mmc_app_cmd
+0x16c7c	7055	ok	mmc_wait_for_app_cmd
+0x16d04	7104	ok	mmc_app_set_bus_width
+0x16d44	7127	ok	mmc_send_app_op_cond
+0x16dd8	7185	ok	mmc_send_if_cond
+0x16e34	7216	ok	mmc_send_relative_addr
+0x16e6c	7242	ok	mmc_app_send_scr
+0x16f3c	7311	ok	mmc_sd_switch
+0x16fdc	7359	ok	mmc_app_sd_status
+0x17070	7409	ok	mmc_sdio_pre_suspend
+0x170cc	7449	ok	mmc_sdio_alive
+0x170d8	7456	ok	mmc_sdio_runtime_suspend
+0x170f4	7465	ok	mmc_sdio_suspend
+0x171b8	7506	ok	FUN_000171b8
+0x17244	7538	ok	FUN_00017244
+0x172a4	7563	ok	FUN_000172a4
+0x17318	7590	ok	FUN_00017318
+0x17af8	7970	ok	mmc_sdio_power_restore
+0x17b88	8005	ok	mmc_sdio_reset
+0x17ba0	8013	ok	mmc_sdio_runtime_resume
+0x17bcc	8026	ok	mmc_sdio_resume
+0x17cec	8095	ok	sdio_reset_comm
+0x17d5c	8128	ok	mmc_sdio_remove
+0x17da8	8162	ok	mmc_sdio_detect
+0x17e54	8213	ok	mmc_attach_sdio
+0x180b8	8357	ok	FUN_000180b8
+0x18168	8405	ok	mmc_send_io_op_cond
+0x181e8	8438	ok	mmc_io_rw_direct
+0x18200	8445	ok	mmc_io_rw_extended
+0x183e4	8593	ok	sdio_reset
+0x18420	8610	ok	FUN_00018420
+0x18484	8633	ok	sdio_bus_match
+0x18498	8642	ok	sdio_bus_remove
+0x18544	8680	ok	sdio_bus_probe
+0x18608	8726	ok	sdio_bus_uevent
+0x18664	8743	ok	modalias_show
+0x1868c	8751	ok	device_show
+0x186a8	8758	ok	vendor_show
+0x186c4	8765	ok	class_show
+0x186e0	8772	ok	sdio_register_driver
+0x186fc	8781	ok	sdio_unregister_driver
+0x18714	8789	ok	sdio_release_func
+0x1873c	8799	ok	sdio_register_bus
+0x1874c	8806	ok	sdio_unregister_bus
+0x1875c	8813	ok	sdio_alloc_func
+0x187c8	8843	ok	sdio_add_func
+0x18820	8865	ok	sdio_remove_func
+0x18840	8876	ok	cistpl_manfid
+0x18864	8892	ok	cistpl_funce_common
+0x188a4	8905	ok	FUN_000188a4
+0x18928	8943	ok	cistpl_funce
+0x18958	8955	ok	FUN_00018958
+0x18b48	9065	ok	cistpl_vers_1
+0x18be4	9125	ok	cistpl_funce_func
+0x18c64	9158	ok	sdio_read_common_cis
+0x18c70	9166	ok	sdio_free_common_cis
+0x18c90	9182	ok	sdio_read_func_cis
+0x18ccc	9196	ok	sdio_free_func_cis
+0x18d04	9217	ok	sdio_get_host_pm_caps
+0x18d10	9229	ok	sdio_set_host_pm_flags
+0x18d34	9244	ok	sdio_claim_host
+0x18d54	9255	ok	sdio_release_host
+0x18d74	9266	ok	sdio_disable_func
+0x18dc8	9288	ok	sdio_set_block_size
+0x18e3c	9319	ok	sdio_readb
+0x18e98	9346	ok	sdio_writeb_readb
+0x18ec8	9362	ok	sdio_f0_readb
+0x18f20	9389	ok	sdio_enable_func
+0x18fcc	9420	ok	sdio_align_size
+0x19124	9531	ok	FUN_00019124
+0x192c0	9654	ok	sdio_memcpy_fromio
+0x192d8	9661	ok	sdio_readw
+0x19330	9683	ok	sdio_readl
+0x19388	9705	ok	sdio_memcpy_toio
+0x193a4	9712	ok	sdio_writew
+0x193cc	9725	ok	sdio_writel
+0x193f4	9738	ok	sdio_readsb
+0x1940c	9745	ok	sdio_writesb
+0x19424	9752	ok	sdio_writeb
+0x19454	9768	ok	sdio_f0_writeb
+0x19494	9788	ok	FUN_00019494
+0x19580	9851	ok	sdio_run_irqs
+0x195a0	9861	ok	sdio_irq_thread
+0x19680	9919	ok	FUN_00019680
+0x196c4	9946	ok	sdio_claim_irq
+0x197dc	10017	ok	sdio_release_irq
+0x198a4	10080	ok	add_quirk
+0x198b0	10087	ok	mmc_fixup_device
+0x19980	10144	ok	mmc_gpio_get_ro
+0x199bc	10170	ok	mmc_gpio_get_cd
+0x199f8	10195	ok	mmc_gpio_request_ro
+0x19a2c	10216	ok	mmc_gpiod_request_cd_irq
+0x19aa8	10259	ok	mmc_gpio_cd_irqt
+0x19abc	10267	ok	mmc_gpio_set_cd_isr
+0x19ae0	10282	ok	mmc_gpio_request_cd
+0x19b20	10307	ok	mmc_gpiod_request_cd
+0x19b78	10336	ok	mmc_gpiod_request_ro
+0x19bd0	10365	ok	mmc_gpio_alloc
+0x19c48	10402	ok	mmc_clock_opt_get
+0x19c54	10410	ok	mmc_clock_fops_open
+0x19c7c	10417	ok	mmc_dbg_card_status_fops_open
+0x19ca0	10424	ok	mmc_clock_opt_set
+0x19cec	10444	ok	mmc_ios_open
+0x19d04	10451	ok	mmc_ios_show
+0x19f5c	10569	ok	mmc_ext_csd_release
+0x19f68	10576	ok	mmc_ext_csd_open
+0x1a010	10623	ok	mmc_ext_csd_read
+0x1a02c	10630	ok	mmc_dbg_card_status_get
+0x1a058	10646	ok	mmc_add_host_debugfs
+0x1a0d4	10675	ok	mmc_remove_host_debugfs
+0x1a0e0	10682	ok	mmc_add_card_debugfs
+0x1a194	10718	ok	mmc_remove_card_debugfs
+0x1a1a0	10725	ok	init_module
+0x1a1c6	10745	ok	cleanup_module
+0x21000		external	<EXTERNAL>::add_uevent_var
+0x21004		external	<EXTERNAL>::gpiod_get_value_cansleep
+0x21008		external	<EXTERNAL>::strcpy
+0x2100c		external	<EXTERNAL>::completion_done
+0x21010		external	<EXTERNAL>::device_property_present
+0x21018		external	<EXTERNAL>::simple_attr_open
+0x2101c		external	<EXTERNAL>::devm_request_threaded_irq
+0x21020		external	<EXTERNAL>::devm_kmalloc
+0x21024		external	<EXTERNAL>::ida_get_new_above
+0x21028		external	<EXTERNAL>::__msecs_to_jiffies
+0x2102c		external	<EXTERNAL>::dev_set_name
+0x21030		external	<EXTERNAL>::snprintf
+0x21034		external	<EXTERNAL>::complete
+0x2103c		external	<EXTERNAL>::sg_free_table
+0x21040		external	<EXTERNAL>::dev_warn
+0x21044		external	<EXTERNAL>::finish_wait
+0x21048		external	<EXTERNAL>::dev_fwnode
+0x2104c		external	<EXTERNAL>::device_initialize
+0x21050		external	<EXTERNAL>::ida_pre_get
+0x21054		external	<EXTERNAL>::gpiod_to_irq
+0x21058		external	<EXTERNAL>::memcpy
+0x2105c		external	<EXTERNAL>::kfree
+0x21060		external	<EXTERNAL>::ida_remove
+0x21064		external	<EXTERNAL>::sg_init_one
+0x2106c		external	<EXTERNAL>::add_wait_queue
+0x21070		external	<EXTERNAL>::dev_pm_domain_attach
+0x21074		external	<EXTERNAL>::prepare_to_wait_event
+0x21078		external	<EXTERNAL>::kthread_should_stop
+0x2107c		external	<EXTERNAL>::__wake_up
+0x21080		external	<EXTERNAL>::sched_setscheduler
+0x21084		external	<EXTERNAL>::get_device
+0x21088		external	<EXTERNAL>::wake_up_process
+0x21090		external	<EXTERNAL>::__pm_runtime_set_status
+0x21094		external	<EXTERNAL>::___ratelimit
+0x21098		external	<EXTERNAL>::schedule
+0x2109c		external	<EXTERNAL>::schedule_timeout
+0x210a0		external	<EXTERNAL>::queue_delayed_work_on
+0x210a4		external	<EXTERNAL>::put_device
+0x210a8		external	<EXTERNAL>::pm_runtime_enable
+0x210ac		external	<EXTERNAL>::device_property_read_u32_array
+0x210b0		external	<EXTERNAL>::kmem_cache_alloc
+0x210b4		external	<EXTERNAL>::_dev_info
+0x210b8		external	<EXTERNAL>::gpiod_set_debounce
+0x210bc		external	<EXTERNAL>::dev_pm_domain_detach
+0x210c0		external	<EXTERNAL>::gpiod_get_raw_value_cansleep
+0x210c8		external	<EXTERNAL>::sg_alloc_table
+0x210cc		external	<EXTERNAL>::init_wait_entry
+0x210d0		external	<EXTERNAL>::devm_gpio_request_one
+0x210d4		external	<EXTERNAL>::bus_unregister
+0x210d8		external	<EXTERNAL>::__class_register
+0x210e0		external	<EXTERNAL>::device_add
+0x210ec		external	<EXTERNAL>::mod_timer
+0x210f0		external	<EXTERNAL>::warn_slowpath_null
+0x210f4		external	<EXTERNAL>::strncmp
+0x210f8		external	<EXTERNAL>::_cond_resched
+0x210fc		external	<EXTERNAL>::driver_unregister
+0x21100		external	<EXTERNAL>::devm_gpiod_get_index
+0x21104		external	<EXTERNAL>::class_unregister
+0x21108		external	<EXTERNAL>::memcmp
+0x2110c		external	<EXTERNAL>::kthread_stop
+0x21110		external	<EXTERNAL>::printk
+0x21114		external	<EXTERNAL>::jiffies_to_msecs
+0x21118		external	<EXTERNAL>::dev_err
+0x2111c		external	<EXTERNAL>::device_del
+0x21124		external	<EXTERNAL>::cancel_delayed_work
+0x21128		external	<EXTERNAL>::memset
+0x2112c		external	<EXTERNAL>::__memzero
+0x21130		external	<EXTERNAL>::wait_for_completion
+0x21134		external	<EXTERNAL>::__aeabi_uidiv
+0x2113c		external	<EXTERNAL>::__init_waitqueue_head
+0x21140		external	<EXTERNAL>::complete_all
+0x2114c		external	<EXTERNAL>::kthread_create_on_node
+0x21154		external	<EXTERNAL>::debugfs_remove_recursive
+0x21158		external	<EXTERNAL>::sprintf
+0x2115c		external	<EXTERNAL>::debugfs_create_file
+0x21160		external	<EXTERNAL>::gpiod_is_active_low
+0x21164		external	<EXTERNAL>::__pm_runtime_resume
+0x21168		external	<EXTERNAL>::debugfs_create_x32
+0x2116c		external	<EXTERNAL>::cancel_delayed_work_sync
+0x21170		external	<EXTERNAL>::init_timer_key
+0x21178		external	<EXTERNAL>::sg_next
+0x2117c		external	<EXTERNAL>::seq_printf
+0x21184		external	<EXTERNAL>::gpio_to_desc
+0x21188		external	<EXTERNAL>::__aeabi_uidivmod
+0x2118c		external	<EXTERNAL>::remove_wait_queue
+0x21194		external	<EXTERNAL>::__pm_runtime_suspend
+0x21198		external	<EXTERNAL>::strlen
+0x2119c		external	<EXTERNAL>::del_timer
+0x211a4		external	<EXTERNAL>::single_open
+0x211a8		external	<EXTERNAL>::__pm_runtime_disable
+0x211b0		external	<EXTERNAL>::debugfs_create_dir
+0x211b8		external	<EXTERNAL>::simple_read_from_buffer
+0x211bc		external	<EXTERNAL>::driver_register
+0x211c0		external	<EXTERNAL>::__pm_runtime_idle
+0x211c4		external	<EXTERNAL>::msleep
+0x211c8		external	<EXTERNAL>::__kmalloc
+0x211d0		external	<EXTERNAL>::bus_register
+0x211d4		external	<EXTERNAL>::disable_irq

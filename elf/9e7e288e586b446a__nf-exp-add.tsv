@@ -1,0 +1,43 @@
+address	line	status	symbol
+0x10a18	1	ok	_DT_INIT
+0x10a38	8	ok	<EXTERNAL>::nl_cli_exp_parse_id
+0x10a44	15	ok	<EXTERNAL>::abort
+0x10a50	22	ok	<EXTERNAL>::nl_cli_fatal
+0x10a5c	29	ok	<EXTERNAL>::__libc_start_main
+0x10a74	36	ok	<EXTERNAL>::nl_cli_exp_parse_family
+0x10a80	43	ok	<EXTERNAL>::nl_cli_exp_parse_helper_name
+0x111d0	50	ok	entry
+0x11200	61	ok	FUN_00011200
+0x11224	68	ok	FUN_00011224
+0x11248	74	ok	FUN_00011248
+0x11274	80	ok	_FINI_0
+0x1128c	90	ok	_INIT_0
+0x11290	96	ok	FUN_00011290
+0x112d4	113	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x2300c		external	<EXTERNAL>::nfnl_exp_set_family
+0x23010		external	<EXTERNAL>::nl_geterror
+0x23014		external	<EXTERNAL>::nl_cli_exp_parse_nat_dir
+0x23018		external	<EXTERNAL>::nl_cli_exp_parse_id
+0x2301c		external	<EXTERNAL>::nl_cli_exp_parse_timeout
+0x23020		external	<EXTERNAL>::nfnl_exp_add
+0x23024		external	<EXTERNAL>::nl_cli_exp_parse_dst_port
+0x23028		external	<EXTERNAL>::nl_cli_exp_parse_helper_name
+0x2302c		external	<EXTERNAL>::nl_object_dump
+0x23030		external	<EXTERNAL>::abort
+0x23034		external	<EXTERNAL>::exit
+0x23038		external	<EXTERNAL>::__libc_start_main
+0x2303c		external	<EXTERNAL>::nl_cli_alloc_socket
+0x23040		external	<EXTERNAL>::nl_cli_exp_parse_src_port
+0x23044		external	<EXTERNAL>::getopt_long
+0x23048		external	<EXTERNAL>::nl_cli_connect
+0x2304c		external	<EXTERNAL>::nl_cli_exp_alloc
+0x23050		external	<EXTERNAL>::nl_cli_print_version
+0x23054		external	<EXTERNAL>::nl_cli_exp_parse_l4protonum
+0x23058		external	<EXTERNAL>::puts
+0x2305c		external	<EXTERNAL>::nl_cli_exp_parse_family
+0x23060		external	<EXTERNAL>::nl_cli_exp_parse_src
+0x23064		external	<EXTERNAL>::nl_cli_exp_parse_dst
+0x23068		external	<EXTERNAL>::nl_cli_fatal
+0x2306c		external	<EXTERNAL>::printf
+0x23070		external	<EXTERNAL>::nl_cli_exp_parse_flags

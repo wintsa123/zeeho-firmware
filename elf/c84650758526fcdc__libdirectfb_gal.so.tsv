@@ -1,0 +1,262 @@
+address	line	status	symbol
+0x11f84	1	ok	_DT_INIT
+0x11fa4	8	ok	libGAL.so::gco2D_SetGenericTarget
+0x11fb0	15	ok	gal_mod
+0x11fbc	22	ok	<EXTERNAL>::strstr
+0x11fc8	31	ok	<EXTERNAL>::dfb_surface_pool_destroy
+0x11fd8	38	ok	<EXTERNAL>::fusion_call_init
+0x11fe4	45	ok	<EXTERNAL>::raise
+0x11ff0	54	ok	libGAL.so::gco2D_LoadPalette
+0x11ffc	61	ok	libGAL.so::gco2D_SetClipping
+0x12008	68	ok	libGAL.so::gco2D_BatchBlit
+0x12014	75	ok	gal_config_read
+0x12020	82	ok	<EXTERNAL>::strcmp
+0x1202c	91	ok	<EXTERNAL>::__cxa_finalize
+0x12038	98	ok	libGAL.so::gcoHAL_GetHardwareType
+0x12044	105	ok	libGAL.so::gcoOS_Construct
+0x12050	112	ok	<EXTERNAL>::direct_hash_create
+0x1205c	119	ok	<EXTERNAL>::dfb_core_is_master
+0x12068	126	ok	<EXTERNAL>::fopen
+0x12074	135	ok	libGAL.so::gco2D_Blit
+0x12080	142	ok	<EXTERNAL>::dfb_surface_pool_initialize
+0x1208c	149	ok	galStretchBlitDstNoAlpha
+0x12098	156	ok	libGAL.so::gcoSURF_Lock
+0x120a4	163	ok	gal_is_source_format
+0x120b0	170	ok	checkConvert_valid_rectangle
+0x120bc	177	ok	<EXTERNAL>::direct_hash_iterate
+0x120c8	184	ok	libGAL.so::gco2D_Flush
+0x120d4	191	ok	<EXTERNAL>::fgets
+0x120e0	200	ok	libGAL.so::gco2D_SetTarget
+0x120ec	207	ok	libGAL.so::gco2D_FilterBlit
+0x120f8	214	ok	<EXTERNAL>::dfb_core_world
+0x12104	221	ok	libGAL.so::gcsRECT_Height
+0x12110	228	ok	gal_config_init
+0x1211c	235	ok	libGAL.so::gcoSURF_Unlock
+0x12128	242	ok	libGAL.so::gcoSURF_Construct
+0x12134	249	ok	<EXTERNAL>::direct_free
+0x12140	256	ok	<EXTERNAL>::dfb_gfxcard_get_driver_data
+0x1214c	263	ok	libGAL.so::gco2D_UnSet2DEngine
+0x12158	270	ok	libGAL.so::gco2D_SetSourceGlobalColorAdvanced
+0x12164	277	ok	libGAL.so::gco2D_DisableAlphaBlend
+0x12170	284	ok	libGAL.so::gco2D_Clear
+0x1217c	291	ok	libGAL.so::gcoHAL_MapUserMemory
+0x12188	298	ok	libGAL.so::gcoHAL_Destroy
+0x12194	305	ok	libGAL.so::gco2D_SetKernelSize
+0x121a0	312	ok	libGAL.so::gco2D_SetROP
+0x121ac	319	ok	libGAL.so::gco2D_SetPixelMultiplyModeAdvanced
+0x121b8	326	ok	libGAL.so::gco2D_SetColorSource
+0x121c4	333	ok	<EXTERNAL>::direct_messages_error
+0x121d0	340	ok	<EXTERNAL>::direct_messages_bug
+0x121dc	347	ok	libGAL.so::gco2D_Destroy
+0x121e8	354	ok	libGAL.so::gco2D_QueryU32
+0x121f4	361	ok	libGAL.so::gcoHAL_SetHardwareType
+0x12200	368	ok	libGAL.so::gcoOS_Destroy
+0x1220c	375	ok	libGAL.so::gco2D_SetBitBlitMirror
+0x12218	382	ok	libGAL.so::gcoOS_GetBaseAddress
+0x12224	389	ok	libGAL.so::gco2D_SetColorSourceAdvanced
+0x12230	396	ok	checkConvert_valid_line
+0x1223c	403	ok	<EXTERNAL>::getenv
+0x12258	412	ok	libGAL.so::gco2D_StretchBlit
+0x12264	419	ok	libGAL.so::gcoSURF_MapUserSurface
+0x12270	426	ok	<EXTERNAL>::fusion_id
+0x1227c	433	ok	scanConvertTriangle
+0x12288	440	ok	<EXTERNAL>::fusion_call_destroy
+0x122a0	447	ok	gal_config_set
+0x122b0	454	ok	libGAL.so::gcoSURF_GetAlignedSize
+0x122bc	461	ok	gal_get_stretch_factors
+0x122c8	468	ok	libGAL.so::gco2D_SetStretchFactors
+0x122d4	475	ok	gal_config_accelerated
+0x122e0	482	ok	libGAL.so::gco2D_SetSourceColorKeyAdvanced
+0x122ec	489	ok	<EXTERNAL>::strchr
+0x122f8	498	ok	libGAL.so::gco2D_Commit
+0x12304	505	ok	gal_pixel_to_color_wo_expantion
+0x12310	512	ok	<EXTERNAL>::memset
+0x1231c	521	ok	<EXTERNAL>::strncpy
+0x12328	530	ok	libGAL.so::gco2D_Set2DEngine
+0x12334	537	ok	scanConvertTrapezoid
+0x12340	544	ok	libGAL.so::gcoHAL_Commit
+0x1234c	551	ok	_Blit
+0x12358	558	ok	libGAL.so::gcoHAL_IsFeatureAvailable
+0x12364	565	ok	libGAL.so::gcoHAL_QueryChipIdentity
+0x12370	572	ok	<EXTERNAL>::dfb_surface_pool_join
+0x1237c	579	ok	libGAL.so::gco2D_ColorLine
+0x12388	586	ok	<EXTERNAL>::fclose
+0x12394	595	ok	<EXTERNAL>::direct_trim
+0x123a0	602	ok	libGAL.so::gco2D_SetCurrentSourceIndex
+0x123ac	609	ok	<EXTERNAL>::fusion_call_execute
+0x123b8	616	ok	<EXTERNAL>::direct_hash_lookup
+0x123c4	623	ok	scanConvertEdges
+0x123d0	630	ok	gal_is_dest_format
+0x123dc	637	ok	<EXTERNAL>::dfb_pixel_from_color
+0x123e8	644	ok	libGAL.so::gco2D_Construct
+0x123f4	651	ok	_Line
+0x12400	658	ok	libGAL.so::gco2D_SetTargetColorKeyAdvanced
+0x1240c	665	ok	<EXTERNAL>::direct_hash_destroy
+0x12418	672	ok	libGAL.so::gco2D_SetTransparencyAdvanced
+0x12424	679	ok	libGAL.so::gcsRECT_Width
+0x12430	686	ok	libGAL.so::gco2D_MultiSourceBlit
+0x1243c	693	ok	libGAL.so::gco2D_LoadSolidBrush
+0x12448	700	ok	libGAL.so::gcoHAL_Construct
+0x12454	707	ok	_FillRectangles
+0x12460	714	ok	libGAL.so::gco2D_EnableAlphaBlend
+0x1247c	721	ok	libGAL.so::gcoHAL_UnmapUserMemory
+0x12488	728	ok	libGAL.so::gco2D_EnableAlphaBlendAdvanced
+0x12494	735	ok	<EXTERNAL>::direct_hash_insert
+0x124a0	742	ok	gal_native_format2bpp
+0x124ac	749	ok	<EXTERNAL>::direct_calloc
+0x124b8	756	ok	gal_is_yuv_format
+0x124c4	763	ok	<EXTERNAL>::direct_messages_info
+0x124d0	770	ok	<EXTERNAL>::direct_messages_warn
+0x124dc	777	ok	libGAL.so::gco2D_SetSource
+0x124e8	784	ok	gal_get_native_format
+0x124f4	791	ok	gal_get_kernel_size
+0x12500	798	ok	_FlushPendingPrimitives
+0x1250c	805	ok	libGAL.so::gcoSURF_Destroy
+0x12518	812	ok	directfb_gal_dtor
+0x12534	819	ok	directfb_gal_ctor
+0x12560	826	ok	FUN_00012560
+0x12584	833	ok	FUN_00012584
+0x125b0	839	ok	FUN_000125b0
+0x125e4	845	ok	_FINI_0
+0x12624	856	ok	_INIT_0
+0x12628	862	ok	_Line
+0x1269c	878	ok	galStretchBlitDstNoAlpha
+0x12a00	1019	ok	_Blit
+0x12a9c	1044	ok	_FillRectangles
+0x12ba8	1085	ok	_FlushPendingPrimitives
+0x12c40	1123	ok	galBlit
+0x13214	1382	ok	galBlit2
+0x137c0	1646	ok	galFillRectangle
+0x13934	1710	ok	galStretchBlit
+0x13c5c	1866	ok	galFillTriangle
+0x13e40	1950	ok	galFillTrapezoid
+0x14054	2037	ok	galBatchFill
+0x14290	2121	ok	galDrawRectangle
+0x145f8	2330	ok	galDrawLine
+0x14868	2455	ok	FUN_00014868
+0x1492c	2503	ok	galCheckState
+0x14b0c	2625	ok	galSetState
+0x163e4	4021	ok	gal_is_source_format
+0x164e8	4055	ok	gal_is_dest_format
+0x165a8	4079	ok	gal_is_yuv_format
+0x16610	4103	ok	gal_get_native_format
+0x167f4	4200	ok	gal_native_format2bpp
+0x16880	4238	ok	gal_rect_union
+0x168e8	4296	ok	gal_pixel_to_color_wo_expantion
+0x16a6c	4393	ok	gal_get_kernel_size
+0x16b18	4435	ok	scanConvertEdges
+0x16c18	4503	ok	gal_mod
+0x16c20	4512	ok	scanConvertTriangle
+0x16da8	4633	ok	scanConvertTrapezoid
+0x16e08	4672	ok	gal_get_stretch_factors
+0x16e94	4721	ok	checkConvert_valid_rectangle
+0x17060	4850	ok	checkConvert_valid_line
+0x1731c	5026	ok	FUN_0001731c
+0x17368	5056	ok	FUN_00017368
+0x173c8	5076	ok	FUN_000173c8
+0x17558	5180	ok	FUN_00017558
+0x1758c	5191	ok	FUN_0001758c
+0x17614	5215	ok	gal_config_set
+0x177d4	5261	ok	gal_config_read
+0x1781c	5324	ok	gal_config_init
+0x17c58	5663	ok	gal_config_accelerated
+0x17eec	5712	ok	FUN_00017eec
+0x17f88	5743	ok	FUN_00017f88
+0x181c4	5858	ok	FUN_000181c4
+0x18600	6064	ok	FUN_00018600
+0x18878	6090	ok	FUN_00018878
+0x18b34	6139	ok	_DT_FINI
+0x2f000		external	libGAL.so::gco2D_SetGenericTarget
+0x2f004		external	<EXTERNAL>::strstr
+0x2f008		external	<EXTERNAL>::dfb_surface_pool_destroy
+0x2f00c		external	<EXTERNAL>::fusion_call_init
+0x2f010		external	<EXTERNAL>::raise
+0x2f014		external	libGAL.so::gco2D_LoadPalette
+0x2f018		external	libGAL.so::gco2D_SetClipping
+0x2f01c		external	libGAL.so::gco2D_BatchBlit
+0x2f020		external	<EXTERNAL>::strcmp
+0x2f024		external	<EXTERNAL>::__cxa_finalize
+0x2f028		external	libGAL.so::gcoHAL_GetHardwareType
+0x2f02c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2f030		external	libGAL.so::gcoOS_Construct
+0x2f034		external	<EXTERNAL>::direct_hash_create
+0x2f038		external	<EXTERNAL>::dfb_core_is_master
+0x2f03c		external	<EXTERNAL>::fopen
+0x2f040		external	libGAL.so::gco2D_Blit
+0x2f044		external	<EXTERNAL>::dfb_surface_pool_initialize
+0x2f048		external	libGAL.so::gcoSURF_Lock
+0x2f04c		external	<EXTERNAL>::direct_hash_iterate
+0x2f050		external	libGAL.so::gco2D_Flush
+0x2f054		external	<EXTERNAL>::fgets
+0x2f058		external	libGAL.so::gco2D_SetTarget
+0x2f05c		external	libGAL.so::gco2D_FilterBlit
+0x2f060		external	<EXTERNAL>::dfb_core_world
+0x2f064		external	libGAL.so::gcsRECT_Height
+0x2f068		external	libGAL.so::gcoSURF_Unlock
+0x2f06c		external	libGAL.so::gcoSURF_Construct
+0x2f070		external	<EXTERNAL>::direct_free
+0x2f074		external	<EXTERNAL>::dfb_gfxcard_get_driver_data
+0x2f078		external	libGAL.so::gco2D_UnSet2DEngine
+0x2f07c		external	libGAL.so::gco2D_SetSourceGlobalColorAdvanced
+0x2f080		external	libGAL.so::gco2D_DisableAlphaBlend
+0x2f084		external	libGAL.so::gco2D_Clear
+0x2f088		external	libGAL.so::gcoHAL_MapUserMemory
+0x2f08c		external	libGAL.so::gcoHAL_Destroy
+0x2f090		external	libGAL.so::gco2D_SetKernelSize
+0x2f094		external	libGAL.so::gco2D_SetROP
+0x2f098		external	libGAL.so::gco2D_SetPixelMultiplyModeAdvanced
+0x2f09c		external	libGAL.so::gco2D_SetColorSource
+0x2f0a0		external	<EXTERNAL>::direct_messages_error
+0x2f0a4		external	<EXTERNAL>::direct_messages_bug
+0x2f0a8		external	libGAL.so::gco2D_Destroy
+0x2f0ac		external	libGAL.so::gco2D_QueryU32
+0x2f0b0		external	libGAL.so::gcoHAL_SetHardwareType
+0x2f0b4		external	libGAL.so::gcoOS_Destroy
+0x2f0b8		external	libGAL.so::gco2D_SetBitBlitMirror
+0x2f0bc		external	libGAL.so::gcoOS_GetBaseAddress
+0x2f0c0		external	libGAL.so::gco2D_SetColorSourceAdvanced
+0x2f0c4		external	<EXTERNAL>::getenv
+0x2f0cc		external	<EXTERNAL>::direct_modules_unregister
+0x2f0d0		external	libGAL.so::gco2D_StretchBlit
+0x2f0d4		external	libGAL.so::gcoSURF_MapUserSurface
+0x2f0d8		external	<EXTERNAL>::fusion_id
+0x2f0dc		external	<EXTERNAL>::fusion_call_destroy
+0x2f0e0		external	<EXTERNAL>::__gmon_start__
+0x2f0e4		external	libGAL.so::gcoSURF_GetAlignedSize
+0x2f0e8		external	libGAL.so::gco2D_SetStretchFactors
+0x2f0ec		external	libGAL.so::gco2D_SetSourceColorKeyAdvanced
+0x2f0f0		external	<EXTERNAL>::strchr
+0x2f0f4		external	libGAL.so::gco2D_Commit
+0x2f0f8		external	<EXTERNAL>::memset
+0x2f0fc		external	<EXTERNAL>::strncpy
+0x2f100		external	libGAL.so::gco2D_Set2DEngine
+0x2f104		external	libGAL.so::gcoHAL_Commit
+0x2f108		external	libGAL.so::gcoHAL_IsFeatureAvailable
+0x2f10c		external	libGAL.so::gcoHAL_QueryChipIdentity
+0x2f114		external	<EXTERNAL>::dfb_surface_pool_join
+0x2f118		external	libGAL.so::gco2D_ColorLine
+0x2f11c		external	<EXTERNAL>::fclose
+0x2f120		external	<EXTERNAL>::direct_trim
+0x2f124		external	libGAL.so::gco2D_SetCurrentSourceIndex
+0x2f128		external	<EXTERNAL>::fusion_call_execute
+0x2f12c		external	<EXTERNAL>::direct_hash_lookup
+0x2f130		external	<EXTERNAL>::dfb_pixel_from_color
+0x2f134		external	libGAL.so::gco2D_Construct
+0x2f138		external	libGAL.so::gco2D_SetTargetColorKeyAdvanced
+0x2f13c		external	<EXTERNAL>::direct_hash_destroy
+0x2f140		external	libGAL.so::gco2D_SetTransparencyAdvanced
+0x2f144		external	libGAL.so::gcsRECT_Width
+0x2f148		external	libGAL.so::gco2D_MultiSourceBlit
+0x2f14c		external	libGAL.so::gco2D_LoadSolidBrush
+0x2f150		external	libGAL.so::gcoHAL_Construct
+0x2f154		external	libGAL.so::gco2D_EnableAlphaBlend
+0x2f158		external	<EXTERNAL>::direct_modules_register
+0x2f15c		external	libGAL.so::gcoHAL_UnmapUserMemory
+0x2f160		external	libGAL.so::gco2D_EnableAlphaBlendAdvanced
+0x2f164		external	<EXTERNAL>::direct_hash_insert
+0x2f168		external	<EXTERNAL>::direct_calloc
+0x2f16c		external	<EXTERNAL>::direct_messages_info
+0x2f170		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2f174		external	<EXTERNAL>::direct_messages_warn
+0x2f178		external	libGAL.so::gco2D_SetSource
+0x2f17c		external	libGAL.so::gcoSURF_Destroy

@@ -1,0 +1,504 @@
+address	line	status	symbol
+0x170a8	1	ok	_DT_INIT
+0x170c8	8	ok	QList<QByteArray>::append
+0x170d4	15	ok	<EXTERNAL>::QIODevice::read
+0x170e0	22	ok	QList<QString>::append
+0x170ec	29	ok	<EXTERNAL>::QIODevice::open
+0x170f8	36	ok	<EXTERNAL>::QIODevice::~QIODevice
+0x17118	43	ok	<EXTERNAL>::QMetaObject::activate
+0x17138	50	ok	QMagicsoundAudioOutput::timerStop
+0x17154	57	ok	<EXTERNAL>::QTime::elapsed
+0x17160	64	ok	RingBuffer::readBytes
+0x1716c	71	ok	QMagicsoundAudioOutput::close
+0x17178	78	ok	QMagicsoundAudioDeviceInfo::QMagicsoundAudioDeviceInfo
+0x17184	85	ok	QMagicsoundAudioOutput::deviceReady
+0x17190	92	ok	<EXTERNAL>::QIODevice::write
+0x1719c	99	ok	<EXTERNAL>::QCoreApplication::processEvents
+0x171a8	106	ok	<EXTERNAL>::QAudioFormat::~QAudioFormat
+0x171b4	113	ok	OutputPrivate::~OutputPrivate
+0x171c0	120	ok	<EXTERNAL>::QThread::QThread
+0x171dc	127	ok	<EXTERNAL>::__cxa_rethrow
+0x171e8	134	ok	QDebug::~QDebug
+0x171f4	141	ok	<EXTERNAL>::QAudioFormat::setByteOrder
+0x17200	148	ok	QList<QAudioFormat::SampleType>::~QList
+0x1720c	155	ok	<EXTERNAL>::QMutex::QMutex
+0x17218	162	ok	<EXTERNAL>::__gxx_personality_v0
+0x17224	169	ok	<EXTERNAL>::QThread::quit
+0x17230	176	ok	<EXTERNAL>::QAudioFormat::codec
+0x1723c	183	ok	QMagicsoundAudioDeviceInfo::updateLists
+0x17248	190	ok	<EXTERNAL>::operator.delete[]
+0x17254	197	ok	QList<int>::QList
+0x17260	204	ok	<EXTERNAL>::operator.new[]
+0x1726c	213	ok	InputPrivate::InputPrivate
+0x17288	220	ok	QList<QString>::detach_helper_grow
+0x17294	227	ok	QMagicsoundAudioInput::open
+0x172a0	234	ok	QMagicsoundAudioInput::checkBytesReady
+0x172bc	241	ok	QMutexLocker::QMutexLocker
+0x172c8	248	ok	QList<QAudioFormat::Endian>::QList
+0x172d4	255	ok	<EXTERNAL>::QObject::disconnect
+0x172e0	262	ok	QMagicsoundPlugin::~QMagicsoundPlugin
+0x172ec	269	ok	<EXTERNAL>::QListData::detach
+0x172f8	276	ok	<EXTERNAL>::QTextStream::operator<<
+0x17308	283	ok	QMagicsoundAudioOutput::timerStart
+0x17314	290	ok	<EXTERNAL>::QAudioFormat::byteOrder
+0x17320	297	ok	<EXTERNAL>::QObject::moveToThread
+0x1732c	304	ok	<EXTERNAL>::QAbstractAudioInput::notify
+0x17338	311	ok	QMagicsoundAudioInput::setError
+0x17344	318	ok	RingBuffer::freeBytes
+0x17350	325	ok	<EXTERNAL>::QAudioFormat::setSampleSize
+0x1735c	332	ok	RingBuffer::RingBuffer
+0x1736c	339	ok	QMagicsoundAudioOutput::setState
+0x17378	346	ok	<EXTERNAL>::QMessageLogger::debug
+0x17384	353	ok	<EXTERNAL>::QAudioFormat::setChannelCount
+0x173a0	360	ok	<EXTERNAL>::operator.delete
+0x173ac	367	ok	QMagicsoundAudioOutput::write
+0x173b8	374	ok	QMagicsoundAudioInput::QMagicsoundAudioInput
+0x173c4	382	ok	<EXTERNAL>::__aeabi_atexit
+0x173d0	389	ok	QList<QByteArray>::~QList
+0x173ec	396	ok	<EXTERNAL>::QAbstractAudioDeviceInfo::qt_metacall
+0x173f0	403	ok	<EXTERNAL>::QAbstractAudioDeviceInfo::qt_metacall
+0x1740c	410	ok	<EXTERNAL>::QAudioFormat::channelCount
+0x17418	417	ok	QWeakPointer<QObject>::assign<QObject>
+0x17434	427	ok	<EXTERNAL>::QArrayData::deallocate
+0x17440	434	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x1744c	441	ok	<EXTERNAL>::audio::SPAudioRecord::create
+0x17458	449	ok	QList<int>::detach_helper_grow
+0x17464	456	ok	<EXTERNAL>::QIODevice::readyRead
+0x17468	463	ok	<EXTERNAL>::QIODevice::readyRead
+0x17474	470	ok	<EXTERNAL>::QAudioFormat::setSampleType
+0x17480	477	ok	QMagicsoundAudioInput::~QMagicsoundAudioInput
+0x1748c	484	ok	<EXTERNAL>::QAudioDeviceInfo::~QAudioDeviceInfo
+0x17498	491	ok	<EXTERNAL>::QAudioFormat::sampleType
+0x174b4	498	ok	<EXTERNAL>::audio::SPAudioRecord::destroy
+0x174c0	505	ok	<EXTERNAL>::QAudioDeviceInfo::isFormatSupported
+0x174cc	512	ok	<EXTERNAL>::QTimer::QTimer
+0x174d8	519	ok	<EXTERNAL>::std::terminate
+0x174e4	526	ok	QMagicsoundPlugin::QMagicsoundPlugin
+0x174f0	533	ok	QMagicsoundAudioDeviceInfo::~QMagicsoundAudioDeviceInfo
+0x174fc	541	ok	<EXTERNAL>::QString::chop
+0x17508	548	ok	QList<QAudioFormat::SampleType>::detach_helper_grow
+0x17514	557	ok	QtPrivate::RefCount::ref
+0x17520	564	ok	QList<QAudioFormat::Endian>::node_copy
+0x1752c	573	ok	<EXTERNAL>::QAbstractAudioOutput::notify
+0x17538	580	ok	<EXTERNAL>::qt_message_output
+0x17544	587	ok	RingBuffer::bytesOfDataInBuffer
+0x17550	594	ok	QList<QByteArray>::first
+0x1755c	601	ok	<EXTERNAL>::QString::fromLatin1_helper
+0x17568	608	ok	<EXTERNAL>::QThread::wait
+0x17574	615	ok	<EXTERNAL>::QTextStream::operator<<
+0x17580	622	ok	RingBuffer::resize
+0x1758c	629	ok	<EXTERNAL>::QIODevice::qt_metacall
+0x17590	636	ok	<EXTERNAL>::QIODevice::qt_metacall
+0x1759c	643	ok	<EXTERNAL>::operator<<
+0x175a8	650	ok	QList<QAudioFormat::SampleType>::node_copy
+0x175b4	659	ok	<EXTERNAL>::__aeabi_ldivmod
+0x175c0	666	ok	<EXTERNAL>::QAudioFormat::setSampleRate
+0x175cc	673	ok	<EXTERNAL>::QMutex::~QMutex
+0x175d8	680	ok	<EXTERNAL>::QAbstractAudioInput::qt_metacall
+0x175e4	687	ok	QList<QString>::~QList
+0x175f0	694	ok	<EXTERNAL>::QAudioFormat::QAudioFormat
+0x175fc	701	ok	<EXTERNAL>::__cxa_guard_acquire
+0x17608	708	ok	<EXTERNAL>::operator.delete
+0x17614	715	ok	InputPrivate::trigger
+0x17620	722	ok	<EXTERNAL>::QAbstractAudioOutput::qt_metacall
+0x1762c	729	ok	QList<int>::append
+0x17638	736	ok	<EXTERNAL>::QAudioFormat::isValid
+0x17644	743	ok	<EXTERNAL>::QTimer::stop
+0x17650	750	ok	<EXTERNAL>::operator.new
+0x17660	759	ok	<EXTERNAL>::QListData::dispose
+0x1767c	766	ok	<EXTERNAL>::audio::SPAudioTrack::create
+0x17688	774	ok	<EXTERNAL>::QIODevice::QIODevice
+0x17698	781	ok	QMagicsoundAudioInput::deviceReady
+0x176a4	788	ok	<EXTERNAL>::__aeabi_idivmod
+0x176b0	795	ok	<EXTERNAL>::QString::endsWith
+0x176bc	802	ok	<EXTERNAL>::QMutex::lock
+0x176c8	809	ok	<EXTERNAL>::__cxa_begin_catch
+0x176e4	816	ok	QList<QAudioFormat::Endian>::append
+0x176f0	824	ok	QBasicAtomicOps<4>::deref<int>
+0x176fc	833	ok	<EXTERNAL>::QObject::QObject
+0x17708	840	ok	<EXTERNAL>::QThread::start
+0x17714	847	ok	QDebug::operator<<
+0x17720	854	ok	QMagicsoundAudioInput::close
+0x1772c	861	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x17738	868	ok	QList<QAudioFormat::SampleType>::append
+0x17744	876	ok	QByteArray::~QByteArray
+0x17754	883	ok	<EXTERNAL>::QTimer::start
+0x17760	890	ok	<EXTERNAL>::QObject::connect
+0x1776c	897	ok	<EXTERNAL>::QAudioSystemPlugin::QAudioSystemPlugin
+0x1777c	904	ok	QMagicsoundAudioInput::read
+0x1778c	911	ok	QMagicsoundAudioInput::setState
+0x177ac	918	ok	<EXTERNAL>::memcpy
+0x177b8	927	ok	<EXTERNAL>::__cxa_end_catch
+0x177c4	934	ok	<EXTERNAL>::__cxa_guard_release
+0x177d0	941	ok	QMagicsoundAudioDeviceInfo::testSettings
+0x177d4	948	ok	QMagicsoundAudioDeviceInfo::testSettings
+0x177e0	955	ok	<EXTERNAL>::strlen
+0x177ec	964	ok	RingBuffer::write
+0x177f8	971	ok	InputPrivate::~InputPrivate
+0x17804	978	ok	<EXTERNAL>::QAudioFormat::sampleRate
+0x17810	985	ok	<EXTERNAL>::QAudioDeviceInfo::defaultOutputDevice
+0x1781c	992	ok	QMagicsoundAudioDeviceInfo::availableDevices
+0x17828	999	ok	<EXTERNAL>::QAudioSystemPlugin::qt_metacall
+0x1782c	1006	ok	<EXTERNAL>::QAudioSystemPlugin::qt_metacall
+0x17838	1013	ok	QList<int>::~QList
+0x17844	1020	ok	QMagicsoundAudioOutput::QMagicsoundAudioOutput
+0x17850	1028	ok	QList<QString>::QList
+0x1785c	1035	ok	QList<QString>::~QList
+0x17868	1042	ok	<EXTERNAL>::QAudioFormat::sampleSize
+0x17874	1049	ok	<EXTERNAL>::audio::SPAudioTrack::destroy
+0x17890	1056	ok	<EXTERNAL>::QTime::restart
+0x1789c	1063	ok	QList<QByteArray>::detach_helper_grow
+0x178a8	1071	ok	<EXTERNAL>::QTextStream::operator<<
+0x178b4	1078	ok	<EXTERNAL>::QAudioSystemPlugin::~QAudioSystemPlugin
+0x178c0	1085	ok	QWeakPointer<QObject>::~QWeakPointer
+0x178cc	1092	ok	<EXTERNAL>::strcmp
+0x178d8	1101	ok	QList<QAudioFormat::SampleType>::QList
+0x178e4	1109	ok	<EXTERNAL>::QObject::~QObject
+0x178f0	1116	ok	<EXTERNAL>::QString::compare
+0x178fc	1123	ok	<EXTERNAL>::QTextStream::operator<<
+0x17908	1130	ok	<EXTERNAL>::__cxa_end_cleanup
+0x17924	1137	ok	QString::~QString
+0x17930	1144	ok	QMagicsoundAudioOutput::open
+0x1793c	1151	ok	<EXTERNAL>::QByteArray::QByteArray
+0x17948	1158	ok	<EXTERNAL>::QAudioFormat::QAudioFormat
+0x17954	1165	ok	<EXTERNAL>::QListData::detach_grow
+0x17960	1172	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x1796c	1179	ok	<EXTERNAL>::QListData::append
+0x17978	1186	ok	<EXTERNAL>::operator==
+0x17984	1193	ok	OutputPrivate::OutputPrivate
+0x17990	1200	ok	QList<QAudioFormat::Endian>::detach_helper_grow
+0x1799c	1209	ok	RingBuffer::availableData
+0x179a8	1216	ok	QMagicsoundAudioOutput::~QMagicsoundAudioOutput
+0x179b4	1223	ok	<EXTERNAL>::QAudioFormat::setCodec
+0x179c0	1230	ok	<EXTERNAL>::QMetaObject::cast
+0x179d8	1237	ok	<EXTERNAL>::__cxa_finalize
+0x179e4	1244	ok	QMagicsoundAudioOutput::setError
+0x179f0	1251	ok	QtPrivate::RefCount::deref
+0x17a0c	1258	ok	QByteArray::detach
+0x17a18	1265	ok	QList<QAudioFormat::Endian>::~QList
+0x17a24	1272	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x17a30	1279	ok	RingBuffer::availableDataBlockSize
+0x17a40	1286	ok	entry
+0x17a64	1293	ok	FUN_00017a64
+0x17a90	1299	ok	FUN_00017a90
+0x17ac4	1305	ok	_FINI_0
+0x17b04	1316	ok	_INIT_0
+0x17b08	1322	ok	QByteArray::~QByteArray
+0x17b3c	1348	ok	QMagicsoundPlugin::QMagicsoundPlugin
+0x17b64	1358	ok	QMagicsoundPlugin::availableDevices
+0x17b72	1366	ok	QMagicsoundPlugin::availableDevices
+0x17b7a	1373	ok	QMagicsoundPlugin::createInput
+0x17b9e	1384	ok	QMagicsoundPlugin::createInput
+0x17ba6	1391	ok	QMagicsoundPlugin::createOutput
+0x17bca	1402	ok	QMagicsoundPlugin::createOutput
+0x17bd2	1409	ok	QMagicsoundPlugin::createDeviceInfo
+0x17c28	1431	ok	QMagicsoundPlugin::createDeviceInfo
+0x17c30	1438	ok	FUN_00017c30
+0x17c4e	1448	ok	FUN_00017c4e
+0x17c80	1466	ok	FUN_00017c80
+0x17cb2	1484	ok	QtPrivate::RefCount::ref
+0x17cd4	1502	ok	FUN_00017cd4
+0x17cf0	1518	ok	FUN_00017cf0
+0x17d0c	1534	ok	QtPrivate::RefCount::deref
+0x17d36	1555	ok	FUN_00017d36
+0x17d62	1571	ok	QString::~QString
+0x17d7c	1583	ok	FUN_00017d7c
+0x17da8	1599	ok	QDebug::operator<<
+0x17df6	1619	ok	QMagicsoundAudioDeviceInfo::deviceName
+0x17e06	1632	ok	QList<QString>::~QList
+0x17e1c	1644	ok	QList<QString>::QList
+0x17e5c	1663	ok	QList<int>::~QList
+0x17e72	1675	ok	QList<QAudioFormat::Endian>::~QList
+0x17e88	1688	ok	QList<QAudioFormat::SampleType>::~QList
+0x17ea0	1701	ok	QMagicsoundAudioDeviceInfo::~QMagicsoundAudioDeviceInfo
+0x17f0c	1719	ok	QMagicsoundAudioDeviceInfo::~QMagicsoundAudioDeviceInfo
+0x17f20	1728	ok	QList<int>::QList
+0x17f60	1747	ok	QList<QByteArray>::~QList
+0x17f76	1759	ok	QList<QByteArray>::first
+0x17fc4	1783	ok	QList<QString>::detach_helper_grow
+0x1803c	1812	ok	QList<QString>::append
+0x1808c	1833	ok	QList<QAudioFormat::Endian>::node_copy
+0x180d4	1852	ok	QList<QAudioFormat::Endian>::QList
+0x1812e	1872	ok	QList<QAudioFormat::SampleType>::node_copy
+0x18176	1891	ok	QList<QAudioFormat::SampleType>::QList
+0x181d0	1911	ok	QList<int>::detach_helper_grow
+0x18248	1940	ok	QList<int>::append
+0x1827e	1958	ok	QList<QAudioFormat::Endian>::detach_helper_grow
+0x18350	1987	ok	QList<QAudioFormat::Endian>::append
+0x183b4	2007	ok	QList<QAudioFormat::SampleType>::detach_helper_grow
+0x18486	2036	ok	QList<QAudioFormat::SampleType>::append
+0x184ec	2056	ok	QMagicsoundAudioDeviceInfo::updateLists
+0x1863c	2118	ok	QMagicsoundAudioDeviceInfo::QMagicsoundAudioDeviceInfo
+0x1872c	2161	ok	QMagicsoundAudioDeviceInfo::supportedCodecs
+0x18746	2172	ok	QMagicsoundAudioDeviceInfo::supportedSampleRates
+0x18760	2183	ok	QMagicsoundAudioDeviceInfo::supportedChannelCounts
+0x1877a	2194	ok	QMagicsoundAudioDeviceInfo::supportedSampleSizes
+0x18794	2205	ok	QMagicsoundAudioDeviceInfo::supportedByteOrders
+0x187ae	2216	ok	QMagicsoundAudioDeviceInfo::supportedSampleTypes
+0x187c8	2227	ok	QList<QByteArray>::detach_helper_grow
+0x18840	2257	ok	QList<QByteArray>::append
+0x18890	2278	ok	QMagicsoundAudioDeviceInfo::availableDevices
+0x188e4	2295	ok	QMagicsoundAudioDeviceInfo::defaultInputDevice
+0x18934	2319	ok	QMagicsoundAudioDeviceInfo::defaultOutputDevice
+0x18984	2343	ok	QDebug::~QDebug
+0x189f4	2372	ok	QMagicsoundAudioDeviceInfo::testSettings
+0x18c1c	2506	ok	QMagicsoundAudioDeviceInfo::isFormatSupported
+0x18c20	2513	ok	QMagicsoundAudioDeviceInfo::preferredFormat
+0x18cfc	2550	ok	FUN_00018cfc
+0x18d10	2561	ok	QMutexLocker::QMutexLocker
+0x18d2c	2572	ok	QMagicsoundAudioOutput::QMagicsoundAudioOutput
+0x18ec0	2634	ok	QMagicsoundAudioOutput::setVolume
+0x18f54	2658	ok	QMagicsoundAudioOutput::volume
+0x18f5a	2664	ok	QMagicsoundAudioOutput::error
+0x18f5e	2670	ok	QMagicsoundAudioOutput::state
+0x18f62	2676	ok	QMagicsoundAudioOutput::close
+0x18fa0	2697	ok	QMagicsoundAudioOutput::~QMagicsoundAudioOutput
+0x19028	2721	ok	QMagicsoundAudioOutput::~QMagicsoundAudioOutput
+0x1903c	2730	ok	QMagicsoundAudioOutput::bytesFree
+0x19050	2744	ok	QMagicsoundAudioOutput::periodSize
+0x19054	2750	ok	QMagicsoundAudioOutput::setBufferSize
+0x1905e	2759	ok	QMagicsoundAudioOutput::bufferSize
+0x19062	2765	ok	QMagicsoundAudioOutput::setNotifyInterval
+0x1906a	2772	ok	QMagicsoundAudioOutput::notifyInterval
+0x19070	2778	ok	QMagicsoundAudioOutput::processedUSecs
+0x190c4	2803	ok	QMagicsoundAudioOutput::setFormat
+0x190d2	2814	ok	QMagicsoundAudioOutput::format
+0x190e0	2824	ok	QMagicsoundAudioOutput::elapsedUSecs
+0x190fe	2840	ok	QMagicsoundAudioOutput::reset
+0x19104	2849	ok	QMagicsoundAudioOutput::setError
+0x1911c	2860	ok	QMagicsoundAudioOutput::setState
+0x19134	2871	ok	QMagicsoundAudioOutput::stop
+0x1917a	2888	ok	QMagicsoundAudioOutput::write
+0x1923c	2937	ok	QMagicsoundAudioOutput::resume
+0x1928c	2962	ok	QMagicsoundAudioOutput::suspend
+0x192dc	2985	ok	QMagicsoundAudioOutput::deviceReady
+0x19438	3098	ok	QMagicsoundAudioOutput::userFeed
+0x19478	3115	ok	OutputPrivate::OutputPrivate
+0x194bc	3128	ok	OutputPrivate::~OutputPrivate
+0x194dc	3136	ok	OutputPrivate::~OutputPrivate
+0x194f0	3144	ok	OutputPrivate::readData
+0x194f6	3150	ok	OutputPrivate::writeData
+0x19548	3184	ok	QMagicsoundAudioOutput::open
+0x19824	3353	ok	QMagicsoundAudioOutput::start
+0x19876	3380	ok	QMagicsoundAudioOutput::start
+0x198e2	3411	ok	QByteArray::detach
+0x19910	3434	ok	QMagicsoundAudioInput::setVolume
+0x1997c	3456	ok	QMagicsoundAudioInput::volume
+0x19982	3462	ok	QMagicsoundAudioInput::error
+0x19986	3468	ok	QMagicsoundAudioInput::state
+0x1998a	3474	ok	QMagicsoundAudioInput::setFormat
+0x19998	3484	ok	QMagicsoundAudioInput::format
+0x199a6	3494	ok	QMagicsoundAudioInput::close
+0x199d8	3510	ok	QMagicsoundAudioInput::~QMagicsoundAudioInput
+0x19a44	3529	ok	QMagicsoundAudioInput::~QMagicsoundAudioInput
+0x19a58	3538	ok	QMagicsoundAudioInput::checkBytesReady
+0x19a6c	3552	ok	QMagicsoundAudioInput::bytesReady
+0x19a74	3558	ok	QMagicsoundAudioInput::setBufferSize
+0x19a78	3565	ok	QMagicsoundAudioInput::bufferSize
+0x19a7c	3571	ok	QMagicsoundAudioInput::periodSize
+0x19a80	3577	ok	QMagicsoundAudioInput::setNotifyInterval
+0x19a88	3584	ok	QMagicsoundAudioInput::notifyInterval
+0x19a8c	3590	ok	QMagicsoundAudioInput::processedUSecs
+0x19ae0	3615	ok	QMagicsoundAudioInput::elapsedUSecs
+0x19afe	3631	ok	QMagicsoundAudioInput::reset
+0x19b04	3640	ok	QMagicsoundAudioInput::setError
+0x19b1c	3651	ok	QMagicsoundAudioInput::setState
+0x19b34	3662	ok	QMagicsoundAudioInput::stop
+0x19b58	3674	ok	QMagicsoundAudioInput::resume
+0x19ba4	3694	ok	QMagicsoundAudioInput::suspend
+0x19bf0	3714	ok	InputPrivate::InputPrivate
+0x19c34	3727	ok	InputPrivate::~InputPrivate
+0x19c54	3735	ok	InputPrivate::~InputPrivate
+0x19c68	3743	ok	InputPrivate::writeData
+0x19c6e	3749	ok	InputPrivate::trigger
+0x19c74	3756	ok	RingBuffer::RingBuffer
+0x19c90	3765	ok	QMagicsoundAudioInput::QMagicsoundAudioInput
+0x19da4	3813	ok	RingBuffer::resize
+0x19dac	3820	ok	QMagicsoundAudioInput::open
+0x19fec	3963	ok	QMagicsoundAudioInput::start
+0x1a03e	3990	ok	QMagicsoundAudioInput::start
+0x1a0ac	4021	ok	RingBuffer::bytesOfDataInBuffer
+0x1a0c8	4041	ok	RingBuffer::freeBytes
+0x1a0e2	4062	ok	RingBuffer::availableData
+0x1a0ee	4068	ok	RingBuffer::availableDataBlockSize
+0x1a106	4088	ok	RingBuffer::readBytes
+0x1a11c	4098	ok	RingBuffer::write
+0x1a190	4128	ok	QMagicsoundAudioInput::read
+0x1a3c2	4266	ok	InputPrivate::readData
+0x1a3c8	4273	ok	QMagicsoundAudioInput::deviceReady
+0x1a468	4324	ok	QMagicsoundAudioInput::userFeed
+0x1a488	4338	ok	QMagicsoundPlugin::metaObject
+0x1a4b0	4350	ok	QMagicsoundPlugin::~QMagicsoundPlugin
+0x1a4d8	4359	ok	QMagicsoundPlugin::~QMagicsoundPlugin
+0x1a4e0	4366	ok	QMagicsoundPlugin::~QMagicsoundPlugin
+0x1a4f4	4374	ok	QMagicsoundPlugin::~QMagicsoundPlugin
+0x1a4fc	4381	ok	qt_plugin_query_metadata
+0x1a508	4387	ok	QBasicAtomicOps<4>::deref<int>
+0x1a522	4402	ok	QWeakPointer<QObject>::~QWeakPointer
+0x1a53c	4415	ok	QPointer<QObject>::~QPointer
+0x1a548	4422	ok	QWeakPointer<QObject>::assign<QObject>
+0x1a59c	4461	ok	qt_plugin_instance
+0x1a640	4489	ok	QMagicsoundPlugin::qt_metacast
+0x1a66c	4507	ok	QMagicsoundPlugin::qt_metacall
+0x1a674	4514	ok	QMagicsoundAudioDeviceInfo::metaObject
+0x1a69c	4526	ok	QMagicsoundAudioDeviceInfo::qt_metacast
+0x1a6c8	4545	ok	QMagicsoundAudioDeviceInfo::qt_metacall
+0x1a6cc	4552	ok	QAbstractAudioOutput::category
+0x1a6e0	4559	ok	QAbstractAudioOutput::setCategory
+0x1a6e4	4565	ok	QMagicsoundAudioOutput::metaObject
+0x1a70c	4577	ok	OutputPrivate::metaObject
+0x1a734	4589	ok	QMagicsoundAudioOutput::processMore
+0x1a754	4596	ok	QMagicsoundAudioOutput::timerStart
+0x1a784	4610	ok	QMagicsoundAudioOutput::timerStop
+0x1a7a4	4617	ok	FUN_0001a7a4
+0x1a83c	4674	ok	QMagicsoundAudioOutput::qt_metacast
+0x1a868	4693	ok	QMagicsoundAudioOutput::qt_metacall
+0x1a8a4	4722	ok	OutputPrivate::qt_metacast
+0x1a8d0	4740	ok	OutputPrivate::qt_metacall
+0x1a8d8	4747	ok	QMagicsoundAudioInput::metaObject
+0x1a900	4759	ok	InputPrivate::metaObject
+0x1a928	4771	ok	FUN_0001a928
+0x1a94c	4797	ok	QMagicsoundAudioInput::qt_metacast
+0x1a978	4816	ok	QMagicsoundAudioInput::qt_metacall
+0x1a9b4	4845	ok	InputPrivate::qt_metacast
+0x1a9e0	4863	ok	InputPrivate::qt_metacall
+0x1a9e4	4870	ok	_DT_FINI
+0x2d000		external	<EXTERNAL>::QIODevice::isSequential
+0x2d004		external	<EXTERNAL>::QIODevice::waitForReadyRead
+0x2d008		external	<EXTERNAL>::QIODevice::close
+0x2d00c		external	<EXTERNAL>::QIODevice::read
+0x2d010		external	<EXTERNAL>::QIODevice::open
+0x2d014		external	<EXTERNAL>::QIODevice::~QIODevice
+0x2d018		external	<EXTERNAL>::QMetaObject::activate
+0x2d01c		external	<EXTERNAL>::QByteArray::resize
+0x2d020		external	<EXTERNAL>::QObject::eventFilter
+0x2d024		external	<EXTERNAL>::QObject::childEvent
+0x2d028		external	<EXTERNAL>::QAbstractAudioInput::qt_metacast
+0x2d02c		external	<EXTERNAL>::QTime::elapsed
+0x2d030		external	<EXTERNAL>::QIODevice::write
+0x2d034		external	<EXTERNAL>::QCoreApplication::processEvents
+0x2d038		external	<EXTERNAL>::QAudioFormat::~QAudioFormat
+0x2d03c		external	<EXTERNAL>::QThread::QThread
+0x2d040		external	<EXTERNAL>::__cxa_rethrow
+0x2d044		external	<EXTERNAL>::QAudioFormat::setByteOrder
+0x2d048		external	<EXTERNAL>::QMutex::QMutex
+0x2d04c		external	<EXTERNAL>::__gxx_personality_v0
+0x2d050		external	<EXTERNAL>::QThread::quit
+0x2d054		external	<EXTERNAL>::QAudioFormat::codec
+0x2d058		external	<EXTERNAL>::operator.delete[]
+0x2d05c		external	<EXTERNAL>::operator.new[]
+0x2d060		external	<EXTERNAL>::QAbstractAudioDeviceInfo::qt_metacast
+0x2d064		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x2d068		external	<EXTERNAL>::QObject::disconnectNotify
+0x2d06c		external	<EXTERNAL>::QObject::disconnect
+0x2d070		external	<EXTERNAL>::QListData::detach
+0x2d074		external	<EXTERNAL>::QTextStream::operator<<
+0x2d078		external	<EXTERNAL>::QAudioFormat::byteOrder
+0x2d080		external	<EXTERNAL>::QObject::moveToThread
+0x2d084		external	<EXTERNAL>::QAbstractAudioInput::notify
+0x2d08c		external	<EXTERNAL>::QAudioFormat::setSampleSize
+0x2d090		external	<EXTERNAL>::QMessageLogger::debug
+0x2d094		external	<EXTERNAL>::QObject::customEvent
+0x2d098		external	<EXTERNAL>::QAudioFormat::setChannelCount
+0x2d09c		external	<EXTERNAL>::QAudioSystemPlugin::qt_metacast
+0x2d0a0		external	<EXTERNAL>::operator.delete
+0x2d0a4		external	<EXTERNAL>::__aeabi_atexit
+0x2d0a8		external	<EXTERNAL>::QAbstractAudioInput::stateChanged
+0x2d0ac		external	<EXTERNAL>::QAbstractAudioDeviceInfo::qt_metacall
+0x2d0b0		external	<EXTERNAL>::QAbstractAudioInput::errorChanged
+0x2d0b4		external	<EXTERNAL>::QAudioFormat::channelCount
+0x2d0b8		external	<EXTERNAL>::QAbstractAudioOutput::stateChanged
+0x2d0bc		external	<EXTERNAL>::QObject::timerEvent
+0x2d0c0		external	<EXTERNAL>::QArrayData::deallocate
+0x2d0c4		external	<EXTERNAL>::QTextStream::~QTextStream
+0x2d0c8		external	<EXTERNAL>::audio::SPAudioRecord::create
+0x2d0cc		external	<EXTERNAL>::QIODevice::reset
+0x2d0d4		external	<EXTERNAL>::QIODevice::readyRead
+0x2d0e4		external	<EXTERNAL>::QAudioFormat::setSampleType
+0x2d0e8		external	<EXTERNAL>::QAudioDeviceInfo::~QAudioDeviceInfo
+0x2d0ec		external	<EXTERNAL>::QAudioFormat::sampleType
+0x2d0f0		external	<EXTERNAL>::QAbstractAudioOutput::errorChanged
+0x2d0f4		external	<EXTERNAL>::audio::SPAudioRecord::destroy
+0x2d0f8		external	<EXTERNAL>::QAudioDeviceInfo::isFormatSupported
+0x2d0fc		external	<EXTERNAL>::QTimer::QTimer
+0x2d100		external	<EXTERNAL>::std::terminate
+0x2d104		external	<EXTERNAL>::QString::chop
+0x2d108		external	<EXTERNAL>::QAbstractAudioOutput::notify
+0x2d10c		external	<EXTERNAL>::qt_message_output
+0x2d110		external	<EXTERNAL>::QString::fromLatin1_helper
+0x2d118		external	<EXTERNAL>::QIODevice::bytesToWrite
+0x2d11c		external	<EXTERNAL>::QThread::wait
+0x2d120		external	<EXTERNAL>::QTextStream::operator<<
+0x2d124		external	<EXTERNAL>::QIODevice::qt_metacall
+0x2d128		external	<EXTERNAL>::operator<<
+0x2d12c		external	<EXTERNAL>::__aeabi_ldivmod
+0x2d130		external	<EXTERNAL>::QAudioFormat::setSampleRate
+0x2d134		external	<EXTERNAL>::QMutex::~QMutex
+0x2d138		external	<EXTERNAL>::QAbstractAudioInput::qt_metacall
+0x2d140		external	<EXTERNAL>::QAudioFormat::QAudioFormat
+0x2d144		external	<EXTERNAL>::__cxa_guard_acquire
+0x2d148		external	<EXTERNAL>::operator.delete
+0x2d14c		external	<EXTERNAL>::QAbstractAudioOutput::qt_metacall
+0x2d150		external	<EXTERNAL>::QIODevice::readLineData
+0x2d154		external	<EXTERNAL>::QAudioFormat::isValid
+0x2d15c		external	<EXTERNAL>::QTimer::stop
+0x2d160		external	<EXTERNAL>::operator.new
+0x2d164		external	<EXTERNAL>::QListData::dispose
+0x2d168		external	<EXTERNAL>::QAbstractAudioOutput::qt_metacast
+0x2d16c		external	<EXTERNAL>::audio::SPAudioTrack::create
+0x2d170		external	<EXTERNAL>::QIODevice::QIODevice
+0x2d174		external	<EXTERNAL>::__aeabi_idivmod
+0x2d178		external	<EXTERNAL>::QString::endsWith
+0x2d17c		external	<EXTERNAL>::QMutex::lock
+0x2d180		external	<EXTERNAL>::__cxa_begin_catch
+0x2d184		external	<EXTERNAL>::QIODevice::pos
+0x2d18c		external	<EXTERNAL>::QObject::QObject
+0x2d190		external	<EXTERNAL>::QThread::start
+0x2d194		external	<EXTERNAL>::QString::fromUtf8_helper
+0x2d198		external	<EXTERNAL>::QTimer::start
+0x2d19c		external	<EXTERNAL>::QObject::connect
+0x2d1a0		external	<EXTERNAL>::QAudioSystemPlugin::QAudioSystemPlugin
+0x2d1a4		external	<EXTERNAL>::QIODevice::qt_metacast
+0x2d1a8		external	<EXTERNAL>::memcpy
+0x2d1ac		external	<EXTERNAL>::__cxa_end_catch
+0x2d1b4		external	<EXTERNAL>::__cxa_guard_release
+0x2d1b8		external	<EXTERNAL>::strlen
+0x2d1bc		external	<EXTERNAL>::QAudioFormat::sampleRate
+0x2d1c0		external	<EXTERNAL>::QAudioDeviceInfo::defaultOutputDevice
+0x2d1c4		external	<EXTERNAL>::QAudioSystemPlugin::qt_metacall
+0x2d1cc		external	<EXTERNAL>::QIODevice::waitForBytesWritten
+0x2d1d0		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x2d1d8		external	<EXTERNAL>::QAudioFormat::sampleSize
+0x2d1dc		external	<EXTERNAL>::QIODevice::bytesAvailable
+0x2d1e0		external	<EXTERNAL>::audio::SPAudioTrack::destroy
+0x2d1e4		external	<EXTERNAL>::QMutex::unlock
+0x2d1e8		external	<EXTERNAL>::QTime::restart
+0x2d1ec		external	<EXTERNAL>::QTextStream::operator<<
+0x2d1f0		external	<EXTERNAL>::QAudioSystemPlugin::~QAudioSystemPlugin
+0x2d1f4		external	<EXTERNAL>::strcmp
+0x2d1f8		external	<EXTERNAL>::QObject::~QObject
+0x2d1fc		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2d200		external	<EXTERNAL>::QString::compare
+0x2d208		external	<EXTERNAL>::QTextStream::operator<<
+0x2d20c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2d210		external	<EXTERNAL>::QIODevice::canReadLine
+0x2d214		external	<EXTERNAL>::QObject::connectNotify
+0x2d218		external	<EXTERNAL>::__cxa_end_cleanup
+0x2d21c		external	<EXTERNAL>::QByteArray::reallocData
+0x2d220		external	<EXTERNAL>::QObject::event
+0x2d224		external	<EXTERNAL>::QByteArray::QByteArray
+0x2d228		external	<EXTERNAL>::QAudioFormat::QAudioFormat
+0x2d22c		external	<EXTERNAL>::QIODevice::size
+0x2d230		external	<EXTERNAL>::QListData::detach_grow
+0x2d234		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x2d238		external	<EXTERNAL>::QListData::append
+0x2d23c		external	<EXTERNAL>::operator==
+0x2d244		external	<EXTERNAL>::QAudioFormat::setCodec
+0x2d248		external	<EXTERNAL>::QMetaObject::cast
+0x2d24c		external	<EXTERNAL>::__gmon_start__
+0x2d250		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2d254		external	<EXTERNAL>::__cxa_finalize
+0x2d258		external	<EXTERNAL>::QIODevice::seek
+0x2d25c		external	<EXTERNAL>::QAudioFormat::operator=
+0x2d268		external	<EXTERNAL>::QIODevice::atEnd
+0x2d26c		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef

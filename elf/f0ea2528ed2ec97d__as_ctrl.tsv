@@ -1,0 +1,63 @@
+address	line	status	symbol
+0x1091c	1	ok	_DT_INIT
+0x1093c	8	ok	<EXTERNAL>::AudioCreator::createAudioVolumeSetting
+0x10948	15	ok	<EXTERNAL>::abort
+0x10954	22	ok	<EXTERNAL>::__libc_start_main
+0x1096c	29	ok	<EXTERNAL>::strtod
+0x10978	38	ok	<EXTERNAL>::putchar
+0x10984	47	ok	<EXTERNAL>::memset
+0x10990	56	ok	<EXTERNAL>::AudioCreator::createAudioSourceSetting
+0x1099c	63	ok	<EXTERNAL>::free
+0x109a8	70	ok	<EXTERNAL>::audioPrint
+0x109b4	78	ok	<EXTERNAL>::AudioCreator::createAudioAppSetting
+0x109c0	85	ok	<EXTERNAL>::strtol
+0x109cc	94	ok	<EXTERNAL>::printf
+0x109d8	103	ok	<EXTERNAL>::strtof
+0x109e4	112	ok	<EXTERNAL>::fwrite
+0x109f0	121	ok	<EXTERNAL>::AudioCreator::createAudioToolSetting
+0x109fc	128	ok	<EXTERNAL>::AudioCreator::createAudioCodecSetting
+0x10a08	135	ok	<EXTERNAL>::malloc
+0x10a14	144	ok	<EXTERNAL>::puts
+0x10a20	153	ok	<EXTERNAL>::AudioCreator::createAudioMixerSetting
+0x10a2c	160	ok	<EXTERNAL>::strncmp
+0x10a38	169	ok	<EXTERNAL>::AudioCreator::createAudioMicSetting
+0x10a44	176	ok	<EXTERNAL>::strcmp
+0x10e38	185	ok	entry
+0x10e68	197	ok	FUN_00010e68
+0x10e8c	204	ok	FUN_00010e8c
+0x10eb0	210	ok	FUN_00010eb0
+0x10edc	216	ok	_FINI_0
+0x10ef4	226	ok	_INIT_0
+0x10ef8	232	ok	FUN_00010ef8
+0x115fc	479	ok	FUN_000115fc
+0x1172c	552	ok	FUN_0001172c
+0x11a08	668	ok	FUN_00011a08
+0x11a8c	694	ok	FUN_00011a8c
+0x14d00	901	ok	FUN_00014d00
+0x14dc0	928	ok	FUN_00014dc0
+0x14e04	945	ok	_DT_FINI
+0x28000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x28004		external	<EXTERNAL>::__gmon_start__
+0x28014		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x28018		external	<EXTERNAL>::memset
+0x2801c		external	<EXTERNAL>::audioPrint
+0x28020		external	<EXTERNAL>::abort
+0x28024		external	<EXTERNAL>::free
+0x28028		external	<EXTERNAL>::AudioCreator::createAudioMicSetting
+0x2802c		external	<EXTERNAL>::strtol
+0x28030		external	<EXTERNAL>::__libc_start_main
+0x28034		external	<EXTERNAL>::AudioCreator::createAudioAppSetting
+0x28038		external	<EXTERNAL>::AudioCreator::createAudioMixerSetting
+0x2803c		external	<EXTERNAL>::putchar
+0x28040		external	<EXTERNAL>::AudioCreator::createAudioToolSetting
+0x28044		external	<EXTERNAL>::strcmp
+0x28048		external	<EXTERNAL>::puts
+0x2804c		external	<EXTERNAL>::strncmp
+0x28050		external	<EXTERNAL>::strtod
+0x28054		external	<EXTERNAL>::AudioCreator::createAudioSourceSetting
+0x28058		external	<EXTERNAL>::AudioCreator::createAudioCodecSetting
+0x2805c		external	<EXTERNAL>::AudioCreator::createAudioVolumeSetting
+0x28060		external	<EXTERNAL>::printf
+0x28064		external	<EXTERNAL>::malloc
+0x28068		external	<EXTERNAL>::strtof
+0x2806c		external	<EXTERNAL>::fwrite

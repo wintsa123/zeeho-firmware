@@ -1,0 +1,805 @@
+address	line	status	symbol
+0x16af4	1	ok	_DT_INIT
+0x16b14	8	ok	idevice_connection_enable_ssl
+0x16b20	15	ok	<EXTERNAL>::TLSv1_method
+0x16b2c	24	ok	<EXTERNAL>::BIO_new_mem_buf
+0x16b38	33	ok	<EXTERNAL>::usbmuxd_connect
+0x16b44	40	ok	<EXTERNAL>::BIO_s_socket
+0x16b50	49	ok	<EXTERNAL>::strerror
+0x16b5c	58	ok	<EXTERNAL>::plist_new_real
+0x16b68	65	ok	<EXTERNAL>::__ctype_toupper_loc
+0x16b74	74	ok	<EXTERNAL>::SSL_set_bio
+0x16b80	81	ok	<EXTERNAL>::BIO_free
+0x16b8c	90	ok	<EXTERNAL>::BIO_s_mem
+0x16b98	99	ok	<EXTERNAL>::connect
+0x16ba4	108	ok	<EXTERNAL>::srand
+0x16bb0	115	ok	debugserver_client_send
+0x16bbc	122	ok	<EXTERNAL>::usbmuxd_send
+0x16bc8	129	ok	mobilebackup2_client_free
+0x16bd4	136	ok	<EXTERNAL>::localtime
+0x16be0	145	ok	mobilebackup2_send_message
+0x16bec	152	ok	<EXTERNAL>::BIO_ctrl
+0x16bf8	161	ok	<EXTERNAL>::opendir
+0x16c04	170	ok	<EXTERNAL>::memcmp
+0x16c14	179	ok	mutex_unlock
+0x16c24	188	ok	<EXTERNAL>::plist_dict_set_item
+0x16c30	195	ok	device_link_service_client_free
+0x16c3c	202	ok	socket_check_fd
+0x16c48	209	ok	instproxy_command_get_name
+0x16c54	216	ok	<EXTERNAL>::usbmuxd_save_pair_record
+0x16c60	223	ok	<EXTERNAL>::vasprintf
+0x16c6c	232	ok	<EXTERNAL>::plist_from_xml
+0x16c78	239	ok	<EXTERNAL>::usbmuxd_unsubscribe
+0x16c84	246	ok	<EXTERNAL>::ASN1_TIME_new
+0x16c90	255	ok	pair_record_import_crt_with_name
+0x16c9c	262	ok	debug_buffer
+0x16ca8	269	ok	<EXTERNAL>::plist_get_key_val
+0x16cc0	276	ok	thread_free
+0x16ccc	283	ok	<EXTERNAL>::rewind
+0x16cd8	290	ok	<EXTERNAL>::ASN1_INTEGER_new
+0x16ce4	299	ok	mobilebackup_receive
+0x16cf0	306	ok	mobilesync_send
+0x16cfc	313	ok	device_link_service_receive_process_message
+0x16d08	320	ok	buffer_read_from_filename
+0x16d14	327	ok	instproxy_status_get_error
+0x16d20	334	ok	<EXTERNAL>::strncpy
+0x16d30	343	ok	<EXTERNAL>::fclose
+0x16d3c	352	ok	<EXTERNAL>::plist_new_dict
+0x16d40	359	ok	<EXTERNAL>::plist_new_dict
+0x16d4c	366	ok	<EXTERNAL>::recv
+0x16d58	375	ok	<EXTERNAL>::PEM_read_bio_PrivateKey
+0x16d64	384	ok	lockdownd_client_new_with_handshake
+0x16d70	391	ok	<EXTERNAL>::plist_get_real_val
+0x16d7c	398	ok	socket_receive_timeout
+0x16d88	405	ok	<EXTERNAL>::listen
+0x16d94	414	ok	service_client_free
+0x16da0	421	ok	<EXTERNAL>::X509_set_pubkey
+0x16dac	430	ok	<EXTERNAL>::stpcpy
+0x16db8	439	ok	lockdownd_start_session
+0x16dc4	446	ok	<EXTERNAL>::X509_new
+0x16dd0	455	ok	<EXTERNAL>::SSL_CTX_use_RSAPrivateKey
+0x16ddc	464	ok	idevice_connection_disable_ssl
+0x16de8	471	ok	generate_uuid
+0x16df4	478	ok	lockdownd_send
+0x16e00	485	ok	<EXTERNAL>::memset
+0x16e0c	494	ok	device_link_service_send_process_message
+0x16e18	501	ok	debugserver_encode_string
+0x16e24	508	ok	<EXTERNAL>::plist_get_bool_val
+0x16e30	515	ok	instproxy_status_get_current_list
+0x16e3c	522	ok	<EXTERNAL>::plist_dict_remove_item
+0x16e48	529	ok	<EXTERNAL>::X509_add_ext
+0x16e54	538	ok	pair_record_set_item_from_key_data
+0x16e60	545	ok	<EXTERNAL>::perror
+0x16e6c	552	ok	<EXTERNAL>::plist_dict_new_iter
+0x16e78	559	ok	idevice_disconnect
+0x16e84	566	ok	internal_set_debug_level
+0x16e88	573	ok	internal_set_debug_level
+0x16e94	580	ok	<EXTERNAL>::plist_new_bool
+0x16ea0	587	ok	instproxy_status_get_name
+0x16eac	594	ok	<EXTERNAL>::ASN1_INTEGER_set
+0x16eb8	603	ok	<EXTERNAL>::BIO_new
+0x16ec4	612	ok	<EXTERNAL>::usbmuxd_delete_pair_record
+0x16ed0	619	ok	<EXTERNAL>::SSL_free
+0x16edc	626	ok	screenshotr_client_free
+0x16ee8	633	ok	lockdownd_start_service
+0x16f04	640	ok	socket_close
+0x16f10	649	ok	<EXTERNAL>::PEM_read_bio_X509
+0x16f1c	658	ok	instproxy_client_options_add
+0x16f28	665	ok	lockdownd_receive
+0x16f34	672	ok	debugserver_client_send_command
+0x16f44	679	ok	<EXTERNAL>::free
+0x16f50	686	ok	<EXTERNAL>::PEM_read_bio_RSAPrivateKey
+0x16f5c	695	ok	restored_send
+0x16f68	702	ok	<EXTERNAL>::fseek
+0x16f74	711	ok	<EXTERNAL>::accept
+0x16f80	720	ok	device_link_service_client_new
+0x16f8c	727	ok	<EXTERNAL>::pthread_mutex_unlock
+0x16f90	736	ok	<EXTERNAL>::pthread_mutex_unlock
+0x16f9c	745	ok	thread_join
+0x16fa8	752	ok	<EXTERNAL>::socket
+0x16fb4	761	ok	<EXTERNAL>::SSL_set_connect_state
+0x16fc0	768	ok	lockdownd_query_type
+0x16fcc	775	ok	service_client_new
+0x16fd8	782	ok	<EXTERNAL>::SSL_CTX_new
+0x16fe4	791	ok	<EXTERNAL>::fflush
+0x16ff0	800	ok	device_link_service_receive
+0x16ffc	807	ok	restored_receive
+0x17008	814	ok	<EXTERNAL>::plist_get_node_type
+0x17014	821	ok	lockdownd_client_new
+0x17020	828	ok	<EXTERNAL>::SSL_read
+0x1702c	837	ok	pair_record_get_host_id
+0x17038	844	ok	device_link_service_version_exchange
+0x17044	851	ok	house_arrest_send_request
+0x17050	858	ok	<EXTERNAL>::pthread_mutex_lock
+0x17054	867	ok	<EXTERNAL>::pthread_mutex_lock
+0x17060	876	ok	<EXTERNAL>::strlen
+0x1706c	885	ok	<EXTERNAL>::SSL_get_current_cipher
+0x17078	894	ok	<EXTERNAL>::unlink
+0x17084	903	ok	<EXTERNAL>::plist_new_data
+0x170a0	910	ok	lockdownd_get_value
+0x170ac	917	ok	<EXTERNAL>::memcpy
+0x170b8	926	ok	<EXTERNAL>::fopen64
+0x170c4	935	ok	<EXTERNAL>::plist_to_bin
+0x170d0	942	ok	mobilebackup_client_free
+0x170dc	949	ok	<EXTERNAL>::plist_to_xml
+0x170e8	956	ok	property_list_service_receive_plist_with_timeout
+0x170f4	963	ok	property_list_service_enable_ssl
+0x17100	970	ok	lockdownd_stop_session
+0x1710c	977	ok	<EXTERNAL>::plist_access_path
+0x17118	984	ok	<EXTERNAL>::plist_dict_get_item
+0x17124	991	ok	instproxy_lookup
+0x17130	998	ok	<EXTERNAL>::ftell
+0x1713c	1007	ok	<EXTERNAL>::RSA_free
+0x17148	1014	ok	<EXTERNAL>::X509_EXTENSION_free
+0x17154	1021	ok	<EXTERNAL>::strcpy
+0x17160	1030	ok	lockdownd_validate_pair
+0x1716c	1037	ok	mutex_destroy
+0x17178	1046	ok	lockdownd_client_free
+0x17184	1053	ok	<EXTERNAL>::SSL_CIPHER_get_name
+0x17190	1062	ok	<EXTERNAL>::plist_array_get_size
+0x1719c	1069	ok	debugserver_client_receive_with_timeout
+0x171a8	1076	ok	<EXTERNAL>::pthread_mutex_destroy
+0x171ac	1085	ok	<EXTERNAL>::pthread_mutex_destroy
+0x171b8	1094	ok	<EXTERNAL>::printf
+0x171d4	1103	ok	<EXTERNAL>::ASN1_INTEGER_free
+0x171e0	1110	ok	thread_new
+0x171ec	1117	ok	<EXTERNAL>::X509_set1_notBefore
+0x171f8	1124	ok	property_list_service_send_binary_plist
+0x17204	1131	ok	<EXTERNAL>::PEM_read_bio_RSAPublicKey
+0x17210	1140	ok	<EXTERNAL>::asprintf
+0x1721c	1149	ok	userpref_delete_pair_record
+0x17228	1156	ok	<EXTERNAL>::plist_get_date_val
+0x17244	1163	ok	<EXTERNAL>::plist_dict_next_item
+0x17250	1170	ok	<EXTERNAL>::usbmuxd_subscribe
+0x1725c	1177	ok	<EXTERNAL>::shutdown
+0x17260	1186	ok	<EXTERNAL>::shutdown
+0x1726c	1195	ok	<EXTERNAL>::bind
+0x17278	1204	ok	<EXTERNAL>::usbmuxd_read_buid
+0x17284	1211	ok	<EXTERNAL>::strstr
+0x17290	1220	ok	service_receive_with_timeout
+0x1729c	1227	ok	debugserver_client_set_ack_mode
+0x172a8	1234	ok	buffer_write_to_filename
+0x172b4	1241	ok	<EXTERNAL>::select
+0x172c0	1250	ok	afc_client_new_with_service_client
+0x172cc	1257	ok	<EXTERNAL>::close
+0x172d0	1266	ok	<EXTERNAL>::close
+0x172e0	1275	ok	<EXTERNAL>::plist_get_string_val
+0x172ec	1282	ok	<EXTERNAL>::EVP_PKEY_free
+0x172f8	1289	ok	<EXTERNAL>::fwrite
+0x17304	1298	ok	<EXTERNAL>::plist_new_array
+0x17310	1305	ok	<EXTERNAL>::usbmuxd_disconnect
+0x1731c	1312	ok	<EXTERNAL>::closedir
+0x17328	1321	ok	afc_get_device_info
+0x17334	1328	ok	instproxy_status_get_percent_complete
+0x17340	1335	ok	property_list_service_client_new
+0x1734c	1342	ok	<EXTERNAL>::time
+0x17358	1351	ok	service_client_factory_start_service
+0x17368	1358	ok	<EXTERNAL>::plist_get_uint_val
+0x17374	1365	ok	string_concat
+0x17380	1372	ok	<EXTERNAL>::__ctype_b_loc
+0x1738c	1381	ok	service_enable_ssl
+0x173a8	1388	ok	<EXTERNAL>::fprintf
+0x173b4	1397	ok	<EXTERNAL>::usbmuxd_recv
+0x173c0	1404	ok	userpref_read_pair_record
+0x173cc	1411	ok	property_list_service_disable_ssl
+0x173d8	1418	ok	<EXTERNAL>::plist_new_uint
+0x173e4	1425	ok	<EXTERNAL>::strdup
+0x173f0	1434	ok	<EXTERNAL>::malloc
+0x173fc	1443	ok	<EXTERNAL>::plist_array_append_item
+0x17408	1450	ok	<EXTERNAL>::SSL_do_handshake
+0x17414	1459	ok	mobilesync_client_free
+0x17420	1466	ok	<EXTERNAL>::SSL_new
+0x1742c	1475	ok	pair_record_import_key_with_name
+0x17438	1482	ok	instproxy_client_options_new
+0x17444	1489	ok	<EXTERNAL>::SSL_CTX_use_certificate
+0x17450	1498	ok	<EXTERNAL>::SSL_write
+0x1745c	1507	ok	<EXTERNAL>::plist_new_string
+0x17478	1514	ok	service_receive
+0x17488	1521	ok	<EXTERNAL>::fputc
+0x17494	1530	ok	np_observe_notification
+0x174a0	1537	ok	userpref_save_pair_record
+0x174ac	1544	ok	idevice_get_udid
+0x174b8	1551	ok	pair_record_generate_keys_and_certs
+0x174c4	1558	ok	<EXTERNAL>::X509V3_EXT_conf_nid
+0x174d0	1568	ok	<EXTERNAL>::usbmuxd_device_list_free
+0x174dc	1575	ok	<EXTERNAL>::sleep
+0x174f8	1584	ok	<EXTERNAL>::usbmuxd_config_pair_record
+0x17504	1591	ok	<EXTERNAL>::strcat
+0x17510	1600	ok	instproxy_client_options_free
+0x1751c	1607	ok	<EXTERNAL>::X509_free
+0x17528	1614	ok	<EXTERNAL>::X509_set_version
+0x17534	1623	ok	property_list_service_send_xml_plist
+0x17540	1630	ok	<EXTERNAL>::SSL_set_verify
+0x1754c	1637	ok	<EXTERNAL>::usbmuxd_recv_timeout
+0x17558	1644	ok	mobilesync_receive
+0x17564	1651	ok	<EXTERNAL>::puts
+0x17570	1660	ok	<EXTERNAL>::strftime
+0x1758c	1669	ok	idevice_connection_receive_timeout
+0x17598	1676	ok	<EXTERNAL>::EVP_PKEY_new
+0x175a8	1685	ok	mutex_lock
+0x175b4	1694	ok	<EXTERNAL>::plist_array_get_item
+0x175c0	1701	ok	property_list_service_receive_plist
+0x175cc	1708	ok	debugserver_command_new
+0x175d8	1715	ok	userpref_read_system_buid
+0x175e4	1722	ok	service_disable_ssl
+0x175f0	1729	ok	<EXTERNAL>::SSL_shutdown
+0x1760c	1738	ok	<EXTERNAL>::plist_get_data_val
+0x17618	1745	ok	service_send
+0x17624	1752	ok	<EXTERNAL>::X509_set1_notAfter
+0x17630	1759	ok	debug_info_real
+0x1763c	1766	ok	userpref_get_config_dir
+0x17648	1773	ok	<EXTERNAL>::ASN1_TIME_set
+0x17654	1782	ok	<EXTERNAL>::X509_sign
+0x17660	1791	ok	instproxy_client_options_set_return_attributes
+0x1766c	1798	ok	<EXTERNAL>::rand
+0x17678	1807	ok	idevice_connection_send
+0x17684	1814	ok	<EXTERNAL>::plist_from_bin
+0x17690	1821	ok	<EXTERNAL>::X509_set_serialNumber
+0x1769c	1830	ok	<EXTERNAL>::readdir64
+0x176a8	1839	ok	device_link_service_disconnect
+0x176b4	1846	ok	debugserver_command_free
+0x176c0	1853	ok	restored_goodbye
+0x176cc	1860	ok	lockdownd_pair
+0x176d8	1867	ok	<EXTERNAL>::EVP_PKEY_assign
+0x176e4	1876	ok	mutex_init
+0x176f0	1883	ok	lockdownd_service_descriptor_free
+0x176fc	1890	ok	device_link_service_receive_message
+0x17708	1897	ok	<EXTERNAL>::plist_copy
+0x17714	1904	ok	<EXTERNAL>::fread
+0x17720	1913	ok	property_list_service_client_free
+0x17730	1920	ok	<EXTERNAL>::plist_free
+0x1773c	1927	ok	<EXTERNAL>::usbmuxd_get_device_by_udid
+0x17748	1934	ok	<EXTERNAL>::ASN1_TIME_free
+0x17754	1941	ok	device_link_service_send
+0x17760	1948	ok	<EXTERNAL>::BIO_int_ctrl
+0x1776c	1957	ok	<EXTERNAL>::strncmp
+0x17778	1966	ok	pair_record_set_host_id
+0x17784	1973	ok	<EXTERNAL>::gethostbyname
+0x17790	1982	ok	<EXTERNAL>::realloc
+0x1779c	1991	ok	idevice_connect
+0x177a8	1998	ok	<EXTERNAL>::usbmuxd_get_device_list
+0x177b4	2005	ok	debugserver_client_receive_response
+0x177c0	2012	ok	debug_plist_real
+0x177cc	2019	ok	<EXTERNAL>::setsockopt
+0x177d8	2028	ok	<EXTERNAL>::X509V3_set_ctx
+0x177e4	2036	ok	syslog_relay_receive_with_timeout
+0x177f0	2043	ok	<EXTERNAL>::usbmuxd_read_pair_record
+0x177fc	2050	ok	<EXTERNAL>::EVP_sha1
+0x17808	2059	ok	<EXTERNAL>::strcmp
+0x17814	2068	ok	<EXTERNAL>::SSL_get_error
+0x17820	2077	ok	<EXTERNAL>::PEM_write_bio_X509
+0x1782c	2086	ok	<EXTERNAL>::X509V3_EXT_cleanup
+0x17838	2093	ok	restored_client_free
+0x17844	2100	ok	<EXTERNAL>::__errno_location
+0x17850	2109	ok	<EXTERNAL>::SSL_CTX_free
+0x1785c	2116	ok	<EXTERNAL>::__cxa_finalize
+0x17868	2123	ok	<EXTERNAL>::sprintf
+0x17884	2132	ok	device_link_service_send_ping
+0x17890	2139	ok	<EXTERNAL>::pthread_once
+0x17894	2148	ok	<EXTERNAL>::pthread_once
+0x178a0	2157	ok	<EXTERNAL>::fputs
+0x178b0	2166	ok	entry
+0x178c4	2173	ok	_INIT_1
+0x178d8	2180	ok	FUN_000178d8
+0x178fc	2187	ok	FUN_000178fc
+0x17928	2193	ok	FUN_00017928
+0x1795c	2199	ok	_FINI_0
+0x1799c	2210	ok	_INIT_0
+0x179a0	2216	ok	socket_set_verbose
+0x179ac	2223	ok	socket_check_fd
+0x17b00	2306	ok	socket_accept
+0x17b30	2328	ok	socket_shutdown
+0x17b34	2337	ok	socket_close
+0x17b38	2346	ok	socket_create_unix
+0x17bbc	2383	ok	socket_connect_unix
+0x17cf8	2446	ok	socket_create
+0x17da8	2498	ok	socket_connect
+0x17ec8	2557	ok	socket_receive_timeout
+0x17f40	2580	ok	socket_receive
+0x17f54	2587	ok	socket_peek
+0x17f68	2594	ok	socket_send
+0x17f70	2601	ok	internal_set_debug_level
+0x17f7c	2608	ok	debug_info_real
+0x18038	2639	ok	debug_buffer
+0x18110	2691	ok	debug_buffer_to_file
+0x18150	2706	ok	debug_plist_real
+0x181bc	2730	ok	FUN_000181bc
+0x18234	2750	ok	userpref_get_config_dir
+0x182c0	2777	ok	userpref_read_system_buid
+0x18320	2794	ok	userpref_get_paired_udids
+0x18440	2880	ok	userpref_save_pair_record
+0x18474	2894	ok	userpref_read_pair_record
+0x184d4	2934	ok	userpref_config_pair_record
+0x18558	2970	ok	userpref_delete_pair_record
+0x18568	2984	ok	pair_record_get_host_id
+0x18590	2998	ok	pair_record_set_host_id
+0x185b0	3008	ok	pair_record_get_item_as_key_data
+0x18618	3049	ok	pair_record_import_key_with_name
+0x18622	3093	ok	pair_record_import_crt_with_name
+0x18626	3137	ok	pair_record_set_item_from_key_data
+0x18650	3153	ok	pair_record_generate_keys_and_certs
+0x188f0	3273	ok	FUN_000188f0
+0x18b5c	3458	ok	FUN_00018b5c
+0x18c18	3492	ok	FUN_00018c18
+0x18c84	3513	ok	string_concat
+0x18ce4	3552	ok	string_build_path
+0x18d58	3591	ok	string_format_size
+0x18e60	3646	ok	string_toupper
+0x18e8c	3663	ok	generate_uuid
+0x18ef0	3693	ok	buffer_read_from_filename
+0x18f6c	3725	ok	buffer_write_to_filename
+0x18f9c	3739	ok	plist_read_from_filename
+0x18ffc	3768	ok	plist_write_to_filename
+0x19040	3800	ok	plist_print_to_stream
+0x19076	3824	ok	thread_new
+0x19080	3831	ok	thread_free
+0x19082	3837	ok	thread_join
+0x19088	3844	ok	mutex_init
+0x1908e	3851	ok	mutex_destroy
+0x19092	3860	ok	mutex_lock
+0x19096	3869	ok	mutex_unlock
+0x1909a	3878	ok	thread_once
+0x190a0	3887	ok	FUN_000190a0
+0x190cc	3895	ok	FUN_000190cc
+0x19114	3903	ok	instproxy_client_new
+0x19158	3928	ok	instproxy_client_start_service
+0x1918c	3940	ok	instproxy_client_free
+0x191e4	3966	ok	instproxy_status_get_error
+0x19888	4365	ok	instproxy_status_get_name
+0x198ac	4381	ok	instproxy_status_get_percent_complete
+0x198d8	4396	ok	instproxy_status_get_current_list
+0x1997c	4443	ok	FUN_0001997c
+0x19a14	4485	ok	instproxy_command_get_name
+0x19a38	4501	ok	FUN_00019a38
+0x19c2c	4603	ok	FUN_00019c2c
+0x19d04	4657	ok	instproxy_browse_with_callback
+0x19d78	4682	ok	instproxy_browse
+0x19e04	4714	ok	instproxy_lookup
+0x19edc	4762	ok	instproxy_install
+0x19f58	4784	ok	instproxy_upgrade
+0x19fd4	4806	ok	instproxy_uninstall
+0x1a050	4828	ok	instproxy_lookup_archives
+0x1a0b4	4850	ok	instproxy_archive
+0x1a130	4872	ok	instproxy_restore
+0x1a1ac	4894	ok	instproxy_remove_archive
+0x1a228	4916	ok	instproxy_check_capabilities_match
+0x1a348	4959	ok	instproxy_client_options_new
+0x1a34c	4966	ok	instproxy_client_options_add
+0x1a408	5013	ok	instproxy_client_options_set_return_attributes
+0x1a45c	5047	ok	instproxy_client_options_free
+0x1a464	5057	ok	instproxy_client_get_path_for_bundle_identifier
+0x1a5dc	5140	ok	service_client_free
+0x1a610	5161	ok	service_send
+0x1a6a4	5192	ok	service_receive_with_timeout
+0x1a710	5218	ok	service_receive
+0x1a720	5225	ok	service_enable_ssl
+0x1a74c	5245	ok	service_client_new
+0x1a798	5277	ok	service_client_factory_start_service
+0x1a870	5324	ok	service_disable_ssl
+0x1a89c	5344	ok	diagnostics_relay_client_new
+0x1a8d8	5373	ok	FUN_0001a8d8
+0x1a8f4	5392	ok	FUN_0001a8f4
+0x1a994	5433	ok	FUN_0001a994
+0x1aa84	5455	ok	diagnostics_relay_client_start_service
+0x1aab8	5468	ok	diagnostics_relay_client_free
+0x1aae0	5490	ok	diagnostics_relay_goodbye
+0x1ab74	5534	ok	diagnostics_relay_sleep
+0x1abe8	5576	ok	diagnostics_relay_restart
+0x1abf8	5634	ok	diagnostics_relay_shutdown
+0x1ac08	5692	ok	diagnostics_relay_request_diagnostics
+0x1ac9c	5740	ok	diagnostics_relay_query_mobilegestalt
+0x1ad54	5791	ok	diagnostics_relay_query_ioregistry_entry
+0x1ae2c	5848	ok	diagnostics_relay_query_ioregistry_plane
+0x1aee0	5899	ok	FUN_0001aee0
+0x1af10	5907	ok	FUN_0001af10
+0x1b044	5972	ok	FUN_0001b044
+0x1b3ec	6149	ok	FUN_0001b3ec
+0x1b41c	6157	ok	FUN_0001b41c
+0x1b484	6199	ok	afc_client_new_with_service_client
+0x1b4e4	6235	ok	afc_client_new
+0x1b524	6265	ok	afc_client_start_service
+0x1b558	6276	ok	afc_client_free
+0x1b58e	6297	ok	afc_read_directory
+0x1b624	6340	ok	afc_get_device_info
+0x1b69e	6382	ok	afc_get_device_info_key
+0x1b6f6	6425	ok	afc_remove_path
+0x1b75e	6455	ok	afc_rename_path
+0x1b834	6496	ok	afc_make_directory
+0x1b88c	6523	ok	afc_get_file_info
+0x1b904	6558	ok	afc_file_open
+0x1ba2c	6626	ok	afc_file_read
+0x1bb6c	6702	ok	afc_file_write
+0x1bc2c	6742	ok	afc_file_close
+0x1bcb0	6774	ok	afc_file_lock
+0x1bd5c	6811	ok	afc_file_seek
+0x1bdcc	6852	ok	afc_file_tell
+0x1be40	6890	ok	afc_file_truncate
+0x1bea8	6927	ok	afc_truncate
+0x1bf4c	6964	ok	afc_make_link
+0x1c09c	7012	ok	afc_set_file_time
+0x1c13e	7049	ok	afc_remove_path_and_contents
+0x1c1a0	7077	ok	afc_dictionary_free
+0x1c1c4	7099	ok	FUN_0001c1c4
+0x1c28c	7155	ok	FUN_0001c28c
+0x1c33c	7211	ok	mobilebackup_client_start_service
+0x1c370	7224	ok	mobilebackup_client_free
+0x1c3a8	7248	ok	mobilebackup_client_new
+0x1c440	7289	ok	mobilebackup_receive
+0x1c45e	7306	ok	mobilebackup_send
+0x1c480	7323	ok	mobilebackup_request_backup
+0x1c614	7397	ok	mobilebackup_send_backup_file_received
+0x1c624	7404	ok	mobilebackup_request_restore
+0x1c7c0	7478	ok	mobilebackup_receive_restore_file_received
+0x1c7d0	7485	ok	mobilebackup_receive_restore_application_received
+0x1c7e0	7492	ok	mobilebackup_send_restore_complete
+0x1c8f4	7554	ok	mobilebackup_send_error
+0x1c940	7573	ok	FUN_0001c940
+0x1c9b4	7600	ok	device_link_service_client_new
+0x1c9fa	7632	ok	device_link_service_client_free
+0x1ca20	7654	ok	device_link_service_version_exchange
+0x1cca0	7791	ok	device_link_service_disconnect
+0x1cd00	7822	ok	device_link_service_send_ping
+0x1cd58	7850	ok	device_link_service_send_process_message
+0x1cdc0	7879	ok	device_link_service_receive_message
+0x1ce1c	7909	ok	device_link_service_receive_process_message
+0x1cee0	7969	ok	device_link_service_send
+0x1cefe	7990	ok	device_link_service_receive
+0x1cf20	8011	ok	sbservices_client_new
+0x1cf58	8034	ok	FUN_0001cf58
+0x1cf84	8042	ok	FUN_0001cf84
+0x1cfb0	8050	ok	sbservices_client_start_service
+0x1cfe4	8062	ok	sbservices_client_free
+0x1d020	8082	ok	sbservices_get_icon_state
+0x1d114	8133	ok	sbservices_set_icon_state
+0x1d1b8	8166	ok	sbservices_get_icon_pngdata
+0x1d2a4	8216	ok	sbservices_get_interface_orientation
+0x1d378	8266	ok	sbservices_get_home_screen_wallpaper_pngdata
+0x1d448	8312	ok	mobile_image_mounter_new
+0x1d480	8335	ok	mobile_image_mounter_start_service
+0x1d4b4	8348	ok	mobile_image_mounter_free
+0x1d4dc	8366	ok	mobile_image_mounter_lookup_image
+0x1d5bc	8410	ok	mobile_image_mounter_upload_image
+0x1d944	8574	ok	mobile_image_mounter_mount_image
+0x1da6c	8626	ok	mobile_image_mounter_hangup
+0x1db54	8673	ok	webinspector_client_new
+0x1dc1c	8711	ok	webinspector_client_start_service
+0x1dc50	8724	ok	webinspector_client_free
+0x1dc7c	8742	ok	webinspector_send
+0x1dda8	8806	ok	webinspector_receive_with_timeout
+0x1df9c	8906	ok	webinspector_receive
+0x1dfa4	8913	ok	heartbeat_client_new
+0x1e06c	8951	ok	heartbeat_client_start_service
+0x1e0a0	8963	ok	heartbeat_client_free
+0x1e0cc	8981	ok	heartbeat_send
+0x1e124	9003	ok	heartbeat_receive_with_timeout
+0x1e194	9027	ok	heartbeat_receive
+0x1e19c	9034	ok	FUN_0001e19c
+0x1e1cc	9048	ok	FUN_0001e1cc
+0x1e4cc	9240	ok	FUN_0001e4cc
+0x1e618	9317	ok	lockdownd_client_set_label
+0x1e638	9335	ok	lockdownd_receive
+0x1e668	9355	ok	lockdownd_send
+0x1e694	9375	ok	lockdownd_stop_session
+0x1e7b4	9427	ok	lockdownd_client_free
+0x1ea44	9460	ok	lockdownd_query_type
+0x1eb54	9516	ok	lockdownd_get_value
+0x1ec60	9565	ok	FUN_0001ec60
+0x1f124	9786	ok	lockdownd_set_value
+0x1f210	9829	ok	lockdownd_remove_value
+0x1f2e0	9873	ok	lockdownd_get_device_udid
+0x1f310	9890	ok	lockdownd_get_device_name
+0x1f340	9907	ok	lockdownd_client_new
+0x1f410	9950	ok	lockdownd_pair
+0x1f458	9966	ok	lockdownd_pair_with_options
+0x1f470	9974	ok	lockdownd_validate_pair
+0x1f488	9981	ok	lockdownd_unpair
+0x1f4a0	9988	ok	lockdownd_enter_recovery
+0x1f544	10024	ok	lockdownd_goodbye
+0x1f604	10066	ok	lockdownd_start_session
+0x1f810	10167	ok	lockdownd_client_new_with_handshake
+0x1f9b4	10255	ok	lockdownd_start_service
+0x1f9bc	10334	ok	lockdownd_start_service_with_escrow_bag
+0x1f9c4	10440	ok	lockdownd_activate
+0x1faa4	10482	ok	lockdownd_deactivate
+0x1fb64	10521	ok	lockdownd_get_sync_data_classes
+0x1fc88	10590	ok	lockdownd_data_classes_free
+0x1fca8	10606	ok	lockdownd_service_descriptor_free
+0x1fce4	10615	ok	idevice_event_subscribe
+0x1fd2c	10633	ok	idevice_event_unsubscribe
+0x1fd6c	10650	ok	idevice_get_device_list
+0x1fe08	10691	ok	idevice_device_list_free
+0x1fe26	10708	ok	idevice_set_debug_level
+0x1fe2a	10715	ok	idevice_new
+0x1fe62	10741	ok	idevice_free
+0x1fe90	10763	ok	idevice_connection_send
+0x1ff54	10803	ok	idevice_connection_receive_timeout
+0x20044	10851	ok	idevice_connection_receive
+0x20104	10891	ok	idevice_connection_get_fd
+0x2014c	10911	ok	idevice_get_handle
+0x20190	10931	ok	idevice_get_udid
+0x201ac	10948	ok	idevice_connect
+0x2024c	10984	ok	idevice_connection_enable_ssl
+0x20534	11133	ok	idevice_connection_disable_ssl
+0x20598	11171	ok	idevice_disconnect
+0x205f8	11200	ok	file_relay_client_new
+0x20634	11229	ok	file_relay_client_start_service
+0x20668	11241	ok	file_relay_client_free
+0x20690	11263	ok	file_relay_request_sources_timeout
+0x20944	11391	ok	file_relay_request_sources
+0x2094c	11398	ok	np_client_new
+0x20988	11422	ok	FUN_00020988
+0x209b4	11430	ok	FUN_000209b4
+0x209e0	11438	ok	np_notifier
+0x20bd0	11536	ok	np_client_start_service
+0x20c04	11548	ok	np_client_free
+0x20d18	11614	ok	np_post_notification
+0x20da8	11645	ok	np_observe_notification
+0x20e3c	11676	ok	np_observe_notifications
+0x20e64	11701	ok	np_set_notify_callback
+0x20f2c	11748	ok	house_arrest_client_new
+0x20f60	11773	ok	house_arrest_client_start_service
+0x20f94	11786	ok	house_arrest_client_free
+0x20fb8	11804	ok	house_arrest_send_request
+0x21024	11841	ok	house_arrest_send_command
+0x2108c	11865	ok	house_arrest_get_result
+0x210f0	11898	ok	afc_client_new_from_house_arrest_client
+0x21112	11916	ok	misagent_client_new
+0x21144	11941	ok	FUN_00021144
+0x211a0	11967	ok	misagent_client_start_service
+0x211d4	11978	ok	misagent_client_free
+0x211f8	11996	ok	misagent_install
+0x2132c	12055	ok	misagent_copy
+0x21454	12114	ok	misagent_copy_all
+0x2157c	12174	ok	misagent_remove
+0x216ac	12232	ok	misagent_get_status_code
+0x216b8	12241	ok	mobilesync_client_start_service
+0x216ec	12252	ok	mobilesync_client_free
+0x21728	12273	ok	mobilesync_client_new
+0x217c8	12316	ok	mobilesync_receive
+0x217e6	12333	ok	mobilesync_send
+0x21850	12350	ok	mobilesync_start
+0x21a90	12472	ok	mobilesync_finish
+0x21b34	12519	ok	mobilesync_get_all_records_from_device
+0x21b40	12542	ok	mobilesync_get_changes_from_device
+0x21b4c	12565	ok	mobilesync_receive_changes
+0x21c50	12634	ok	mobilesync_clear_all_records_on_device
+0x21d6c	12698	ok	mobilesync_acknowledge_changes_from_device
+0x21db8	12719	ok	mobilesync_ready_to_send_changes_from_computer
+0x21eac	12790	ok	mobilesync_send_changes
+0x21f64	12830	ok	mobilesync_remap_identifiers
+0x22054	12894	ok	mobilesync_cancel
+0x220c0	12920	ok	mobilesync_anchors_new
+0x220ee	12944	ok	mobilesync_anchors_free
+0x2210c	12957	ok	mobilesync_actions_new
+0x22110	12964	ok	mobilesync_actions_add
+0x221b4	13012	ok	mobilesync_actions_free
+0x221bc	13022	ok	syslog_relay_client_new
+0x22294	13062	ok	syslog_relay_client_start_service
+0x222c8	13075	ok	syslog_relay_client_free
+0x22330	13104	ok	syslog_relay_receive_with_timeout
+0x2239c	13135	ok	syslog_relay_receive
+0x223ac	13142	ok	syslog_relay_worker
+0x22454	13171	ok	syslog_relay_start_capture
+0x224c4	13206	ok	syslog_relay_stop_capture
+0x224e4	13222	ok	debugserver_client_new
+0x225bc	13262	ok	FUN_000225bc
+0x225e8	13277	ok	debugserver_client_start_service
+0x2261c	13290	ok	debugserver_client_free
+0x22650	13311	ok	debugserver_client_send
+0x226e0	13343	ok	debugserver_client_receive_with_timeout
+0x2274c	13374	ok	FUN_0002274c
+0x22788	13396	ok	debugserver_client_receive
+0x22798	13403	ok	debugserver_command_new
+0x227fc	13439	ok	debugserver_command_free
+0x22840	13464	ok	debugserver_encode_string
+0x22898	13487	ok	debugserver_decode_string
+0x228ec	13518	ok	debugserver_client_set_ack_mode
+0x22940	13542	ok	debugserver_client_receive_response
+0x22c84	13692	ok	debugserver_client_send_command
+0x22ea0	13789	ok	debugserver_client_set_environment_hex_encoded
+0x22ef0	13821	ok	debugserver_client_set_argv
+0x233e8	13901	ok	property_list_service_client_new
+0x23438	13932	ok	property_list_service_client_free
+0x2346c	13953	ok	property_list_service_send_xml_plist
+0x23472	14005	ok	property_list_service_send_binary_plist
+0x23478	14020	ok	property_list_service_receive_plist_with_timeout
+0x2347c	14133	ok	property_list_service_receive_plist
+0x23484	14245	ok	property_list_service_enable_ssl
+0x234b0	14265	ok	property_list_service_disable_ssl
+0x234dc	14285	ok	screenshotr_client_start_service
+0x23510	14298	ok	screenshotr_client_free
+0x23544	14318	ok	screenshotr_client_new
+0x235e0	14359	ok	screenshotr_take_screenshot
+0x23764	14433	ok	FUN_00023764
+0x23794	14447	ok	restored_client_set_label
+0x237b2	14465	ok	restored_receive
+0x237de	14487	ok	restored_send
+0x237fc	14506	ok	restored_query_type
+0x2395c	14572	ok	restored_query_value
+0x23a28	14613	ok	restored_get_value
+0x23a68	14644	ok	restored_goodbye
+0x23ba8	14710	ok	restored_client_free
+0x23bf0	14742	ok	restored_client_new
+0x23ccc	14791	ok	restored_start_restore
+0x23d50	14817	ok	restored_reboot
+0x23dc0	14852	ok	mobilebackup2_client_start_service
+0x23df4	14865	ok	mobilebackup2_client_free
+0x23e2c	14889	ok	mobilebackup2_client_new
+0x23ec8	14930	ok	mobilebackup2_send_message
+0x23f78	14986	ok	mobilebackup2_receive_message
+0x23f8e	14998	ok	mobilebackup2_send_raw
+0x23fe8	15032	ok	mobilebackup2_receive_raw
+0x24040	15064	ok	mobilebackup2_version_exchange
+0x241ec	15168	ok	mobilebackup2_send_request
+0x242e4	15210	ok	mobilebackup2_send_status_response
+0x24694	15247	ok	FUN_00024694
+0x24700	15361	ok	FUN_00024700
+0x2470c	15368	ok	_DT_FINI
+0x3b000		external	<EXTERNAL>::TLSv1_method
+0x3b004		external	<EXTERNAL>::BIO_new_mem_buf
+0x3b008		external	<EXTERNAL>::usbmuxd_connect
+0x3b00c		external	<EXTERNAL>::BIO_s_socket
+0x3b010		external	<EXTERNAL>::strerror
+0x3b014		external	<EXTERNAL>::plist_new_real
+0x3b018		external	<EXTERNAL>::__ctype_toupper_loc
+0x3b01c		external	<EXTERNAL>::SSL_set_bio
+0x3b020		external	<EXTERNAL>::BIO_free
+0x3b024		external	<EXTERNAL>::BIO_s_mem
+0x3b028		external	<EXTERNAL>::connect
+0x3b02c		external	<EXTERNAL>::srand
+0x3b030		external	<EXTERNAL>::usbmuxd_send
+0x3b034		external	<EXTERNAL>::localtime
+0x3b038		external	<EXTERNAL>::BIO_ctrl
+0x3b03c		external	<EXTERNAL>::opendir
+0x3b040		external	<EXTERNAL>::memcmp
+0x3b044		external	<EXTERNAL>::plist_dict_set_item
+0x3b048		external	<EXTERNAL>::usbmuxd_save_pair_record
+0x3b04c		external	<EXTERNAL>::vasprintf
+0x3b050		external	<EXTERNAL>::plist_from_xml
+0x3b054		external	<EXTERNAL>::usbmuxd_unsubscribe
+0x3b058		external	<EXTERNAL>::ASN1_TIME_new
+0x3b05c		external	<EXTERNAL>::plist_get_key_val
+0x3b060		external	<EXTERNAL>::__gmon_start__
+0x3b064		external	<EXTERNAL>::rewind
+0x3b068		external	<EXTERNAL>::ASN1_INTEGER_new
+0x3b06c		external	<EXTERNAL>::strncpy
+0x3b070		external	<EXTERNAL>::fclose
+0x3b074		external	<EXTERNAL>::plist_new_dict
+0x3b078		external	<EXTERNAL>::recv
+0x3b07c		external	<EXTERNAL>::PEM_read_bio_PrivateKey
+0x3b080		external	<EXTERNAL>::plist_get_real_val
+0x3b084		external	<EXTERNAL>::listen
+0x3b088		external	<EXTERNAL>::X509_set_pubkey
+0x3b08c		external	<EXTERNAL>::stpcpy
+0x3b090		external	<EXTERNAL>::X509_new
+0x3b094		external	<EXTERNAL>::SSL_CTX_use_RSAPrivateKey
+0x3b098		external	<EXTERNAL>::memset
+0x3b09c		external	<EXTERNAL>::plist_get_bool_val
+0x3b0a0		external	<EXTERNAL>::plist_dict_remove_item
+0x3b0a4		external	<EXTERNAL>::X509_add_ext
+0x3b0a8		external	<EXTERNAL>::perror
+0x3b0ac		external	<EXTERNAL>::plist_dict_new_iter
+0x3b0b0		external	<EXTERNAL>::plist_new_bool
+0x3b0b4		external	<EXTERNAL>::ASN1_INTEGER_set
+0x3b0b8		external	<EXTERNAL>::BIO_new
+0x3b0bc		external	<EXTERNAL>::usbmuxd_delete_pair_record
+0x3b0c0		external	<EXTERNAL>::SSL_free
+0x3b0c4		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x3b0c8		external	<EXTERNAL>::PEM_read_bio_X509
+0x3b0cc		external	<EXTERNAL>::free
+0x3b0d0		external	<EXTERNAL>::PEM_read_bio_RSAPrivateKey
+0x3b0d4		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x3b0d8		external	<EXTERNAL>::fseek
+0x3b0dc		external	<EXTERNAL>::accept
+0x3b0e0		external	<EXTERNAL>::pthread_mutex_unlock
+0x3b0e4		external	<EXTERNAL>::socket
+0x3b0e8		external	<EXTERNAL>::SSL_set_connect_state
+0x3b0ec		external	<EXTERNAL>::SSL_CTX_new
+0x3b0f0		external	<EXTERNAL>::fflush
+0x3b0f4		external	<EXTERNAL>::plist_get_node_type
+0x3b0f8		external	<EXTERNAL>::SSL_read
+0x3b0fc		external	<EXTERNAL>::pthread_mutex_lock
+0x3b100		external	<EXTERNAL>::strlen
+0x3b104		external	<EXTERNAL>::SSL_get_current_cipher
+0x3b108		external	<EXTERNAL>::unlink
+0x3b10c		external	<EXTERNAL>::plist_new_data
+0x3b110		external	<EXTERNAL>::pthread_create
+0x3b114		external	<EXTERNAL>::memcpy
+0x3b118		external	<EXTERNAL>::fopen64
+0x3b11c		external	<EXTERNAL>::plist_to_bin
+0x3b120		external	<EXTERNAL>::plist_to_xml
+0x3b124		external	<EXTERNAL>::plist_access_path
+0x3b128		external	<EXTERNAL>::plist_dict_get_item
+0x3b12c		external	<EXTERNAL>::ftell
+0x3b130		external	<EXTERNAL>::RSA_free
+0x3b134		external	<EXTERNAL>::X509_EXTENSION_free
+0x3b138		external	<EXTERNAL>::strcpy
+0x3b13c		external	<EXTERNAL>::SSL_CIPHER_get_name
+0x3b140		external	<EXTERNAL>::plist_array_get_size
+0x3b144		external	<EXTERNAL>::pthread_mutex_destroy
+0x3b148		external	<EXTERNAL>::printf
+0x3b14c		external	<EXTERNAL>::ASN1_INTEGER_free
+0x3b150		external	<EXTERNAL>::X509_set1_notBefore
+0x3b154		external	<EXTERNAL>::PEM_read_bio_RSAPublicKey
+0x3b158		external	<EXTERNAL>::asprintf
+0x3b15c		external	<EXTERNAL>::plist_get_date_val
+0x3b160		external	<EXTERNAL>::pthread_mutex_init
+0x3b164		external	<EXTERNAL>::plist_dict_next_item
+0x3b168		external	<EXTERNAL>::usbmuxd_subscribe
+0x3b16c		external	<EXTERNAL>::shutdown
+0x3b170		external	<EXTERNAL>::bind
+0x3b174		external	<EXTERNAL>::usbmuxd_read_buid
+0x3b178		external	<EXTERNAL>::strstr
+0x3b17c		external	<EXTERNAL>::select
+0x3b180		external	<EXTERNAL>::close
+0x3b184		external	<EXTERNAL>::plist_get_string_val
+0x3b188		external	<EXTERNAL>::EVP_PKEY_free
+0x3b18c		external	<EXTERNAL>::fwrite
+0x3b190		external	<EXTERNAL>::plist_new_array
+0x3b194		external	<EXTERNAL>::usbmuxd_disconnect
+0x3b198		external	<EXTERNAL>::closedir
+0x3b19c		external	<EXTERNAL>::time
+0x3b1a0		external	<EXTERNAL>::plist_get_uint_val
+0x3b1a4		external	<EXTERNAL>::__ctype_b_loc
+0x3b1a8		external	<EXTERNAL>::__xstat64
+0x3b1ac		external	<EXTERNAL>::fprintf
+0x3b1b0		external	<EXTERNAL>::usbmuxd_recv
+0x3b1b4		external	<EXTERNAL>::plist_new_uint
+0x3b1b8		external	<EXTERNAL>::strdup
+0x3b1bc		external	<EXTERNAL>::malloc
+0x3b1c0		external	<EXTERNAL>::plist_array_append_item
+0x3b1c4		external	<EXTERNAL>::SSL_do_handshake
+0x3b1c8		external	<EXTERNAL>::SSL_new
+0x3b1cc		external	<EXTERNAL>::SSL_CTX_use_certificate
+0x3b1d0		external	<EXTERNAL>::SSL_write
+0x3b1d4		external	<EXTERNAL>::plist_new_string
+0x3b1d8		external	<EXTERNAL>::fputc
+0x3b1dc		external	<EXTERNAL>::X509V3_EXT_conf_nid
+0x3b1e0		external	<EXTERNAL>::usbmuxd_device_list_free
+0x3b1e4		external	<EXTERNAL>::sleep
+0x3b1e8		external	<EXTERNAL>::send
+0x3b1ec		external	<EXTERNAL>::usbmuxd_config_pair_record
+0x3b1f0		external	<EXTERNAL>::strcat
+0x3b1f4		external	<EXTERNAL>::X509_free
+0x3b1f8		external	<EXTERNAL>::X509_set_version
+0x3b1fc		external	<EXTERNAL>::SSL_set_verify
+0x3b200		external	<EXTERNAL>::usbmuxd_recv_timeout
+0x3b204		external	<EXTERNAL>::puts
+0x3b208		external	<EXTERNAL>::strftime
+0x3b210		external	<EXTERNAL>::EVP_PKEY_new
+0x3b214		external	<EXTERNAL>::plist_array_get_item
+0x3b218		external	<EXTERNAL>::SSL_shutdown
+0x3b21c		external	<EXTERNAL>::plist_get_data_val
+0x3b220		external	<EXTERNAL>::X509_set1_notAfter
+0x3b224		external	<EXTERNAL>::ASN1_TIME_set
+0x3b228		external	<EXTERNAL>::X509_sign
+0x3b230		external	<EXTERNAL>::rand
+0x3b234		external	<EXTERNAL>::plist_from_bin
+0x3b238		external	<EXTERNAL>::X509_set_serialNumber
+0x3b23c		external	<EXTERNAL>::readdir64
+0x3b240		external	<EXTERNAL>::EVP_PKEY_assign
+0x3b244		external	<EXTERNAL>::plist_copy
+0x3b248		external	<EXTERNAL>::fread
+0x3b24c		external	<EXTERNAL>::plist_free
+0x3b250		external	<EXTERNAL>::usbmuxd_get_device_by_udid
+0x3b254		external	<EXTERNAL>::ASN1_TIME_free
+0x3b258		external	<EXTERNAL>::BIO_int_ctrl
+0x3b25c		external	<EXTERNAL>::strncmp
+0x3b260		external	<EXTERNAL>::gethostbyname
+0x3b264		external	<EXTERNAL>::realloc
+0x3b268		external	<EXTERNAL>::usbmuxd_get_device_list
+0x3b26c		external	<EXTERNAL>::setsockopt
+0x3b270		external	<EXTERNAL>::X509V3_set_ctx
+0x3b274		external	<EXTERNAL>::usbmuxd_read_pair_record
+0x3b278		external	<EXTERNAL>::EVP_sha1
+0x3b27c		external	<EXTERNAL>::strcmp
+0x3b280		external	<EXTERNAL>::SSL_get_error
+0x3b284		external	<EXTERNAL>::PEM_write_bio_X509
+0x3b288		external	<EXTERNAL>::X509V3_EXT_cleanup
+0x3b28c		external	<EXTERNAL>::__errno_location
+0x3b290		external	<EXTERNAL>::SSL_CTX_free
+0x3b294		external	<EXTERNAL>::__cxa_finalize
+0x3b298		external	<EXTERNAL>::sprintf
+0x3b29c		external	<EXTERNAL>::pthread_join
+0x3b2a0		external	<EXTERNAL>::pthread_once
+0x3b2a4		external	<EXTERNAL>::fputs

@@ -1,0 +1,21 @@
+address	line	status	symbol
+0x103d0	1	ok	_DT_INIT
+0x103f0	8	ok	<EXTERNAL>::property_set
+0x103fc	15	ok	<EXTERNAL>::__system_properties_init
+0x10408	22	ok	<EXTERNAL>::__libc_start_main
+0x10420	29	ok	<EXTERNAL>::fputs
+0x1042c	38	ok	<EXTERNAL>::abort
+0x1048c	45	ok	entry
+0x104bc	57	ok	FUN_000104bc
+0x104e0	64	ok	FUN_000104e0
+0x10504	70	ok	FUN_00010504
+0x10530	76	ok	_FINI_0
+0x10548	86	ok	_INIT_0
+0x1054c	92	ok	FUN_0001054c
+0x10590	109	ok	_DT_FINI
+0x22008		external	<EXTERNAL>::__gmon_start__
+0x22010		external	<EXTERNAL>::__system_properties_init
+0x22014		external	<EXTERNAL>::fputs
+0x22018		external	<EXTERNAL>::abort
+0x2201c		external	<EXTERNAL>::property_set
+0x22020		external	<EXTERNAL>::__libc_start_main

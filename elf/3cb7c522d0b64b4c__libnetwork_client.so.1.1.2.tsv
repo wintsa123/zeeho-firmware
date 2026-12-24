@@ -1,0 +1,188 @@
+address	line	status	symbol
+0x13eec	1	ok	_DT_INIT
+0x13f0c	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x13f18	15	ok	<EXTERNAL>::std::__cxx11::string::string
+0x13f24	22	ok	network::NetworkManagerNotifyListener::~NetworkManagerNotifyListener
+0x13f30	31	ok	<EXTERNAL>::android::String8::~String8
+0x13f3c	38	ok	android::sp<accessory::ServiceReply>::~sp
+0x13f54	45	ok	android::sp<accessory::ServiceClient>::~sp
+0x13f60	52	ok	android::sp<network::NMSItemManagerCommon>::~sp
+0x13f6c	60	ok	<EXTERNAL>::accessory::ServiceDiscoverer::bindTo
+0x13f78	67	ok	accessory::ServiceItem::ServiceItem
+0x13f84	74	ok	android::sp<network::NetDevice>::sp
+0x13f90	81	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x13f9c	88	ok	network::NetDevice::NetDevice
+0x13fa8	95	ok	network::NMServiceItem::~NMServiceItem
+0x13fb4	102	ok	network::NMServiceItem::~NMServiceItem
+0x13fc0	109	ok	network::NetworkServiceInfo::NetworkServiceInfo
+0x13fcc	116	ok	<EXTERNAL>::accessory::ServiceDiscoverer::self
+0x13fd8	123	ok	<EXTERNAL>::__assert_fail
+0x13fe4	130	ok	android::sp<accessory::ServiceItem>::~sp
+0x14000	137	ok	network::NMServiceItem::NMServiceItem
+0x1400c	144	ok	<EXTERNAL>::gettimeofday
+0x14018	153	ok	<EXTERNAL>::__android_log_print
+0x14024	160	ok	network::NetworkServiceInfo::~NetworkServiceInfo
+0x14030	167	ok	<EXTERNAL>::__gxx_personality_v0
+0x1403c	174	ok	android::sp<network::NetDevice>::~sp
+0x14048	181	ok	network::NetworkManagerItf::clearNetworkManager
+0x14054	188	ok	android::sp<network::NetworkMsgListenerItf>::~sp
+0x14060	196	ok	network::NetworkManager::clearServiceClient
+0x1406c	203	ok	<EXTERNAL>::strlen
+0x14078	212	ok	accessory::ServiceItem::~ServiceItem
+0x14084	219	ok	<EXTERNAL>::android::RefBase::decStrong
+0x14090	226	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1409c	233	ok	android::sp<accessory::ServiceItem>::sp<network::NMSItemManagerCommon>
+0x140a8	242	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x140b4	249	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x140c0	256	ok	<EXTERNAL>::android::RefBase::RefBase
+0x140cc	263	ok	android::sp<network::NMSItemManagerCommon>::sp
+0x140d8	272	ok	android::sp<accessory::ServiceItem>::sp<network::NMSItemManagerCommon>
+0x140e4	281	ok	network::NetDevice::~NetDevice
+0x140f0	288	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x140fc	295	ok	<EXTERNAL>::network::NMServiceProtocol::NMServiceProtocol
+0x14108	302	ok	accessory::ServiceItem::~ServiceItem
+0x14114	309	ok	android::sp<accessory::ServiceInfo>::~sp
+0x14120	316	ok	std::operator!=
+0x1412c	325	ok	<EXTERNAL>::android::String8::String8
+0x14138	332	ok	android::sp<accessory::ServiceNotifyListener>::~sp
+0x14144	340	ok	network::NMSItemManagerCommon::NMSItemManagerCommon
+0x14150	348	ok	network::NetworkManager::NetworkManager
+0x1415c	355	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x14168	362	ok	network::NetworkManagerNotifyListener::NetworkManagerNotifyListener
+0x14174	371	ok	<EXTERNAL>::operator.delete
+0x14180	378	ok	<EXTERNAL>::operator.new
+0x1418c	387	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x14198	394	ok	<EXTERNAL>::__cxa_finalize
+0x141a4	401	ok	network::NetworkManager::~NetworkManager
+0x141b0	408	ok	entry
+0x141e0	417	ok	FUN_000141e0
+0x14204	424	ok	FUN_00014204
+0x14230	430	ok	FUN_00014230
+0x14264	436	ok	_FINI_0
+0x142a4	447	ok	_INIT_0
+0x142a8	453	ok	network::NetworkServiceInfo::servicename
+0x142b4	459	ok	android::sp<network::NetworkManagerItf>::~sp
+0x142ce	472	ok	network::NetworkServiceInfo::protocol
+0x142ea	487	ok	FUN_000142ea
+0x14330	509	ok	FUN_00014330
+0x14414	548	ok	FUN_00014414
+0x14470	569	ok	network::NetworkManager::setNetworkMsgListener
+0x144f8	595	ok	network::NetworkManager::setNetworkMsgListener
+0x14558	602	ok	accessory::ServiceItem::~ServiceItem
+0x14560	617	ok	accessory::ServiceItem::~ServiceItem
+0x14568	627	ok	accessory::ServiceItem::~ServiceItem
+0x14578	634	ok	accessory::ServiceItem::~ServiceItem
+0x1458c	642	ok	accessory::ServiceItem::~ServiceItem
+0x1459c	649	ok	network::NetDevice::NetDevice
+0x145d4	666	ok	network::NetDevice::NetDevice
+0x14638	678	ok	accessory::ServiceItem::ServiceItem
+0x14654	695	ok	accessory::ServiceItem::ServiceItem
+0x14670	703	ok	network::NMServiceItem::NMServiceItem
+0x1468c	718	ok	network::NMServiceItem::NMServiceItem
+0x14708	727	ok	network::NMServiceItem::~NMServiceItem
+0x14710	740	ok	network::NMServiceItem::~NMServiceItem
+0x14718	749	ok	network::NMServiceItem::~NMServiceItem
+0x14728	756	ok	network::NMServiceItem::~NMServiceItem
+0x1473c	764	ok	network::NMServiceItem::~NMServiceItem
+0x1474c	771	ok	network::NMSItemManagerCommon::NMSItemManagerCommon
+0x147bc	793	ok	network::NMSItemManagerCommon::NMSItemManagerCommon
+0x14858	810	ok	network::NetworkServiceInfo::NetworkServiceInfo
+0x148b4	835	ok	network::NetworkServiceInfo::NetworkServiceInfo
+0x1492c	853	ok	network::NetworkManagerNotifyListener::NetworkManagerNotifyListener
+0x1494c	874	ok	network::NetworkManagerNotifyListener::NetworkManagerNotifyListener
+0x14978	886	ok	network::NetworkManagerItf::clearNetworkManager
+0x149a4	896	ok	network::NetworkManager::clearServiceClient
+0x149f8	913	ok	android::sp<network::NetDevice>::~sp
+0x14a12	926	ok	android::sp<network::NetDevice>::sp
+0x14a30	940	ok	network::NetworkManagerNotifyListener::onNotify
+0x14b84	1012	ok	android::sp<accessory::ServiceClient>::~sp
+0x14b9e	1025	ok	android::sp<network::NetworkMsgListenerItf>::~sp
+0x14bb8	1038	ok	android::sp<accessory::ServiceNotifyListener>::~sp
+0x14c94	1051	ok	network::NetworkManager::~NetworkManager
+0x14c9c	1077	ok	network::NetworkManager::~NetworkManager
+0x14ca4	1103	ok	network::NetworkManager::~NetworkManager
+0x14cb6	1110	ok	network::NetworkManager::~NetworkManager
+0x14cc8	1117	ok	network::NetworkManager::~NetworkManager
+0x14cdc	1125	ok	network::NetworkManager::~NetworkManager
+0x14cee	1132	ok	network::NetworkManager::~NetworkManager
+0x14d00	1139	ok	android::sp<accessory::ServiceInfo>::~sp
+0x14ed0	1152	ok	network::NetworkManager::NetworkManager
+0x14ed8	1201	ok	network::NetworkManager::NetworkManager
+0x14ee0	1249	ok	network::NetworkManagerItf::self
+0x14f5c	1273	ok	android::sp<accessory::ServiceItem>::sp<network::NMSItemManagerCommon>
+0x14f78	1285	ok	android::sp<accessory::ServiceItem>::~sp
+0x14f92	1298	ok	android::sp<accessory::ServiceReply>::~sp
+0x14fac	1311	ok	network::NetworkManager::startup
+0x15070	1350	ok	network::NetworkManager::startup
+0x15084	1357	ok	network::NetworkManager::shutdown
+0x15148	1396	ok	network::NetworkManager::shutdown
+0x1515c	1403	ok	network::NetworkManager::getVersion[abi:cxx11]
+0x15244	1444	ok	network::NetworkManager::getVersion[abi:cxx11]
+0x15256	1451	ok	android::sp<network::NMSItemManagerCommon>::sp
+0x15272	1463	ok	android::sp<network::NMSItemManagerCommon>::~sp
+0x1528c	1476	ok	android::sp<accessory::ServiceItem>::sp<network::NMSItemManagerCommon>
+0x152a8	1491	ok	network::NetworkManager::enableNetDevice
+0x15398	1536	ok	network::NetworkManager::enableNetDevice
+0x153ac	1543	ok	network::NetworkManager::disableNetDevice
+0x1549c	1588	ok	network::NetworkManager::disableNetDevice
+0x154b0	1595	ok	network::NetworkManager::getNetDeviceCount
+0x15594	1637	ok	network::NetworkManager::getNetDeviceCount
+0x155a8	1644	ok	network::NetworkManager::setLocalIpAddr
+0x156a4	1691	ok	network::NetworkManager::setLocalIpAddr
+0x156b6	1699	ok	std::operator!=
+0x156c4	1708	ok	network::NetworkManager::getNetDeviceInfo
+0x157fc	1765	ok	network::NetworkManager::getNetDeviceInfo
+0x15810	1774	ok	network::NetworkManager::getLocalIpAddr
+0x15928	1826	ok	network::NetworkManager::getLocalIpAddr
+0x1593c	1834	ok	network::NetworkManager::getLocalIpv6Addr
+0x15a54	1886	ok	network::NetworkManager::getLocalIpv6Addr
+0x15ac4	1894	ok	network::NetworkManagerNotifyListener::~NetworkManagerNotifyListener
+0x15acc	1907	ok	network::NetworkManagerNotifyListener::~NetworkManagerNotifyListener
+0x15adc	1916	ok	network::NetworkManagerNotifyListener::~NetworkManagerNotifyListener
+0x15af0	1926	ok	network::NetworkManagerNotifyListener::~NetworkManagerNotifyListener
+0x15b00	1935	ok	network::NetworkManagerNotifyListener::~NetworkManagerNotifyListener
+0x15b7c	1952	ok	network::NetworkServiceInfo::~NetworkServiceInfo
+0x15b84	1970	ok	network::NetworkServiceInfo::~NetworkServiceInfo
+0x15b94	1977	ok	network::NetworkServiceInfo::~NetworkServiceInfo
+0x15ba8	1986	ok	network::NetworkServiceInfo::~NetworkServiceInfo
+0x15bb8	1993	ok	network::NetworkServiceInfo::~NetworkServiceInfo
+0x15c14	2014	ok	network::NetDevice::~NetDevice
+0x15c1c	2025	ok	network::NetDevice::~NetDevice
+0x15c2c	2032	ok	network::NetDevice::~NetDevice
+0x15c40	2040	ok	network::NetDevice::~NetDevice
+0x15c50	2047	ok	network::NetDevice::~NetDevice
+0x15c58	2061	ok	_DT_FINI
+0x28000		external	<EXTERNAL>::android::RefBase::incStrong
+0x28004		external	<EXTERNAL>::std::__cxx11::string::string
+0x28008		external	<EXTERNAL>::android::String8::~String8
+0x28010		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x28014		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x28018		external	<EXTERNAL>::__gmon_start__
+0x2801c		external	<EXTERNAL>::accessory::ServiceDiscoverer::bindTo
+0x28020		external	<EXTERNAL>::std::__cxx11::string::compare
+0x28024		external	<EXTERNAL>::accessory::ServiceDiscoverer::self
+0x28028		external	<EXTERNAL>::__assert_fail
+0x2802c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x28030		external	<EXTERNAL>::__cxa_pure_virtual
+0x28034		external	<EXTERNAL>::__aeabi_atexit
+0x28038		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x2803c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x28040		external	<EXTERNAL>::gettimeofday
+0x28044		external	<EXTERNAL>::__android_log_print
+0x28048		external	<EXTERNAL>::__gxx_personality_v0
+0x2804c		external	<EXTERNAL>::strlen
+0x28050		external	<EXTERNAL>::android::RefBase::decStrong
+0x28054		external	<EXTERNAL>::__cxa_end_cleanup
+0x28058		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x2805c		external	<EXTERNAL>::android::RefBase::~RefBase
+0x28064		external	<EXTERNAL>::android::RefBase::RefBase
+0x28068		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x28070		external	<EXTERNAL>::network::NMServiceProtocol::NMServiceProtocol
+0x28074		external	<EXTERNAL>::android::String8::String8
+0x28078		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x2807c		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x28080		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x28084		external	<EXTERNAL>::operator.delete
+0x28088		external	<EXTERNAL>::operator.new
+0x2808c		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x28094		external	<EXTERNAL>::__cxa_finalize

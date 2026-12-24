@@ -1,0 +1,282 @@
+address	line	status	symbol
+0x120c0	1	ok	_DT_INIT
+0x120e0	8	ok	ptr_array_free
+0x120ec	15	ok	<EXTERNAL>::localtime_r
+0x120f8	24	ok	<EXTERNAL>::memcmp
+0x12104	33	ok	plist_dict_set_item
+0x12108	40	ok	plist_dict_set_item
+0x12114	47	ok	plist_free_data
+0x12130	54	ok	copy_tm_to_TM64
+0x12140	61	ok	plist_get_key_val
+0x1214c	68	ok	plist_compare_node_value
+0x12164	75	ok	node_iterator_bind
+0x12170	82	ok	<EXTERNAL>::strptime
+0x1217c	91	ok	<EXTERNAL>::strncpy
+0x12188	100	ok	mktime64
+0x1218c	107	ok	mktime64
+0x12198	114	ok	byte_array_grow
+0x121a8	121	ok	node_create
+0x121b4	128	ok	<EXTERNAL>::putchar
+0x121c0	137	ok	node_detach
+0x121dc	144	ok	node_debug
+0x121e8	151	ok	<EXTERNAL>::mktime
+0x121f4	160	ok	asctime64_r
+0x12200	167	ok	ptr_array_add
+0x1220c	174	ok	plist_access_pathv
+0x12228	181	ok	plist_dict_new_iter
+0x12234	188	ok	base64decode
+0x12240	195	ok	<EXTERNAL>::modf
+0x1224c	204	ok	node_list_remove
+0x12258	211	ok	plist_new_plist_data
+0x12264	218	ok	<EXTERNAL>::strtoull
+0x12270	227	ok	plist_bin_deinit
+0x12280	234	ok	<EXTERNAL>::free
+0x1228c	241	ok	hash_table_destroy
+0x12298	248	ok	byte_array_new
+0x122a4	255	ok	plist_get_parent
+0x122b4	262	ok	plist_new_node
+0x122c0	269	ok	node_destroy
+0x122cc	276	ok	byte_array_append
+0x122dc	283	ok	node_insert
+0x122e8	290	ok	node_iterator_next
+0x122f4	297	ok	plist_get_data
+0x12304	304	ok	node_nth_child
+0x12314	311	ok	node_attach
+0x12320	318	ok	plist_get_node_type
+0x12330	325	ok	node_iterator_destroy
+0x1233c	332	ok	plist_bin_init
+0x12348	339	ok	node_list_destroy
+0x12354	346	ok	hash_table_remove
+0x12360	353	ok	node_first_child
+0x1236c	360	ok	<EXTERNAL>::strlen
+0x12378	369	ok	gmtime64_r
+0x12384	376	ok	ptr_array_new
+0x12394	383	ok	<EXTERNAL>::memcpy
+0x123a4	392	ok	node_n_children
+0x123b0	399	ok	plist_dict_get_item
+0x123bc	406	ok	localtime64_r
+0x123c8	413	ok	node_list_create
+0x123d4	420	ok	byte_array_free
+0x123e0	427	ok	plist_array_get_size
+0x123ec	434	ok	<EXTERNAL>::printf
+0x123f8	443	ok	<EXTERNAL>::raise
+0x12408	452	ok	hash_table_insert
+0x12414	459	ok	plist_dict_next_item
+0x12420	466	ok	copy_TM64_to_tm
+0x1242c	473	ok	<EXTERNAL>::atof
+0x12438	482	ok	plist_new_array
+0x12454	489	ok	plist_new_uint
+0x12460	496	ok	<EXTERNAL>::strdup
+0x1246c	505	ok	<EXTERNAL>::malloc
+0x12478	514	ok	plist_array_append_item
+0x12484	521	ok	ptr_array_index
+0x12494	528	ok	node_list_add
+0x124a0	535	ok	list_init
+0x124ac	542	ok	timegm64
+0x124b8	549	ok	<EXTERNAL>::memmove
+0x124c4	558	ok	base64encode
+0x124d4	565	ok	<EXTERNAL>::puts
+0x124e0	574	ok	<EXTERNAL>::strftime
+0x124ec	583	ok	plist_array_set_item
+0x124f8	590	ok	node_list_insert
+0x12504	597	ok	plist_array_get_item
+0x12510	604	ok	node_prev_sibling
+0x1251c	611	ok	hash_table_new
+0x12538	618	ok	plist_is_binary
+0x12544	625	ok	plist_data_compare
+0x12550	632	ok	plist_copy
+0x1255c	639	ok	<EXTERNAL>::snprintf
+0x1256c	648	ok	plist_free
+0x12578	655	ok	hash_table_lookup
+0x12584	662	ok	<EXTERNAL>::strncmp
+0x12590	671	ok	<EXTERNAL>::realloc
+0x1259c	680	ok	node_iterator_create
+0x125b8	687	ok	<EXTERNAL>::strcmp
+0x125d4	696	ok	<EXTERNAL>::__errno_location
+0x125e0	705	ok	node_next_sibling
+0x125ec	712	ok	<EXTERNAL>::__cxa_finalize
+0x125f8	719	ok	<EXTERNAL>::sprintf
+0x12618	728	ok	entry
+0x1262c	735	ok	_INIT_1
+0x12640	742	ok	main
+0x126c0	763	ok	FUN_000126c0
+0x126e4	770	ok	FUN_000126e4
+0x12710	776	ok	FUN_00012710
+0x12744	782	ok	_FINI_0
+0x12784	793	ok	_INIT_0
+0x12788	799	ok	FUN_00012788
+0x12834	833	ok	FUN_00012834
+0x1289e	866	ok	FUN_0001289e
+0x128f0	890	ok	FUN_000128f0
+0x12948	915	ok	FUN_00012948
+0x132dc	1659	ok	plist_bin_init
+0x132de	1665	ok	plist_bin_deinit
+0x132e0	1671	ok	plist_from_bin
+0x133fc	1745	ok	plist_to_bin
+0x13ab0	2204	ok	byte_array_new
+0x13ace	2218	ok	byte_array_free
+0x13ae8	2231	ok	byte_array_grow
+0x13b1c	2253	ok	byte_array_append
+0x13b54	2266	ok	base64encode
+0x13c14	2341	ok	base64decode
+0x13d0c	2410	ok	hash_table_new
+0x13d48	2429	ok	hash_table_destroy
+0x13d96	2459	ok	hash_table_insert
+0x13df8	2490	ok	hash_table_lookup
+0x13e36	2510	ok	hash_table_remove
+0x13e9e	2546	ok	FUN_00013e9e
+0x13eec	2588	ok	FUN_00013eec
+0x14008	2662	ok	timegm64
+0x14234	2803	ok	copy_tm_to_TM64
+0x14260	2840	ok	copy_TM64_to_tm
+0x1428c	2877	ok	mktime64
+0x14480	3003	ok	timelocal64
+0x14488	3010	ok	gmtime64_r
+0x14814	3243	ok	localtime64_r
+0x148d8	3303	ok	asctime64_r
+0x14934	3317	ok	ctime64_r
+0x149c0	3327	ok	plist_is_binary
+0x149e0	3343	ok	plist_from_memory
+0x14a10	3948	ok	plist_new_node
+0x14a18	3955	ok	plist_get_data
+0x14a1e	3967	ok	FUN_00014a1e
+0x14a84	4016	ok	FUN_00014a84
+0x14b00	4068	ok	plist_new_plist_data
+0x14b08	4075	ok	plist_free_data
+0x14b3a	4094	ok	FUN_00014b3a
+0x14b7c	4114	ok	plist_new_dict
+0x14b8e	4125	ok	plist_new_array
+0x14ba0	4136	ok	plist_new_string
+0x14bcc	4156	ok	plist_new_bool
+0x14bea	4170	ok	plist_new_uint
+0x14c0c	4185	ok	plist_new_uid
+0x14c2e	4200	ok	plist_new_real
+0x14c58	4215	ok	plist_new_data
+0x14c88	4232	ok	plist_new_date
+0x14cd8	4251	ok	plist_free
+0x14ce0	4261	ok	plist_dict_new_iter
+0x14cf6	4274	ok	plist_get_parent
+0x14cfc	4286	ok	plist_get_node_type
+0x14d10	4301	ok	FUN_00014d10
+0x14e04	4374	ok	plist_copy
+0x14e18	4386	ok	plist_array_get_size
+0x14e34	4399	ok	plist_array_get_item
+0x14e54	4414	ok	plist_array_get_item_index
+0x14e76	4440	ok	plist_array_set_item
+0x14eb4	4458	ok	plist_array_append_item
+0x14ed2	4471	ok	plist_array_insert_item
+0x14ef4	4483	ok	plist_array_remove_item
+0x14f18	4496	ok	plist_dict_get_size
+0x14f34	4512	ok	plist_dict_get_item
+0x14fa0	4548	ok	plist_dict_set_item
+0x15080	4603	ok	plist_dict_insert_item
+0x15084	4610	ok	plist_dict_remove_item
+0x150c4	4629	ok	plist_access_pathv
+0x15100	4654	ok	plist_access_path
+0x1511a	4666	ok	plist_get_key_val
+0x15144	4680	ok	plist_dict_next_item
+0x1519e	4709	ok	plist_dict_merge
+0x15216	4745	ok	plist_dict_get_item_key
+0x1523a	4763	ok	plist_get_string_val
+0x15264	4777	ok	plist_get_bool_val
+0x1528c	4791	ok	plist_get_uint_val
+0x152b6	4805	ok	plist_get_uid_val
+0x152e0	4819	ok	plist_get_real_val
+0x1530a	4833	ok	plist_get_data_val
+0x15330	4848	ok	plist_get_date_val
+0x153a8	4873	ok	plist_data_compare
+0x15440	4917	ok	plist_compare_node_value
+0x1544a	4926	ok	plist_set_key_val
+0x1546a	4936	ok	plist_set_string_val
+0x1548a	4946	ok	plist_set_bool_val
+0x154a8	4955	ok	plist_set_uint_val
+0x154c4	4967	ok	plist_set_uid_val
+0x154e0	4979	ok	plist_set_real_val
+0x154fc	4988	ok	plist_set_data_val
+0x15510	4995	ok	plist_set_date_val
+0x15550	5009	ok	FUN_00015550
+0x1557c	5021	ok	FUN_0001557c
+0x1558c	5034	ok	FUN_0001558c
+0x15860	5210	ok	FUN_00015860
+0x15878	5221	ok	FUN_00015878
+0x158ca	5247	ok	FUN_000158ca
+0x15918	5280	ok	FUN_00015918
+0x16040	5649	ok	FUN_00016040
+0x16284	5798	ok	plist_xml_init
+0x16286	5804	ok	plist_xml_deinit
+0x16288	5810	ok	plist_to_xml
+0x162d8	5829	ok	plist_from_xml
+0x16ab4	6363	ok	ptr_array_new
+0x16adc	6381	ok	ptr_array_free
+0x16af6	6394	ok	ptr_array_add
+0x16b2e	6413	ok	ptr_array_index
+0x16b42	6422	ok	list_init
+0x16b4a	6430	ok	list_destroy
+0x16b52	6440	ok	list_add
+0x16b58	6446	ok	list_remove
+0x16b5e	6452	ok	node_list_destroy
+0x16b66	6465	ok	node_list_create
+0x16b8a	6480	ok	node_list_add
+0x16bac	6499	ok	node_list_insert
+0x16bfe	6548	ok	node_list_remove
+0x16c3e	6586	ok	node_destroy
+0x16c76	6607	ok	node_attach
+0x16cac	6632	ok	node_create
+0x16d08	6662	ok	node_detach
+0x16d28	6679	ok	node_insert
+0x16d60	6704	ok	node_debug
+0x16dc8	6735	ok	node_n_children
+0x16dce	6747	ok	node_first_child
+0x16dd8	6759	ok	node_prev_sibling
+0x16dde	6771	ok	node_next_sibling
+0x16de4	6783	ok	node_nth_child
+0x16e10	6804	ok	node_child_position
+0x16e44	6825	ok	node_copy_deep
+0x16e86	6849	ok	node_iterator_next
+0x16e98	6859	ok	node_iterator_bind
+0x16eae	6874	ok	node_iterator_destroy
+0x16eb8	6884	ok	node_iterator_create
+0x16f0c	6916	ok	iterator_destroy
+0x16f14	6926	ok	iterator_create
+0x16f30	6947	ok	iterator_next
+0x16f34	6953	ok	iterator_bind
+0x16f46	6959	ok	FUN_00016f46
+0x171d4	7004	ok	FUN_000171d4
+0x1750c	7015	ok	FUN_0001750c
+0x17568	7138	ok	FUN_00017568
+0x17608	7173	ok	FUN_00017608
+0x17644	7184	ok	FUN_00017644
+0x17678	7199	ok	FUN_00017678
+0x176c0	7213	ok	FUN_000176c0
+0x177d4	7309	ok	_DT_FINI
+0x29000		external	<EXTERNAL>::localtime_r
+0x29004		external	<EXTERNAL>::memcmp
+0x29008		external	<EXTERNAL>::__gmon_start__
+0x2900c		external	<EXTERNAL>::strptime
+0x29010		external	<EXTERNAL>::strncpy
+0x29014		external	<EXTERNAL>::putchar
+0x29018		external	<EXTERNAL>::calloc
+0x2901c		external	<EXTERNAL>::mktime
+0x29020		external	<EXTERNAL>::modf
+0x29024		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x29028		external	<EXTERNAL>::strtoull
+0x2902c		external	<EXTERNAL>::free
+0x29030		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x29034		external	<EXTERNAL>::strlen
+0x29038		external	<EXTERNAL>::memcpy
+0x2903c		external	<EXTERNAL>::printf
+0x29040		external	<EXTERNAL>::raise
+0x29044		external	<EXTERNAL>::atof
+0x29048		external	<EXTERNAL>::strdup
+0x2904c		external	<EXTERNAL>::malloc
+0x29050		external	<EXTERNAL>::memmove
+0x29054		external	<EXTERNAL>::puts
+0x29058		external	<EXTERNAL>::strftime
+0x2905c		external	<EXTERNAL>::snprintf
+0x29060		external	<EXTERNAL>::strncmp
+0x29064		external	<EXTERNAL>::realloc
+0x29068		external	<EXTERNAL>::strcmp
+0x2906c		external	<EXTERNAL>::__errno_location
+0x29070		external	<EXTERNAL>::__cxa_finalize
+0x29074		external	<EXTERNAL>::sprintf
+0x29078		external	<EXTERNAL>::pthread_once

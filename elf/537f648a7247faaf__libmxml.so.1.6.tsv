@@ -1,0 +1,201 @@
+address	line	status	symbol
+0x120d0	1	ok	_DT_INIT
+0x120f0	8	ok	mxmlEntityGetName
+0x120fc	15	ok	<EXTERNAL>::calloc
+0x12108	24	ok	<EXTERNAL>::vasprintf
+0x12128	33	ok	<EXTERNAL>::strcmp
+0x12134	42	ok	<EXTERNAL>::__cxa_finalize
+0x12140	49	ok	<EXTERNAL>::strtol
+0x1214c	58	ok	<EXTERNAL>::read
+0x12158	67	ok	mxmlDelete
+0x12168	74	ok	<EXTERNAL>::memmove
+0x12178	83	ok	<EXTERNAL>::free
+0x12184	90	ok	_mxml_global
+0x12190	97	ok	<EXTERNAL>::memcpy
+0x1219c	106	ok	mxmlNewReal
+0x121a8	113	ok	mxmlSaveString
+0x121b4	120	ok	mxmlNewElement
+0x121c0	127	ok	<EXTERNAL>::strdup
+0x121dc	136	ok	<EXTERNAL>::realloc
+0x121e8	145	ok	mxmlRemove
+0x121f4	152	ok	_mxml_vstrdupf
+0x12200	159	ok	mxmlElementSetAttr
+0x1220c	166	ok	mxmlEntityGetValue
+0x12218	173	ok	mxmlFindElement
+0x12224	180	ok	mxmlAdd
+0x12230	187	ok	_mxml_strdupf
+0x1223c	194	ok	<EXTERNAL>::malloc
+0x12248	203	ok	<EXTERNAL>::strerror
+0x12254	212	ok	<EXTERNAL>::pthread_once
+0x1226c	221	ok	<EXTERNAL>::__ctype_b_loc
+0x12278	230	ok	mxmlNewInteger
+0x12284	237	ok	<EXTERNAL>::strlen
+0x12290	246	ok	<EXTERNAL>::strchr
+0x1229c	255	ok	<EXTERNAL>::fprintf
+0x122a8	264	ok	<EXTERNAL>::pthread_key_delete
+0x122b4	273	ok	mxmlNewText
+0x122c0	280	ok	mxmlNewCustom
+0x122cc	287	ok	<EXTERNAL>::__errno_location
+0x122d8	296	ok	<EXTERNAL>::snprintf
+0x122e4	305	ok	mxmlNewOpaque
+0x122f0	312	ok	<EXTERNAL>::strtod
+0x122fc	321	ok	mxmlWalkNext
+0x12308	328	ok	<EXTERNAL>::write
+0x12314	337	ok	mxmlElementGetAttr
+0x12320	344	ok	<EXTERNAL>::pthread_setspecific
+0x1232c	353	ok	<EXTERNAL>::strrchr
+0x12338	362	ok	<EXTERNAL>::sprintf
+0x12344	371	ok	mxml_error
+0x12350	378	ok	<EXTERNAL>::putc
+0x1235c	387	ok	mxmlIndexDelete
+0x12368	394	ok	<EXTERNAL>::vsnprintf
+0x12374	403	ok	<EXTERNAL>::strncmp
+0x12380	412	ok	<EXTERNAL>::getc
+0x1238c	421	ok	mxmlRelease
+0x12398	428	ok	<EXTERNAL>::pthread_getspecific
+0x123a4	437	ok	entry
+0x123d4	453	ok	FUN_000123d4
+0x123f8	460	ok	FUN_000123f8
+0x12424	466	ok	FUN_00012424
+0x12458	472	ok	_FINI_0
+0x12498	483	ok	_INIT_0
+0x1249c	489	ok	FUN_0001249c
+0x12548	540	ok	mxmlElementDeleteAttr
+0x125a6	575	ok	mxmlElementGetAttr
+0x125d6	598	ok	mxmlElementGetAttrByIndex
+0x12604	623	ok	mxmlElementGetAttrCount
+0x12612	632	ok	mxmlElementSetAttr
+0x12644	652	ok	mxmlElementSetAttrf
+0x12694	674	ok	mxmlEntityAddCallback
+0x126c4	695	ok	mxmlEntityGetName
+0x12704	715	ok	mxmlEntityGetValue
+0x12730	738	ok	mxmlEntityRemoveCallback
+0x12770	768	ok	_mxml_entity_cb
+0x127e8	809	ok	FUN_000127e8
+0x127fc	819	ok	FUN_000127fc
+0x12a68	857	ok	FUN_00012a68
+0x12b70	945	ok	FUN_00012b70
+0x12c34	1010	ok	FUN_00012c34
+0x12e78	1180	ok	FUN_00012e78
+0x12ebc	1222	ok	FUN_00012ebc
+0x12ef2	1248	ok	FUN_00012ef2
+0x12f2e	1268	ok	FUN_00012f2e
+0x12f48	1282	ok	FUN_00012f48
+0x13a4c	1915	ok	FUN_00013a4c
+0x13a86	1940	ok	FUN_00013a86
+0x13dd4	2191	ok	FUN_00013dd4
+0x13e54	2248	ok	FUN_00013e54
+0x14228	2529	ok	mxmlLoadFd
+0x14258	2536	ok	mxmlLoadFile
+0x14274	2543	ok	mxmlLoadString
+0x14294	2553	ok	mxmlSaveFd
+0x142f4	2578	ok	mxmlSaveFile
+0x14330	2602	ok	mxmlSaveString
+0x14390	2636	ok	mxmlSaveAllocString
+0x143e8	2659	ok	mxmlSAXLoadFd
+0x1441c	2666	ok	mxmlSAXLoadFile
+0x14434	2673	ok	mxmlSAXLoadString
+0x14454	2684	ok	mxmlSetCustomHandlers
+0x14464	2695	ok	mxmlSetErrorCallback
+0x14470	2705	ok	mxmlSetWrapMargin
+0x14480	2715	ok	mxmlGetCDATA
+0x144ac	2740	ok	mxmlGetCustom
+0x144cc	2761	ok	mxmlGetElement
+0x144da	2770	ok	mxmlGetFirstChild
+0x144e8	2779	ok	mxmlGetInteger
+0x14508	2791	ok	mxmlGetLastChild
+0x14516	2800	ok	mxmlGetNextSibling
+0x1451c	2812	ok	mxmlGetOpaque
+0x1453c	2833	ok	mxmlGetParent
+0x14542	2845	ok	mxmlGetPrevSibling
+0x14548	2857	ok	mxmlGetReal
+0x1456e	2873	ok	mxmlGetText
+0x145a6	2898	ok	mxmlGetType
+0x145b2	2907	ok	mxmlGetUserData
+0x145b8	2919	ok	FUN_000145b8
+0x145e6	2937	ok	FUN_000145e6
+0x1461a	2954	ok	FUN_0001461a
+0x146ca	3014	ok	mxmlIndexDelete
+0x146ee	3030	ok	mxmlIndexEnum
+0x14708	3042	ok	mxmlIndexFind
+0x147ec	3122	ok	mxmlIndexGetCount
+0x147f2	3134	ok	mxmlIndexNew
+0x148f0	3201	ok	mxmlIndexReset
+0x14908	3210	ok	FUN_00014908
+0x14976	3257	ok	mxmlGetRefCount
+0x1497c	3269	ok	mxmlRemove
+0x149a2	3296	ok	mxmlAdd
+0x14a24	3361	ok	FUN_00014a24
+0x14a4c	3377	ok	mxmlNewCDATA
+0x14a74	3396	ok	mxmlNewCustom
+0x14a88	3409	ok	mxmlNewElement
+0x14aa8	3428	ok	mxmlNewInteger
+0x14ab8	3440	ok	mxmlNewOpaque
+0x14ad8	3459	ok	mxmlNewOpaquef
+0x14b06	3478	ok	mxmlNewReal
+0x14b22	3491	ok	mxmlNewText
+0x14b46	3511	ok	mxmlNewTextf
+0x14b78	3531	ok	mxmlDelete
+0x14bae	3563	ok	mxmlNewXML
+0x14be4	3576	ok	mxmlRelease
+0x14c02	3595	ok	mxmlRetain
+0x14c14	3608	ok	mxmlWalkNext
+0x14c44	3644	ok	mxmlFindElement
+0x14cc2	3681	ok	mxmlFindPath
+0x14d70	3730	ok	mxmlWalkPrev
+0x14d9c	3759	ok	mxmlSetCDATA
+0x14e14	3786	ok	mxmlSetCustom
+0x14e4c	3807	ok	mxmlSetElement
+0x14e74	3827	ok	mxmlSetInteger
+0x14e98	3844	ok	mxmlSetOpaque
+0x14ed4	3866	ok	mxmlSetOpaquef
+0x14f1e	3888	ok	mxmlSetReal
+0x14f44	3906	ok	mxmlSetText
+0x14f84	3929	ok	mxmlSetTextf
+0x14fd2	3952	ok	mxmlSetUserData
+0x14ff8	3962	ok	mxml_ignore_cb
+0x14ffe	3968	ok	mxml_integer_cb
+0x15002	3974	ok	mxml_opaque_cb
+0x15006	3980	ok	mxml_real_cb
+0x1500a	3986	ok	_mxml_global
+0x15068	4003	ok	mxml_error
+0x150c8	4028	ok	_mxml_strdupf
+0x150ee	4050	ok	_mxml_strlcat
+0x1512a	4073	ok	_mxml_strlcpy
+0x15152	4089	ok	_mxml_vstrdupf
+0x15170	4105	ok	_DT_FINI
+0x28000		external	<EXTERNAL>::calloc
+0x28004		external	<EXTERNAL>::vasprintf
+0x28008		external	<EXTERNAL>::strcmp
+0x2800c		external	<EXTERNAL>::__cxa_finalize
+0x28010		external	<EXTERNAL>::strtol
+0x28014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x28018		external	<EXTERNAL>::read
+0x2801c		external	<EXTERNAL>::memmove
+0x28020		external	<EXTERNAL>::free
+0x28024		external	<EXTERNAL>::memcpy
+0x28028		external	<EXTERNAL>::strdup
+0x2802c		external	<EXTERNAL>::pthread_key_create
+0x28030		external	<EXTERNAL>::realloc
+0x28038		external	<EXTERNAL>::malloc
+0x2803c		external	<EXTERNAL>::strerror
+0x28040		external	<EXTERNAL>::pthread_once
+0x28044		external	<EXTERNAL>::__gmon_start__
+0x28048		external	<EXTERNAL>::__ctype_b_loc
+0x2804c		external	<EXTERNAL>::strlen
+0x28050		external	<EXTERNAL>::strchr
+0x28054		external	<EXTERNAL>::fprintf
+0x28058		external	<EXTERNAL>::pthread_key_delete
+0x2805c		external	<EXTERNAL>::__errno_location
+0x28060		external	<EXTERNAL>::snprintf
+0x28064		external	<EXTERNAL>::strtod
+0x28068		external	<EXTERNAL>::write
+0x2806c		external	<EXTERNAL>::pthread_setspecific
+0x28070		external	<EXTERNAL>::strrchr
+0x28074		external	<EXTERNAL>::sprintf
+0x28078		external	<EXTERNAL>::putc
+0x2807c		external	<EXTERNAL>::vsnprintf
+0x28080		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x28084		external	<EXTERNAL>::strncmp
+0x28088		external	<EXTERNAL>::getc
+0x2808c		external	<EXTERNAL>::pthread_getspecific

@@ -1,0 +1,198 @@
+address	line	status	symbol
+0x10f70	1	ok	_DT_INIT
+0x10f90	8	ok	<EXTERNAL>::calloc
+0x10f9c	17	ok	<EXTERNAL>::strstr
+0x10fa8	26	ok	<EXTERNAL>::raise
+0x10fb4	35	ok	<EXTERNAL>::fsync
+0x10fd0	44	ok	<EXTERNAL>::getpwuid
+0x10fdc	53	ok	<EXTERNAL>::printf
+0x10fe8	62	ok	<EXTERNAL>::mktime
+0x10ff4	71	ok	<EXTERNAL>::fflush
+0x11000	80	ok	<EXTERNAL>::getuid
+0x1100c	89	ok	<EXTERNAL>::free
+0x11018	96	ok	<EXTERNAL>::vsyslog
+0x11024	103	ok	<EXTERNAL>::fgets
+0x11030	112	ok	<EXTERNAL>::memcpy
+0x1103c	121	ok	<EXTERNAL>::time
+0x11048	130	ok	<EXTERNAL>::memcmp
+0x11054	139	ok	<EXTERNAL>::strdup
+0x11060	148	ok	<EXTERNAL>::sysconf
+0x1106c	157	ok	<EXTERNAL>::realloc
+0x11078	166	ok	<EXTERNAL>::strcasecmp
+0x11084	175	ok	<EXTERNAL>::geteuid
+0x11090	184	ok	<EXTERNAL>::tzset
+0x110ac	191	ok	<EXTERNAL>::getegid
+0x110b8	200	ok	<EXTERNAL>::strcat
+0x110c4	209	ok	<EXTERNAL>::ioctl
+0x110f0	218	ok	<EXTERNAL>::open64
+0x110fc	227	ok	<EXTERNAL>::puts
+0x11108	236	ok	<EXTERNAL>::malloc
+0x11114	245	ok	<EXTERNAL>::__libc_start_main
+0x11120	252	ok	<EXTERNAL>::strerror
+0x11138	261	ok	<EXTERNAL>::exit
+0x11148	268	ok	<EXTERNAL>::strlen
+0x11154	277	ok	<EXTERNAL>::strchr
+0x11160	286	ok	<EXTERNAL>::getopt
+0x1116c	295	ok	<EXTERNAL>::fprintf
+0x11178	304	ok	<EXTERNAL>::__errno_location
+0x11184	313	ok	<EXTERNAL>::snprintf
+0x11190	322	ok	<EXTERNAL>::memset
+0x111ac	331	ok	<EXTERNAL>::gmtime
+0x111b8	340	ok	<EXTERNAL>::fcntl64
+0x111c4	347	ok	<EXTERNAL>::vfprintf
+0x111d0	356	ok	<EXTERNAL>::fuse_main_real
+0x111dc	363	ok	<EXTERNAL>::isatty
+0x111e8	372	ok	<EXTERNAL>::fputs
+0x111f4	381	ok	<EXTERNAL>::abort
+0x11200	388	ok	<EXTERNAL>::close
+0x1120c	397	ok	<EXTERNAL>::strspn
+0x11218	406	ok	FUN_00011218
+0x11480	547	ok	entry
+0x114b0	558	ok	FUN_000114b0
+0x114d4	565	ok	FUN_000114d4
+0x114f8	571	ok	FUN_000114f8
+0x11524	577	ok	_FINI_0
+0x1153c	587	ok	_INIT_0
+0x1158c	593	ok	FUN_0001158c
+0x115fc	626	ok	FUN_000115fc
+0x119a4	634	ok	FUN_000119a4
+0x11a06	672	ok	FUN_00011a06
+0x11a2c	691	ok	FUN_00011a2c
+0x11a6c	715	ok	FUN_00011a6c
+0x11ab0	732	ok	FUN_00011ab0
+0x11b10	754	ok	FUN_00011b10
+0x11b3c	768	ok	FUN_00011b3c
+0x11ba8	797	ok	FUN_00011ba8
+0x11bec	823	ok	FUN_00011bec
+0x11d10	893	ok	FUN_00011d10
+0x11d18	900	ok	FUN_00011d18
+0x11d64	925	ok	FUN_00011d64
+0x120ac	1100	ok	FUN_000120ac
+0x120d8	1121	ok	FUN_000120d8
+0x12114	1143	ok	FUN_00012114
+0x12170	1163	ok	FUN_00012170
+0x12174	1169	ok	FUN_00012174
+0x1217a	1175	ok	FUN_0001217a
+0x12180	1182	ok	FUN_00012180
+0x12354	1290	ok	FUN_00012354
+0x1235a	1297	ok	FUN_0001235a
+0x12360	1304	ok	FUN_00012360
+0x124fc	1406	ok	FUN_000124fc
+0x12684	1491	ok	FUN_00012684
+0x126dc	1514	ok	FUN_000126dc
+0x12748	1537	ok	FUN_00012748
+0x127a8	1559	ok	FUN_000127a8
+0x127d4	1576	ok	FUN_000127d4
+0x12800	1591	ok	FUN_00012800
+0x12812	1600	ok	FUN_00012812
+0x1282a	1619	ok	FUN_0001282a
+0x128bc	1662	ok	FUN_000128bc
+0x12920	1696	ok	FUN_00012920
+0x12a40	1782	ok	FUN_00012a40
+0x12a8c	1803	ok	FUN_00012a8c
+0x12ac4	1823	ok	FUN_00012ac4
+0x12afc	1848	ok	FUN_00012afc
+0x12b34	1866	ok	FUN_00012b34
+0x12fec	2164	ok	FUN_00012fec
+0x1304e	2192	ok	FUN_0001304e
+0x1306c	2213	ok	FUN_0001306c
+0x1311c	2301	ok	FUN_0001311c
+0x13168	2327	ok	FUN_00013168
+0x133b4	2470	ok	FUN_000133b4
+0x133dc	2485	ok	FUN_000133dc
+0x13410	2502	ok	FUN_00013410
+0x135a8	2594	ok	FUN_000135a8
+0x135ec	2617	ok	FUN_000135ec
+0x135f4	2624	ok	FUN_000135f4
+0x13644	2645	ok	FUN_00013644
+0x136c4	2675	ok	FUN_000136c4
+0x136fc	2693	ok	FUN_000136fc
+0x13b20	2993	ok	FUN_00013b20
+0x13b28	3000	ok	FUN_00013b28
+0x13c28	3076	ok	FUN_00013c28
+0x13cd2	3122	ok	FUN_00013cd2
+0x13cec	3133	ok	FUN_00013cec
+0x13d08	3144	ok	FUN_00013d08
+0x13e68	3247	ok	FUN_00013e68
+0x13e78	3259	ok	FUN_00013e78
+0x140e0	3281	ok	FUN_000140e0
+0x14344	3413	ok	FUN_00014344
+0x143c8	3457	ok	FUN_000143c8
+0x14448	3495	ok	FUN_00014448
+0x14464	3503	ok	FUN_00014464
+0x144c0	3533	ok	FUN_000144c0
+0x145a0	3578	ok	FUN_000145a0
+0x146d0	3639	ok	FUN_000146d0
+0x14700	3658	ok	FUN_00014700
+0x14820	3730	ok	FUN_00014820
+0x149c0	3824	ok	FUN_000149c0
+0x149d0	3834	ok	FUN_000149d0
+0x14a74	3884	ok	FUN_00014a74
+0x14a98	3897	ok	FUN_00014a98
+0x14ab8	3914	ok	FUN_00014ab8
+0x14ad6	3924	ok	FUN_00014ad6
+0x14af6	3937	ok	FUN_00014af6
+0x14b1a	3952	ok	FUN_00014b1a
+0x14b30	3964	ok	FUN_00014b30
+0x14b70	3981	ok	FUN_00014b70
+0x14de8	4007	ok	FUN_00014de8
+0x14dee	4056	ok	FUN_00014dee
+0x1507c	4101	ok	FUN_0001507c
+0x15098	4112	ok	FUN_00015098
+0x15138	4147	ok	FUN_00015138
+0x15174	4158	ok	FUN_00015174
+0x15288	4254	ok	FUN_00015288
+0x152cc	4271	ok	FUN_000152cc
+0x152d8	4278	ok	_DT_FINI
+0x28004		external	<EXTERNAL>::__gmon_start__
+0x2800c		external	<EXTERNAL>::puts
+0x28010		external	<EXTERNAL>::memset
+0x28014		external	<EXTERNAL>::geteuid
+0x28018		external	<EXTERNAL>::getopt
+0x2801c		external	<EXTERNAL>::pwrite64
+0x28020		external	<EXTERNAL>::ioctl
+0x28024		external	<EXTERNAL>::strlen
+0x28028		external	<EXTERNAL>::printf
+0x2802c		external	<EXTERNAL>::open64
+0x28030		external	<EXTERNAL>::fcntl64
+0x28034		external	<EXTERNAL>::strspn
+0x28038		external	<EXTERNAL>::strdup
+0x2803c		external	<EXTERNAL>::gmtime
+0x28040		external	<EXTERNAL>::strtol
+0x28044		external	<EXTERNAL>::malloc
+0x28048		external	<EXTERNAL>::strcasecmp
+0x2804c		external	<EXTERNAL>::time
+0x28050		external	<EXTERNAL>::__libc_start_main
+0x28054		external	<EXTERNAL>::getpwuid
+0x28058		external	<EXTERNAL>::fprintf
+0x2805c		external	<EXTERNAL>::calloc
+0x28060		external	<EXTERNAL>::fuse_main_real
+0x28064		external	<EXTERNAL>::mktime
+0x28068		external	<EXTERNAL>::fgets
+0x2806c		external	<EXTERNAL>::vfprintf
+0x28070		external	<EXTERNAL>::strstr
+0x28074		external	<EXTERNAL>::pread64
+0x28078		external	<EXTERNAL>::free
+0x2807c		external	<EXTERNAL>::close
+0x28080		external	<EXTERNAL>::fflush
+0x28084		external	<EXTERNAL>::sysconf
+0x28088		external	<EXTERNAL>::memcmp
+0x2808c		external	<EXTERNAL>::strcat
+0x28090		external	<EXTERNAL>::tzset
+0x28094		external	<EXTERNAL>::memcpy
+0x28098		external	<EXTERNAL>::fputs
+0x2809c		external	<EXTERNAL>::raise
+0x280a0		external	<EXTERNAL>::__fxstat64
+0x280a4		external	<EXTERNAL>::strchr
+0x280a8		external	<EXTERNAL>::strerror
+0x280ac		external	<EXTERNAL>::isatty
+0x280b0		external	<EXTERNAL>::realloc
+0x280b4		external	<EXTERNAL>::abort
+0x280b8		external	<EXTERNAL>::lseek64
+0x280bc		external	<EXTERNAL>::getegid
+0x280c0		external	<EXTERNAL>::exit
+0x280c4		external	<EXTERNAL>::fsync
+0x280c8		external	<EXTERNAL>::__errno_location
+0x280cc		external	<EXTERNAL>::snprintf
+0x280d0		external	<EXTERNAL>::getuid
+0x280d4		external	<EXTERNAL>::vsyslog

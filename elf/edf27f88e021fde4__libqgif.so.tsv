@@ -1,0 +1,170 @@
+address	line	status	symbol
+0x115b4	1	ok	_DT_INIT
+0x115d4	8	ok	<EXTERNAL>::QImage::bits
+0x115e0	15	ok	<EXTERNAL>::QImage::byteCount
+0x115ec	22	ok	<EXTERNAL>::QImage::QImage
+0x115f8	29	ok	<EXTERNAL>::QImageIOPlugin::QImageIOPlugin
+0x11604	36	ok	<EXTERNAL>::QImage::bytesPerLine
+0x11610	43	ok	<EXTERNAL>::QVariant::QVariant
+0x1161c	50	ok	<EXTERNAL>::QImageIOHandler::~QImageIOHandler
+0x11628	57	ok	<EXTERNAL>::QImageIOPlugin::~QImageIOPlugin
+0x11634	64	ok	<EXTERNAL>::strncmp
+0x11640	73	ok	<EXTERNAL>::operator.delete[]
+0x1164c	80	ok	<EXTERNAL>::operator.new[]
+0x11658	89	ok	<EXTERNAL>::QImageIOHandler::setFormat
+0x11664	96	ok	<EXTERNAL>::QImage::isNull
+0x11680	103	ok	<EXTERNAL>::QImage::~QImage
+0x1168c	110	ok	<EXTERNAL>::qstrcmp
+0x11698	117	ok	<EXTERNAL>::QMessageLogger::warning
+0x116a4	124	ok	<EXTERNAL>::QTextStream::operator<<
+0x116b0	131	ok	<EXTERNAL>::QIODevice::isReadable
+0x116bc	138	ok	<EXTERNAL>::atoi
+0x116c8	147	ok	<EXTERNAL>::QImageIOHandler::setFormat
+0x116d4	154	ok	<EXTERNAL>::QMessageLogger::debug
+0x116e0	161	ok	<EXTERNAL>::operator.delete
+0x116ec	168	ok	<EXTERNAL>::memset
+0x116f8	177	ok	<EXTERNAL>::__aeabi_atexit
+0x11704	184	ok	<EXTERNAL>::QImage::operator=
+0x11710	191	ok	<EXTERNAL>::QArrayData::deallocate
+0x1171c	198	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x11728	205	ok	<EXTERNAL>::QImageIOHandler::device
+0x11734	212	ok	<EXTERNAL>::QImage::height
+0x11740	219	ok	<EXTERNAL>::QImageIOHandler::setDevice
+0x1174c	226	ok	<EXTERNAL>::QString::chop
+0x11758	233	ok	<EXTERNAL>::QImage::width
+0x11764	240	ok	<EXTERNAL>::qt_message_output
+0x11770	247	ok	<EXTERNAL>::QImage::scanLine
+0x1177c	254	ok	<EXTERNAL>::QImageIOHandler::QImageIOHandler
+0x11788	261	ok	<EXTERNAL>::QTextStream::operator<<
+0x11794	268	ok	<EXTERNAL>::QVariant::QVariant
+0x117a0	275	ok	<EXTERNAL>::QIODevice::peek
+0x117ac	282	ok	<EXTERNAL>::QByteArray::append
+0x117b8	289	ok	<EXTERNAL>::__cxa_guard_acquire
+0x117c4	296	ok	<EXTERNAL>::QIODevice::read
+0x117d0	303	ok	<EXTERNAL>::QImage::detach
+0x117dc	310	ok	<EXTERNAL>::operator.new
+0x117e8	319	ok	<EXTERNAL>::QString::endsWith
+0x117f4	326	ok	<EXTERNAL>::QImage::QImage
+0x11800	333	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x1181c	340	ok	<EXTERNAL>::memcpy
+0x11828	349	ok	<EXTERNAL>::__cxa_guard_release
+0x11834	356	ok	<EXTERNAL>::strlen
+0x11840	365	ok	<EXTERNAL>::QArrayData::allocate
+0x1184c	372	ok	<EXTERNAL>::QTextStream::operator<<
+0x11858	379	ok	<EXTERNAL>::strcmp
+0x11874	388	ok	<EXTERNAL>::QByteArray::QByteArray
+0x11880	395	ok	<EXTERNAL>::getenv
+0x1188c	404	ok	<EXTERNAL>::QByteArray::remove
+0x118a4	411	ok	<EXTERNAL>::__cxa_finalize
+0x118b0	418	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x118bc	425	ok	entry
+0x118e0	432	ok	FUN_000118e0
+0x1190c	438	ok	FUN_0001190c
+0x11940	444	ok	_FINI_0
+0x11980	455	ok	_INIT_0
+0x119d8	461	ok	FUN_000119d8
+0x11a16	483	ok	FUN_00011a16
+0x11a58	506	ok	FUN_00011a58
+0x11bde	608	ok	FUN_00011bde
+0x11cc4	665	ok	FUN_00011cc4
+0x11d1c	686	ok	FUN_00011d1c
+0x11da0	724	ok	FUN_00011da0
+0x1225e	1052	ok	FUN_0001225e
+0x12288	1068	ok	FUN_00012288
+0x122dc	1091	ok	FUN_000122dc
+0x122ee	1099	ok	FUN_000122ee
+0x12c9c	1813	ok	FUN_00012c9c
+0x12d14	1838	ok	FUN_00012d14
+0x12d58	1858	ok	FUN_00012d58
+0x12e08	1896	ok	FUN_00012e08
+0x12e32	1917	ok	FUN_00012e32
+0x12e4c	1929	ok	FUN_00012e4c
+0x12e66	1941	ok	FUN_00012e66
+0x12e80	1951	ok	FUN_00012e80
+0x12ec2	1971	ok	FUN_00012ec2
+0x12ef4	1996	ok	FUN_00012ef4
+0x13000	2077	ok	FUN_00013000
+0x1305c	2106	ok	FUN_0001305c
+0x13080	2114	ok	FUN_00013080
+0x130a0	2122	ok	FUN_000130a0
+0x130b2	2130	ok	FUN_000130b2
+0x13124	2149	ok	qt_plugin_query_metadata
+0x13130	2155	ok	qt_plugin_instance
+0x131f0	2183	ok	FUN_000131f0
+0x1320a	2198	ok	FUN_0001320a
+0x13224	2210	ok	FUN_00013224
+0x13230	2217	ok	FUN_00013230
+0x13284	2255	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::QImage::bits
+0x25004		external	<EXTERNAL>::QImage::byteCount
+0x25008		external	<EXTERNAL>::QImage::QImage
+0x2500c		external	<EXTERNAL>::QImageIOPlugin::QImageIOPlugin
+0x25010		external	<EXTERNAL>::QObject::eventFilter
+0x25014		external	<EXTERNAL>::QImage::bytesPerLine
+0x25018		external	<EXTERNAL>::QObject::childEvent
+0x2501c		external	<EXTERNAL>::QVariant::QVariant
+0x25020		external	<EXTERNAL>::QImageIOHandler::~QImageIOHandler
+0x25024		external	<EXTERNAL>::QImageIOPlugin::~QImageIOPlugin
+0x25028		external	<EXTERNAL>::strncmp
+0x2502c		external	<EXTERNAL>::operator.delete[]
+0x25030		external	<EXTERNAL>::operator.new[]
+0x25034		external	<EXTERNAL>::QImageIOHandler::setFormat
+0x25038		external	<EXTERNAL>::QImage::isNull
+0x2503c		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x25040		external	<EXTERNAL>::QImage::~QImage
+0x25044		external	<EXTERNAL>::QObject::disconnectNotify
+0x25048		external	<EXTERNAL>::qstrcmp
+0x2504c		external	<EXTERNAL>::QMessageLogger::warning
+0x25050		external	<EXTERNAL>::QTextStream::operator<<
+0x25054		external	<EXTERNAL>::QIODevice::isReadable
+0x25058		external	<EXTERNAL>::atoi
+0x2505c		external	<EXTERNAL>::QImageIOHandler::setFormat
+0x25060		external	<EXTERNAL>::QMessageLogger::debug
+0x25064		external	<EXTERNAL>::QObject::customEvent
+0x25068		external	<EXTERNAL>::operator.delete
+0x2506c		external	<EXTERNAL>::memset
+0x25070		external	<EXTERNAL>::__aeabi_atexit
+0x25074		external	<EXTERNAL>::QImage::operator=
+0x25078		external	<EXTERNAL>::QObject::timerEvent
+0x2507c		external	<EXTERNAL>::QArrayData::deallocate
+0x25080		external	<EXTERNAL>::QTextStream::~QTextStream
+0x25084		external	<EXTERNAL>::QImageIOHandler::device
+0x25088		external	<EXTERNAL>::QImage::height
+0x25090		external	<EXTERNAL>::QImageIOHandler::setDevice
+0x25094		external	<EXTERNAL>::QString::chop
+0x25098		external	<EXTERNAL>::QImage::width
+0x2509c		external	<EXTERNAL>::qt_message_output
+0x250a0		external	<EXTERNAL>::QImage::scanLine
+0x250a4		external	<EXTERNAL>::QImageIOHandler::currentImageRect
+0x250a8		external	<EXTERNAL>::QImageIOHandler::QImageIOHandler
+0x250ac		external	<EXTERNAL>::QTextStream::operator<<
+0x250b4		external	<EXTERNAL>::QVariant::QVariant
+0x250b8		external	<EXTERNAL>::QIODevice::peek
+0x250bc		external	<EXTERNAL>::QByteArray::append
+0x250c0		external	<EXTERNAL>::__cxa_guard_acquire
+0x250c4		external	<EXTERNAL>::QIODevice::read
+0x250c8		external	<EXTERNAL>::QImage::detach
+0x250cc		external	<EXTERNAL>::operator.new
+0x250d4		external	<EXTERNAL>::QString::endsWith
+0x250d8		external	<EXTERNAL>::QImage::QImage
+0x250e0		external	<EXTERNAL>::QString::fromUtf8_helper
+0x250e4		external	<EXTERNAL>::QImageIOPlugin::qt_metacall
+0x250e8		external	<EXTERNAL>::QImageIOHandler::jumpToNextImage
+0x250ec		external	<EXTERNAL>::memcpy
+0x250f0		external	<EXTERNAL>::__cxa_guard_release
+0x250f4		external	<EXTERNAL>::strlen
+0x250f8		external	<EXTERNAL>::QArrayData::allocate
+0x250fc		external	<EXTERNAL>::QImageIOHandler::jumpToImage
+0x25100		external	<EXTERNAL>::QTextStream::operator<<
+0x25104		external	<EXTERNAL>::strcmp
+0x25108		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2510c		external	<EXTERNAL>::QObject::connectNotify
+0x25110		external	<EXTERNAL>::QImageIOPlugin::qt_metacast
+0x25114		external	<EXTERNAL>::QObject::event
+0x25118		external	<EXTERNAL>::QByteArray::QByteArray
+0x2511c		external	<EXTERNAL>::getenv
+0x25120		external	<EXTERNAL>::QByteArray::remove
+0x25124		external	<EXTERNAL>::__gmon_start__
+0x25128		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2512c		external	<EXTERNAL>::__cxa_finalize
+0x25134		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef

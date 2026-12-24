@@ -1,0 +1,300 @@
+address	line	status	symbol
+0x16588	1	ok	_DT_INIT
+0x165a8	8	ok	android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::~SortedVector
+0x165b4	17	ok	sp_usb::SPUsbManagerImpl::~SPUsbManagerImpl
+0x165c0	24	ok	android::Mutex::Autolock::~Autolock
+0x165cc	31	ok	<EXTERNAL>::android::RefBase::incStrong
+0x165d8	38	ok	android::sp<usb::UsbManager>::operator=
+0x165e4	46	ok	android::sp<sp_usb::SPUsbManagerCallbackWapper>::~sp
+0x165f0	54	ok	<EXTERNAL>::android::String8::~String8
+0x165fc	61	ok	<EXTERNAL>::memcmp
+0x1660c	70	ok	sp_usb::SPUsbHostCallbackWapper::setCB
+0x16618	77	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x16630	84	ok	sp_usb::SPUsbDeviceImpl::SPUsbDeviceImpl
+0x1663c	91	ok	android::Mutex::lock
+0x16648	98	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x16654	105	ok	sp_usb::SPUsbHostCallbackWapper::~SPUsbHostCallbackWapper
+0x16660	113	ok	sp_usb::SPUsbInterfaceImpl::SPUsbInterfaceImpl
+0x1666c	120	ok	<EXTERNAL>::__assert_fail
+0x16678	127	ok	android::sp<usb::UsbHostNotifierItf>::~sp
+0x16688	134	ok	<EXTERNAL>::__android_log_print
+0x16694	141	ok	<EXTERNAL>::__gxx_personality_v0
+0x166a0	148	ok	<EXTERNAL>::pthread_mutex_unlock
+0x166ac	157	ok	android::sp<usb::UsbManagerNotifierItf>::~sp
+0x166b8	164	ok	<EXTERNAL>::pthread_mutex_lock
+0x166c4	173	ok	<EXTERNAL>::strlen
+0x166e0	182	ok	<EXTERNAL>::android::RefBase::decStrong
+0x166ec	189	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x166f8	196	ok	<EXTERNAL>::__cxa_end_cleanup
+0x16704	203	ok	<EXTERNAL>::pthread_mutex_destroy
+0x16710	212	ok	<EXTERNAL>::usb::UsbManager::UsbManager
+0x1671c	219	ok	<EXTERNAL>::android::VectorImpl::clear
+0x16728	226	ok	<EXTERNAL>::pthread_mutex_init
+0x16734	235	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x16740	242	ok	sp_usb::SPUsbInterfaceImpl::~SPUsbInterfaceImpl
+0x1674c	249	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x16758	256	ok	sp_usb::SPUsbDeviceImpl::~SPUsbDeviceImpl
+0x16764	263	ok	sp_usb::SPUsbManagerCallbackWapper::SPUsbManagerCallbackWapper
+0x16770	271	ok	sp_usb::SPUsbManagerCallbackWapper::~SPUsbManagerCallbackWapper
+0x1677c	279	ok	android::sp<usb::UsbManager>::~sp
+0x16788	286	ok	<EXTERNAL>::android::RefBase::RefBase
+0x16794	293	ok	sp_usb::SPUsbManagerImpl::SPUsbManagerImpl
+0x167a0	300	ok	std::operator==
+0x167ac	307	ok	sp_usb::SPUsbManagerCallback::~SPUsbManagerCallback
+0x167b8	314	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x167c4	321	ok	<EXTERNAL>::__dynamic_cast
+0x167d0	328	ok	<EXTERNAL>::std::__throw_logic_error
+0x167ec	335	ok	android::sp<sp_usb::SPUsbHostCallbackWapper>::~sp
+0x167f8	343	ok	android::sp<usb::UsbConfigItf>::~sp
+0x16804	350	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x16810	357	ok	android::sp<usb::UsbDeviceItf>::~sp
+0x1681c	364	ok	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x16828	372	ok	sp_usb::SPUsbHostCallBack::~SPUsbHostCallBack
+0x16834	379	ok	sp_usb::SPUsbConfigImpl::SPUsbConfigImpl
+0x16840	386	ok	sp_usb::SPUsbHostCallbackWapper::SPUsbHostCallbackWapper
+0x1684c	394	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x16858	401	ok	android::sp<usb::UsbInterfaceItf>::~sp
+0x16868	408	ok	<EXTERNAL>::operator.delete
+0x16874	415	ok	sp_usb::SPUsbConfigImpl::~SPUsbConfigImpl
+0x16880	422	ok	<EXTERNAL>::operator.new
+0x1688c	431	ok	sp_usb::SPUsbManagerImpl::checkVersion
+0x16898	438	ok	<EXTERNAL>::__cxa_finalize
+0x168a8	445	ok	sp_usb::SPUsbManagerCallbackWapper::setCB
+0x168b4	452	ok	entry
+0x168d8	459	ok	FUN_000168d8
+0x16904	465	ok	FUN_00016904
+0x16938	471	ok	_FINI_0
+0x16978	482	ok	_INIT_0
+0x1697c	488	ok	sp_usb::SPUsbManagerImpl::startup
+0x16984	497	ok	sp_usb::SPUsbManagerImpl::startup
+0x16996	504	ok	sp_usb::SPUsbManagerImpl::shutdown
+0x1699e	513	ok	sp_usb::SPUsbManagerImpl::shutdown
+0x169b0	520	ok	sp_usb::SPUsbManagerImpl::configUsbEnumerateScheme
+0x169b8	529	ok	sp_usb::SPUsbManagerImpl::configUsbEnumerateScheme
+0x169ca	537	ok	sp_usb::SPUsbManagerImpl::configHostEnumFeature
+0x169d2	546	ok	sp_usb::SPUsbManagerImpl::configHostEnumFeature
+0x169e4	554	ok	sp_usb::SPUsbManagerImpl::checkAoaModeSupport
+0x169ec	563	ok	sp_usb::SPUsbManagerImpl::checkAoaModeSupport
+0x169fe	570	ok	sp_usb::SPUsbManagerImpl::configAoaFeature
+0x16a06	579	ok	sp_usb::SPUsbManagerImpl::configAoaFeature
+0x16a18	586	ok	sp_usb::SPUsbManagerImpl::configAoaTimeoutAction
+0x16a20	595	ok	sp_usb::SPUsbManagerImpl::configAoaTimeoutAction
+0x16a32	603	ok	sp_usb::SPUsbManagerImpl::configAoaEnable
+0x16a3a	612	ok	sp_usb::SPUsbManagerImpl::configAoaEnable
+0x16a4c	619	ok	sp_usb::SPUsbManagerImpl::aoaModeSwitchFilter
+0x16a54	628	ok	sp_usb::SPUsbManagerImpl::aoaModeSwitchFilter
+0x16a66	635	ok	sp_usb::SPUsbManagerImpl::configAppleFunction
+0x16a6e	644	ok	sp_usb::SPUsbManagerImpl::configAppleFunction
+0x16a80	651	ok	sp_usb::SPUsbManagerImpl::configUsbFunction
+0x16a88	660	ok	sp_usb::SPUsbManagerImpl::configUsbFunction
+0x16a9a	667	ok	sp_usb::SPUsbManagerImpl::configAppleIapNodeName
+0x16aa2	676	ok	sp_usb::SPUsbManagerImpl::configAppleIapNodeName
+0x16ab4	684	ok	sp_usb::SPUsbManagerImpl::configAppleEanNodeName
+0x16abc	693	ok	sp_usb::SPUsbManagerImpl::configAppleEanNodeName
+0x16ace	701	ok	sp_usb::SPUsbManagerImpl::configAppleEanStringName
+0x16ad6	710	ok	sp_usb::SPUsbManagerImpl::configAppleEanStringName
+0x16ae8	718	ok	sp_usb::SPUsbManagerImpl::setAutoAppleRoleSwitch
+0x16af0	727	ok	sp_usb::SPUsbManagerImpl::setAutoAppleRoleSwitch
+0x16b02	735	ok	sp_usb::SPUsbManagerImpl::appleRoleSwitch
+0x16b0a	744	ok	sp_usb::SPUsbManagerImpl::appleRoleSwitch
+0x16b1c	751	ok	sp_usb::SPUsbManagerImpl::isAppleCarplaySupport
+0x16b24	760	ok	sp_usb::SPUsbManagerImpl::isAppleCarplaySupport
+0x16b36	767	ok	sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch
+0x16b46	776	ok	sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch
+0x16b58	786	ok	sp_usb::SPUsbManagerImpl::getUsbSerialNumber[abi:cxx11]
+0x16b68	794	ok	sp_usb::SPUsbManagerImpl::getUsbSerialNumber[abi:cxx11]
+0x16b7a	802	ok	sp_usb::SPUsbManagerImpl::reset
+0x16b82	811	ok	sp_usb::SPUsbManagerImpl::reset
+0x16b94	818	ok	sp_usb::SPUsbManagerImpl::power
+0x16b9c	827	ok	sp_usb::SPUsbManagerImpl::power
+0x16bae	834	ok	sp_usb::SPUsbManagerImpl::getUsbDeviceCount
+0x16bb6	843	ok	sp_usb::SPUsbManagerImpl::getUsbDeviceCount
+0x16bc8	850	ok	sp_usb::SPUsbManagerImpl::setUsbTestMode
+0x16bd0	859	ok	sp_usb::SPUsbManagerImpl::setUsbTestMode
+0x16be2	866	ok	sp_usb::SPUsbManagerImpl::setUsbBcMode
+0x16bea	875	ok	sp_usb::SPUsbManagerImpl::setUsbBcMode
+0x16bfc	883	ok	sp_usb::SPUsbManagerImpl::getUsbBcMode
+0x16c04	892	ok	sp_usb::SPUsbManagerImpl::getUsbBcMode
+0x16c16	899	ok	sp_usb::SPUsbManagerImpl::setMaxHubTier
+0x16c1e	908	ok	sp_usb::SPUsbManagerImpl::setMaxHubTier
+0x16c30	915	ok	sp_usb::SPUsbManagerImpl::addSupportClass
+0x16c3a	924	ok	sp_usb::SPUsbManagerImpl::addSupportClass
+0x16c4c	931	ok	sp_usb::SPUsbManagerImpl::removeSupportClass
+0x16c56	940	ok	sp_usb::SPUsbManagerImpl::removeSupportClass
+0x16c68	947	ok	sp_usb::SPUsbManagerImpl::setUsbCertification
+0x16c72	956	ok	sp_usb::SPUsbManagerImpl::setUsbCertification
+0x16c84	963	ok	sp_usb::SPUsbManagerImpl::getUsbCertificationSetting
+0x16c8e	972	ok	sp_usb::SPUsbManagerImpl::getUsbCertificationSetting
+0x16ca0	979	ok	sp_usb::SPUsbManagerImpl::usbDeviceIsActived
+0x16ca8	988	ok	sp_usb::SPUsbManagerImpl::usbDeviceIsActived
+0x16cba	995	ok	sp_usb::SPUsbManagerImpl::configMessageEvent
+0x16cc2	1004	ok	sp_usb::SPUsbManagerImpl::configMessageEvent
+0x16cd4	1011	ok	sp_usb::SPUsbManagerImpl::getVersion
+0x16d10	1027	ok	sp_usb::SPUsbManagerImpl::getVersion
+0x16d24	1035	ok	sp_usb::SPUsbManagerImpl::freeUsbDevice
+0x16d8c	1055	ok	sp_usb::SPUsbManagerImpl::freeUsbDevice
+0x16da0	1062	ok	sp_usb::SPUsbManagerImpl::UnregisterCallback
+0x16df0	1084	ok	sp_usb::SPUsbManagerImpl::UnregisterCallback
+0x16e04	1092	ok	sp_usb::SPUsbManagerImpl::UnregisterCallback
+0x16e54	1115	ok	sp_usb::SPUsbManagerImpl::UnregisterCallback
+0x16e68	1123	ok	FUN_00016e68
+0x16ebc	1151	ok	sp_usb::SPUsbManagerCallback::SPUsbManagerCallback
+0x16ed4	1158	ok	sp_usb::SPUsbManagerCallback::~SPUsbManagerCallback
+0x16ed6	1165	ok	sp_usb::SPUsbManagerCallback::~SPUsbManagerCallback
+0x16eec	1174	ok	sp_usb::SPUsbHostCallBack::SPUsbHostCallBack
+0x16f04	1181	ok	sp_usb::SPUsbHostCallBack::~SPUsbHostCallBack
+0x16f06	1188	ok	sp_usb::SPUsbHostCallBack::~SPUsbHostCallBack
+0x16f1c	1197	ok	sp_usb::SPUsbManager::ReleaseInstance
+0x16f94	1224	ok	android::sp<usb::UsbHostNotifierItf>::~sp
+0x16fb0	1237	ok	sp_usb::SPUsbManagerImpl::RegisterCallback
+0x17080	1283	ok	sp_usb::SPUsbManagerImpl::RegisterCallback
+0x17092	1291	ok	android::sp<usb::UsbManagerNotifierItf>::~sp
+0x170ac	1304	ok	sp_usb::SPUsbManagerImpl::RegisterCallback
+0x1717c	1351	ok	sp_usb::SPUsbManagerImpl::RegisterCallback
+0x1718e	1359	ok	android::sp<usb::UsbDeviceItf>::~sp
+0x171a8	1371	ok	sp_usb::SPUsbManagerImpl::getUsbDevice
+0x171f0	1386	ok	sp_usb::SPUsbManagerImpl::getUsbDevice
+0x17202	1393	ok	std::operator==
+0x17228	1416	ok	sp_usb::SPUsbManagerImpl::checkVersion
+0x172c4	1442	ok	android::sp<usb::UsbManager>::~sp
+0x172de	1454	ok	android::sp<sp_usb::SPUsbManagerCallbackWapper>::~sp
+0x172f8	1467	ok	android::sp<sp_usb::SPUsbHostCallbackWapper>::~sp
+0x17312	1480	ok	android::sp<usb::UsbManager>::operator=
+0x17398	1497	ok	sp_usb::SPUsbManagerImpl::~SPUsbManagerImpl
+0x173a0	1515	ok	sp_usb::SPUsbManagerImpl::~SPUsbManagerImpl
+0x173a8	1529	ok	sp_usb::SPUsbManagerImpl::~SPUsbManagerImpl
+0x17464	1537	ok	sp_usb::SPUsbManagerImpl::SPUsbManagerImpl
+0x1746c	1563	ok	sp_usb::SPUsbManagerImpl::SPUsbManagerImpl
+0x17474	1586	ok	sp_usb::SPUsbManager::create
+0x174cc	1606	ok	sp_usb::SPUsbInterfaceImpl::getClass
+0x174d0	1612	ok	sp_usb::SPUsbInterfaceImpl::getSubClass
+0x174d4	1618	ok	sp_usb::SPUsbInterfaceImpl::getProtocol
+0x174d8	1624	ok	sp_usb::SPUsbConfigImpl::getMaxPower
+0x174dc	1630	ok	sp_usb::SPUsbDeviceImpl::getClass
+0x174e0	1636	ok	sp_usb::SPUsbDeviceImpl::getSubClass
+0x174e4	1642	ok	sp_usb::SPUsbDeviceImpl::getVendorId
+0x174e8	1648	ok	sp_usb::SPUsbDeviceImpl::getProductId
+0x174ec	1654	ok	sp_usb::SPUsbDeviceImpl::getProtocol
+0x174f0	1660	ok	sp_usb::SPUsbDeviceImpl::getDeviceId
+0x174f4	1666	ok	sp_usb::SPUsbDeviceImpl::getBusNumber
+0x174f8	1672	ok	sp_usb::SPUsbDeviceImpl::getConfig
+0x17506	1684	ok	sp_usb::SPUsbDeviceImpl::getConfig
+0x17518	1691	ok	sp_usb::SPUsbDeviceImpl::getInterfaceCount
+0x1751c	1697	ok	sp_usb::SPUsbDeviceImpl::getInterface
+0x1752e	1709	ok	sp_usb::SPUsbDeviceImpl::getInterface
+0x17540	1716	ok	sp_usb::SPUsbDeviceImpl::isInvalidate
+0x1754c	1722	ok	sp_usb::SPUsbDeviceImpl::isInvalidate
+0x1755e	1729	ok	sp_usb::SPUsbDeviceImpl::isHub
+0x1756a	1735	ok	sp_usb::SPUsbDeviceImpl::isHub
+0x1757c	1742	ok	sp_usb::SPUsbDeviceImpl::hasInterface
+0x175a6	1762	ok	sp_usb::SPUsbDeviceImpl::hasInterface
+0x175b8	1769	ok	android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_construct
+0x175ba	1775	ok	android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_destroy
+0x175bc	1781	ok	android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_splat
+0x175ca	1796	ok	android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_move_forward
+0x175d4	1805	ok	android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_move_backward
+0x175de	1814	ok	android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_copy
+0x175e8	1823	ok	android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::~SortedVector
+0x17610	1834	ok	android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::~SortedVector
+0x17624	1844	ok	sp_usb::SPUsbDeviceImpl::isAOA
+0x17642	1853	ok	sp_usb::SPUsbDeviceImpl::isAOA
+0x17654	1860	ok	android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_compare
+0x1766c	1878	ok	android::Mutex::Autolock::~Autolock
+0x1767a	1885	ok	android::Mutex::lock
+0x17684	1894	ok	sp_usb::SPUsbManagerCallbackWapper::onEvent
+0x176f0	1918	ok	sp_usb::SPUsbManagerCallbackWapper::onEvent
+0x17702	1927	ok	sp_usb::SPUsbHostCallbackWapper::onEvent
+0x1771a	1941	ok	sp_usb::SPUsbHostCallbackWapper::onEvent
+0x1772c	1949	ok	sp_usb::SPUsbInterfaceImpl::SPUsbInterfaceImpl
+0x17760	1970	ok	sp_usb::SPUsbInterfaceImpl::SPUsbInterfaceImpl
+0x1779c	1986	ok	sp_usb::SPUsbInterfaceImpl::~SPUsbInterfaceImpl
+0x177ac	1998	ok	sp_usb::SPUsbInterfaceImpl::~SPUsbInterfaceImpl
+0x177c4	2005	ok	sp_usb::SPUsbInterfaceImpl::getClass
+0x177d0	2011	ok	sp_usb::SPUsbInterfaceImpl::getSubClass
+0x177dc	2017	ok	sp_usb::SPUsbInterfaceImpl::getProtocol
+0x177e8	2023	ok	sp_usb::SPUsbConfigImpl::SPUsbConfigImpl
+0x17808	2039	ok	sp_usb::SPUsbConfigImpl::SPUsbConfigImpl
+0x17830	2051	ok	sp_usb::SPUsbConfigImpl::~SPUsbConfigImpl
+0x17840	2063	ok	sp_usb::SPUsbConfigImpl::~SPUsbConfigImpl
+0x178d4	2070	ok	sp_usb::SPUsbConfigImpl::getMaxPower
+0x178e0	2076	ok	sp_usb::SPUsbDeviceImpl::~SPUsbDeviceImpl
+0x178e8	2106	ok	sp_usb::SPUsbDeviceImpl::~SPUsbDeviceImpl
+0x178f0	2133	ok	sp_usb::SPUsbDeviceImpl::getClass
+0x178fc	2139	ok	sp_usb::SPUsbDeviceImpl::getSubClass
+0x17908	2145	ok	sp_usb::SPUsbDeviceImpl::getVendorId
+0x17914	2151	ok	sp_usb::SPUsbDeviceImpl::getProductId
+0x17920	2157	ok	sp_usb::SPUsbDeviceImpl::getProtocol
+0x1792c	2163	ok	sp_usb::SPUsbDeviceImpl::getDeviceId
+0x17938	2169	ok	sp_usb::SPUsbDeviceImpl::getBusNumber
+0x17944	2175	ok	sp_usb::SPUsbDeviceImpl::getDevice
+0x17948	2181	ok	sp_usb::SPUsbDeviceImpl::getInterfaceCount
+0x17954	2187	ok	sp_usb::SPUsbManagerCallbackWapper::SPUsbManagerCallbackWapper
+0x17980	2203	ok	sp_usb::SPUsbManagerCallbackWapper::SPUsbManagerCallbackWapper
+0x17a28	2215	ok	sp_usb::SPUsbManagerCallbackWapper::~SPUsbManagerCallbackWapper
+0x17a30	2229	ok	sp_usb::SPUsbManagerCallbackWapper::~SPUsbManagerCallbackWapper
+0x17a42	2237	ok	sp_usb::SPUsbManagerCallbackWapper::~SPUsbManagerCallbackWapper
+0x17a54	2245	ok	sp_usb::SPUsbManagerCallbackWapper::~SPUsbManagerCallbackWapper
+0x17a68	2254	ok	sp_usb::SPUsbManagerCallbackWapper::~SPUsbManagerCallbackWapper
+0x17a7a	2262	ok	sp_usb::SPUsbManagerCallbackWapper::~SPUsbManagerCallbackWapper
+0x17a8c	2270	ok	sp_usb::SPUsbManagerCallbackWapper::~SPUsbManagerCallbackWapper
+0x17a94	2285	ok	sp_usb::SPUsbManagerCallbackWapper::setCB
+0x17aae	2298	ok	sp_usb::SPUsbHostCallbackWapper::SPUsbHostCallbackWapper
+0x17ad8	2314	ok	sp_usb::SPUsbHostCallbackWapper::SPUsbHostCallbackWapper
+0x17b80	2326	ok	sp_usb::SPUsbHostCallbackWapper::~SPUsbHostCallbackWapper
+0x17b88	2340	ok	sp_usb::SPUsbHostCallbackWapper::~SPUsbHostCallbackWapper
+0x17b9a	2348	ok	sp_usb::SPUsbHostCallbackWapper::~SPUsbHostCallbackWapper
+0x17bac	2356	ok	sp_usb::SPUsbHostCallbackWapper::~SPUsbHostCallbackWapper
+0x17bc0	2365	ok	sp_usb::SPUsbHostCallbackWapper::~SPUsbHostCallbackWapper
+0x17bd2	2373	ok	sp_usb::SPUsbHostCallbackWapper::~SPUsbHostCallbackWapper
+0x17be4	2381	ok	sp_usb::SPUsbHostCallbackWapper::~SPUsbHostCallbackWapper
+0x17bec	2396	ok	sp_usb::SPUsbHostCallbackWapper::setCB
+0x17c06	2409	ok	android::sp<usb::UsbConfigItf>::~sp
+0x17c20	2421	ok	android::sp<usb::UsbInterfaceItf>::~sp
+0x17d8c	2434	ok	sp_usb::SPUsbDeviceImpl::SPUsbDeviceImpl
+0x17d96	2493	ok	sp_usb::SPUsbDeviceImpl::SPUsbDeviceImpl
+0x17da0	2549	ok	sp_usb::SPUsbHostCallbackWapper::attach
+0x17de8	2571	ok	sp_usb::SPUsbHostCallbackWapper::attach
+0x17dfa	2578	ok	sp_usb::SPUsbHostCallbackWapper::detach
+0x17e42	2600	ok	sp_usb::SPUsbHostCallbackWapper::detach
+0x17e54	2607	ok	_DT_FINI
+0x2b004		external	<EXTERNAL>::android::RefBase::incStrong
+0x2b008		external	<EXTERNAL>::android::String8::~String8
+0x2b00c		external	<EXTERNAL>::memcmp
+0x2b010		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x2b014		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2b018		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x2b01c		external	<EXTERNAL>::__gmon_start__
+0x2b020		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x2b024		external	<EXTERNAL>::__assert_fail
+0x2b028		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2b02c		external	<EXTERNAL>::__cxa_pure_virtual
+0x2b030		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x2b034		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2b038		external	<EXTERNAL>::__android_log_print
+0x2b03c		external	<EXTERNAL>::__gxx_personality_v0
+0x2b040		external	<EXTERNAL>::pthread_mutex_unlock
+0x2b044		external	<EXTERNAL>::pthread_mutex_lock
+0x2b048		external	<EXTERNAL>::strlen
+0x2b04c		external	<EXTERNAL>::memcpy
+0x2b050		external	<EXTERNAL>::android::RefBase::decStrong
+0x2b054		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x2b058		external	<EXTERNAL>::__cxa_end_cleanup
+0x2b05c		external	<EXTERNAL>::pthread_mutex_destroy
+0x2b060		external	<EXTERNAL>::usb::UsbManager::UsbManager
+0x2b064		external	<EXTERNAL>::android::VectorImpl::clear
+0x2b068		external	<EXTERNAL>::pthread_mutex_init
+0x2b06c		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x2b070		external	<EXTERNAL>::android::RefBase::~RefBase
+0x2b07c		external	<EXTERNAL>::android::RefBase::RefBase
+0x2b080		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x2b084		external	<EXTERNAL>::__dynamic_cast
+0x2b088		external	<EXTERNAL>::std::__throw_logic_error
+0x2b08c		external	<EXTERNAL>::memmove
+0x2b090		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x2b094		external	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x2b098		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x2b09c		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x2b0a0		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x2b0a4		external	<EXTERNAL>::operator.delete
+0x2b0a8		external	<EXTERNAL>::operator.new
+0x2b0ac		external	<EXTERNAL>::__cxa_finalize

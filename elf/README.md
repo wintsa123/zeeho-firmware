@@ -2,11 +2,11 @@
 
 [上级目录](../README.md)
 
-正文 324,559 · 截断正文 366 · 无正文 0 · 外部符号 37,795
+正文 324,939 · 截断正文 368 · 无正文 2 · 外部符号 38,034
 
-AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
+AE4 Max MY25 · SW.1.00.88 · ARM:LE:32:v8
 
-原厂包 SHA-256 `bf76e8c3afed43f5f997e8e62dd748c1b3c95803869724b5c791d53d489caaa6`
+原厂包 SHA-256 `ad8bb42eef0f3d919294db52182480c3bff7e2f94e7c324a0c5d0d199c3fc0ae`
 
 按解包路径分组，同组内按原文件名排序。组件名后列出原件 SHA-256 的前 12 位。同一原件对应多个路径时合并列出。
 
@@ -14,49 +14,49 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 
 | 组件 | 职责或入口线索 | 正文 | 截断正文 | 无正文 | 外部符号 |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [`Launcher` · `c446b87e7a32`](c446b87e7a3264bd__Launcher.c) | 仪表应用启动 · [main](c446b87e7a3264bd__Launcher.c#L868) | 200 | 0 | 0 | 89 |
-| [`libapis.so.1.0.0` · `e3a39cdad1a0`](e3a39cdad1a0176f__libapis.so.1.0.0.c) | `spapp/lib/libapis.so.1.0.0` | 3,507 | 0 | 0 | 490 |
-| [`libappframework.so.1.0.0` · `8cfb80f4bd07`](8cfb80f4bd075e02__libappframework.so.1.0.0.c) | `spapp/lib/libappframework.so.1.0.0` | 1,130 | 0 | 0 | 180 |
-| [`libbluetoothmodule.so` · `e475714c1b5c`](e475714c1b5cdd35__libbluetoothmodule.so.c) | `spapp/lib/module/libbluetoothmodule.so` | 1,284 | 0 | 0 | 148 |
+| [`Launcher` · `cdd3426f9835`](cdd3426f98352b72__Launcher.c) | 仪表应用启动 | 200 | 0 | 0 | 89 |
+| [`libapis.so.1.0.0` · `6fa2adbe9c80`](6fa2adbe9c8028b8__libapis.so.1.0.0.c) | `spapp/lib/libapis.so.1.0.0` | 1,712 | 0 | 0 | 393 |
+| [`libappframework.so.1.0.0` · `0604a0bcad84`](0604a0bcad84fe14__libappframework.so.1.0.0.c) | `spapp/lib/libappframework.so.1.0.0` | 1,130 | 0 | 0 | 180 |
+| [`libbluetoothmodule.so` · `1f61614e8cbb`](1f61614e8cbbfd39__libbluetoothmodule.so.c) | `spapp/lib/module/libbluetoothmodule.so` | 1,292 | 0 | 0 | 150 |
 | [`libbt936module.so` · `a7d8397efe98`](a7d8397efe98f739__libbt936module.so.c) | `spapp/lib/module/libbt936module.so` | 334 | 0 | 0 | 101 |
-| [`libcfeasyconnect.so` · `e78221f5a644`](e78221f5a6446ae0__libcfeasyconnect.so.c) | `spapp/lib/activity/libcfeasyconnect.so` | 2,569 | 0 | 0 | 601 |
-| [`libcomviews.so.1.0.0` · `49a3d8ecda66`](49a3d8ecda66b92e__libcomviews.so.1.0.0.c) | `spapp/lib/libcomviews.so.1.0.0` | 1,579 | 0 | 0 | 459 |
-| [`libcomwidgets.so.1.0.0` · `be1029c23485`](be1029c23485f150__libcomwidgets.so.1.0.0.c) | `spapp/lib/libcomwidgets.so.1.0.0` | 1,083 | 0 | 0 | 320 |
-| [`libdashclustoractivity.so` · `75dba919dcfa`](75dba919dcfab3bc__libdashclustoractivity.so.c) | 仪表界面 · [车速](75dba919dcfab3bc__libdashclustoractivity.so.c#L32070) · [剩余里程](75dba919dcfab3bc__libdashclustoractivity.so.c#L58397) | 7,087 | 1 | 0 | 1,122 |
-| [`libdashclustormodule.so` · `c00005b9acae`](c00005b9acae3259__libdashclustormodule.so.c) | `spapp/lib/module/libdashclustormodule.so` | 1,326 | 0 | 0 | 254 |
-| [`libeasyconnectmodule.so` · `c2368c9c0d8b`](c2368c9c0d8bac4a__libeasyconnectmodule.so.c) | 投屏 · [镜像状态](c2368c9c0d8bac4a__libeasyconnectmodule.so.c#L13167) | 717 | 0 | 0 | 171 |
-| [`libexesvc.so.1.0.0` · `7b02dd317215`](7b02dd31721568ee__libexesvc.so.1.0.0.c) | `spapp/lib/libexesvc.so.1.0.0` | 245 | 0 | 0 | 96 |
-| [`libinfomodule.so` · `f4a16206aa97`](f4a16206aa977b81__libinfomodule.so.c) | `spapp/lib/module/default/libinfomodule.so` | 394 | 0 | 0 | 91 |
-| [`liblut8res.so.1.0.0` · `da1da247e7db`](da1da247e7db5871__liblut8res.so.1.0.0.c) | `spapp/lib/liblut8res.so.1.0.0` | 59 | 0 | 0 | 31 |
-| [`libmcucommodule.so` · `2f545e60b078`](2f545e60b0783167__libmcucommodule.so.c) | MCU 通信 · [总里程报文](2f545e60b0783167__libmcucommodule.so.c#L31921) | 1,896 | 0 | 0 | 265 |
-| [`libnipcmodule.so` · `b2bbb30bb174`](b2bbb30bb1749e0d__libnipcmodule.so.c) | `spapp/lib/module/default/libnipcmodule.so` | 392 | 0 | 0 | 108 |
-| [`libotamodule.so` · `6815b4680cd3`](6815b4680cd344cf__libotamodule.so.c) | OTA · [版本检查超时](6815b4680cd344cf__libotamodule.so.c#L2591) · [下载进度](6815b4680cd344cf__libotamodule.so.c#L2410) | 257 | 0 | 0 | 100 |
+| [`libcfeasyconnect.so` · `bd48c8083079`](bd48c808307956e8__libcfeasyconnect.so.c) | `spapp/lib/activity/libcfeasyconnect.so` | 2,654 | 0 | 0 | 612 |
+| [`libcomviews.so.1.0.0` · `8fd85904baf1`](8fd85904baf183ab__libcomviews.so.1.0.0.c) | `spapp/lib/libcomviews.so.1.0.0` | 1,579 | 0 | 0 | 459 |
+| [`libcomwidgets.so.1.0.0` · `415ba15cb7b5`](415ba15cb7b5a536__libcomwidgets.so.1.0.0.c) | `spapp/lib/libcomwidgets.so.1.0.0` | 1,083 | 0 | 0 | 320 |
+| [`libdashclustoractivity.so` · `a1808fcceb16`](a1808fcceb1687a2__libdashclustoractivity.so.c) | 仪表界面与主题渲染 | 7,463 | 0 | 0 | 1,157 |
+| [`libdashclustormodule.so` · `d96ca0d9c7ba`](d96ca0d9c7ba7cfb__libdashclustormodule.so.c) | `spapp/lib/module/libdashclustormodule.so` | 1,326 | 0 | 0 | 254 |
+| [`libeasyconnectmodule.so` · `ea9a04b782ea`](ea9a04b782eae5c3__libeasyconnectmodule.so.c) | 投屏与连接状态 | 750 | 0 | 0 | 178 |
+| [`libexesvc.so.1.0.0` · `cc2f66eedec9`](cc2f66eedec99a6c__libexesvc.so.1.0.0.c) | `spapp/lib/libexesvc.so.1.0.0` | 245 | 0 | 0 | 96 |
+| [`libinfomodule.so` · `ca5705b765f2`](ca5705b765f22be2__libinfomodule.so.c) | `spapp/lib/module/default/libinfomodule.so` | 394 | 0 | 0 | 91 |
+| [`liblut8res.so.1.0.0` · `68f77f8e4f31`](68f77f8e4f31989e__liblut8res.so.1.0.0.c) | `spapp/lib/liblut8res.so.1.0.0` | 59 | 0 | 0 | 31 |
+| [`libmcucommodule.so` · `5591a2d00b27`](5591a2d00b273665__libmcucommodule.so.c) | MCU 通信与车辆报文 | 1,985 | 0 | 0 | 270 |
+| [`libnipcmodule.so` · `4ad2c46f6dd6`](4ad2c46f6dd6149d__libnipcmodule.so.c) | `spapp/lib/module/default/libnipcmodule.so` | 406 | 0 | 0 | 112 |
+| [`libotamodule.so` · `c11e521b0eae`](c11e521b0eaeef62__libotamodule.so.c) | OTA 版本检查与下载进度 | 377 | 0 | 0 | 116 |
 | [`libpowermanagermodule.so` · `752765ff9e97`](752765ff9e97d0d5__libpowermanagermodule.so.c) | `spapp/lib/module/libpowermanagermodule.so` | 196 | 0 | 0 | 82 |
-| [`libsetupviews.so.1.0.0` · `756fa922cb0d`](756fa922cb0d3921__libsetupviews.so.1.0.0.c) | `spapp/lib/libsetupviews.so.1.0.0` | 3,160 | 1 | 0 | 823 |
-| [`libsysset.so.1.0.0` · `f0e94c962c19`](f0e94c962c19c926__libsysset.so.1.0.0.c) | `spapp/lib/libsysset.so.1.0.0` | 223 | 0 | 0 | 95 |
-| [`libvehiclesignalmodule.so` · `11be042d0533`](11be042d05336ce5__libvehiclesignalmodule.so.c) | 车辆信号 · [里程更新](11be042d05336ce5__libvehiclesignalmodule.so.c#L5210) | 299 | 0 | 0 | 94 |
+| [`libsetupviews.so.1.0.0` · `8a9f8bdda003`](8a9f8bdda003995b__libsetupviews.so.1.0.0.c) | `spapp/lib/libsetupviews.so.1.0.0` | 3,160 | 1 | 0 | 823 |
+| [`libsysset.so.1.0.0` · `1eb8af1d3b84`](1eb8af1d3b8469c1__libsysset.so.1.0.0.c) | `spapp/lib/libsysset.so.1.0.0` | 223 | 0 | 0 | 95 |
+| [`libvehiclesignalmodule.so` · `34fc13e47a4b`](34fc13e47a4bbe86__libvehiclesignalmodule.so.c) | 车辆信号与里程更新 | 1,159 | 0 | 0 | 255 |
 
-## rootfs · 根文件系统（34）
+## rootfs · 根文件系统（35）
 
 | 组件 | 职责或入口线索 | 正文 | 截断正文 | 无正文 | 外部符号 |
 | --- | --- | ---: | ---: | ---: | ---: |
 | [`adbd` · `b64546b9b877`](b64546b9b8774309__adbd.c) | `rootfs/sbin/adbd` | 2,337 | 0 | 0 | 133 |
-| [`busybox` · `298c46976fc8`](298c46976fc8071a__busybox.c) | `rootfs/bin/busybox` | 2,591 | 3 | 0 | 0 |
+| [`busybox` · `ea40542f7388`](ea40542f73886410__busybox.c) | `rootfs/bin/busybox` | 2,591 | 3 | 0 | 0 |
 | [`fw_printenv` · `5ecfb7ff6714`](5ecfb7ff6714eb71__fw_printenv.c) | `rootfs/sbin/fw_printenv` | 77 | 0 | 0 | 39 |
-| [`init` · `2472d411c048`](2472d411c04863c0__init.c) | `rootfs/bin/init` | 235 | 0 | 0 | 127 |
-| [`ld-2.30.so` · `aab269cd73ae`](aab269cd73ae17d5__ld-2.30.so.c) | `rootfs/lib/ld-2.30.so` | 202 | 1 | 0 | 0 |
+| [`init` · `e6daafef12f8`](e6daafef12f83c56__init.c) | `rootfs/bin/init` | 241 | 0 | 0 | 129 |
+| [`ld-2.30.so` · `8a958deb5f38`](8a958deb5f38e13f__ld-2.30.so.c) | `rootfs/lib/ld-2.30.so` | 202 | 1 | 0 | 0 |
 | [`libanl-2.30.so` · `b624dd756043`](b624dd75604391bb__libanl-2.30.so.c) | `rootfs/lib/libanl-2.30.so` | 78 | 1 | 0 | 36 |
 | [`libasan.so.5.0.0` · `e50ebf498a5b`](e50ebf498a5bfaac__libasan.so.5.0.0.c) | `rootfs/lib/libasan.so.5.0.0` | 2,333 | 1 | 0 | 65 |
 | [`libatomic.so.1.2.0` · `7b62584d28d6`](7b62584d28d6e555__libatomic.so.1.2.0.c) | `rootfs/lib/libatomic.so.1.2.0` | 113 | 0 | 0 | 8 |
 | [`libBrokenLocale-2.30.so` · `387de156bda0`](387de156bda02f4c__libBrokenLocale-2.30.so.c) | `rootfs/lib/libBrokenLocale-2.30.so` | 10 | 0 | 0 | 5 |
-| [`libc-2.30.so` · `94228c5f7988`](94228c5f79885096__libc-2.30.so.c) | `rootfs/lib/libc-2.30.so` | 2,700 | 4 | 0 | 6 |
+| [`libc-2.30.so` · `b044d0657254`](b044d065725482dd__libc-2.30.so.c) | `rootfs/lib/libc-2.30.so` | 2,700 | 4 | 0 | 6 |
 | [`libcrypt-2.30.so` · `80e1fc611cea`](80e1fc611ceaca25__libcrypt-2.30.so.c) | `rootfs/lib/libcrypt-2.30.so` | 93 | 1 | 0 | 31 |
-| [`libdl-2.30.so` · `479923ca8a00`](479923ca8a005102__libdl-2.30.so.c) | `rootfs/lib/libdl-2.30.so` | 40 | 0 | 0 | 21 |
-| [`libgcc_s.so.1` · `12d59d4bfa2a`](12d59d4bfa2a2fe0__libgcc_s.so.1.c) | `rootfs/lib/libgcc_s.so.1` | 1,238 | 0 | 0 | 22 |
+| [`libdl-2.30.so` · `05525fb3c0ed`](05525fb3c0edb598__libdl-2.30.so.c) | `rootfs/lib/libdl-2.30.so` | 40 | 0 | 0 | 21 |
+| [`libgcc_s.so.1` · `a978f84f1443`](a978f84f144302cb__libgcc_s.so.1.c) | `rootfs/lib/libgcc_s.so.1` | 1,238 | 0 | 0 | 22 |
 | [`libgfortran.so.5.0.0` · `47a827e34496`](47a827e34496f004__libgfortran.so.5.0.0.c) | `rootfs/lib/libgfortran.so.5.0.0` | 1,667 | 0 | 0 | 198 |
 | [`libgomp.so.1.0.0` · `a3866a643370`](a3866a6433706791__libgomp.so.1.0.0.c) | `rootfs/lib/libgomp.so.1.0.0` | 640 | 1 | 0 | 67 |
 | [`libitm.so.1.0.0` · `fb2d252cc872`](fb2d252cc8725d1e__libitm.so.1.0.0.c) | `rootfs/lib/libitm.so.1.0.0` | 301 | 2 | 0 | 48 |
-| [`libm-2.30.so` · `d998416267d5`](d998416267d54761__libm-2.30.so.c) | `rootfs/lib/libm-2.30.so` | 394 | 0 | 0 | 11 |
+| [`libm-2.30.so` · `50169178af86`](50169178af86e457__libm-2.30.so.c) | `rootfs/lib/libm-2.30.so` | 394 | 0 | 0 | 11 |
 | [`libmemusage.so` · `0fc885ea889f`](0fc885ea889fdfad__libmemusage.so.c) | `rootfs/lib/libmemusage.so` | 43 | 0 | 0 | 26 |
 | [`libnsl-2.30.so` · `3db2092a8e6d`](3db2092a8e6d3240__libnsl-2.30.so.c) | `rootfs/lib/libnsl-2.30.so` | 267 | 0 | 0 | 107 |
 | [`libnss_compat-2.30.so` · `795c2e37b232`](795c2e37b232eae2__libnss_compat-2.30.so.c) | `rootfs/lib/libnss_compat-2.30.so` | 91 | 0 | 0 | 35 |
@@ -65,21 +65,22 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`libnss_files-2.30.so` · `83f07417e682`](83f07417e6825778__libnss_files-2.30.so.c) | `rootfs/lib/libnss_files-2.30.so` | 146 | 0 | 0 | 47 |
 | [`libnss_hesiod-2.30.so` · `518ea3b3724d`](518ea3b3724d0928__libnss_hesiod-2.30.so.c) | `rootfs/lib/libnss_hesiod-2.30.so` | 65 | 0 | 0 | 31 |
 | [`libpcprofile.so` · `7b4b47bd3b2f`](7b4b47bd3b2f898f__libpcprofile.so.c) | `rootfs/lib/libpcprofile.so` | 16 | 0 | 0 | 9 |
-| [`libpthread-2.30.so` · `8a1043a5082c`](8a1043a5082cec81__libpthread-2.30.so.c) | `rootfs/lib/libpthread-2.30.so` | 367 | 0 | 0 | 90 |
+| [`libpthread-2.30.so` · `7fc53a321c92`](7fc53a321c92856d__libpthread-2.30.so.c) | `rootfs/lib/libpthread-2.30.so` | 367 | 0 | 0 | 90 |
 | [`libresolv-2.30.so` · `0bec7735be5e`](0bec7735be5e02f1__libresolv-2.30.so.c) | `rootfs/lib/libresolv-2.30.so` | 189 | 0 | 0 | 60 |
-| [`librt-2.30.so` · `89c477bf41ee`](89c477bf41eec1e4__librt-2.30.so.c) | `rootfs/lib/librt-2.30.so` | 125 | 0 | 0 | 68 |
+| [`librt-2.30.so` · `0749e16a35ec`](0749e16a35ec0aa7__librt-2.30.so.c) | `rootfs/lib/librt-2.30.so` | 125 | 0 | 0 | 68 |
 | [`libSegFault.so` · `f51d4d02b75a`](f51d4d02b75a1cfe__libSegFault.so.c) | `rootfs/lib/libSegFault.so` | 29 | 0 | 0 | 24 |
-| [`libstdc++.so.6.0.28` · `386af8246bd0`](386af8246bd003a5__libstdc++.so.6.0.28.c) | `rootfs/lib/libstdc++.so.6.0.28` | 5,712 | 1 | 0 | 172 |
+| [`libstdc++.so.6.0.28` · `adc20abbe68a`](adc20abbe68ad9b6__libstdc++.so.6.0.28.c) | `rootfs/lib/libstdc++.so.6.0.28` | 5,712 | 1 | 0 | 172 |
 | [`libthread_db-1.0.so` · `84a3986b7f06`](84a3986b7f067b7f__libthread_db-1.0.so.c) | `rootfs/lib/libthread_db-1.0.so` | 75 | 0 | 0 | 19 |
 | [`libubsan.so.1.0.0` · `500e21328f62`](500e21328f6257d0__libubsan.so.1.0.0.c) | `rootfs/lib/libubsan.so.1.0.0` | 669 | 0 | 0 | 80 |
 | [`libutil-2.30.so` · `a8bdf95076e9`](a8bdf95076e9d407__libutil-2.30.so.c) | `rootfs/lib/libutil-2.30.so` | 47 | 0 | 0 | 35 |
 | [`mount.exfat-fuse` · `ef3ff9657fe7`](ef3ff9657fe7377e__mount.exfat-fuse.c) | `rootfs/sbin/mount.exfat-fuse` | 145 | 0 | 0 | 52 |
+| [`unzip` · `f8df3ea69fe8`](f8df3ea69fe8034e__unzip.c) | `rootfs/usr/bin/unzip` | 193 | 0 | 0 | 79 |
 
 ## spsdk · 系统服务、工具、库与驱动（384）
 
 | 组件 | 职责或入口线索 | 正文 | 截断正文 | 无正文 | 外部符号 |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [`8733bs.ko` · `967a8d5cafdc`](967a8d5cafdc8dcf__8733bs.ko.c) | `spsdk/drivers/8733bs.ko` | 4,666 | 0 | 0 | 192 |
+| [`8733bs.ko` · `cc41fb4b8264`](cc41fb4b826446ca__8733bs.ko.c) | `spsdk/drivers/8733bs.ko` | 4,666 | 0 | 0 | 192 |
 | [`8821cs.ko` · `ada32b7a26d1`](ada32b7a26d1b5f5__8821cs.ko.c) | `spsdk/drivers/8821cs.ko` | 4,571 | 0 | 0 | 194 |
 | [`as_ctrl` · `f0ea2528ed2e`](f0ea2528ed2ec97d__as_ctrl.c) | `spsdk/bin/as_ctrl` | 37 | 0 | 0 | 25 |
 | [`as_eq` · `23921e3136b3`](23921e3136b3e3ca__as_eq.c) | `spsdk/bin/as_eq` | 19 | 0 | 0 | 11 |
@@ -101,7 +102,7 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`bs_loglevelsetting` · `afbb82c11a3a`](afbb82c11a3ae326__bs_loglevelsetting.c) | `spsdk/bin/bs_loglevelsetting` | 19 | 0 | 0 | 10 |
 | [`bt_init_client` · `66f3d5d6eec2`](66f3d5d6eec2475b__bt_init_client.c) | `spsdk/bin/bt_init_client` | 59 | 0 | 0 | 23 |
 | [`capi.so` · `f212aa779813`](f212aa779813dd9c__capi.so.c) | `spsdk/lib/engines-1.1/capi.so`、`spsdk/lib/engines-1.1/padlock.so` | 10 | 0 | 0 | 4 |
-| [`cfg80211.ko` · `3dc1da6f880b`](3dc1da6f880b98ff__cfg80211.ko.c) | `spsdk/drivers/cfg80211.ko` | 518 | 2 | 0 | 113 |
+| [`cfg80211.ko` · `4f6b75429fd0`](4f6b75429fd0e5bd__cfg80211.ko.c) | `spsdk/drivers/cfg80211.ko` | 518 | 2 | 0 | 113 |
 | [`cfmoto_P2p_server` · `7df5ce55c1dd`](7df5ce55c1ddc611__cfmoto_P2p_server.c) | `spsdk/bin/cfmoto_P2p_server` | 109 | 0 | 0 | 80 |
 | [`cgroup.so` · `9d33c41de665`](9d33c41de66512b1__cgroup.so.c) | `spsdk/lib/libnl/cli/cls/cgroup.so` | 16 | 0 | 0 | 11 |
 | [`change_sched` · `52cd3671de0b`](52cd3671de0b53d4__change_sched.c) | `spsdk/bin/change_sched` | 23 | 0 | 0 | 14 |
@@ -131,8 +132,8 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`dns-sd` · `1b49107796f1`](1b49107796f1dd9f__dns-sd.c) | `spsdk/bin/dns-sd` | 100 | 0 | 0 | 55 |
 | [`dumpsys` · `2482a33be4b4`](2482a33be4b4f9a5__dumpsys.c) | `spsdk/bin/dumpsys` | 47 | 0 | 0 | 29 |
 | [`ec_manager_service` · `0091543f0933`](0091543f09339a99__ec_manager_service.c) | `spsdk/bin/ec_manager_service` | 327 | 1 | 0 | 81 |
-| [`eggplayer` · `352b2c0dbff3`](352b2c0dbff3154f__eggplayer.c) | `spsdk/bin/eggplayer` | 53 | 0 | 0 | 40 |
-| [`ehci-hcd.ko` · `405e8062c4ce`](405e8062c4ce19f6__ehci-hcd.ko.c) | `spsdk/drivers/ehci-hcd.ko` | 111 | 0 | 0 | 100 |
+| [`eggplayer` · `5a56c348753a`](5a56c348753a46f6__eggplayer.c) | `spsdk/bin/eggplayer` | 53 | 0 | 0 | 40 |
+| [`ehci-hcd.ko` · `421b9493bc60`](421b9493bc600a98__ehci-hcd.ko.c) | `spsdk/drivers/ehci-hcd.ko` | 111 | 0 | 0 | 100 |
 | [`flash_erase` · `3e8897ebbe56`](3e8897ebbe5619a0__flash_erase.c) | `spsdk/bin/flash_erase` | 93 | 0 | 0 | 39 |
 | [`flash_lock` · `ed09df8f2e8d`](ed09df8f2e8da497__flash_lock.c) | `spsdk/bin/flash_lock` | 23 | 0 | 0 | 12 |
 | [`flash_unlock` · `b5a6957c554d`](b5a6957c554d5a4e__flash_unlock.c) | `spsdk/bin/flash_unlock` | 23 | 0 | 0 | 12 |
@@ -146,7 +147,7 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`glib-compile-schemas` · `fa1bbbad2dab`](fa1bbbad2dab0db5__glib-compile-schemas.c) | `spsdk/bin/glib-compile-schemas` | 207 | 0 | 0 | 119 |
 | [`glib-genmarshal` · `a9f396b59cfb`](a9f396b59cfbb897__glib-genmarshal.c) | `spsdk/bin/glib-genmarshal` | 65 | 0 | 0 | 46 |
 | [`gobject-query` · `7e30ba4f5972`](7e30ba4f597237cc__gobject-query.c) | `spsdk/bin/gobject-query` | 26 | 0 | 0 | 18 |
-| [`gocsdk` · `251be9e5b71f`](251be9e5b71f9f10__gocsdk.c) | `spsdk/bin/gocsdk` | 1,409 | 0 | 0 | 463 |
+| [`gocsdk` · `37a84ae70d96`](37a84ae70d966a04__gocsdk.c) | `spsdk/bin/gocsdk` | 1,407 | 1 | 0 | 466 |
 | [`gresource` · `c463a13d4ae8`](c463a13d4ae88e16__gresource.c) | `spsdk/bin/gresource` | 49 | 0 | 0 | 36 |
 | [`gsettings` · `057616f69c26`](057616f69c26628c__gsettings.c) | `spsdk/bin/gsettings` | 105 | 0 | 0 | 69 |
 | [`gst-device-monitor-1.0` · `612e562d42a4`](612e562d42a48a29__gst-device-monitor-1.0.c) | `spsdk/bin/gst-device-monitor-1.0` | 75 | 0 | 0 | 64 |
@@ -186,8 +187,8 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`libbinder.so` · `a4e36ed1d5a8`](a4e36ed1d5a8fb76__libbinder.so.c) | `spsdk/lib/libbinder.so` | 1,064 | 0 | 0 | 126 |
 | [`libblkid.so.1.1.0` · `b80ec6d5c1a4`](b80ec6d5c1a416b1__libblkid.so.1.1.0.c) | `spsdk/lib/libblkid.so.1.1.0` | 668 | 0 | 0 | 179 |
 | [`libbluetooth_service.so` · `4e382c837a13`](4e382c837a1305c4__libbluetooth_service.so.c) | `spsdk/lib/libbluetooth_service.so` | 1,326 | 0 | 0 | 148 |
-| [`libbt-ipc.so` · `dda57f438a96`](dda57f438a96dff0__libbt-ipc.so.c) | `spsdk/lib/BW2231/libbt-ipc.so` | 3,001 | 2 | 0 | 145 |
-| [`libbt-ipc.so` · `227d4e131ca4`](227d4e131ca48036__libbt-ipc.so.c) | `spsdk/lib/libbt-ipc.so` | 459 | 0 | 0 | 69 |
+| [`libbt-ipc.so` · `8345475ab3b6`](8345475ab3b62a71__libbt-ipc.so.c) | `spsdk/lib/BW2231/libbt-ipc.so` | 3,030 | 4 | 0 | 146 |
+| [`libbt-ipc.so` · `d1a97fce8689`](d1a97fce8689d359__libbt-ipc.so.c) | `spsdk/lib/libbt-ipc.so` | 459 | 0 | 0 | 69 |
 | [`libbt-vendor.so` · `b764c16a61c5`](b764c16a61c513d2__libbt-vendor.so.c) | `spsdk/lib/libbt-vendor.so` | 476 | 0 | 0 | 99 |
 | [`libbt_controller.so` · `b4470f7a5136`](b4470f7a5136a532__libbt_controller.so.c) | `spsdk/lib/libbt_controller.so` | 21 | 0 | 0 | 12 |
 | [`libbt_controller_module.so` · `a7c2b972152c`](a7c2b972152c09cf__libbt_controller_module.so.c) | `spsdk/lib/libbt_controller_module.so` | 15 | 0 | 0 | 6 |
@@ -208,9 +209,9 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`libcrypto.so.1.1` · `f17270f4d02e`](f17270f4d02e4ca6__libcrypto.so.1.1.c) | `spsdk/lib/libcrypto.so.1.1` | 5,385 | 0 | 0 | 136 |
 | [`libcswift.so` · `dc4acce408a6`](dc4acce408a6b013__libcswift.so.c) | `spsdk/lib/engines/libcswift.so` | 67 | 0 | 0 | 55 |
 | [`libcurl.so` · `1e1163c7a718`](1e1163c7a718ac8d__libcurl.so.c) | `spsdk/lib/libcurl.so`、`spsdk/lib/libcurl.so.4`、`spsdk/lib/libcurl.so.4.8.0` | 1,295 | 0 | 0 | 326 |
-| [`libcutils.so` · `2d57fbc6878c`](2d57fbc6878c39a5__libcutils.so.c) | `spsdk/lib/libcutils.so` | 244 | 0 | 0 | 71 |
+| [`libcutils.so` · `a0d44fa14717`](a0d44fa147172bd7__libcutils.so.c) | `spsdk/lib/libcutils.so` | 275 | 0 | 0 | 81 |
 | [`libdatrie.so.1.0.2` · `615d1f67e781`](615d1f67e78189ce__libdatrie.so.1.0.2.c) | `spsdk/lib/libdatrie.so.1.0.2` | 99 | 0 | 0 | 17 |
-| [`libdbus-1.so.3.8.12` · `6bf4750c712e`](6bf4750c712e2a74__libdbus-1.so.3.8.12.c) | `spsdk/lib/libdbus-1.so.3.8.12` | 1,098 | 0 | 0 | 112 |
+| [`libdbus-1.so.3.8.12` · `ae2160d139ba`](ae2160d139ba8850__libdbus-1.so.3.8.12.c) | `spsdk/lib/libdbus-1.so.3.8.12` | 1,098 | 0 | 0 | 112 |
 | [`libdevice_client.so.2.0.6` · `0c9e257ae77c`](0c9e257ae77c69f9__libdevice_client.so.2.0.6.c) | `spsdk/lib/libdevice_client.so.2.0.6` | 97 | 0 | 0 | 40 |
 | [`libdevice_common.so.2.0.6` · `dc3e0c47ea19`](dc3e0c47ea19ca89__libdevice_common.so.2.0.6.c) | `spsdk/lib/libdevice_common.so.2.0.6` | 417 | 0 | 0 | 98 |
 | [`libdevice_detector_1_0.so.0.0.0` · `ab7c50bd032e`](ab7c50bd032e058d__libdevice_detector_1_0.so.0.0.0.c) | `spsdk/lib/libdevice_detector_1_0.so.0.0.0` | 183 | 0 | 0 | 60 |
@@ -231,8 +232,8 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`libdispap.so` · `868eb91e9d20`](868eb91e9d2037cc__libdispap.so.c) | `spsdk/lib/libdispap.so` | 133 | 0 | 0 | 23 |
 | [`libdns_sd.so.1` · `4c2b951076cf`](4c2b951076cfd473__libdns_sd.so.1.c) | `spsdk/lib/libdns_sd.so.1` | 96 | 0 | 0 | 28 |
 | [`libdrv_ipc.so` · `992794ca5d73`](992794ca5d73237a__libdrv_ipc.so.c) | `spsdk/lib/libdrv_ipc.so` | 56 | 0 | 0 | 25 |
-| [`libECSDK.so` · `63334a883a0b`](63334a883a0b2a4c__libECSDK.so.c) | `spsdk/lib/libECSDK.so` | 12,989 | 1 | 0 | 274 |
-| [`libECSDKFramework.so` · `b23a3e7493a4`](b23a3e7493a4eaed__libECSDKFramework.so.c) | `spsdk/lib/libECSDKFramework.so` | 1,806 | 2 | 0 | 128 |
+| [`libECSDK.so` · `b0708b8d70f2`](b0708b8d70f296d4__libECSDK.so.c) | `spsdk/lib/libECSDK.so` | 13,187 | 0 | 0 | 275 |
+| [`libECSDKFramework.so` · `248032265bad`](248032265badf432__libECSDKFramework.so.c) | `spsdk/lib/libECSDKFramework.so` | 1,860 | 4 | 0 | 129 |
 | [`libECSink.so` · `016cef0b4c21`](016cef0b4c215833__libECSink.so.c) | `spsdk/lib/libECSink.so` | 2,519 | 0 | 0 | 73 |
 | [`libexpat.so.1.6.0` · `368694c62d4f`](368694c62d4fd266__libexpat.so.1.6.0.c) | `spsdk/lib/libexpat.so.1.6.0` | 200 | 0 | 0 | 17 |
 | [`libfdk-aac.so.2.0.1` · `a0b13ce13043`](a0b13ce1304360d3__libfdk-aac.so.2.0.1.c) | `spsdk/lib/libfdk-aac.so.2.0.1` | 1,278 | 0 | 0 | 31 |
@@ -242,7 +243,7 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`libfusion-1.6.so.0.3.0` · `7875e463d457`](7875e463d45754ee__libfusion-1.6.so.0.3.0.c) | `spsdk/lib/libfusion-1.6.so.0.3.0` | 253 | 0 | 0 | 55 |
 | [`libGAL.so` · `b11f241821a6`](b11f241821a60768__libGAL.so.c) | `spsdk/lib/libGAL.so` | 815 | 0 | 0 | 83 |
 | [`libGbtsDriver.so` · `2c433aec941a`](2c433aec941ae058__libGbtsDriver.so.c) | `spsdk/lib/libGbtsDriver.so` | 2,236 | 64 | 0 | 98 |
-| [`libGbtsTask.so` · `4471ec6c5a35`](4471ec6c5a355910__libGbtsTask.so.c) | `spsdk/lib/libGbtsTask.so` | 19,127 | 265 | 0 | 150 |
+| [`libGbtsTask.so` · `0b91e9d5c91d`](0b91e9d5c91d2773__libGbtsTask.so.c) | `spsdk/lib/libGbtsTask.so` | 19,209 | 264 | 0 | 150 |
 | [`libgmp.so` · `3c623c8be491`](3c623c8be491f94e__libgmp.so.c) | `spsdk/lib/engines/libgmp.so` | 9 | 0 | 0 | 6 |
 | [`libgocdfu.so` · `8477e054a797`](8477e054a7975ecf__libgocdfu.so.c) | `spsdk/lib/libgocdfu.so` | 114 | 0 | 0 | 47 |
 | [`libgost.so` · `25af32e2cc76`](25af32e2cc76e7d7__libgost.so.c) | `spsdk/lib/engines/libgost.so` | 317 | 0 | 0 | 184 |
@@ -270,10 +271,10 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`libimobiledevice.so` · `0dfc6e77cadd`](0dfc6e77cadd9e58__libimobiledevice.so.c) | `spsdk/lib/libimobiledevice.so` | 636 | 0 | 0 | 168 |
 | [`libiwater_default.so` · `f066123991d2`](f066123991d2cd6d__libiwater_default.so.c) | `spsdk/lib/directfb-1.6-0-pure/interfaces/IWater/libiwater_default.so` | 80 | 0 | 0 | 29 |
 | [`libjpeg.so.62.2.0` · `b3f24538e88a`](b3f24538e88a050e__libjpeg.so.62.2.0.c) | `spsdk/lib/libjpeg.so.62.2.0` | 368 | 0 | 0 | 18 |
-| [`liblog.so` · `8c94d6561c52`](8c94d6561c524cd6__liblog.so.c) | `spsdk/lib/liblog.so` | 94 | 0 | 0 | 45 |
+| [`liblog.so` · `b45b38d829d6`](b45b38d829d6fbf9__liblog.so.c) | `spsdk/lib/liblog.so` | 94 | 0 | 0 | 45 |
 | [`liblzo2.so` · `71c031e8d29f`](71c031e8d29f5087__liblzo2.so.c) | `spsdk/lib/liblzo2.so`、`spsdk/lib/liblzo2.so.2` | 176 | 0 | 0 | 8 |
 | [`libmedialibrary.so.2.20.4` · `48b863e98987`](48b863e989879f05__libmedialibrary.so.2.20.4.c) | `spsdk/lib/libmedialibrary.so.2.20.4` | 270 | 0 | 0 | 60 |
-| [`libmessage_queue.so.2.0.0` · `43017a9bb3bf`](43017a9bb3bff9b7__libmessage_queue.so.2.0.0.c) | `spsdk/lib/libmessage_queue.so.2.0.0` | 55 | 0 | 0 | 33 |
+| [`libmessage_queue.so.2.0.0` · `185686041af4`](185686041af4a3ba__libmessage_queue.so.2.0.0.c) | `spsdk/lib/libmessage_queue.so.2.0.0` | 55 | 0 | 0 | 33 |
 | [`libmid_disp.so` · `534363d389ca`](534363d389cad65d__libmid_disp.so.c) | `spsdk/lib/libmid_disp.so` | 115 | 0 | 0 | 10 |
 | [`libmodule_bluetooth_service.so` · `48e37e7ce296`](48e37e7ce2962d5f__libmodule_bluetooth_service.so.c) | `spsdk/lib/libmodule_bluetooth_service.so` | 217 | 0 | 0 | 393 |
 | [`libmount.so.1.1.0` · `03e80e1a00f7`](03e80e1a00f7ee79__libmount.so.1.1.0.c) | `spsdk/lib/libmount.so.1.1.0` | 1,057 | 0 | 0 | 216 |
@@ -299,7 +300,7 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`libplist-2.0.so.3.3.0` · `5c6827eb38ec`](5c6827eb38ec0def__libplist-2.0.so.3.3.0.c) | `spsdk/lib/libplist-2.0.so.3.3.0` | 206 | 0 | 0 | 34 |
 | [`libplist.so` · `261af8639643`](261af8639643712c__libplist.so.c) | `spsdk/lib/libplist.so` | 250 | 0 | 0 | 31 |
 | [`libpng16.so.16.2.0` · `b6dfd55f8191`](b6dfd55f819111ef__libpng16.so.16.2.0.c) | `spsdk/lib/libpng16.so.16.2.0` | 604 | 1 | 0 | 43 |
-| [`libpng16.so.16.37.0` · `45e32a0e2e17`](45e32a0e2e17d0ed__libpng16.so.16.37.0.c) | `spsdk/lib/libpng16.so.16.37.0` | 588 | 2 | 0 | 43 |
+| [`libpng16.so.16.37.0` · `8c3a3aa3fa1a`](8c3a3aa3fa1a291d__libpng16.so.16.37.0.c) | `spsdk/lib/libpng16.so.16.37.0` | 588 | 2 | 0 | 43 |
 | [`libpregine.so` · `b541dcd159be`](b541dcd159be954e__libpregine.so.c) | `spsdk/lib/libpregine.so` | 534 | 0 | 0 | 41 |
 | [`libprettymediaplayer.so.1.0.0` · `df7669cd75e3`](df7669cd75e3d203__libprettymediaplayer.so.1.0.0.c) | `spsdk/qt/plugins/mediaservice/libprettymediaplayer.so.1.0.0` | 293 | 0 | 0 | 137 |
 | [`libproperty.so.2.1.0` · `e32c59ab12bd`](e32c59ab12bd391c__libproperty.so.2.1.0.c) | `spsdk/lib/libproperty.so.2.1.0` | 50 | 0 | 0 | 30 |
@@ -321,19 +322,19 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`libqnmbearer.so` · `9bcd68538e21`](9bcd68538e21be84__libqnmbearer.so.c) | `spsdk/qt/plugins/bearer/libqnmbearer.so` | 229 | 0 | 0 | 99 |
 | [`libqoffscreen.so` · `53a130a6cafe`](53a130a6cafe4657__libqoffscreen.so.c) | `spsdk/qt/plugins/platforms/libqoffscreen.so` | 444 | 0 | 0 | 336 |
 | [`libQt5Concurrent.so.5.3.2` · `74a0d9d9514d`](74a0d9d9514dca48__libQt5Concurrent.so.5.3.2.c) | `spsdk/qt/lib/libQt5Concurrent.so.5.3.2` | 82 | 0 | 0 | 42 |
-| [`libQt5Core.so.5.3.2` · `aca7f0baf1af`](aca7f0baf1afaa0e__libQt5Core.so.5.3.2.c) | `spsdk/qt/lib/libQt5Core.so.5.3.2` | 10,314 | 0 | 0 | 250 |
+| [`libQt5Core.so.5.3.2` · `da4092fca64b`](da4092fca64b6a67__libQt5Core.so.5.3.2.c) | `spsdk/qt/lib/libQt5Core.so.5.3.2` | 10,314 | 0 | 0 | 250 |
 | [`libQt5DBus.so.5.3.2` · `d024c878345d`](d024c878345d837a__libQt5DBus.so.5.3.2.c) | `spsdk/qt/lib/libQt5DBus.so.5.3.2` | 1,714 | 0 | 0 | 400 |
-| [`libQt5Gui.so.5.3.2` · `b0ee7168e833`](b0ee7168e833d385__libQt5Gui.so.5.3.2.c) | `spsdk/qt/lib/libQt5Gui.so.5.3.2` | 10,409 | 0 | 0 | 725 |
+| [`libQt5Gui.so.5.3.2` · `7275c2bfcdcb`](7275c2bfcdcb1dad__libQt5Gui.so.5.3.2.c) | `spsdk/qt/lib/libQt5Gui.so.5.3.2` | 10,407 | 0 | 2 | 725 |
 | [`libQt5PrintSupport.so.5.3.2` · `8b80278e125f`](8b80278e125fe55a__libQt5PrintSupport.so.5.3.2.c) | `spsdk/qt/lib/libQt5PrintSupport.so.5.3.2` | 47 | 0 | 0 | 35 |
 | [`libQt5Sql.so.5.3.2` · `11d9088a8e76`](11d9088a8e7652ec__libQt5Sql.so.5.3.2.c) | `spsdk/qt/lib/libQt5Sql.so.5.3.2` | 1,014 | 0 | 0 | 188 |
-| [`libQt5Widgets.so.5.3.2` · `a1e960f88e2e`](a1e960f88e2e85c7__libQt5Widgets.so.5.3.2.c) | `spsdk/qt/lib/libQt5Widgets.so.5.3.2` | 15,129 | 0 | 0 | 1,839 |
+| [`libQt5Widgets.so.5.3.2` · `14b72c9af899`](14b72c9af899b606__libQt5Widgets.so.5.3.2.c) | `spsdk/qt/lib/libQt5Widgets.so.5.3.2` | 15,129 | 0 | 0 | 1,839 |
 | [`libQt5Xml.so.5.3.2` · `6ff639559cc9`](6ff639559cc98809__libQt5Xml.so.5.3.2.c) | `spsdk/qt/lib/libQt5Xml.so.5.3.2` | 945 | 0 | 0 | 111 |
 | [`libqtaccessiblewidgets.so` · `5c5b8521cf71`](5c5b8521cf710635__libqtaccessiblewidgets.so.c) | `spsdk/qt/plugins/accessible/libqtaccessiblewidgets.so` | 565 | 0 | 0 | 337 |
 | [`libqtaudio_magicsound.so.1.0.0` · `592eee3438ee`](592eee3438ee9631__libqtaudio_magicsound.so.1.0.0.c) | `spsdk/qt/plugins/audio/libqtaudio_magicsound.so.1.0.0` | 364 | 0 | 0 | 139 |
 | [`libqtmedia_audioengine.so` · `b78fee10b2e9`](b78fee10b2e99e3f__libqtmedia_audioengine.so.c) | `spsdk/qt/plugins/mediaservice/libqtmedia_audioengine.so` | 250 | 0 | 0 | 191 |
 | [`libqtmultimedia_m3u.so` · `8a50a8bafa10`](8a50a8bafa10046a__libqtmultimedia_m3u.so.c) | `spsdk/qt/plugins/playlistformats/libqtmultimedia_m3u.so` | 83 | 0 | 0 | 67 |
 | [`libresourcemanager_client.so` · `e91125b7fb7f`](e91125b7fb7f477c__libresourcemanager_client.so.c) | `spsdk/lib/libresourcemanager_client.so` | 511 | 0 | 0 | 111 |
-| [`librtkvnd.so` · `2e9f291efe11`](2e9f291efe11a0eb__librtkvnd.so.c) | `spsdk/lib/BW2231/librtkvnd.so` | 524 | 0 | 0 | 109 |
+| [`librtkvnd.so` · `da030de40894`](da030de40894a185__librtkvnd.so.c) | `spsdk/lib/BW2231/librtkvnd.so` | 525 | 0 | 0 | 107 |
 | [`libruntimetracking.so` · `8053456dae08`](8053456dae085d39__libruntimetracking.so.c) | `spsdk/lib/libruntimetracking.so` | 25 | 0 | 0 | 8 |
 | [`libservice_common.so` · `b3791b3c9e7a`](b3791b3c9e7aa08f__libservice_common.so.c) | `spsdk/lib/libservice_common.so` | 83 | 0 | 0 | 22 |
 | [`libservice_framework_1_0.so.0.0.0` · `32ef3d71bfa0`](32ef3d71bfa0d133__libservice_framework_1_0.so.0.0.0.c) | `spsdk/lib/libservice_framework_1_0.so.0.0.0` | 546 | 0 | 0 | 104 |
@@ -346,7 +347,7 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`libspdovcfg.so` · `0d7d549ceda6`](0d7d549ceda63475__libspdovcfg.so.c) | `spsdk/lib/libspdovcfg.so` | 28 | 0 | 0 | 8 |
 | [`libspeasyconnect.so.2.3.16` · `a97ec21d73c3`](a97ec21d73c363a6__libspeasyconnect.so.2.3.16.c) | `spsdk/lib/libspeasyconnect.so.2.3.16` | 380 | 0 | 0 | 37 |
 | [`libspfileplayer.so` · `ebd278781ca7`](ebd278781ca7e1b1__libspfileplayer.so.c) | `spsdk/lib/libspfileplayer.so` | 286 | 0 | 0 | 81 |
-| [`libsplog.so` · `bb791939f23c`](bb791939f23c074e__libsplog.so.c) | `spsdk/lib/libsplog.so` | 310 | 0 | 0 | 138 |
+| [`libsplog.so` · `9bb5b6691f34`](9bb5b6691f34db1f__libsplog.so.c) | `spsdk/lib/libsplog.so` | 310 | 0 | 0 | 138 |
 | [`libspluspps.so.2.0.2` · `ba7a312152c4`](ba7a312152c47409__libspluspps.so.2.0.2.c) | `spsdk/lib/libspluspps.so.2.0.2` | 149 | 0 | 0 | 66 |
 | [`libspnetwork_manager.so.1.1.2` · `85be3f60dcc3`](85be3f60dcc35f3a__libspnetwork_manager.so.1.1.2.c) | `spsdk/lib/libspnetwork_manager.so.1.1.2`、`spsdk/lib/libspnetwork_manager.so.1.1.3` | 108 | 0 | 0 | 46 |
 | [`libspnvm.so` · `b936fb93f76b`](b936fb93f76baa78__libspnvm.so.c) | `spsdk/lib/libspnvm.so` | 47 | 0 | 0 | 26 |
@@ -395,7 +396,7 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`libxml2.so.2.9.4` · `9a6a41a33955`](9a6a41a3395570ae__libxml2.so.2.9.4.c) | `spsdk/lib/libxml2.so.2.9.4` | 2,633 | 0 | 0 | 92 |
 | [`libxosal.so` · `1b9fb38e5543`](1b9fb38e55434e79__libxosal.so.c) | `spsdk/lib/libxosal.so` | 209 | 0 | 0 | 95 |
 | [`libxrpc.so` · `b751fd79e429`](b751fd79e429948c__libxrpc.so.c) | `spsdk/lib/libxrpc.so` | 156 | 0 | 0 | 50 |
-| [`libz.so.1.2.11` · `869687edfa89`](869687edfa89e523__libz.so.1.2.11.c) | `spsdk/lib/libz.so.1.2.11` | 168 | 0 | 0 | 20 |
+| [`libz.so.1.2.11` · `f6bbdf77ee36`](f6bbdf77ee369669__libz.so.1.2.11.c) | `spsdk/lib/libz.so.1.2.11` | 168 | 0 | 0 | 20 |
 | [`libz.so.1.2.8` · `6dfac197282a`](6dfac197282a4c4e__libz.so.1.2.8.c) | `spsdk/lib/libz.so.1.2.8` | 170 | 0 | 0 | 20 |
 | [`linear.so` · `029cd155f148`](029cd155f148adf8__linear.so.c) | `spsdk/lib/ts/linear.so` | 26 | 0 | 0 | 17 |
 | [`log_server` · `e2f9acf76698`](e2f9acf76698d4f3__log_server.c) | `spsdk/bin/log_server` | 51 | 0 | 0 | 38 |
@@ -404,7 +405,7 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`mdnsd` · `ea2963047f03`](ea2963047f03c1b8__mdnsd.c) | `spsdk/bin/mdnsd` | 632 | 0 | 0 | 77 |
 | [`mm_cmd` · `4ad65184d3d8`](4ad65184d3d84be3__mm_cmd.c) | `spsdk/bin/mm_cmd` | 23 | 0 | 0 | 14 |
 | [`mm_daemon` · `7ff3ab5ead0d`](7ff3ab5ead0d2104__mm_daemon.c) | `spsdk/bin/mm_daemon` | 219 | 0 | 0 | 68 |
-| [`mmc_core.ko` · `31018eb436c4`](31018eb436c45164__mmc_core.ko.c) | `spsdk/drivers/mmc_core.ko` | 315 | 0 | 0 | 98 |
+| [`mmc_core.ko` · `fa13202d56dc`](fa13202d56dc3e17__mmc_core.ko.c) | `spsdk/drivers/mmc_core.ko` | 315 | 0 | 0 | 98 |
 | [`mtd_debug` · `509c96481772`](509c96481772fa12__mtd_debug.c) | `spsdk/bin/mtd_debug` | 32 | 0 | 0 | 23 |
 | [`mtdinfo` · `c6998926adf4`](c6998926adf46277__mtdinfo.c) | `spsdk/bin/mtdinfo` | 109 | 0 | 0 | 41 |
 | [`mtdpart` · `56141b27ffef`](56141b27ffefb5d4__mtdpart.c) | `spsdk/bin/mtdpart` | 29 | 0 | 0 | 18 |
@@ -425,7 +426,7 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`nw_control` · `915df47a4cec`](915df47a4ceccc3b__nw_control.c) | `spsdk/bin/nw_control` | 70 | 0 | 0 | 45 |
 | [`nw_demo` · `a9f8ef254aa8`](a9f8ef254aa8b34d__nw_demo.c) | `spsdk/bin/nw_demo` | 94 | 0 | 0 | 53 |
 | [`nw_utils` · `5ce1bcac1ab0`](5ce1bcac1ab0d570__nw_utils.c) | `spsdk/bin/nw_utils` | 26 | 0 | 0 | 16 |
-| [`ohci-hcd.ko` · `3fc30eee65dc`](3fc30eee65dc30d4__ohci-hcd.ko.c) | `spsdk/drivers/ohci-hcd.ko` | 64 | 0 | 0 | 86 |
+| [`ohci-hcd.ko` · `2d241384498c`](2d241384498cbea0__ohci-hcd.ko.c) | `spsdk/drivers/ohci-hcd.ko` | 64 | 0 | 0 | 86 |
 | [`pfc_server` · `4c9ac4a2d44b`](4c9ac4a2d44b1ed5__pfc_server.c) | `spsdk/bin/pfc_server` | 38 | 0 | 0 | 28 |
 | [`pfifo.so` · `75807b1f5357`](75807b1f5357ddb8__pfifo.so.c) | `spsdk/lib/libnl/cli/qdisc/pfifo.so` | 15 | 0 | 0 | 10 |
 | [`plistutil` · `f3ba393d8136`](f3ba393d813658c7__plistutil.c) | `spsdk/bin/plistutil` | 41 | 0 | 0 | 32 |
@@ -437,7 +438,7 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`ps_server` · `ba4984f8c45b`](ba4984f8c45b8c05__ps_server.c) | `spsdk/bin/ps_server` | 22 | 0 | 0 | 13 |
 | [`pthres.so` · `431eaa8a776d`](431eaa8a776da43d__pthres.so.c) | `spsdk/lib/ts/pthres.so` | 20 | 0 | 0 | 11 |
 | [`qmi8658.ko` · `ffbe434de58c`](ffbe434de58c05ce__qmi8658.ko.c) | `spsdk/drivers/qmi8658.ko` | 41 | 0 | 0 | 39 |
-| [`rcar-taurus-cfcp.ko` · `e2733e82e14a`](e2733e82e14a0edf__rcar-taurus-cfcp.ko.c) | `spsdk/drivers/rcar-taurus-cfcp.ko` | 112 | 0 | 0 | 61 |
+| [`rcar-taurus-cfcp.ko` · `bbbeac9cb72b`](bbbeac9cb72bcc1f__rcar-taurus-cfcp.ko.c) | `spsdk/drivers/rcar-taurus-cfcp.ko` | 112 | 0 | 0 | 61 |
 | [`rdjpgcom` · `56af29549af0`](56af29549af06a7f__rdjpgcom.c) | `spsdk/bin/rdjpgcom` | 15 | 0 | 0 | 15 |
 | [`resourcemanager` · `6985dce7a3cb`](6985dce7a3cb7930__resourcemanager.c) | `spsdk/bin/resourcemanager` | 731 | 0 | 0 | 155 |
 | [`rtwpriv` · `15e4b5fa5729`](15e4b5fa57299def__rtwpriv.c) | `spsdk/bin/rtwpriv` | 616 | 1 | 0 | 0 |
@@ -449,7 +450,7 @@ AE4 Max MY25 · SW.1.00.65 · ARM:LE:32:v8
 | [`sp_wd_usr` · `d922d2d5cdad`](d922d2d5cdad024c__sp_wd_usr.c) | `spsdk/bin/sp_wd_usr` | 27 | 0 | 0 | 16 |
 | [`speexdec` · `d3d19c6fe31e`](d3d19c6fe31e9310__speexdec.c) | `spsdk/bin/speexdec` | 83 | 0 | 0 | 60 |
 | [`speexenc` · `0929d3e9b362`](0929d3e9b362a64f__speexenc.c) | `spsdk/bin/speexenc` | 88 | 0 | 0 | 57 |
-| [`spsdc.ko` · `a19198a40055`](a19198a4005510de__spsdc.ko.c) | `spsdk/drivers/spsdc.ko` | 40 | 0 | 0 | 55 |
+| [`spsdc.ko` · `fc11ba95c946`](fc11ba95c94688fb__spsdc.ko.c) | `spsdk/drivers/spsdc.ko` | 40 | 0 | 0 | 55 |
 | [`sys_watchdog` · `6a47be449654`](6a47be449654aca2__sys_watchdog.c) | `spsdk/bin/sys_watchdog` | 39 | 0 | 0 | 15 |
 | [`thermal` · `34e6e9f491ca`](34e6e9f491cafa64__thermal.c) | `spsdk/bin/thermal` | 23 | 0 | 0 | 12 |
 | [`timestamp` · `d310870cdea6`](d310870cdea621e2__timestamp.c) | `spsdk/bin/timestamp` | 26 | 0 | 0 | 15 |

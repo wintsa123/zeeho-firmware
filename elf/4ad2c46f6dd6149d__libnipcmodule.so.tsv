@@ -1,0 +1,519 @@
+address	line	status	symbol
+0x1778c	1	ok	_DT_INIT
+0x177bc	8	ok	<EXTERNAL>::MCUCOMModule::mcucom_tx_setItem6
+0x177c8	15	ok	QList<QString>::append
+0x177d4	22	ok	IpcModule::ipc_set_setItem4
+0x177e0	29	ok	IpcModule::get_ipc_setItem3
+0x177ec	36	ok	IpcModule::ipc_get_dataFromMCU_setItem3
+0x177f8	43	ok	QDebug::operator<<
+0x17804	50	ok	QByteArray::reserve
+0x17810	57	ok	<EXTERNAL>::MCUCOMModule::mcucom_send_setitem3
+0x1781c	64	ok	IpcModule::ipc_set_dataToMCU
+0x1782c	71	ok	<EXTERNAL>::QMetaObject::activate
+0x17848	78	ok	<EXTERNAL>::QByteArray::toHex
+0x17854	85	ok	QSharedPointer<spappframework::ModuleManager>::~QSharedPointer
+0x17860	94	ok	<EXTERNAL>::IpcModule::ipc_init_device
+0x1786c	101	ok	IpcModule::get_ipc_setItem6
+0x17878	108	ok	<EXTERNAL>::IpcModule::final
+0x17884	115	ok	<EXTERNAL>::MCUCOMModule::mcucom_tx_setItem4
+0x17890	122	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared
+0x1789c	129	ok	<EXTERNAL>::MCUCOMModule::mcucom_send_tboxconfiglist
+0x178ac	136	ok	Api_VeData::api_data_test
+0x178b8	144	ok	Api_VeData::Api_VeData
+0x178c4	151	ok	IpcModulePlugin::~IpcModulePlugin
+0x178d0	158	ok	Api_VeData::api_logic_getVehData
+0x178dc	165	ok	<EXTERNAL>::QTextStream::operator<<
+0x178e8	172	ok	QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id
+0x178f4	179	ok	IpcModule::m_signal_setItem6
+0x17900	186	ok	<EXTERNAL>::InfoModulePlugin::getInfoModule
+0x1790c	193	ok	<EXTERNAL>::MCUCOMModule::mcucom_send_setitem2
+0x17918	200	ok	<EXTERNAL>::QObject::qt_metacall
+0x1791c	207	ok	<EXTERNAL>::QObject::qt_metacall
+0x17928	214	ok	IpcModule::ipc_get_dataFromMCU_cfg
+0x17934	221	ok	<EXTERNAL>::MCUCOMModule::mcucom_tx_setItem1
+0x17944	228	ok	Api_VeData::api_logic_cool
+0x17954	235	ok	QDebug::maybeSpace
+0x17964	242	ok	Api_VeData::api_logic_carsubtypefun
+0x17970	249	ok	<EXTERNAL>::__cxa_rethrow
+0x1797c	256	ok	QDebug::~QDebug
+0x17988	263	ok	<EXTERNAL>::__gxx_personality_v0
+0x17994	270	ok	IpcModule::ipc_dialog
+0x179a0	277	ok	<EXTERNAL>::QTime::currentTime
+0x179ac	284	ok	IpcModule::m_signal_sendDownLinkData
+0x179b8	291	ok	IpcModule::get_ipc_setItem4
+0x179c4	298	ok	IpcModule::get_ipc_cfgwordfun
+0x179d0	305	ok	QList<QString>::detach_helper_grow
+0x179dc	312	ok	<EXTERNAL>::MCUCOMModule::mcucom_tx_setItem2
+0x17a08	319	ok	QtPrivate::ValueTypeIsMetaType<std::vector<int,std::allocator<int>>,true>::registerConverter
+0x17a14	327	ok	QSharedPointer<IpcModule>::deref
+0x17a20	334	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
+0x17a2c	342	ok	Api_VeData::api_logic_time
+0x17a38	349	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
+0x17a44	358	ok	IpcModule::ipc_init
+0x17a50	365	ok	IpcModule::moduleStateChanged
+0x17a5c	372	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x17a68	379	ok	<EXTERNAL>::QTextStream::operator<<
+0x17a74	386	ok	IpcModule::ipc_get_dataFromMCU_setItem4
+0x17aa0	393	ok	<EXTERNAL>::MCUCOMModule::getInstance
+0x17aac	400	ok	<EXTERNAL>::InfoModule::isModuleReady
+0x17ab8	407	ok	IpcModule::m_signal_changeUnitMetric
+0x17ac4	414	ok	QString::QString
+0x17ae0	421	ok	<EXTERNAL>::QString::fromAscii_helper
+0x17aec	428	ok	<EXTERNAL>::QByteArray::append
+0x17af8	435	ok	<EXTERNAL>::QMetaType::unregisterConverterFunction
+0x17b04	442	ok	<EXTERNAL>::QMessageLogger::debug
+0x17b10	449	ok	IpcModule::get_ipc_vehData
+0x17b20	456	ok	<EXTERNAL>::operator.delete
+0x17b3c	463	ok	<EXTERNAL>::memset
+0x17b48	472	ok	<EXTERNAL>::__aeabi_atexit
+0x17b54	479	ok	IpcModule::ipc_get_fuel
+0x17b60	486	ok	IpcModule::ipc_get_dataFromMCU_setItem1
+0x17b6c	493	ok	QSharedPointer<InfoModulePlugin>::~QSharedPointer
+0x17b78	501	ok	IpcModule::m_signal_vehLight
+0x17b84	508	ok	Api_VeData::setFuel
+0x17b94	515	ok	Api_VeData::api_logic_temperature
+0x17ba0	522	ok	QWeakPointer<QObject>::assign<QObject>
+0x17bac	532	ok	QSharedPointer<spappframework::ModuleProperty>::deref
+0x17bb8	539	ok	IpcModule::ipc_set_camera
+0x17bc4	546	ok	<EXTERNAL>::QArrayData::deallocate
+0x17bd0	553	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x17bdc	560	ok	<EXTERNAL>::QTextStream::operator<<
+0x17be8	567	ok	<EXTERNAL>::MCUCOMModule::mcucom_get_vehicle_info2
+0x17bf4	574	ok	QMetaTypeId<std::vector<unsigned_char,std::allocator<unsigned_char>>>::qt_metatype_id
+0x17c00	581	ok	<EXTERNAL>::MCUCOMModule::mcucom_tx_setItem3
+0x17c0c	588	ok	<EXTERNAL>::memmove
+0x17c18	597	ok	IpcModule::get_ipc_setItem1
+0x17c28	604	ok	Api_VeData::api_data_self
+0x17c34	612	ok	IpcModule::m_signal_setItem4
+0x17c40	619	ok	qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>
+0x17c4c	626	ok	<EXTERNAL>::std::__throw_out_of_range_fmt
+0x17c58	633	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::at
+0x17c64	642	ok	<EXTERNAL>::QTimer::QTimer
+0x17c70	649	ok	<EXTERNAL>::std::terminate
+0x17c7c	656	ok	<EXTERNAL>::QTextStream::operator<<
+0x17c88	663	ok	IpcModule::m_signal_temperature
+0x17c94	670	ok	<EXTERNAL>::operator<<
+0x17ca0	677	ok	<EXTERNAL>::QString::chop
+0x17cac	684	ok	<EXTERNAL>::QMetaType::hasRegisteredConverterFunction
+0x17cbc	691	ok	Api_VeData::api_logic_setItem3
+0x17ccc	698	ok	Api_VeData::api_logic_setItem1
+0x17cd8	705	ok	QtPrivate::RefCount::ref
+0x17ce4	712	ok	<EXTERNAL>::qt_message_output
+0x17cf0	719	ok	IpcModule::ipc_get_update_cfgword_tbox_config_list
+0x17cfc	726	ok	<EXTERNAL>::MCUCOMModule::mcucom_get_indicator_lamp
+0x17d08	733	ok	QSharedPointer<spappframework::Module>::~QSharedPointer
+0x17d14	742	ok	<EXTERNAL>::QByteArray::endsWith
+0x17d20	749	ok	<EXTERNAL>::MCUCOMModule::mcucom_send_cfwordfun
+0x17d2c	756	ok	QSharedPointer<QStringList>::QSharedPointer
+0x17d38	765	ok	<EXTERNAL>::operator<<
+0x17d44	772	ok	<EXTERNAL>::QTextStream::operator<<
+0x17d50	779	ok	IpcModule::ipc_get_ride_eggs_info_by_setitem4
+0x17d60	786	ok	Api_VeData::api_logic_tbox_config_list
+0x17d6c	793	ok	IpcModule::m_signal_setItem1
+0x17d78	800	ok	QDebug::operator<<
+0x17d84	807	ok	QDebug::operator<<
+0x17d90	814	ok	Api_VeData::~Api_VeData
+0x17d9c	821	ok	<EXTERNAL>::__cxa_guard_abort
+0x17da8	828	ok	IpcModule::m_signal_triggermatch
+0x17db4	835	ok	<EXTERNAL>::__cxa_guard_acquire
+0x17dc4	842	ok	<EXTERNAL>::operator.delete
+0x17dd0	849	ok	IpcModule::m_signal_setItem2
+0x17dfc	856	ok	QDebug::QDebug
+0x17e08	863	ok	<EXTERNAL>::MCUCOMModule::mcucom_tx_DownLinkData
+0x17e14	870	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared
+0x17e20	877	ok	<EXTERNAL>::QMetaType::typeName
+0x17e2c	884	ok	<EXTERNAL>::operator.new
+0x17e48	893	ok	std::vector<int,std::allocator<int>>::vector
+0x17e54	901	ok	IpcModule::IpcModule
+0x17e60	908	ok	IpcModule::ipc_get_dataFromMCU_setItem2
+0x17e6c	915	ok	IpcModule::ipc_get_update_cfgword_carsubtype
+0x17e78	922	ok	<EXTERNAL>::QString::endsWith
+0x17e84	929	ok	<EXTERNAL>::__cxa_begin_catch
+0x17e90	936	ok	QDebug::operator<<
+0x17e9c	943	ok	QBasicAtomicOps<4>::ref<int>
+0x17eac	952	ok	QBasicAtomicOps<4>::deref<int>
+0x17eb8	961	ok	<EXTERNAL>::QObject::QObject
+0x17ec4	968	ok	<EXTERNAL>::MCUCOMModule::mcucom_get_vehicle_info1
+0x17ed0	975	ok	IpcModule::ipc_data
+0x17edc	982	ok	QMetaTypeId<std::vector<int,std::allocator<int>>>::qt_metatype_id
+0x17ee8	989	ok	IpcModule::m_signal_indLight
+0x17ef4	996	ok	QDebug::operator<<
+0x17f00	1003	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x17f0c	1010	ok	IpcModule::m_signal_setItem3
+0x17f18	1017	ok	<EXTERNAL>::Crc_CalculateCRC32
+0x17f24	1024	ok	IpcModule::ipc_set_setItem3
+0x17f30	1031	ok	QByteArray::~QByteArray
+0x17f3c	1038	ok	<EXTERNAL>::QTimer::start
+0x17f48	1045	ok	<EXTERNAL>::QObject::connect
+0x17f54	1052	ok	Api_VeData::api_get_len
+0x17f60	1059	ok	qRegisterNormalizedMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x17f6c	1068	ok	<EXTERNAL>::MCUCOMModule::mcucom_get_car_Settings
+0x17f78	1075	ok	<EXTERNAL>::MCUCOMModule::mcucom_send_setitem6
+0x17f88	1082	ok	Api_VeData::api_logic_cfgwordfun
+0x17f94	1089	ok	IpcModule::get_ipc_indLight
+0x17fa0	1096	ok	<EXTERNAL>::memcpy
+0x17fac	1105	ok	IpcModule::m_signal_fuel
+0x17fb8	1112	ok	<EXTERNAL>::__cxa_end_catch
+0x17fc4	1119	ok	QSharedPointer<QStringList>::~QSharedPointer
+0x17fd0	1126	ok	IpcModule::ipc_set_setItem1
+0x17fdc	1133	ok	IpcModule::get_ipc_setItem2
+0x17fe8	1140	ok	QtPrivate::ValueTypeIsMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::registerConverter
+0x17ff4	1148	ok	<EXTERNAL>::__cxa_guard_release
+0x18010	1155	ok	<EXTERNAL>::QByteArray::append
+0x1801c	1162	ok	<EXTERNAL>::strlen
+0x18028	1171	ok	IpcModule::ipc_get_dataFromMCU_setItem6
+0x18034	1178	ok	Api_VeData::api_logic_getVehLight
+0x18040	1185	ok	IpcModule::ipc_try_dataFromMCU
+0x1804c	1192	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base
+0x18050	1201	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base
+0x1805c	1210	ok	IpcModule::ipc_set_setItem6
+0x18068	1217	ok	<EXTERNAL>::QString::compare_helper
+0x18074	1224	ok	QSharedPointer<QStringList>::QSharedPointer
+0x18080	1232	ok	<EXTERNAL>::__dynamic_cast
+0x1808c	1239	ok	<EXTERNAL>::QMetaObject::normalizedType
+0x1809c	1246	ok	Api_VeData::api_data_normal
+0x180a8	1254	ok	<EXTERNAL>::QMetaType::registerNormalizedType
+0x180b4	1261	ok	<EXTERNAL>::QTextStream::operator<<
+0x180c0	1268	ok	<EXTERNAL>::std::__throw_length_error
+0x180cc	1275	ok	QWeakPointer<QObject>::~QWeakPointer
+0x180d8	1282	ok	<EXTERNAL>::strcmp
+0x180e4	1291	ok	IpcModule::ipc_set_setItem2
+0x18100	1298	ok	<EXTERNAL>::MCUCOMModule::mcucom_send_setitem4
+0x1810c	1305	ok	IpcModulePlugin::IpcModulePlugin
+0x18128	1312	ok	qRegisterNormalizedMetaType<std::vector<int,std::allocator<int>>>
+0x18134	1321	ok	<EXTERNAL>::QObject::~QObject
+0x18144	1328	ok	Api_VeData::api_data_demo
+0x18150	1335	ok	IpcModule::ipc_getMCUComModule_init
+0x1816c	1342	ok	<EXTERNAL>::__cxa_end_cleanup
+0x18178	1349	ok	<EXTERNAL>::spappframework::ModuleProperty::ModuleProperty
+0x18184	1356	ok	IpcModule::ipc_get_dataFromMCU
+0x18188	1363	ok	IpcModule::ipc_get_dataFromMCU
+0x18198	1370	ok	Api_VeData::api_logic_setItem6
+0x181b4	1377	ok	QString::~QString
+0x181c0	1384	ok	<EXTERNAL>::QByteArray::QByteArray
+0x181d0	1391	ok	Api_VeData::api_logic_setItem2
+0x181dc	1398	ok	<EXTERNAL>::QListData::detach_grow
+0x181e8	1405	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x181f4	1412	ok	<EXTERNAL>::QListData::append
+0x18200	1419	ok	IpcModule::m_signal_get_keyword
+0x1820c	1426	ok	<EXTERNAL>::MCUCOMModule::mcucom_send_setitem1
+0x18224	1433	ok	<EXTERNAL>::QString::number
+0x18230	1440	ok	IpcModule::~IpcModule
+0x18240	1447	ok	Api_VeData::api_logic_setItem4
+0x1824c	1454	ok	<EXTERNAL>::__cxa_finalize
+0x18258	1461	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_M_create_storage
+0x18264	1470	ok	<EXTERNAL>::QTextStream::operator<<
+0x18270	1477	ok	QtPrivate::RefCount::deref
+0x1827c	1484	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x18288	1491	ok	<EXTERNAL>::spappframework::ModuleManager::self
+0x18294	1498	ok	QDebug::operator<<
+0x182a0	1505	ok	entry
+0x182c4	1512	ok	FUN_000182c4
+0x182f0	1518	ok	FUN_000182f0
+0x18324	1524	ok	_FINI_0
+0x18364	1535	ok	_INIT_0
+0x18368	1541	ok	spappframework::Module::getModuleObj
+0x1836c	1547	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Destruct
+0x1836e	1554	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Construct
+0x183b0	1607	ok	QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::convert
+0x18428	1649	ok	QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::convert
+0x184a0	1694	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::equal
+0x184b0	1702	ok	QtMetaTypePrivate::QSequentialIterableImpl::sizeImpl<std::vector<int,std::allocator<int>>>
+0x184ba	1709	ok	QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<int,std::allocator<int>>>
+0x184c8	1723	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::equal
+0x184d8	1731	ok	QtMetaTypePrivate::QSequentialIterableImpl::sizeImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x184e0	1738	ok	QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x184ee	1753	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Delete
+0x184f8	1764	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::destroy
+0x18504	1776	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy
+0x18510	1788	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::assign
+0x18526	1803	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::assign
+0x1853c	1818	ok	QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<int,std::allocator<int>>>
+0x1854e	1832	ok	QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x18560	1847	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<Api_VeData,QtSharedPointer::NormalDeleter>::deleter
+0x1856c	1860	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<IpcModule,QtSharedPointer::NormalDeleter>::deleter
+0x18578	1873	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Delete
+0x18594	1887	ok	FUN_00018594
+0x1859e	1894	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::advance
+0x185a4	1903	ok	QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>
+0x185b8	1917	ok	FUN_000185b8
+0x185c0	1924	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::advance
+0x185c6	1933	ok	QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x185da	1948	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Destruct
+0x185e4	1959	ok	QtMetaTypePrivate::QSequentialIterableImpl::moveToBeginImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x185f6	1974	ok	QtMetaTypePrivate::QSequentialIterableImpl::moveToBeginImpl<std::vector<int,std::allocator<int>>>
+0x18608	1988	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Create
+0x18654	2045	ok	QByteArray::reserve
+0x18690	2062	ok	QString::QString
+0x186b2	2079	ok	QDebug::QDebug
+0x186be	2092	ok	QDebug::maybeSpace
+0x186d4	2101	ok	QDebug::operator<<
+0x186fc	2117	ok	QDebug::operator<<
+0x18710	2125	ok	QDebug::operator<<
+0x18724	2133	ok	QDebug::operator<<
+0x18748	2145	ok	QDebug::operator<<
+0x18754	2152	ok	IpcModule::ipc_dialog
+0x18756	2158	ok	IpcModulePlugin::final
+0x18764	2167	ok	IpcModulePlugin::getModuleObj
+0x18768	2173	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base
+0x18778	2184	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Destruct
+0x1877c	2193	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Delete
+0x18794	2206	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::at
+0x187b0	2223	ok	QSharedPointer<QStringList>::QSharedPointer
+0x187e4	2246	ok	QBasicAtomicOps<4>::ref<int>
+0x187fe	2261	ok	QSharedPointer<QStringList>::QSharedPointer
+0x1881c	2278	ok	IpcModule::getProperty
+0x18832	2294	ok	IpcModulePlugin::getProperty
+0x18848	2310	ok	QtPrivate::RefCount::ref
+0x1885e	2327	ok	IpcModulePlugin::getIpcModule
+0x1887c	2344	ok	QBasicAtomicOps<4>::deref<int>
+0x18896	2359	ok	QtPrivate::RefCount::deref
+0x188aa	2374	ok	QString::~QString
+0x188c4	2386	ok	QDebug::operator<<
+0x1890a	2404	ok	FUN_0001890a
+0x18936	2420	ok	QByteArray::~QByteArray
+0x18950	2432	ok	QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id
+0x189dc	2460	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter
+0x189fe	2479	ok	FUN_000189fe
+0x18a24	2496	ok	QSharedPointer<spappframework::ModuleManager>::~QSharedPointer
+0x18a34	2507	ok	QSharedPointer<spappframework::Module>::~QSharedPointer
+0x18a44	2518	ok	QSharedPointer<InfoModulePlugin>::~QSharedPointer
+0x18a54	2528	ok	QSharedPointer<QStringList>::~QSharedPointer
+0x18a64	2538	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter
+0x18a8c	2556	ok	QList<QString>::detach_helper_grow
+0x18b2a	2600	ok	QList<QString>::append
+0x18b7c	2621	ok	qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>
+0x18c24	2685	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_M_create_storage
+0x18c46	2707	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
+0x18c7a	2733	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Construct
+0x18c90	2749	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Create
+0x18cc4	2770	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
+0x18cf8	2796	ok	IpcModule::ipc_set_dataToMCU
+0x18d7a	2834	ok	QSharedPointer<spappframework::ModuleProperty>::deref
+0x18d84	2844	ok	IpcModule::~IpcModule
+0x18db4	2856	ok	IpcModule::~IpcModule
+0x18dcc	2864	ok	QtPrivate::ValueTypeIsMetaType<std::vector<int,std::allocator<int>>,true>::registerConverter
+0x18e54	2898	ok	qRegisterNormalizedMetaType<std::vector<int,std::allocator<int>>>
+0x18ed4	2932	ok	QMetaTypeId<std::vector<int,std::allocator<int>>>::qt_metatype_id
+0x18f80	2970	ok	QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::~ConverterFunctor
+0x18f9c	2987	ok	QtPrivate::ValueTypeIsMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::registerConverter
+0x19024	3021	ok	qRegisterNormalizedMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x190a4	3057	ok	QMetaTypeId<std::vector<unsigned_char,std::allocator<unsigned_char>>>::qt_metatype_id
+0x19150	3096	ok	QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::~ConverterFunctor
+0x1916a	3113	ok	QSharedPointer<IpcModule>::deref
+0x19174	3123	ok	IpcModulePlugin::IpcModulePlugin
+0x192cc	3176	ok	IpcModulePlugin::~IpcModulePlugin
+0x19314	3193	ok	IpcModulePlugin::~IpcModulePlugin
+0x19328	3201	ok	std::vector<int,std::allocator<int>>::vector
+0x19378	3235	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Construct
+0x1938e	3250	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Create
+0x193c0	3270	ok	QDebug::~QDebug
+0x19430	3299	ok	IpcModule::IpcModule
+0x19630	3427	ok	IpcModulePlugin::initial
+0x1968c	3453	ok	IpcModule::getInstance
+0x19868	3517	ok	IpcModule::ipc_getMCUComModule_init
+0x19e20	3673	ok	IpcModule::ipc_init
+0x1a138	3794	ok	IpcModule::initial
+0x1a142	3801	ok	IpcModulePlugin::startup
+0x1a150	3811	ok	IpcModule::moduleStateChanged
+0x1a240	3855	ok	IpcModule::ipc_get_fuel
+0x1a32c	3892	ok	IpcModule::ipc_get_dataFromMCU_cfg
+0x1a5bc	4006	ok	IpcModule::ipc_get_update_cfgword_carsubtype
+0x1a6a8	4045	ok	IpcModule::ipc_get_update_cfgword_tbox_config_list
+0x1a7d4	4095	ok	IpcModule::ipc_get_dataFromMCU_setItem1
+0x1aed0	4354	ok	IpcModule::ipc_get_dataFromMCU_setItem2
+0x1b4e8	4587	ok	IpcModule::ipc_get_dataFromMCU_setItem3
+0x1b828	4719	ok	IpcModule::ipc_get_dataFromMCU_setItem4
+0x1c718	5170	ok	IpcModule::ipc_get_dataFromMCU_setItem6
+0x1ccec	5374	ok	IpcModule::ipc_set_setItem1
+0x1d010	5509	ok	IpcModule::ipc_set_setItem2
+0x1d360	5650	ok	IpcModule::ipc_set_setItem3
+0x1d67c	5782	ok	IpcModule::ipc_set_setItem4
+0x1d984	5911	ok	IpcModule::ipc_set_setItem6
+0x1dc08	6029	ok	IpcModule::ipc_set_camera
+0x1dce8	6064	ok	IpcModule::ipc_try_dataFromMCU
+0x1e158	6203	ok	IpcModule::ipc_get_dataFromMCU
+0x1e324	6332	ok	IpcModule::ipc_data
+0x1e328	6341	ok	IpcModule::get_ipc_cfgwordfun
+0x1e464	6411	ok	IpcModule::get_ipc_vehData
+0x1e59c	6462	ok	IpcModule::get_ipc_indLight
+0x1e6dc	6518	ok	IpcModule::get_ipc_setItem1
+0x1ed20	6733	ok	IpcModule::get_ipc_setItem2
+0x1ee08	6778	ok	IpcModule::get_ipc_setItem3
+0x1eef0	6823	ok	IpcModule::get_ipc_setItem4
+0x1efe0	6872	ok	IpcModule::ipc_get_ride_eggs_info_by_setitem4
+0x1f18c	6932	ok	IpcModule::get_ipc_setItem6
+0x1f274	6971	ok	Api_VeData::~Api_VeData
+0x1f294	6979	ok	Api_VeData::api_logic_time
+0x1f2c4	7000	ok	Api_VeData::api_logic_temperature
+0x1f2f4	7017	ok	Api_VeData::api_logic_voltage
+0x1f350	7061	ok	Api_VeData::api_logic_tacho
+0x1f388	7098	ok	Api_VeData::api_logic_speed
+0x1f444	7152	ok	Api_VeData::setFuel
+0x1f44c	7159	ok	Api_VeData::api_logic_cool
+0x1f5d8	7275	ok	Api_VeData::api_logic_gear
+0x1f5da	7281	ok	Api_VeData::api_logic_light
+0x1f5dc	7287	ok	Api_VeData::api_logic_drivermode
+0x1f5de	7293	ok	Api_VeData::api_logic_setItem1
+0x1f6a6	7345	ok	Api_VeData::api_logic_setItem2
+0x1f750	7398	ok	Api_VeData::api_logic_setItem3
+0x1f816	7444	ok	Api_VeData::api_logic_setItem4
+0x1f8d2	7485	ok	Api_VeData::api_logic_setItem6
+0x1f90c	7497	ok	Api_VeData::api_logic_getVehData
+0x1f91c	7507	ok	Api_VeData::api_logic_getVehLight
+0x1f948	7531	ok	Api_VeData::api_data_normal
+0x1f968	7545	ok	Api_VeData::api_data_self
+0x1f988	7562	ok	Api_VeData::api_data_test
+0x1f9b0	7576	ok	Api_VeData::api_data_demo
+0x1fa58	7623	ok	Api_VeData::api_data_fate
+0x1fa60	7630	ok	Api_VeData::api_get_len
+0x1fa88	7646	ok	Api_VeData::~Api_VeData
+0x1faa0	7654	ok	Api_VeData::Api_VeData
+0x1fc2c	7715	ok	Api_VeData::getInstance
+0x1fca8	7731	ok	Api_VeData::api_logic_fuel
+0x1fe88	7854	ok	Api_VeData::api_logic_carsubtypefun
+0x1ff64	7889	ok	Api_VeData::api_logic_tbox_config_list
+0x20034	7923	ok	Api_VeData::api_logic_cfgwordfun
+0x205fc	8144	ok	Api_VeData::api_data_update
+0x206b4	8188	ok	IpcModulePlugin::metaObject
+0x206dc	8200	ok	IpcModule::metaObject
+0x20704	8212	ok	IpcModule::m_signal_sendDownLinkData
+0x2072c	8224	ok	IpcModule::m_signal_fuel
+0x2075c	8238	ok	IpcModule::m_signal_temperature
+0x2078c	8252	ok	IpcModule::m_signal_vehLight
+0x207c4	8271	ok	IpcModule::m_signal_indLight
+0x207fc	8290	ok	IpcModule::m_signal_setItem1
+0x2082c	8309	ok	IpcModule::m_signal_setItem2
+0x20864	8328	ok	IpcModule::m_signal_setItem3
+0x2089c	8347	ok	IpcModule::m_signal_setItem4
+0x208d4	8366	ok	IpcModule::m_signal_setItem6
+0x20904	8385	ok	IpcModule::m_signal_triggermatch
+0x20938	8398	ok	IpcModule::m_signal_changeUnitMetric
+0x20968	8412	ok	IpcModule::m_signal_get_keyword
+0x20988	8419	ok	qt_plugin_query_metadata
+0x20994	8425	ok	FUN_00020994
+0x20f78	8809	ok	QWeakPointer<QObject>::~QWeakPointer
+0x20f92	8822	ok	QPointer<QObject>::~QPointer
+0x20f9e	8829	ok	QWeakPointer<QObject>::assign<QObject>
+0x20ff4	8868	ok	qt_plugin_instance
+0x21098	8896	ok	IpcModulePlugin::qt_metacast
+0x210d4	8915	ok	IpcModule::qt_metacast
+0x21104	8933	ok	IpcModulePlugin::qt_metacall
+0x21108	8940	ok	IpcModule::qt_metacall
+0x21144	8968	ok	Api_VeData::metaObject
+0x2116c	8980	ok	FUN_0002116c
+0x213d0	9362	ok	Api_VeData::qt_metacast
+0x21400	9380	ok	Api_VeData::qt_metacall
+0x21438	9406	ok	_DT_FINI
+0x37000		external	<EXTERNAL>::MCUCOMModule::mcucom_tx_setItem6
+0x37008		external	<EXTERNAL>::MCUCOMModule::mcucom_send_setitem3
+0x3700c		external	<EXTERNAL>::QMetaObject::activate
+0x37010		external	<EXTERNAL>::__cxa_pure_virtual
+0x37014		external	<EXTERNAL>::QByteArray::toHex
+0x37018		external	<EXTERNAL>::QObject::eventFilter
+0x3701c		external	<EXTERNAL>::QObject::childEvent
+0x37020		external	<EXTERNAL>::IpcModule::ipc_init_device
+0x37024		external	<EXTERNAL>::IpcModule::final
+0x37028		external	<EXTERNAL>::MCUCOMModule::mcucom_tx_setItem4
+0x3702c		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared
+0x37030		external	<EXTERNAL>::MCUCOMModule::mcucom_send_tboxconfiglist
+0x37034		external	<EXTERNAL>::QTextStream::operator<<
+0x37038		external	<EXTERNAL>::InfoModulePlugin::getInfoModule
+0x3703c		external	<EXTERNAL>::MCUCOMModule::mcucom_send_setitem2
+0x37040		external	<EXTERNAL>::QObject::qt_metacall
+0x37044		external	<EXTERNAL>::MCUCOMModule::mcucom_tx_setItem1
+0x37048		external	<EXTERNAL>::__cxa_rethrow
+0x3704c		external	<EXTERNAL>::__gxx_personality_v0
+0x37050		external	<EXTERNAL>::QTime::currentTime
+0x37054		external	<EXTERNAL>::MCUCOMModule::mcucom_tx_setItem2
+0x37058		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x3705c		external	<EXTERNAL>::QObject::disconnectNotify
+0x37060		external	<EXTERNAL>::QMetaType::registerNormalizedTypedef
+0x37068		external	<EXTERNAL>::std::__throw_bad_alloc
+0x3706c		external	<EXTERNAL>::QTextStream::operator<<
+0x37070		external	<EXTERNAL>::MCUCOMModule::getInstance
+0x37074		external	<EXTERNAL>::InfoModule::isModuleReady
+0x37078		external	<EXTERNAL>::QMetaType::registerConverterFunction
+0x3707c		external	<EXTERNAL>::QString::fromAscii_helper
+0x37080		external	<EXTERNAL>::QByteArray::append
+0x37084		external	<EXTERNAL>::QMetaType::unregisterConverterFunction
+0x37088		external	<EXTERNAL>::QMessageLogger::debug
+0x3708c		external	<EXTERNAL>::QObject::customEvent
+0x37090		external	<EXTERNAL>::operator.delete
+0x37094		external	<EXTERNAL>::memset
+0x37098		external	<EXTERNAL>::__aeabi_atexit
+0x3709c		external	<EXTERNAL>::QObject::timerEvent
+0x370a0		external	<EXTERNAL>::QArrayData::deallocate
+0x370a4		external	<EXTERNAL>::QTextStream::~QTextStream
+0x370ac		external	<EXTERNAL>::QTextStream::operator<<
+0x370b0		external	<EXTERNAL>::MCUCOMModule::mcucom_get_vehicle_info2
+0x370b8		external	<EXTERNAL>::MCUCOMModule::mcucom_tx_setItem3
+0x370bc		external	<EXTERNAL>::memmove
+0x370c0		external	<EXTERNAL>::std::__throw_out_of_range_fmt
+0x370c4		external	<EXTERNAL>::QTimer::QTimer
+0x370c8		external	<EXTERNAL>::std::terminate
+0x370cc		external	<EXTERNAL>::QTextStream::operator<<
+0x370d4		external	<EXTERNAL>::operator<<
+0x370d8		external	<EXTERNAL>::QString::chop
+0x370dc		external	<EXTERNAL>::QMetaType::hasRegisteredConverterFunction
+0x370e0		external	<EXTERNAL>::qt_message_output
+0x370e4		external	<EXTERNAL>::MCUCOMModule::mcucom_get_indicator_lamp
+0x370e8		external	<EXTERNAL>::QByteArray::endsWith
+0x370ec		external	<EXTERNAL>::QObject::metaObject
+0x370f0		external	<EXTERNAL>::MCUCOMModule::mcucom_send_cfwordfun
+0x370f4		external	<EXTERNAL>::operator<<
+0x370f8		external	<EXTERNAL>::QTextStream::operator<<
+0x370fc		external	<EXTERNAL>::endl
+0x37100		external	<EXTERNAL>::__cxa_guard_abort
+0x37108		external	<EXTERNAL>::__cxa_guard_acquire
+0x3710c		external	<EXTERNAL>::operator.delete
+0x37110		external	<EXTERNAL>::MCUCOMModule::mcucom_tx_DownLinkData
+0x37114		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared
+0x37118		external	<EXTERNAL>::QMetaType::typeName
+0x3711c		external	<EXTERNAL>::operator.new
+0x37120		external	<EXTERNAL>::QListData::dispose
+0x37124		external	<EXTERNAL>::QString::endsWith
+0x37128		external	<EXTERNAL>::__cxa_begin_catch
+0x37130		external	<EXTERNAL>::QObject::QObject
+0x37134		external	<EXTERNAL>::MCUCOMModule::mcucom_get_vehicle_info1
+0x37138		external	<EXTERNAL>::QString::fromUtf8_helper
+0x3713c		external	<EXTERNAL>::Crc_CalculateCRC32
+0x37140		external	<EXTERNAL>::QTimer::start
+0x37144		external	<EXTERNAL>::QObject::connect
+0x37148		external	<EXTERNAL>::MCUCOMModule::mcucom_get_car_Settings
+0x3714c		external	<EXTERNAL>::MCUCOMModule::mcucom_send_setitem6
+0x37150		external	<EXTERNAL>::memcpy
+0x37154		external	<EXTERNAL>::__cxa_end_catch
+0x37158		external	<EXTERNAL>::__cxa_guard_release
+0x3715c		external	<EXTERNAL>::QObject::qt_metacast
+0x37160		external	<EXTERNAL>::QByteArray::append
+0x37164		external	<EXTERNAL>::strlen
+0x37168		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x3716c		external	<EXTERNAL>::QString::compare_helper
+0x37170		external	<EXTERNAL>::__dynamic_cast
+0x37174		external	<EXTERNAL>::QMetaObject::normalizedType
+0x37178		external	<EXTERNAL>::QMetaType::registerNormalizedType
+0x3717c		external	<EXTERNAL>::QTextStream::operator<<
+0x37180		external	<EXTERNAL>::std::__throw_length_error
+0x37184		external	<EXTERNAL>::strcmp
+0x37188		external	<EXTERNAL>::MCUCOMModule::mcucom_send_setitem4
+0x3718c		external	<EXTERNAL>::QObject::~QObject
+0x37190		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x37194		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x37198		external	<EXTERNAL>::QObject::connectNotify
+0x3719c		external	<EXTERNAL>::__cxa_end_cleanup
+0x371a0		external	<EXTERNAL>::spappframework::ModuleProperty::ModuleProperty
+0x371a4		external	<EXTERNAL>::QByteArray::reallocData
+0x371a8		external	<EXTERNAL>::QObject::event
+0x371ac		external	<EXTERNAL>::QByteArray::QByteArray
+0x371b0		external	<EXTERNAL>::QListData::detach_grow
+0x371b4		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x371b8		external	<EXTERNAL>::QListData::append
+0x371bc		external	<EXTERNAL>::MCUCOMModule::mcucom_send_setitem1
+0x371c0		external	<EXTERNAL>::__gmon_start__
+0x371c4		external	<EXTERNAL>::QString::number
+0x371c8		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x371cc		external	<EXTERNAL>::__cxa_finalize
+0x371d0		external	<EXTERNAL>::QTextStream::operator<<
+0x371d4		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x371d8		external	<EXTERNAL>::spappframework::ModuleManager::self

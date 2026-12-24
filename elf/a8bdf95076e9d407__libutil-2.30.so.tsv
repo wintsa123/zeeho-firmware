@@ -1,0 +1,83 @@
+address	line	status	symbol
+0x10818	1	ok	_DT_INIT
+0x10838	8	ok	<EXTERNAL>::updwtmp
+0x10844	15	ok	<EXTERNAL>::__cxa_finalize
+0x10850	22	ok	<EXTERNAL>::basename
+0x1085c	31	ok	<EXTERNAL>::__gettimeofday
+0x10868	38	ok	<EXTERNAL>::endutent
+0x10874	45	ok	<EXTERNAL>::free
+0x10880	52	ok	<EXTERNAL>::pututline
+0x1088c	59	ok	<EXTERNAL>::_exit
+0x10898	66	ok	<EXTERNAL>::memcpy
+0x108a4	75	ok	<EXTERNAL>::dup2
+0x108b0	84	ok	<EXTERNAL>::realloc
+0x108bc	93	ok	<EXTERNAL>::unlockpt
+0x108c8	102	ok	<EXTERNAL>::ioctl
+0x108d4	111	ok	<EXTERNAL>::tcsetattr
+0x108e0	120	ok	<EXTERNAL>::strcpy
+0x108ec	129	ok	<EXTERNAL>::ptsname_r
+0x108f8	138	ok	<EXTERNAL>::malloc
+0x10904	147	ok	<EXTERNAL>::getpt
+0x1091c	156	ok	<EXTERNAL>::open
+0x10928	165	ok	<EXTERNAL>::getpid
+0x10934	174	ok	<EXTERNAL>::setsid
+0x10940	183	ok	<EXTERNAL>::ttyname_r
+0x1094c	192	ok	<EXTERNAL>::grantpt
+0x10958	201	ok	<EXTERNAL>::memset
+0x10964	210	ok	<EXTERNAL>::strncpy
+0x10970	219	ok	<EXTERNAL>::setutent
+0x1097c	226	ok	<EXTERNAL>::memchr
+0x10988	235	ok	<EXTERNAL>::fork
+0x10994	244	ok	<EXTERNAL>::utmpname
+0x109a0	251	ok	<EXTERNAL>::getutline_r
+0x109ac	258	ok	<EXTERNAL>::strncmp
+0x109b8	267	ok	<EXTERNAL>::close
+0x109c4	276	ok	entry
+0x109e8	283	ok	FUN_000109e8
+0x10a14	289	ok	FUN_00010a14
+0x10a48	295	ok	_FINI_0
+0x10a88	306	ok	_INIT_0
+0x10a8c	312	ok	FUN_00010a8c
+0x10b10	365	ok	login
+0x10be8	408	ok	login_tty
+0x10c7c	443	ok	logout
+0x10d14	495	ok	logwtmp
+0x10d84	526	ok	FUN_00010d84
+0x10e08	579	ok	openpty
+0x10f1c	637	ok	forkpty
+0x10f80	670	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::updwtmp
+0x23004		external	<EXTERNAL>::__cxa_finalize
+0x23008		external	<EXTERNAL>::basename
+0x2300c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23010		external	<EXTERNAL>::__gettimeofday
+0x23014		external	<EXTERNAL>::endutent
+0x23018		external	<EXTERNAL>::free
+0x2301c		external	<EXTERNAL>::pututline
+0x23020		external	<EXTERNAL>::_exit
+0x23024		external	<EXTERNAL>::memcpy
+0x23028		external	<EXTERNAL>::dup2
+0x2302c		external	<EXTERNAL>::realloc
+0x23030		external	<EXTERNAL>::unlockpt
+0x23034		external	<EXTERNAL>::ioctl
+0x23038		external	<EXTERNAL>::tcsetattr
+0x2303c		external	<EXTERNAL>::strcpy
+0x23040		external	<EXTERNAL>::ptsname_r
+0x23044		external	<EXTERNAL>::malloc
+0x23048		external	<EXTERNAL>::getpt
+0x2304c		external	<EXTERNAL>::__gmon_start__
+0x23050		external	<EXTERNAL>::open
+0x23054		external	<EXTERNAL>::getpid
+0x23058		external	<EXTERNAL>::setsid
+0x2305c		external	<EXTERNAL>::ttyname_r
+0x23060		external	<EXTERNAL>::grantpt
+0x23064		external	<EXTERNAL>::memset
+0x23068		external	<EXTERNAL>::strncpy
+0x2306c		external	<EXTERNAL>::setutent
+0x23070		external	<EXTERNAL>::memchr
+0x23074		external	<EXTERNAL>::fork
+0x23078		external	<EXTERNAL>::utmpname
+0x2307c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23080		external	<EXTERNAL>::getutline_r
+0x23084		external	<EXTERNAL>::strncmp
+0x23088		external	<EXTERNAL>::close

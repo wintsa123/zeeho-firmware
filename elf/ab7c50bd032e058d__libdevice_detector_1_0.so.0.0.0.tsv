@@ -1,0 +1,244 @@
+address	line	status	symbol
+0x1331c	1	ok	_DT_INIT
+0x1333c	8	ok	InotifyDetectorRemoveMonitorPath
+0x13348	15	ok	android::Mutex::Autolock::~Autolock
+0x13354	22	ok	<EXTERNAL>::android::RefBase::incStrong
+0x13360	29	ok	<EXTERNAL>::strerror
+0x1336c	38	ok	<EXTERNAL>::android::String8::~String8
+0x13378	45	ok	listDestroy
+0x13384	52	ok	MFiLogTypePureVNL
+0x13390	59	ok	<EXTERNAL>::opendir
+0x1339c	68	ok	TransferDetectorStart
+0x133a8	75	ok	<EXTERNAL>::pthread_exit
+0x133b8	82	ok	MFiLogDbg
+0x133c4	89	ok	<EXTERNAL>::android::String8::String8
+0x133d0	96	ok	android::SortedVector<android::String8>::~SortedVector
+0x133dc	104	ok	TransferDetectorCreate
+0x133e8	111	ok	<EXTERNAL>::android::String8::String8
+0x13400	118	ok	android::sp<accessory::DeviceDetectorNotifier>::sp
+0x1340c	127	ok	<EXTERNAL>::vsnprintf
+0x13418	136	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::~SortedVector
+0x13424	147	ok	MFiLog
+0x13430	154	ok	<EXTERNAL>::calloc
+0x1343c	163	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x13448	170	ok	<EXTERNAL>::memset
+0x13454	179	ok	listAddNode
+0x13460	186	ok	<EXTERNAL>::__assert_fail
+0x1346c	193	ok	TransferDetectorSetCallback
+0x13478	200	ok	<EXTERNAL>::usleep
+0x13484	209	ok	MFiLogError
+0x13490	216	ok	MFiLogDbgVNL
+0x1349c	223	ok	InotifyDetectorRemoveFilter
+0x134ac	230	ok	<EXTERNAL>::free
+0x134b8	237	ok	<EXTERNAL>::read
+0x134c4	246	ok	<EXTERNAL>::__android_log_print
+0x134d0	253	ok	<EXTERNAL>::__gxx_personality_v0
+0x134e0	260	ok	<EXTERNAL>::pthread_mutex_unlock
+0x134ec	269	ok	listRemoveNode
+0x134fc	276	ok	<EXTERNAL>::pthread_mutex_lock
+0x13508	285	ok	<EXTERNAL>::pthread_create
+0x13514	295	ok	<EXTERNAL>::memcpy
+0x13524	304	ok	MFiLogTypeVNL
+0x13530	311	ok	<EXTERNAL>::android::RefBase::decStrong
+0x1353c	318	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x13548	325	ok	InotifyDetectorDestroy
+0x13554	332	ok	<EXTERNAL>::strcpy
+0x13560	341	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1356c	348	ok	MFiLogVNL
+0x13578	355	ok	<EXTERNAL>::pthread_mutex_destroy
+0x13584	364	ok	InotifyDetectorAddFilter
+0x13590	371	ok	TransferDetectorStop
+0x1359c	378	ok	<EXTERNAL>::android::VectorImpl::clear
+0x135a8	385	ok	<EXTERNAL>::pthread_mutex_init
+0x135b4	394	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x135c0	401	ok	<EXTERNAL>::strstr
+0x135cc	410	ok	<EXTERNAL>::close
+0x135d8	419	ok	<EXTERNAL>::closedir
+0x135e4	428	ok	TransferDetectorDelete
+0x135f0	435	ok	<EXTERNAL>::strdup
+0x135fc	444	ok	InotifyDetectorAddMonitorPath
+0x13608	451	ok	<EXTERNAL>::malloc
+0x13614	460	ok	listCheckNode
+0x13620	467	ok	<EXTERNAL>::android::RefBase::RefBase
+0x1362c	474	ok	<EXTERNAL>::poll
+0x13638	483	ok	listForeach
+0x13644	490	ok	<EXTERNAL>::inotify_rm_watch
+0x13650	499	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x1365c	506	ok	MFiLogErrorVNL
+0x13678	513	ok	accessory::DeviceDetector::~DeviceDetector
+0x13684	520	ok	<EXTERNAL>::prctl
+0x13690	529	ok	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x1369c	537	ok	<EXTERNAL>::inotify_add_watch
+0x136a8	546	ok	<EXTERNAL>::android::String8::String8
+0x136b4	553	ok	<EXTERNAL>::readdir64
+0x136c0	562	ok	<EXTERNAL>::snprintf
+0x136cc	571	ok	android::sp<accessory::DeviceDetectorNotifier>::~sp
+0x136d8	579	ok	<EXTERNAL>::operator.delete
+0x136e4	586	ok	<EXTERNAL>::android::SortedVectorImpl::remove
+0x136f0	593	ok	<EXTERNAL>::inotify_init
+0x136fc	602	ok	InotifyDetectorStartMonitor
+0x13718	609	ok	<EXTERNAL>::__errno_location
+0x13724	618	ok	InotifyDetectorCreate
+0x13730	625	ok	listCreate
+0x1373c	632	ok	<EXTERNAL>::__cxa_finalize
+0x13748	639	ok	<EXTERNAL>::pthread_join
+0x13754	648	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::~SortedVector
+0x13760	657	ok	InotifyDetectorStopMonitor
+0x1376c	664	ok	entry
+0x13790	671	ok	FUN_00013790
+0x137bc	677	ok	FUN_000137bc
+0x137f0	683	ok	_FINI_0
+0x13830	694	ok	_INIT_0
+0x13834	700	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_construct
+0x13844	717	ok	android::SortedVector<android::String8>::do_copy
+0x13860	732	ok	android::SortedVector<android::String8>::do_splat
+0x1387a	746	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_copy
+0x138a4	766	ok	android::SortedVector<android::String8>::do_destroy
+0x138ba	780	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_destroy
+0x138d0	798	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::~SortedVector
+0x138f8	812	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::~SortedVector
+0x1390c	825	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::~SortedVector
+0x13934	836	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::~SortedVector
+0x13948	846	ok	android::SortedVector<android::String8>::~SortedVector
+0x13970	856	ok	android::SortedVector<android::String8>::~SortedVector
+0x13984	865	ok	android::SortedVector<android::String8>::do_move_forward
+0x1398e	874	ok	android::SortedVector<android::String8>::do_move_backward
+0x13998	883	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_move_forward
+0x139a2	893	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_move_backward
+0x139ac	903	ok	android::SortedVector<android::String8>::do_construct
+0x139c2	917	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_construct
+0x139d8	933	ok	android::SortedVector<android::String8>::do_compare
+0x13b00	942	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_splat
+0x13b28	958	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_compare
+0x13b40	978	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::String8>>::do_compare
+0x13b58	997	ok	android::Mutex::Autolock::~Autolock
+0x13b66	1004	ok	accessory::DeviceDetector::DeviceDetector
+0x13b6e	1035	ok	accessory::DeviceDetector::DeviceDetector
+0x13be8	1065	ok	accessory::DeviceDetector::~DeviceDetector
+0x13bf0	1086	ok	accessory::DeviceDetector::~DeviceDetector
+0x13c02	1093	ok	accessory::DeviceDetector::~DeviceDetector
+0x13c16	1101	ok	accessory::DeviceDetector::~DeviceDetector
+0x13c28	1108	ok	accessory::DeviceDetector::~DeviceDetector
+0x13c30	1132	ok	android::sp<accessory::DeviceDetectorNotifier>::sp
+0x13c4c	1147	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_splat
+0x13c74	1166	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_copy
+0x13c9e	1188	ok	android::sp<accessory::DeviceDetectorNotifier>::~sp
+0x13cb8	1201	ok	accessory::DeviceDetector::addNotifier
+0x13d8c	1243	ok	accessory::DeviceDetector::removeNotifier
+0x13fec	1266	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_destroy
+0x14002	1286	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_move_backward
+0x14036	1308	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<accessory::DeviceDetectorNotifier>>>::do_move_forward
+0x14068	1335	ok	FUN_00014068
+0x14240	1402	ok	FUN_00014240
+0x14334	1449	ok	FUN_00014334
+0x14628	1488	ok	FUN_00014628
+0x1469c	1512	ok	InotifyDetectorCreate
+0x14764	1547	ok	InotifyDetectorAddMonitorPath
+0x1480c	1576	ok	InotifyDetectorRemoveMonitorPath
+0x148a0	1602	ok	InotifyDetectorAddFilter
+0x14924	1627	ok	InotifyDetectorRemoveFilter
+0x149a4	1652	ok	InotifyDetectorStartMonitor
+0x14aa0	1697	ok	InotifyDetectorStopMonitor
+0x14b6c	1732	ok	InotifyDetectorDestroy
+0x14bfc	1759	ok	listCheckNode
+0x14c1c	1777	ok	listAddNode
+0x14c88	1816	ok	listRemoveNode
+0x14d08	1862	ok	listCreate
+0x14da0	1898	ok	listDestroy
+0x14de4	1914	ok	listForeach
+0x14e3c	1943	ok	listSize
+0x14e64	1953	ok	listGetData
+0x14ea0	1972	ok	MFiLogDataChar
+0x14ea8	1981	ok	MFiLogEnable
+0x14ebc	1990	ok	MFiLogDisable
+0x14ed0	1999	ok	MFiLogTypeVNL
+0x14f54	2030	ok	MFiLogType
+0x14f78	2042	ok	MFiLogTypeNL
+0x14f9c	2054	ok	MFiLogTypePureVNL
+0x15020	2085	ok	MFiLogTypePureNL
+0x15044	2097	ok	MFiLogPureNL
+0x1506c	2111	ok	MFiLogVNL
+0x15084	2121	ok	MFiLog
+0x150a8	2135	ok	MFiLogNL
+0x150cc	2149	ok	MFiLogDbgPureNL
+0x150f4	2163	ok	MFiLogDbgVNL
+0x1510c	2173	ok	MFiLogDbg
+0x15130	2187	ok	MFiLogDbgNL
+0x15154	2201	ok	MFiLogErrorPureNL
+0x1517c	2215	ok	MFiLogErrorVNL
+0x15194	2225	ok	MFiLogError
+0x151b8	2239	ok	MFiLogErrorNL
+0x151dc	2253	ok	MFiLogStart
+0x151e8	2260	ok	MFiLogStop
+0x151f4	2267	ok	MFiLogPrintData
+0x151fa	2273	ok	MFiLogPrintDataNL
+0x15200	2279	ok	MFiLogPrintDataPureNL
+0x15206	2285	ok	MFiLogPrintDataVNL
+0x15208	2291	ok	MFiLogPrintDataPureVNL
+0x1520c	2297	ok	FUN_0001520c
+0x152ec	2320	ok	TransferDetectorCreate
+0x15358	2341	ok	TransferDetectorSetCallback
+0x1539c	2351	ok	TransferDetectorStart
+0x15444	2386	ok	TransferDetectorStop
+0x154c4	2413	ok	TransferDetectorDelete
+0x15504	2422	ok	_DT_FINI
+0x28004		external	<EXTERNAL>::android::RefBase::incStrong
+0x28008		external	<EXTERNAL>::strerror
+0x2800c		external	<EXTERNAL>::android::String8::~String8
+0x28010		external	<EXTERNAL>::opendir
+0x28014		external	<EXTERNAL>::pthread_exit
+0x28018		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x2801c		external	<EXTERNAL>::android::String8::String8
+0x28020		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x28024		external	<EXTERNAL>::android::String8::String8
+0x28028		external	<EXTERNAL>::__gmon_start__
+0x2802c		external	<EXTERNAL>::vsnprintf
+0x28030		external	<EXTERNAL>::calloc
+0x28034		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x28038		external	<EXTERNAL>::memset
+0x2803c		external	<EXTERNAL>::__assert_fail
+0x28040		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x28044		external	<EXTERNAL>::usleep
+0x28048		external	<EXTERNAL>::free
+0x2804c		external	<EXTERNAL>::read
+0x28050		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x28054		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x28058		external	<EXTERNAL>::__android_log_print
+0x2805c		external	<EXTERNAL>::__gxx_personality_v0
+0x28060		external	<EXTERNAL>::pthread_mutex_unlock
+0x28064		external	<EXTERNAL>::pthread_mutex_lock
+0x28068		external	<EXTERNAL>::pthread_create
+0x2806c		external	<EXTERNAL>::memcpy
+0x28070		external	<EXTERNAL>::android::RefBase::decStrong
+0x28074		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x28078		external	<EXTERNAL>::strcpy
+0x2807c		external	<EXTERNAL>::__cxa_end_cleanup
+0x28080		external	<EXTERNAL>::pthread_mutex_destroy
+0x28084		external	<EXTERNAL>::android::VectorImpl::clear
+0x28088		external	<EXTERNAL>::pthread_mutex_init
+0x2808c		external	<EXTERNAL>::android::RefBase::~RefBase
+0x28090		external	<EXTERNAL>::strstr
+0x28094		external	<EXTERNAL>::close
+0x28098		external	<EXTERNAL>::closedir
+0x280a0		external	<EXTERNAL>::strdup
+0x280a4		external	<EXTERNAL>::malloc
+0x280a8		external	<EXTERNAL>::android::RefBase::RefBase
+0x280ac		external	<EXTERNAL>::poll
+0x280b0		external	<EXTERNAL>::inotify_rm_watch
+0x280b4		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x280b8		external	<EXTERNAL>::memmove
+0x280bc		external	<EXTERNAL>::prctl
+0x280c0		external	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x280c4		external	<EXTERNAL>::inotify_add_watch
+0x280c8		external	<EXTERNAL>::android::String8::String8
+0x280cc		external	<EXTERNAL>::readdir64
+0x280d0		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x280d4		external	<EXTERNAL>::snprintf
+0x280d8		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x280dc		external	<EXTERNAL>::operator.delete
+0x280e0		external	<EXTERNAL>::android::SortedVectorImpl::remove
+0x280e4		external	<EXTERNAL>::inotify_init
+0x280e8		external	<EXTERNAL>::strcmp
+0x280ec		external	<EXTERNAL>::__errno_location
+0x280f0		external	<EXTERNAL>::__cxa_finalize
+0x280f4		external	<EXTERNAL>::pthread_join

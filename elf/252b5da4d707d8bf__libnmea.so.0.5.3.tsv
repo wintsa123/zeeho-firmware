@@ -1,0 +1,230 @@
+address	line	status	symbol
+0x11b54	1	ok	_DT_INIT
+0x11b74	8	ok	nmea_gen_GPGSA
+0x11b80	15	ok	<EXTERNAL>::calloc
+0x11b8c	24	ok	<EXTERNAL>::raise
+0x11b98	33	ok	nmea_GPGSA2info
+0x11ba4	40	ok	nmea_calc_crc
+0x11bb0	47	ok	nmea_pack_type
+0x11bc0	54	ok	nmea_degree2radian
+0x11bcc	61	ok	<EXTERNAL>::__cxa_finalize
+0x11bd8	68	ok	<EXTERNAL>::strtol
+0x11be4	77	ok	nmea_GPGSV2info
+0x11bf0	84	ok	<EXTERNAL>::sincos
+0x11bfc	91	ok	nmea_parse_GPVTG
+0x11c0c	98	ok	<EXTERNAL>::free
+0x11c18	105	ok	<EXTERNAL>::memcpy
+0x11c24	114	ok	<EXTERNAL>::ceil
+0x11c30	123	ok	nmea_parse_GPGSA
+0x11c3c	130	ok	<EXTERNAL>::atan2
+0x11c48	139	ok	<EXTERNAL>::time
+0x11c54	148	ok	nmea_info2GPVTG
+0x11c60	155	ok	nmea_igen_static_reset
+0x11c6c	162	ok	nmea_atoi
+0x11c78	169	ok	nmea_printf
+0x11c84	176	ok	nmea_GPRMC2info
+0x11c90	183	ok	<EXTERNAL>::memcmp
+0x11c9c	192	ok	nmea_gen_GPVTG
+0x11ca8	199	ok	nmea_parser_push
+0x11cb4	206	ok	nmea_zero_GPRMC
+0x11cc0	213	ok	nmea_parser_drop
+0x11ccc	220	ok	nmea_gen_GPRMC
+0x11cd8	227	ok	nmea_gsv_npack
+0x11ce4	234	ok	<EXTERNAL>::acos
+0x11cf0	243	ok	nmea_info2pos
+0x11cfc	250	ok	nmea_radian2ndeg
+0x11d08	257	ok	nmea_random
+0x11d14	264	ok	nmea_trace_buff
+0x11d20	271	ok	__nmea_create_generator
+0x11d2c	278	ok	nmea_parser_queue_clear
+0x11d38	285	ok	<EXTERNAL>::malloc
+0x11d44	294	ok	nmea_error
+0x11d50	301	ok	nmea_info2GPGSA
+0x11d5c	308	ok	nmea_gen_GPGGA
+0x11d68	315	ok	nmea_gen_loop
+0x11d74	322	ok	<EXTERNAL>::modf
+0x11d8c	331	ok	<EXTERNAL>::sin
+0x11d98	340	ok	<EXTERNAL>::__ctype_b_loc
+0x11da4	349	ok	nmea_parser_buff_clear
+0x11db0	356	ok	nmea_gen_init
+0x11dbc	363	ok	nmea_parser_real_push
+0x11dc8	370	ok	nmea_zero_GPGGA
+0x11dd4	377	ok	<EXTERNAL>::strlen
+0x11de0	386	ok	nmea_gen_add
+0x11dec	393	ok	<EXTERNAL>::atan
+0x11df8	402	ok	nmea_zero_GPGSV
+0x11e04	409	ok	nmea_igen_rotate_reset
+0x11e10	416	ok	<EXTERNAL>::asin
+0x11e1c	425	ok	nmea_info2GPGSV
+0x11e28	432	ok	nmea_time_now
+0x11e34	439	ok	<EXTERNAL>::snprintf
+0x11e44	448	ok	<EXTERNAL>::memset
+0x11e50	457	ok	nmea_gen_destroy
+0x11e54	464	ok	nmea_gen_destroy
+0x11e60	471	ok	nmea_parse_GPRMC
+0x11e6c	478	ok	nmea_parse_GPGGA
+0x11e88	485	ok	<EXTERNAL>::gmtime
+0x11e94	494	ok	<EXTERNAL>::strtod
+0x11ea0	503	ok	nmea_move_horz
+0x11eac	510	ok	nmea_parse_GPGSV
+0x11eb8	517	ok	nmea_gen_GPGSV
+0x11ec4	524	ok	<EXTERNAL>::tan
+0x11ed0	533	ok	<EXTERNAL>::memchr
+0x11edc	542	ok	nmea_info2GPRMC
+0x11ee8	549	ok	<EXTERNAL>::rand
+0x11ef4	558	ok	nmea_atof
+0x11f00	565	ok	<EXTERNAL>::cos
+0x11f0c	574	ok	nmea_ndeg2degree
+0x11f18	581	ok	nmea_property
+0x11f24	588	ok	nmea_zero_GPVTG
+0x11f30	595	ok	_nmea_parse_time
+0x11f3c	602	ok	nmea_ndeg2radian
+0x11f48	609	ok	<EXTERNAL>::sprintf
+0x11f54	618	ok	nmea_scanf
+0x11f60	625	ok	<EXTERNAL>::vsnprintf
+0x11f6c	634	ok	<EXTERNAL>::sqrt
+0x11f78	643	ok	nmea_GPVTG2info
+0x11f84	650	ok	nmea_find_tail
+0x11f90	657	ok	nmea_radian2degree
+0x11fac	664	ok	nmea_zero_INFO
+0x11fb8	671	ok	nmea_pos2info
+0x11fc4	678	ok	nmea_GPGGA2info
+0x11fd0	685	ok	nmea_zero_GPGSA
+0x11fdc	692	ok	<EXTERNAL>::__assert_fail
+0x11fe8	699	ok	nmea_info2GPGGA
+0x11ff4	706	ok	nmea_parser_pop
+0x12000	713	ok	entry
+0x12024	720	ok	FUN_00012024
+0x12050	726	ok	FUN_00012050
+0x12084	732	ok	_FINI_0
+0x120c4	743	ok	_INIT_0
+0x120c8	749	ok	nmea_property
+0x120d4	755	ok	nmea_trace
+0x12110	780	ok	nmea_trace_buff
+0x12138	795	ok	nmea_error
+0x12178	819	ok	nmea_gen_GPGGA
+0x121f0	829	ok	nmea_gen_GPGGA_CP
+0x12250	839	ok	nmea_gen_GPGSA
+0x122b8	854	ok	nmea_gen_GPGSV
+0x1231c	865	ok	nmea_gen_GPRMC
+0x12398	877	ok	nmea_gen_GPRMC_CP
+0x12400	889	ok	nmea_gen_GPVTG
+0x1244c	897	ok	nmea_gen_PASCD_CP
+0x12580	946	ok	nmea_info2GPGGA
+0x125f8	1005	ok	nmea_info2GPGSA
+0x1263c	1044	ok	nmea_gsv_npack
+0x1265c	1061	ok	nmea_info2GPGSV
+0x126bc	1108	ok	nmea_info2GPRMC
+0x12770	1184	ok	nmea_info2GPVTG
+0x127b0	1206	ok	nmea_generate
+0x128c0	1280	ok	nmea_igen_noise_init
+0x128c4	1286	ok	nmea_igen_static_reset
+0x12934	1314	ok	nmea_igen_static_init
+0x12944	1323	ok	nmea_igen_rotate_reset
+0x12990	1348	ok	nmea_igen_rotate_init
+0x129a0	1357	ok	nmea_igen_pos_rmove_init
+0x129c8	1371	ok	nmea_igen_pos_rmove_destroy
+0x129cc	1377	ok	nmea_igen_static_loop
+0x129d8	1384	ok	nmea_igen_rotate_loop
+0x12a58	1422	ok	nmea_igen_noise_reset
+0x12a5c	1428	ok	nmea_random
+0x12a98	1442	ok	nmea_igen_noise_loop
+0x12c80	1510	ok	nmea_igen_pos_rmove_loop
+0x12d60	1556	ok	nmea_gen_init
+0x12db8	1581	ok	nmea_gen_loop
+0x12ddc	1605	ok	nmea_gen_reset
+0x12de8	1619	ok	nmea_gen_destroy
+0x12e0c	1633	ok	nmea_gen_add
+0x12e18	1646	ok	nmea_generate_from
+0x12e44	1724	ok	__nmea_create_generator
+0x12f2c	1787	ok	nmea_create_generator
+0x12f44	1799	ok	nmea_destroy_generator
+0x12f48	1806	ok	nmea_degree2radian
+0x12f60	1814	ok	nmea_radian2degree
+0x12f78	1822	ok	nmea_ndeg2degree
+0x12fb0	1833	ok	nmea_degree2ndeg
+0x12fe8	1844	ok	nmea_ndeg2radian
+0x12ff8	1852	ok	nmea_radian2ndeg
+0x13008	1868	ok	nmea_calc_pdop
+0x13034	1882	ok	nmea_dop2meters
+0x13040	1890	ok	nmea_meters2dop
+0x1304c	1898	ok	nmea_distance
+0x130c0	1916	ok	nmea_distance_ellipsoid
+0x13530	2041	ok	nmea_move_horz
+0x13600	2080	ok	nmea_move_horz_ellipsoid
+0x13aa0	2198	ok	nmea_info2pos
+0x13ac4	2214	ok	nmea_pos2info
+0x13ae8	2230	ok	nmea_zero_INFO
+0x13b08	2240	ok	_nmea_parse_time
+0x13b88	2262	ok	nmea_pack_type
+0x13c24	2303	ok	nmea_find_tail
+0x13cc4	2358	ok	nmea_parse_GPGGA
+0x13dac	2389	ok	nmea_parse_GPGSA
+0x13e80	2413	ok	nmea_parse_GPGSV
+0x13f84	2446	ok	nmea_parse_GPRMC
+0x14078	2480	ok	nmea_parse_GPVTG
+0x1414c	2529	ok	nmea_GPGGA2info
+0x141d0	2575	ok	nmea_GPGSA2info
+0x14268	2629	ok	nmea_GPGSV2info
+0x14300	2685	ok	nmea_GPRMC2info
+0x143bc	2743	ok	nmea_GPVTG2info
+0x1440c	2770	ok	nmea_parser_init
+0x14474	2802	ok	nmea_parser_top
+0x144a4	2818	ok	nmea_parser_pop
+0x144ec	2844	ok	nmea_parser_peek
+0x14520	2863	ok	nmea_parser_drop
+0x14574	2891	ok	nmea_parser_buff_clear
+0x145a8	2902	ok	nmea_parser_real_push
+0x1477c	3024	ok	nmea_parser_push
+0x147a8	3044	ok	nmea_parse
+0x1486c	3090	ok	nmea_parser_queue_clear
+0x148a8	3107	ok	nmea_parser_destroy
+0x148f0	3125	ok	nmea_zero_GPGGA
+0x1491c	3137	ok	nmea_zero_GPGSA
+0x14934	3146	ok	nmea_zero_GPGSV
+0x1493c	3153	ok	nmea_zero_GPRMC
+0x14964	3165	ok	nmea_zero_GPVTG
+0x14994	3198	ok	nmea_zero_PASCD
+0x149a8	3206	ok	nmea_time_now
+0x14a20	3234	ok	nmea_calc_crc
+0x14a3c	3254	ok	nmea_atoi
+0x14a48	3271	ok	nmea_atof
+0x14a54	3288	ok	nmea_printf
+0x14abc	3315	ok	nmea_scanf
+0x14d8e	3504	ok	FUN_00014d8e
+0x1501c	3549	ok	FUN_0001501c
+0x15044	3560	ok	_DT_FINI
+0x27000		external	<EXTERNAL>::calloc
+0x27004		external	<EXTERNAL>::raise
+0x27008		external	<EXTERNAL>::__cxa_finalize
+0x2700c		external	<EXTERNAL>::strtol
+0x27010		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x27014		external	<EXTERNAL>::sincos
+0x27018		external	<EXTERNAL>::free
+0x2701c		external	<EXTERNAL>::memcpy
+0x27020		external	<EXTERNAL>::ceil
+0x27024		external	<EXTERNAL>::atan2
+0x27028		external	<EXTERNAL>::time
+0x2702c		external	<EXTERNAL>::memcmp
+0x27030		external	<EXTERNAL>::acos
+0x27034		external	<EXTERNAL>::malloc
+0x27038		external	<EXTERNAL>::modf
+0x2703c		external	<EXTERNAL>::__gmon_start__
+0x27040		external	<EXTERNAL>::sin
+0x27044		external	<EXTERNAL>::__ctype_b_loc
+0x27048		external	<EXTERNAL>::strlen
+0x2704c		external	<EXTERNAL>::atan
+0x27050		external	<EXTERNAL>::asin
+0x27054		external	<EXTERNAL>::snprintf
+0x27058		external	<EXTERNAL>::memset
+0x2705c		external	<EXTERNAL>::gmtime
+0x27060		external	<EXTERNAL>::strtod
+0x27064		external	<EXTERNAL>::tan
+0x27068		external	<EXTERNAL>::memchr
+0x2706c		external	<EXTERNAL>::rand
+0x27070		external	<EXTERNAL>::cos
+0x27074		external	<EXTERNAL>::sprintf
+0x27078		external	<EXTERNAL>::vsnprintf
+0x2707c		external	<EXTERNAL>::sqrt
+0x27080		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x27084		external	<EXTERNAL>::__assert_fail

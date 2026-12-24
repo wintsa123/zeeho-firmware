@@ -1,0 +1,125 @@
+address	line	status	symbol
+0x1173c	1	ok	_DT_INIT
+0x1176c	8	ok	QtConcurrent::ThreadEngineBase::startThreads
+0x11788	15	ok	<EXTERNAL>::QSemaphore::QSemaphore
+0x11794	22	ok	<EXTERNAL>::__cxa_rethrow
+0x117a0	29	ok	<EXTERNAL>::__gxx_personality_v0
+0x117ac	36	ok	QtConcurrent::ThreadEngineBase::threadExit
+0x117b8	43	ok	<EXTERNAL>::operator.delete
+0x117c4	50	ok	<EXTERNAL>::memset
+0x117d4	59	ok	<EXTERNAL>::QFutureInterfaceBase::isPaused
+0x11800	66	ok	<EXTERNAL>::QSemaphore::~QSemaphore
+0x1180c	73	ok	QtConcurrent::ThreadEngineBase::threadThrottleExit
+0x11818	80	ok	QtConcurrent::ThreadEngineBase::handleException
+0x11824	87	ok	<EXTERNAL>::QSemaphore::release
+0x11830	94	ok	<EXTERNAL>::memmove
+0x1183c	103	ok	<EXTERNAL>::QThreadPool::maxThreadCount
+0x11848	110	ok	QtConcurrent::ThreadEngineBase::isCanceled
+0x11854	117	ok	<EXTERNAL>::clock_gettime
+0x11860	126	ok	<EXTERNAL>::qBadAlloc
+0x1186c	133	ok	<EXTERNAL>::QThreadPool::tryStart
+0x11878	140	ok	<EXTERNAL>::QtPrivate::ExceptionStore::throwPossibleException
+0x11884	147	ok	<EXTERNAL>::__aeabi_idivmod
+0x11890	154	ok	<EXTERNAL>::__cxa_begin_catch
+0x1189c	161	ok	QtConcurrent::ThreadEngineBase::~ThreadEngineBase
+0x118a8	168	ok	<EXTERNAL>::sysconf
+0x118b4	177	ok	<EXTERNAL>::__aeabi_idiv
+0x118c0	184	ok	<EXTERNAL>::memcpy
+0x118dc	193	ok	<EXTERNAL>::__cxa_end_catch
+0x118e8	200	ok	<EXTERNAL>::QtPrivate::ExceptionHolder::ExceptionHolder
+0x11904	208	ok	<EXTERNAL>::__aeabi_l2d
+0x11920	215	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1192c	222	ok	QtConcurrent::ThreadEngineBase::startThreadInternal
+0x11930	229	ok	QtConcurrent::ThreadEngineBase::startThreadInternal
+0x1193c	236	ok	<EXTERNAL>::std::exception::~exception
+0x11954	243	ok	<EXTERNAL>::QThreadPool::globalInstance
+0x11960	250	ok	<EXTERNAL>::QtPrivate::ExceptionHolder::~ExceptionHolder
+0x1196c	257	ok	<EXTERNAL>::__cxa_finalize
+0x11998	264	ok	entry
+0x119bc	271	ok	FUN_000119bc
+0x119e8	277	ok	FUN_000119e8
+0x11a1c	283	ok	_FINI_0
+0x11a5c	294	ok	_INIT_0
+0x11a60	300	ok	FUN_00011a60
+0x11a76	308	ok	QtConcurrent::ThreadEngineBase::ThreadEngineBase
+0x11ac4	325	ok	QtConcurrent::ThreadEngineBase::~ThreadEngineBase
+0x11af0	335	ok	QtConcurrent::ThreadEngineBase::~ThreadEngineBase
+0x11b02	344	ok	QtConcurrent::ThreadEngineBase::startSingleThreaded
+0x11b24	359	ok	QtConcurrent::ThreadEngineBase::isCanceled
+0x11b2e	369	ok	QtConcurrent::ThreadEngineBase::waitForResume
+0x11b38	379	ok	QtConcurrent::ThreadEngineBase::isProgressReportingEnabled
+0x11b42	385	ok	QtConcurrent::ThreadEngineBase::setProgressValue
+0x11b4c	395	ok	QtConcurrent::ThreadEngineBase::setProgressRange
+0x11b56	405	ok	QtConcurrent::ThreadEngineBase::handleException
+0x11b68	416	ok	FUN_00011b68
+0x11b84	435	ok	QtConcurrent::ThreadEngineBase::acquireBarrierSemaphore
+0x11b88	442	ok	FUN_00011b88
+0x11bd6	469	ok	QtConcurrent::ThreadEngineBase::startThreadInternal
+0x11c04	488	ok	QtConcurrent::ThreadEngineBase::startThread
+0x11c08	497	ok	QtConcurrent::ThreadEngineBase::startThreads
+0x11c22	512	ok	QtConcurrent::ThreadEngineBase::threadExit
+0x11c40	529	ok	FUN_00011c40
+0x11c90	545	ok	QtConcurrent::ThreadEngineBase::threadThrottleExit
+0x11c94	567	ok	QtConcurrent::ThreadEngineBase::startBlocking
+0x11d48	591	ok	QtConcurrent::ThreadEngineBase::run
+0x11e0c	612	ok	FUN_00011e0c
+0x11e30	636	ok	FUN_00011e30
+0x11e80	662	ok	QtConcurrent::BlockSizeManager::blockSize
+0x11e84	668	ok	QtConcurrent::BlockSizeManager::BlockSizeManager
+0x11ed2	687	ok	QtConcurrent::BlockSizeManager::timeBeforeUser
+0x11f0a	704	ok	QtConcurrent::BlockSizeManager::timeAfterUser
+0x11fa0	740	ok	FUN_00011fa0
+0x11fca	761	ok	FUN_00011fca
+0x11fd2	768	ok	FUN_00011fd2
+0x11fe8	780	ok	FUN_00011fe8
+0x120d4	787	ok	FUN_000120d4
+0x12104	852	ok	FUN_00012104
+0x12144	865	ok	FUN_00012144
+0x1217a	888	ok	FUN_0001217a
+0x121f0	928	ok	FUN_000121f0
+0x12220	994	ok	FUN_00012220
+0x122a4	1020	ok	FUN_000122a4
+0x12352	1069	ok	FUN_00012352
+0x12578	1209	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::QSemaphore::acquire
+0x24008		external	<EXTERNAL>::QFutureInterfaceBase::reportException
+0x2400c		external	<EXTERNAL>::__cxa_pure_virtual
+0x24010		external	<EXTERNAL>::QSemaphore::QSemaphore
+0x24014		external	<EXTERNAL>::__cxa_rethrow
+0x24018		external	<EXTERNAL>::__gxx_personality_v0
+0x24020		external	<EXTERNAL>::operator.delete
+0x24024		external	<EXTERNAL>::memset
+0x24028		external	<EXTERNAL>::QFutureInterfaceBase::isPaused
+0x2402c		external	<EXTERNAL>::QArrayData::deallocate
+0x24030		external	<EXTERNAL>::QFutureInterfaceBase::setProgressRange
+0x24034		external	<EXTERNAL>::QSemaphore::~QSemaphore
+0x2403c		external	<EXTERNAL>::QSemaphore::release
+0x24040		external	<EXTERNAL>::memmove
+0x24044		external	<EXTERNAL>::QThreadPool::maxThreadCount
+0x24048		external	<EXTERNAL>::clock_gettime
+0x24050		external	<EXTERNAL>::qBadAlloc
+0x24054		external	<EXTERNAL>::QThreadPool::tryStart
+0x2405c		external	<EXTERNAL>::QtPrivate::ExceptionStore::throwPossibleException
+0x24060		external	<EXTERNAL>::__aeabi_idivmod
+0x24064		external	<EXTERNAL>::__cxa_begin_catch
+0x2406c		external	<EXTERNAL>::sysconf
+0x24070		external	<EXTERNAL>::__aeabi_idiv
+0x24074		external	<EXTERNAL>::memcpy
+0x24078		external	<EXTERNAL>::QFutureInterfaceBase::setProgressValue
+0x2407c		external	<EXTERNAL>::__cxa_end_catch
+0x24080		external	<EXTERNAL>::QtPrivate::ExceptionHolder::ExceptionHolder
+0x24084		external	<EXTERNAL>::QArrayData::allocate
+0x24088		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x2408c		external	<EXTERNAL>::__aeabi_l2d
+0x24090		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24094		external	<EXTERNAL>::QtPrivate::ExceptionStore::setException
+0x24098		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2409c		external	<EXTERNAL>::__cxa_end_cleanup
+0x240a0		external	<EXTERNAL>::std::exception::~exception
+0x240a4		external	<EXTERNAL>::__gmon_start__
+0x240a8		external	<EXTERNAL>::QThreadPool::globalInstance
+0x240ac		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x240b0		external	<EXTERNAL>::QtPrivate::ExceptionHolder::~ExceptionHolder
+0x240b4		external	<EXTERNAL>::__cxa_finalize
+0x240b8		external	<EXTERNAL>::QFutureInterfaceBase::isCanceled
+0x240bc		external	<EXTERNAL>::QFutureInterfaceBase::waitForResume

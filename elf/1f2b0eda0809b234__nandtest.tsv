@@ -1,0 +1,61 @@
+address	line	status	symbol
+0x107dc	1	ok	_DT_INIT
+0x107fc	8	ok	<EXTERNAL>::raise
+0x10808	17	ok	<EXTERNAL>::strtol
+0x10814	26	ok	<EXTERNAL>::printf
+0x10820	35	ok	<EXTERNAL>::fflush
+0x1082c	44	ok	<EXTERNAL>::time
+0x10838	53	ok	<EXTERNAL>::pread
+0x10844	62	ok	<EXTERNAL>::memcmp
+0x10850	71	ok	<EXTERNAL>::perror
+0x1085c	78	ok	<EXTERNAL>::ioctl
+0x10868	87	ok	<EXTERNAL>::malloc
+0x10874	96	ok	<EXTERNAL>::__libc_start_main
+0x1088c	103	ok	<EXTERNAL>::open
+0x10898	112	ok	<EXTERNAL>::getopt_long
+0x108a4	119	ok	<EXTERNAL>::exit
+0x108b0	126	ok	<EXTERNAL>::strtoul
+0x108bc	135	ok	<EXTERNAL>::srand
+0x108c8	142	ok	<EXTERNAL>::fprintf
+0x108d4	151	ok	<EXTERNAL>::putchar
+0x108e0	160	ok	<EXTERNAL>::rand
+0x108ec	169	ok	<EXTERNAL>::pwrite
+0x108f8	178	ok	<EXTERNAL>::abort
+0x10904	185	ok	<EXTERNAL>::close
+0x10910	194	ok	FUN_00010910
+0x10e48	383	ok	entry
+0x10e78	394	ok	FUN_00010e78
+0x10e9c	401	ok	FUN_00010e9c
+0x10ec0	407	ok	FUN_00010ec0
+0x10eec	413	ok	_FINI_0
+0x10f04	423	ok	_INIT_0
+0x10f08	429	ok	FUN_00010f08
+0x10f40	447	ok	FUN_00010f40
+0x11250	566	ok	FUN_00011250
+0x112a0	595	ok	FUN_000112a0
+0x114fc	621	ok	FUN_000114fc
+0x11524	632	ok	FUN_00011524
+0x11568	649	ok	_DT_FINI
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x2300c		external	<EXTERNAL>::open
+0x23010		external	<EXTERNAL>::abort
+0x23014		external	<EXTERNAL>::fflush
+0x23018		external	<EXTERNAL>::exit
+0x2301c		external	<EXTERNAL>::strtol
+0x23020		external	<EXTERNAL>::pwrite
+0x23024		external	<EXTERNAL>::time
+0x23028		external	<EXTERNAL>::__libc_start_main
+0x2302c		external	<EXTERNAL>::strtoul
+0x23030		external	<EXTERNAL>::fprintf
+0x23034		external	<EXTERNAL>::memcmp
+0x23038		external	<EXTERNAL>::putchar
+0x2303c		external	<EXTERNAL>::getopt_long
+0x23040		external	<EXTERNAL>::pread
+0x23044		external	<EXTERNAL>::ioctl
+0x23048		external	<EXTERNAL>::srand
+0x2304c		external	<EXTERNAL>::close
+0x23050		external	<EXTERNAL>::perror
+0x23054		external	<EXTERNAL>::printf
+0x23058		external	<EXTERNAL>::malloc
+0x2305c		external	<EXTERNAL>::rand
+0x23060		external	<EXTERNAL>::raise

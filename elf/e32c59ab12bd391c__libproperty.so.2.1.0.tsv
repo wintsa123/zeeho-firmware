@@ -1,0 +1,81 @@
+address	line	status	symbol
+0x10978	1	ok	_DT_INIT
+0x10998	8	ok	<EXTERNAL>::pthread_mutex_unlock
+0x109a4	17	ok	PropertyLogWarn
+0x109b0	24	ok	<EXTERNAL>::strcmp
+0x109bc	33	ok	<EXTERNAL>::__cxa_finalize
+0x109c8	40	ok	<EXTERNAL>::pthread_mutex_destroy
+0x109d4	49	ok	<EXTERNAL>::mxmlDelete
+0x109e4	56	ok	<EXTERNAL>::free
+0x109f0	63	ok	<EXTERNAL>::pthread_mutex_lock
+0x109fc	72	ok	<EXTERNAL>::pthread_mutex_init
+0x10a08	81	ok	<EXTERNAL>::mxmlSaveFile
+0x10a18	88	ok	PropertyLogError
+0x10a24	95	ok	<EXTERNAL>::mxmlNewElement
+0x10a30	102	ok	PropertyLogTypeVNL
+0x10a3c	109	ok	<EXTERNAL>::strdup
+0x10a48	118	ok	<EXTERNAL>::mxmlElementSetAttr
+0x10a54	125	ok	<EXTERNAL>::mxmlFindElement
+0x10a60	132	ok	<EXTERNAL>::malloc
+0x10a6c	141	ok	<EXTERNAL>::system
+0x10a78	150	ok	liblog.so::__android_log_print
+0x10a90	157	ok	<EXTERNAL>::mxmlLoadFile
+0x10a9c	164	ok	<EXTERNAL>::strlen
+0x10aa8	173	ok	<EXTERNAL>::mxmlNewXML
+0x10ab4	180	ok	PropertyLog
+0x10ac0	187	ok	<EXTERNAL>::access
+0x10acc	196	ok	<EXTERNAL>::fclose
+0x10ad8	205	ok	<EXTERNAL>::mxmlElementGetAttr
+0x10ae4	212	ok	<EXTERNAL>::sprintf
+0x10af0	221	ok	<EXTERNAL>::vsnprintf
+0x10afc	230	ok	<EXTERNAL>::fopen64
+0x10b08	239	ok	<EXTERNAL>::strncmp
+0x10b14	248	ok	<EXTERNAL>::__assert_fail
+0x10b20	255	ok	entry
+0x10b44	262	ok	FUN_00010b44
+0x10b70	268	ok	FUN_00010b70
+0x10ba4	274	ok	_FINI_0
+0x10be4	285	ok	_INIT_0
+0x10be8	291	ok	whitespace_cb
+0x10de4	368	ok	FUN_00010de4
+0x10f14	422	ok	FUN_00010f14
+0x11018	491	ok	PropertyOpen
+0x11354	640	ok	PropertyClose
+0x114f0	724	ok	PropertySet
+0x11604	780	ok	PropertySync
+0x11668	809	ok	PropertyGet
+0x11790	875	ok	PropertyLogTypeVNL
+0x11814	902	ok	PropertyLog
+0x1181a	908	ok	PropertyLogWarn
+0x11820	914	ok	PropertyLogError
+0x1183c	926	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::pthread_mutex_unlock
+0x23004		external	<EXTERNAL>::strcmp
+0x23008		external	<EXTERNAL>::__cxa_finalize
+0x2300c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23010		external	<EXTERNAL>::pthread_mutex_destroy
+0x23014		external	<EXTERNAL>::mxmlDelete
+0x23018		external	<EXTERNAL>::free
+0x2301c		external	<EXTERNAL>::pthread_mutex_lock
+0x23020		external	<EXTERNAL>::pthread_mutex_init
+0x23024		external	<EXTERNAL>::mxmlSaveFile
+0x23028		external	<EXTERNAL>::mxmlNewElement
+0x2302c		external	<EXTERNAL>::strdup
+0x23030		external	<EXTERNAL>::mxmlElementSetAttr
+0x23034		external	<EXTERNAL>::mxmlFindElement
+0x23038		external	<EXTERNAL>::malloc
+0x2303c		external	<EXTERNAL>::system
+0x23040		external	liblog.so::__android_log_print
+0x23044		external	<EXTERNAL>::__gmon_start__
+0x23048		external	<EXTERNAL>::mxmlLoadFile
+0x2304c		external	<EXTERNAL>::strlen
+0x23050		external	<EXTERNAL>::mxmlNewXML
+0x23054		external	<EXTERNAL>::access
+0x23058		external	<EXTERNAL>::fclose
+0x2305c		external	<EXTERNAL>::mxmlElementGetAttr
+0x23060		external	<EXTERNAL>::sprintf
+0x23064		external	<EXTERNAL>::vsnprintf
+0x23068		external	<EXTERNAL>::fopen64
+0x2306c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23070		external	<EXTERNAL>::strncmp
+0x23074		external	<EXTERNAL>::__assert_fail

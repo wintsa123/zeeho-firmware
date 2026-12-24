@@ -1,0 +1,102 @@
+address	line	status	symbol
+0x10b10	1	ok	_DT_INIT
+0x10b30	8	ok	<EXTERNAL>::strcmp
+0x10b3c	17	ok	<EXTERNAL>::strtol
+0x10b48	26	ok	<EXTERNAL>::printf
+0x10b54	35	ok	<EXTERNAL>::read
+0x10b60	44	ok	<EXTERNAL>::fflush
+0x10b6c	53	ok	<EXTERNAL>::free
+0x10b78	60	ok	<EXTERNAL>::memcpy
+0x10b84	69	ok	<EXTERNAL>::execvp
+0x10b90	78	ok	<EXTERNAL>::execlp
+0x10b9c	87	ok	<EXTERNAL>::select
+0x10ba8	96	ok	<EXTERNAL>::sleep
+0x10bb4	105	ok	<EXTERNAL>::dup2
+0x10bc0	114	ok	<EXTERNAL>::chdir
+0x10bcc	123	ok	<EXTERNAL>::sigaction
+0x10bd8	132	ok	<EXTERNAL>::fwrite
+0x10be4	141	ok	<EXTERNAL>::waitpid
+0x10bf0	150	ok	<EXTERNAL>::strcpy
+0x10bfc	159	ok	<EXTERNAL>::getenv
+0x10c08	168	ok	<EXTERNAL>::puts
+0x10c14	177	ok	<EXTERNAL>::malloc
+0x10c20	186	ok	<EXTERNAL>::__libc_start_main
+0x10c2c	193	ok	<EXTERNAL>::strerror
+0x10c44	202	ok	<EXTERNAL>::open
+0x10c50	211	ok	<EXTERNAL>::kill
+0x10c5c	220	ok	<EXTERNAL>::exit
+0x10c68	227	ok	<EXTERNAL>::strlen
+0x10c74	236	ok	<EXTERNAL>::strchr
+0x10c80	245	ok	<EXTERNAL>::fprintf
+0x10c8c	254	ok	<EXTERNAL>::__errno_location
+0x10c98	263	ok	<EXTERNAL>::memset
+0x10ca4	272	ok	<EXTERNAL>::strncpy
+0x10cb0	281	ok	<EXTERNAL>::write
+0x10cbc	290	ok	<EXTERNAL>::pipe
+0x10cc8	299	ok	<EXTERNAL>::sigemptyset
+0x10cd4	308	ok	<EXTERNAL>::fork
+0x10ce0	317	ok	<EXTERNAL>::putenv
+0x10cec	326	ok	<EXTERNAL>::execl
+0x10cf8	335	ok	<EXTERNAL>::sprintf
+0x10d04	344	ok	<EXTERNAL>::isatty
+0x10d10	353	ok	<EXTERNAL>::strncmp
+0x10d1c	362	ok	<EXTERNAL>::abort
+0x10d28	369	ok	<EXTERNAL>::close
+0x10d34	378	ok	FUN_00010d34
+0x1197c	947	ok	entry
+0x119ac	958	ok	FUN_000119ac
+0x119d0	965	ok	FUN_000119d0
+0x119f4	971	ok	FUN_000119f4
+0x11a20	977	ok	_FINI_0
+0x11a38	987	ok	_INIT_0
+0x11a58	993	ok	FUN_00011a58
+0x11a7c	1009	ok	FUN_00011a7c
+0x11ad0	1048	ok	FUN_00011ad0
+0x11b50	1082	ok	FUN_00011b50
+0x11b74	1099	ok	FUN_00011b74
+0x11bb0	1115	ok	FUN_00011bb0
+0x11bf4	1130	ok	FUN_00011bf4
+0x11c38	1147	ok	_DT_FINI
+0x24004		external	<EXTERNAL>::__gmon_start__
+0x2400c		external	<EXTERNAL>::malloc
+0x24010		external	<EXTERNAL>::open
+0x24014		external	<EXTERNAL>::execl
+0x24018		external	<EXTERNAL>::kill
+0x2401c		external	<EXTERNAL>::__errno_location
+0x24020		external	<EXTERNAL>::fflush
+0x24024		external	<EXTERNAL>::putenv
+0x24028		external	<EXTERNAL>::waitpid
+0x2402c		external	<EXTERNAL>::printf
+0x24030		external	<EXTERNAL>::free
+0x24034		external	<EXTERNAL>::sigaction
+0x24038		external	<EXTERNAL>::read
+0x2403c		external	<EXTERNAL>::__libc_start_main
+0x24040		external	<EXTERNAL>::strchr
+0x24044		external	<EXTERNAL>::fprintf
+0x24048		external	<EXTERNAL>::select
+0x2404c		external	<EXTERNAL>::abort
+0x24050		external	<EXTERNAL>::dup2
+0x24054		external	<EXTERNAL>::close
+0x24058		external	<EXTERNAL>::strlen
+0x2405c		external	<EXTERNAL>::sigemptyset
+0x24060		external	<EXTERNAL>::strerror
+0x24064		external	<EXTERNAL>::exit
+0x24068		external	<EXTERNAL>::memset
+0x2406c		external	<EXTERNAL>::memcpy
+0x24070		external	<EXTERNAL>::execvp
+0x24074		external	<EXTERNAL>::strncpy
+0x24078		external	<EXTERNAL>::sleep
+0x2407c		external	<EXTERNAL>::execlp
+0x24080		external	<EXTERNAL>::strcpy
+0x24084		external	<EXTERNAL>::strncmp
+0x24088		external	<EXTERNAL>::fork
+0x2408c		external	<EXTERNAL>::getenv
+0x24090		external	<EXTERNAL>::write
+0x24094		external	<EXTERNAL>::strcmp
+0x24098		external	<EXTERNAL>::sprintf
+0x2409c		external	<EXTERNAL>::strtol
+0x240a0		external	<EXTERNAL>::isatty
+0x240a4		external	<EXTERNAL>::pipe
+0x240a8		external	<EXTERNAL>::puts
+0x240ac		external	<EXTERNAL>::chdir
+0x240b0		external	<EXTERNAL>::fwrite

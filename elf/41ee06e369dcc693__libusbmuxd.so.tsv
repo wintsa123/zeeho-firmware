@@ -1,0 +1,186 @@
+address	line	status	symbol
+0x114d4	1	ok	_DT_INIT
+0x114f4	8	ok	<EXTERNAL>::strerror
+0x11500	17	ok	<EXTERNAL>::__sigsetjmp
+0x1150c	24	ok	<EXTERNAL>::connect
+0x11518	33	ok	collection_add
+0x11524	40	ok	<EXTERNAL>::plist_dict_set_item
+0x11530	47	ok	socket_check_fd
+0x1153c	54	ok	<EXTERNAL>::plist_from_xml
+0x11554	61	ok	<EXTERNAL>::strncpy
+0x11560	70	ok	<EXTERNAL>::plist_new_dict
+0x1156c	77	ok	<EXTERNAL>::recv
+0x11578	86	ok	<EXTERNAL>::strcasecmp
+0x11594	95	ok	socket_receive_timeout
+0x115a0	102	ok	<EXTERNAL>::listen
+0x115ac	111	ok	<EXTERNAL>::pthread_kill
+0x115b8	120	ok	<EXTERNAL>::memset
+0x115c4	129	ok	<EXTERNAL>::perror
+0x115d0	136	ok	socket_close
+0x115d4	145	ok	socket_close
+0x115e0	154	ok	<EXTERNAL>::free
+0x115fc	161	ok	collection_count
+0x11608	168	ok	<EXTERNAL>::accept
+0x11614	177	ok	socket_shutdown
+0x11620	186	ok	<EXTERNAL>::socket
+0x1162c	195	ok	<EXTERNAL>::fflush
+0x11638	204	ok	<EXTERNAL>::plist_get_node_type
+0x11644	211	ok	<EXTERNAL>::strlen
+0x11650	220	ok	<EXTERNAL>::unlink
+0x1165c	229	ok	<EXTERNAL>::plist_new_data
+0x11668	236	ok	<EXTERNAL>::pthread_create
+0x11674	246	ok	<EXTERNAL>::plist_to_xml
+0x11680	253	ok	<EXTERNAL>::plist_dict_get_item
+0x1168c	260	ok	<EXTERNAL>::strcpy
+0x11698	269	ok	collection_remove
+0x116a4	276	ok	<EXTERNAL>::plist_array_get_size
+0x116b0	283	ok	<EXTERNAL>::shutdown
+0x116b4	292	ok	<EXTERNAL>::shutdown
+0x116c0	301	ok	<EXTERNAL>::bind
+0x116cc	310	ok	<EXTERNAL>::select
+0x116d8	319	ok	<EXTERNAL>::close
+0x116dc	328	ok	<EXTERNAL>::close
+0x116e8	337	ok	<EXTERNAL>::plist_get_string_val
+0x116f4	344	ok	socket_send
+0x11700	351	ok	<EXTERNAL>::plist_get_uint_val
+0x1171c	358	ok	<EXTERNAL>::fprintf
+0x11728	367	ok	<EXTERNAL>::plist_new_uint
+0x11734	374	ok	<EXTERNAL>::malloc
+0x11740	383	ok	<EXTERNAL>::plist_new_string
+0x1174c	390	ok	collection_init
+0x11758	397	ok	<EXTERNAL>::sleep
+0x11774	406	ok	usbmuxd_recv_timeout
+0x11780	413	ok	<EXTERNAL>::plist_array_get_item
+0x1178c	420	ok	<EXTERNAL>::plist_get_data_val
+0x11798	427	ok	<EXTERNAL>::__pthread_register_cancel
+0x117a4	434	ok	<EXTERNAL>::__pthread_unregister_cancel
+0x117b0	441	ok	<EXTERNAL>::plist_copy
+0x117bc	448	ok	<EXTERNAL>::plist_free
+0x117c8	455	ok	<EXTERNAL>::gethostbyname
+0x117d4	464	ok	<EXTERNAL>::realloc
+0x117e0	473	ok	usbmuxd_get_device_list
+0x117ec	480	ok	collection_free
+0x117f8	487	ok	<EXTERNAL>::setsockopt
+0x11804	496	ok	<EXTERNAL>::strcmp
+0x11810	505	ok	<EXTERNAL>::__pthread_unwind_next
+0x1181c	512	ok	<EXTERNAL>::__errno_location
+0x11828	521	ok	<EXTERNAL>::pthread_cancel
+0x11834	530	ok	<EXTERNAL>::__cxa_finalize
+0x11840	537	ok	<EXTERNAL>::sprintf
+0x1184c	546	ok	<EXTERNAL>::pthread_join
+0x11858	555	ok	entry
+0x1187c	562	ok	FUN_0001187c
+0x118a8	568	ok	FUN_000118a8
+0x118dc	574	ok	_FINI_0
+0x1191c	585	ok	_INIT_0
+0x11920	591	ok	FUN_00011920
+0x1194c	609	ok	FUN_0001194c
+0x11994	628	ok	FUN_00011994
+0x119a0	635	ok	FUN_000119a0
+0x11a30	655	ok	FUN_00011a30
+0x11b10	703	ok	FUN_00011b10
+0x11b48	718	ok	FUN_00011b48
+0x11c48	766	ok	FUN_00011c48
+0x12024	973	ok	FUN_00012024
+0x12144	1039	ok	FUN_00012144
+0x121a4	1059	ok	FUN_000121a4
+0x121f0	1076	ok	FUN_000121f0
+0x12224	1104	ok	FUN_00012224
+0x12760	1344	ok	FUN_00012760
+0x12814	1391	ok	usbmuxd_subscribe
+0x12888	1412	ok	usbmuxd_unsubscribe
+0x128e0	1433	ok	usbmuxd_get_device_list
+0x12cb4	1599	ok	usbmuxd_device_list_free
+0x12cc2	1608	ok	usbmuxd_get_device_by_udid
+0x12d38	1658	ok	usbmuxd_activate
+0x12e7c	1717	ok	usbmuxd_deactivate
+0x12fc4	1779	ok	usbmuxd_connect
+0x131b0	1863	ok	usbmuxd_disconnect
+0x131b4	1872	ok	usbmuxd_send
+0x13260	1913	ok	usbmuxd_recv_timeout
+0x1327e	1932	ok	usbmuxd_recv
+0x13290	1939	ok	usbmuxd_read_buid
+0x133d0	2011	ok	usbmuxd_read_pair_record
+0x13530	2085	ok	usbmuxd_save_pair_record
+0x13678	2153	ok	usbmuxd_delete_pair_record
+0x137a4	2212	ok	usbmuxd_config_pair_record
+0x13904	2278	ok	libusbmuxd_set_use_inotify
+0x13908	2284	ok	libusbmuxd_set_debug_level
+0x13918	2292	ok	collection_init
+0x1392e	2304	ok	collection_free
+0x13940	2313	ok	collection_add
+0x13988	2338	ok	collection_remove
+0x139dc	2357	ok	collection_count
+0x139fc	2372	ok	socket_set_verbose
+0x13a08	2379	ok	socket_check_fd
+0x13b5c	2462	ok	socket_accept
+0x13b8c	2484	ok	socket_shutdown
+0x13b90	2493	ok	socket_close
+0x13b94	2502	ok	socket_create_unix
+0x13c18	2539	ok	socket_connect_unix
+0x13d54	2602	ok	socket_create
+0x13e04	2654	ok	socket_connect
+0x13f24	2713	ok	socket_receive_timeout
+0x13f9c	2736	ok	socket_receive
+0x13fb0	2743	ok	socket_peek
+0x13fc4	2750	ok	socket_send
+0x13fcc	2757	ok	FUN_00013fcc
+0x13fd8	2764	ok	_DT_FINI
+0x27000		external	<EXTERNAL>::strerror
+0x27004		external	<EXTERNAL>::__sigsetjmp
+0x27008		external	<EXTERNAL>::connect
+0x2700c		external	<EXTERNAL>::plist_dict_set_item
+0x27010		external	<EXTERNAL>::plist_from_xml
+0x27014		external	<EXTERNAL>::__gmon_start__
+0x27018		external	<EXTERNAL>::strncpy
+0x2701c		external	<EXTERNAL>::plist_new_dict
+0x27020		external	<EXTERNAL>::recv
+0x27024		external	<EXTERNAL>::strcasecmp
+0x27028		external	<EXTERNAL>::listen
+0x2702c		external	<EXTERNAL>::pthread_kill
+0x27030		external	<EXTERNAL>::memset
+0x27034		external	<EXTERNAL>::perror
+0x27038		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2703c		external	<EXTERNAL>::free
+0x27040		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x27044		external	<EXTERNAL>::accept
+0x27048		external	<EXTERNAL>::socket
+0x2704c		external	<EXTERNAL>::fflush
+0x27050		external	<EXTERNAL>::plist_get_node_type
+0x27054		external	<EXTERNAL>::strlen
+0x27058		external	<EXTERNAL>::unlink
+0x2705c		external	<EXTERNAL>::plist_new_data
+0x27060		external	<EXTERNAL>::pthread_create
+0x27064		external	<EXTERNAL>::plist_to_xml
+0x27068		external	<EXTERNAL>::plist_dict_get_item
+0x2706c		external	<EXTERNAL>::strcpy
+0x27070		external	<EXTERNAL>::plist_array_get_size
+0x27074		external	<EXTERNAL>::shutdown
+0x27078		external	<EXTERNAL>::bind
+0x2707c		external	<EXTERNAL>::select
+0x27080		external	<EXTERNAL>::close
+0x27084		external	<EXTERNAL>::plist_get_string_val
+0x27088		external	<EXTERNAL>::plist_get_uint_val
+0x2708c		external	<EXTERNAL>::__xstat64
+0x27090		external	<EXTERNAL>::fprintf
+0x27094		external	<EXTERNAL>::plist_new_uint
+0x27098		external	<EXTERNAL>::malloc
+0x2709c		external	<EXTERNAL>::plist_new_string
+0x270a0		external	<EXTERNAL>::sleep
+0x270a4		external	<EXTERNAL>::send
+0x270a8		external	<EXTERNAL>::plist_array_get_item
+0x270ac		external	<EXTERNAL>::plist_get_data_val
+0x270b4		external	<EXTERNAL>::__pthread_register_cancel
+0x270b8		external	<EXTERNAL>::__pthread_unregister_cancel
+0x270bc		external	<EXTERNAL>::plist_copy
+0x270c0		external	<EXTERNAL>::plist_free
+0x270c4		external	<EXTERNAL>::gethostbyname
+0x270c8		external	<EXTERNAL>::realloc
+0x270cc		external	<EXTERNAL>::setsockopt
+0x270d0		external	<EXTERNAL>::strcmp
+0x270d4		external	<EXTERNAL>::__pthread_unwind_next
+0x270d8		external	<EXTERNAL>::__errno_location
+0x270dc		external	<EXTERNAL>::pthread_cancel
+0x270e0		external	<EXTERNAL>::__cxa_finalize
+0x270e4		external	<EXTERNAL>::sprintf
+0x270e8		external	<EXTERNAL>::pthread_join

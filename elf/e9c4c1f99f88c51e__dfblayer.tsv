@@ -1,0 +1,53 @@
+address	line	status	symbol
+0x107b4	1	ok	_DT_INIT
+0x107d4	8	ok	<EXTERNAL>::abort
+0x107e0	15	ok	<EXTERNAL>::__libc_start_main
+0x107ec	22	ok	<EXTERNAL>::__isoc99_sscanf
+0x107f8	29	ok	<EXTERNAL>::putchar
+0x10804	38	ok	<EXTERNAL>::strcasecmp
+0x10820	47	ok	<EXTERNAL>::DirectFBCreate
+0x1082c	54	ok	<EXTERNAL>::DirectFBError
+0x10838	61	ok	<EXTERNAL>::printf
+0x10844	70	ok	<EXTERNAL>::raise
+0x10850	79	ok	<EXTERNAL>::__monstartup
+0x1085c	86	ok	<EXTERNAL>::fprintf
+0x1086c	95	ok	<EXTERNAL>::fputc
+0x10878	104	ok	<EXTERNAL>::puts
+0x10884	113	ok	<EXTERNAL>::DirectFBInit
+0x10890	120	ok	<EXTERNAL>::strcmp
+0x1089c	129	ok	<EXTERNAL>::__gnu_mcount_nc
+0x108a8	136	ok	<EXTERNAL>::fputs
+0x108b8	145	ok	FUN_000108b8
+0x11140	585	ok	_INIT_1
+0x11150	591	ok	entry
+0x11198	603	ok	__gmon_start__
+0x111d8	615	ok	FUN_000111d8
+0x111fc	627	ok	FUN_000111fc
+0x11220	633	ok	FUN_00011220
+0x1124c	639	ok	_FINI_0
+0x11264	649	ok	_INIT_0
+0x11268	655	ok	FUN_00011268
+0x11460	720	ok	FUN_00011460
+0x11726	742	ok	FUN_00011726
+0x119b4	787	ok	FUN_000119b4
+0x119dc	798	ok	FUN_000119dc
+0x11a38	815	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::_mcleanup
+0x2400c		external	<EXTERNAL>::__cxa_atexit
+0x24010		external	<EXTERNAL>::abort
+0x24014		external	<EXTERNAL>::__monstartup
+0x24018		external	<EXTERNAL>::__libc_start_main
+0x2401c		external	<EXTERNAL>::DirectFBCreate
+0x24020		external	<EXTERNAL>::fprintf
+0x24024		external	<EXTERNAL>::putchar
+0x24028		external	<EXTERNAL>::strcasecmp
+0x2402c		external	<EXTERNAL>::strcmp
+0x24030		external	<EXTERNAL>::puts
+0x24034		external	<EXTERNAL>::__isoc99_sscanf
+0x24038		external	<EXTERNAL>::DirectFBInit
+0x2403c		external	<EXTERNAL>::fputs
+0x24040		external	<EXTERNAL>::DirectFBError
+0x24044		external	<EXTERNAL>::printf
+0x24048		external	<EXTERNAL>::fputc
+0x2404c		external	<EXTERNAL>::raise
+0x24050		external	<EXTERNAL>::__gnu_mcount_nc

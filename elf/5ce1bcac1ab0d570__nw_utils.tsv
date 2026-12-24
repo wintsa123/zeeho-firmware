@@ -1,0 +1,43 @@
+address	line	status	symbol
+0x106e0	1	ok	_DT_INIT
+0x10700	8	ok	<EXTERNAL>::android::String8::~String8
+0x1070c	15	ok	<EXTERNAL>::abort
+0x10718	22	ok	<EXTERNAL>::__libc_start_main
+0x10730	29	ok	<EXTERNAL>::__assert_fail
+0x1073c	36	ok	<EXTERNAL>::Network_getLocalAddrIpv6
+0x10748	43	ok	<EXTERNAL>::getopt_long
+0x10754	50	ok	<EXTERNAL>::gettimeofday
+0x10760	59	ok	<EXTERNAL>::__android_log_print
+0x1076c	66	ok	<EXTERNAL>::__gxx_personality_v0
+0x10784	73	ok	<EXTERNAL>::android::String8::String8
+0x10790	80	ok	<EXTERNAL>::Network_getLocalAddrIpv4
+0x1079c	87	ok	<EXTERNAL>::Network_setLocalAddrIpv4
+0x107a8	94	ok	<EXTERNAL>::exit
+0x107c4	101	ok	FUN_000107c4
+0x109bc	221	ok	entry
+0x109ec	232	ok	FUN_000109ec
+0x10a10	239	ok	FUN_00010a10
+0x10a34	245	ok	FUN_00010a34
+0x10a60	251	ok	_FINI_0
+0x10a78	261	ok	_INIT_0
+0x10a7c	267	ok	FUN_00010a7c
+0x10a9c	276	ok	FUN_00010a9c
+0x10b98	324	ok	FUN_00010b98
+0x10c0c	349	ok	FUN_00010c0c
+0x10c50	366	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x23010		external	<EXTERNAL>::Network_getLocalAddrIpv6
+0x23014		external	<EXTERNAL>::gettimeofday
+0x23018		external	<EXTERNAL>::Network_setLocalAddrIpv4
+0x2301c		external	<EXTERNAL>::fputs
+0x23020		external	<EXTERNAL>::abort
+0x23024		external	<EXTERNAL>::__assert_fail
+0x23028		external	<EXTERNAL>::getopt_long
+0x2302c		external	<EXTERNAL>::__android_log_print
+0x23030		external	<EXTERNAL>::android::String8::String8
+0x23034		external	<EXTERNAL>::Network_getLocalAddrIpv4
+0x23038		external	<EXTERNAL>::exit
+0x2303c		external	<EXTERNAL>::android::String8::~String8
+0x23040		external	<EXTERNAL>::__libc_start_main
+0x23044		external	<EXTERNAL>::__gxx_personality_v0
+0x23048		external	<EXTERNAL>::__cxa_end_cleanup

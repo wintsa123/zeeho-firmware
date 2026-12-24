@@ -1,0 +1,117 @@
+address	line	status	symbol
+0x10974	1	ok	_DT_INIT
+0x10994	8	ok	<EXTERNAL>::__cxa_finalize
+0x109a0	15	ok	<EXTERNAL>::fopen
+0x109ac	24	ok	<EXTERNAL>::memmove
+0x109b8	33	ok	<EXTERNAL>::free
+0x109bc	40	ok	<EXTERNAL>::free
+0x109c8	47	ok	<EXTERNAL>::ftell
+0x109d4	56	ok	<EXTERNAL>::strdup
+0x109e0	65	ok	<EXTERNAL>::realloc
+0x109ec	74	ok	<EXTERNAL>::fwrite
+0x109f8	83	ok	<EXTERNAL>::fread
+0x10a04	92	ok	<EXTERNAL>::malloc
+0x10a1c	101	ok	<EXTERNAL>::strlen
+0x10a28	110	ok	alpha_map_new
+0x10a34	117	ok	alpha_map_clone
+0x10a40	124	ok	<EXTERNAL>::fclose
+0x10a4c	133	ok	alpha_map_add_range
+0x10a58	140	ok	alpha_char_strlen
+0x10a64	147	ok	alpha_map_free
+0x10a70	154	ok	<EXTERNAL>::fseek
+0x10a7c	163	ok	<EXTERNAL>::__assert_fail
+0x10a88	170	ok	entry
+0x10aac	177	ok	FUN_00010aac
+0x10ad8	183	ok	FUN_00010ad8
+0x10b0c	189	ok	_FINI_0
+0x10b4c	200	ok	_INIT_0
+0x10b50	206	ok	FUN_00010b50
+0x10b74	220	ok	FUN_00010b74
+0x10b9c	232	ok	FUN_00010b9c
+0x10bc8	246	ok	FUN_00010bc8
+0x10c34	257	ok	FUN_00010c34
+0x10c4c	266	ok	FUN_00010c4c
+0x10c64	275	ok	FUN_00010c64
+0x10cc8	323	ok	FUN_00010cc8
+0x10d0c	350	ok	FUN_00010d0c
+0x10dac	396	ok	FUN_00010dac
+0x10dc0	404	ok	FUN_00010dc0
+0x10e04	432	ok	FUN_00010e04
+0x10e08	438	ok	FUN_00010e08
+0x10e18	452	ok	FUN_00010e18
+0x10e2c	466	ok	FUN_00010e2c
+0x10e88	501	ok	FUN_00010e88
+0x10f80	567	ok	FUN_00010f80
+0x10f90	576	ok	FUN_00010f90
+0x10fa0	591	ok	FUN_00010fa0
+0x11018	622	ok	FUN_00011018
+0x1104c	636	ok	FUN_0001104c
+0x11134	705	ok	FUN_00011134
+0x111a4	741	ok	FUN_000111a4
+0x111d4	754	ok	FUN_000111d4
+0x111fc	770	ok	FUN_000111fc
+0x113a0	862	ok	FUN_000113a0
+0x11408	899	ok	FUN_00011408
+0x11420	909	ok	FUN_00011420
+0x1143c	919	ok	FUN_0001143c
+0x11450	933	ok	FUN_00011450
+0x11544	992	ok	FUN_00011544
+0x1157c	1023	ok	FUN_0001157c
+0x11630	1077	ok	FUN_00011630
+0x11648	1091	ok	FUN_00011648
+0x11684	1115	ok	FUN_00011684
+0x116d8	1143	ok	FUN_000116d8
+0x116f4	1157	ok	FUN_000116f4
+0x11714	1167	ok	FUN_00011714
+0x11768	1214	ok	FUN_00011768
+0x117b0	1243	ok	FUN_000117b0
+0x117dc	1268	ok	FUN_000117dc
+0x1181c	1290	ok	FUN_0001181c
+0x118b0	1335	ok	trie_new
+0x118f8	1365	ok	trie_new_from_file
+0x11960	1401	ok	trie_free
+0x11980	1411	ok	trie_save
+0x119cc	1431	ok	trie_is_dirty
+0x119d0	1437	ok	trie_retrieve
+0x11a78	1479	ok	trie_store
+0x11c04	1561	ok	trie_delete
+0x11cb0	1601	ok	trie_enumerate
+0x11cd4	1615	ok	trie_root
+0x11cf4	1631	ok	trie_state_copy
+0x11d00	1645	ok	trie_state_clone
+0x11d1c	1665	ok	trie_state_free
+0x11d20	1672	ok	trie_state_rewind
+0x11d34	1683	ok	trie_state_walk
+0x11d94	1704	ok	trie_state_is_walkable
+0x11de4	1722	ok	trie_state_is_single
+0x11dec	1728	ok	trie_state_get_data
+0x11e04	1740	ok	alpha_char_strlen
+0x11e1c	1755	ok	alpha_map_new
+0x11e2c	1767	ok	alpha_map_free
+0x11e4c	1783	ok	FUN_00011e4c
+0x11ea4	1819	ok	alpha_map_add_range
+0x11fb4	1941	ok	alpha_map_clone
+0x11fe4	1960	ok	FUN_00011fe4
+0x12068	1996	ok	FUN_00012068
+0x120a8	2024	ok	FUN_000120a8
+0x120f4	2057	ok	FUN_000120f4
+0x12128	2080	ok	FUN_00012128
+0x12160	2104	ok	thunk_FUN_00010f90
+0x12164	2119	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::__cxa_finalize
+0x24004		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24008		external	<EXTERNAL>::fopen
+0x2400c		external	<EXTERNAL>::memmove
+0x24010		external	<EXTERNAL>::free
+0x24014		external	<EXTERNAL>::ftell
+0x24018		external	<EXTERNAL>::strdup
+0x2401c		external	<EXTERNAL>::realloc
+0x24020		external	<EXTERNAL>::fwrite
+0x24024		external	<EXTERNAL>::fread
+0x24028		external	<EXTERNAL>::malloc
+0x2402c		external	<EXTERNAL>::__gmon_start__
+0x24030		external	<EXTERNAL>::strlen
+0x24034		external	<EXTERNAL>::fclose
+0x24038		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2403c		external	<EXTERNAL>::fseek
+0x24040		external	<EXTERNAL>::__assert_fail

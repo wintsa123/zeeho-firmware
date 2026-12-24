@@ -1,0 +1,331 @@
+address	line	status	symbol
+0x167d4	1	ok	_DT_INIT
+0x167f4	8	ok	media_library::iAP2PlaylistGroupImpl::addPlaylistImpl
+0x16800	17	ok	db_update_item
+0x1681c	24	ok	db_get_version
+0x16828	31	ok	media_library::iAP2PlaylistGroupImpl::~iAP2PlaylistGroupImpl
+0x16834	39	ok	<EXTERNAL>::std::__cxx11::string::string
+0x16840	46	ok	<EXTERNAL>::__cxa_begin_catch
+0x1684c	53	ok	<EXTERNAL>::opendir
+0x16858	62	ok	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x16868	69	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x16874	76	ok	media_library::PlaylistImpl::~PlaylistImpl
+0x1688c	83	ok	<EXTERNAL>::std::__cxx11::string::string
+0x16898	90	ok	<EXTERNAL>::strncpy
+0x168a4	99	ok	media_library::MediaLibDBImpl::MediaLibDBImpl
+0x168b0	109	ok	db_scan
+0x168c0	116	ok	db_set_version
+0x168cc	123	ok	<EXTERNAL>::sqlite3_exec
+0x168d8	130	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_insert_unique<std::pair<unsigned_int_const,std::__cxx11::string>>
+0x168e4	139	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::equal_range
+0x168f0	148	ok	<EXTERNAL>::operator.delete
+0x168f4	155	ok	<EXTERNAL>::operator.delete
+0x16900	162	ok	<EXTERNAL>::memset
+0x1690c	171	ok	media_library::MediaLibDBManagerImpl::MediaLibDBManagerImpl
+0x16918	179	ok	db_playlist_scan
+0x16924	186	ok	media_library::iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl
+0x16930	194	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_erase_aux
+0x1693c	204	ok	db_attr_get_file_size
+0x16948	211	ok	<EXTERNAL>::sqlite3_free
+0x16954	218	ok	<EXTERNAL>::__assert_fail
+0x16970	225	ok	<EXTERNAL>::strtoull
+0x1697c	234	ok	media_library::MediaLibDBManagerImpl::~MediaLibDBManagerImpl
+0x16988	242	ok	media_library::MediaCollectionGroupImpl::~MediaCollectionGroupImpl
+0x16994	250	ok	<EXTERNAL>::free
+0x169a0	257	ok	<EXTERNAL>::__android_log_print
+0x169ac	264	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x169b8	271	ok	<EXTERNAL>::sqlite3_free_table
+0x169c4	278	ok	media_library::iAP2MediaItemGroupImpl::addMediaItem
+0x169d0	285	ok	<EXTERNAL>::__gxx_personality_v0
+0x169dc	292	ok	db_playlist_create_table
+0x169e8	299	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x169f4	308	ok	db_playlist_update
+0x16a10	315	ok	<EXTERNAL>::strlen
+0x16a1c	324	ok	media_library::iAP2MediaItemGroupImpl::~iAP2MediaItemGroupImpl
+0x16a28	332	ok	media_library::MediaItemImpl::MediaItemImpl
+0x16a34	339	ok	db_attr_get_file_count
+0x16a40	346	ok	db_playlist_select
+0x16a4c	353	ok	db_playlist_get_count
+0x16a58	360	ok	<EXTERNAL>::sqlite3_mprintf
+0x16a64	367	ok	db_add_item
+0x16a70	374	ok	<EXTERNAL>::strcpy
+0x16a7c	383	ok	<EXTERNAL>::__cxa_end_cleanup
+0x16a88	390	ok	<EXTERNAL>::strncat
+0x16a94	399	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_erase
+0x16aa0	410	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,char**&>
+0x16aac	421	ok	<EXTERNAL>::atoi
+0x16ab8	430	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x16ac4	437	ok	<EXTERNAL>::__cxa_end_catch
+0x16ad0	444	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x16adc	451	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_erase
+0x16ae8	462	ok	<EXTERNAL>::strstr
+0x16af4	471	ok	media_library::MediaCollectionGroupImpl::addMediaItemGroup
+0x16b00	478	ok	<EXTERNAL>::closedir
+0x16b0c	487	ok	<EXTERNAL>::std::type_info::operator==
+0x16b18	494	ok	<EXTERNAL>::sqlite3_extended_result_codes
+0x16b34	501	ok	std::operator<
+0x16b40	510	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::find
+0x16b4c	521	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::PlaylistImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>>::find
+0x16b58	532	ok	<EXTERNAL>::malloc
+0x16b64	541	ok	<EXTERNAL>::std::ios_base::Init::Init
+0x16b70	548	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_emplace_unique<std::pair<int_const,media_library::MediaItemImpl*>>
+0x16b7c	557	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count
+0x16b88	566	ok	db_select
+0x16b94	573	ok	<EXTERNAL>::__dynamic_cast
+0x16ba0	580	ok	<EXTERNAL>::std::__throw_logic_error
+0x16bac	587	ok	db_select_by_Id
+0x16bb8	594	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x16bc4	601	ok	<EXTERNAL>::strcat
+0x16bd0	610	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x16bdc	617	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x16be8	624	ok	media_library::MediaLibDBImpl::getPath
+0x16bf4	631	ok	db_select_by_collection_type
+0x16c00	638	ok	<EXTERNAL>::sqlite3_get_table
+0x16c0c	645	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_erase
+0x16c18	656	ok	media_library::iAP2MediaPlaylistImpl::iAP2MediaPlaylistImpl
+0x16c24	665	ok	db_playlist_remove
+0x16c30	672	ok	media_library::iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl
+0x16c3c	680	ok	<EXTERNAL>::readdir64
+0x16c48	689	ok	<EXTERNAL>::snprintf
+0x16c54	698	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_insert_unique<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>
+0x16c60	708	ok	db_remove_item
+0x16c6c	715	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_insert_unique<std::pair<unsigned_int_const,unsigned_long_long>>
+0x16c78	724	ok	db_get_item_count
+0x16c84	731	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x16c90	738	ok	<EXTERNAL>::__cxa_rethrow
+0x16c9c	745	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::PlaylistImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>>::_M_erase
+0x16ca8	756	ok	<EXTERNAL>::operator.new
+0x16cb4	765	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_erase
+0x16cc0	776	ok	media_library::PlaylistImpl::PlaylistImpl
+0x16ccc	785	ok	<EXTERNAL>::strcmp
+0x16cd8	794	ok	media_library::MediaCollectionGroupImpl::MediaCollectionGroupImpl
+0x16ce4	802	ok	<EXTERNAL>::sqlite3_open
+0x16cf0	809	ok	<EXTERNAL>::__cxa_finalize
+0x16cfc	816	ok	db_open
+0x16d08	823	ok	<EXTERNAL>::sprintf
+0x16d14	832	ok	media_library::MediaLibDBImpl::~MediaLibDBImpl
+0x16d20	839	ok	db_playlist_add_or_update
+0x16d2c	846	ok	entry
+0x16d64	854	ok	FUN_00016d64
+0x16d88	861	ok	FUN_00016d88
+0x16db4	867	ok	FUN_00016db4
+0x16de8	873	ok	_FINI_0
+0x16e28	884	ok	_INIT_0
+0x16e2c	890	ok	FUN_00016e2c
+0x16e3c	900	ok	FUN_00016e3c
+0x16e6c	914	ok	db_close
+0x16e98	925	ok	db_get_version
+0x16f60	961	ok	db_set_version
+0x17048	1006	ok	db_open
+0x172d4	1094	ok	db_add_item
+0x174cc	1177	ok	db_remove_item
+0x175a4	1210	ok	db_update_item
+0x17778	1288	ok	db_select_by_collection_type
+0x179d0	1379	ok	db_select
+0x17e88	1550	ok	db_select_by_media_type
+0x17f5c	1590	ok	db_select_by_Id
+0x18048	1635	ok	db_scan
+0x181f4	1708	ok	db_get_item_count
+0x182d0	1746	ok	db_attr_get_file_count
+0x18344	1774	ok	db_attr_get_file_size
+0x18384	1790	ok	FUN_00018384
+0x18394	1800	ok	db_playlist_create_table
+0x18480	1843	ok	db_playlist_remove
+0x18550	1875	ok	db_playlist_update
+0x1881c	1993	ok	db_playlist_add_or_update
+0x18ae8	2110	ok	db_playlist_select
+0x18bb4	2145	ok	db_playlist_scan
+0x18c9c	2187	ok	db_playlist_get_count
+0x18d74	2227	ok	media_library::MediaItemImpl::~MediaItemImpl
+0x18d76	2233	ok	media_library::MediaItemImpl::getMask
+0x18d7a	2239	ok	media_library::MediaItemImpl::getId
+0x18d80	2245	ok	media_library::MediaItemImpl::getTitle
+0x18d84	2251	ok	media_library::MediaItemImpl::getMediaType
+0x18d8a	2257	ok	media_library::MediaItemImpl::getRating
+0x18d90	2263	ok	media_library::MediaItemImpl::getPlaybackDuration
+0x18d96	2269	ok	media_library::MediaItemImpl::getAlbumId
+0x18d9c	2275	ok	media_library::MediaItemImpl::getAlbumTitle
+0x18da2	2281	ok	media_library::MediaItemImpl::getAlbumTrackNumber
+0x18da8	2287	ok	media_library::MediaItemImpl::getAlbumTrackCount
+0x18dae	2293	ok	media_library::MediaItemImpl::getAlbumDiscNumber
+0x18db4	2299	ok	media_library::MediaItemImpl::getAlbumDiscCount
+0x18dba	2305	ok	media_library::MediaItemImpl::getArtistId
+0x18dc0	2311	ok	media_library::MediaItemImpl::getArtist
+0x18dc6	2317	ok	media_library::MediaItemImpl::getAlbumArtistId
+0x18dcc	2323	ok	media_library::MediaItemImpl::getAlbumArtist
+0x18dd2	2329	ok	media_library::MediaItemImpl::getGenreId
+0x18ddc	2335	ok	media_library::MediaItemImpl::getGenre
+0x18de2	2341	ok	media_library::MediaItemImpl::getComposerId
+0x18dec	2347	ok	media_library::MediaItemImpl::getComposer
+0x18df2	2353	ok	media_library::MediaItemImpl::getIsPartOfCompilation
+0x18df8	2359	ok	media_library::MediaItemImpl::getIsLikeSupport
+0x18dfe	2365	ok	media_library::MediaItemImpl::getIsBanSupport
+0x18e04	2371	ok	media_library::MediaItemImpl::getIsLiked
+0x18e0a	2377	ok	media_library::MediaItemImpl::getIsBanned
+0x18e10	2383	ok	media_library::MediaItemImpl::getIsResidenOnDevice
+0x18e16	2389	ok	media_library::MediaItemImpl::getArtworkFileTransferId
+0x18e1c	2395	ok	media_library::MediaItemImpl::getChapterCount
+0x18e22	2401	ok	media_library::MediaCollectionGroupImpl::getCount
+0x18e26	2408	ok	media_library::iAP2MediaPlaylistImpl::~iAP2MediaPlaylistImpl
+0x18e28	2415	ok	media_library::iAP2MediaPlaylistImpl::getMask
+0x18e2c	2421	ok	media_library::iAP2MediaPlaylistImpl::getId
+0x18e32	2427	ok	media_library::iAP2MediaPlaylistImpl::getName
+0x18e36	2434	ok	media_library::iAP2MediaPlaylistImpl::getParentId
+0x18e3c	2440	ok	media_library::iAP2MediaPlaylistImpl::getIsGeniusMix
+0x18e42	2447	ok	media_library::iAP2MediaPlaylistImpl::getIsFolder
+0x18e48	2453	ok	media_library::iAP2MediaPlaylistImpl::getContainedMediaItems
+0x18e4e	2460	ok	media_library::iAP2MediaPlaylistImpl::getIsiTunesRadioStation
+0x18e54	2467	ok	media_library::iAP2PlaylistGroupImpl::getCount
+0x18e58	2473	ok	media_library::iAP2MediaItemGroupImpl::getCount
+0x18e5c	2479	ok	media_library::MediaLibDBImpl::~MediaLibDBImpl
+0x18e5e	2485	ok	FUN_00018e5e
+0x18e86	2504	ok	FUN_00018e86
+0x18eae	2523	ok	std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x18eb0	2535	ok	media_library::MediaItemImpl::~MediaItemImpl
+0x18ebc	2542	ok	media_library::iAP2MediaPlaylistImpl::~iAP2MediaPlaylistImpl
+0x18ec8	2550	ok	media_library::MediaLibDBImpl::~MediaLibDBImpl
+0x18eda	2558	ok	std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x18ee8	2571	ok	std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x18f20	2594	ok	media_library::MediaLibDBManagerImpl::setImpactOfFileSizeConditions
+0x190cc	2671	ok	media_library::MediaLibDBImpl::open
+0x19128	2689	ok	media_library::MediaLibDBImpl::close
+0x19130	2696	ok	media_library::MediaLibDBImpl::getVersion
+0x1914a	2710	ok	media_library::MediaLibDBImpl::setVersion
+0x19154	2717	ok	media_library::MediaLibDBImpl::addMediaItem
+0x191b8	2743	ok	media_library::MediaLibDBImpl::removeMediaItem
+0x19204	2769	ok	media_library::MediaLibDBImpl::updateMediaItem
+0x19234	2777	ok	media_library::MediaLibDBImpl::addPlaylist
+0x19328	2817	ok	media_library::MediaLibDBImpl::removePlaylist
+0x19350	2838	ok	media_library::MediaLibDBImpl::updatePlaylist
+0x19390	2847	ok	media_library::MediaLibDBManagerImpl::setDBFileMaxNum
+0x193c4	2862	ok	media_library::MediaLibDBManagerImpl::setDBFileMaxSize
+0x193f8	2877	ok	media_library::MediaLibDBImpl::destoryMediaItemGroup
+0x19454	2898	ok	media_library::MediaLibDBImpl::destoryMediaItemCollectionGroup
+0x194b0	2919	ok	media_library::MediaLibDBImpl::destoryPlaylistGroup
+0x19510	2941	ok	media_library::MediaLibDBManagerImpl::setDBDirPath
+0x19540	2954	ok	FUN_00019540
+0x19594	3002	ok	media_library::iAP2MediaItemGroupImpl::getMediaItem
+0x195bc	3028	ok	media_library::MediaCollectionGroupImpl::getCollectionName
+0x195e4	3055	ok	media_library::MediaCollectionGroupImpl::getCollectionNameId
+0x19612	3087	ok	std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x1961c	3100	ok	FUN_0001961c
+0x196ec	3177	ok	media_library::playlistValueToStringCallback
+0x198b0	3287	ok	media_library::valueToString
+0x19b0c	3404	ok	std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x19b10	3415	ok	media_library::PlaylistImpl::PlaylistImpl
+0x19be8	3487	ok	media_library::iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl
+0x19c14	3502	ok	media_library::MediaLibDBImpl::selectMediaItemByCollectionType
+0x19c94	3524	ok	media_library::MediaLibDBImpl::selectMediaItemByCollectionType
+0x19d0c	3548	ok	media_library::MediaLibDBImpl::selectMediaItemByMediaType
+0x19d80	3569	ok	media_library::MediaLibDBImpl::selectMediaItemByMediaItemId
+0x19df8	3593	ok	media_library::MediaLibDBImpl::scanMediaItem
+0x19e40	3605	ok	media_library::MediaCollectionGroupImpl::MediaCollectionGroupImpl
+0x19e78	3625	ok	media_library::MediaItemImpl::MediaItemImpl
+0x19fe0	3684	ok	media_library::iAP2MediaPlaylistImpl::iAP2MediaPlaylistImpl
+0x1a050	3709	ok	media_library::iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl
+0x1a07c	3724	ok	media_library::MediaLibDBImpl::selectPlaylist
+0x1a0d4	3742	ok	media_library::MediaLibDBImpl::scanPlaylist
+0x1a120	3763	ok	media_library::iAP2PlaylistGroupImpl::addPlaylistImpl
+0x1a1f8	3843	ok	media_library::MediaLibDBImpl::MediaLibDBImpl
+0x1a294	3883	ok	media_library::MediaLibDBImpl::getPath
+0x1a298	3889	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count
+0x1a314	3929	ok	media_library::PlaylistImpl::~PlaylistImpl
+0x1a32e	3941	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_emplace_unique<std::pair<int_const,media_library::MediaItemImpl*>>
+0x1a3c4	4012	ok	media_library::iAP2MediaItemGroupImpl::addMediaItem
+0x1a434	4046	ok	media_library::selectCallback
+0x1a488	4069	ok	media_library::scanTable
+0x1a4f0	4088	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_erase
+0x1a510	4106	ok	media_library::iAP2MediaItemGroupImpl::~iAP2MediaItemGroupImpl
+0x1a570	4134	ok	media_library::iAP2MediaItemGroupImpl::~iAP2MediaItemGroupImpl
+0x1a582	4143	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_erase
+0x1a5a8	4162	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_erase
+0x1a5c8	4180	ok	media_library::MediaCollectionGroupImpl::~MediaCollectionGroupImpl
+0x1a5f8	4196	ok	media_library::MediaCollectionGroupImpl::~MediaCollectionGroupImpl
+0x1a60a	4205	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_insert_unique<std::pair<unsigned_int_const,std::__cxx11::string>>
+0x1a6a6	4272	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_insert_unique<std::pair<unsigned_int_const,unsigned_long_long>>
+0x1a740	4347	ok	media_library::MediaCollectionGroupImpl::addMediaItemGroup
+0x1a7f0	4385	ok	media_library::MediaLibDBImpl::selectMediaItemCollection
+0x1ab60	4544	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::PlaylistImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>>::_M_erase
+0x1ab80	4562	ok	media_library::iAP2PlaylistGroupImpl::~iAP2PlaylistGroupImpl
+0x1abe8	4593	ok	media_library::iAP2PlaylistGroupImpl::~iAP2PlaylistGroupImpl
+0x1abfa	4602	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::PlaylistImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>>::find
+0x1ac24	4639	ok	media_library::iAP2PlaylistGroupImpl::getPlaylist
+0x1ac42	4662	ok	media_library::iAP2PlaylistGroupImpl::getItemIdCount
+0x1ac60	4685	ok	media_library::iAP2PlaylistGroupImpl::getItemIds
+0x1ac7e	4708	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_erase
+0x1aca4	4727	ok	media_library::MediaLibDBManagerImpl::MediaLibDBManagerImpl
+0x1ad34	4762	ok	media_library::MediaLibDBManager::GetInstance
+0x1ad52	4772	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_erase_aux
+0x1ad74	4788	ok	media_library::MediaLibDBManagerImpl::~MediaLibDBManagerImpl
+0x1add0	4816	ok	media_library::MediaLibDBManager::ReleaseInstance
+0x1ae4c	4844	ok	std::operator<
+0x1ae56	4853	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::equal_range
+0x1aed4	4918	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_insert_unique<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>
+0x1af96	4980	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::find
+0x1afd0	5022	ok	media_library::MediaLibDBManagerImpl::releaseDBInstance
+0x1b0bc	5093	ok	media_library::MediaLibDBManagerImpl::getDBInstance
+0x1b260	5184	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,char**&>
+0x1b2b4	5206	ok	media_library::playlistSelectCallback
+0x1b344	5242	ok	media_library::scanPlaylistTable
+0x1b3ec	5274	ok	FUN_0001b3ec
+0x1b3f8	5281	ok	_DT_FINI
+0x30000		external	<EXTERNAL>::sqlite3_close
+0x30004		external	<EXTERNAL>::std::__cxx11::string::string
+0x30008		external	<EXTERNAL>::__cxa_begin_catch
+0x3000c		external	<EXTERNAL>::opendir
+0x30010		external	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x30014		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x30018		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x3001c		external	<EXTERNAL>::__gmon_start__
+0x30020		external	<EXTERNAL>::std::__cxx11::string::string
+0x30024		external	<EXTERNAL>::strncpy
+0x30028		external	<EXTERNAL>::sqlite3_exec
+0x3002c		external	<EXTERNAL>::operator.delete
+0x30030		external	<EXTERNAL>::memset
+0x30034		external	<EXTERNAL>::sqlite3_free
+0x30038		external	<EXTERNAL>::__assert_fail
+0x3003c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x30040		external	<EXTERNAL>::__aeabi_atexit
+0x30044		external	<EXTERNAL>::strtoull
+0x30048		external	<EXTERNAL>::free
+0x3004c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x30050		external	<EXTERNAL>::__android_log_print
+0x30054		external	<EXTERNAL>::std::__cxx11::string::compare
+0x30058		external	<EXTERNAL>::sqlite3_free_table
+0x3005c		external	<EXTERNAL>::__gxx_personality_v0
+0x30060		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x30064		external	<EXTERNAL>::strlen
+0x30068		external	<EXTERNAL>::sqlite3_mprintf
+0x3006c		external	<EXTERNAL>::strcpy
+0x30070		external	<EXTERNAL>::__cxa_end_cleanup
+0x30074		external	<EXTERNAL>::std::ios_base::Init::~Init
+0x30078		external	<EXTERNAL>::strncat
+0x3007c		external	<EXTERNAL>::atoi
+0x30080		external	<EXTERNAL>::std::_Rb_tree_increment
+0x30084		external	<EXTERNAL>::__cxa_end_catch
+0x30088		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x3008c		external	<EXTERNAL>::strstr
+0x30090		external	<EXTERNAL>::closedir
+0x30094		external	<EXTERNAL>::std::type_info::operator==
+0x30098		external	<EXTERNAL>::sqlite3_extended_result_codes
+0x300a0		external	<EXTERNAL>::__xstat64
+0x300a4		external	<EXTERNAL>::malloc
+0x300a8		external	<EXTERNAL>::std::ios_base::Init::Init
+0x300ac		external	<EXTERNAL>::__dynamic_cast
+0x300b0		external	<EXTERNAL>::std::__throw_logic_error
+0x300b4		external	<EXTERNAL>::std::_Rb_tree_increment
+0x300b8		external	<EXTERNAL>::strcat
+0x300bc		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x300c0		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x300c4		external	<EXTERNAL>::sqlite3_get_table
+0x300c8		external	<EXTERNAL>::readdir64
+0x300cc		external	<EXTERNAL>::__pthread_key_create
+0x300d0		external	<EXTERNAL>::snprintf
+0x300d4		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x300d8		external	<EXTERNAL>::__cxa_rethrow
+0x300dc		external	<EXTERNAL>::operator.new
+0x300e0		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x300e4		external	<EXTERNAL>::strcmp
+0x300e8		external	<EXTERNAL>::sqlite3_open
+0x300f0		external	<EXTERNAL>::__cxa_finalize
+0x300f4		external	<EXTERNAL>::sprintf

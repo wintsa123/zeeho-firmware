@@ -1,0 +1,86 @@
+address	line	status	symbol
+0x8bfc	1	ok	_init
+0x8c1c	10	ok	<EXTERNAL>::g_free
+0x8c28	17	ok	<EXTERNAL>::g_resource_lookup_data
+0x8c34	24	ok	<EXTERNAL>::g_bytes_get_data
+0x8c40	31	ok	<EXTERNAL>::abort
+0x8c4c	38	ok	<EXTERNAL>::__libc_start_main
+0x8c58	45	ok	<EXTERNAL>::g_print
+0x8c70	52	ok	<EXTERNAL>::g_strconcat
+0x8c7c	59	ok	<EXTERNAL>::g_printerr
+0x8c88	66	ok	<EXTERNAL>::g_string_printf
+0x8c94	73	ok	<EXTERNAL>::g_string_new
+0x8ca0	80	ok	<EXTERNAL>::bindtextdomain
+0x8cac	87	ok	<EXTERNAL>::gettext
+0x8cb8	94	ok	<EXTERNAL>::g_resource_get_info
+0x8cc4	101	ok	<EXTERNAL>::bind_textdomain_codeset
+0x8cd0	108	ok	<EXTERNAL>::g_bytes_new_take
+0x8cdc	115	ok	<EXTERNAL>::g_strdup_printf
+0x8ce8	122	ok	<EXTERNAL>::g_string_free
+0x8cf4	129	ok	<EXTERNAL>::strlen
+0x8d00	138	ok	<EXTERNAL>::setlocale
+0x8d0c	147	ok	<EXTERNAL>::g_resource_unref
+0x8d18	154	ok	<EXTERNAL>::strstr
+0x8d24	163	ok	<EXTERNAL>::fwrite
+0x8d30	172	ok	<EXTERNAL>::g_resource_enumerate_children
+0x8d3c	179	ok	<EXTERNAL>::g_bytes_unref
+0x8d48	186	ok	<EXTERNAL>::g_resource_new_from_data
+0x8d54	193	ok	<EXTERNAL>::g_file_get_contents
+0x8d60	200	ok	<EXTERNAL>::textdomain
+0x8d6c	207	ok	<EXTERNAL>::g_error_free
+0x8d78	214	ok	<EXTERNAL>::g_strfreev
+0x8d84	221	ok	<EXTERNAL>::strncmp
+0x8d90	230	ok	<EXTERNAL>::g_string_append
+0x8d9c	237	ok	<EXTERNAL>::g_string_append_printf
+0x8da8	244	ok	<EXTERNAL>::strcmp
+0x8db4	253	ok	entry
+0x8df0	261	ok	FUN_00008df0
+0x8e14	268	ok	FUN_00008e14
+0x8e8c	274	ok	_FINI_0
+0x8eb4	285	ok	_INIT_0
+0x8ee8	291	ok	FUN_00008ee8
+0x8f68	310	ok	FUN_00008f68
+0x9190	375	ok	FUN_00009190
+0x923c	398	ok	FUN_0000923c
+0x92a0	414	ok	FUN_000092a0
+0x933c	434	ok	FUN_0000933c
+0x93ac	451	ok	FUN_000093ac
+0x9870	598	ok	FUN_00009870
+0x9b34	667	ok	FUN_00009b34
+0x9b9c	684	ok	_fini
+0x13000		external	<EXTERNAL>::g_free
+0x13004		external	<EXTERNAL>::g_resource_lookup_data
+0x13008		external	<EXTERNAL>::g_bytes_get_data
+0x1300c		external	<EXTERNAL>::abort
+0x13010		external	<EXTERNAL>::__libc_start_main
+0x13014		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x13018		external	<EXTERNAL>::g_print
+0x1301c		external	<EXTERNAL>::__gmon_start__
+0x13024		external	<EXTERNAL>::g_strconcat
+0x13028		external	<EXTERNAL>::g_printerr
+0x1302c		external	<EXTERNAL>::g_string_printf
+0x13030		external	<EXTERNAL>::g_string_new
+0x13034		external	<EXTERNAL>::bindtextdomain
+0x1303c		external	<EXTERNAL>::gettext
+0x13040		external	<EXTERNAL>::g_resource_get_info
+0x13044		external	<EXTERNAL>::bind_textdomain_codeset
+0x13048		external	<EXTERNAL>::g_bytes_new_take
+0x13050		external	<EXTERNAL>::g_strdup_printf
+0x13054		external	<EXTERNAL>::g_string_free
+0x13058		external	<EXTERNAL>::strlen
+0x1305c		external	<EXTERNAL>::setlocale
+0x13060		external	<EXTERNAL>::g_resource_unref
+0x13064		external	<EXTERNAL>::strstr
+0x13068		external	<EXTERNAL>::fwrite
+0x1306c		external	<EXTERNAL>::g_resource_enumerate_children
+0x13070		external	<EXTERNAL>::g_bytes_unref
+0x13074		external	<EXTERNAL>::g_resource_new_from_data
+0x13078		external	<EXTERNAL>::g_file_get_contents
+0x1307c		external	<EXTERNAL>::textdomain
+0x13080		external	<EXTERNAL>::g_error_free
+0x13084		external	<EXTERNAL>::g_strfreev
+0x13088		external	<EXTERNAL>::strncmp
+0x1308c		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x13090		external	<EXTERNAL>::g_string_append
+0x13094		external	<EXTERNAL>::g_string_append_printf
+0x13098		external	<EXTERNAL>::strcmp

@@ -1,0 +1,161 @@
+address	line	status	symbol
+0x11468	1	ok	_DT_INIT
+0x11488	8	ok	<EXTERNAL>::av_get_channel_layout_string
+0x11494	15	ok	<EXTERNAL>::raise
+0x114a0	24	ok	<EXTERNAL>::__cxa_finalize
+0x114b0	31	ok	<EXTERNAL>::memcpy
+0x114bc	40	ok	<EXTERNAL>::av_sample_fmt_is_planar
+0x114c8	47	ok	<EXTERNAL>::av_frame_get_buffer
+0x114d4	54	ok	<EXTERNAL>::llrint
+0x114e0	63	ok	<EXTERNAL>::av_mallocz
+0x114ec	70	ok	<EXTERNAL>::av_get_channel_layout_nb_channels
+0x114fc	77	ok	<EXTERNAL>::av_freep
+0x11508	84	ok	<EXTERNAL>::lrintf
+0x11514	93	ok	<EXTERNAL>::av_opt_set_defaults
+0x11520	100	ok	<EXTERNAL>::av_log
+0x1152c	107	ok	<EXTERNAL>::llrintf
+0x11544	116	ok	<EXTERNAL>::sin
+0x11550	125	ok	<EXTERNAL>::av_get_bytes_per_sample
+0x1155c	132	ok	<EXTERNAL>::av_opt_set_int
+0x1156c	139	ok	<EXTERNAL>::memset
+0x11578	148	ok	<EXTERNAL>::av_get_packed_sample_fmt
+0x11584	155	ok	<EXTERNAL>::rint
+0x11590	164	ok	<EXTERNAL>::ceil
+0x1159c	173	ok	<EXTERNAL>::av_reduce
+0x115a8	180	ok	<EXTERNAL>::lrint
+0x115b4	189	ok	<EXTERNAL>::av_get_cpu_flags
+0x115c4	196	ok	<EXTERNAL>::av_free
+0x115d0	203	ok	<EXTERNAL>::av_rescale
+0x115dc	210	ok	<EXTERNAL>::abort
+0x115e8	217	ok	<EXTERNAL>::av_malloc
+0x115f4	224	ok	<EXTERNAL>::av_get_sample_fmt_name
+0x11600	231	ok	<EXTERNAL>::av_get_planar_sample_fmt
+0x1160c	238	ok	<EXTERNAL>::exp
+0x11618	247	ok	<EXTERNAL>::av_get_default_channel_layout
+0x11624	254	ok	<EXTERNAL>::cos
+0x11630	263	ok	<EXTERNAL>::av_calloc
+0x11640	270	ok	swr_alloc
+0x11660	283	ok	FUN_00011660
+0x116f6	303	ok	FUN_000116f6
+0x11748	317	ok	FUN_00011748
+0x12190	733	ok	FUN_00012190
+0x12ad8	1004	ok	FUN_00012ad8
+0x12b08	1014	ok	FUN_00012b08
+0x12b22	1022	ok	FUN_00012b22
+0x12bd2	1046	ok	FUN_00012bd2
+0x12bfe	1062	ok	swr_free
+0x12c26	1086	ok	swr_close
+0x12c28	1110	ok	swr_init
+0x132cc	1412	ok	FUN_000132cc
+0x132f0	1419	ok	FUN_000132f0
+0x1331c	1425	ok	FUN_0001331c
+0x13350	1431	ok	_FINI_0
+0x13390	1442	ok	_INIT_0
+0x13408	1448	ok	FUN_00013408
+0x13480	1491	ok	FUN_00013480
+0x1352c	1551	ok	FUN_0001352c
+0x13690	1628	ok	FUN_00013690
+0x13778	1684	ok	FUN_00013778
+0x137f0	1728	ok	FUN_000137f0
+0x13844	1760	ok	FUN_00013844
+0x138f4	1813	ok	FUN_000138f4
+0x13a1c	1885	ok	FUN_00013a1c
+0x13ad8	1936	ok	FUN_00013ad8
+0x13b8c	1995	ok	FUN_00013b8c
+0x13c1c	2050	ok	FUN_00013c1c
+0x13c9c	2098	ok	FUN_00013c9c
+0x13db8	2171	ok	FUN_00013db8
+0x13ee0	2245	ok	FUN_00013ee0
+0x13f98	2307	ok	FUN_00013f98
+0x14078	2373	ok	FUN_00014078
+0x1416c	2441	ok	FUN_0001416c
+0x14380	2484	ok	FUN_00014380
+0x144c0	2551	ok	FUN_000144c0
+0x14770	2632	ok	FUN_00014770
+0x148b0	2726	ok	FUN_000148b0
+0x149fc	2811	ok	FUN_000149fc
+0x14af0	2860	ok	FUN_00014af0
+0x14af4	2867	ok	FUN_00014af4
+0x14cf0	3029	ok	FUN_00014cf0
+0x14edc	3120	ok	FUN_00014edc
+0x1523c	3263	ok	FUN_0001523c
+0x15448	3395	ok	FUN_00015448
+0x15620	3515	ok	FUN_00015620
+0x157d4	3620	ok	FUN_000157d4
+0x15990	3723	ok	swr_get_class
+0x16120	3729	ok	swr_set_matrix
+0x161a4	3778	ok	FUN_000161a4
+0x165e4	3982	ok	FUN_000165e4
+0x16798	4071	ok	FUN_00016798
+0x167b4	4082	ok	FUN_000167b4
+0x16888	4131	ok	FUN_00016888
+0x16b5c	4300	ok	FUN_00016b5c
+0x171b8	4615	ok	FUN_000171b8
+0x172a4	4707	ok	FUN_000172a4
+0x173ec	4809	ok	FUN_000173ec
+0x174c4	4880	ok	FUN_000174c4
+0x17634	4959	ok	FUN_00017634
+0x17844	5036	ok	FUN_00017844
+0x17a14	5113	ok	FUN_00017a14
+0x17ab0	5163	ok	FUN_00017ab0
+0x17ba4	5209	ok	swresample_version
+0x17bb0	5215	ok	swresample_configuration
+0x17bbc	5223	ok	swresample_license
+0x17bc8	5229	ok	swr_set_channel_mapping
+0x17be0	5239	ok	swr_alloc_set_opts
+0x17d44	5282	ok	FUN_00017d44
+0x17ea0	5367	ok	FUN_00017ea0
+0x1845c	5715	ok	FUN_0001845c
+0x18a68	6003	ok	swr_is_initialized
+0x18a78	6009	ok	swr_convert
+0x19070	6359	ok	swr_drop_output
+0x190ac	6374	ok	swr_inject_silence
+0x191b0	6437	ok	swr_get_delay
+0x19200	6460	ok	swr_set_compensation
+0x19264	6491	ok	swr_next_pts
+0x19498	6628	ok	swr_config_frame
+0x19560	6654	ok	swr_convert_frame
+0x19700	6786	ok	FUN_00019700
+0x19706	6835	ok	FUN_00019706
+0x19994	6880	ok	FUN_00019994
+0x19ccc	6891	ok	FUN_00019ccc
+0x19d28	7014	ok	FUN_00019d28
+0x19dd4	7049	ok	FUN_00019dd4
+0x19ee8	7145	ok	_DT_FINI
+0x2f000		external	<EXTERNAL>::av_get_channel_layout_string
+0x2f004		external	<EXTERNAL>::raise
+0x2f008		external	<EXTERNAL>::__cxa_finalize
+0x2f00c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2f010		external	<EXTERNAL>::memcpy
+0x2f014		external	<EXTERNAL>::av_sample_fmt_is_planar
+0x2f018		external	<EXTERNAL>::av_frame_get_buffer
+0x2f01c		external	<EXTERNAL>::llrint
+0x2f020		external	<EXTERNAL>::av_mallocz
+0x2f024		external	<EXTERNAL>::av_get_channel_layout_nb_channels
+0x2f028		external	<EXTERNAL>::av_freep
+0x2f02c		external	<EXTERNAL>::lrintf
+0x2f030		external	<EXTERNAL>::av_opt_set_defaults
+0x2f034		external	<EXTERNAL>::av_log
+0x2f038		external	<EXTERNAL>::llrintf
+0x2f03c		external	<EXTERNAL>::__gmon_start__
+0x2f040		external	<EXTERNAL>::sin
+0x2f044		external	<EXTERNAL>::av_get_bytes_per_sample
+0x2f048		external	<EXTERNAL>::av_opt_set_int
+0x2f04c		external	<EXTERNAL>::memset
+0x2f050		external	<EXTERNAL>::av_get_packed_sample_fmt
+0x2f054		external	<EXTERNAL>::rint
+0x2f058		external	<EXTERNAL>::ceil
+0x2f05c		external	<EXTERNAL>::av_reduce
+0x2f060		external	<EXTERNAL>::lrint
+0x2f064		external	<EXTERNAL>::av_get_cpu_flags
+0x2f068		external	<EXTERNAL>::av_free
+0x2f06c		external	<EXTERNAL>::av_rescale
+0x2f070		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2f074		external	<EXTERNAL>::abort
+0x2f078		external	<EXTERNAL>::av_malloc
+0x2f07c		external	<EXTERNAL>::av_get_sample_fmt_name
+0x2f080		external	<EXTERNAL>::av_get_planar_sample_fmt
+0x2f084		external	<EXTERNAL>::exp
+0x2f088		external	<EXTERNAL>::av_get_default_channel_layout
+0x2f08c		external	<EXTERNAL>::cos
+0x2f090		external	<EXTERNAL>::av_calloc

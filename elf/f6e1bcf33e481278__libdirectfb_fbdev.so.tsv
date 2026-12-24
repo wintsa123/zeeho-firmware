@@ -1,0 +1,286 @@
+address	line	status	symbol
+0x11fa0	1	ok	_DT_INIT
+0x11fc0	8	ok	<EXTERNAL>::open
+0x11fcc	17	ok	<EXTERNAL>::mkdir
+0x11fd8	26	ok	<EXTERNAL>::dfb_layers_register
+0x11fe4	33	ok	<EXTERNAL>::mmap
+0x11ff0	42	ok	<EXTERNAL>::direct_messages_once
+0x11ffc	49	ok	fbdev_bg_release_lock
+0x12008	56	ok	<EXTERNAL>::dfb_surface_pool_leave
+0x12014	63	ok	<EXTERNAL>::direct_thread_destroy
+0x12020	70	ok	dfb_surfacemanager_adjust_heap_offset
+0x1202c	77	ok	<EXTERNAL>::__xstat
+0x12038	86	ok	<EXTERNAL>::core_arena_add_shared_field
+0x12044	93	ok	dfb_agp_initialize
+0x12050	100	ok	<EXTERNAL>::dfb_gfxcard_lock
+0x1205c	107	ok	fbdev_bg_lock
+0x12074	114	ok	<EXTERNAL>::__isoc99_sscanf
+0x12080	121	ok	<EXTERNAL>::dfb_surface_pool_destroy
+0x1208c	128	ok	<EXTERNAL>::fclose
+0x12098	137	ok	<EXTERNAL>::fgets
+0x120a4	146	ok	<EXTERNAL>::getenv
+0x120b0	155	ok	<EXTERNAL>::strcasecmp
+0x120bc	164	ok	<EXTERNAL>::fusion_ref_stat
+0x120c8	171	ok	<EXTERNAL>::direct_thread_cancel
+0x120d4	178	ok	dfb_agp_join
+0x120e0	185	ok	<EXTERNAL>::pthread_cond_wait
+0x120ec	194	ok	<EXTERNAL>::fopen
+0x120f8	203	ok	<EXTERNAL>::memset
+0x12104	212	ok	<EXTERNAL>::dfb_surface_notify_display2
+0x12110	219	ok	<EXTERNAL>::dfb_screens_at
+0x1211c	226	ok	<EXTERNAL>::direct_thread_join
+0x12128	233	ok	<EXTERNAL>::fsync
+0x12134	242	ok	<EXTERNAL>::setsid
+0x12140	251	ok	<EXTERNAL>::dfb_core_shmpool
+0x1214c	258	ok	<EXTERNAL>::fusion_is_shared
+0x12158	265	ok	<EXTERNAL>::usleep
+0x12164	274	ok	<EXTERNAL>::dfb_screen_wait_vsync
+0x12170	281	ok	<EXTERNAL>::fusion_shcalloc
+0x1217c	288	ok	<EXTERNAL>::direct_messages_error
+0x12188	295	ok	dfb_vt_detach
+0x12194	302	ok	<EXTERNAL>::dfb_core_resume
+0x121a0	309	ok	<EXTERNAL>::dfb_pixelformat_for_depth
+0x121ac	316	ok	<EXTERNAL>::direct_try_open
+0x121b8	323	ok	<EXTERNAL>::direct_util_recursive_pthread_mutex_init
+0x121c4	330	ok	<EXTERNAL>::write
+0x121e0	339	ok	<EXTERNAL>::direct_thread_create
+0x121ec	346	ok	<EXTERNAL>::tcgetattr
+0x12208	355	ok	<EXTERNAL>::tcflush
+0x12224	364	ok	<EXTERNAL>::dfb_gfxcard_memory_length
+0x12230	371	ok	<EXTERNAL>::dfb_screens_register
+0x1223c	378	ok	<EXTERNAL>::dfb_pixelformat_name
+0x12248	385	ok	<EXTERNAL>::ioctl
+0x12254	394	ok	dfb_vt_shutdown
+0x12260	401	ok	<EXTERNAL>::pthread_mutex_lock
+0x1226c	410	ok	<EXTERNAL>::dfb_gfxcard_unlock
+0x12278	417	ok	<EXTERNAL>::strlen
+0x12284	426	ok	<EXTERNAL>::direct_signals_block_all
+0x12290	433	ok	<EXTERNAL>::dfb_core_get_part
+0x1229c	440	ok	<EXTERNAL>::memcpy
+0x122a8	449	ok	<EXTERNAL>::dfb_core_is_master
+0x122b4	456	ok	<EXTERNAL>::pthread_cond_signal
+0x122c0	465	ok	<EXTERNAL>::dfb_surface_pool_join
+0x122d0	472	ok	<EXTERNAL>::direct_messages_perror
+0x122dc	479	ok	<EXTERNAL>::direct_pagesize
+0x122f8	486	ok	dfb_agp_leave
+0x12304	493	ok	<EXTERNAL>::pthread_cond_destroy
+0x12310	502	ok	<EXTERNAL>::pthread_mutex_destroy
+0x1231c	511	ok	<EXTERNAL>::printf
+0x12328	520	ok	dfb_vt_initialize
+0x12334	527	ok	<EXTERNAL>::raise
+0x12340	536	ok	<EXTERNAL>::direct_calloc
+0x1234c	543	ok	<EXTERNAL>::direct_messages_warn
+0x12358	550	ok	dfb_vt_leave
+0x12364	557	ok	<EXTERNAL>::strstr
+0x12370	566	ok	<EXTERNAL>::select
+0x1237c	575	ok	<EXTERNAL>::close
+0x12388	584	ok	dfb_surfacemanager_destroy
+0x12394	591	ok	<EXTERNAL>::dfb_core_suspend
+0x123a4	598	ok	<EXTERNAL>::errno2result
+0x123b0	605	ok	<EXTERNAL>::dfb_core_world
+0x123bc	612	ok	<EXTERNAL>::direct_messages_bug
+0x123c8	619	ok	<EXTERNAL>::sigaction
+0x123d4	628	ok	<EXTERNAL>::dfb_gfxcard_after_set_var
+0x123e0	635	ok	dfb_agp_shutdown
+0x123ec	642	ok	<EXTERNAL>::sigfillset
+0x123f8	651	ok	<EXTERNAL>::dfb_core_shmpool_data
+0x12404	658	ok	<EXTERNAL>::core_arena_get_shared_field
+0x12410	665	ok	<EXTERNAL>::tcsetattr
+0x1241c	674	ok	<EXTERNAL>::getpid
+0x12428	683	ok	<EXTERNAL>::fusion_call_execute
+0x12438	690	ok	dfb_surfacemanager_allocate
+0x12444	697	ok	dfb_vt_join
+0x12450	704	ok	<EXTERNAL>::readlink
+0x1245c	713	ok	dfb_surfacemanager_create
+0x12468	720	ok	<EXTERNAL>::dfb_surface_pool_initialize
+0x12474	727	ok	fbdev_bg_get_lock
+0x12480	734	ok	<EXTERNAL>::munmap
+0x1248c	743	ok	<EXTERNAL>::__fxstat
+0x12498	752	ok	<EXTERNAL>::fusion_call_init
+0x124a4	759	ok	<EXTERNAL>::pread
+0x124b0	768	ok	<EXTERNAL>::snprintf
+0x124bc	777	ok	<EXTERNAL>::dfb_gfxcard_calc_buffer_size
+0x124c8	784	ok	<EXTERNAL>::direct_thread_testcancel
+0x124d4	791	ok	<EXTERNAL>::fcntl
+0x124e0	800	ok	<EXTERNAL>::pthread_cond_init
+0x124ec	809	ok	<EXTERNAL>::strncmp
+0x124fc	818	ok	<EXTERNAL>::fusion_shfree
+0x12508	825	ok	<EXTERNAL>::dfb_surface_flip
+0x12514	832	ok	<EXTERNAL>::fusion_shmalloc
+0x12520	839	ok	<EXTERNAL>::strcmp
+0x1252c	848	ok	<EXTERNAL>::__errno_location
+0x12538	857	ok	<EXTERNAL>::fusion_call_destroy
+0x12544	864	ok	<EXTERNAL>::basename
+0x12550	873	ok	<EXTERNAL>::direct_messages_info
+0x1255c	880	ok	<EXTERNAL>::__cxa_finalize
+0x12568	887	ok	<EXTERNAL>::sprintf
+0x12574	896	ok	<EXTERNAL>::direct_page_align
+0x12580	903	ok	<EXTERNAL>::direct_free
+0x1258c	910	ok	dfb_surfacemanager_deallocate
+0x12598	917	ok	directfb_fbdev
+0x125c8	924	ok	FUN_000125c8
+0x125ec	931	ok	FUN_000125ec
+0x12618	937	ok	FUN_00012618
+0x1264c	943	ok	_FINI_0
+0x1268c	954	ok	_INIT_0
+0x126a0	960	ok	FUN_000126a0
+0x126f4	979	ok	FUN_000126f4
+0x1274c	998	ok	FUN_0001274c
+0x127bc	1023	ok	FUN_000127bc
+0x12818	1042	ok	FUN_00012818
+0x1286c	1061	ok	dfb_agp_initialize
+0x12dfc	1316	ok	dfb_agp_join
+0x12f90	1382	ok	dfb_agp_shutdown
+0x13010	1407	ok	dfb_agp_leave
+0x131e0	1426	ok	FUN_000131e0
+0x13244	1469	ok	FUN_00013244
+0x136e8	1806	ok	FUN_000136e8
+0x1375c	1830	ok	FUN_0001375c
+0x13818	1863	ok	FUN_00013818
+0x13878	1880	ok	FUN_00013878
+0x13a38	1967	ok	FUN_00013a38
+0x13b8c	2008	ok	FUN_00013b8c
+0x13ca0	2059	ok	FUN_00013ca0
+0x14028	2101	ok	FUN_00014028
+0x141a8	2184	ok	FUN_000141a8
+0x143e4	2243	ok	FUN_000143e4
+0x14484	2280	ok	FUN_00014484
+0x145d4	2359	ok	FUN_000145d4
+0x14f5c	2796	ok	FUN_00014f5c
+0x14fb0	2819	ok	FUN_00014fb0
+0x15438	3024	ok	FUN_00015438
+0x156c8	3120	ok	fbdev_bg_lock
+0x157d4	3157	ok	fbdev_bg_get_lock
+0x15834	3176	ok	FUN_00015834
+0x15cf8	3371	ok	fbdev_bg_release_lock
+0x15d40	3384	ok	FUN_00015d40
+0x15f34	3438	ok	FUN_00015f34
+0x1605c	3478	ok	dfb_surfacemanager_create
+0x160f0	3511	ok	dfb_surfacemanager_destroy
+0x16114	3530	ok	dfb_surfacemanager_adjust_heap_offset
+0x161ac	3563	ok	dfb_surfacemanager_allocate
+0x16334	3665	ok	dfb_surfacemanager_displace
+0x1654c	3847	ok	dfb_surfacemanager_deallocate
+0x165f8	3896	ok	FUN_000165f8
+0x16860	3926	ok	FUN_00016860
+0x16d9c	4148	ok	FUN_00016d9c
+0x16e5c	4199	ok	FUN_00016e5c
+0x16eb8	4220	ok	dfb_vt_initialize
+0x17240	4362	ok	dfb_vt_shutdown
+0x175e8	4484	ok	dfb_vt_leave
+0x175ec	4490	ok	dfb_vt_detach
+0x176c0	4544	ok	dfb_vt_join
+0x176cc	4551	ok	dfb_vt_switch
+0x17728	4568	ok	FUN_00017728
+0x17984	4594	ok	FUN_00017984
+0x179a0	4605	ok	FUN_000179a0
+0x179a6	4654	ok	FUN_000179a6
+0x17c34	4699	ok	FUN_00017c34
+0x17c5c	4710	ok	_DT_FINI
+0x2b000		external	<EXTERNAL>::open
+0x2b004		external	<EXTERNAL>::mkdir
+0x2b008		external	<EXTERNAL>::dfb_layers_register
+0x2b00c		external	<EXTERNAL>::mmap
+0x2b010		external	<EXTERNAL>::direct_messages_once
+0x2b014		external	<EXTERNAL>::dfb_surface_pool_leave
+0x2b018		external	<EXTERNAL>::direct_thread_destroy
+0x2b01c		external	<EXTERNAL>::__xstat
+0x2b020		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2b024		external	<EXTERNAL>::core_arena_add_shared_field
+0x2b028		external	<EXTERNAL>::dfb_gfxcard_lock
+0x2b02c		external	<EXTERNAL>::__gmon_start__
+0x2b030		external	<EXTERNAL>::__isoc99_sscanf
+0x2b034		external	<EXTERNAL>::dfb_surface_pool_destroy
+0x2b038		external	<EXTERNAL>::fclose
+0x2b03c		external	<EXTERNAL>::fgets
+0x2b040		external	<EXTERNAL>::getenv
+0x2b044		external	<EXTERNAL>::strcasecmp
+0x2b048		external	<EXTERNAL>::fusion_ref_stat
+0x2b04c		external	<EXTERNAL>::direct_thread_cancel
+0x2b050		external	<EXTERNAL>::pthread_cond_wait
+0x2b054		external	<EXTERNAL>::fopen
+0x2b058		external	<EXTERNAL>::memset
+0x2b05c		external	<EXTERNAL>::dfb_surface_notify_display2
+0x2b060		external	<EXTERNAL>::dfb_screens_at
+0x2b064		external	<EXTERNAL>::direct_thread_join
+0x2b068		external	<EXTERNAL>::fsync
+0x2b06c		external	<EXTERNAL>::setsid
+0x2b070		external	<EXTERNAL>::dfb_core_shmpool
+0x2b074		external	<EXTERNAL>::fusion_is_shared
+0x2b078		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2b07c		external	<EXTERNAL>::usleep
+0x2b080		external	<EXTERNAL>::dfb_screen_wait_vsync
+0x2b084		external	<EXTERNAL>::fusion_shcalloc
+0x2b088		external	<EXTERNAL>::direct_messages_error
+0x2b08c		external	<EXTERNAL>::dfb_core_resume
+0x2b090		external	<EXTERNAL>::dfb_pixelformat_for_depth
+0x2b094		external	<EXTERNAL>::direct_try_open
+0x2b098		external	<EXTERNAL>::direct_util_recursive_pthread_mutex_init
+0x2b09c		external	<EXTERNAL>::write
+0x2b0a0		external	<EXTERNAL>::direct_modules_register
+0x2b0a4		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2b0a8		external	<EXTERNAL>::direct_thread_create
+0x2b0ac		external	<EXTERNAL>::tcgetattr
+0x2b0b0		external	<EXTERNAL>::pthread_mutex_unlock
+0x2b0b4		external	<EXTERNAL>::tcflush
+0x2b0b8		external	<EXTERNAL>::dfb_gfxcard_memory_length
+0x2b0bc		external	<EXTERNAL>::dfb_screens_register
+0x2b0c0		external	<EXTERNAL>::dfb_pixelformat_name
+0x2b0c4		external	<EXTERNAL>::ioctl
+0x2b0c8		external	<EXTERNAL>::pthread_mutex_lock
+0x2b0cc		external	<EXTERNAL>::dfb_gfxcard_unlock
+0x2b0d0		external	<EXTERNAL>::strlen
+0x2b0d4		external	<EXTERNAL>::direct_signals_block_all
+0x2b0d8		external	<EXTERNAL>::dfb_core_get_part
+0x2b0dc		external	<EXTERNAL>::memcpy
+0x2b0e0		external	<EXTERNAL>::dfb_core_is_master
+0x2b0e4		external	<EXTERNAL>::pthread_cond_signal
+0x2b0e8		external	<EXTERNAL>::dfb_surface_pool_join
+0x2b0ec		external	<EXTERNAL>::direct_messages_perror
+0x2b0f0		external	<EXTERNAL>::direct_pagesize
+0x2b0f4		external	<EXTERNAL>::pthread_cond_destroy
+0x2b0f8		external	<EXTERNAL>::pthread_mutex_destroy
+0x2b0fc		external	<EXTERNAL>::printf
+0x2b100		external	<EXTERNAL>::raise
+0x2b104		external	<EXTERNAL>::direct_calloc
+0x2b108		external	<EXTERNAL>::direct_messages_warn
+0x2b10c		external	<EXTERNAL>::strstr
+0x2b110		external	<EXTERNAL>::select
+0x2b114		external	<EXTERNAL>::close
+0x2b118		external	<EXTERNAL>::dfb_core_suspend
+0x2b11c		external	<EXTERNAL>::errno2result
+0x2b120		external	<EXTERNAL>::dfb_core_world
+0x2b124		external	<EXTERNAL>::direct_messages_bug
+0x2b128		external	<EXTERNAL>::sigaction
+0x2b12c		external	<EXTERNAL>::dfb_gfxcard_after_set_var
+0x2b134		external	<EXTERNAL>::sigfillset
+0x2b138		external	<EXTERNAL>::dfb_core_shmpool_data
+0x2b13c		external	<EXTERNAL>::core_arena_get_shared_field
+0x2b140		external	<EXTERNAL>::tcsetattr
+0x2b144		external	<EXTERNAL>::getpid
+0x2b148		external	<EXTERNAL>::fusion_call_execute
+0x2b14c		external	<EXTERNAL>::readlink
+0x2b150		external	<EXTERNAL>::dfb_surface_pool_initialize
+0x2b154		external	<EXTERNAL>::munmap
+0x2b158		external	<EXTERNAL>::__fxstat
+0x2b160		external	<EXTERNAL>::fusion_call_init
+0x2b164		external	<EXTERNAL>::pread
+0x2b168		external	<EXTERNAL>::snprintf
+0x2b16c		external	<EXTERNAL>::dfb_gfxcard_calc_buffer_size
+0x2b170		external	<EXTERNAL>::direct_thread_testcancel
+0x2b174		external	<EXTERNAL>::fcntl
+0x2b178		external	<EXTERNAL>::pthread_cond_init
+0x2b180		external	<EXTERNAL>::strncmp
+0x2b184		external	<EXTERNAL>::fusion_shfree
+0x2b188		external	<EXTERNAL>::dfb_surface_flip
+0x2b18c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x2b190		external	<EXTERNAL>::fusion_shmalloc
+0x2b194		external	<EXTERNAL>::strcmp
+0x2b198		external	<EXTERNAL>::__errno_location
+0x2b19c		external	<EXTERNAL>::fusion_call_destroy
+0x2b1a0		external	<EXTERNAL>::basename
+0x2b1a4		external	<EXTERNAL>::direct_messages_info
+0x2b1ac		external	<EXTERNAL>::__cxa_finalize
+0x2b1b0		external	<EXTERNAL>::sprintf
+0x2b1b4		external	<EXTERNAL>::direct_page_align
+0x2b1b8		external	<EXTERNAL>::direct_free

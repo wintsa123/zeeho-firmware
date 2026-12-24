@@ -1,0 +1,327 @@
+address	line	status	symbol
+0x9d54	1	ok	_init
+0x9d74	10	ok	<EXTERNAL>::g_build_filename
+0x9d80	17	ok	<EXTERNAL>::raise
+0x9d8c	26	ok	<EXTERNAL>::g_variant_parse
+0x9d98	33	ok	<EXTERNAL>::g_variant_type_checked_
+0x9da4	40	ok	<EXTERNAL>::g_variant_new_variant
+0x9db0	47	ok	<EXTERNAL>::g_variant_byteswap
+0x9dbc	54	ok	<EXTERNAL>::g_option_context_add_main_entries
+0x9dc8	61	ok	<EXTERNAL>::g_dir_open
+0x9dd4	68	ok	<EXTERNAL>::g_variant_builder_add_value
+0x9de0	75	ok	<EXTERNAL>::strcmp
+0x9dec	84	ok	<EXTERNAL>::g_string_new
+0x9df8	91	ok	<EXTERNAL>::g_malloc
+0x9e04	98	ok	<EXTERNAL>::g_free
+0x9e10	105	ok	<EXTERNAL>::g_option_context_free
+0x9e1c	112	ok	<EXTERNAL>::g_variant_new_from_data
+0x9e28	119	ok	<EXTERNAL>::g_hash_table_remove
+0x9e34	126	ok	<EXTERNAL>::g_file_get_contents
+0x9e40	133	ok	<EXTERNAL>::g_variant_type_free
+0x9e4c	140	ok	<EXTERNAL>::g_variant_unref
+0x9e58	147	ok	<EXTERNAL>::g_unlink
+0x9e64	154	ok	<EXTERNAL>::g_str_equal
+0x9e70	161	ok	<EXTERNAL>::g_variant_builder_end
+0x9e7c	168	ok	<EXTERNAL>::g_key_file_new
+0x9e88	175	ok	<EXTERNAL>::memcpy
+0x9e94	184	ok	<EXTERNAL>::g_slist_free
+0x9ea0	191	ok	<EXTERNAL>::g_printerr
+0x9eac	198	ok	<EXTERNAL>::g_markup_parse_context_free
+0x9eb8	205	ok	<EXTERNAL>::g_hash_table_lookup
+0x9ec4	212	ok	<EXTERNAL>::g_variant_type_dup_string
+0x9ed0	219	ok	<EXTERNAL>::g_markup_parse_context_get_element
+0x9edc	226	ok	<EXTERNAL>::g_option_context_set_summary
+0x9ee8	233	ok	<EXTERNAL>::g_variant_get_normal_form
+0x9ef4	240	ok	<EXTERNAL>::g_variant_compare
+0x9f00	247	ok	<EXTERNAL>::g_set_error
+0x9f0c	254	ok	<EXTERNAL>::textdomain
+0x9f18	261	ok	<EXTERNAL>::g_string_prepend_len
+0x9f24	268	ok	<EXTERNAL>::g_assertion_message_expr
+0x9f30	275	ok	<EXTERNAL>::g_variant_builder_add
+0x9f3c	282	ok	<EXTERNAL>::g_return_if_fail_warning
+0x9f48	289	ok	<EXTERNAL>::g_str_has_suffix
+0x9f54	296	ok	<EXTERNAL>::g_markup_error_quark
+0x9f60	303	ok	<EXTERNAL>::g_queue_push_tail
+0x9f6c	310	ok	<EXTERNAL>::g_strconcat
+0x9f78	317	ok	<EXTERNAL>::g_option_context_set_translation_domain
+0x9f84	324	ok	<EXTERNAL>::g_markup_parse_context_end_parse
+0x9f90	331	ok	<EXTERNAL>::bind_textdomain_codeset
+0x9f9c	338	ok	<EXTERNAL>::g_string_free
+0x9fa8	345	ok	<EXTERNAL>::g_slist_prepend
+0x9fb4	352	ok	<EXTERNAL>::g_variant_builder_init
+0x9fc0	359	ok	<EXTERNAL>::g_markup_parse_context_new
+0x9fcc	366	ok	<EXTERNAL>::g_variant_ref_sink
+0x9fd8	373	ok	<EXTERNAL>::g_ptr_array_add
+0x9fe4	380	ok	<EXTERNAL>::__libc_start_main
+0x9ff0	387	ok	<EXTERNAL>::g_variant_type_equal
+0x9ffc	394	ok	<EXTERNAL>::g_ptr_array_new
+0xa008	401	ok	<EXTERNAL>::g_variant_type_copy
+0xa014	408	ok	<EXTERNAL>::g_hash_table_new_full
+0xa02c	415	ok	<EXTERNAL>::g_markup_parse_context_get_element_stack
+0xa038	422	ok	<EXTERNAL>::g_file_set_contents
+0xa044	429	ok	<EXTERNAL>::gettext
+0xa050	436	ok	<EXTERNAL>::g_hash_table_size
+0xa05c	443	ok	<EXTERNAL>::g_ptr_array_sort
+0xa068	450	ok	<EXTERNAL>::strlen
+0xa074	459	ok	<EXTERNAL>::fprintf
+0xa080	468	ok	<EXTERNAL>::g_key_file_load_from_file
+0xa08c	475	ok	<EXTERNAL>::g_ascii_strtoll
+0xa098	482	ok	<EXTERNAL>::g_string_truncate
+0xa0a4	489	ok	<EXTERNAL>::g_key_file_get_value
+0xa0b0	496	ok	<EXTERNAL>::g_variant_type_string_is_valid
+0xa0bc	503	ok	<EXTERNAL>::memset
+0xa0c8	512	ok	<EXTERNAL>::g_variant_type_is_array
+0xa0d4	519	ok	<EXTERNAL>::g_hash_table_insert
+0xa0e0	526	ok	<EXTERNAL>::g_strfreev
+0xa0ec	533	ok	<EXTERNAL>::g_markup_collect_attributes
+0xa0f8	540	ok	<EXTERNAL>::g_hash_table_unref
+0xa104	547	ok	<EXTERNAL>::g_queue_new
+0xa110	554	ok	<EXTERNAL>::g_key_file_free
+0xa11c	561	ok	<EXTERNAL>::memchr
+0xa128	570	ok	<EXTERNAL>::g_variant_new_string
+0xa134	577	ok	<EXTERNAL>::g_queue_free
+0xa140	584	ok	<EXTERNAL>::g_hash_table_ref
+0xa14c	591	ok	<EXTERNAL>::g_queue_is_empty
+0xa158	598	ok	<EXTERNAL>::g_variant_ref
+0xa164	605	ok	<EXTERNAL>::g_variant_classify
+0xa170	612	ok	<EXTERNAL>::g_variant_iter_next_value
+0xa17c	619	ok	<EXTERNAL>::g_option_context_parse
+0xa188	626	ok	<EXTERNAL>::g_str_hash
+0xa194	633	ok	<EXTERNAL>::g_key_file_get_keys
+0xa1a0	640	ok	<EXTERNAL>::setlocale
+0xa1ac	649	ok	<EXTERNAL>::g_malloc0_n
+0xa1b8	656	ok	<EXTERNAL>::g_variant_get_size
+0xa1c4	663	ok	<EXTERNAL>::g_key_file_get_groups
+0xa1d0	670	ok	<EXTERNAL>::g_str_has_prefix
+0xa1dc	677	ok	<EXTERNAL>::g_option_context_new
+0xa1e8	684	ok	<EXTERNAL>::g_slice_alloc0
+0xa1f4	691	ok	<EXTERNAL>::g_variant_type_element
+0xa200	698	ok	<EXTERNAL>::g_variant_type_is_maybe
+0xa20c	705	ok	<EXTERNAL>::g_clear_error
+0xa218	712	ok	<EXTERNAL>::g_markup_parse_context_parse
+0xa224	719	ok	<EXTERNAL>::g_dir_read_name
+0xa230	726	ok	<EXTERNAL>::g_strdup
+0xa23c	733	ok	<EXTERNAL>::g_variant_type_new
+0xa248	740	ok	<EXTERNAL>::g_variant_store
+0xa254	747	ok	<EXTERNAL>::g_slice_free1
+0xa260	754	ok	<EXTERNAL>::g_ptr_array_free
+0xa26c	761	ok	<EXTERNAL>::bindtextdomain
+0xa278	768	ok	<EXTERNAL>::g_set_error_literal
+0xa284	775	ok	<EXTERNAL>::g_variant_get_string
+0xa290	782	ok	<EXTERNAL>::g_string_erase
+0xa29c	789	ok	<EXTERNAL>::g_hash_table_foreach
+0xa2a8	796	ok	<EXTERNAL>::g_queue_pop_head
+0xa2b4	803	ok	<EXTERNAL>::g_variant_iter_init
+0xa2c0	810	ok	<EXTERNAL>::abort
+0xa2cc	817	ok	<EXTERNAL>::g_slice_alloc
+0xa2d8	824	ok	<EXTERNAL>::g_string_append_len
+0xa2e4	831	ok	<EXTERNAL>::g_string_new_len
+0xa2f0	838	ok	entry
+0xa32c	846	ok	FUN_0000a32c
+0xa350	853	ok	FUN_0000a350
+0xa3c8	859	ok	_FINI_0
+0xa3f0	870	ok	_INIT_0
+0xa424	876	ok	FUN_0000a424
+0xa450	882	ok	FUN_0000a450
+0xa474	888	ok	FUN_0000a474
+0xa4a4	894	ok	FUN_0000a4a4
+0xa520	908	ok	FUN_0000a520
+0xa594	922	ok	FUN_0000a594
+0xa608	935	ok	FUN_0000a608
+0xa684	951	ok	FUN_0000a684
+0xa6cc	963	ok	FUN_0000a6cc
+0xa754	981	ok	FUN_0000a754
+0xa7dc	999	ok	FUN_0000a7dc
+0xa944	1033	ok	FUN_0000a944
+0xa9a0	1046	ok	FUN_0000a9a0
+0xa9d4	1054	ok	FUN_0000a9d4
+0xaa6c	1067	ok	FUN_0000aa6c
+0xaaac	1081	ok	FUN_0000aaac
+0xabe4	1115	ok	FUN_0000abe4
+0xac90	1139	ok	FUN_0000ac90
+0xad94	1166	ok	FUN_0000ad94
+0xb014	1208	ok	FUN_0000b014
+0xb4b0	1323	ok	FUN_0000b4b0
+0xb50c	1338	ok	FUN_0000b50c
+0xb78c	1400	ok	FUN_0000b78c
+0xb820	1417	ok	FUN_0000b820
+0xb8dc	1446	ok	FUN_0000b8dc
+0xb9f0	1471	ok	FUN_0000b9f0
+0xba70	1488	ok	FUN_0000ba70
+0xbb34	1507	ok	FUN_0000bb34
+0xbb80	1516	ok	FUN_0000bb80
+0xbbf4	1528	ok	FUN_0000bbf4
+0xbc58	1543	ok	FUN_0000bc58
+0xbcd0	1558	ok	FUN_0000bcd0
+0xbde8	1582	ok	FUN_0000bde8
+0xbe58	1600	ok	FUN_0000be58
+0xbf10	1620	ok	FUN_0000bf10
+0xbfa4	1637	ok	FUN_0000bfa4
+0xbffc	1646	ok	FUN_0000bffc
+0xc0ec	1668	ok	FUN_0000c0ec
+0xc12c	1676	ok	FUN_0000c12c
+0xc17c	1689	ok	FUN_0000c17c
+0xc3fc	1759	ok	FUN_0000c3fc
+0xc48c	1781	ok	FUN_0000c48c
+0xc560	1805	ok	FUN_0000c560
+0xc674	1830	ok	FUN_0000c674
+0xc6bc	1842	ok	FUN_0000c6bc
+0xc7c8	1876	ok	FUN_0000c7c8
+0xc984	1925	ok	FUN_0000c984
+0xcc28	1993	ok	FUN_0000cc28
+0xcd78	2033	ok	FUN_0000cd78
+0xcdfc	2047	ok	FUN_0000cdfc
+0xcf28	2084	ok	FUN_0000cf28
+0xcfb8	2102	ok	FUN_0000cfb8
+0xd014	2117	ok	FUN_0000d014
+0xd0b4	2138	ok	FUN_0000d0b4
+0xd258	2185	ok	FUN_0000d258
+0xd2a8	2197	ok	FUN_0000d2a8
+0xd2f8	2212	ok	FUN_0000d2f8
+0xd67c	2292	ok	FUN_0000d67c
+0xd7a0	2321	ok	FUN_0000d7a0
+0xda7c	2384	ok	FUN_0000da7c
+0xdb54	2407	ok	FUN_0000db54
+0xdba4	2416	ok	FUN_0000dba4
+0xdc78	2442	ok	FUN_0000dc78
+0xe044	2545	ok	FUN_0000e044
+0xe200	2592	ok	FUN_0000e200
+0xe244	2600	ok	FUN_0000e244
+0xe314	2627	ok	FUN_0000e314
+0xe79c	2734	ok	FUN_0000e79c
+0xe8d8	2775	ok	FUN_0000e8d8
+0xf3d4	3026	ok	FUN_0000f3d4
+0xf43c	3041	ok	FUN_0000f43c
+0xf468	3048	ok	FUN_0000f468
+0xf69c	3107	ok	FUN_0000f69c
+0xf794	3132	ok	FUN_0000f794
+0xf7e8	3144	ok	FUN_0000f7e8
+0xf8d0	3164	ok	FUN_0000f8d0
+0xfa50	3202	ok	FUN_0000fa50
+0xfad0	3217	ok	FUN_0000fad0
+0xfeec	3323	ok	FUN_0000feec
+0xff70	3342	ok	FUN_0000ff70
+0x105e4	3509	ok	FUN_000105e4
+0x10b48	3679	ok	FUN_00010b48
+0x10d34	3876	ok	FUN_00010d34
+0x10d64	3887	ok	FUN_00010d64
+0x10dcc	3904	ok	_fini
+0x1b000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x1b004		external	<EXTERNAL>::g_build_filename
+0x1b008		external	<EXTERNAL>::raise
+0x1b00c		external	<EXTERNAL>::g_variant_parse
+0x1b010		external	<EXTERNAL>::g_variant_type_checked_
+0x1b014		external	<EXTERNAL>::g_variant_new_variant
+0x1b018		external	<EXTERNAL>::g_variant_byteswap
+0x1b01c		external	<EXTERNAL>::g_option_context_add_main_entries
+0x1b020		external	<EXTERNAL>::g_dir_open
+0x1b024		external	<EXTERNAL>::g_variant_builder_add_value
+0x1b028		external	<EXTERNAL>::strcmp
+0x1b02c		external	<EXTERNAL>::g_string_new
+0x1b030		external	<EXTERNAL>::g_malloc
+0x1b038		external	<EXTERNAL>::g_free
+0x1b03c		external	<EXTERNAL>::g_option_context_free
+0x1b040		external	<EXTERNAL>::g_variant_new_from_data
+0x1b044		external	<EXTERNAL>::g_hash_table_remove
+0x1b048		external	<EXTERNAL>::g_file_get_contents
+0x1b04c		external	<EXTERNAL>::g_variant_type_free
+0x1b050		external	<EXTERNAL>::g_variant_unref
+0x1b054		external	<EXTERNAL>::g_unlink
+0x1b058		external	<EXTERNAL>::g_str_equal
+0x1b05c		external	<EXTERNAL>::g_variant_builder_end
+0x1b060		external	<EXTERNAL>::g_key_file_new
+0x1b064		external	<EXTERNAL>::memcpy
+0x1b068		external	<EXTERNAL>::g_slist_free
+0x1b06c		external	<EXTERNAL>::g_printerr
+0x1b070		external	<EXTERNAL>::g_markup_parse_context_free
+0x1b074		external	<EXTERNAL>::g_hash_table_lookup
+0x1b078		external	<EXTERNAL>::g_variant_type_dup_string
+0x1b07c		external	<EXTERNAL>::g_markup_parse_context_get_element
+0x1b080		external	<EXTERNAL>::g_option_context_set_summary
+0x1b084		external	<EXTERNAL>::g_variant_get_normal_form
+0x1b088		external	<EXTERNAL>::g_variant_compare
+0x1b08c		external	<EXTERNAL>::g_set_error
+0x1b090		external	<EXTERNAL>::textdomain
+0x1b094		external	<EXTERNAL>::g_string_prepend_len
+0x1b098		external	<EXTERNAL>::g_assertion_message_expr
+0x1b09c		external	<EXTERNAL>::g_variant_builder_add
+0x1b0a0		external	<EXTERNAL>::g_return_if_fail_warning
+0x1b0a4		external	<EXTERNAL>::g_str_has_suffix
+0x1b0a8		external	<EXTERNAL>::g_markup_error_quark
+0x1b0ac		external	<EXTERNAL>::g_queue_push_tail
+0x1b0b0		external	<EXTERNAL>::g_strconcat
+0x1b0b4		external	<EXTERNAL>::g_option_context_set_translation_domain
+0x1b0b8		external	<EXTERNAL>::g_markup_parse_context_end_parse
+0x1b0bc		external	<EXTERNAL>::bind_textdomain_codeset
+0x1b0c0		external	<EXTERNAL>::g_string_free
+0x1b0c4		external	<EXTERNAL>::g_slist_prepend
+0x1b0c8		external	<EXTERNAL>::g_variant_builder_init
+0x1b0cc		external	<EXTERNAL>::g_markup_parse_context_new
+0x1b0d0		external	<EXTERNAL>::g_variant_ref_sink
+0x1b0d4		external	<EXTERNAL>::g_ptr_array_add
+0x1b0d8		external	<EXTERNAL>::__libc_start_main
+0x1b0dc		external	<EXTERNAL>::g_variant_type_equal
+0x1b0e0		external	<EXTERNAL>::g_ptr_array_new
+0x1b0e4		external	<EXTERNAL>::g_variant_type_copy
+0x1b0e8		external	<EXTERNAL>::g_hash_table_new_full
+0x1b0ec		external	<EXTERNAL>::__gmon_start__
+0x1b0f0		external	<EXTERNAL>::g_markup_parse_context_get_element_stack
+0x1b0f4		external	<EXTERNAL>::g_file_set_contents
+0x1b0f8		external	<EXTERNAL>::gettext
+0x1b0fc		external	<EXTERNAL>::g_hash_table_size
+0x1b100		external	<EXTERNAL>::g_ptr_array_sort
+0x1b104		external	<EXTERNAL>::strlen
+0x1b108		external	<EXTERNAL>::fprintf
+0x1b10c		external	<EXTERNAL>::g_key_file_load_from_file
+0x1b110		external	<EXTERNAL>::g_ascii_strtoll
+0x1b114		external	<EXTERNAL>::g_string_truncate
+0x1b118		external	<EXTERNAL>::g_key_file_get_value
+0x1b11c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x1b120		external	<EXTERNAL>::g_variant_type_string_is_valid
+0x1b124		external	<EXTERNAL>::memset
+0x1b128		external	<EXTERNAL>::g_variant_type_is_array
+0x1b12c		external	<EXTERNAL>::g_hash_table_insert
+0x1b130		external	<EXTERNAL>::g_strfreev
+0x1b134		external	<EXTERNAL>::g_markup_collect_attributes
+0x1b138		external	<EXTERNAL>::g_hash_table_unref
+0x1b13c		external	<EXTERNAL>::g_queue_new
+0x1b140		external	<EXTERNAL>::g_key_file_free
+0x1b144		external	<EXTERNAL>::memchr
+0x1b148		external	<EXTERNAL>::g_variant_new_string
+0x1b14c		external	<EXTERNAL>::g_queue_free
+0x1b150		external	<EXTERNAL>::g_hash_table_ref
+0x1b154		external	<EXTERNAL>::g_queue_is_empty
+0x1b158		external	<EXTERNAL>::g_variant_ref
+0x1b15c		external	<EXTERNAL>::g_variant_classify
+0x1b160		external	<EXTERNAL>::g_variant_iter_next_value
+0x1b164		external	<EXTERNAL>::g_option_context_parse
+0x1b168		external	<EXTERNAL>::g_str_hash
+0x1b16c		external	<EXTERNAL>::g_key_file_get_keys
+0x1b170		external	<EXTERNAL>::setlocale
+0x1b174		external	<EXTERNAL>::g_malloc0_n
+0x1b178		external	<EXTERNAL>::g_variant_get_size
+0x1b17c		external	<EXTERNAL>::g_key_file_get_groups
+0x1b180		external	<EXTERNAL>::g_str_has_prefix
+0x1b184		external	<EXTERNAL>::g_option_context_new
+0x1b188		external	<EXTERNAL>::g_slice_alloc0
+0x1b18c		external	<EXTERNAL>::g_variant_type_element
+0x1b194		external	<EXTERNAL>::g_variant_type_is_maybe
+0x1b198		external	<EXTERNAL>::g_clear_error
+0x1b19c		external	<EXTERNAL>::g_markup_parse_context_parse
+0x1b1a0		external	<EXTERNAL>::g_dir_read_name
+0x1b1a4		external	<EXTERNAL>::g_strdup
+0x1b1a8		external	<EXTERNAL>::g_variant_type_new
+0x1b1ac		external	<EXTERNAL>::g_variant_store
+0x1b1b0		external	<EXTERNAL>::g_slice_free1
+0x1b1b4		external	<EXTERNAL>::g_ptr_array_free
+0x1b1b8		external	<EXTERNAL>::bindtextdomain
+0x1b1c0		external	<EXTERNAL>::g_set_error_literal
+0x1b1c4		external	<EXTERNAL>::g_variant_get_string
+0x1b1c8		external	<EXTERNAL>::g_string_erase
+0x1b1cc		external	<EXTERNAL>::g_hash_table_foreach
+0x1b1d0		external	<EXTERNAL>::g_queue_pop_head
+0x1b1d4		external	<EXTERNAL>::g_variant_iter_init
+0x1b1d8		external	<EXTERNAL>::abort
+0x1b1dc		external	<EXTERNAL>::g_slice_alloc
+0x1b1e0		external	<EXTERNAL>::g_string_append_len
+0x1b1e4		external	<EXTERNAL>::g_string_new_len

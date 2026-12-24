@@ -1,0 +1,149 @@
+address	line	status	symbol
+0x1128c	1	ok	_DT_INIT
+0x112ac	8	ok	<EXTERNAL>::strerror
+0x112b8	17	ok	<EXTERNAL>::__sigsetjmp
+0x112c4	24	ok	<EXTERNAL>::pthread_attr_setdetachstate
+0x112d0	33	ok	<EXTERNAL>::pthread_exit
+0x112dc	40	ok	<EXTERNAL>::clock_gettime
+0x112e8	49	ok	<EXTERNAL>::pthread_attr_setschedpolicy
+0x11300	58	ok	<EXTERNAL>::timer_create
+0x1130c	67	ok	<EXTERNAL>::strncpy
+0x11318	76	ok	<EXTERNAL>::sem_getvalue
+0x11324	85	ok	<EXTERNAL>::pthread_cond_wait
+0x11330	94	ok	<EXTERNAL>::sem_init
+0x1133c	103	ok	<EXTERNAL>::memset
+0x11348	112	ok	<EXTERNAL>::sem_destroy
+0x11354	121	ok	<EXTERNAL>::pthread_attr_setschedparam
+0x11364	130	ok	<EXTERNAL>::free
+0x11380	137	ok	<EXTERNAL>::timer_settime
+0x1138c	146	ok	<EXTERNAL>::sem_trywait
+0x1139c	155	ok	<EXTERNAL>::pthread_mutex_unlock
+0x113ac	164	ok	<EXTERNAL>::pthread_mutex_lock
+0x113b8	173	ok	<EXTERNAL>::pthread_create
+0x113c4	183	ok	<EXTERNAL>::memcpy
+0x113e0	192	ok	<EXTERNAL>::sem_post
+0x113ec	201	ok	<EXTERNAL>::pthread_cond_destroy
+0x113f8	210	ok	<EXTERNAL>::pthread_mutex_destroy
+0x11408	219	ok	<EXTERNAL>::printf
+0x11414	228	ok	<EXTERNAL>::pthread_mutex_init
+0x11420	237	ok	<EXTERNAL>::gettid
+0x11424	244	ok	<EXTERNAL>::gettid
+0x11430	251	ok	<EXTERNAL>::pthread_setspecific
+0x1143c	260	ok	<EXTERNAL>::pthread_attr_setstacksize
+0x11448	269	ok	<EXTERNAL>::malloc
+0x11454	278	ok	<EXTERNAL>::sched_get_priority_min
+0x11460	287	ok	<EXTERNAL>::sem_timedwait
+0x1146c	296	ok	<EXTERNAL>::pthread_attr_init
+0x11478	305	ok	<EXTERNAL>::timer_delete
+0x11484	314	ok	<EXTERNAL>::puts
+0x11490	323	ok	<EXTERNAL>::getpid
+0x11494	332	ok	<EXTERNAL>::getpid
+0x114a0	341	ok	<EXTERNAL>::prctl
+0x114ac	350	ok	<EXTERNAL>::pthread_attr_destroy
+0x114b8	359	ok	<EXTERNAL>::__pthread_register_cancel
+0x114c4	366	ok	<EXTERNAL>::__pthread_unregister_cancel
+0x114d0	373	ok	<EXTERNAL>::pthread_cond_init
+0x114dc	382	ok	<EXTERNAL>::nanosleep
+0x114e8	391	ok	<EXTERNAL>::pthread_detach
+0x114f4	400	ok	<EXTERNAL>::sem_wait
+0x11500	409	ok	<EXTERNAL>::__pthread_unwind_next
+0x1150c	416	ok	<EXTERNAL>::__errno_location
+0x11518	425	ok	<EXTERNAL>::pthread_self
+0x11524	434	ok	<EXTERNAL>::__cxa_finalize
+0x11530	441	ok	<EXTERNAL>::pthread_key_create
+0x1153c	450	ok	<EXTERNAL>::pthread_once
+0x11548	459	ok	entry
+0x1156c	466	ok	FUN_0001156c
+0x11598	472	ok	FUN_00011598
+0x115cc	478	ok	_FINI_0
+0x1160c	489	ok	_INIT_0
+0x11610	495	ok	GL_MutexCreate
+0x1167c	533	ok	GL_MutexCreateRecursive
+0x116ec	571	ok	GL_MutexDelete
+0x11770	603	ok	GL_MutexLock
+0x11774	609	ok	GL_MutexUnlock
+0x11778	615	ok	GL_QueueCreate
+0x11842	688	ok	GL_QueueDelete
+0x1187c	710	ok	GL_QueueSend
+0x1196c	770	ok	GL_QueueSendUrgent
+0x11a60	840	ok	GL_QueueReceive
+0x11b90	938	ok	GL_QueueFlush
+0x11bc8	966	ok	GL_QueueGetUsedList
+0x11c08	996	ok	GL_Queue_Lock
+0x11c28	1007	ok	GL_Queue_Unlock
+0x11c48	1018	ok	GL_SemaphoreCreate
+0x11cba	1043	ok	GL_SemaphoreDelete
+0x11d00	1060	ok	GL_SemaphoreGive
+0x11d50	1089	ok	GL_SemaphoreTake
+0x11df4	1139	ok	FUN_00011df4
+0x11f5c	1193	ok	FUN_00011f5c
+0x1200c	1226	ok	GL_TaskCreate
+0x12220	1331	ok	GL_TaskSelfDelete
+0x12228	1338	ok	GL_TaskDestroy
+0x12254	1354	ok	GL_TaskSleep
+0x12294	1373	ok	GL_CurrentTask
+0x122a4	1380	ok	GL_raise_TaskPriority
+0x122a6	1386	ok	GL_getPid
+0x122aa	1395	ok	GL_getTid
+0x122ae	1402	ok	FUN_000122ae
+0x122dc	1417	ok	GL_TimerCreate
+0x12414	1482	ok	GL_TimerDelete
+0x124f4	1543	ok	GL_TimerDisable
+0x12550	1571	ok	GL_TimerEnable
+0x125d8	1602	ok	GL_TimerReschedule
+0x12664	1635	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::strerror
+0x24004		external	<EXTERNAL>::__sigsetjmp
+0x24008		external	<EXTERNAL>::pthread_attr_setdetachstate
+0x2400c		external	<EXTERNAL>::pthread_exit
+0x24010		external	<EXTERNAL>::clock_gettime
+0x24014		external	<EXTERNAL>::pthread_attr_setschedpolicy
+0x24018		external	<EXTERNAL>::__gmon_start__
+0x2401c		external	<EXTERNAL>::timer_create
+0x24020		external	<EXTERNAL>::strncpy
+0x24024		external	<EXTERNAL>::sem_getvalue
+0x24028		external	<EXTERNAL>::pthread_cond_wait
+0x2402c		external	<EXTERNAL>::sem_init
+0x24030		external	<EXTERNAL>::memset
+0x24034		external	<EXTERNAL>::sem_destroy
+0x24038		external	<EXTERNAL>::pthread_attr_setschedparam
+0x2403c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24040		external	<EXTERNAL>::free
+0x24044		external	<EXTERNAL>::pthread_getspecific
+0x24048		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2404c		external	<EXTERNAL>::timer_settime
+0x24050		external	<EXTERNAL>::sem_trywait
+0x24054		external	<EXTERNAL>::pthread_mutex_unlock
+0x24058		external	<EXTERNAL>::pthread_mutex_lock
+0x2405c		external	<EXTERNAL>::pthread_create
+0x24060		external	<EXTERNAL>::memcpy
+0x24064		external	<EXTERNAL>::pthread_cond_signal
+0x24068		external	<EXTERNAL>::sem_post
+0x2406c		external	<EXTERNAL>::pthread_cond_destroy
+0x24070		external	<EXTERNAL>::pthread_mutex_destroy
+0x24074		external	<EXTERNAL>::printf
+0x24078		external	<EXTERNAL>::pthread_mutex_init
+0x2407c		external	<EXTERNAL>::gettid
+0x24080		external	<EXTERNAL>::pthread_setspecific
+0x24084		external	<EXTERNAL>::pthread_attr_setstacksize
+0x24088		external	<EXTERNAL>::malloc
+0x2408c		external	<EXTERNAL>::sched_get_priority_min
+0x24090		external	<EXTERNAL>::sem_timedwait
+0x24094		external	<EXTERNAL>::pthread_attr_init
+0x24098		external	<EXTERNAL>::timer_delete
+0x2409c		external	<EXTERNAL>::puts
+0x240a0		external	<EXTERNAL>::getpid
+0x240a4		external	<EXTERNAL>::prctl
+0x240a8		external	<EXTERNAL>::pthread_attr_destroy
+0x240ac		external	<EXTERNAL>::__pthread_register_cancel
+0x240b0		external	<EXTERNAL>::__pthread_unregister_cancel
+0x240b4		external	<EXTERNAL>::pthread_cond_init
+0x240b8		external	<EXTERNAL>::nanosleep
+0x240bc		external	<EXTERNAL>::pthread_detach
+0x240c0		external	<EXTERNAL>::sem_wait
+0x240c4		external	<EXTERNAL>::__pthread_unwind_next
+0x240c8		external	<EXTERNAL>::__errno_location
+0x240cc		external	<EXTERNAL>::pthread_self
+0x240d0		external	<EXTERNAL>::__cxa_finalize
+0x240d4		external	<EXTERNAL>::pthread_key_create
+0x240d8		external	<EXTERNAL>::pthread_once

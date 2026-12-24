@@ -1,0 +1,88 @@
+address	line	status	symbol
+0x10bc4	1	ok	_DT_INIT
+0x10be4	8	ok	<EXTERNAL>::open
+0x10bf0	17	ok	<EXTERNAL>::abort
+0x10bfc	24	ok	<EXTERNAL>::srand
+0x10c08	31	ok	<EXTERNAL>::AudioGetSysTimeMs
+0x10c14	38	ok	<EXTERNAL>::__libc_start_main
+0x10c2c	45	ok	<EXTERNAL>::AudioSleep
+0x10c38	52	ok	<EXTERNAL>::AudioThread::run
+0x10c44	59	ok	<EXTERNAL>::calloc
+0x10c50	68	ok	<EXTERNAL>::free
+0x10c5c	75	ok	<EXTERNAL>::write
+0x10c68	84	ok	<EXTERNAL>::audioPrint
+0x10c74	92	ok	<EXTERNAL>::__gxx_personality_v0
+0x10c80	99	ok	<EXTERNAL>::AudioThread::requestExit
+0x10c8c	106	ok	<EXTERNAL>::AudioThread::readyToRun
+0x10c98	113	ok	<EXTERNAL>::strlen
+0x10ca4	122	ok	<EXTERNAL>::strtol
+0x10cb0	131	ok	<EXTERNAL>::__cxa_end_cleanup
+0x10cbc	138	ok	<EXTERNAL>::printf
+0x10cc8	147	ok	<EXTERNAL>::close
+0x10cd4	156	ok	<EXTERNAL>::AudioThread::join
+0x10ce0	163	ok	<EXTERNAL>::time
+0x10cec	172	ok	<EXTERNAL>::strdup
+0x10cf8	181	ok	<EXTERNAL>::malloc
+0x10d04	190	ok	<EXTERNAL>::AudioLogInit
+0x10d10	197	ok	<EXTERNAL>::AudioCreator::createAudioRecord
+0x10d1c	204	ok	<EXTERNAL>::AudioThread::~AudioThread
+0x10d28	211	ok	<EXTERNAL>::puts
+0x10d34	220	ok	<EXTERNAL>::AudioThread::AudioThread
+0x10d40	227	ok	<EXTERNAL>::__aeabi_idivmod
+0x10d4c	234	ok	<EXTERNAL>::rand
+0x10d58	243	ok	<EXTERNAL>::operator.delete
+0x10d64	250	ok	<EXTERNAL>::operator.new
+0x10d70	259	ok	<EXTERNAL>::strcmp
+0x10d7c	268	ok	<EXTERNAL>::exit
+0x10d88	275	ok	FUN_00010d88
+0x11020	389	ok	entry
+0x11050	400	ok	FUN_00011050
+0x11074	407	ok	FUN_00011074
+0x11098	413	ok	FUN_00011098
+0x110c4	419	ok	_FINI_0
+0x110dc	429	ok	_INIT_0
+0x110e0	435	ok	FUN_000110e0
+0x1112c	454	ok	FUN_0001112c
+0x111c8	492	ok	FUN_000111c8
+0x1120c	510	ok	FUN_0001120c
+0x11220	518	ok	FUN_00011220
+0x11658	698	ok	FUN_00011658
+0x118e0	777	ok	AudioRecord::read
+0x118f4	787	ok	FUN_000118f4
+0x11938	804	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x24004		external	<EXTERNAL>::__gmon_start__
+0x24010		external	<EXTERNAL>::open
+0x24014		external	<EXTERNAL>::malloc
+0x24018		external	<EXTERNAL>::__cxa_end_cleanup
+0x2401c		external	<EXTERNAL>::rand
+0x24020		external	<EXTERNAL>::operator.new
+0x24024		external	<EXTERNAL>::srand
+0x24028		external	<EXTERNAL>::AudioCreator::createAudioRecord
+0x2402c		external	<EXTERNAL>::free
+0x24030		external	<EXTERNAL>::printf
+0x24034		external	<EXTERNAL>::time
+0x24038		external	<EXTERNAL>::__libc_start_main
+0x2403c		external	<EXTERNAL>::strdup
+0x24040		external	<EXTERNAL>::AudioThread::join
+0x24044		external	<EXTERNAL>::abort
+0x24048		external	<EXTERNAL>::close
+0x2404c		external	<EXTERNAL>::AudioThread::~AudioThread
+0x24050		external	<EXTERNAL>::strlen
+0x24054		external	<EXTERNAL>::exit
+0x24058		external	<EXTERNAL>::operator.delete
+0x2405c		external	<EXTERNAL>::__gxx_personality_v0
+0x24060		external	<EXTERNAL>::AudioThread::requestExit
+0x24064		external	<EXTERNAL>::AudioThread::run
+0x24068		external	<EXTERNAL>::audioPrint
+0x2406c		external	<EXTERNAL>::write
+0x24070		external	<EXTERNAL>::AudioLogInit
+0x24074		external	<EXTERNAL>::strcmp
+0x24078		external	<EXTERNAL>::AudioThread::readyToRun
+0x2407c		external	<EXTERNAL>::strtol
+0x24080		external	<EXTERNAL>::AudioGetSysTimeMs
+0x24084		external	<EXTERNAL>::AudioSleep
+0x24088		external	<EXTERNAL>::AudioThread::AudioThread
+0x2408c		external	<EXTERNAL>::__aeabi_idivmod
+0x24090		external	<EXTERNAL>::calloc
+0x24094		external	<EXTERNAL>::puts

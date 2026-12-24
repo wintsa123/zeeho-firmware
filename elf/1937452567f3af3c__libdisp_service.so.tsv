@@ -1,0 +1,515 @@
+address	line	status	symbol
+0x1ad44	1	ok	_DT_INIT
+0x1ad64	8	ok	<EXTERNAL>::MID_DISP_SetDmixPlane
+0x1ad70	15	ok	<EXTERNAL>::android::RefBase::incStrong
+0x1ad7c	22	ok	<EXTERNAL>::MID_DISP_SetSharpness
+0x1ad88	29	ok	BpDispControl::BpDispControl
+0x1ad94	36	ok	<EXTERNAL>::MID_DISP_Panel_Tool_WRITE
+0x1ada0	43	ok	<EXTERNAL>::strzcmp16
+0x1adac	50	ok	<EXTERNAL>::MID_DISP_SDBG_CMD_READ
+0x1adb8	57	ok	<EXTERNAL>::MID_DISP_Gamma_Change
+0x1adc4	64	ok	android::BpInterface<dispctrl::IDispControl>::BpInterface
+0x1add0	73	ok	<EXTERNAL>::MID_DISP_Get_Osd_Crop
+0x1addc	80	ok	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x1ade8	87	ok	<EXTERNAL>::MID_DISP_Set_Osd_Crop
+0x1adf4	94	ok	<EXTERNAL>::MID_DISP_GetATGFormat
+0x1ae00	101	ok	<EXTERNAL>::android::Parcel::writeInt32
+0x1ae0c	108	ok	android::BpInterface<dispctrl::IDispControl>::~BpInterface
+0x1ae18	117	ok	<EXTERNAL>::MID_TVD_SetBrightness
+0x1ae24	124	ok	<EXTERNAL>::android::Parcel::~Parcel
+0x1ae3c	131	ok	<EXTERNAL>::MID_DISP_Get_ClosedCaptionEnable
+0x1ae48	138	ok	<EXTERNAL>::MID_DISP_GetDispWin
+0x1ae54	145	ok	<EXTERNAL>::MID_DISP_GetDispAspect
+0x1ae60	152	ok	<EXTERNAL>::MID_TVD_SetHue
+0x1ae6c	159	ok	dispctrl::IDispControl::~IDispControl
+0x1ae78	166	ok	<EXTERNAL>::MID_DISP_Set_DisplayModeBgc
+0x1ae84	173	ok	<EXTERNAL>::MID_DISP_GetDispFrmRate
+0x1ae90	180	ok	<EXTERNAL>::MID_DISP_GetSrcPlaneEnable
+0x1ae9c	187	ok	<EXTERNAL>::MID_DISP_GetCodecSize
+0x1aea8	194	ok	<EXTERNAL>::MID_DISP_Set_HomeUIEnable
+0x1aeb4	201	ok	<EXTERNAL>::MID_DISP_SetExtScanInfo
+0x1aec0	208	ok	<EXTERNAL>::MID_DISP_SetSrcWin_and_SetDispWin
+0x1aecc	215	ok	<EXTERNAL>::MID_DISP_SetBrightness
+0x1aed8	222	ok	<EXTERNAL>::MID_DISP_SetHue
+0x1aee4	229	ok	<EXTERNAL>::android::IInterface::~IInterface
+0x1aef0	236	ok	<EXTERNAL>::MID_DISP_GetExtScanInfo
+0x1aefc	243	ok	<EXTERNAL>::MID_DISP_Set_CVBS_DAC_Switch
+0x1af08	250	ok	dispctrl::DispControl::~DispControl
+0x1af14	257	ok	<EXTERNAL>::MID_DISP_Get_DisplayModeBgc
+0x1af30	264	ok	<EXTERNAL>::MID_DISP_Set_DisplayMode
+0x1af3c	271	ok	<EXTERNAL>::android::Parcel::read
+0x1af48	278	ok	<EXTERNAL>::free
+0x1af54	285	ok	<EXTERNAL>::MID_DISP_Set_Video_Luma
+0x1af60	292	ok	<EXTERNAL>::MID_DISP_GetBrightness
+0x1af6c	299	ok	<EXTERNAL>::MID_DISP_GetDTGFormat
+0x1af78	306	ok	<EXTERNAL>::android::BBinder::BBinder
+0x1af84	313	ok	android::BnInterface<dispctrl::IDispControl>::BnInterface
+0x1af90	320	ok	dispctrl::IDispControl::IDispControl
+0x1af9c	327	ok	<EXTERNAL>::MID_DISP_UpdateScaling
+0x1afa8	334	ok	<EXTERNAL>::__android_log_print
+0x1afb4	341	ok	<EXTERNAL>::android::Parcel::readInt32
+0x1afc0	348	ok	<EXTERNAL>::__gxx_personality_v0
+0x1afcc	355	ok	<EXTERNAL>::MID_DISP_SetSupFrontPanelLayerOFF
+0x1afd8	362	ok	<EXTERNAL>::MID_DISP_Get_Video_FCA
+0x1afe4	369	ok	BpDispControl::~BpDispControl
+0x1aff0	376	ok	<EXTERNAL>::MID_DISP_PQ_Disable
+0x1affc	383	ok	<EXTERNAL>::MID_DISP_SetDispDisableDirectly
+0x1b008	390	ok	<EXTERNAL>::MID_DISP_GetContrast
+0x1b014	397	ok	android::sp<android::IInterface>::~sp
+0x1b020	404	ok	<EXTERNAL>::android::Parcel::write
+0x1b02c	411	ok	<EXTERNAL>::MID_DISP_Panel_Tool_READ
+0x1b038	418	ok	<EXTERNAL>::MID_TVD_SetSaturation
+0x1b044	425	ok	<EXTERNAL>::android::IInterface::IInterface
+0x1b050	432	ok	<EXTERNAL>::MID_DISP_GetSrcWin
+0x1b05c	439	ok	<EXTERNAL>::MID_DISP_GetSaturation
+0x1b068	446	ok	android::BpInterface<dispctrl::IDispControl>::~BpInterface
+0x1b074	455	ok	<EXTERNAL>::android::RefBase::decStrong
+0x1b080	462	ok	<EXTERNAL>::MID_DISP_SetContrast
+0x1b08c	469	ok	<EXTERNAL>::android::String16::String16
+0x1b098	476	ok	<EXTERNAL>::MID_DISP_SDBG_CMD_WRITE
+0x1b0a4	483	ok	<EXTERNAL>::MID_DISP_SetColortemp
+0x1b0b0	490	ok	<EXTERNAL>::MID_DISP_SetVideoSrcToDispWithRatio
+0x1b0bc	497	ok	<EXTERNAL>::MID_DISP_GetDmixPlane
+0x1b0c8	504	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1b0d4	511	ok	<EXTERNAL>::MID_DISP_Get_DispOutputRatio
+0x1b0e0	518	ok	<EXTERNAL>::MID_DISP_Scene_Select
+0x1b0ec	525	ok	<EXTERNAL>::MID_DISP_Set_ClosedCaptionEnable
+0x1b0f8	532	ok	<EXTERNAL>::MID_DISP_SetSupFrontPanelLayerON
+0x1b104	539	ok	<EXTERNAL>::MID_DISP_SetSaturation
+0x1b110	546	ok	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x1b11c	553	ok	<EXTERNAL>::MID_DISP_GetDispEnableEx
+0x1b128	560	ok	<EXTERNAL>::MID_DISP_Set_Osd_Luma
+0x1b134	567	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x1b140	574	ok	<EXTERNAL>::MID_DISP_Set_VppBlackScreenAfterClose
+0x1b14c	581	ok	<EXTERNAL>::MID_DISP_GetSrcMemInfoEx
+0x1b158	588	ok	<EXTERNAL>::MID_DISP_DisableOsdScaling
+0x1b164	595	ok	<EXTERNAL>::MID_DISP_Get_Osd_Luma
+0x1b170	602	ok	<EXTERNAL>::android::Parcel::Parcel
+0x1b17c	609	ok	<EXTERNAL>::MID_DISP_GetHue
+0x1b188	616	ok	<EXTERNAL>::MID_TVD_SetContrast
+0x1b194	623	ok	<EXTERNAL>::MID_DISP_Set_System_NP_Format
+0x1b1a0	630	ok	<EXTERNAL>::MID_DISP_PQ_Tool_READ
+0x1b1ac	637	ok	<EXTERNAL>::MID_DISP_SetDispFrmRate
+0x1b1b8	644	ok	android::BnInterface<dispctrl::IDispControl>::~BnInterface
+0x1b1c4	653	ok	<EXTERNAL>::malloc
+0x1b1d0	662	ok	<EXTERNAL>::android::RefBase::RefBase
+0x1b1dc	669	ok	<EXTERNAL>::MID_DISP_SetVideoSrcToDisp
+0x1b1e8	676	ok	<EXTERNAL>::MID_DISP_SetSpreadSpectrum
+0x1b1f4	683	ok	<EXTERNAL>::MID_DISP_SetMaskSel
+0x1b200	690	ok	<EXTERNAL>::android::BBinder::~BBinder
+0x1b20c	697	ok	<EXTERNAL>::MID_DISP_EnableOsdScaling
+0x1b218	704	ok	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x1b224	711	ok	<EXTERNAL>::MID_DISP_SetSrcWin
+0x1b230	718	ok	<EXTERNAL>::MID_DISP_SetSrcPlaneEnable
+0x1b23c	725	ok	<EXTERNAL>::android::Parcel::checkInterface
+0x1b248	732	ok	<EXTERNAL>::MID_DISP_SetDispSpanMode
+0x1b254	739	ok	<EXTERNAL>::MID_DISP_PQ_Tool_WRITE
+0x1b260	746	ok	<EXTERNAL>::MID_DISP_Get_DisplayMode
+0x1b26c	753	ok	dispctrl::BnDispControl::~BnDispControl
+0x1b278	760	ok	dispctrl::BnDispControl::BnDispControl
+0x1b284	767	ok	<EXTERNAL>::MID_DISP_SetOverscanMode
+0x1b290	774	ok	<EXTERNAL>::MID_DISP_Set_OSD_Window_Scaling
+0x1b29c	781	ok	<EXTERNAL>::MID_DISP_Black_Panel
+0x1b2a8	788	ok	<EXTERNAL>::MID_DISP_SetForceDispMode
+0x1b2b4	795	ok	<EXTERNAL>::MID_DISP_SetDispEnableEx
+0x1b2c0	802	ok	<EXTERNAL>::MID_DISP_SetDispWin
+0x1b2cc	809	ok	<EXTERNAL>::android::BBinder::onTransact
+0x1b2d8	816	ok	<EXTERNAL>::MID_DISP_Get_Video_Luma
+0x1b2e4	823	ok	<EXTERNAL>::MID_DISP_GetActivePlane
+0x1b2f0	830	ok	<EXTERNAL>::MID_DISP_Set_DispOutputRatio
+0x1b2fc	837	ok	<EXTERNAL>::MID_DISP_SetBgColor
+0x1b308	844	ok	<EXTERNAL>::operator.delete
+0x1b314	851	ok	<EXTERNAL>::operator.new
+0x1b320	860	ok	<EXTERNAL>::MID_DISP_GetDispSpanMode
+0x1b32c	867	ok	<EXTERNAL>::MID_DISP_SetDispAspect
+0x1b338	874	ok	dispctrl::IDispControl::getInterfaceDescriptor
+0x1b33c	881	ok	dispctrl::IDispControl::getInterfaceDescriptor
+0x1b348	888	ok	dispctrl::IDispControl::~IDispControl
+0x1b354	895	ok	android::BnInterface<dispctrl::IDispControl>::~BnInterface
+0x1b360	904	ok	<EXTERNAL>::MID_DISP_GetVideoSrcToDisp
+0x1b36c	911	ok	dispctrl::BnDispControl::~BnDispControl
+0x1b378	918	ok	<EXTERNAL>::__cxa_finalize
+0x1b384	925	ok	<EXTERNAL>::MID_DISP_Set_Video_FCA
+0x1b390	932	ok	entry
+0x1b3d0	941	ok	_INIT_2
+0x1b400	949	ok	FUN_0001b400
+0x1b424	956	ok	FUN_0001b424
+0x1b450	962	ok	FUN_0001b450
+0x1b484	968	ok	_FINI_0
+0x1b4c4	979	ok	_INIT_0
+0x1b4c8	985	ok	dispctrl::IDispControl::getInterfaceDescriptor
+0x1b4e4	991	ok	android::BpInterface<dispctrl::IDispControl>::onAsBinder
+0x1b4e8	998	ok	android::BnInterface<dispctrl::IDispControl>::onAsBinder
+0x1b4ec	1005	ok	android::BnInterface<dispctrl::IDispControl>::getInterfaceDescriptor
+0x1b4f0	1012	ok	android::BnInterface<dispctrl::IDispControl>::getInterfaceDescriptor
+0x1b4f6	1021	ok	BpDispControl::SetOSDWindowScaling
+0x1b58c	1046	ok	BpDispControl::SetColortemp
+0x1b632	1075	ok	BpDispControl::SetSharpness
+0x1b6a0	1095	ok	BpDispControl::PQ_Disable
+0x1b704	1113	ok	BpDispControl::SetSupFrontPanelLayerOFF
+0x1b768	1131	ok	BpDispControl::SetSupFrontPanelLayerON
+0x1b7cc	1149	ok	BpDispControl::Set_OverscanMode
+0x1b83a	1169	ok	BpDispControl::Set_System_NP_Format
+0x1b8a8	1189	ok	BpDispControl::Set_CVBS_Channel_Switch
+0x1b916	1209	ok	BpDispControl::Set_ClosedCaptionEnable
+0x1b984	1229	ok	BpDispControl::Set_DispOutputRatio
+0x1ba0a	1251	ok	BpDispControl::Set_DisplayMode
+0x1ba86	1272	ok	BpDispControl::Set_DisplayModeBgc
+0x1bb14	1295	ok	BpDispControl::Set_HomeUIEnable
+0x1bb82	1315	ok	BpDispControl::Set_Vpp_BlackScreen_AfterClose
+0x1bbf0	1335	ok	BpDispControl::Black_Panel
+0x1bc5e	1355	ok	BpDispControl::Gamma_Change
+0x1bccc	1375	ok	BpDispControl::Scene_Select
+0x1bd3a	1395	ok	BpDispControl::SetDispSpanMode
+0x1bdb6	1416	ok	BpDispControl::SetVideoSrcToDispWithRatio
+0x1be3c	1438	ok	BpDispControl::SetVideoSrcToDisp
+0x1beb8	1459	ok	BpDispControl::SetDispDisableDirectly
+0x1bf26	1479	ok	BpDispControl::SetDispEnableEx
+0x1bfa2	1500	ok	BpDispControl::SetForceDispMode
+0x1c010	1520	ok	BpDispControl::SetMaskSel
+0x1c08c	1541	ok	BpDispControl::SetSrcPlaneEnable
+0x1c0fa	1561	ok	BpDispControl::SetBgColor
+0x1c180	1582	ok	BpDispControl::SetBrightness
+0x1c1fc	1602	ok	BpDispControl::SetContrast
+0x1c278	1622	ok	BpDispControl::SetHue
+0x1c2f4	1642	ok	BpDispControl::SetDispFrmRate
+0x1c370	1662	ok	BpDispControl::UpdateScaling
+0x1c3ec	1682	ok	BpDispControl::DisableOsdScaling
+0x1c45a	1701	ok	BpDispControl::EnableOsdScaling
+0x1c4f4	1726	ok	BpDispControl::SetDispAspect
+0x1c57a	1747	ok	BpDispControl::SetSpreadSpectrum
+0x1c60e	1775	ok	BpDispControl::Set_Osd_Crop
+0x1c6be	1809	ok	BpDispControl::SDBG_CMD_WRITE
+0x1c72e	1828	ok	BpDispControl::PQ_Tool_WRITE
+0x1c7ae	1849	ok	BpDispControl::Panel_Tool_WRITE
+0x1c83a	1873	ok	BpDispControl::Set_TVD_Hue
+0x1c8ae	1894	ok	BpDispControl::Set_TVD_Saturation
+0x1c922	1915	ok	BpDispControl::Set_TVD_Brightness
+0x1c996	1936	ok	BpDispControl::Set_TVD_Contrast
+0x1ca0a	1957	ok	BpDispControl::Set_Video_FCA
+0x1ca86	1980	ok	BpDispControl::Set_Osd_Luma
+0x1cb0e	2008	ok	BpDispControl::Set_Video_Luma
+0x1cb96	2036	ok	BpDispControl::SetSaturation
+0x1cc14	2058	ok	BpDispControl::SetDmixPlane
+0x1cc92	2079	ok	BpDispControl::SetSrcWin_and_SetDispWin
+0x1cd24	2104	ok	BpDispControl::SetExtScanInfo
+0x1cdac	2126	ok	BpDispControl::SetSrcWin
+0x1ce2c	2149	ok	BpDispControl::SetDispWin
+0x1cec4	2171	ok	BpDispControl::Get_Osd_Crop
+0x1cfc8	2209	ok	BpDispControl::SDBG_CMD_READ
+0x1d042	2229	ok	BpDispControl::PQ_Tool_READ
+0x1d0c2	2250	ok	BpDispControl::Panel_Tool_READ
+0x1d158	2275	ok	BpDispControl::Get_Osd_Luma
+0x1d218	2306	ok	BpDispControl::Get_Video_FCA
+0x1d2c0	2336	ok	BpDispControl::Get_Video_Luma
+0x1d380	2367	ok	BpDispControl::GetBrightness
+0x1d428	2396	ok	BpDispControl::GetContrast
+0x1d4d0	2425	ok	BpDispControl::GetSaturation
+0x1d578	2454	ok	BpDispControl::GetHue
+0x1d620	2483	ok	BpDispControl::GetDispSpanMode
+0x1d6cc	2510	ok	BpDispControl::GetVideoSrcToDisp
+0x1d778	2537	ok	BpDispControl::GetDTGFormat
+0x1d82c	2564	ok	BpDispControl::GetATGFormat
+0x1d8c8	2590	ok	BpDispControl::GetActivePlane
+0x1d970	2620	ok	BpDispControl::GetDispEnableEx
+0x1da18	2650	ok	BpDispControl::GetSrcPlaneEnable
+0x1dab4	2676	ok	BpDispControl::GetDispFrmRate
+0x1db60	2703	ok	BpDispControl::GetDmixPlane
+0x1dc14	2731	ok	BpDispControl::GetDispWin
+0x1dcc8	2764	ok	BpDispControl::GetExtScanInfo
+0x1dd44	2786	ok	BpDispControl::GetSrcMemInfoEx
+0x1de18	2819	ok	BpDispControl::GetCodecSize
+0x1ded8	2850	ok	BpDispControl::GetSrcWin
+0x1df84	2880	ok	BpDispControl::GetDispAspect
+0x1e094	2912	ok	BpDispControl::Get_ClosedCaptionEnable
+0x1e104	2931	ok	BpDispControl::Get_DispOutputRatio
+0x1e18c	2957	ok	BpDispControl::Get_DisplayMode
+0x1e208	2979	ok	BpDispControl::Get_DisplayModeBgc
+0x1e2a0	3005	ok	dispctrl::BnDispControl::onTransact
+0x1fc34	4232	ok	dispctrl::BnDispControl::onTransact
+0x1fc3c	4241	ok	android::BnInterface<dispctrl::IDispControl>::queryLocalInterface
+0x1fc94	4275	ok	android::BnInterface<dispctrl::IDispControl>::queryLocalInterface
+0x1fc9c	4284	ok	dispctrl::IDispControl::IDispControl
+0x1fcb8	4299	ok	dispctrl::IDispControl::IDispControl
+0x1fd38	4308	ok	dispctrl::IDispControl::~IDispControl
+0x1fdb8	4321	ok	android::BpInterface<dispctrl::IDispControl>::~BpInterface
+0x1fdc0	4338	ok	android::BpInterface<dispctrl::IDispControl>::~BpInterface
+0x1fdc8	4351	ok	android::BpInterface<dispctrl::IDispControl>::~BpInterface
+0x1fdd8	4360	ok	android::BpInterface<dispctrl::IDispControl>::~BpInterface
+0x1fdde	4369	ok	android::BpInterface<dispctrl::IDispControl>::~BpInterface
+0x1fdf2	4379	ok	android::BpInterface<dispctrl::IDispControl>::~BpInterface
+0x1fe02	4388	ok	android::BpInterface<dispctrl::IDispControl>::~BpInterface
+0x1fe08	4397	ok	dispctrl::IDispControl::~IDispControl
+0x1fe10	4406	ok	dispctrl::IDispControl::~IDispControl
+0x1fe22	4413	ok	dispctrl::IDispControl::~IDispControl
+0x1fe36	4421	ok	dispctrl::IDispControl::~IDispControl
+0x1fe48	4428	ok	android::BpInterface<dispctrl::IDispControl>::BpInterface
+0x1fe88	4446	ok	BpDispControl::BpDispControl
+0x1fedc	4458	ok	BpDispControl::BpDispControl
+0x1fefc	4474	ok	android::BpInterface<dispctrl::IDispControl>::BpInterface
+0x1ff50	4485	ok	android::sp<android::IInterface>::~sp
+0x1ff6c	4498	ok	dispctrl::IDispControl::asInterface
+0x200a0	4533	ok	BpDispControl::~BpDispControl
+0x200a8	4545	ok	BpDispControl::~BpDispControl
+0x200ae	4552	ok	BpDispControl::~BpDispControl
+0x200be	4559	ok	BpDispControl::~BpDispControl
+0x200d2	4567	ok	BpDispControl::~BpDispControl
+0x200d8	4574	ok	BpDispControl::~BpDispControl
+0x200e8	4581	ok	BpDispControl::~BpDispControl
+0x200f0	4596	ok	dispctrl::DispControl::SetDispWin
+0x20128	4607	ok	dispctrl::DispControl::SetDispAspect
+0x2013e	4617	ok	dispctrl::DispControl::SetSrcWin
+0x20168	4628	ok	dispctrl::DispControl::SetExtScanInfo
+0x2017e	4638	ok	dispctrl::DispControl::SetSrcWin_and_SetDispWin
+0x201ca	4654	ok	dispctrl::DispControl::SetDmixPlane
+0x201f4	4666	ok	dispctrl::DispControl::EnableOsdScaling
+0x2021e	4678	ok	dispctrl::DispControl::DisableOsdScaling
+0x20230	4687	ok	dispctrl::DispControl::UpdateScaling
+0x20244	4696	ok	dispctrl::DispControl::SetDispFrmRate
+0x20258	4705	ok	dispctrl::DispControl::SetHue
+0x2026c	4714	ok	dispctrl::DispControl::GetHue
+0x20280	4723	ok	dispctrl::DispControl::SetSaturation
+0x20292	4732	ok	dispctrl::DispControl::GetSaturation
+0x202a6	4741	ok	dispctrl::DispControl::SetContrast
+0x202ba	4750	ok	dispctrl::DispControl::GetContrast
+0x202ce	4759	ok	dispctrl::DispControl::SetBrightness
+0x202e2	4768	ok	dispctrl::DispControl::GetBrightness
+0x202f6	4777	ok	dispctrl::DispControl::SetBgColor
+0x2030c	4787	ok	dispctrl::DispControl::SetSrcPlaneEnable
+0x2031e	4796	ok	dispctrl::DispControl::SetMaskSel
+0x20332	4805	ok	dispctrl::DispControl::SetForceDispMode
+0x20344	4814	ok	dispctrl::DispControl::SetDispEnableEx
+0x20358	4823	ok	dispctrl::DispControl::SetDispDisableDirectly
+0x2036a	4832	ok	dispctrl::DispControl::SetVideoSrcToDisp
+0x2037e	4841	ok	dispctrl::DispControl::SetVideoSrcToDispWithRatio
+0x20394	4852	ok	dispctrl::DispControl::SetDispSpanMode
+0x203a8	4861	ok	dispctrl::DispControl::Set_Video_Luma
+0x203be	4871	ok	dispctrl::DispControl::Set_Osd_Luma
+0x203d4	4881	ok	dispctrl::DispControl::Set_Video_FCA
+0x20408	4899	ok	dispctrl::DispControl::Black_Panel
+0x2041a	4908	ok	dispctrl::DispControl::Set_Vpp_BlackScreen_AfterClose
+0x2042c	4917	ok	dispctrl::DispControl::Set_HomeUIEnable
+0x2043e	4926	ok	dispctrl::DispControl::Set_DisplayModeBgc
+0x20456	4937	ok	dispctrl::DispControl::Set_DisplayMode
+0x2046a	4946	ok	dispctrl::DispControl::Get_DisplayModeBgc
+0x20482	4957	ok	dispctrl::DispControl::Get_DisplayMode
+0x20496	4966	ok	dispctrl::DispControl::Set_DispOutputRatio
+0x204ac	4976	ok	dispctrl::DispControl::Get_DispOutputRatio
+0x204c2	4987	ok	dispctrl::DispControl::Set_ClosedCaptionEnable
+0x204d4	4996	ok	dispctrl::DispControl::Get_ClosedCaptionEnable
+0x204e6	5005	ok	dispctrl::DispControl::Scene_Select
+0x204f8	5014	ok	dispctrl::DispControl::Gamma_Change
+0x2050a	5023	ok	dispctrl::DispControl::GetDispAspect
+0x20520	5033	ok	dispctrl::DispControl::GetSrcWin
+0x20550	5053	ok	dispctrl::DispControl::GetCodecSize
+0x20566	5063	ok	dispctrl::DispControl::GetSrcMemInfoEx
+0x2057e	5074	ok	dispctrl::DispControl::GetExtScanInfo
+0x20592	5083	ok	dispctrl::DispControl::GetDispWin
+0x205c4	5104	ok	dispctrl::DispControl::GetDmixPlane
+0x205f4	5124	ok	dispctrl::DispControl::GetDispFrmRate
+0x20608	5133	ok	dispctrl::DispControl::GetSrcPlaneEnable
+0x2061a	5142	ok	dispctrl::DispControl::GetDispEnableEx
+0x2062e	5151	ok	dispctrl::DispControl::GetActivePlane
+0x20656	5165	ok	dispctrl::DispControl::GetATGFormat
+0x20668	5174	ok	dispctrl::DispControl::GetDTGFormat
+0x2067c	5183	ok	dispctrl::DispControl::GetVideoSrcToDisp
+0x20690	5192	ok	dispctrl::DispControl::GetDispSpanMode
+0x206a4	5201	ok	dispctrl::DispControl::Get_Video_Luma
+0x206ba	5211	ok	dispctrl::DispControl::Get_Osd_Luma
+0x206d0	5221	ok	dispctrl::DispControl::Get_Video_FCA
+0x20716	5249	ok	dispctrl::DispControl::SetSupFrontPanelLayerON
+0x20726	5258	ok	dispctrl::DispControl::SetSupFrontPanelLayerOFF
+0x20736	5267	ok	dispctrl::DispControl::PQ_Disable
+0x20746	5276	ok	dispctrl::DispControl::Set_CVBS_Channel_Switch
+0x20758	5285	ok	dispctrl::DispControl::Set_System_NP_Format
+0x2076a	5294	ok	dispctrl::DispControl::Set_OverscanMode
+0x2077c	5303	ok	dispctrl::DispControl::Panel_Tool_READ
+0x20792	5314	ok	dispctrl::DispControl::Panel_Tool_WRITE
+0x207a8	5325	ok	dispctrl::DispControl::PQ_Tool_READ
+0x207bc	5334	ok	dispctrl::DispControl::PQ_Tool_WRITE
+0x207d0	5343	ok	dispctrl::DispControl::SDBG_CMD_READ
+0x207e2	5352	ok	dispctrl::DispControl::SDBG_CMD_WRITE
+0x207f4	5361	ok	dispctrl::DispControl::Set_TVD_Contrast
+0x20806	5370	ok	dispctrl::DispControl::Set_TVD_Brightness
+0x20818	5379	ok	dispctrl::DispControl::Set_TVD_Saturation
+0x2082a	5388	ok	dispctrl::DispControl::Set_TVD_Hue
+0x2083c	5397	ok	dispctrl::DispControl::SetSharpness
+0x2084e	5406	ok	dispctrl::DispControl::Set_Osd_Crop
+0x20876	5418	ok	dispctrl::DispControl::Get_Osd_Crop
+0x2089e	5430	ok	dispctrl::DispControl::SetSpreadSpectrum
+0x208b4	5441	ok	dispctrl::DispControl::SetColortemp
+0x208dc	5453	ok	dispctrl::DispControl::SetOSDWindowScaling
+0x208fc	5464	ok	android::sp<dispctrl::DispControl>::~sp
+0x20916	5477	ok	android::BnInterface<dispctrl::IDispControl>::BnInterface
+0x20950	5495	ok	android::BnInterface<dispctrl::IDispControl>::BnInterface
+0x20a18	5507	ok	android::BnInterface<dispctrl::IDispControl>::~BnInterface
+0x20a20	5524	ok	android::BnInterface<dispctrl::IDispControl>::~BnInterface
+0x20a28	5537	ok	android::BnInterface<dispctrl::IDispControl>::~BnInterface
+0x20a38	5546	ok	android::BnInterface<dispctrl::IDispControl>::~BnInterface
+0x20a3e	5555	ok	android::BnInterface<dispctrl::IDispControl>::~BnInterface
+0x20a52	5565	ok	android::BnInterface<dispctrl::IDispControl>::~BnInterface
+0x20a62	5574	ok	android::BnInterface<dispctrl::IDispControl>::~BnInterface
+0x20a68	5583	ok	dispctrl::BnDispControl::BnDispControl
+0x20a88	5599	ok	dispctrl::BnDispControl::BnDispControl
+0x20b1c	5609	ok	dispctrl::BnDispControl::~BnDispControl
+0x20b24	5624	ok	dispctrl::BnDispControl::~BnDispControl
+0x20b2c	5635	ok	dispctrl::BnDispControl::~BnDispControl
+0x20b3c	5642	ok	dispctrl::BnDispControl::~BnDispControl
+0x20b42	5649	ok	dispctrl::BnDispControl::~BnDispControl
+0x20b56	5657	ok	dispctrl::BnDispControl::~BnDispControl
+0x20b66	5664	ok	dispctrl::BnDispControl::~BnDispControl
+0x20b6c	5671	ok	dispctrl::DispControl::DispControl
+0x20b8c	5687	ok	dispctrl::DispControl::DispControl
+0x20c48	5698	ok	dispctrl::DispControl::~DispControl
+0x20c50	5709	ok	dispctrl::DispControl::~DispControl
+0x20c62	5716	ok	dispctrl::DispControl::~DispControl
+0x20c6a	5723	ok	dispctrl::DispControl::~DispControl
+0x20c7e	5731	ok	dispctrl::DispControl::~DispControl
+0x20c90	5738	ok	dispctrl::DispControl::~DispControl
+0x20c98	5745	ok	dispctrl::DispControl::~DispControl
+0x20ca0	5759	ok	_DT_FINI
+0x36000		external	<EXTERNAL>::MID_DISP_SetDmixPlane
+0x36004		external	<EXTERNAL>::android::RefBase::incStrong
+0x36008		external	<EXTERNAL>::MID_DISP_SetSharpness
+0x3600c		external	<EXTERNAL>::MID_DISP_Panel_Tool_WRITE
+0x36010		external	<EXTERNAL>::strzcmp16
+0x36014		external	<EXTERNAL>::MID_DISP_SDBG_CMD_READ
+0x36018		external	<EXTERNAL>::MID_DISP_Gamma_Change
+0x3601c		external	<EXTERNAL>::MID_DISP_Get_Osd_Crop
+0x36020		external	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x36024		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x36028		external	<EXTERNAL>::MID_DISP_Set_Osd_Crop
+0x3602c		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x36030		external	<EXTERNAL>::MID_DISP_GetATGFormat
+0x36034		external	<EXTERNAL>::android::IBinder::queryLocalInterface
+0x36038		external	<EXTERNAL>::android::Parcel::writeInt32
+0x3603c		external	<EXTERNAL>::MID_TVD_SetBrightness
+0x36044		external	<EXTERNAL>::android::Parcel::~Parcel
+0x36048		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x3604c		external	<EXTERNAL>::__gmon_start__
+0x36050		external	<EXTERNAL>::MID_DISP_Get_ClosedCaptionEnable
+0x36054		external	<EXTERNAL>::MID_DISP_GetDispWin
+0x36058		external	<EXTERNAL>::MID_DISP_GetDispAspect
+0x3605c		external	<EXTERNAL>::MID_TVD_SetHue
+0x36060		external	<EXTERNAL>::MID_DISP_Set_DisplayModeBgc
+0x36064		external	<EXTERNAL>::android::BBinder::localBinder
+0x36068		external	<EXTERNAL>::MID_DISP_GetDispFrmRate
+0x3606c		external	<EXTERNAL>::MID_DISP_GetSrcPlaneEnable
+0x36070		external	<EXTERNAL>::MID_DISP_GetCodecSize
+0x36078		external	<EXTERNAL>::MID_DISP_Set_HomeUIEnable
+0x3607c		external	<EXTERNAL>::MID_DISP_SetExtScanInfo
+0x36080		external	<EXTERNAL>::MID_DISP_SetSrcWin_and_SetDispWin
+0x36084		external	<EXTERNAL>::android::BBinder::findObject
+0x36088		external	<EXTERNAL>::MID_DISP_SetBrightness
+0x3608c		external	<EXTERNAL>::MID_DISP_SetHue
+0x36090		external	<EXTERNAL>::android::IInterface::~IInterface
+0x36094		external	<EXTERNAL>::android::BBinder::detachObject
+0x36098		external	<EXTERNAL>::MID_DISP_GetExtScanInfo
+0x3609c		external	<EXTERNAL>::android::IBinder::remoteBinder
+0x360a0		external	<EXTERNAL>::android::BBinder::unlinkToDeath
+0x360a4		external	<EXTERNAL>::MID_DISP_Set_CVBS_DAC_Switch
+0x360a8		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x360ac		external	<EXTERNAL>::MID_DISP_Get_DisplayModeBgc
+0x360b0		external	<EXTERNAL>::android::BBinder::pingBinder
+0x360b4		external	<EXTERNAL>::__cxa_pure_virtual
+0x360b8		external	<EXTERNAL>::__aeabi_atexit
+0x360bc		external	<EXTERNAL>::MID_DISP_Set_DisplayMode
+0x360c0		external	<EXTERNAL>::android::Parcel::read
+0x360c4		external	<EXTERNAL>::free
+0x360c8		external	<EXTERNAL>::MID_DISP_Set_Video_Luma
+0x360cc		external	<EXTERNAL>::MID_DISP_GetBrightness
+0x360d0		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x360d4		external	<EXTERNAL>::MID_DISP_GetDTGFormat
+0x360d8		external	<EXTERNAL>::android::BBinder::BBinder
+0x360dc		external	<EXTERNAL>::MID_DISP_UpdateScaling
+0x360e0		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x360e8		external	<EXTERNAL>::__android_log_print
+0x360ec		external	<EXTERNAL>::android::Parcel::readInt32
+0x360f0		external	<EXTERNAL>::__gxx_personality_v0
+0x360f4		external	<EXTERNAL>::android::String16::~String16
+0x360f8		external	<EXTERNAL>::MID_DISP_SetSupFrontPanelLayerOFF
+0x360fc		external	<EXTERNAL>::MID_DISP_Get_Video_FCA
+0x36100		external	<EXTERNAL>::android::BBinder::transact
+0x36104		external	<EXTERNAL>::MID_DISP_PQ_Disable
+0x36108		external	<EXTERNAL>::MID_DISP_SetDispDisableDirectly
+0x3610c		external	<EXTERNAL>::MID_DISP_GetContrast
+0x36110		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x36114		external	<EXTERNAL>::android::Parcel::write
+0x36118		external	<EXTERNAL>::MID_DISP_Panel_Tool_READ
+0x3611c		external	<EXTERNAL>::MID_TVD_SetSaturation
+0x36120		external	<EXTERNAL>::android::IInterface::IInterface
+0x36124		external	<EXTERNAL>::android::BBinder::linkToDeath
+0x36128		external	<EXTERNAL>::MID_DISP_GetSrcWin
+0x3612c		external	<EXTERNAL>::MID_DISP_GetSaturation
+0x36130		external	<EXTERNAL>::android::RefBase::decStrong
+0x36134		external	<EXTERNAL>::MID_DISP_SetContrast
+0x36138		external	<EXTERNAL>::android::String16::String16
+0x3613c		external	<EXTERNAL>::MID_DISP_SDBG_CMD_WRITE
+0x36140		external	<EXTERNAL>::MID_DISP_SetColortemp
+0x36144		external	<EXTERNAL>::MID_DISP_SetVideoSrcToDispWithRatio
+0x36148		external	<EXTERNAL>::android::BBinder::attachObject
+0x3614c		external	<EXTERNAL>::MID_DISP_GetDmixPlane
+0x36150		external	<EXTERNAL>::__cxa_end_cleanup
+0x36154		external	<EXTERNAL>::MID_DISP_Get_DispOutputRatio
+0x36158		external	<EXTERNAL>::MID_DISP_Scene_Select
+0x3615c		external	<EXTERNAL>::MID_DISP_Set_ClosedCaptionEnable
+0x36160		external	<EXTERNAL>::MID_DISP_SetSupFrontPanelLayerON
+0x36164		external	<EXTERNAL>::MID_DISP_SetSaturation
+0x36168		external	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x3616c		external	<EXTERNAL>::MID_DISP_GetDispEnableEx
+0x36170		external	<EXTERNAL>::MID_DISP_Set_Osd_Luma
+0x36174		external	<EXTERNAL>::android::RefBase::~RefBase
+0x36178		external	<EXTERNAL>::MID_DISP_Set_VppBlackScreenAfterClose
+0x3617c		external	<EXTERNAL>::android::BBinder::getInterfaceDescriptor
+0x36180		external	<EXTERNAL>::MID_DISP_GetSrcMemInfoEx
+0x36184		external	<EXTERNAL>::MID_DISP_DisableOsdScaling
+0x36188		external	<EXTERNAL>::MID_DISP_Get_Osd_Luma
+0x3618c		external	<EXTERNAL>::android::Parcel::Parcel
+0x36190		external	<EXTERNAL>::MID_DISP_GetHue
+0x36194		external	<EXTERNAL>::MID_TVD_SetContrast
+0x3619c		external	<EXTERNAL>::MID_DISP_Set_System_NP_Format
+0x361a0		external	<EXTERNAL>::MID_DISP_PQ_Tool_READ
+0x361a4		external	<EXTERNAL>::android::IBinder::localBinder
+0x361a8		external	<EXTERNAL>::MID_DISP_SetDispFrmRate
+0x361ac		external	<EXTERNAL>::malloc
+0x361b0		external	<EXTERNAL>::android::RefBase::RefBase
+0x361b4		external	<EXTERNAL>::MID_DISP_SetVideoSrcToDisp
+0x361b8		external	<EXTERNAL>::MID_DISP_SetSpreadSpectrum
+0x361bc		external	<EXTERNAL>::MID_DISP_SetMaskSel
+0x361c0		external	<EXTERNAL>::android::BBinder::~BBinder
+0x361c4		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x361c8		external	<EXTERNAL>::android::BBinder::isBinderAlive
+0x361cc		external	<EXTERNAL>::MID_DISP_EnableOsdScaling
+0x361d0		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x361d4		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x361d8		external	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x361dc		external	<EXTERNAL>::MID_DISP_SetSrcWin
+0x361e0		external	<EXTERNAL>::MID_DISP_SetSrcPlaneEnable
+0x361e4		external	<EXTERNAL>::android::Parcel::checkInterface
+0x361e8		external	<EXTERNAL>::MID_DISP_SetDispSpanMode
+0x361ec		external	<EXTERNAL>::MID_DISP_PQ_Tool_WRITE
+0x361f0		external	<EXTERNAL>::MID_DISP_Get_DisplayMode
+0x361f4		external	<EXTERNAL>::MID_DISP_SetOverscanMode
+0x361f8		external	<EXTERNAL>::android::BBinder::dump
+0x361fc		external	<EXTERNAL>::MID_DISP_Set_OSD_Window_Scaling
+0x36200		external	<EXTERNAL>::MID_DISP_Black_Panel
+0x36204		external	<EXTERNAL>::MID_DISP_SetForceDispMode
+0x36208		external	<EXTERNAL>::android::IBinder::checkSubclass
+0x3620c		external	<EXTERNAL>::MID_DISP_SetDispEnableEx
+0x36210		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x36214		external	<EXTERNAL>::MID_DISP_SetDispWin
+0x36218		external	<EXTERNAL>::android::BBinder::onTransact
+0x3621c		external	<EXTERNAL>::MID_DISP_Get_Video_Luma
+0x36220		external	<EXTERNAL>::MID_DISP_GetActivePlane
+0x36224		external	<EXTERNAL>::MID_DISP_Set_DispOutputRatio
+0x36228		external	<EXTERNAL>::MID_DISP_SetBgColor
+0x3622c		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x36230		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x36234		external	<EXTERNAL>::operator.delete
+0x36238		external	<EXTERNAL>::operator.new
+0x3623c		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x36240		external	<EXTERNAL>::MID_DISP_GetDispSpanMode
+0x36244		external	<EXTERNAL>::MID_DISP_SetDispAspect
+0x36250		external	<EXTERNAL>::MID_DISP_GetVideoSrcToDisp
+0x36254		external	<EXTERNAL>::__cxa_finalize
+0x36258		external	<EXTERNAL>::MID_DISP_Set_Video_FCA

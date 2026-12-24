@@ -1,0 +1,67 @@
+address	line	status	symbol
+0x109b4	1	ok	_DT_INIT
+0x109d4	8	ok	<EXTERNAL>::abort
+0x109e0	15	ok	<EXTERNAL>::__libc_start_main
+0x109f8	22	ok	<EXTERNAL>::sem_init
+0x10a04	31	ok	<EXTERNAL>::sem_destroy
+0x10a10	40	ok	<EXTERNAL>::usleep
+0x10a1c	49	ok	<EXTERNAL>::free
+0x10a28	56	ok	<EXTERNAL>::gettimeofday
+0x10a34	65	ok	<EXTERNAL>::pthread_mutex_unlock
+0x10a40	74	ok	<EXTERNAL>::pthread_mutex_lock
+0x10a4c	83	ok	<EXTERNAL>::pthread_create
+0x10a58	93	ok	<EXTERNAL>::audio::SPAudioRecord::destroy
+0x10a64	100	ok	<EXTERNAL>::sem_post
+0x10a70	109	ok	<EXTERNAL>::pthread_mutex_destroy
+0x10a7c	118	ok	<EXTERNAL>::printf
+0x10a88	127	ok	<EXTERNAL>::audio::SPAudioTrack::create
+0x10a94	135	ok	<EXTERNAL>::pthread_mutex_init
+0x10aa0	144	ok	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x10aac	151	ok	<EXTERNAL>::audio::SPAudioRecord::create
+0x10ab8	158	ok	<EXTERNAL>::audio::SPAudioTrack::destroy
+0x10ac4	165	ok	<EXTERNAL>::malloc
+0x10ad0	174	ok	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x10adc	181	ok	<EXTERNAL>::puts
+0x10ae8	190	ok	<EXTERNAL>::sem_wait
+0x10af4	199	ok	<EXTERNAL>::exit
+0x10b00	206	ok	<EXTERNAL>::__errno_location
+0x10b0c	215	ok	<EXTERNAL>::pthread_join
+0x10b18	224	ok	FUN_00010b18
+0x10ec0	393	ok	entry
+0x10ef0	404	ok	FUN_00010ef0
+0x10f14	411	ok	FUN_00010f14
+0x10f38	417	ok	FUN_00010f38
+0x10f64	423	ok	_FINI_0
+0x10f7c	433	ok	_INIT_0
+0x10f80	439	ok	FUN_00010f80
+0x10fc4	454	ok	FUN_00010fc4
+0x111fc	557	ok	FUN_000111fc
+0x11240	574	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x23010		external	<EXTERNAL>::pthread_mutex_unlock
+0x23014		external	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x23018		external	<EXTERNAL>::sem_wait
+0x2301c		external	<EXTERNAL>::abort
+0x23020		external	<EXTERNAL>::free
+0x23024		external	<EXTERNAL>::pthread_mutex_lock
+0x23028		external	<EXTERNAL>::audio::SPAudioRecord::destroy
+0x2302c		external	<EXTERNAL>::audio::SPAudioRecord::create
+0x23030		external	<EXTERNAL>::audio::SPAudioTrack::destroy
+0x23034		external	<EXTERNAL>::exit
+0x23038		external	<EXTERNAL>::__libc_start_main
+0x2303c		external	<EXTERNAL>::usleep
+0x23040		external	<EXTERNAL>::audio::SPAudioTrack::create
+0x23044		external	<EXTERNAL>::__errno_location
+0x23048		external	<EXTERNAL>::pthread_create
+0x2304c		external	<EXTERNAL>::pthread_mutex_init
+0x23050		external	<EXTERNAL>::sem_destroy
+0x23054		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x23058		external	<EXTERNAL>::sem_init
+0x2305c		external	<EXTERNAL>::gettimeofday
+0x23060		external	<EXTERNAL>::puts
+0x23064		external	<EXTERNAL>::pthread_join
+0x23068		external	<EXTERNAL>::sem_post
+0x2306c		external	<EXTERNAL>::pthread_mutex_destroy
+0x23070		external	<EXTERNAL>::printf
+0x23074		external	<EXTERNAL>::malloc

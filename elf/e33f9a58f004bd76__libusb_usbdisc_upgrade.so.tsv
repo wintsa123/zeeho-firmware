@@ -1,0 +1,62 @@
+address	line	status	symbol
+0x107e0	1	ok	_DT_INIT
+0x10800	8	ok	UsbDisc_fsize
+0x1080c	15	ok	open_seek
+0x10824	22	ok	<EXTERNAL>::fclose
+0x10830	31	ok	<EXTERNAL>::atapiInitRequest
+0x1083c	38	ok	<EXTERNAL>::memset
+0x10848	47	ok	checkCARDPort
+0x10854	54	ok	<EXTERNAL>::free
+0x10860	61	ok	<EXTERNAL>::access
+0x1086c	70	ok	<EXTERNAL>::fseek
+0x10878	79	ok	<EXTERNAL>::ioctl
+0x10884	88	ok	<EXTERNAL>::getODDdrv_fd
+0x10890	95	ok	<EXTERNAL>::fopen64
+0x1089c	104	ok	<EXTERNAL>::ftell
+0x108a8	113	ok	<EXTERNAL>::printf
+0x108b4	122	ok	<EXTERNAL>::malloc
+0x108c0	131	ok	checkUSBPort
+0x108cc	138	ok	<EXTERNAL>::puts
+0x108d8	147	ok	<EXTERNAL>::snprintf
+0x108e4	156	ok	<EXTERNAL>::fread
+0x108f0	165	ok	UsbDisc_Upgrade_Data
+0x108fc	172	ok	<EXTERNAL>::__cxa_finalize
+0x10908	179	ok	<EXTERNAL>::sprintf
+0x10914	188	ok	entry
+0x10938	195	ok	FUN_00010938
+0x10964	201	ok	FUN_00010964
+0x10998	207	ok	_FINI_0
+0x109d8	218	ok	_INIT_0
+0x109dc	224	ok	UsbDisc_Upgrade_Data
+0x10a64	255	ok	UsbDisc_Upgrade_Start
+0x10aec	283	ok	UsbDisc_Upgrade_Status
+0x10b6c	316	ok	UsbDisc_Upgrade_CheckSum
+0x10bf4	344	ok	UsbDisc_Upgrade_Memory_Init
+0x10c60	367	ok	open_seek
+0x10cc0	391	ok	checkCARDPort
+0x10d44	438	ok	checkUSBPort
+0x10de0	491	ok	UsbDisc_fsize
+0x10e38	510	ok	UsbDisc_get_FileSize
+0x10e4c	516	ok	UsbDisc_Get_Percent
+0x10e60	522	ok	UsbDisc_Upgrade
+0x11074	610	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x23004		external	<EXTERNAL>::fclose
+0x23008		external	<EXTERNAL>::atapiInitRequest
+0x2300c		external	<EXTERNAL>::memset
+0x23014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23018		external	<EXTERNAL>::free
+0x2301c		external	<EXTERNAL>::access
+0x23020		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23024		external	<EXTERNAL>::fseek
+0x23028		external	<EXTERNAL>::ioctl
+0x2302c		external	<EXTERNAL>::getODDdrv_fd
+0x23030		external	<EXTERNAL>::fopen64
+0x23034		external	<EXTERNAL>::ftell
+0x23038		external	<EXTERNAL>::printf
+0x2303c		external	<EXTERNAL>::malloc
+0x23040		external	<EXTERNAL>::puts
+0x23044		external	<EXTERNAL>::snprintf
+0x23048		external	<EXTERNAL>::fread
+0x2304c		external	<EXTERNAL>::__cxa_finalize
+0x23050		external	<EXTERNAL>::sprintf

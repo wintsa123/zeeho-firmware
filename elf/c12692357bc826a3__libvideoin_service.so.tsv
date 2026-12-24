@@ -1,0 +1,386 @@
+address	line	status	symbol
+0x19364	1	ok	_DT_INIT
+0x19384	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x19390	15	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_erase
+0x1939c	25	ok	android::BpInterface<videoin::IVideoInCallback>::~BpInterface
+0x193a8	34	ok	std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::_M_erase
+0x193b4	45	ok	videoin::BpVideoIn::~BpVideoIn
+0x193c0	52	ok	android::sp<android::IBinder>::~sp
+0x193cc	59	ok	<EXTERNAL>::strzcmp16
+0x193d8	66	ok	<EXTERNAL>::CallbackManager::CallbackManager
+0x193e4	73	ok	libbinder.so::android::Parcel::writeInterfaceToken
+0x193f0	80	ok	<EXTERNAL>::operator.delete[]
+0x193fc	87	ok	libbinder.so::android::Parcel::writeInt32
+0x19408	94	ok	android::BpInterface<videoin::IVideoIn>::~BpInterface
+0x19414	102	ok	libbinder.so::android::Parcel::~Parcel
+0x19420	109	ok	<EXTERNAL>::android::Thread::Thread
+0x1942c	116	ok	<EXTERNAL>::CallbackManager::findCallbackHandlers
+0x19444	123	ok	videoin::BnVideoIn::~BnVideoIn
+0x19450	130	ok	videoin::BpVideoIn::free_va
+0x1945c	137	ok	android::BnInterface<videoin::IVideoIn>::BnInterface
+0x19468	144	ok	<EXTERNAL>::operator.delete
+0x19474	151	ok	android::BnInterface<videoin::IVideoIn>::~BnInterface
+0x19480	159	ok	libbinder.so::android::IInterface::~IInterface
+0x1948c	166	ok	android::sp<videoin::IVideoInCallback>::sp
+0x19498	174	ok	android::sp<videoin::IVideoInCallback>::~sp
+0x194b4	181	ok	libbinder.so::android::Parcel::writeStrongBinder
+0x194c0	188	ok	libbinder.so::android::Parcel::read
+0x194cc	195	ok	libbinder.so::android::BBinder::BBinder
+0x194d8	202	ok	videoin::BpVideoIn::flush_and_invalidate
+0x194e4	209	ok	videoin::IVideoIn::~IVideoIn
+0x194f0	216	ok	<EXTERNAL>::__android_log_print
+0x194fc	223	ok	BpVideoInCallback::BpVideoInCallback
+0x19508	230	ok	libbinder.so::android::Parcel::readInt32
+0x19514	237	ok	<EXTERNAL>::__gxx_personality_v0
+0x19520	244	ok	<EXTERNAL>::CallbackManager::addCallbackObject
+0x1952c	251	ok	<EXTERNAL>::CallbackManager::removeClient
+0x19538	258	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<android::IInterface>>,std::_Select1st<std::pair<int_const,android::sp<android::IInterface>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<android::IInterface>>>>::_M_erase
+0x19544	269	ok	<EXTERNAL>::ioctl
+0x19550	278	ok	videoin::BpVideoIn::init_buf_pal_info
+0x1955c	285	ok	BpVideoInCallback::~BpVideoInCallback
+0x19568	292	ok	android::sp<android::IInterface>::~sp
+0x19574	299	ok	libbinder.so::android::Parcel::write
+0x19580	306	ok	android::BpInterface<videoin::IVideoIn>::~BpInterface
+0x1958c	314	ok	libbinder.so::android::IInterface::IInterface
+0x19598	321	ok	std::_Rb_tree<std::pair<int,android::sp<android::IInterface>>,std::pair<int,android::sp<android::IInterface>>,std::_Identity<std::pair<int,android::sp<android::IInterface>>>,std::less<std::pair<int,android::sp<android::IInterface>>>,std::allocator<std::pair<int,android::sp<android::IInterface>>>>::~_Rb_tree
+0x195a4	332	ok	<EXTERNAL>::android::RefBase::decStrong
+0x195b0	339	ok	android::BpInterface<videoin::IVideoInCallback>::~BpInterface
+0x195bc	348	ok	<EXTERNAL>::android::String16::String16
+0x195c8	355	ok	<EXTERNAL>::IPC_FunctionCall
+0x195d4	362	ok	<EXTERNAL>::__cxa_end_cleanup
+0x195e0	369	ok	<EXTERNAL>::android::Thread::~Thread
+0x195ec	376	ok	<EXTERNAL>::open64
+0x195f8	385	ok	videoin::IVideoIn::getInterfaceDescriptor
+0x195fc	392	ok	videoin::IVideoIn::getInterfaceDescriptor
+0x19608	399	ok	<EXTERNAL>::CallbackManager::removeCallbackObject
+0x19614	406	ok	libbinder.so::android::BpRefBase::BpRefBase
+0x19620	413	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x1962c	420	ok	videoin::BnVideoIn::BnVideoIn
+0x19638	427	ok	libbinder.so::android::IInterface::asBinder
+0x19644	434	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x19650	441	ok	videoin::BnVideoIn::~BnVideoIn
+0x1965c	448	ok	<EXTERNAL>::close
+0x19668	457	ok	videoin::IVideoInCallback::getInterfaceDescriptor
+0x1966c	464	ok	videoin::IVideoInCallback::getInterfaceDescriptor
+0x19678	471	ok	libbinder.so::android::Parcel::Parcel
+0x19684	478	ok	android::BnInterface<videoin::IVideoIn>::~BnInterface
+0x19690	486	ok	<EXTERNAL>::malloc
+0x1969c	495	ok	<EXTERNAL>::mmap64
+0x196a8	504	ok	<EXTERNAL>::android::RefBase::RefBase
+0x196b4	511	ok	libbinder.so::android::Parcel::readStrongBinder
+0x196c0	518	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_erase
+0x196cc	529	ok	<EXTERNAL>::__dynamic_cast
+0x196d8	536	ok	<EXTERNAL>::CallbackManager::getCallbackHandler
+0x196e4	543	ok	libbinder.so::android::BBinder::~BBinder
+0x196f0	550	ok	videoin::BpVideoIn::BpVideoIn
+0x196fc	557	ok	std::_Rb_tree<std::pair<int,android::sp<android::IInterface>>,std::pair<int,android::sp<android::IInterface>>,std::_Identity<std::pair<int,android::sp<android::IInterface>>>,std::less<std::pair<int,android::sp<android::IInterface>>>,std::allocator<std::pair<int,android::sp<android::IInterface>>>>::_M_erase
+0x19708	568	ok	videoin::IVideoIn::IVideoIn
+0x19714	575	ok	videoin::IVideoIn::~IVideoIn
+0x19720	582	ok	libbinder.so::android::BpRefBase::~BpRefBase
+0x1972c	589	ok	<EXTERNAL>::CallbackManager::addClient
+0x19738	596	ok	videoin::InstantReverseCallbackThread::~InstantReverseCallbackThread
+0x19744	605	ok	libbinder.so::android::Parcel::checkInterface
+0x19750	612	ok	<EXTERNAL>::munmap
+0x1975c	621	ok	videoin::VideoIn::findCallbackHandlers
+0x19768	628	ok	videoin::IVideoInCallback::asInterface
+0x19778	635	ok	libbinder.so::android::BBinder::onTransact
+0x19784	642	ok	videoin::InstantReverseCallbackThread::InstantReverseCallbackThread
+0x19790	651	ok	videoin::IVideoInCallback::IVideoInCallback
+0x1979c	658	ok	videoin::IVideoInCallback::~IVideoInCallback
+0x197a8	665	ok	videoin::BpVideoIn::p2v
+0x197b4	672	ok	<EXTERNAL>::operator.delete
+0x197c0	679	ok	<EXTERNAL>::operator.new
+0x197cc	688	ok	android::BpInterface<videoin::IVideoIn>::BpInterface
+0x197d8	697	ok	android::BpInterface<videoin::IVideoInCallback>::BpInterface
+0x197e4	706	ok	android::sp<videoin::IVideoInCallback>::operator=
+0x197f0	715	ok	<EXTERNAL>::__cxa_finalize
+0x197fc	722	ok	videoin::IVideoInCallback::~IVideoInCallback
+0x19808	729	ok	videoin::VideoIn::~VideoIn
+0x19814	736	ok	<EXTERNAL>::getpagesize
+0x19820	745	ok	entry
+0x19860	753	ok	_INIT_2
+0x198a0	762	ok	_INIT_3
+0x198d0	770	ok	FUN_000198d0
+0x198f4	777	ok	FUN_000198f4
+0x19920	783	ok	FUN_00019920
+0x19954	789	ok	_FINI_0
+0x19994	800	ok	_INIT_0
+0x19998	806	ok	videoin::IVideoIn::getInterfaceDescriptor
+0x199b4	812	ok	android::BpInterface<videoin::IVideoIn>::onAsBinder
+0x199b8	819	ok	android::BnInterface<videoin::IVideoIn>::onAsBinder
+0x199bc	826	ok	android::BnInterface<videoin::IVideoIn>::getInterfaceDescriptor
+0x199c0	833	ok	android::BnInterface<videoin::IVideoIn>::getInterfaceDescriptor
+0x199c6	842	ok	videoin::BpVideoIn::getReverseChannel
+0x19a34	863	ok	videoin::BpVideoIn::forceTurnOffFront
+0x19a98	881	ok	videoin::BpVideoIn::getReverseFrontMirror
+0x19afe	899	ok	videoin::BpVideoIn::readyToControlUILayer
+0x19b62	917	ok	videoin::BpVideoIn::enableUILayer
+0x19bc6	935	ok	videoin::BpVideoIn::isAutoHideUILayer
+0x19c2c	953	ok	videoin::BpVideoIn::destroyRAL
+0x19c90	971	ok	videoin::BpVideoIn::getSignalStatus
+0x19cf6	989	ok	videoin::BpVideoIn::getReverseMirror
+0x19d5c	1007	ok	videoin::BpVideoIn::setReverseChannel
+0x19dd8	1028	ok	videoin::BpVideoIn::setFrontTime
+0x19e46	1048	ok	videoin::BpVideoIn::setReverseFrontMirror
+0x19eb4	1068	ok	videoin::BpVideoIn::reverseOffToFront
+0x19f22	1088	ok	videoin::BpVideoIn::setReverseMirror
+0x19f90	1107	ok	videoin::BpVideoIn::setReverseVerticalMirror
+0x19ffe	1126	ok	videoin::BpVideoIn::setVerticalMirror
+0x1a06c	1145	ok	videoin::BpVideoIn::getMirror
+0x1a0dc	1164	ok	videoin::BpVideoIn::setMirror
+0x1a158	1184	ok	videoin::BpVideoIn::selectChannel
+0x1a1d4	1204	ok	videoin::BpVideoIn::streamOff
+0x1a242	1223	ok	videoin::BpVideoIn::streamOn
+0x1a2b0	1242	ok	videoin::BpVideoIn::destroyCallback
+0x1a31e	1262	ok	videoin::BpVideoIn::unregisterCallback
+0x1a3a4	1284	ok	videoin::BpVideoIn::registerCallback
+0x1a42c	1306	ok	android::BnInterface<videoin::IVideoIn>::queryLocalInterface
+0x1a484	1340	ok	android::BnInterface<videoin::IVideoIn>::queryLocalInterface
+0x1a48c	1349	ok	videoin::BpVideoIn::p2v
+0x1a504	1380	ok	videoin::BpVideoIn::getRALHandle
+0x1a6d4	1462	ok	videoin::BpVideoIn::takeSnapshot
+0x1a7c0	1520	ok	videoin::BpVideoIn::free_va
+0x1a824	1542	ok	videoin::BpVideoIn::releaseRALHandle
+0x1a9f4	1624	ok	videoin::BpVideoIn::flush_and_invalidate
+0x1aab8	1663	ok	videoin::BpVideoIn::updateRAL
+0x1abf0	1716	ok	videoin::BpVideoIn::unlockSnapshot
+0x1acc4	1745	ok	videoin::BpVideoIn::init_buf_pal_info
+0x1ad68	1787	ok	videoin::BpVideoIn::getRALBufferCount
+0x1add4	1808	ok	videoin::IVideoIn::IVideoIn
+0x1adf0	1823	ok	videoin::IVideoIn::IVideoIn
+0x1ae6c	1832	ok	videoin::IVideoIn::~IVideoIn
+0x1aee8	1845	ok	android::BpInterface<videoin::IVideoIn>::~BpInterface
+0x1afcc	1861	ok	videoin::BpVideoIn::~BpVideoIn
+0x1afd4	1907	ok	videoin::BpVideoIn::~BpVideoIn
+0x1afdc	1952	ok	videoin::BpVideoIn::~BpVideoIn
+0x1afec	1959	ok	videoin::BpVideoIn::~BpVideoIn
+0x1aff2	1966	ok	videoin::BpVideoIn::~BpVideoIn
+0x1b006	1974	ok	videoin::BpVideoIn::~BpVideoIn
+0x1b016	1981	ok	videoin::BpVideoIn::~BpVideoIn
+0x1b01c	1988	ok	android::BpInterface<videoin::IVideoIn>::~BpInterface
+0x1b024	2000	ok	android::BpInterface<videoin::IVideoIn>::~BpInterface
+0x1b034	2008	ok	android::BpInterface<videoin::IVideoIn>::~BpInterface
+0x1b03a	2016	ok	android::BpInterface<videoin::IVideoIn>::~BpInterface
+0x1b04e	2025	ok	android::BpInterface<videoin::IVideoIn>::~BpInterface
+0x1b05e	2033	ok	android::BpInterface<videoin::IVideoIn>::~BpInterface
+0x1b064	2041	ok	videoin::IVideoIn::~IVideoIn
+0x1b06c	2050	ok	videoin::IVideoIn::~IVideoIn
+0x1b07e	2057	ok	videoin::IVideoIn::~IVideoIn
+0x1b092	2065	ok	videoin::IVideoIn::~IVideoIn
+0x1b0a4	2072	ok	android::BpInterface<videoin::IVideoIn>::BpInterface
+0x1b0e4	2090	ok	videoin::BpVideoIn::BpVideoIn
+0x1b160	2115	ok	videoin::BpVideoIn::BpVideoIn
+0x1b1a8	2144	ok	android::BpInterface<videoin::IVideoIn>::BpInterface
+0x1b1fc	2155	ok	android::sp<android::IBinder>::~sp
+0x1b216	2167	ok	videoin::BpVideoIn::establishCallback
+0x1b2ac	2191	ok	android::sp<android::IInterface>::~sp
+0x1b2c8	2204	ok	videoin::IVideoIn::asInterface
+0x1b390	2239	ok	android::sp<videoin::IVideoInCallback>::~sp
+0x1b3ac	2252	ok	videoin::BnVideoIn::onTransact
+0x1b88c	2564	ok	videoin::BnVideoIn::onTransact
+0x1b894	2573	ok	videoin::IVideoInCallback::getInterfaceDescriptor
+0x1b8b0	2579	ok	android::BpInterface<videoin::IVideoInCallback>::onAsBinder
+0x1b8b4	2587	ok	android::BnInterface<videoin::IVideoInCallback>::onAsBinder
+0x1b8b8	2595	ok	android::BnInterface<videoin::IVideoInCallback>::getInterfaceDescriptor
+0x1b8bc	2602	ok	android::BnInterface<videoin::IVideoInCallback>::getInterfaceDescriptor
+0x1b8c2	2611	ok	BpVideoInCallback::onSignalChanged
+0x1b932	2629	ok	BpVideoInCallback::onReverseGearChanged
+0x1b9a4	2647	ok	videoin::BnVideoInCallback::onTransact
+0x1ba50	2686	ok	videoin::BnVideoInCallback::onTransact
+0x1ba58	2695	ok	android::BnInterface<videoin::IVideoInCallback>::queryLocalInterface
+0x1bab0	2729	ok	android::BnInterface<videoin::IVideoInCallback>::queryLocalInterface
+0x1bab8	2738	ok	videoin::IVideoInCallback::IVideoInCallback
+0x1bad4	2753	ok	videoin::IVideoInCallback::IVideoInCallback
+0x1bb50	2762	ok	videoin::IVideoInCallback::~IVideoInCallback
+0x1bbcc	2775	ok	android::BpInterface<videoin::IVideoInCallback>::~BpInterface
+0x1bbd4	2792	ok	android::BpInterface<videoin::IVideoInCallback>::~BpInterface
+0x1bbdc	2805	ok	android::BpInterface<videoin::IVideoInCallback>::~BpInterface
+0x1bbec	2814	ok	android::BpInterface<videoin::IVideoInCallback>::~BpInterface
+0x1bbf2	2823	ok	android::BpInterface<videoin::IVideoInCallback>::~BpInterface
+0x1bc06	2833	ok	android::BpInterface<videoin::IVideoInCallback>::~BpInterface
+0x1bc16	2842	ok	android::BpInterface<videoin::IVideoInCallback>::~BpInterface
+0x1bc1c	2851	ok	videoin::IVideoInCallback::~IVideoInCallback
+0x1bc24	2860	ok	videoin::IVideoInCallback::~IVideoInCallback
+0x1bc36	2867	ok	videoin::IVideoInCallback::~IVideoInCallback
+0x1bc4a	2875	ok	videoin::IVideoInCallback::~IVideoInCallback
+0x1bc5c	2882	ok	android::BpInterface<videoin::IVideoInCallback>::BpInterface
+0x1bc9c	2900	ok	BpVideoInCallback::BpVideoInCallback
+0x1bcf0	2913	ok	BpVideoInCallback::BpVideoInCallback
+0x1bd10	2930	ok	android::BpInterface<videoin::IVideoInCallback>::BpInterface
+0x1bd64	2941	ok	videoin::IVideoInCallback::asInterface
+0x1be94	2977	ok	BpVideoInCallback::~BpVideoInCallback
+0x1be9c	2989	ok	BpVideoInCallback::~BpVideoInCallback
+0x1bea2	2996	ok	BpVideoInCallback::~BpVideoInCallback
+0x1beb2	3003	ok	BpVideoInCallback::~BpVideoInCallback
+0x1bec6	3011	ok	BpVideoInCallback::~BpVideoInCallback
+0x1becc	3018	ok	BpVideoInCallback::~BpVideoInCallback
+0x1bedc	3025	ok	BpVideoInCallback::~BpVideoInCallback
+0x1bee4	3040	ok	videoin::VideoIn::releaseRALHandle
+0x1bf14	3047	ok	videoin::VideoIn::isAutoHideUILayer
+0x1bf44	3054	ok	videoin::VideoIn::enableUILayer
+0x1bf74	3061	ok	videoin::VideoIn::readyToControlUILayer
+0x1bfa4	3068	ok	android::sp<videoin::VideoIn>::~sp
+0x1bfc0	3080	ok	videoin::VideoIn::streamOn
+0x1c084	3124	ok	videoin::VideoIn::streamOff
+0x1c144	3168	ok	videoin::VideoIn::selectChannel
+0x1c1dc	3209	ok	videoin::VideoIn::setMirror
+0x1c238	3236	ok	videoin::VideoIn::getMirror
+0x1c2a0	3263	ok	videoin::VideoIn::getReverseMirror
+0x1c308	3288	ok	videoin::VideoIn::getSignalStatus
+0x1c35c	3305	ok	videoin::VideoIn::unlockSnapshot
+0x1c3b0	3325	ok	videoin::VideoIn::setVerticalMirror
+0x1c40c	3349	ok	videoin::VideoIn::setReverseVerticalMirror
+0x1c468	3373	ok	videoin::VideoIn::getRALBufferCount
+0x1c4bc	3391	ok	videoin::VideoIn::updateRAL
+0x1c518	3413	ok	videoin::VideoIn::destroyRAL
+0x1c56c	3433	ok	videoin::VideoIn::setReverseMirror
+0x1c5c8	3457	ok	videoin::VideoIn::reverseOffToFront
+0x1c620	3479	ok	videoin::VideoIn::getReverseFrontMirror
+0x1c688	3504	ok	videoin::VideoIn::setReverseFrontMirror
+0x1c6e4	3528	ok	videoin::VideoIn::setFrontTime
+0x1c73c	3550	ok	videoin::VideoIn::forceTurnOffFront
+0x1c790	3570	ok	videoin::VideoIn::getReverseChannel
+0x1c7ec	3594	ok	videoin::VideoIn::unregisterCallback
+0x1c828	3610	ok	videoin::VideoIn::destroyCallback
+0x1c864	3626	ok	videoin::VideoIn::takeSnapshot
+0x1c90c	3672	ok	videoin::VideoIn::getRALHandle
+0x1c994	3718	ok	videoin::VideoIn::setReverseChannel
+0x1ca24	3750	ok	videoin::InstantReverseCallbackThread::threadLoop
+0x1ca5c	3767	ok	videoin::InstantReverseCallbackThread::threadLoop
+0x1ca6e	3775	ok	FUN_0001ca6e
+0x1ca9c	3791	ok	android::BnInterface<videoin::IVideoIn>::BnInterface
+0x1cad8	3809	ok	android::BnInterface<videoin::IVideoIn>::BnInterface
+0x1cba0	3821	ok	android::BnInterface<videoin::IVideoIn>::~BnInterface
+0x1cba8	3837	ok	android::BnInterface<videoin::IVideoIn>::~BnInterface
+0x1cbb0	3849	ok	android::BnInterface<videoin::IVideoIn>::~BnInterface
+0x1cbc0	3857	ok	android::BnInterface<videoin::IVideoIn>::~BnInterface
+0x1cbc6	3865	ok	android::BnInterface<videoin::IVideoIn>::~BnInterface
+0x1cbda	3874	ok	android::BnInterface<videoin::IVideoIn>::~BnInterface
+0x1cbea	3882	ok	android::BnInterface<videoin::IVideoIn>::~BnInterface
+0x1cbf0	3890	ok	videoin::BnVideoIn::BnVideoIn
+0x1cc10	3906	ok	videoin::BnVideoIn::BnVideoIn
+0x1cca4	3916	ok	videoin::BnVideoIn::~BnVideoIn
+0x1ce58	3930	ok	videoin::BnVideoIn::~BnVideoIn
+0x1ce60	3940	ok	videoin::BnVideoIn::~BnVideoIn
+0x1ce70	3947	ok	videoin::BnVideoIn::~BnVideoIn
+0x1ce76	3954	ok	videoin::BnVideoIn::~BnVideoIn
+0x1ce8a	3962	ok	videoin::BnVideoIn::~BnVideoIn
+0x1ce9a	3969	ok	videoin::BnVideoIn::~BnVideoIn
+0x1cea0	3976	ok	videoin::VideoIn::VideoIn
+0x1cea8	4027	ok	videoin::VideoIn::VideoIn
+0x1ceb0	4077	ok	videoin::VideoIn::findCallbackHandlers
+0x1ceec	4094	ok	videoin::VideoIn::establishCallback
+0x1cfe4	4123	ok	videoin::InstantReverseCallbackThread::~InstantReverseCallbackThread
+0x1cfec	4145	ok	videoin::InstantReverseCallbackThread::~InstantReverseCallbackThread
+0x1cff4	4166	ok	videoin::InstantReverseCallbackThread::~InstantReverseCallbackThread
+0x1d006	4175	ok	videoin::InstantReverseCallbackThread::~InstantReverseCallbackThread
+0x1d018	4184	ok	videoin::InstantReverseCallbackThread::~InstantReverseCallbackThread
+0x1d02c	4194	ok	videoin::InstantReverseCallbackThread::~InstantReverseCallbackThread
+0x1d03e	4203	ok	videoin::InstantReverseCallbackThread::~InstantReverseCallbackThread
+0x1d050	4212	ok	android::sp<videoin::IVideoInCallback>::operator=
+0x1d07e	4230	ok	android::sp<videoin::IVideoInCallback>::sp
+0x1d09c	4244	ok	videoin::InstantReverseCallbackThread::InstantReverseCallbackThread
+0x1d118	4259	ok	videoin::VideoIn::registerCallback
+0x1d244	4306	ok	videoin::InstantReverseCallbackThread::InstantReverseCallbackThread
+0x1d270	4326	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<android::IInterface>>,std::_Select1st<std::pair<int_const,android::sp<android::IInterface>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<android::IInterface>>>>::_M_erase
+0x1d296	4345	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_erase
+0x1d2b4	4363	ok	std::_Rb_tree<std::pair<int,android::sp<android::IInterface>>,std::pair<int,android::sp<android::IInterface>>,std::_Identity<std::pair<int,android::sp<android::IInterface>>>,std::less<std::pair<int,android::sp<android::IInterface>>>,std::allocator<std::pair<int,android::sp<android::IInterface>>>>::_M_erase
+0x1d2da	4382	ok	std::_Rb_tree<std::pair<int,android::sp<android::IInterface>>,std::pair<int,android::sp<android::IInterface>>,std::_Identity<std::pair<int,android::sp<android::IInterface>>>,std::less<std::pair<int,android::sp<android::IInterface>>>,std::allocator<std::pair<int,android::sp<android::IInterface>>>>::~_Rb_tree
+0x1d2e8	4394	ok	IPC_REQ_SignalChangeCallbackFunc
+0x1d460	4477	ok	IPC_REQ_ReverseGearCallBackFunc
+0x1d5e4	4557	ok	std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_erase
+0x1d602	4574	ok	std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::_M_erase
+0x1d738	4595	ok	videoin::VideoIn::~VideoIn
+0x1d740	4639	ok	videoin::VideoIn::~VideoIn
+0x1d748	4682	ok	videoin::VideoIn::~VideoIn
+0x1d75a	4689	ok	videoin::VideoIn::~VideoIn
+0x1d762	4696	ok	videoin::VideoIn::~VideoIn
+0x1d776	4704	ok	videoin::VideoIn::~VideoIn
+0x1d788	4711	ok	videoin::VideoIn::~VideoIn
+0x1d790	4718	ok	_DT_FINI
+0x32000		external	<EXTERNAL>::android::RefBase::incStrong
+0x32004		external	<EXTERNAL>::strzcmp16
+0x32008		external	<EXTERNAL>::CallbackManager::CallbackManager
+0x3200c		external	libbinder.so::android::Parcel::writeInterfaceToken
+0x32010		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x32014		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x32018		external	<EXTERNAL>::operator.delete[]
+0x3201c		external	libbinder.so::android::IBinder::queryLocalInterface
+0x32020		external	libbinder.so::android::Parcel::writeInt32
+0x32028		external	libbinder.so::android::Parcel::~Parcel
+0x3202c		external	<EXTERNAL>::android::Thread::Thread
+0x32030		external	libbinder.so::android::BpRefBase::onLastStrongRef
+0x32034		external	<EXTERNAL>::CallbackManager::findCallbackHandlers
+0x32038		external	<EXTERNAL>::__gmon_start__
+0x3203c		external	<EXTERNAL>::android::Thread::requestExit
+0x32040		external	libbinder.so::android::BBinder::localBinder
+0x32044		external	<EXTERNAL>::operator.delete
+0x3204c		external	libbinder.so::android::BBinder::findObject
+0x32050		external	libbinder.so::android::IInterface::~IInterface
+0x32054		external	libbinder.so::android::BBinder::detachObject
+0x32058		external	libbinder.so::android::IBinder::remoteBinder
+0x3205c		external	libbinder.so::android::BBinder::unlinkToDeath
+0x32060		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x32064		external	libbinder.so::android::BBinder::pingBinder
+0x32068		external	<EXTERNAL>::__cxa_pure_virtual
+0x3206c		external	<EXTERNAL>::__aeabi_atexit
+0x32070		external	libbinder.so::android::Parcel::writeStrongBinder
+0x32074		external	libbinder.so::android::Parcel::read
+0x32078		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x3207c		external	libbinder.so::android::BBinder::BBinder
+0x32080		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x32088		external	<EXTERNAL>::__android_log_print
+0x3208c		external	libbinder.so::android::Parcel::readInt32
+0x32090		external	<EXTERNAL>::__gxx_personality_v0
+0x32094		external	<EXTERNAL>::android::String16::~String16
+0x32098		external	<EXTERNAL>::CallbackManager::addCallbackObject
+0x3209c		external	<EXTERNAL>::CallbackManager::removeClient
+0x320a0		external	<EXTERNAL>::android::Thread::run
+0x320a4		external	libbinder.so::android::BBinder::transact
+0x320a8		external	<EXTERNAL>::ioctl
+0x320ac		external	libbinder.so::android::BpRefBase::onFirstRef
+0x320b0		external	libbinder.so::android::Parcel::write
+0x320b4		external	libbinder.so::android::IInterface::IInterface
+0x320b8		external	libbinder.so::android::BBinder::linkToDeath
+0x320bc		external	<EXTERNAL>::android::RefBase::decStrong
+0x320c0		external	<EXTERNAL>::android::String16::String16
+0x320c4		external	<EXTERNAL>::IPC_FunctionCall
+0x320c8		external	libbinder.so::android::BBinder::attachObject
+0x320cc		external	<EXTERNAL>::__cxa_end_cleanup
+0x320d0		external	<EXTERNAL>::android::Thread::~Thread
+0x320d4		external	<EXTERNAL>::open64
+0x320d8		external	<EXTERNAL>::CallbackManager::removeCallbackObject
+0x320dc		external	libbinder.so::android::BpRefBase::BpRefBase
+0x320e0		external	<EXTERNAL>::std::_Rb_tree_increment
+0x320e4		external	libbinder.so::android::IInterface::asBinder
+0x320e8		external	<EXTERNAL>::android::RefBase::~RefBase
+0x320ec		external	libbinder.so::android::BBinder::getInterfaceDescriptor
+0x320f0		external	<EXTERNAL>::close
+0x320f4		external	libbinder.so::android::Parcel::Parcel
+0x320fc		external	libbinder.so::android::IBinder::localBinder
+0x32100		external	<EXTERNAL>::malloc
+0x32104		external	<EXTERNAL>::mmap64
+0x32108		external	<EXTERNAL>::android::RefBase::RefBase
+0x3210c		external	libbinder.so::android::Parcel::readStrongBinder
+0x32110		external	<EXTERNAL>::__dynamic_cast
+0x32114		external	<EXTERNAL>::CallbackManager::getCallbackHandler
+0x32118		external	libbinder.so::android::BBinder::~BBinder
+0x3211c		external	libbinder.so::android::BpRefBase::onIncStrongAttempted
+0x32124		external	libbinder.so::android::BBinder::isBinderAlive
+0x32128		external	libbinder.so::android::BpRefBase::onLastStrongRef
+0x3212c		external	libbinder.so::android::BpRefBase::onIncStrongAttempted
+0x32130		external	libbinder.so::android::BpRefBase::~BpRefBase
+0x32134		external	<EXTERNAL>::CallbackManager::addClient
+0x32138		external	libbinder.so::android::Parcel::checkInterface
+0x3213c		external	<EXTERNAL>::munmap
+0x32140		external	libbinder.so::android::BBinder::dump
+0x32144		external	libbinder.so::android::IBinder::checkSubclass
+0x32148		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x3214c		external	libbinder.so::android::BBinder::onTransact
+0x32150		external	libbinder.so::android::BpRefBase::onFirstRef
+0x32154		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x32158		external	<EXTERNAL>::operator.delete
+0x3215c		external	<EXTERNAL>::operator.new
+0x32160		external	<EXTERNAL>::android::Thread::readyToRun
+0x3216c		external	<EXTERNAL>::__cxa_finalize
+0x32170		external	<EXTERNAL>::getpagesize

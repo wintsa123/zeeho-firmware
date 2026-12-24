@@ -1,0 +1,137 @@
+address	line	status	symbol
+0x11074	1	ok	_DT_INIT
+0x11094	8	ok	<EXTERNAL>::raise
+0x110a0	17	ok	<EXTERNAL>::dbus_message_get_member
+0x110ac	24	ok	<EXTERNAL>::dbus_message_set_auto_start
+0x110b8	31	ok	<EXTERNAL>::strcmp
+0x110c4	40	ok	<EXTERNAL>::dbus_bus_get
+0x110d0	47	ok	<EXTERNAL>::dbus_message_iter_get_basic
+0x110dc	54	ok	<EXTERNAL>::strtol
+0x110e8	63	ok	<EXTERNAL>::printf
+0x110f4	72	ok	<EXTERNAL>::dbus_message_set_destination
+0x11100	79	ok	<EXTERNAL>::fflush
+0x1110c	88	ok	<EXTERNAL>::dbus_error_init
+0x11118	95	ok	<EXTERNAL>::free
+0x11124	102	ok	<EXTERNAL>::dbus_message_get_destination
+0x11130	109	ok	<EXTERNAL>::dbus_message_iter_get_arg_type
+0x1113c	116	ok	<EXTERNAL>::dbus_connection_send_with_reply_and_block
+0x11148	123	ok	<EXTERNAL>::strdup
+0x11154	132	ok	<EXTERNAL>::dbus_connection_send
+0x11160	139	ok	<EXTERNAL>::realloc
+0x1116c	148	ok	<EXTERNAL>::dbus_message_iter_append_basic
+0x11178	155	ok	<EXTERNAL>::dbus_message_iter_recurse
+0x11184	162	ok	<EXTERNAL>::dbus_message_new_signal
+0x11190	169	ok	<EXTERNAL>::fwrite
+0x1119c	178	ok	<EXTERNAL>::strtoll
+0x111a8	187	ok	<EXTERNAL>::dbus_connection_unref
+0x111b4	194	ok	<EXTERNAL>::dbus_message_get_serial
+0x111c0	201	ok	<EXTERNAL>::dbus_error_free
+0x111cc	208	ok	<EXTERNAL>::puts
+0x111d8	217	ok	<EXTERNAL>::malloc
+0x111e4	226	ok	<EXTERNAL>::__libc_start_main
+0x111fc	233	ok	<EXTERNAL>::exit
+0x11208	240	ok	<EXTERNAL>::dbus_message_get_path
+0x11214	247	ok	<EXTERNAL>::dbus_message_get_type
+0x11220	254	ok	<EXTERNAL>::strtoul
+0x1122c	263	ok	<EXTERNAL>::strchr
+0x11238	272	ok	<EXTERNAL>::dbus_message_iter_close_container
+0x11244	279	ok	<EXTERNAL>::fprintf
+0x11250	288	ok	<EXTERNAL>::dbus_message_get_interface
+0x1125c	295	ok	<EXTERNAL>::dbus_message_iter_open_container
+0x11268	302	ok	<EXTERNAL>::putchar
+0x11274	311	ok	<EXTERNAL>::strtoull
+0x11280	320	ok	<EXTERNAL>::strtod
+0x1128c	329	ok	<EXTERNAL>::dbus_message_iter_init_append
+0x11298	336	ok	<EXTERNAL>::dbus_message_new_method_call
+0x112a4	343	ok	<EXTERNAL>::dbus_message_type_from_string
+0x112b0	350	ok	<EXTERNAL>::strtok
+0x112bc	359	ok	<EXTERNAL>::dbus_bus_register
+0x112c8	366	ok	<EXTERNAL>::dbus_validate_bus_name
+0x112d4	373	ok	<EXTERNAL>::strrchr
+0x112e0	382	ok	<EXTERNAL>::dbus_message_get_sender
+0x112ec	389	ok	<EXTERNAL>::dbus_error_is_set
+0x112f8	396	ok	<EXTERNAL>::dbus_message_iter_next
+0x11304	403	ok	<EXTERNAL>::dbus_message_unref
+0x11310	410	ok	<EXTERNAL>::dbus_message_iter_init
+0x1131c	417	ok	<EXTERNAL>::dbus_connection_open
+0x11328	424	ok	<EXTERNAL>::dbus_message_get_error_name
+0x11334	431	ok	<EXTERNAL>::strncmp
+0x11340	440	ok	<EXTERNAL>::abort
+0x1134c	447	ok	<EXTERNAL>::dbus_message_get_reply_serial
+0x11358	454	ok	<EXTERNAL>::dbus_connection_flush
+0x11368	461	ok	FUN_00011368
+0x11ae0	820	ok	entry
+0x11b10	831	ok	FUN_00011b10
+0x11b34	838	ok	FUN_00011b34
+0x11b58	844	ok	FUN_00011b58
+0x11b84	850	ok	_FINI_0
+0x11b9c	860	ok	_INIT_0
+0x11ba0	866	ok	FUN_00011ba0
+0x12074	1121	ok	FUN_00012074
+0x1217c	1178	ok	FUN_0001217c
+0x121a8	1188	ok	FUN_000121a8
+0x12364	1267	ok	FUN_00012364
+0x12470	1321	ok	FUN_00012470
+0x126cc	1347	ok	FUN_000126cc
+0x126f4	1358	ok	FUN_000126f4
+0x12738	1375	ok	_DT_FINI
+0x24004		external	<EXTERNAL>::__gmon_start__
+0x2400c		external	<EXTERNAL>::dbus_message_set_auto_start
+0x24010		external	<EXTERNAL>::malloc
+0x24014		external	<EXTERNAL>::dbus_message_unref
+0x24018		external	<EXTERNAL>::dbus_message_get_error_name
+0x2401c		external	<EXTERNAL>::dbus_message_get_interface
+0x24020		external	<EXTERNAL>::fflush
+0x24024		external	<EXTERNAL>::dbus_message_iter_get_basic
+0x24028		external	<EXTERNAL>::dbus_message_get_reply_serial
+0x2402c		external	<EXTERNAL>::dbus_message_iter_open_container
+0x24030		external	<EXTERNAL>::printf
+0x24034		external	<EXTERNAL>::free
+0x24038		external	<EXTERNAL>::realloc
+0x2403c		external	<EXTERNAL>::__libc_start_main
+0x24040		external	<EXTERNAL>::dbus_validate_bus_name
+0x24044		external	<EXTERNAL>::dbus_error_is_set
+0x24048		external	<EXTERNAL>::strdup
+0x2404c		external	<EXTERNAL>::dbus_message_iter_append_basic
+0x24050		external	<EXTERNAL>::strchr
+0x24054		external	<EXTERNAL>::dbus_message_type_from_string
+0x24058		external	<EXTERNAL>::strrchr
+0x2405c		external	<EXTERNAL>::fprintf
+0x24060		external	<EXTERNAL>::dbus_message_iter_next
+0x24064		external	<EXTERNAL>::dbus_message_iter_get_arg_type
+0x24068		external	<EXTERNAL>::dbus_message_get_serial
+0x2406c		external	<EXTERNAL>::abort
+0x24070		external	<EXTERNAL>::dbus_connection_flush
+0x24074		external	<EXTERNAL>::dbus_message_new_method_call
+0x24078		external	<EXTERNAL>::dbus_connection_open
+0x2407c		external	<EXTERNAL>::putchar
+0x24080		external	<EXTERNAL>::strtoll
+0x24084		external	<EXTERNAL>::dbus_error_free
+0x24088		external	<EXTERNAL>::dbus_message_get_destination
+0x2408c		external	<EXTERNAL>::dbus_connection_send
+0x24090		external	<EXTERNAL>::strtoul
+0x24094		external	<EXTERNAL>::dbus_error_init
+0x24098		external	<EXTERNAL>::exit
+0x2409c		external	<EXTERNAL>::dbus_bus_register
+0x240a0		external	<EXTERNAL>::dbus_message_iter_init
+0x240a4		external	<EXTERNAL>::strtod
+0x240a8		external	<EXTERNAL>::dbus_message_set_destination
+0x240ac		external	<EXTERNAL>::raise
+0x240b0		external	<EXTERNAL>::dbus_bus_get
+0x240b4		external	<EXTERNAL>::strncmp
+0x240b8		external	<EXTERNAL>::dbus_message_new_signal
+0x240bc		external	<EXTERNAL>::strcmp
+0x240c0		external	<EXTERNAL>::dbus_message_iter_close_container
+0x240c4		external	<EXTERNAL>::strtok
+0x240c8		external	<EXTERNAL>::strtol
+0x240cc		external	<EXTERNAL>::dbus_message_get_member
+0x240d0		external	<EXTERNAL>::dbus_connection_send_with_reply_and_block
+0x240d4		external	<EXTERNAL>::dbus_message_get_type
+0x240d8		external	<EXTERNAL>::dbus_connection_unref
+0x240dc		external	<EXTERNAL>::dbus_message_get_sender
+0x240e0		external	<EXTERNAL>::dbus_message_iter_recurse
+0x240e4		external	<EXTERNAL>::dbus_message_iter_init_append
+0x240e8		external	<EXTERNAL>::strtoull
+0x240ec		external	<EXTERNAL>::puts
+0x240f0		external	<EXTERNAL>::dbus_message_get_path
+0x240f4		external	<EXTERNAL>::fwrite

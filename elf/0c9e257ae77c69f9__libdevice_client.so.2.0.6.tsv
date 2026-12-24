@@ -1,0 +1,138 @@
+address	line	status	symbol
+0x125a4	1	ok	_DT_INIT
+0x125c4	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x125d0	15	ok	<EXTERNAL>::device::BnDeviceManagerNotifier::BnDeviceManagerNotifier
+0x125dc	23	ok	<EXTERNAL>::device::IDeviceManager::asInterface
+0x125e8	30	ok	android::sp<android::IBinder>::~sp
+0x125f4	37	ok	<EXTERNAL>::android::RefBase::createWeak
+0x12600	44	ok	<EXTERNAL>::android::ProcessState::setProcessName
+0x12618	51	ok	device::DeviceManagerDeathNotifier::DeviceManagerDeathNotifier
+0x12624	59	ok	<EXTERNAL>::android::defaultServiceManager
+0x12630	66	ok	<EXTERNAL>::__assert_fail
+0x1263c	73	ok	android::wp<device::DeviceManagerNotifierItf>::wp
+0x12648	82	ok	<EXTERNAL>::usleep
+0x12658	91	ok	<EXTERNAL>::__aeabi_atexit
+0x12664	98	ok	<EXTERNAL>::device::DeviceManagerNotifierProxy::DeviceManagerNotifierProxy
+0x12670	106	ok	<EXTERNAL>::__android_log_print
+0x1267c	113	ok	<EXTERNAL>::android::ProcessState::startThreadPool
+0x12688	120	ok	<EXTERNAL>::__gxx_personality_v0
+0x12694	127	ok	<EXTERNAL>::pthread_mutex_unlock
+0x126a0	136	ok	<EXTERNAL>::android::String16::~String16
+0x126ac	143	ok	device::DeviceManagerDeathNotifier::~DeviceManagerDeathNotifier
+0x126b8	151	ok	android::sp<device::DeviceManagerNotifierProxy>::operator=
+0x126c4	160	ok	<EXTERNAL>::pthread_mutex_lock
+0x126d0	169	ok	android::sp<device::IDeviceManager>::~sp
+0x126dc	176	ok	<EXTERNAL>::android::RefBase::decStrong
+0x126e8	183	ok	android::wp<android::IBinder::DeathRecipient>::wp<device::DeviceManagerDeathNotifier>
+0x126f4	192	ok	<EXTERNAL>::android::String16::String16
+0x12700	199	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1270c	206	ok	<EXTERNAL>::pthread_mutex_destroy
+0x12718	215	ok	device::DeviceManager::~DeviceManager
+0x12724	222	ok	<EXTERNAL>::pthread_mutex_init
+0x12730	231	ok	<EXTERNAL>::android::IInterface::asBinder
+0x1273c	238	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x12748	245	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x12754	253	ok	<EXTERNAL>::android::RefBase::RefBase
+0x12760	260	ok	android::wp<device::DeviceManagerNotifierItf>::~wp
+0x1276c	268	ok	android::sp<device::DeviceManagerNotifierItf>::~sp
+0x12778	276	ok	android::sp<android::ProcessState>::~sp
+0x12784	283	ok	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x12790	290	ok	<EXTERNAL>::android::ProcessState::self
+0x1279c	297	ok	android::sp<android::IServiceManager>::~sp
+0x127a8	304	ok	<EXTERNAL>::operator.delete
+0x127b4	311	ok	<EXTERNAL>::operator.new
+0x127c0	320	ok	<EXTERNAL>::exit
+0x127cc	327	ok	<EXTERNAL>::__cxa_finalize
+0x127d8	334	ok	entry
+0x12888	357	ok	FUN_00012888
+0x128ac	364	ok	FUN_000128ac
+0x128d8	370	ok	FUN_000128d8
+0x1290c	376	ok	_FINI_0
+0x1294c	387	ok	_INIT_0
+0x12950	393	ok	device::DeviceManager::startup
+0x12960	402	ok	device::DeviceManager::startup
+0x12974	409	ok	device::DeviceManager::shutdown
+0x12984	418	ok	device::DeviceManager::shutdown
+0x12998	425	ok	device::DeviceManager::query
+0x129b0	432	ok	device::DeviceManager::query
+0x129c4	439	ok	device::DeviceManager::parents
+0x129dc	446	ok	device::DeviceManager::parents
+0x129f0	453	ok	device::DeviceManager::HWControllerPath
+0x12a08	460	ok	device::DeviceManager::HWControllerPath
+0x12a1c	468	ok	device::DeviceManager::getServerVersion
+0x12a34	475	ok	device::DeviceManager::getServerVersion
+0x12a46	482	ok	android::sp<device::IDeviceManager>::~sp
+0x12a60	495	ok	android::sp<device::DeviceManagerDeathNotifier>::~sp
+0x12a7a	508	ok	android::sp<device::DeviceManagerNotifierProxy>::~sp
+0x12a94	521	ok	android::sp<device::IDeviceManagerNotifier>::~sp
+0x12ab0	534	ok	device::DeviceManagerDeathNotifier::binderDied
+0x12ad0	542	ok	android::Mutex::~Mutex
+0x12adc	549	ok	device::DeviceManagerDeathNotifier::DeviceManagerDeathNotifier
+0x12af8	567	ok	device::DeviceManagerDeathNotifier::DeviceManagerDeathNotifier
+0x12b20	577	ok	android::sp<android::IBinder>::~sp
+0x12b3a	589	ok	android::wp<android::IBinder::DeathRecipient>::wp<device::DeviceManagerDeathNotifier>
+0x12c14	605	ok	device::DeviceManagerDeathNotifier::~DeviceManagerDeathNotifier
+0x12c1c	636	ok	device::DeviceManagerDeathNotifier::~DeviceManagerDeathNotifier
+0x12c24	664	ok	device::DeviceManagerDeathNotifier::~DeviceManagerDeathNotifier
+0x12c34	672	ok	device::DeviceManagerDeathNotifier::~DeviceManagerDeathNotifier
+0x12c48	681	ok	device::DeviceManagerDeathNotifier::~DeviceManagerDeathNotifier
+0x12c58	689	ok	android::sp<android::IServiceManager>::~sp
+0x12c72	702	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x12c8c	715	ok	android::sp<android::ProcessState>::~sp
+0x12ca8	728	ok	FUN_00012ca8
+0x12f34	814	ok	android::sp<device::DeviceManagerNotifierItf>::~sp
+0x12f50	827	ok	device::DeviceManager::DeviceManager
+0x12fe0	845	ok	device::DeviceManager::DeviceManager
+0x1304c	866	ok	android::wp<device::DeviceManagerNotifierItf>::wp
+0x1306e	884	ok	android::wp<device::DeviceManagerNotifierItf>::~wp
+0x13082	894	ok	android::sp<device::DeviceManagerNotifierProxy>::operator=
+0x131ec	912	ok	device::DeviceManager::~DeviceManager
+0x131f4	957	ok	device::DeviceManager::~DeviceManager
+0x131fc	1003	ok	device::DeviceManager::~DeviceManager
+0x1320e	1010	ok	device::DeviceManager::~DeviceManager
+0x13220	1017	ok	device::DeviceManager::~DeviceManager
+0x13234	1025	ok	device::DeviceManager::~DeviceManager
+0x13246	1032	ok	device::DeviceManager::~DeviceManager
+0x13258	1039	ok	device::DeviceManager::setNotifier
+0x133ac	1101	ok	device::DeviceManager::setNotifier
+0x133c0	1108	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::android::RefBase::incStrong
+0x25004		external	<EXTERNAL>::device::BnDeviceManagerNotifier::BnDeviceManagerNotifier
+0x25008		external	<EXTERNAL>::device::IDeviceManager::asInterface
+0x2500c		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x25010		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x25014		external	<EXTERNAL>::android::RefBase::createWeak
+0x25018		external	<EXTERNAL>::android::ProcessState::setProcessName
+0x2501c		external	<EXTERNAL>::__gmon_start__
+0x25020		external	<EXTERNAL>::android::defaultServiceManager
+0x25024		external	<EXTERNAL>::__assert_fail
+0x25028		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2502c		external	<EXTERNAL>::__cxa_pure_virtual
+0x25030		external	<EXTERNAL>::usleep
+0x25034		external	<EXTERNAL>::__aeabi_atexit
+0x25038		external	<EXTERNAL>::device::DeviceManagerNotifierProxy::DeviceManagerNotifierProxy
+0x2503c		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x25040		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x25044		external	<EXTERNAL>::__android_log_print
+0x25048		external	<EXTERNAL>::android::ProcessState::startThreadPool
+0x2504c		external	<EXTERNAL>::__gxx_personality_v0
+0x25050		external	<EXTERNAL>::pthread_mutex_unlock
+0x25054		external	<EXTERNAL>::android::String16::~String16
+0x25058		external	<EXTERNAL>::pthread_mutex_lock
+0x2505c		external	<EXTERNAL>::android::RefBase::decStrong
+0x25060		external	<EXTERNAL>::android::String16::String16
+0x25064		external	<EXTERNAL>::__cxa_end_cleanup
+0x25068		external	<EXTERNAL>::pthread_mutex_destroy
+0x2506c		external	<EXTERNAL>::pthread_mutex_init
+0x25070		external	<EXTERNAL>::android::IInterface::asBinder
+0x25074		external	<EXTERNAL>::android::RefBase::~RefBase
+0x2507c		external	<EXTERNAL>::android::RefBase::RefBase
+0x25080		external	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x25084		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x25088		external	<EXTERNAL>::android::ProcessState::self
+0x2508c		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x25090		external	<EXTERNAL>::operator.delete
+0x25094		external	<EXTERNAL>::operator.new
+0x25098		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x2509c		external	<EXTERNAL>::exit
+0x250a4		external	<EXTERNAL>::__cxa_finalize

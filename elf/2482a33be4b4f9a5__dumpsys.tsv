@@ -1,0 +1,77 @@
+address	line	status	symbol
+0x1102c	1	ok	_DT_INIT
+0x1104c	8	ok	<EXTERNAL>::strerror
+0x11058	17	ok	<EXTERNAL>::abort
+0x11074	24	ok	<EXTERNAL>::__libc_start_main
+0x11080	31	ok	<EXTERNAL>::signal
+0x11098	40	ok	<EXTERNAL>::android::operator<<
+0x110a4	47	ok	<EXTERNAL>::android::defaultServiceManager
+0x110b0	54	ok	<EXTERNAL>::android::VectorImpl::VectorImpl
+0x110bc	61	ok	<EXTERNAL>::android::VectorImpl::operator=
+0x110c8	68	ok	<EXTERNAL>::__android_log_print
+0x110d4	75	ok	<EXTERNAL>::__gxx_personality_v0
+0x110e0	82	ok	<EXTERNAL>::android::String16::~String16
+0x110ec	89	ok	<EXTERNAL>::fflush
+0x110f8	98	ok	<EXTERNAL>::strlen
+0x11104	107	ok	<EXTERNAL>::android::RefBase::decStrong
+0x11110	114	ok	<EXTERNAL>::android::String16::String16
+0x1111c	121	ok	<EXTERNAL>::android::VectorImpl::sort
+0x11128	128	ok	<EXTERNAL>::__cxa_end_cleanup
+0x11134	135	ok	<EXTERNAL>::android::VectorImpl::add
+0x11140	142	ok	<EXTERNAL>::android::operator<<
+0x1114c	149	ok	<EXTERNAL>::android::String16::String16
+0x11158	156	ok	<EXTERNAL>::android::VectorImpl::~VectorImpl
+0x11164	163	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x11170	170	ok	<EXTERNAL>::android::String16::String16
+0x1118c	177	ok	<EXTERNAL>::operator.delete
+0x11198	184	ok	<EXTERNAL>::strcmp
+0x111a4	193	ok	FUN_000111a4
+0x114b4	316	ok	entry
+0x114e4	327	ok	FUN_000114e4
+0x11508	334	ok	FUN_00011508
+0x1152c	340	ok	FUN_0001152c
+0x11558	346	ok	_FINI_0
+0x11570	356	ok	_INIT_0
+0x11574	362	ok	android::Vector<android::String16>::do_destroy
+0x1158a	376	ok	android::Vector<android::String16>::do_move_forward
+0x11594	385	ok	android::Vector<android::String16>::do_move_backward
+0x1159e	394	ok	android::Vector<android::String16>::do_copy
+0x115ba	409	ok	android::Vector<android::String16>::do_splat
+0x115d4	423	ok	android::Vector<android::String16>::do_construct
+0x115ec	437	ok	android::Vector<android::String16>::~Vector
+0x11614	447	ok	android::Vector<android::String16>::~Vector
+0x1164c	456	ok	FUN_0001164c
+0x11664	463	ok	android::operator<<
+0x11680	473	ok	android::sp<android::IServiceManager>::~sp
+0x1169a	486	ok	android::sp<android::IBinder>::~sp
+0x116b4	498	ok	FUN_000116b4
+0x116f8	515	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x2301c		external	<EXTERNAL>::__cxa_end_cleanup
+0x23020		external	<EXTERNAL>::fflush
+0x23024		external	<EXTERNAL>::strzcmp16
+0x23028		external	<EXTERNAL>::__libc_start_main
+0x2302c		external	<EXTERNAL>::android::String16::String16
+0x23030		external	<EXTERNAL>::abort
+0x23034		external	<EXTERNAL>::strlen
+0x23038		external	<EXTERNAL>::android::RefBase::decStrong
+0x2303c		external	<EXTERNAL>::android::operator<<
+0x23040		external	<EXTERNAL>::strerror
+0x23044		external	<EXTERNAL>::operator.delete
+0x23048		external	<EXTERNAL>::__android_log_print
+0x2304c		external	<EXTERNAL>::__gxx_personality_v0
+0x23050		external	<EXTERNAL>::android::String16::String16
+0x23054		external	<EXTERNAL>::signal
+0x23058		external	<EXTERNAL>::android::defaultServiceManager
+0x2305c		external	<EXTERNAL>::android::String16::~String16
+0x23060		external	<EXTERNAL>::android::VectorImpl::sort
+0x23064		external	<EXTERNAL>::android::VectorImpl::~VectorImpl
+0x23068		external	<EXTERNAL>::android::operator<<
+0x2306c		external	<EXTERNAL>::strcmp
+0x23070		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x23074		external	<EXTERNAL>::android::VectorImpl::VectorImpl
+0x23078		external	<EXTERNAL>::android::VectorImpl::operator=
+0x2307c		external	<EXTERNAL>::android::VectorImpl::add
+0x23080		external	<EXTERNAL>::android::String16::String16
+0x23084		external	<EXTERNAL>::memmove

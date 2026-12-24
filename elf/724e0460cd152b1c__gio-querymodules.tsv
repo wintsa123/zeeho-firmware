@@ -1,0 +1,67 @@
+address	line	status	symbol
+0x8ac4	1	ok	_init
+0x8ae4	10	ok	<EXTERNAL>::g_free
+0x8af0	17	ok	<EXTERNAL>::abort
+0x8afc	24	ok	<EXTERNAL>::g_unlink
+0x8b08	31	ok	<EXTERNAL>::g_dir_close
+0x8b14	38	ok	<EXTERNAL>::__libc_start_main
+0x8b20	45	ok	<EXTERNAL>::g_dir_read_name
+0x8b2c	52	ok	<EXTERNAL>::g_print
+0x8b44	59	ok	<EXTERNAL>::g_module_close
+0x8b50	66	ok	<EXTERNAL>::g_printerr
+0x8b5c	73	ok	<EXTERNAL>::g_string_new
+0x8b68	80	ok	<EXTERNAL>::g_string_free
+0x8b74	87	ok	<EXTERNAL>::g_type_ensure
+0x8b80	94	ok	<EXTERNAL>::g_module_symbol
+0x8b8c	101	ok	<EXTERNAL>::g_str_has_prefix
+0x8b98	108	ok	<EXTERNAL>::g_module_supported
+0x8ba4	115	ok	<EXTERNAL>::g_build_filename
+0x8bb0	122	ok	<EXTERNAL>::g_file_set_contents
+0x8bbc	129	ok	<EXTERNAL>::g_module_open
+0x8bc8	136	ok	<EXTERNAL>::g_strerror
+0x8bd4	143	ok	<EXTERNAL>::g_error_free
+0x8be0	150	ok	<EXTERNAL>::g_strfreev
+0x8bec	157	ok	<EXTERNAL>::g_str_has_suffix
+0x8bf8	164	ok	<EXTERNAL>::g_string_append
+0x8c04	171	ok	<EXTERNAL>::g_string_append_printf
+0x8c10	178	ok	<EXTERNAL>::g_dir_open
+0x8c1c	185	ok	<EXTERNAL>::__errno_location
+0x8c28	194	ok	entry
+0x8c64	202	ok	FUN_00008c64
+0x8c88	209	ok	FUN_00008c88
+0x8d00	215	ok	_FINI_0
+0x8d28	226	ok	_INIT_0
+0x8d5c	232	ok	FUN_00008d5c
+0x8dbc	248	ok	FUN_00008dbc
+0x90a0	327	ok	FUN_000090a0
+0x913c	348	ok	FUN_0000913c
+0x91a4	365	ok	_fini
+0x12000		external	<EXTERNAL>::g_free
+0x12004		external	<EXTERNAL>::abort
+0x12008		external	<EXTERNAL>::g_unlink
+0x1200c		external	<EXTERNAL>::g_dir_close
+0x12010		external	<EXTERNAL>::__libc_start_main
+0x12014		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x12018		external	<EXTERNAL>::g_dir_read_name
+0x1201c		external	<EXTERNAL>::g_print
+0x12020		external	<EXTERNAL>::__gmon_start__
+0x12028		external	<EXTERNAL>::g_module_close
+0x1202c		external	<EXTERNAL>::g_printerr
+0x12030		external	<EXTERNAL>::g_string_new
+0x1203c		external	<EXTERNAL>::g_string_free
+0x12040		external	<EXTERNAL>::g_type_ensure
+0x12044		external	<EXTERNAL>::g_module_symbol
+0x12048		external	<EXTERNAL>::g_str_has_prefix
+0x1204c		external	<EXTERNAL>::g_module_supported
+0x12050		external	<EXTERNAL>::g_build_filename
+0x12054		external	<EXTERNAL>::g_file_set_contents
+0x12058		external	<EXTERNAL>::g_module_open
+0x1205c		external	<EXTERNAL>::g_strerror
+0x12060		external	<EXTERNAL>::g_error_free
+0x12064		external	<EXTERNAL>::g_strfreev
+0x12068		external	<EXTERNAL>::g_str_has_suffix
+0x1206c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x12070		external	<EXTERNAL>::g_string_append
+0x12074		external	<EXTERNAL>::g_string_append_printf
+0x12078		external	<EXTERNAL>::g_dir_open
+0x1207c		external	<EXTERNAL>::__errno_location

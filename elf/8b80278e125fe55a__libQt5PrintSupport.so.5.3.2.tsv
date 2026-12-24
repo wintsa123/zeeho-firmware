@@ -1,0 +1,83 @@
+address	line	status	symbol
+0x10fac	1	ok	_DT_INIT
+0x10fcc	8	ok	<EXTERNAL>::QFactoryLoader::~QFactoryLoader
+0x10fd8	15	ok	<EXTERNAL>::QMapDataBase::freeData
+0x10fe4	22	ok	<EXTERNAL>::qAddPostRoutine
+0x10ff0	29	ok	<EXTERNAL>::QFactoryLoader::indexOf
+0x10ffc	36	ok	<EXTERNAL>::QObject::qt_metacall
+0x11000	43	ok	<EXTERNAL>::QObject::qt_metacall
+0x1101c	50	ok	<EXTERNAL>::operator.delete
+0x1102c	57	ok	<EXTERNAL>::__aeabi_atexit
+0x11038	64	ok	<EXTERNAL>::QFactoryLoader::keyMap
+0x11044	71	ok	<EXTERNAL>::qRegisterResourceData
+0x11050	78	ok	<EXTERNAL>::QArrayData::deallocate
+0x1105c	85	ok	<EXTERNAL>::QString::fromLatin1_helper
+0x11068	92	ok	<EXTERNAL>::__cxa_guard_acquire
+0x11074	99	ok	<EXTERNAL>::QObject::QObject
+0x11080	106	ok	<EXTERNAL>::QMapDataBase::freeTree
+0x1108c	113	ok	<EXTERNAL>::__cxa_guard_release
+0x110a8	120	ok	<EXTERNAL>::QFactoryLoader::QFactoryLoader
+0x110b4	127	ok	<EXTERNAL>::strcmp
+0x110c0	136	ok	QPlatformPrinterSupportPlugin::~QPlatformPrinterSupportPlugin
+0x110cc	144	ok	<EXTERNAL>::QFactoryLoader::instance
+0x110d8	151	ok	<EXTERNAL>::QObject::~QObject
+0x110e4	158	ok	<EXTERNAL>::QMetaObject::cast
+0x110fc	165	ok	<EXTERNAL>::__cxa_finalize
+0x11108	172	ok	<EXTERNAL>::qUnregisterResourceData
+0x11114	179	ok	entry
+0x1113c	189	ok	FUN_0001113c
+0x11160	196	ok	FUN_00011160
+0x1118c	202	ok	FUN_0001118c
+0x111c0	208	ok	_FINI_0
+0x11200	219	ok	_INIT_0
+0x11214	225	ok	FUN_00011214
+0x112a4	260	ok	QPlatformPrinterSupportPlugin::QPlatformPrinterSupportPlugin
+0x112c4	270	ok	QPlatformPrinterSupportPlugin::~QPlatformPrinterSupportPlugin
+0x112e4	279	ok	QPlatformPrinterSupportPlugin::~QPlatformPrinterSupportPlugin
+0x112f6	288	ok	QPlatformPrinterSupportPlugin::get
+0x113c4	344	ok	FUN_000113c4
+0x113e4	354	ok	FUN_000113e4
+0x1140e	375	ok	FUN_0001140e
+0x11428	387	ok	FUN_00011428
+0x11444	400	ok	FUN_00011444
+0x11464	407	ok	FUN_00011464
+0x11484	414	ok	FUN_00011484
+0x11492	421	ok	QPlatformPrinterSupportPlugin::metaObject
+0x114b8	434	ok	QPlatformPrinterSupportPlugin::qt_metacast
+0x114e4	453	ok	QPlatformPrinterSupportPlugin::qt_metacall
+0x114e8	460	ok	_DT_FINI
+0x2b000		external	<EXTERNAL>::__cxa_pure_virtual
+0x2b004		external	<EXTERNAL>::QFactoryLoader::~QFactoryLoader
+0x2b008		external	<EXTERNAL>::QObject::eventFilter
+0x2b00c		external	<EXTERNAL>::QObject::childEvent
+0x2b010		external	<EXTERNAL>::QMapDataBase::freeData
+0x2b014		external	<EXTERNAL>::qAddPostRoutine
+0x2b018		external	<EXTERNAL>::QFactoryLoader::indexOf
+0x2b01c		external	<EXTERNAL>::QObject::qt_metacall
+0x2b020		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x2b024		external	<EXTERNAL>::QObject::disconnectNotify
+0x2b02c		external	<EXTERNAL>::QObject::customEvent
+0x2b030		external	<EXTERNAL>::operator.delete
+0x2b034		external	<EXTERNAL>::__aeabi_atexit
+0x2b038		external	<EXTERNAL>::QFactoryLoader::keyMap
+0x2b03c		external	<EXTERNAL>::qRegisterResourceData
+0x2b040		external	<EXTERNAL>::QObject::timerEvent
+0x2b044		external	<EXTERNAL>::QArrayData::deallocate
+0x2b04c		external	<EXTERNAL>::QString::fromLatin1_helper
+0x2b050		external	<EXTERNAL>::__cxa_guard_acquire
+0x2b058		external	<EXTERNAL>::QObject::QObject
+0x2b05c		external	<EXTERNAL>::QMapDataBase::freeTree
+0x2b060		external	<EXTERNAL>::__cxa_guard_release
+0x2b064		external	<EXTERNAL>::QObject::qt_metacast
+0x2b068		external	<EXTERNAL>::QFactoryLoader::QFactoryLoader
+0x2b06c		external	<EXTERNAL>::strcmp
+0x2b070		external	<EXTERNAL>::QFactoryLoader::instance
+0x2b074		external	<EXTERNAL>::QObject::~QObject
+0x2b078		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2b07c		external	<EXTERNAL>::QObject::connectNotify
+0x2b080		external	<EXTERNAL>::QObject::event
+0x2b084		external	<EXTERNAL>::QMetaObject::cast
+0x2b088		external	<EXTERNAL>::__gmon_start__
+0x2b08c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2b090		external	<EXTERNAL>::__cxa_finalize
+0x2b094		external	<EXTERNAL>::qUnregisterResourceData

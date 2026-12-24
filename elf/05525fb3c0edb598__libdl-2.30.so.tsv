@@ -1,0 +1,62 @@
+address	line	status	symbol
+0x421c0884	1	ok	_DT_INIT
+0x421c08a4	8	ok	<EXTERNAL>::calloc
+0x421c08b0	17	ok	<EXTERNAL>::__pthread_key_create
+0x421c08bc	24	ok	<EXTERNAL>::strcmp
+0x421c08c8	33	ok	<EXTERNAL>::__cxa_finalize
+0x421c08d4	40	ok	<EXTERNAL>::__pthread_getspecific
+0x421c08e0	47	ok	<EXTERNAL>::__dcgettext
+0x421c08ec	54	ok	<EXTERNAL>::free
+0x421c08f8	61	ok	<EXTERNAL>::_dl_catch_error
+0x421c0914	68	ok	<EXTERNAL>::strerror
+0x421c092c	77	ok	<EXTERNAL>::_dl_signal_error
+0x421c0938	84	ok	<EXTERNAL>::_dl_vsym
+0x421c0944	91	ok	<EXTERNAL>::__pthread_once
+0x421c0950	98	ok	<EXTERNAL>::__asprintf
+0x421c0960	107	ok	<EXTERNAL>::_dl_addr
+0x421c096c	114	ok	<EXTERNAL>::_dl_sym
+0x421c098c	121	ok	<EXTERNAL>::__pthread_setspecific
+0x421c0998	128	ok	entry
+0x421c09a8	135	ok	FUN_421c09a8
+0x421c09cc	142	ok	FUN_421c09cc
+0x421c09f8	148	ok	FUN_421c09f8
+0x421c0a2c	154	ok	_FINI_0
+0x421c0a6c	165	ok	_INIT_0
+0x421c0b0c	171	ok	dlopen
+0x421c0b7c	193	ok	dlclose
+0x421c0bd0	208	ok	dlsym
+0x421c0c58	232	ok	dlvsym
+0x421c0d08	258	ok	FUN_421c0d08
+0x421c0d50	277	ok	FUN_421c0d50
+0x421c0d88	288	ok	dlerror
+0x421c0f5c	368	ok	FUN_421c0f5c
+0x421c1088	398	ok	FUN_421c1088
+0x421c10fc	414	ok	dladdr
+0x421c1128	427	ok	dladdr1
+0x421c1170	452	ok	FUN_421c1170
+0x421c1204	519	ok	dlinfo
+0x421c12f4	533	ok	dlmopen
+0x421c134c	557	ok	_INIT_1
+0x421c1364	565	ok	__libdl_freeres
+0x421c1368	581	ok	_DT_FINI
+0x421d3000		external	<EXTERNAL>::calloc
+0x421d3004		external	<EXTERNAL>::__pthread_key_create
+0x421d3008		external	<EXTERNAL>::strcmp
+0x421d300c		external	<EXTERNAL>::__cxa_finalize
+0x421d3014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x421d3018		external	<EXTERNAL>::__pthread_getspecific
+0x421d301c		external	<EXTERNAL>::__dcgettext
+0x421d3020		external	<EXTERNAL>::free
+0x421d3024		external	<EXTERNAL>::_dl_catch_error
+0x421d3028		external	<EXTERNAL>::strcpy
+0x421d302c		external	<EXTERNAL>::strerror
+0x421d3030		external	<EXTERNAL>::__gmon_start__
+0x421d3038		external	<EXTERNAL>::_dl_signal_error
+0x421d303c		external	<EXTERNAL>::_dl_vsym
+0x421d3040		external	<EXTERNAL>::__pthread_once
+0x421d3044		external	<EXTERNAL>::__asprintf
+0x421d3048		external	<EXTERNAL>::_dl_addr
+0x421d3050		external	<EXTERNAL>::_dl_sym
+0x421d3058		external	<EXTERNAL>::_dl_rtld_di_serinfo
+0x421d305c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x421d3064		external	<EXTERNAL>::__pthread_setspecific

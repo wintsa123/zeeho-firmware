@@ -1,0 +1,248 @@
+address	line	status	symbol
+0x15508	1	ok	_DT_INIT
+0x15528	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x15534	15	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::BnInterface
+0x15540	22	ok	<EXTERNAL>::__cxa_get_exception_ptr
+0x1554c	29	ok	std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_erase
+0x15558	40	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface
+0x15564	49	ok	<EXTERNAL>::spplfctrl::IPlatformControl::asInterface
+0x15570	56	ok	android::sp<android::IBinder>::~sp
+0x1557c	63	ok	<EXTERNAL>::strzcmp16
+0x15588	70	ok	<EXTERNAL>::__cxa_begin_catch
+0x15594	77	ok	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x155a0	84	ok	spplfctrl::PlfCtrlCallback::PlfCtrlCallback
+0x155ac	92	ok	spplfctrl::PlfCtrlCallback::~PlfCtrlCallback
+0x155b8	99	ok	android::sp<spplfctrl::IPlatformControl>::operator=
+0x155c4	108	ok	android::sp<spplfctrl::IPlatformControl>::~sp
+0x155dc	115	ok	<EXTERNAL>::spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor
+0x155e0	122	ok	<EXTERNAL>::spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor
+0x155ec	129	ok	<EXTERNAL>::PFC_Get_Key_Priv
+0x155f0	136	ok	<EXTERNAL>::PFC_Get_Key_Priv
+0x155fc	143	ok	std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::clear
+0x15608	154	ok	<EXTERNAL>::mktime
+0x15614	163	ok	spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback
+0x15620	170	ok	<EXTERNAL>::operator.delete
+0x1562c	177	ok	spplfctrl::BnPlfCtrlCallback::BnPlfCtrlCallback
+0x15638	184	ok	libbinder.so::android::defaultServiceManager
+0x15644	191	ok	<EXTERNAL>::usleep
+0x15650	200	ok	spplfctrl::SPPlatformControlImpl::getCallbackObject
+0x1565c	208	ok	libbinder.so::android::BBinder::BBinder
+0x15668	215	ok	<EXTERNAL>::__cxa_allocate_exception
+0x15674	222	ok	<EXTERNAL>::__android_log_print
+0x15680	229	ok	libbinder.so::android::ProcessState::startThreadPool
+0x1568c	236	ok	<EXTERNAL>::__gxx_personality_v0
+0x15698	243	ok	<EXTERNAL>::android::String16::~String16
+0x156a4	250	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x156b0	259	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface
+0x156bc	268	ok	<EXTERNAL>::__cxa_throw
+0x156c8	275	ok	<EXTERNAL>::android::RefBase::decStrong
+0x156d4	282	ok	<EXTERNAL>::android::String16::String16
+0x156e0	289	ok	std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::erase
+0x156ec	300	ok	<EXTERNAL>::spplfctrl::IPlfCtrlCallback::~IPlfCtrlCallback
+0x156f8	307	ok	<EXTERNAL>::__cxa_end_cleanup
+0x15704	314	ok	spplfctrl::SPPlatformControlImpl::destroyCallback
+0x15710	321	ok	spplfctrl::SPPlatformControlImpl::SPPlatformControlImpl
+0x1571c	328	ok	spplfctrl::SPPlatformControlImpl::~SPPlatformControlImpl
+0x15728	336	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x15734	343	ok	<EXTERNAL>::__cxa_end_catch
+0x15740	350	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x1574c	357	ok	std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::find
+0x15758	368	ok	spplfctrl::SPPlatformControlImpl::getPlfCtrlService
+0x15764	375	ok	<EXTERNAL>::time
+0x15770	384	ok	<EXTERNAL>::android::RefBase::RefBase
+0x1577c	391	ok	<EXTERNAL>::__dynamic_cast
+0x15788	398	ok	libbinder.so::android::BBinder::~BBinder
+0x15794	405	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x157a0	412	ok	<EXTERNAL>::getpid
+0x157ac	421	ok	android::sp<android::ProcessState>::~sp
+0x157b8	428	ok	android::sp<spplfctrl::IPlfCtrlCallback>::~sp
+0x157c4	435	ok	libbinder.so::android::ProcessState::self
+0x157d0	442	ok	<EXTERNAL>::spplfctrl::IPlfCtrlCallback::IPlfCtrlCallback
+0x157dc	449	ok	android::sp<android::IServiceManager>::~sp
+0x157e8	456	ok	<EXTERNAL>::operator.delete
+0x157f4	463	ok	<EXTERNAL>::operator.new
+0x15800	472	ok	spplfctrl::SPPlatformControlImpl::establishCallback
+0x1580c	479	ok	<EXTERNAL>::difftime
+0x15818	488	ok	std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_emplace_unique<std::pair<int,SPCallbackBase*>>
+0x15824	497	ok	<EXTERNAL>::__cxa_finalize
+0x15830	504	ok	spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback
+0x1583c	511	ok	entry
+0x15860	518	ok	FUN_00015860
+0x1588c	524	ok	FUN_0001588c
+0x158c0	530	ok	_FINI_0
+0x15900	541	ok	_INIT_0
+0x15904	547	ok	spplfctrl::SPPlatformControlImpl::PFC_Get_SDK_Version
+0x1590c	556	ok	spplfctrl::SPPlatformControlImpl::PFC_Get_CUST_Version
+0x15914	565	ok	spplfctrl::SPPlatformControlImpl::PFC_Get_SDK_Branch
+0x1591c	574	ok	spplfctrl::SPPlatformControlImpl::PFC_Get_UPDT_CUST_Version
+0x1592c	584	ok	spplfctrl::SPPlatformControlImpl::PFC_Get_UPDT_SDK_Version
+0x1593c	594	ok	spplfctrl::SPPlatformControlImpl::PFC_Verify_UPDT_Checksum
+0x15944	603	ok	spplfctrl::SPPlatformControlImpl::PFC_Software_Reset
+0x1594c	612	ok	spplfctrl::SPPlatformControlImpl::PFC_Set_GPIO_Mode
+0x1595c	621	ok	spplfctrl::SPPlatformControlImpl::PFC_Get_GPIO_Level
+0x15964	630	ok	spplfctrl::SPPlatformControlImpl::PFC_Audio_Set_Mic
+0x1596c	641	ok	spplfctrl::SPPlatformControlImpl::NET_TCP_Server
+0x15976	650	ok	spplfctrl::SPPlatformControlImpl::NET_UDP_Server
+0x15980	659	ok	spplfctrl::SPPlatformControlImpl::NET_Stop_iperf
+0x1598a	668	ok	spplfctrl::SPPlatformControlImpl::NET_UDP_50M
+0x15994	677	ok	spplfctrl::SPPlatformControlImpl::NET_UDP_100M
+0x1599e	686	ok	spplfctrl::SPPlatformControlImpl::NET_TCP_Client
+0x159a8	695	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::onAsBinder
+0x159ac	703	ok	spplfctrl::SPPlatformControlImpl::PFC_Audio_Select_Source
+0x159dc	713	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::getInterfaceDescriptor
+0x159e0	720	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::getInterfaceDescriptor
+0x159e8	729	ok	spplfctrl::SPPlatformControlImpl::NVM_Initialize
+0x15a28	747	ok	spplfctrl::SPPlatformControlImpl::NVM_Init_Section_Params
+0x15a68	766	ok	spplfctrl::SPPlatformControlImpl::NVM_Init_Section_DMem
+0x15aa8	783	ok	spplfctrl::SPPlatformControlImpl::NVM_Write_Section
+0x15ae8	802	ok	spplfctrl::SPPlatformControlImpl::NVM_Read_Section
+0x15b28	821	ok	spplfctrl::SPPlatformControlImpl::NVM_Get_Sect_Size
+0x15b68	840	ok	spplfctrl::SPPlatformControlImpl::NVM_Remove_Section
+0x15ba8	857	ok	spplfctrl::SPPlatformControlImpl::PFC_Check_Ecos_Timeout
+0x15be8	875	ok	spplfctrl::SPPlatformControlImpl::PFC_Get_Unique_Key
+0x15c28	892	ok	spplfctrl::SPPlatformControlImpl::PFC_Get_BT_MAC
+0x15c68	909	ok	spplfctrl::SPPlatformControlImpl::PFC_Get_MAC_Address
+0x15ca8	926	ok	spplfctrl::SPPlatformControlImpl::PFC_VRE_Enable
+0x15cec	944	ok	spplfctrl::SPPlatformControlImpl::PFC_VRE_Disable
+0x15d30	962	ok	spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_Bool
+0x15d94	988	ok	spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_Int
+0x15df8	1014	ok	spplfctrl::SPPlatformControlImpl::Vendor_Data_Read_String
+0x15e5c	1040	ok	spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_Bool
+0x15ea0	1059	ok	spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_Int
+0x15ee4	1077	ok	spplfctrl::SPPlatformControlImpl::Vendor_Data_Write_String
+0x15f48	1102	ok	spplfctrl::SPPlatformControlImpl::Vendor_Data_Finalize
+0x15f8c	1120	ok	spplfctrl::SPPlatformControlImpl::Hal_TCON_SET_BackLight_OnOff_Ex
+0x15fd0	1137	ok	spplfctrl::SPPlatformControlImpl::Hal_TCON_GET_PWM_Duty
+0x16014	1154	ok	spplfctrl::SPPlatformControlImpl::Hal_TCON_SET_PWM_Duty
+0x16058	1171	ok	spplfctrl::SPPlatformControlImpl::Get_Sar_Data
+0x1609c	1190	ok	spplfctrl::SPPlatformControlImpl::Stop_Animation_Logo
+0x160e0	1208	ok	spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_Bool
+0x16144	1234	ok	spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_Int
+0x161a8	1260	ok	spplfctrl::SPPlatformControlImpl::Runtime_Cfg_Read_String
+0x1620c	1285	ok	spplfctrl::SPPlatformControlImpl::Draw_Background_From_Nand
+0x16250	1304	ok	spplfctrl::SPPlatformControlImpl::Set_Background_Transparency
+0x16294	1323	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::queryLocalInterface
+0x162ec	1358	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::queryLocalInterface
+0x162f4	1367	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::BnInterface
+0x16330	1385	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::BnInterface
+0x16380	1398	ok	spplfctrl::BnPlfCtrlCallback::BnPlfCtrlCallback
+0x163a0	1415	ok	spplfctrl::BnPlfCtrlCallback::BnPlfCtrlCallback
+0x163d8	1426	ok	spplfctrl::PlfCtrlCallback::PlfCtrlCallback
+0x163fc	1445	ok	spplfctrl::PlfCtrlCallback::PlfCtrlCallback
+0x16450	1458	ok	spplfctrl::SPPlatformControl::ReleaseInstance
+0x164f0	1491	ok	spplfctrl::SPPlatformControlImpl::establishCallback
+0x16580	1523	ok	spplfctrl::SPPlatformControlImpl::destroyCallback
+0x165dc	1549	ok	PFC_Get_Key
+0x165e0	1556	ok	spplfctrl::SPSoftwareResetCallback::SPSoftwareResetCallback
+0x16618	1572	ok	spplfctrl::SPPlfCtrlCallback::SPPlfCtrlCallback
+0x1668c	1604	ok	android::sp<android::ProcessState>::~sp
+0x166a6	1617	ok	android::sp<android::IServiceManager>::~sp
+0x166c0	1630	ok	android::sp<android::IBinder>::~sp
+0x166da	1642	ok	android::sp<spplfctrl::IPlatformControl>::~sp
+0x166f4	1655	ok	spplfctrl::SPPlatformControlImpl::getPlfCtrlService
+0x16884	1716	ok	android::sp<spplfctrl::IPlfCtrlCallback>::~sp
+0x1689e	1729	ok	android::sp<spplfctrl::IPlatformControl>::operator=
+0x168cc	1747	ok	std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::find
+0x168f8	1784	ok	spplfctrl::SPPlatformControlImpl::getCallbackObject
+0x1696c	1818	ok	std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_emplace_unique<std::pair<int,SPCallbackBase*>>
+0x16a04	1888	ok	spplfctrl::SPPlatformControlImpl::RegisterCallback
+0x16abc	1941	ok	spplfctrl::SPPlatformControlImpl::RegisterCallback
+0x16ac4	1950	ok	std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_erase
+0x16ae2	1968	ok	std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::clear
+0x16afc	1985	ok	spplfctrl::SPPlatformControlImpl::SPPlatformControlImpl
+0x16c20	2044	ok	spplfctrl::SPPlatformControl::GetInstance
+0x16d0c	2062	ok	spplfctrl::SPPlatformControlImpl::~SPPlatformControlImpl
+0x16d78	2100	ok	spplfctrl::SPPlatformControlImpl::~SPPlatformControlImpl
+0x16d8c	2109	ok	std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::erase
+0x16e1c	2182	ok	spplfctrl::SPPlatformControlImpl::UnregisterCallback
+0x16ec8	2234	ok	spplfctrl::SPPlatformControlImpl::UnregisterCallback
+0x16ed0	2243	ok	spplfctrl::PlfCtrlCallback::DataCallback
+0x16f68	2276	ok	spplfctrl::PlfCtrlCallback::resetNotify
+0x1707c	2308	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface
+0x17084	2325	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface
+0x1708c	2338	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface
+0x1709c	2347	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface
+0x170a2	2356	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface
+0x170b6	2366	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface
+0x170c6	2375	ok	android::BnInterface<spplfctrl::IPlfCtrlCallback>::~BnInterface
+0x17124	2384	ok	spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback
+0x1712c	2400	ok	spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback
+0x17134	2412	ok	spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback
+0x17144	2419	ok	spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback
+0x1714a	2426	ok	spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback
+0x1715e	2435	ok	spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback
+0x1716e	2442	ok	spplfctrl::BnPlfCtrlCallback::~BnPlfCtrlCallback
+0x171dc	2449	ok	spplfctrl::PlfCtrlCallback::~PlfCtrlCallback
+0x171e4	2460	ok	spplfctrl::PlfCtrlCallback::~PlfCtrlCallback
+0x171ea	2467	ok	spplfctrl::PlfCtrlCallback::~PlfCtrlCallback
+0x171fa	2474	ok	spplfctrl::PlfCtrlCallback::~PlfCtrlCallback
+0x1720e	2482	ok	spplfctrl::PlfCtrlCallback::~PlfCtrlCallback
+0x17214	2489	ok	spplfctrl::PlfCtrlCallback::~PlfCtrlCallback
+0x17224	2496	ok	spplfctrl::PlfCtrlCallback::~PlfCtrlCallback
+0x1722c	2510	ok	_DT_FINI
+0x2a000		external	<EXTERNAL>::android::RefBase::incStrong
+0x2a004		external	<EXTERNAL>::__cxa_get_exception_ptr
+0x2a008		external	<EXTERNAL>::spplfctrl::IPlatformControl::asInterface
+0x2a00c		external	<EXTERNAL>::strzcmp16
+0x2a010		external	<EXTERNAL>::__cxa_begin_catch
+0x2a014		external	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x2a018		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x2a01c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2a020		external	libbinder.so::android::IBinder::queryLocalInterface
+0x2a028		external	<EXTERNAL>::__gmon_start__
+0x2a02c		external	<EXTERNAL>::spplfctrl::IPlfCtrlCallback::getInterfaceDescriptor
+0x2a030		external	<EXTERNAL>::PFC_Get_Key_Priv
+0x2a034		external	libbinder.so::android::BBinder::localBinder
+0x2a038		external	<EXTERNAL>::mktime
+0x2a03c		external	<EXTERNAL>::operator.delete
+0x2a044		external	libbinder.so::android::BBinder::findObject
+0x2a048		external	libbinder.so::android::defaultServiceManager
+0x2a050		external	libbinder.so::android::BBinder::detachObject
+0x2a054		external	libbinder.so::android::IBinder::remoteBinder
+0x2a058		external	libbinder.so::android::BBinder::unlinkToDeath
+0x2a05c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2a060		external	libbinder.so::android::BBinder::pingBinder
+0x2a064		external	<EXTERNAL>::__cxa_pure_virtual
+0x2a068		external	<EXTERNAL>::usleep
+0x2a06c		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x2a070		external	libbinder.so::android::BBinder::BBinder
+0x2a074		external	<EXTERNAL>::__cxa_allocate_exception
+0x2a078		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2a080		external	<EXTERNAL>::__android_log_print
+0x2a084		external	libbinder.so::android::ProcessState::startThreadPool
+0x2a088		external	<EXTERNAL>::__gxx_personality_v0
+0x2a08c		external	<EXTERNAL>::android::String16::~String16
+0x2a090		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x2a094		external	libbinder.so::android::BBinder::transact
+0x2a098		external	libbinder.so::android::BBinder::linkToDeath
+0x2a09c		external	<EXTERNAL>::__cxa_throw
+0x2a0a0		external	<EXTERNAL>::android::RefBase::decStrong
+0x2a0a4		external	<EXTERNAL>::android::String16::String16
+0x2a0a8		external	<EXTERNAL>::spplfctrl::IPlfCtrlCallback::~IPlfCtrlCallback
+0x2a0ac		external	libbinder.so::android::BBinder::attachObject
+0x2a0b0		external	<EXTERNAL>::__cxa_end_cleanup
+0x2a0bc		external	<EXTERNAL>::std::_Rb_tree_increment
+0x2a0c0		external	<EXTERNAL>::__cxa_end_catch
+0x2a0c4		external	<EXTERNAL>::android::RefBase::~RefBase
+0x2a0c8		external	libbinder.so::android::BBinder::getInterfaceDescriptor
+0x2a0d0		external	<EXTERNAL>::time
+0x2a0d8		external	libbinder.so::android::IBinder::localBinder
+0x2a0dc		external	<EXTERNAL>::android::RefBase::RefBase
+0x2a0e0		external	<EXTERNAL>::__dynamic_cast
+0x2a0e4		external	libbinder.so::android::BBinder::~BBinder
+0x2a0e8		external	<EXTERNAL>::spplfctrl::BnPlfCtrlCallback::onTransact
+0x2a0ec		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x2a0f0		external	libbinder.so::android::BBinder::isBinderAlive
+0x2a0f4		external	<EXTERNAL>::getpid
+0x2a0f8		external	<EXTERNAL>::spplfctrl::BnPlfCtrlCallback::onTransact
+0x2a0fc		external	libbinder.so::android::BBinder::dump
+0x2a100		external	libbinder.so::android::IBinder::checkSubclass
+0x2a108		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x2a10c		external	libbinder.so::android::ProcessState::self
+0x2a110		external	libbinder.so::android::BBinder::onTransact
+0x2a114		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x2a118		external	<EXTERNAL>::spplfctrl::IPlfCtrlCallback::IPlfCtrlCallback
+0x2a11c		external	<EXTERNAL>::operator.delete
+0x2a120		external	<EXTERNAL>::operator.new
+0x2a128		external	<EXTERNAL>::difftime
+0x2a12c		external	<EXTERNAL>::__cxa_finalize

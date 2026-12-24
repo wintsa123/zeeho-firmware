@@ -1,0 +1,98 @@
+address	line	status	symbol
+0x10cb0	1	ok	_DT_INIT
+0x10cd0	8	ok	<EXTERNAL>::raise
+0x10cdc	17	ok	<EXTERNAL>::dbus_message_get_member
+0x10ce8	24	ok	<EXTERNAL>::strcmp
+0x10d00	33	ok	<EXTERNAL>::dbus_message_iter_get_basic
+0x10d0c	40	ok	<EXTERNAL>::printf
+0x10d18	49	ok	<EXTERNAL>::fflush
+0x10d24	58	ok	<EXTERNAL>::dbus_error_init
+0x10d30	65	ok	<EXTERNAL>::free
+0x10d3c	72	ok	<EXTERNAL>::dbus_message_get_destination
+0x10d48	79	ok	<EXTERNAL>::dbus_message_iter_get_arg_type
+0x10d54	86	ok	<EXTERNAL>::dbus_connection_add_filter
+0x10d60	93	ok	<EXTERNAL>::realloc
+0x10d6c	102	ok	<EXTERNAL>::dbus_message_iter_recurse
+0x10d78	109	ok	<EXTERNAL>::fwrite
+0x10d84	118	ok	<EXTERNAL>::gettimeofday
+0x10d90	127	ok	<EXTERNAL>::dbus_message_get_serial
+0x10d9c	134	ok	<EXTERNAL>::dbus_error_free
+0x10da8	141	ok	<EXTERNAL>::puts
+0x10db4	150	ok	<EXTERNAL>::malloc
+0x10dc0	159	ok	<EXTERNAL>::dbus_message_is_signal
+0x10dcc	166	ok	<EXTERNAL>::dbus_bus_add_match
+0x10dd8	173	ok	<EXTERNAL>::__libc_start_main
+0x10df0	180	ok	<EXTERNAL>::exit
+0x10dfc	187	ok	<EXTERNAL>::dbus_message_get_path
+0x10e08	194	ok	<EXTERNAL>::dbus_message_get_type
+0x10e14	201	ok	<EXTERNAL>::strlen
+0x10e2c	210	ok	<EXTERNAL>::dbus_message_get_interface
+0x10e38	217	ok	<EXTERNAL>::snprintf
+0x10e54	226	ok	<EXTERNAL>::putchar
+0x10e60	235	ok	<EXTERNAL>::dbus_bus_register
+0x10e6c	242	ok	<EXTERNAL>::dbus_message_get_sender
+0x10e78	249	ok	<EXTERNAL>::dbus_error_is_set
+0x10e84	256	ok	<EXTERNAL>::dbus_message_iter_next
+0x10e90	263	ok	<EXTERNAL>::dbus_message_iter_init
+0x10e9c	270	ok	<EXTERNAL>::dbus_connection_open
+0x10ea8	277	ok	<EXTERNAL>::dbus_message_get_error_name
+0x10eb4	284	ok	<EXTERNAL>::abort
+0x10ec0	291	ok	<EXTERNAL>::dbus_connection_read_write_dispatch
+0x10ecc	298	ok	<EXTERNAL>::dbus_message_get_reply_serial
+0x1125c	305	ok	entry
+0x1128c	316	ok	FUN_0001128c
+0x112b0	323	ok	FUN_000112b0
+0x112d4	329	ok	FUN_000112d4
+0x11300	335	ok	_FINI_0
+0x11318	345	ok	_INIT_0
+0x113b4	351	ok	FUN_000113b4
+0x114f0	411	ok	FUN_000114f0
+0x115c0	449	ok	FUN_000115c0
+0x11a94	704	ok	FUN_00011a94
+0x11ba0	761	ok	FUN_00011ba0
+0x11dfc	787	ok	FUN_00011dfc
+0x11e24	798	ok	FUN_00011e24
+0x11e68	815	ok	_DT_FINI
+0x24004		external	<EXTERNAL>::__gmon_start__
+0x2400c		external	<EXTERNAL>::malloc
+0x24010		external	<EXTERNAL>::dbus_message_get_error_name
+0x24014		external	<EXTERNAL>::dbus_message_get_interface
+0x24018		external	<EXTERNAL>::gettimeofday
+0x2401c		external	<EXTERNAL>::fflush
+0x24020		external	<EXTERNAL>::dbus_message_iter_get_basic
+0x24024		external	<EXTERNAL>::dbus_message_get_reply_serial
+0x24028		external	<EXTERNAL>::printf
+0x2402c		external	<EXTERNAL>::free
+0x24030		external	<EXTERNAL>::setvbuf
+0x24034		external	<EXTERNAL>::realloc
+0x24038		external	<EXTERNAL>::__libc_start_main
+0x2403c		external	<EXTERNAL>::dbus_error_is_set
+0x24040		external	<EXTERNAL>::fprintf
+0x24044		external	<EXTERNAL>::dbus_message_iter_next
+0x24048		external	<EXTERNAL>::dbus_message_iter_get_arg_type
+0x2404c		external	<EXTERNAL>::dbus_message_get_serial
+0x24050		external	<EXTERNAL>::abort
+0x24054		external	<EXTERNAL>::dbus_connection_open
+0x24058		external	<EXTERNAL>::strlen
+0x2405c		external	<EXTERNAL>::putchar
+0x24060		external	<EXTERNAL>::dbus_error_free
+0x24064		external	<EXTERNAL>::dbus_message_get_destination
+0x24068		external	<EXTERNAL>::dbus_error_init
+0x2406c		external	<EXTERNAL>::dbus_connection_add_filter
+0x24070		external	<EXTERNAL>::exit
+0x24074		external	<EXTERNAL>::dbus_bus_register
+0x24078		external	<EXTERNAL>::dbus_message_iter_init
+0x2407c		external	<EXTERNAL>::raise
+0x24080		external	<EXTERNAL>::dbus_bus_get
+0x24084		external	<EXTERNAL>::strcmp
+0x24088		external	<EXTERNAL>::dbus_connection_read_write_dispatch
+0x2408c		external	<EXTERNAL>::dbus_message_get_member
+0x24090		external	<EXTERNAL>::dbus_message_get_type
+0x24094		external	<EXTERNAL>::dbus_message_get_sender
+0x24098		external	<EXTERNAL>::dbus_message_iter_recurse
+0x2409c		external	<EXTERNAL>::dbus_bus_add_match
+0x240a0		external	<EXTERNAL>::snprintf
+0x240a4		external	<EXTERNAL>::puts
+0x240a8		external	<EXTERNAL>::dbus_message_get_path
+0x240ac		external	<EXTERNAL>::fwrite
+0x240b0		external	<EXTERNAL>::dbus_message_is_signal

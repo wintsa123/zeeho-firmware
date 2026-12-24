@@ -1,0 +1,449 @@
+address	line	status	symbol
+0x16318	1	ok	_DT_INIT
+0x16338	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x16344	15	ok	splog::LogService::androidLogShouldPrintLine
+0x16350	22	ok	splog::LogService::shellexecute
+0x1635c	29	ok	<EXTERNAL>::strerror
+0x16368	38	ok	<EXTERNAL>::android_log_addFilterRule
+0x16374	45	ok	splog::ILogService::~ILogService
+0x16380	52	ok	<EXTERNAL>::regfree
+0x1638c	59	ok	splog::LogService::maybePrintStart
+0x16398	66	ok	<EXTERNAL>::mkdir
+0x163a4	75	ok	<EXTERNAL>::android_log_setPrintFormat
+0x163b0	82	ok	splog::LogService::androidLogClearAllFilterRule
+0x163bc	90	ok	splog::LogService::printNextEntry
+0x163c8	97	ok	android::BnInterface<splog::ILogService>::BnInterface
+0x163d4	104	ok	splog::LogService::showHelp
+0x163e0	111	ok	<EXTERNAL>::strzcmp16
+0x163ec	118	ok	splog::ILogService::ILogService
+0x163f8	125	ok	<EXTERNAL>::android_log_processBinaryLogBuffer
+0x16404	132	ok	splog::LogService::formatFromString
+0x16410	139	ok	<EXTERNAL>::opendir
+0x1641c	148	ok	splog::BnLogService::~BnLogService
+0x16428	155	ok	<EXTERNAL>::pthread_exit
+0x16434	162	ok	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x16440	169	ok	splog::LogService::clearKernelLog
+0x1644c	176	ok	<EXTERNAL>::android::Parcel::writeInt32
+0x16458	183	ok	<EXTERNAL>::android::Parcel::~Parcel
+0x16464	190	ok	<EXTERNAL>::getline
+0x1647c	199	ok	splog::LogService::rotateLogs
+0x16488	206	ok	splog::LogService::chooseFirst
+0x16494	214	ok	<EXTERNAL>::vsnprintf
+0x164a0	223	ok	__pthread_cleanup_class::~__pthread_cleanup_class
+0x164ac	230	ok	splog::LogService::logStorageDataSave
+0x164b8	237	ok	splog::LogService::initLogStorage
+0x164c4	244	ok	<EXTERNAL>::rename
+0x164d0	253	ok	<EXTERNAL>::strncpy
+0x164dc	262	ok	<EXTERNAL>::fclose
+0x164e8	271	ok	overlapping_strcpy
+0x164f4	278	ok	<EXTERNAL>::getenv
+0x16500	287	ok	<EXTERNAL>::system
+0x1650c	296	ok	<EXTERNAL>::strchr
+0x16518	305	ok	splog::LogService::logBufFlushExit
+0x16524	312	ok	<EXTERNAL>::android::Parcel::readCString
+0x16530	319	ok	<EXTERNAL>::calloc
+0x16540	328	ok	splog::LogService::skipNextEntry
+0x1654c	335	ok	<EXTERNAL>::pthread_setname_np
+0x16558	344	ok	BpLogService::~BpLogService
+0x16564	351	ok	<EXTERNAL>::sem_init
+0x16570	360	ok	splog::LogService::formattostring
+0x1657c	367	ok	<EXTERNAL>::memset
+0x16588	376	ok	<EXTERNAL>::android_log_processLogBuffer
+0x16594	383	ok	<EXTERNAL>::sem_destroy
+0x165a0	392	ok	<EXTERNAL>::klogctl
+0x165ac	401	ok	<EXTERNAL>::isalnum
+0x165b8	410	ok	<EXTERNAL>::strrchr
+0x165c4	419	ok	<EXTERNAL>::fsync
+0x165d0	428	ok	<EXTERNAL>::statvfs64
+0x165dc	437	ok	splog::LogService::deleteAllLog
+0x165e8	444	ok	splog::LogService::logBufWrite
+0x165f4	451	ok	splog::LogService::serviceStart
+0x16600	458	ok	<EXTERNAL>::android::IInterface::~IInterface
+0x1660c	465	ok	splog::LogService::deleteLogSection
+0x16628	472	ok	splog::LogService::logConfigSave
+0x16634	479	ok	splog::LogService::clearAndroidLog
+0x16644	486	ok	<EXTERNAL>::__aeabi_atexit
+0x16650	493	ok	splog::BnLogService::BnLogService
+0x1665c	500	ok	splog::LogService::serviceStop
+0x16668	507	ok	<EXTERNAL>::android_log_formatLogLine
+0x16674	514	ok	<EXTERNAL>::free
+0x16680	521	ok	<EXTERNAL>::read
+0x1668c	530	ok	<EXTERNAL>::write
+0x16698	539	ok	BpLogService::BpLogService
+0x166a4	546	ok	<EXTERNAL>::android::BBinder::BBinder
+0x166b0	553	ok	<EXTERNAL>::access
+0x166bc	562	ok	<EXTERNAL>::__android_log_print
+0x166c8	569	ok	<EXTERNAL>::android::Parcel::readInt32
+0x166d4	576	ok	<EXTERNAL>::__gxx_personality_v0
+0x166e0	583	ok	<EXTERNAL>::pthread_mutex_unlock
+0x166ec	592	ok	splog::LogService::~LogService
+0x166f8	599	ok	splog::LogService::androidLogPrintLogLine
+0x16704	608	ok	<EXTERNAL>::strchrnul
+0x16710	617	ok	<EXTERNAL>::regcomp
+0x1671c	626	ok	android::BnInterface<splog::ILogService>::~BnInterface
+0x16738	634	ok	splog::ILogService::getInterfaceDescriptor
+0x1673c	641	ok	splog::ILogService::getInterfaceDescriptor
+0x16748	648	ok	<EXTERNAL>::android_log_format_new
+0x16754	655	ok	<EXTERNAL>::pthread_mutex_lock
+0x16760	664	ok	<EXTERNAL>::strndup
+0x1676c	673	ok	splog::LogService::strToBool
+0x16778	680	ok	android::sp<android::IInterface>::~sp
+0x16784	687	ok	<EXTERNAL>::strlen
+0x16790	696	ok	splog::ILogService::~ILogService
+0x1679c	703	ok	splog::LogService::logFilterInit
+0x167a8	710	ok	splog::LogService::logGetSavePath
+0x167b4	717	ok	<EXTERNAL>::strtoul
+0x167c0	726	ok	splog::LogService::printBinary
+0x167cc	733	ok	<EXTERNAL>::pthread_create
+0x167d8	743	ok	<EXTERNAL>::android::IInterface::IInterface
+0x167e4	750	ok	<EXTERNAL>::memcpy
+0x167f0	759	ok	<EXTERNAL>::fopen64
+0x167fc	768	ok	<EXTERNAL>::clock
+0x16808	777	ok	<EXTERNAL>::android::RefBase::decStrong
+0x16814	784	ok	<EXTERNAL>::android::String16::String16
+0x16820	791	ok	splog::LogService::getFileSize
+0x1682c	798	ok	splog::LogService::openLogFile
+0x16838	805	ok	splog::BnLogService::~BnLogService
+0x16844	812	ok	<EXTERNAL>::strcpy
+0x16850	821	ok	<EXTERNAL>::sem_post
+0x1685c	830	ok	<EXTERNAL>::__cxa_end_cleanup
+0x16868	837	ok	android::BpInterface<splog::ILogService>::BpInterface
+0x16874	846	ok	android::BpInterface<splog::ILogService>::~BpInterface
+0x16880	854	ok	splog::LogService::getFileFreeSpace
+0x1688c	861	ok	<EXTERNAL>::pthread_mutex_destroy
+0x1689c	870	ok	<EXTERNAL>::open64
+0x168a8	879	ok	splog::LogService::logStorageDataParse
+0x168b4	886	ok	<EXTERNAL>::atoi
+0x168c0	895	ok	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x168cc	902	ok	<EXTERNAL>::asprintf
+0x168d8	911	ok	<EXTERNAL>::android::Parcel::writeCString
+0x168e4	918	ok	<EXTERNAL>::pthread_mutex_init
+0x168f0	927	ok	splog::LogService::logBufRead2File
+0x168fc	934	ok	splog::LogService::processBuffer
+0x16908	942	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x16914	949	ok	<EXTERNAL>::strstr
+0x16920	958	ok	<EXTERNAL>::select
+0x16930	967	ok	<EXTERNAL>::close
+0x1693c	976	ok	<EXTERNAL>::android::Parcel::Parcel
+0x16948	983	ok	<EXTERNAL>::closedir
+0x16954	992	ok	splog::LogService::setupOutput
+0x16960	999	ok	splog::LogService::readLogLines
+0x1696c	1006	ok	<EXTERNAL>::__aeabi_uidivmod
+0x16978	1013	ok	<EXTERNAL>::remove
+0x16984	1022	ok	splog::LogService::showLogCfg
+0x169a0	1029	ok	<EXTERNAL>::strdup
+0x169ac	1038	ok	<EXTERNAL>::malloc
+0x169b8	1047	ok	<EXTERNAL>::std::ios_base::Init::Init
+0x169c4	1054	ok	<EXTERNAL>::android::RefBase::RefBase
+0x169d0	1061	ok	android::BnInterface<splog::ILogService>::~BnInterface
+0x169dc	1069	ok	splog::LogService::getCfgStr
+0x169e8	1078	ok	splog::LogService::repairLogDatFile
+0x169f4	1085	ok	<EXTERNAL>::regexec
+0x16a00	1094	ok	android::BpInterface<splog::ILogService>::~BpInterface
+0x16a0c	1102	ok	splog::LogService::checkDirEmpty
+0x16a18	1109	ok	<EXTERNAL>::android::BBinder::~BBinder
+0x16a24	1116	ok	<EXTERNAL>::strcat
+0x16a30	1125	ok	splog::LogService::logFilterPriForTag
+0x16a3c	1133	ok	splog::LogService::logConfigInit
+0x16a4c	1140	ok	<EXTERNAL>::puts
+0x16a58	1149	ok	splog::LogService::clearLog
+0x16a64	1156	ok	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x16a70	1163	ok	<EXTERNAL>::android::Parcel::checkInterface
+0x16a7c	1170	ok	splog::LogService::logConfigParse
+0x16a88	1177	ok	splog::LogService::getFolderSize
+0x16a94	1184	ok	splog::LogService::filterPriToChar
+0x16aa0	1191	ok	<EXTERNAL>::readdir64
+0x16abc	1200	ok	<EXTERNAL>::snprintf
+0x16ac8	1209	ok	splog::LogService::androidLogDelFilterRule
+0x16ad4	1218	ok	<EXTERNAL>::strcspn
+0x16ae0	1227	ok	<EXTERNAL>::strncmp
+0x16aec	1236	ok	splog::LogService::saveLogSection
+0x16af8	1243	ok	<EXTERNAL>::pthread_detach
+0x16b08	1252	ok	<EXTERNAL>::operator.delete
+0x16b14	1259	ok	splog::LogService::setLogFormat
+0x16b20	1266	ok	<EXTERNAL>::operator.new
+0x16b2c	1275	ok	<EXTERNAL>::sem_wait
+0x16b38	1284	ok	<EXTERNAL>::strcmp
+0x16b44	1293	ok	<EXTERNAL>::exit
+0x16b50	1300	ok	splog::LogService::getCfgValue
+0x16b5c	1307	ok	splog::LogService::init_Log_Storage
+0x16b68	1314	ok	<EXTERNAL>::__errno_location
+0x16b74	1323	ok	<EXTERNAL>::pthread_cancel
+0x16b80	1332	ok	<EXTERNAL>::__cxa_finalize
+0x16b8c	1339	ok	<EXTERNAL>::pthread_join
+0x16b98	1348	ok	entry
+0x16bfc	1360	ok	FUN_00016bfc
+0x16c20	1367	ok	FUN_00016c20
+0x16c4c	1373	ok	FUN_00016c4c
+0x16c80	1379	ok	_FINI_0
+0x16cc0	1390	ok	_INIT_0
+0x16cc4	1396	ok	splog::ILogService::getInterfaceDescriptor
+0x16ce0	1402	ok	android::BpInterface<splog::ILogService>::onAsBinder
+0x16ce4	1409	ok	android::BnInterface<splog::ILogService>::onAsBinder
+0x16ce8	1416	ok	android::BnInterface<splog::ILogService>::getInterfaceDescriptor
+0x16cec	1423	ok	android::BnInterface<splog::ILogService>::getInterfaceDescriptor
+0x16cf2	1432	ok	BpLogService::logCMD
+0x16d6e	1454	ok	BpLogService::getLogFd
+0x16dd2	1472	ok	BpLogService::flushLogBufAll
+0x16e38	1490	ok	splog::BnLogService::onTransact
+0x16ef4	1538	ok	splog::BnLogService::onTransact
+0x16efc	1547	ok	android::BnInterface<splog::ILogService>::queryLocalInterface
+0x16f54	1581	ok	android::BnInterface<splog::ILogService>::queryLocalInterface
+0x16f5c	1590	ok	splog::ILogService::ILogService
+0x16f78	1605	ok	splog::ILogService::ILogService
+0x16ff4	1614	ok	splog::ILogService::~ILogService
+0x17070	1627	ok	android::BpInterface<splog::ILogService>::~BpInterface
+0x170e0	1643	ok	BpLogService::~BpLogService
+0x170e8	1657	ok	BpLogService::~BpLogService
+0x170f0	1668	ok	BpLogService::~BpLogService
+0x17100	1675	ok	BpLogService::~BpLogService
+0x17106	1682	ok	BpLogService::~BpLogService
+0x1711a	1690	ok	BpLogService::~BpLogService
+0x1712a	1697	ok	BpLogService::~BpLogService
+0x17130	1704	ok	android::BpInterface<splog::ILogService>::~BpInterface
+0x17138	1716	ok	android::BpInterface<splog::ILogService>::~BpInterface
+0x17148	1724	ok	android::BpInterface<splog::ILogService>::~BpInterface
+0x1714e	1732	ok	android::BpInterface<splog::ILogService>::~BpInterface
+0x17162	1741	ok	android::BpInterface<splog::ILogService>::~BpInterface
+0x17172	1749	ok	android::BpInterface<splog::ILogService>::~BpInterface
+0x17178	1757	ok	splog::ILogService::~ILogService
+0x17180	1766	ok	splog::ILogService::~ILogService
+0x17192	1773	ok	splog::ILogService::~ILogService
+0x171a6	1781	ok	splog::ILogService::~ILogService
+0x171b8	1788	ok	android::BpInterface<splog::ILogService>::BpInterface
+0x171f8	1806	ok	BpLogService::BpLogService
+0x1724c	1818	ok	BpLogService::BpLogService
+0x1726c	1834	ok	android::BpInterface<splog::ILogService>::BpInterface
+0x172c0	1845	ok	android::sp<android::IInterface>::~sp
+0x172dc	1858	ok	splog::ILogService::asInterface
+0x173a4	1893	ok	splog::LogService::flushLogBufAll
+0x173cc	1902	ok	splog::LogService::getLogFd
+0x17460	1909	ok	splog::LogService::shellexe
+0x174d4	1940	ok	__pthread_cleanup_class::~__pthread_cleanup_class
+0x174e6	1950	ok	overlapping_strcpy
+0x174fc	1970	ok	android::BnInterface<splog::ILogService>::BnInterface
+0x17538	1988	ok	android::BnInterface<splog::ILogService>::BnInterface
+0x175fc	2000	ok	android::BnInterface<splog::ILogService>::~BnInterface
+0x17604	2016	ok	android::BnInterface<splog::ILogService>::~BnInterface
+0x1760c	2028	ok	android::BnInterface<splog::ILogService>::~BnInterface
+0x1761c	2036	ok	android::BnInterface<splog::ILogService>::~BnInterface
+0x17622	2044	ok	android::BnInterface<splog::ILogService>::~BnInterface
+0x17636	2053	ok	android::BnInterface<splog::ILogService>::~BnInterface
+0x17646	2061	ok	android::BnInterface<splog::ILogService>::~BnInterface
+0x1764c	2069	ok	splog::BnLogService::BnLogService
+0x1766c	2085	ok	splog::BnLogService::BnLogService
+0x176fc	2095	ok	splog::BnLogService::~BnLogService
+0x17704	2109	ok	splog::BnLogService::~BnLogService
+0x1770c	2119	ok	splog::BnLogService::~BnLogService
+0x1771c	2126	ok	splog::BnLogService::~BnLogService
+0x17722	2133	ok	splog::BnLogService::~BnLogService
+0x17736	2141	ok	splog::BnLogService::~BnLogService
+0x17746	2148	ok	splog::BnLogService::~BnLogService
+0x17800	2155	ok	splog::LogService::~LogService
+0x17808	2178	ok	splog::LogService::~LogService
+0x1781a	2185	ok	splog::LogService::~LogService
+0x17822	2192	ok	splog::LogService::~LogService
+0x17838	2200	ok	splog::LogService::~LogService
+0x1784a	2207	ok	splog::LogService::~LogService
+0x17852	2214	ok	splog::LogService::~LogService
+0x1785c	2240	ok	splog::LogService::showHelp
+0x17868	2249	ok	splog::LogService::showLogCfg
+0x1795c	2291	ok	splog::LogService::clearKernelLog
+0x179bc	2319	ok	splog::LogService::filterPriToChar
+0x179d4	2328	ok	splog::LogService::getCfgValue
+0x179fc	2346	ok	splog::LogService::getCfgStr
+0x17a60	2379	ok	splog::LogService::logStorageDataSave
+0x17b0c	2419	ok	splog::LogService::logStorageDataParse
+0x17d4c	2520	ok	splog::LogService::strToBool
+0x17d64	2529	ok	splog::LogService::logConfigInit
+0x17f64	2629	ok	splog::LogService::logGetSavePath
+0x18088	2664	ok	splog::LogService::serviceStop
+0x181c0	2725	ok	splog::LogService::logBufRead2File
+0x18244	2766	ok	splog::LogService::logFilterPriForTag
+0x18278	2796	ok	splog::LogService::androidLogShouldPrintLine
+0x1828a	2807	ok	splog::LogService::androidLogClearAllFilterRule
+0x182a0	2824	ok	splog::LogService::androidLogDelFilterRule
+0x182e8	2860	ok	splog::LogService::shellexecute
+0x183a0	2905	ok	splog::LogService::shellexecNotwait
+0x18410	2933	ok	splog::LogService::checkDirEmpty
+0x18480	2962	ok	splog::LogService::getFolderSize
+0x18558	3007	ok	splog::LogService::getFileSize
+0x18574	3021	ok	splog::LogService::getFileFreeSpace
+0x185a8	3038	ok	splog::LogService::logBufWrite
+0x186d8	3106	ok	splog::LogService::kernelLogReader
+0x188a0	3217	ok	splog::LogService::initLogStorage
+0x18b70	3323	ok	splog::LogService::saveLogFile
+0x18dd0	3423	ok	splog::LogService::repairLogDatFile
+0x190b0	3550	ok	splog::LogService::deleteLogSection
+0x194c0	3685	ok	splog::LogService::init_Log_Storage
+0x19974	3871	ok	splog::LogService::saveLogSection
+0x19c60	3985	ok	splog::LogService::deleteAllLog
+0x19cdc	4004	ok	splog::LogService::logBufFlushExit
+0x19d00	4015	ok	splog::LogService::logBufFlush
+0x19d6c	4049	ok	splog::LogService::openLogFile
+0x19d7c	4056	ok	splog::LogService::rotateLogs
+0x19e84	4109	ok	splog::LogService::printBinary
+0x19ea8	4127	ok	splog::LogService::androidLogPrintLogLine
+0x19fa4	4176	ok	splog::LogService::processBuffer
+0x1a050	4233	ok	splog::LogService::chooseFirst
+0x1a07c	4265	ok	splog::LogService::maybePrintStart
+0x1a104	4292	ok	splog::LogService::skipNextEntry
+0x1a122	4304	ok	splog::LogService::printNextEntry
+0x1a150	4318	ok	splog::LogService::readLogLines
+0x1a414	4510	ok	splog::LogService::clearLog
+0x1a420	4517	ok	splog::LogService::clearAndroidLog
+0x1a4d0	4554	ok	splog::LogService::getLogSize
+0x1a4da	4561	ok	splog::LogService::getLogReadableSize
+0x1a4e4	4568	ok	splog::LogService::setupOutput
+0x1a550	4601	ok	splog::LogService::logcat
+0x1a654	4660	ok	splog::LogService::formattostring
+0x1a6c8	4690	ok	splog::LogService::logConfigSave
+0x1a91c	4828	ok	splog::LogService::formatFromString
+0x1a9d8	4886	ok	splog::LogService::logConfigParse
+0x1aff8	5129	ok	splog::LogService::setLogFormat
+0x1b014	5146	ok	splog::LogService::logCMD
+0x1b544	5435	ok	splog::LogService::logFilterInit
+0x1b6e4	5554	ok	splog::LogService::serviceStart
+0x1bbc4	5688	ok	splog::LogService::LogService
+0x1bbcc	5753	ok	splog::LogService::LogService
+0x1bbd4	5816	ok	FUN_0001bbd4
+0x1bbe0	5823	ok	FUN_0001bbe0
+0x1bbec	5830	ok	_DT_FINI
+0x30000		external	<EXTERNAL>::android::RefBase::incStrong
+0x30004		external	<EXTERNAL>::strerror
+0x30008		external	<EXTERNAL>::android_log_addFilterRule
+0x3000c		external	<EXTERNAL>::regfree
+0x30010		external	<EXTERNAL>::mkdir
+0x30014		external	<EXTERNAL>::android_log_setPrintFormat
+0x30018		external	<EXTERNAL>::strzcmp16
+0x3001c		external	<EXTERNAL>::android_log_processBinaryLogBuffer
+0x30020		external	<EXTERNAL>::opendir
+0x30024		external	<EXTERNAL>::pthread_exit
+0x30028		external	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x3002c		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x30030		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x30034		external	<EXTERNAL>::android::IBinder::queryLocalInterface
+0x30038		external	<EXTERNAL>::android::Parcel::writeInt32
+0x30040		external	<EXTERNAL>::android::Parcel::~Parcel
+0x30044		external	<EXTERNAL>::getline
+0x30048		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x3004c		external	<EXTERNAL>::__gmon_start__
+0x30050		external	<EXTERNAL>::vsnprintf
+0x30054		external	<EXTERNAL>::rename
+0x30058		external	<EXTERNAL>::strncpy
+0x3005c		external	<EXTERNAL>::fclose
+0x30060		external	<EXTERNAL>::getenv
+0x30064		external	<EXTERNAL>::system
+0x30068		external	<EXTERNAL>::strchr
+0x3006c		external	<EXTERNAL>::android::Parcel::readCString
+0x30070		external	<EXTERNAL>::calloc
+0x30074		external	<EXTERNAL>::android::BBinder::localBinder
+0x30078		external	<EXTERNAL>::pthread_setname_np
+0x3007c		external	<EXTERNAL>::sem_init
+0x30080		external	<EXTERNAL>::memset
+0x30088		external	<EXTERNAL>::android_log_processLogBuffer
+0x3008c		external	<EXTERNAL>::sem_destroy
+0x30090		external	<EXTERNAL>::klogctl
+0x30094		external	<EXTERNAL>::isalnum
+0x30098		external	<EXTERNAL>::strrchr
+0x3009c		external	<EXTERNAL>::fsync
+0x300a0		external	<EXTERNAL>::statvfs64
+0x300a4		external	<EXTERNAL>::android::BBinder::findObject
+0x300a8		external	<EXTERNAL>::android::IInterface::~IInterface
+0x300ac		external	<EXTERNAL>::android::BBinder::detachObject
+0x300b0		external	<EXTERNAL>::android::IBinder::remoteBinder
+0x300b4		external	<EXTERNAL>::android::BBinder::unlinkToDeath
+0x300b8		external	<EXTERNAL>::__fxstat64
+0x300bc		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x300c0		external	<EXTERNAL>::android::BBinder::pingBinder
+0x300c4		external	<EXTERNAL>::__cxa_pure_virtual
+0x300c8		external	<EXTERNAL>::__aeabi_atexit
+0x300cc		external	<EXTERNAL>::android_log_formatLogLine
+0x300d0		external	<EXTERNAL>::free
+0x300d4		external	<EXTERNAL>::read
+0x300d8		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x300dc		external	<EXTERNAL>::write
+0x300e0		external	<EXTERNAL>::android::BBinder::BBinder
+0x300e4		external	<EXTERNAL>::access
+0x300e8		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x300f0		external	<EXTERNAL>::__android_log_print
+0x300f4		external	<EXTERNAL>::android::Parcel::readInt32
+0x300f8		external	<EXTERNAL>::__gxx_personality_v0
+0x300fc		external	<EXTERNAL>::pthread_mutex_unlock
+0x30100		external	<EXTERNAL>::android::String16::~String16
+0x30104		external	<EXTERNAL>::strchrnul
+0x30108		external	<EXTERNAL>::regcomp
+0x3010c		external	<EXTERNAL>::android::BBinder::transact
+0x30110		external	<EXTERNAL>::ioctl
+0x30114		external	<EXTERNAL>::android_log_format_new
+0x30118		external	<EXTERNAL>::pthread_mutex_lock
+0x3011c		external	<EXTERNAL>::strndup
+0x30120		external	<EXTERNAL>::strlen
+0x30124		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x30128		external	<EXTERNAL>::strtoul
+0x3012c		external	<EXTERNAL>::pthread_create
+0x30130		external	<EXTERNAL>::android::IInterface::IInterface
+0x30134		external	<EXTERNAL>::android::BBinder::linkToDeath
+0x30138		external	<EXTERNAL>::memcpy
+0x3013c		external	<EXTERNAL>::fopen64
+0x30140		external	<EXTERNAL>::clock
+0x30144		external	<EXTERNAL>::android::RefBase::decStrong
+0x30148		external	<EXTERNAL>::android::String16::String16
+0x3014c		external	<EXTERNAL>::strcpy
+0x30150		external	<EXTERNAL>::android::BBinder::attachObject
+0x30154		external	<EXTERNAL>::sem_post
+0x30158		external	<EXTERNAL>::__cxa_end_cleanup
+0x3015c		external	<EXTERNAL>::std::ios_base::Init::~Init
+0x30160		external	<EXTERNAL>::pthread_mutex_destroy
+0x30164		external	<EXTERNAL>::open64
+0x30168		external	<EXTERNAL>::atoi
+0x3016c		external	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x30170		external	<EXTERNAL>::asprintf
+0x30174		external	<EXTERNAL>::android::Parcel::writeCString
+0x30178		external	<EXTERNAL>::pthread_mutex_init
+0x3017c		external	<EXTERNAL>::android::RefBase::~RefBase
+0x30180		external	<EXTERNAL>::strstr
+0x30184		external	<EXTERNAL>::android::BBinder::getInterfaceDescriptor
+0x30188		external	<EXTERNAL>::select
+0x3018c		external	<EXTERNAL>::close
+0x30190		external	<EXTERNAL>::android::Parcel::Parcel
+0x30194		external	<EXTERNAL>::closedir
+0x30198		external	<EXTERNAL>::__aeabi_uidivmod
+0x3019c		external	<EXTERNAL>::remove
+0x301a4		external	<EXTERNAL>::__xstat64
+0x301a8		external	<EXTERNAL>::android::IBinder::localBinder
+0x301ac		external	<EXTERNAL>::strdup
+0x301b0		external	<EXTERNAL>::malloc
+0x301b4		external	<EXTERNAL>::std::ios_base::Init::Init
+0x301b8		external	<EXTERNAL>::android::RefBase::RefBase
+0x301bc		external	<EXTERNAL>::regexec
+0x301c0		external	<EXTERNAL>::android::BBinder::~BBinder
+0x301c4		external	<EXTERNAL>::strcat
+0x301c8		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x301cc		external	<EXTERNAL>::android::BBinder::isBinderAlive
+0x301d0		external	<EXTERNAL>::puts
+0x301d4		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x301d8		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x301dc		external	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x301e0		external	<EXTERNAL>::android::Parcel::checkInterface
+0x301e4		external	<EXTERNAL>::android::BBinder::dump
+0x301e8		external	<EXTERNAL>::readdir64
+0x301ec		external	<EXTERNAL>::android::IBinder::checkSubclass
+0x301f0		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x301f4		external	<EXTERNAL>::android::BBinder::onTransact
+0x301f8		external	<EXTERNAL>::snprintf
+0x301fc		external	<EXTERNAL>::strcspn
+0x30200		external	<EXTERNAL>::strncmp
+0x30204		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x30208		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x3020c		external	<EXTERNAL>::pthread_detach
+0x30210		external	<EXTERNAL>::operator.delete
+0x30214		external	<EXTERNAL>::operator.new
+0x30218		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x3021c		external	<EXTERNAL>::sem_wait
+0x30220		external	<EXTERNAL>::strcmp
+0x30224		external	<EXTERNAL>::exit
+0x3022c		external	<EXTERNAL>::__errno_location
+0x30234		external	<EXTERNAL>::pthread_cancel
+0x30238		external	<EXTERNAL>::__cxa_finalize
+0x3023c		external	<EXTERNAL>::pthread_join

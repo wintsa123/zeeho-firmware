@@ -1,0 +1,51 @@
+address	line	status	symbol
+0x107d4	1	ok	_DT_INIT
+0x107f4	8	ok	<EXTERNAL>::abort
+0x10800	15	ok	<EXTERNAL>::__libc_start_main
+0x1080c	22	ok	<EXTERNAL>::putchar
+0x10828	31	ok	<EXTERNAL>::direct_messages_derror
+0x10834	38	ok	<EXTERNAL>::DirectFBCreate
+0x10840	45	ok	<EXTERNAL>::strtoul
+0x1084c	54	ok	<EXTERNAL>::printf
+0x10858	63	ok	<EXTERNAL>::__monstartup
+0x10864	70	ok	<EXTERNAL>::CoreInputDevice_ReloadKeymap
+0x10870	77	ok	<EXTERNAL>::fprintf
+0x1088c	86	ok	<EXTERNAL>::dfb_input_device_at
+0x10898	93	ok	<EXTERNAL>::snprintf
+0x108a4	102	ok	<EXTERNAL>::DirectFBInit
+0x108b0	109	ok	<EXTERNAL>::strcmp
+0x108bc	118	ok	<EXTERNAL>::__gnu_mcount_nc
+0x108c8	125	ok	<EXTERNAL>::fputs
+0x108d8	134	ok	FUN_000108d8
+0x10b34	271	ok	_INIT_1
+0x10b44	277	ok	entry
+0x10b8c	289	ok	__gmon_start__
+0x10bcc	301	ok	FUN_00010bcc
+0x10bf0	313	ok	FUN_00010bf0
+0x10c14	319	ok	FUN_00010c14
+0x10c40	325	ok	_FINI_0
+0x10c58	335	ok	_INIT_0
+0x10c5c	341	ok	FUN_00010c5c
+0x10ce8	366	ok	FUN_00010ce8
+0x10d30	398	ok	FUN_00010d30
+0x10d74	416	ok	FUN_00010d74
+0x10dd0	433	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::_mcleanup
+0x2500c		external	<EXTERNAL>::__cxa_atexit
+0x25010		external	<EXTERNAL>::abort
+0x25014		external	<EXTERNAL>::direct_messages_derror
+0x25018		external	<EXTERNAL>::__monstartup
+0x2501c		external	<EXTERNAL>::__libc_start_main
+0x25020		external	<EXTERNAL>::DirectFBCreate
+0x25024		external	<EXTERNAL>::strtoul
+0x25028		external	<EXTERNAL>::fprintf
+0x2502c		external	<EXTERNAL>::putchar
+0x25030		external	<EXTERNAL>::CoreInputDevice_ReloadKeymap
+0x25034		external	<EXTERNAL>::snprintf
+0x25038		external	<EXTERNAL>::dfb_input_device_at
+0x2503c		external	<EXTERNAL>::strcmp
+0x25040		external	<EXTERNAL>::DirectFBInit
+0x25044		external	<EXTERNAL>::fputs
+0x25048		external	<EXTERNAL>::printf
+0x2504c		external	<EXTERNAL>::fputc
+0x25050		external	<EXTERNAL>::__gnu_mcount_nc

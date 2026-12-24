@@ -1,0 +1,375 @@
+address	line	status	symbol
+0x1292c	1	ok	_DT_INIT
+0x1294c	8	ok	<EXTERNAL>::svc_getreq_poll
+0x12958	15	ok	<EXTERNAL>::calloc
+0x12964	24	ok	<EXTERNAL>::strstr
+0x12974	33	ok	<EXTERNAL>::xdr_string
+0x12980	42	ok	<EXTERNAL>::xdrstdio_create
+0x1298c	49	ok	<EXTERNAL>::clnt_pcreateerror
+0x1299c	56	ok	<EXTERNAL>::xdr_uint32_t
+0x129a8	65	ok	<EXTERNAL>::strcmp
+0x129b4	74	ok	<EXTERNAL>::__cxa_finalize
+0x129c0	81	ok	<EXTERNAL>::strtol
+0x129cc	90	ok	<EXTERNAL>::authdes_pk_create
+0x129dc	100	ok	<EXTERNAL>::printf
+0x129e8	109	ok	<EXTERNAL>::fopen
+0x129f4	118	ok	<EXTERNAL>::authdes_create
+0x12a00	127	ok	<EXTERNAL>::svcudp_bufcreate
+0x12a0c	136	ok	<EXTERNAL>::memmove
+0x12a1c	145	ok	<EXTERNAL>::__dcgettext
+0x12a2c	152	ok	<EXTERNAL>::free
+0x12a38	159	ok	<EXTERNAL>::__rpc_thread_svc_pollfd
+0x12a48	168	ok	<EXTERNAL>::__pthread_mutex_unlock
+0x12a54	175	ok	<EXTERNAL>::__poll
+0x12a74	182	ok	<EXTERNAL>::memcpy
+0x12a80	191	ok	<EXTERNAL>::__mempcpy
+0x12a8c	200	ok	<EXTERNAL>::time
+0x12a98	209	ok	<EXTERNAL>::key_secretkey_is_set
+0x12aa4	218	ok	<EXTERNAL>::__strtok_r
+0x12ab0	227	ok	<EXTERNAL>::pread
+0x12abc	236	ok	<EXTERNAL>::inet_ntoa
+0x12ac8	245	ok	<EXTERNAL>::getdomainname
+0x12ad4	254	ok	<EXTERNAL>::ctime
+0x12af4	263	ok	<EXTERNAL>::strdup
+0x12b04	272	ok	<EXTERNAL>::xdr_u_int
+0x12b10	281	ok	<EXTERNAL>::host2netname
+0x12b1c	290	ok	<EXTERNAL>::realloc
+0x12b38	299	ok	<EXTERNAL>::rawmemchr
+0x12b44	308	ok	<EXTERNAL>::geteuid
+0x12b50	317	ok	<EXTERNAL>::perror
+0x12b5c	324	ok	<EXTERNAL>::xprt_unregister
+0x12b68	331	ok	<EXTERNAL>::fwrite
+0x12b74	340	ok	<EXTERNAL>::ioctl
+0x12b80	349	ok	<EXTERNAL>::xdrmem_create
+0x12b8c	356	ok	<EXTERNAL>::strcpy
+0x12b98	365	ok	<EXTERNAL>::svctcp_create
+0x12ba4	374	ok	<EXTERNAL>::gettimeofday
+0x12bb0	383	ok	<EXTERNAL>::xdr_array
+0x12bbc	393	ok	<EXTERNAL>::gethostname
+0x12bcc	402	ok	<EXTERNAL>::xdr_enum
+0x12bd8	411	ok	<EXTERNAL>::__pthread_mutex_lock
+0x12be4	418	ok	<EXTERNAL>::getenv
+0x12bf0	427	ok	<EXTERNAL>::puts
+0x12bfc	436	ok	<EXTERNAL>::malloc
+0x12c08	445	ok	<EXTERNAL>::strsep
+0x12c20	454	ok	<EXTERNAL>::open
+0x12c2c	463	ok	<EXTERNAL>::__libc_clntudp_bufcreate
+0x12c38	470	ok	<EXTERNAL>::getpid
+0x12c44	479	ok	<EXTERNAL>::exit
+0x12c50	486	ok	<EXTERNAL>::strlen
+0x12c5c	495	ok	<EXTERNAL>::strchr
+0x12c6c	504	ok	<EXTERNAL>::fprintf
+0x12c78	513	ok	<EXTERNAL>::xdr_free
+0x12c84	520	ok	<EXTERNAL>::xdr_bool
+0x12c90	529	ok	<EXTERNAL>::snprintf
+0x12c9c	538	ok	<EXTERNAL>::__libc_rpc_getport
+0x12ca8	545	ok	<EXTERNAL>::fcntl
+0x12cb4	554	ok	<EXTERNAL>::xdr_u_char
+0x12cc0	563	ok	<EXTERNAL>::strncpy
+0x12ccc	572	ok	<EXTERNAL>::svc_sendreply
+0x12cd8	581	ok	<EXTERNAL>::asprintf
+0x12ce4	590	ok	<EXTERNAL>::__asprintf
+0x12cf0	599	ok	<EXTERNAL>::clntudp_create
+0x12cfc	612	ok	<EXTERNAL>::fclose
+0x12d08	621	ok	<EXTERNAL>::__nss_hash
+0x12d0c	628	ok	<EXTERNAL>::__nss_hash
+0x12d18	635	ok	<EXTERNAL>::clnt_create
+0x12d24	644	ok	<EXTERNAL>::clnt_perror
+0x12d30	651	ok	<EXTERNAL>::authunix_create_default
+0x12d40	660	ok	<EXTERNAL>::xdr_opaque
+0x12d4c	669	ok	<EXTERNAL>::fputc
+0x12d5c	678	ok	<EXTERNAL>::syslog
+0x12d68	685	ok	<EXTERNAL>::getsockname
+0x12d74	694	ok	<EXTERNAL>::key_gendes
+0x12d80	703	ok	<EXTERNAL>::xdr_int
+0x12d8c	712	ok	<EXTERNAL>::svcerr_noproc
+0x12d98	719	ok	<EXTERNAL>::svcerr_decode
+0x12da4	726	ok	<EXTERNAL>::svc_register
+0x12db0	736	ok	<EXTERNAL>::__rpc_thread_svc_max_pollfd
+0x12dbc	745	ok	<EXTERNAL>::socket
+0x12dcc	754	ok	<EXTERNAL>::xdr_netobj
+0x12dd8	763	ok	<EXTERNAL>::inet_addr
+0x12de4	772	ok	<EXTERNAL>::__stpcpy
+0x12df0	781	ok	<EXTERNAL>::get_myaddress
+0x12dfc	788	ok	<EXTERNAL>::__xstat64
+0x12e0c	797	ok	<EXTERNAL>::xdr_bytes
+0x12e1c	806	ok	<EXTERNAL>::fputs
+0x12e28	815	ok	<EXTERNAL>::strncmp
+0x12e34	824	ok	<EXTERNAL>::abort
+0x12e40	831	ok	<EXTERNAL>::close
+0x12e4c	840	ok	<EXTERNAL>::clnttcp_create
+0x12e58	850	ok	<EXTERNAL>::svcerr_systemerr
+0x12e64	857	ok	<EXTERNAL>::__assert_fail
+0x12e70	864	ok	<EXTERNAL>::xdr_sizeof
+0x12e7c	873	ok	entry
+0x12ea0	880	ok	FUN_00012ea0
+0x12ecc	886	ok	FUN_00012ecc
+0x12f00	892	ok	_FINI_0
+0x12f40	903	ok	_INIT_0
+0x12f44	909	ok	xdr_ypmaplist
+0x12f6c	922	ok	xdr_ypstat
+0x12f70	931	ok	xdr_ypxfrstat
+0x12f74	938	ok	xdr_domainname
+0x12f7c	947	ok	xdr_mapname
+0x12f80	956	ok	xdr_peername
+0x12f84	965	ok	xdr_keydat
+0x12f90	972	ok	xdr_valdat
+0x12f9c	979	ok	xdr_ypmap_parms
+0x12fe0	993	ok	xdr_ypreq_key
+0x1301c	1006	ok	xdr_ypreq_nokey
+0x13040	1019	ok	xdr_ypreq_xfr
+0x1307c	1033	ok	xdr_ypresp_val
+0x130a0	1046	ok	xdr_ypresp_key_val
+0x130dc	1061	ok	xdr_ypresp_master
+0x130fc	1074	ok	xdr_ypresp_order
+0x13118	1087	ok	xdr_ypresp_all
+0x13140	1105	ok	xdr_ypresp_xfr
+0x1315c	1118	ok	xdr_ypresp_maplist
+0x13180	1131	ok	xdr_yppush_status
+0x13184	1138	ok	xdr_yppushresp_xfr
+0x131a0	1151	ok	xdr_ypbind_resptype
+0x131a4	1160	ok	xdr_ypbind_binding
+0x131c4	1173	ok	xdr_ypbind_resp
+0x131f4	1192	ok	xdr_ypbind_setdom
+0x13224	1205	ok	xdr_ypall
+0x13294	1239	ok	FUN_00013294
+0x132e4	1270	ok	FUN_000132e4
+0x13488	1287	ok	FUN_00013488
+0x134e8	1305	ok	yp_unbind
+0x13530	1318	ok	yp_get_default_domain
+0x135cc	1344	ok	yperr_string
+0x136b4	1408	ok	ypprot_err
+0x136d0	1417	ok	ypbinderr_string
+0x13728	1442	ok	FUN_00013728
+0x1382c	1495	ok	FUN_0001382c
+0x13938	1566	ok	yp_bind
+0x13994	1582	ok	__yp_check
+0x139e0	1598	ok	yp_all
+0x13ba4	1686	ok	FUN_00013ba4
+0x13d40	1760	ok	FUN_00013d40
+0x13d74	1778	ok	yp_match
+0x13e2c	1828	ok	yp_next
+0x13f24	1907	ok	yp_master
+0x13f9c	1940	ok	yp_order
+0x14008	1967	ok	yp_maplist
+0x14050	1989	ok	yp_first
+0x14150	2057	ok	yp_update
+0x14334	2152	ok	xdr_yp_buf
+0x14340	2161	ok	xdr_ypupdate_args
+0x14380	2176	ok	xdr_ypdelete_args
+0x143a8	2189	ok	nis_leaf_of_r
+0x14408	2222	ok	nis_leaf_of
+0x14418	2231	ok	nis_name_of_r
+0x14480	2263	ok	nis_name_of
+0x14494	2272	ok	nis_getnames
+0x147e8	2525	ok	nis_freenames
+0x14808	2544	ok	nis_dir_cmp
+0x14870	2589	ok	nis_destroy_object
+0x14874	2600	ok	nis_local_directory
+0x148b8	2625	ok	nis_local_group
+0x14938	2651	ok	nis_local_host
+0x14ac4	2684	ok	nis_local_principal
+0x14adc	2748	ok	__free_fdresult
+0x14afc	2759	ok	nis_free_request
+0x14b1c	2770	ok	nis_free_directory
+0x14b3c	2781	ok	nis_free_object
+0x14b5c	2792	ok	nis_freeresult
+0x14c30	2803	ok	readColdStartFile
+0x14c4c	2831	ok	writeColdStartFile
+0x14c60	2851	ok	nis_read_obj
+0x14c74	2879	ok	nis_write_obj
+0x14c80	2899	ok	FUN_00014c80
+0x14cec	2924	ok	FUN_00014cec
+0x14da0	2962	ok	nis_print_rights
+0x14e0c	3012	ok	nis_print_directory
+0x15160	3133	ok	nis_print_group
+0x151e0	3158	ok	nis_print_table
+0x153d8	3228	ok	nis_print_link
+0x1542c	3241	ok	nis_print_entry
+0x15518	3292	ok	nis_print_object
+0x156d8	3349	ok	nis_print_result
+0x15754	3375	ok	FUN_00015754
+0x15770	3382	ok	nis_sperrno
+0x15780	3394	ok	nis_perror
+0x157c0	3411	ok	nis_lerror
+0x157ec	3426	ok	nis_sperror_r
+0x15840	3450	ok	nis_sperror
+0x15850	3459	ok	FUN_00015850
+0x15a44	3583	ok	FUN_00015a44
+0x15a98	3614	ok	__nisbind_destroy
+0x15abc	3633	ok	__nisbind_next
+0x15ba0	3704	ok	__nisbind_connect
+0x15eb0	3880	ok	FUN_00015eb0
+0x15f9c	3953	ok	__nisbind_create
+0x15fec	3984	ok	__do_niscall3
+0x15ff4	3996	ok	FUN_00015ff4
+0x16070	4021	ok	FUN_00016070
+0x16538	4290	ok	__prepare_niscall
+0x1659c	4336	ok	FUN_0001659c
+0x16618	4361	ok	nis_lookup
+0x168b4	4553	ok	__create_ib_request
+0x16a50	4667	ok	__follow_path
+0x16b4c	4741	ok	nis_list
+0x17044	5108	ok	nis_add_entry
+0x17168	5186	ok	nis_modify_entry
+0x17298	5263	ok	nis_remove_entry
+0x1731c	5298	ok	nis_first_entry
+0x1737c	5321	ok	nis_next_entry
+0x17484	5360	ok	FUN_00017484
+0x174f8	5373	ok	FUN_000174f8
+0x17514	5386	ok	FUN_00017514
+0x17560	5399	ok	xdr_obj_p
+0x17570	5408	ok	FUN_00017570
+0x175e4	5425	ok	FUN_000175e4
+0x1779c	5496	ok	_xdr_nis_result
+0x17844	5515	ok	_xdr_ib_request
+0x17904	5536	ok	FUN_00017904
+0x1792c	5549	ok	FUN_0001792c
+0x17974	5556	ok	FUN_00017974
+0x179bc	5571	ok	xdr_cback_data
+0x179e0	5581	ok	nis_servstate
+0x17a28	5606	ok	nis_stats
+0x17a70	5631	ok	nis_freetags
+0x17a94	5649	ok	nis_ping
+0x17b44	5697	ok	nis_checkpoint
+0x17c40	5757	ok	nis_mkdir
+0x17ca0	5777	ok	nis_rmdir
+0x17ce0	5795	ok	nis_getservlist
+0x17ec0	5946	ok	nis_freeservlist
+0x17ef4	5969	ok	nis_verifygroup
+0x17f90	6001	ok	FUN_00017f90
+0x181e8	6114	ok	nis_ismember
+0x18214	6127	ok	nis_addmember
+0x18374	6203	ok	__nis_finddirectory
+0x183c8	6224	ok	__nis_hash
+0x183cc	6231	ok	nis_removemember
+0x1850c	6312	ok	nis_creategroup
+0x18664	6380	ok	nis_destroygroup
+0x18700	6412	ok	nis_print_group_entry
+0x18b80	6651	ok	nis_domain_of
+0x18b90	6660	ok	FUN_00018b90
+0x18bb8	6675	ok	nis_domain_of_r
+0x18c2c	6712	ok	nis_modify
+0x18d44	6785	ok	nis_remove
+0x18da8	6814	ok	nis_add
+0x18ec0	6888	ok	FUN_00018ec0
+0x19484	6919	ok	__nis_default_owner
+0x194f0	6944	ok	__nis_default_group
+0x1955c	6969	ok	__nis_default_ttl
+0x1959c	7034	ok	__nis_default_access
+0x195ec	7356	ok	FUN_000195ec
+0x19600	7363	ok	FUN_00019600
+0x19ae8	7543	ok	FUN_00019ae8
+0x19c58	7638	ok	FUN_00019c58
+0x19e78	7757	ok	FUN_00019e78
+0x19ea8	7768	ok	nis_clone_directory
+0x19f6c	7822	ok	nis_clone_object
+0x1a034	7877	ok	nis_clone_result
+0x1a0f8	7930	ok	_DT_FINI
+0x2f000		external	<EXTERNAL>::svc_getreq_poll
+0x2f004		external	<EXTERNAL>::calloc
+0x2f008		external	<EXTERNAL>::strstr
+0x2f00c		external	<EXTERNAL>::xdr_string
+0x2f010		external	<EXTERNAL>::xdrstdio_create
+0x2f014		external	<EXTERNAL>::clnt_pcreateerror
+0x2f018		external	<EXTERNAL>::xdr_uint32_t
+0x2f01c		external	<EXTERNAL>::strcmp
+0x2f020		external	<EXTERNAL>::__cxa_finalize
+0x2f024		external	<EXTERNAL>::strtol
+0x2f028		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2f02c		external	<EXTERNAL>::authdes_pk_create
+0x2f030		external	<EXTERNAL>::printf
+0x2f034		external	<EXTERNAL>::fopen
+0x2f038		external	<EXTERNAL>::authdes_create
+0x2f03c		external	<EXTERNAL>::svcudp_bufcreate
+0x2f040		external	<EXTERNAL>::memmove
+0x2f044		external	<EXTERNAL>::__dcgettext
+0x2f048		external	<EXTERNAL>::free
+0x2f04c		external	<EXTERNAL>::__rpc_thread_svc_pollfd
+0x2f050		external	<EXTERNAL>::__pthread_mutex_unlock
+0x2f054		external	<EXTERNAL>::__poll
+0x2f058		external	<EXTERNAL>::strndup
+0x2f05c		external	<EXTERNAL>::memcpy
+0x2f060		external	<EXTERNAL>::__mempcpy
+0x2f064		external	<EXTERNAL>::time
+0x2f068		external	<EXTERNAL>::key_secretkey_is_set
+0x2f06c		external	<EXTERNAL>::__strtok_r
+0x2f070		external	<EXTERNAL>::pread
+0x2f074		external	<EXTERNAL>::inet_ntoa
+0x2f078		external	<EXTERNAL>::getdomainname
+0x2f07c		external	<EXTERNAL>::ctime
+0x2f080		external	<EXTERNAL>::dcgettext
+0x2f084		external	<EXTERNAL>::strdup
+0x2f088		external	<EXTERNAL>::xdr_u_int
+0x2f08c		external	<EXTERNAL>::host2netname
+0x2f090		external	<EXTERNAL>::realloc
+0x2f094		external	<EXTERNAL>::xdr_pointer
+0x2f098		external	<EXTERNAL>::rawmemchr
+0x2f09c		external	<EXTERNAL>::geteuid
+0x2f0a0		external	<EXTERNAL>::perror
+0x2f0a4		external	<EXTERNAL>::xprt_unregister
+0x2f0ac		external	<EXTERNAL>::fwrite
+0x2f0b0		external	<EXTERNAL>::ioctl
+0x2f0b4		external	<EXTERNAL>::xdrmem_create
+0x2f0b8		external	<EXTERNAL>::strcpy
+0x2f0bc		external	<EXTERNAL>::svctcp_create
+0x2f0c0		external	<EXTERNAL>::gettimeofday
+0x2f0c4		external	<EXTERNAL>::xdr_array
+0x2f0c8		external	<EXTERNAL>::gethostname
+0x2f0cc		external	<EXTERNAL>::xdr_enum
+0x2f0d0		external	<EXTERNAL>::__pthread_mutex_lock
+0x2f0d4		external	<EXTERNAL>::getenv
+0x2f0d8		external	<EXTERNAL>::puts
+0x2f0dc		external	<EXTERNAL>::malloc
+0x2f0e0		external	<EXTERNAL>::strsep
+0x2f0e4		external	<EXTERNAL>::__gmon_start__
+0x2f0e8		external	<EXTERNAL>::open
+0x2f0ec		external	<EXTERNAL>::__libc_clntudp_bufcreate
+0x2f0f0		external	<EXTERNAL>::getpid
+0x2f0f4		external	<EXTERNAL>::exit
+0x2f0f8		external	<EXTERNAL>::strlen
+0x2f0fc		external	<EXTERNAL>::strchr
+0x2f100		external	<EXTERNAL>::fprintf
+0x2f104		external	<EXTERNAL>::xdr_free
+0x2f108		external	<EXTERNAL>::xdr_void
+0x2f10c		external	<EXTERNAL>::xdr_bool
+0x2f110		external	<EXTERNAL>::snprintf
+0x2f114		external	<EXTERNAL>::__libc_rpc_getport
+0x2f118		external	<EXTERNAL>::fcntl
+0x2f11c		external	<EXTERNAL>::xdr_u_char
+0x2f120		external	<EXTERNAL>::strncpy
+0x2f124		external	<EXTERNAL>::svc_sendreply
+0x2f128		external	<EXTERNAL>::asprintf
+0x2f12c		external	<EXTERNAL>::__asprintf
+0x2f130		external	<EXTERNAL>::clntudp_create
+0x2f138		external	<EXTERNAL>::fclose
+0x2f13c		external	<EXTERNAL>::__nss_hash
+0x2f140		external	<EXTERNAL>::clnt_create
+0x2f144		external	<EXTERNAL>::clnt_perror
+0x2f148		external	<EXTERNAL>::authunix_create_default
+0x2f14c		external	<EXTERNAL>::xdr_opaque
+0x2f150		external	<EXTERNAL>::fputc
+0x2f154		external	<EXTERNAL>::syslog
+0x2f15c		external	<EXTERNAL>::getsockname
+0x2f160		external	<EXTERNAL>::key_gendes
+0x2f164		external	<EXTERNAL>::xdr_int
+0x2f168		external	<EXTERNAL>::svcerr_noproc
+0x2f16c		external	<EXTERNAL>::svcerr_decode
+0x2f170		external	<EXTERNAL>::svc_register
+0x2f174		external	<EXTERNAL>::__rpc_thread_svc_max_pollfd
+0x2f178		external	<EXTERNAL>::socket
+0x2f17c		external	<EXTERNAL>::xdr_netobj
+0x2f180		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2f184		external	<EXTERNAL>::inet_addr
+0x2f188		external	<EXTERNAL>::__stpcpy
+0x2f18c		external	<EXTERNAL>::get_myaddress
+0x2f190		external	<EXTERNAL>::__xstat64
+0x2f194		external	<EXTERNAL>::xdr_bytes
+0x2f198		external	<EXTERNAL>::fputs
+0x2f19c		external	<EXTERNAL>::strncmp
+0x2f1a0		external	<EXTERNAL>::abort
+0x2f1a4		external	<EXTERNAL>::close
+0x2f1a8		external	<EXTERNAL>::clnttcp_create
+0x2f1ac		external	<EXTERNAL>::svcerr_systemerr
+0x2f1b0		external	<EXTERNAL>::__assert_fail
+0x2f1b4		external	<EXTERNAL>::xdr_sizeof

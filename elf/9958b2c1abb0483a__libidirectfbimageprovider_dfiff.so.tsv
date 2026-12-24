@@ -1,0 +1,47 @@
+address	line	status	symbol
+0x10814	1	ok	_DT_INIT
+0x10834	8	ok	<EXTERNAL>::dfb_rectangle_intersect
+0x10840	15	ok	<EXTERNAL>::open
+0x1084c	24	ok	<EXTERNAL>::mmap
+0x10858	33	ok	<EXTERNAL>::dfb_surface_write_buffer
+0x10880	40	ok	<EXTERNAL>::direct_messages_perror
+0x1088c	47	ok	<EXTERNAL>::direct_calloc
+0x10898	54	ok	<EXTERNAL>::direct_messages_warn
+0x108a4	61	ok	<EXTERNAL>::close
+0x108b0	70	ok	<EXTERNAL>::errno2result
+0x108dc	77	ok	<EXTERNAL>::__fxstat
+0x108e8	86	ok	<EXTERNAL>::strncmp
+0x108f4	95	ok	<EXTERNAL>::__errno_location
+0x10900	104	ok	<EXTERNAL>::__cxa_finalize
+0x1090c	111	ok	<EXTERNAL>::direct_free
+0x10918	118	ok	IDirectFBImageProvider_DFIFF_dtor
+0x10924	125	ok	IDirectFBImageProvider_DFIFF_ctor
+0x10930	132	ok	FUN_00010930
+0x10954	139	ok	FUN_00010954
+0x10980	145	ok	FUN_00010980
+0x109b4	151	ok	_FINI_0
+0x109f4	162	ok	_INIT_0
+0x10a84	168	ok	FUN_00010a84
+0x10ecc	179	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::dfb_rectangle_intersect
+0x23004		external	<EXTERNAL>::open
+0x23008		external	<EXTERNAL>::mmap
+0x2300c		external	<EXTERNAL>::dfb_surface_write_buffer
+0x23010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x23014		external	<EXTERNAL>::__gmon_start__
+0x23018		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2301c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23020		external	<EXTERNAL>::DirectUnregisterInterface
+0x23024		external	<EXTERNAL>::direct_messages_perror
+0x23028		external	<EXTERNAL>::direct_calloc
+0x2302c		external	<EXTERNAL>::direct_messages_warn
+0x23030		external	<EXTERNAL>::close
+0x23034		external	<EXTERNAL>::errno2result
+0x2303c		external	<EXTERNAL>::DirectRegisterInterface
+0x23040		external	<EXTERNAL>::munmap
+0x23044		external	<EXTERNAL>::__fxstat
+0x23048		external	<EXTERNAL>::strncmp
+0x2304c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x23050		external	<EXTERNAL>::__errno_location
+0x23054		external	<EXTERNAL>::__cxa_finalize
+0x23058		external	<EXTERNAL>::direct_free

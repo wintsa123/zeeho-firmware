@@ -1,0 +1,93 @@
+address	line	status	symbol
+0x11e8c	1	ok	_DT_INIT
+0x11eac	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x11eb8	15	ok	spchannel::SPChannelImpl::~SPChannelImpl
+0x11ec4	22	ok	android::sp<accessory::ChannelItf>::~sp
+0x11edc	29	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x11ee8	36	ok	android::sp<accessory::ChannelManager>::~sp
+0x11ef4	43	ok	<EXTERNAL>::__assert_fail
+0x11f00	50	ok	spchannel::SPChannelManagerImpl::SPChannelManagerImpl
+0x11f0c	57	ok	<EXTERNAL>::__android_log_print
+0x11f18	64	ok	<EXTERNAL>::android::ProcessState::startThreadPool
+0x11f24	71	ok	<EXTERNAL>::__gxx_personality_v0
+0x11f30	78	ok	<EXTERNAL>::__android_log_assert
+0x11f4c	85	ok	<EXTERNAL>::accessory::ChannelManager::ChannelManager
+0x11f58	92	ok	<EXTERNAL>::android::RefBase::decStrong
+0x11f64	99	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x11f70	106	ok	<EXTERNAL>::__cxa_end_cleanup
+0x11f7c	113	ok	spchannel::SPChannelManagerImpl::~SPChannelManagerImpl
+0x11f88	120	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x11f94	127	ok	<EXTERNAL>::__dynamic_cast
+0x11fa0	134	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::~SortedVector
+0x11fbc	143	ok	android::sp<android::ProcessState>::~sp
+0x11fc8	150	ok	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x11fd4	158	ok	<EXTERNAL>::android::ProcessState::self
+0x11fe0	165	ok	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x11fec	172	ok	<EXTERNAL>::operator.delete
+0x11ff8	179	ok	android::sp<accessory::ChannelManager>::operator=
+0x12004	188	ok	<EXTERNAL>::android::SortedVectorImpl::remove
+0x12010	195	ok	<EXTERNAL>::operator.new
+0x1201c	204	ok	spchannel::SPChannelImpl::SPChannelImpl
+0x12028	211	ok	<EXTERNAL>::__cxa_finalize
+0x12034	218	ok	entry
+0x12058	225	ok	FUN_00012058
+0x12084	231	ok	FUN_00012084
+0x120b8	237	ok	_FINI_0
+0x120f8	248	ok	_INIT_0
+0x120fc	254	ok	spchannel::SPChannelManagerImpl::RegisterCallback
+0x12100	260	ok	spchannel::SPChannelManagerImpl::RegisterCallback
+0x12104	268	ok	spchannel::SPChannelManagerImpl::UnregisterCallback
+0x12106	274	ok	spchannel::SPChannelManagerImpl::UnregisterCallback
+0x12108	282	ok	spchannel::SPChannelImpl::read
+0x12110	291	ok	spchannel::SPChannelImpl::write
+0x12118	300	ok	spchannel::SPChannelImpl::getChannelId
+0x12120	309	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_construct
+0x12122	316	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_destroy
+0x12124	323	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_splat
+0x12140	344	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_move_forward
+0x1214a	354	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_move_backward
+0x12154	364	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_copy
+0x12160	374	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::~SortedVector
+0x12188	385	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::~SortedVector
+0x1219c	395	ok	spchannel::SPChannelManagerImpl::destroy
+0x1220c	421	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,spchannel::SPChannelImpl*>>::do_compare
+0x12224	440	ok	spchannel::SPChannelManager::ReleaseInstance
+0x122e4	471	ok	android::sp<accessory::ChannelItf>::~sp
+0x12300	484	ok	spchannel::SPChannelImpl::SPChannelImpl
+0x12358	504	ok	spchannel::SPChannelImpl::~SPChannelImpl
+0x12394	519	ok	spchannel::SPChannelImpl::~SPChannelImpl
+0x123a8	527	ok	spchannel::SPChannelManagerImpl::create
+0x12402	555	ok	android::sp<accessory::ChannelManager>::~sp
+0x1241c	568	ok	android::sp<accessory::ChannelManager>::operator=
+0x1244c	586	ok	spchannel::SPChannelManagerImpl::~SPChannelManagerImpl
+0x12488	601	ok	spchannel::SPChannelManagerImpl::~SPChannelManagerImpl
+0x1249c	610	ok	spchannel::SPChannelManagerImpl::SPChannelManagerImpl
+0x12514	628	ok	android::sp<android::ProcessState>::~sp
+0x12530	641	ok	spchannel::SPChannelManager::GetInstance
+0x12588	658	ok	_DT_FINI
+0x24004		external	<EXTERNAL>::android::RefBase::incStrong
+0x24008		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2400c		external	<EXTERNAL>::__gmon_start__
+0x24010		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x24014		external	<EXTERNAL>::__assert_fail
+0x24018		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2401c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x24020		external	<EXTERNAL>::__android_log_print
+0x24024		external	<EXTERNAL>::android::ProcessState::startThreadPool
+0x24028		external	<EXTERNAL>::__gxx_personality_v0
+0x2402c		external	<EXTERNAL>::__android_log_assert
+0x24030		external	<EXTERNAL>::memcpy
+0x24034		external	<EXTERNAL>::accessory::ChannelManager::ChannelManager
+0x24038		external	<EXTERNAL>::android::RefBase::decStrong
+0x2403c		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x24040		external	<EXTERNAL>::__cxa_end_cleanup
+0x2404c		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x24050		external	<EXTERNAL>::__dynamic_cast
+0x24054		external	<EXTERNAL>::memmove
+0x24058		external	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x2405c		external	<EXTERNAL>::android::ProcessState::self
+0x24060		external	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x24064		external	<EXTERNAL>::operator.delete
+0x24068		external	<EXTERNAL>::android::SortedVectorImpl::remove
+0x2406c		external	<EXTERNAL>::operator.new
+0x24074		external	<EXTERNAL>::__cxa_finalize

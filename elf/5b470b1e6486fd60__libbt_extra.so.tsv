@@ -1,0 +1,335 @@
+address	line	status	symbol
+0x14600	1	ok	_DT_INIT
+0x14624	8	ok	ISettingSourceAdaptee::impl_getOutPutSource
+0x14634	16	ok	ISettingSourceAdaptee::impl_getInputDestination
+0x14650	24	ok	<EXTERNAL>::abort
+0x1466c	31	ok	Soverlapadd
+0x1467c	38	ok	ISettingSourceAdaptee::impl_setInputDestination
+0x14688	45	ok	ImplAudioPlayerAdapter::~ImplAudioPlayerAdapter
+0x14694	52	ok	<EXTERNAL>::audio::SPAudioRecord::create
+0x146a0	60	ok	<EXTERNAL>::clock_gettime
+0x146bc	69	ok	ImplAudioRecorderAdapter::stop
+0x146d4	76	ok	<EXTERNAL>::sqrtf
+0x146e0	85	ok	audio_track_pcm_enable
+0x146ec	92	ok	Foverlapadd
+0x146f8	99	ok	audio_track_impl_destory
+0x14704	106	ok	copyf
+0x14714	113	ok	ISettingSourceAdaptee::impl_destroy
+0x14730	120	ok	<EXTERNAL>::BT_GL_MutexDelete
+0x1473c	127	ok	ImplAudioPlayerAdapter::stop
+0x1474c	134	ok	ISettingSourceAdaptee::impl_configurePcmHwInterface
+0x14758	142	ok	audio_track_impl_create
+0x14764	149	ok	<EXTERNAL>::sem_init
+0x14770	158	ok	findpitch
+0x1477c	165	ok	audio_track_hfp_audio_create
+0x14788	172	ok	addtohistory
+0x14794	179	ok	<EXTERNAL>::__cxa_guard_release
+0x147a0	186	ok	ImplAudioRecorderAdapter::destroy
+0x147ac	193	ok	<EXTERNAL>::memset
+0x147b8	202	ok	<EXTERNAL>::audio::SPAudioTrack::create
+0x147c4	210	ok	ImplAudioRecorderAdapter::create
+0x147d0	217	ok	ImplAudioPlayerAdapter::start
+0x147dc	224	ok	convertfs
+0x147e8	231	ok	ImplAudioPlayerAdapter::clear
+0x147f4	238	ok	ImplAudioRecorderAdapter::setvolume
+0x14800	245	ok	zeros
+0x1480c	252	ok	ImplAudioRecorderAdapter::read
+0x1482c	259	ok	ISettingSourceAdaptee::impl_createSource
+0x14838	266	ok	ImplAudioRecorderAdapter::~ImplAudioRecorderAdapter
+0x14844	273	ok	<EXTERNAL>::dlopen
+0x14850	280	ok	<EXTERNAL>::BT_GL_Free
+0x1485c	287	ok	ImplAudioPlayerAdapter::gettotalbufsize
+0x14868	294	ok	ImplAudioPlayerAdapter::create
+0x14874	301	ok	audio_track_ringtone_create
+0x14880	308	ok	<EXTERNAL>::access
+0x1488c	317	ok	<EXTERNAL>::BT_GL_Malloc
+0x14898	324	ok	ImplAudioPlayerAdapter::setvolume
+0x148a4	331	ok	<EXTERNAL>::__gxx_personality_v0
+0x148b0	338	ok	convertsf
+0x148bc	345	ok	ImplAudioPlayerAdapter::getvolume
+0x148d8	352	ok	audio_recorder_impl_destory
+0x148e4	359	ok	BtAudioAdapterSemWaitAndPost::BtAudioAdapterSemWaitAndPost
+0x148f0	369	ok	ImplAudioPlayerAdapter::destroy
+0x14910	376	ok	ISettingAppAdaptee::impl_createApp
+0x1491c	383	ok	ImplAudioRecorderAdapter::getvolume
+0x14938	390	ok	ImplAudioPlayerAdapter::getloopsize
+0x14948	397	ok	ISettingAppAdaptee::impl_setUplinkConfig
+0x14964	404	ok	<EXTERNAL>::memcpy
+0x14970	413	ok	<EXTERNAL>::audio::SPAudioSetting::createVolume
+0x14974	420	ok	<EXTERNAL>::audio::SPAudioSetting::createVolume
+0x14984	427	ok	ISettingVolumeAdaptee::impl_demute
+0x14990	434	ok	<EXTERNAL>::__cxa_guard_abort
+0x1499c	441	ok	<EXTERNAL>::audio::SPAudioSetting::createApp
+0x149a0	448	ok	<EXTERNAL>::audio::SPAudioSetting::createApp
+0x149bc	455	ok	ImplAudioRecorderAdapter::start
+0x149cc	462	ok	ISettingVolumeAdaptee::impl_setMasterVolume
+0x149d8	470	ok	ImplAudioPlayerAdapter::ImplAudioPlayerAdapter
+0x149e4	477	ok	<EXTERNAL>::sem_post
+0x149f0	486	ok	<EXTERNAL>::__cxa_end_cleanup
+0x149fc	493	ok	fix_sqrt
+0x14a0c	500	ok	<EXTERNAL>::printf
+0x14a18	509	ok	<EXTERNAL>::audio::SPAudioTrack::create
+0x14a24	517	ok	<EXTERNAL>::raise
+0x14a40	526	ok	<EXTERNAL>::__cxa_guard_acquire
+0x14a4c	533	ok	<EXTERNAL>::audio::SPAudioRecord::create
+0x14a5c	540	ok	ISettingVolumeAdaptee::impl_destroy
+0x14a6c	547	ok	ISettingVolumeAdaptee::impl_setUpLinkGain
+0x14a88	554	ok	ImplAudioRecorderAdapter::gettotalbufsize
+0x14a94	561	ok	<EXTERNAL>::logsystem_get_level
+0x14ab4	568	ok	ISettingVolumeAdaptee::impl_setMainAudioDunkingTargetGain
+0x14ad0	576	ok	<EXTERNAL>::sem_timedwait
+0x14adc	585	ok	ImplAudioPlayerAdapter::write
+0x14ae8	593	ok	<EXTERNAL>::dlerror
+0x14af4	600	ok	ImplAudioRecorderAdapter::ImplAudioRecorderAdapter
+0x14b00	607	ok	getfespeech
+0x14b0c	614	ok	BtAudioAdapterSemWaitAndPost::~BtAudioAdapterSemWaitAndPost
+0x14b18	622	ok	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x14b1c	629	ok	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x14b28	636	ok	<EXTERNAL>::BT_GL_MutexCreate
+0x14b38	643	ok	ISettingAppAdaptee::impl_setQualityOfAEC
+0x14b54	650	ok	audio_track_pcm_cfg
+0x14b64	657	ok	ISettingAppAdaptee::impl_destroy
+0x14b74	664	ok	<EXTERNAL>::puts
+0x14b84	673	ok	ISettingVolumeAdaptee::impl_createVolume
+0x14b90	680	ok	dofe
+0x14b9c	687	ok	ImplAudioRecorderAdapter::getloopsize
+0x14bac	694	ok	copys
+0x14bbc	701	ok	<EXTERNAL>::operator.delete
+0x14bc8	708	ok	audio_recorder_impl_create_uplink
+0x14bd4	715	ok	overlapaddatend
+0x14be0	722	ok	<EXTERNAL>::operator.new
+0x14bec	731	ok	audio_track_hfp_pcm_create
+0x14bfc	738	ok	ISettingSourceAdaptee::impl_setOutPutSource
+0x14c18	745	ok	<EXTERNAL>::strcmp
+0x14c24	754	ok	ImplAudioRecorderAdapter::clear
+0x14c30	761	ok	savespeech
+0x14c3c	768	ok	<EXTERNAL>::dlsym
+0x14c48	775	ok	<EXTERNAL>::__cxa_finalize
+0x14c58	782	ok	ISettingVolumeAdaptee::impl_mute
+0x14c64	789	ok	scalespeech
+0x14c70	796	ok	entry
+0x14c94	803	ok	FUN_00014c94
+0x14cc0	809	ok	FUN_00014cc0
+0x14cf4	815	ok	_FINI_0
+0x14d34	826	ok	_INIT_0
+0x14d38	832	ok	bt_audio_track_create
+0x14df0	903	ok	bt_audio_track_destory
+0x14e20	916	ok	bt_audio_track_clear
+0x14e50	964	ok	bt_audio_track_start
+0x14e80	1012	ok	bt_audio_track_stop
+0x14eb0	1060	ok	bt_audio_track_write
+0x14ee0	1108	ok	bt_audio_record_create
+0x14f78	1157	ok	bt_audio_record_destory
+0x14fa8	1170	ok	bt_audio_record_clear
+0x14fd8	1218	ok	bt_audio_record_start
+0x15008	1266	ok	bt_audio_record_stop
+0x15038	1314	ok	bt_audio_record_read
+0x15068	1363	ok	ISettingSourceAdaptor::impl_configurePcmHwInterface
+0x15070	1373	ok	ISettingSourceAdaptor::impl_getOutPutSource
+0x15078	1382	ok	ISettingSourceAdaptor::impl_getInputDestination
+0x15080	1391	ok	ISettingSourceAdaptor::impl_setInputDestination
+0x15088	1398	ok	ISettingSourceAdaptor::impl_setOutPutSource
+0x15090	1405	ok	ISettingSourceAdaptor::impl_enablePcmHwInterface
+0x15098	1412	ok	ISettingSourceAdaptor::impl_destroy
+0x150a0	1421	ok	ISettingSourceAdaptor::impl_createSource
+0x150a8	1428	ok	ISettingVolumeAdaptor::impl_setMasterVolume
+0x150b0	1437	ok	ISettingVolumeAdaptor::impl_demute
+0x150b8	1446	ok	ISettingVolumeAdaptor::impl_mute
+0x150c0	1455	ok	ISettingVolumeAdaptor::impl_setMainAudioDunkingTargetGain
+0x150c8	1465	ok	ISettingVolumeAdaptor::impl_setUpLinkGain
+0x150d0	1474	ok	ISettingVolumeAdaptor::impl_destroy
+0x150d8	1481	ok	ISettingVolumeAdaptor::impl_createVolume
+0x150e0	1488	ok	ISettingAppAdaptor::impl_setUplinkConfig
+0x150e8	1497	ok	ISettingAppAdaptor::impl_setQualityOfAEC
+0x150f0	1506	ok	ISettingAppAdaptor::impl_destroy
+0x150f8	1513	ok	ISettingAppAdaptor::impl_createApp
+0x15100	1520	ok	BtAudioAdapterSemWaitAndPost::BtAudioAdapterSemWaitAndPost
+0x151f4	1567	ok	BtAudioAdapterSemWaitAndPost::~BtAudioAdapterSemWaitAndPost
+0x15220	1583	ok	audio_track_impl_create
+0x15350	1633	ok	audio_track_ringtone_create
+0x15480	1683	ok	audio_track_hfp_pcm_create
+0x155b0	1733	ok	audio_track_hfp_audio_create
+0x15784	1801	ok	audio_track_impl_destory
+0x1587c	1844	ok	audio_track_impl_clear
+0x15968	1886	ok	audio_track_impl_start
+0x15a54	1928	ok	audio_track_impl_stop
+0x15b40	1970	ok	audio_track_impl_write
+0x15c40	2013	ok	audio_track_impl_set_vol
+0x15d38	2055	ok	audio_track_impl_get_vol
+0x15e24	2097	ok	audio_track_impl_get_loop_size
+0x15f10	2139	ok	audio_track_impl_get_total_size
+0x15ffc	2181	ok	impl_create_codec
+0x160a8	2206	ok	impl_codec_decode
+0x160f0	2219	ok	impl_free_codec
+0x16100	2226	ok	audio_track_pcm_cfg
+0x16218	2284	ok	audio_track_pcm_enable
+0x162e8	2319	ok	audio_track_set_out_put_src
+0x16418	2368	ok	audio_track_destroy_source
+0x164cc	2402	ok	audio_track_pcm_setMasterVolume
+0x165ac	2440	ok	audio_track_pcm_setUpLinkgain
+0x16698	2478	ok	audio_track_pcm_setMainGain
+0x16778	2516	ok	audio_track_pcm_mute
+0x16858	2554	ok	audio_track_pcm_unmute
+0x16938	2592	ok	audio_track_close_eq
+0x16a30	2632	ok	audio_track_close_aec
+0x16b28	2672	ok	audio_track_close_nr
+0x16c20	2712	ok	audio_track_open_aec
+0x16d08	2751	ok	audio_track_open_nr
+0x16df0	2790	ok	audio_track_control_aec
+0x16ef0	2836	ok	audio_track_destory_app
+0x16fa4	2870	ok	audio_record_set_input_dest
+0x170cc	2919	ok	audio_record_destory_input_dest
+0x1717c	2953	ok	audio_recorder_impl_create
+0x172ac	3003	ok	audio_recorder_impl_create_uplink
+0x17480	3071	ok	audio_recorder_impl_destory
+0x17578	3119	ok	audio_recorder_impl_clear
+0x17664	3161	ok	audio_recorder_impl_start
+0x17750	3203	ok	audio_recorder_impl_stop
+0x1783c	3245	ok	audio_recorder_impl_read
+0x1793c	3287	ok	audio_recorder_impl_set_vol
+0x17a34	3329	ok	audio_recorder_impl_get_vol
+0x17b20	3371	ok	audio_recorder_impl_get_loop_size
+0x17c0c	3413	ok	audio_recorder_impl_get_total_size
+0x17cf8	3455	ok	MSBC_PLC_Init
+0x17d34	3477	ok	MSBC_PLC_Deinit
+0x17d4c	3487	ok	MSBC_PLC_Bad_frame
+0x1804c	3719	ok	MSBC_PLC_Good_frame
+0x18124	3798	ok	FUN_00018124
+0x18164	3816	ok	FUN_00018164
+0x181a4	3834	ok	fix_sqrt
+0x181ce	3860	ok	convertsf
+0x181e4	3871	ok	convertfs
+0x181fa	3882	ok	copyf
+0x18210	3893	ok	copys
+0x18226	3904	ok	zeros
+0x18238	3915	ok	PlcInit
+0x182c0	3939	ok	PlcDeinit
+0x18338	3960	ok	savespeech
+0x18378	3969	ok	findpitch
+0x184dc	4082	ok	getfespeech
+0x1854c	4103	ok	scalespeech
+0x18590	4126	ok	Foverlapadd
+0x18600	4161	ok	Soverlapadd
+0x18670	4197	ok	dofe
+0x18824	4279	ok	overlapaddatend
+0x188bc	4318	ok	addtohistory
+0x18924	4339	ok	pcmoutbuf_init
+0x18970	4356	ok	pcmoutbuf_deinit
+0x18988	4366	ok	pcmoutbuf_runPlc
+0x189e8	4392	ok	pcmoutbuf_cpyData
+0x18a0c	4401	ok	ImplAudioRecorderAdapter::ImplAudioRecorderAdapter
+0x18a3c	4415	ok	ImplAudioRecorderAdapter::~ImplAudioRecorderAdapter
+0x18a50	4425	ok	ImplAudioRecorderAdapter::create
+0x18b2c	4463	ok	ImplAudioRecorderAdapter::destroy
+0x18c14	4506	ok	ImplAudioRecorderAdapter::clear
+0x18c1c	4515	ok	ImplAudioRecorderAdapter::start
+0x18c2c	4525	ok	ImplAudioRecorderAdapter::stop
+0x18c3c	4535	ok	ImplAudioRecorderAdapter::read
+0x18c74	4550	ok	ImplAudioRecorderAdapter::setvolume
+0x18c7c	4559	ok	ImplAudioRecorderAdapter::getvolume
+0x18c84	4568	ok	ImplAudioRecorderAdapter::getloopsize
+0x18c8c	4577	ok	ImplAudioRecorderAdapter::gettotalbufsize
+0x18c94	4586	ok	ImplAudioRecorderAncient::~ImplAudioRecorderAncient
+0x18c98	4593	ok	ImplAudioRecorderAncient::clear
+0x18ca0	4602	ok	ImplAudioRecorderAncient::start
+0x18ca8	4611	ok	ImplAudioRecorderAncient::stop
+0x18cb0	4620	ok	ImplAudioRecorderAncient::read
+0x18cc0	4629	ok	ImplAudioRecorderAncient::setvolume
+0x18cc8	4638	ok	ImplAudioRecorderAncient::getvolume
+0x18cd0	4647	ok	ImplAudioRecorderAncient::getloopsize
+0x18cd8	4656	ok	ImplAudioRecorderAncient::gettotalbufsize
+0x18ce0	4665	ok	ImplAudioRecorderAncient::create
+0x18de8	4749	ok	ImplAudioRecorderAncient::destroy
+0x18df0	4756	ok	ImplAudioRecorderAncient::~ImplAudioRecorderAncient
+0x18e00	4764	ok	ImplAudioPlayerAncient::~ImplAudioPlayerAncient
+0x18e04	4771	ok	ImplAudioPlayerAncient::clear
+0x18e0c	4780	ok	ImplAudioPlayerAncient::start
+0x18e14	4789	ok	ImplAudioPlayerAncient::stop
+0x18e1c	4798	ok	ImplAudioPlayerAncient::write
+0x18e2c	4807	ok	ImplAudioPlayerAncient::setvolume
+0x18e34	4816	ok	ImplAudioPlayerAncient::getvolume
+0x18e3c	4825	ok	ImplAudioPlayerAncient::getloopsize
+0x18e44	4834	ok	ImplAudioPlayerAncient::gettotalbufsize
+0x18e4c	4843	ok	ImplAudioPlayerAncient::create
+0x18fb8	4942	ok	ImplAudioPlayerAncient::destroy
+0x18fc0	4949	ok	ImplAudioPlayerAncient::~ImplAudioPlayerAncient
+0x18fd0	4957	ok	ImplAudioPlayerAdapter::ImplAudioPlayerAdapter
+0x19000	4972	ok	ImplAudioPlayerAdapter::~ImplAudioPlayerAdapter
+0x19014	4982	ok	ImplAudioPlayerAdapter::create
+0x190e0	5026	ok	ImplAudioPlayerAdapter::destroy
+0x190f4	5035	ok	ImplAudioPlayerAdapter::clear
+0x190fc	5044	ok	ImplAudioPlayerAdapter::start
+0x1910c	5054	ok	ImplAudioPlayerAdapter::stop
+0x1911c	5064	ok	ImplAudioPlayerAdapter::write
+0x19210	5109	ok	ImplAudioPlayerAdapter::setvolume
+0x19218	5118	ok	ImplAudioPlayerAdapter::getvolume
+0x19220	5127	ok	ImplAudioPlayerAdapter::getloopsize
+0x19228	5136	ok	ImplAudioPlayerAdapter::gettotalbufsize
+0x19230	5145	ok	ISettingVolumeAdaptee::impl_createVolume
+0x19234	5152	ok	ISettingVolumeAdaptee::impl_destroy
+0x1923c	5159	ok	ISettingVolumeAdaptee::impl_setMasterVolume
+0x19284	5179	ok	ISettingVolumeAdaptee::impl_setUpLinkGain
+0x192d8	5199	ok	ISettingVolumeAdaptee::impl_setMainAudioDunkingTargetGain
+0x19320	5219	ok	ISettingVolumeAdaptee::impl_mute
+0x19368	5237	ok	ISettingVolumeAdaptee::impl_demute
+0x193b0	5256	ok	ISettingAppAdaptee::impl_createApp
+0x193b4	5263	ok	ISettingAppAdaptee::impl_destroy
+0x193bc	5270	ok	ISettingAppAdaptee::impl_setUplinkConfig
+0x19450	5309	ok	ISettingAppAdaptee::impl_setQualityOfAEC
+0x194bc	5336	ok	ISettingSourceAdaptee::impl_createSource
+0x194c0	5343	ok	ISettingSourceAdaptee::impl_destroy
+0x194c8	5350	ok	ISettingSourceAdaptee::impl_configurePcmHwInterface
+0x19510	5370	ok	ISettingSourceAdaptee::impl_enablePcmHwInterface
+0x19558	5390	ok	ISettingSourceAdaptee::impl_setOutPutSource
+0x195a4	5409	ok	ISettingSourceAdaptee::impl_setInputDestination
+0x195f0	5428	ok	ISettingSourceAdaptee::impl_getInputDestination
+0x19638	5448	ok	ISettingSourceAdaptee::impl_getOutPutSource
+0x19680	5468	ok	FUN_00019680
+0x1993c	5517	ok	_DT_FINI
+0x2d000		external	<EXTERNAL>::abort
+0x2d004		external	<EXTERNAL>::BT_GL_MutexUnlock
+0x2d008		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x2d00c		external	<EXTERNAL>::audio::SPAudioRecord::create
+0x2d010		external	<EXTERNAL>::clock_gettime
+0x2d014		external	<EXTERNAL>::__gmon_start__
+0x2d018		external	<EXTERNAL>::sqrtf
+0x2d01c		external	<EXTERNAL>::BT_GL_MutexLock
+0x2d020		external	<EXTERNAL>::BT_GL_MutexDelete
+0x2d024		external	<EXTERNAL>::sem_init
+0x2d028		external	<EXTERNAL>::__cxa_guard_release
+0x2d02c		external	<EXTERNAL>::memset
+0x2d030		external	<EXTERNAL>::audio::SPAudioTrack::create
+0x2d034		external	<EXTERNAL>::dlopen
+0x2d038		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2d03c		external	<EXTERNAL>::BT_GL_Free
+0x2d040		external	<EXTERNAL>::access
+0x2d044		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2d048		external	<EXTERNAL>::BT_GL_Malloc
+0x2d04c		external	<EXTERNAL>::__gxx_personality_v0
+0x2d050		external	<EXTERNAL>::audio::SPAudioRecord::destroy
+0x2d054		external	<EXTERNAL>::memcpy
+0x2d058		external	<EXTERNAL>::audio::SPAudioSetting::createVolume
+0x2d05c		external	<EXTERNAL>::__cxa_guard_abort
+0x2d060		external	<EXTERNAL>::audio::SPAudioSetting::createApp
+0x2d064		external	<EXTERNAL>::sem_post
+0x2d068		external	<EXTERNAL>::__cxa_end_cleanup
+0x2d06c		external	<EXTERNAL>::printf
+0x2d070		external	<EXTERNAL>::audio::SPAudioTrack::create
+0x2d074		external	<EXTERNAL>::raise
+0x2d078		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x2d07c		external	<EXTERNAL>::__cxa_guard_acquire
+0x2d080		external	<EXTERNAL>::audio::SPAudioRecord::create
+0x2d084		external	<EXTERNAL>::audio::SPAudioTrack::destroy
+0x2d088		external	<EXTERNAL>::logsystem_get_level
+0x2d08c		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x2d094		external	<EXTERNAL>::sem_timedwait
+0x2d098		external	<EXTERNAL>::dlerror
+0x2d09c		external	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x2d0a0		external	<EXTERNAL>::BT_GL_MutexCreate
+0x2d0a4		external	<EXTERNAL>::puts
+0x2d0a8		external	<EXTERNAL>::operator.delete
+0x2d0ac		external	<EXTERNAL>::operator.new
+0x2d0b0		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x2d0b4		external	<EXTERNAL>::strcmp
+0x2d0bc		external	<EXTERNAL>::dlsym
+0x2d0c0		external	<EXTERNAL>::__cxa_finalize

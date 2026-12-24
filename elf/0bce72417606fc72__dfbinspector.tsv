@@ -1,0 +1,60 @@
+address	line	status	symbol
+0x108a4	1	ok	_DT_INIT
+0x108c4	8	ok	<EXTERNAL>::mkdir
+0x108d0	17	ok	<EXTERNAL>::abort
+0x108dc	24	ok	<EXTERNAL>::__libc_start_main
+0x108e8	31	ok	<EXTERNAL>::fclose
+0x108f4	40	ok	<EXTERNAL>::putchar
+0x10910	49	ok	<EXTERNAL>::fopen
+0x1091c	58	ok	<EXTERNAL>::direct_messages_error
+0x10928	65	ok	<EXTERNAL>::direct_messages_derror
+0x10934	72	ok	<EXTERNAL>::DirectFBCreate
+0x10940	79	ok	<EXTERNAL>::strlen
+0x1094c	88	ok	<EXTERNAL>::direct_messages_perror
+0x10958	95	ok	<EXTERNAL>::printf
+0x10964	104	ok	<EXTERNAL>::__monstartup
+0x10970	111	ok	<EXTERNAL>::fprintf
+0x1097c	120	ok	<EXTERNAL>::fputc
+0x10988	129	ok	<EXTERNAL>::puts
+0x10994	138	ok	<EXTERNAL>::snprintf
+0x109a0	147	ok	<EXTERNAL>::DirectFBInit
+0x109ac	154	ok	<EXTERNAL>::strcmp
+0x109b8	163	ok	<EXTERNAL>::__errno_location
+0x109c4	172	ok	<EXTERNAL>::__gnu_mcount_nc
+0x109d0	179	ok	<EXTERNAL>::fputs
+0x109e0	188	ok	FUN_000109e0
+0x10ad8	272	ok	_INIT_1
+0x10ae8	278	ok	entry
+0x10b30	290	ok	__gmon_start__
+0x10b70	302	ok	FUN_00010b70
+0x10b94	314	ok	FUN_00010b94
+0x10bb8	320	ok	FUN_00010bb8
+0x10be4	326	ok	_FINI_0
+0x10bfc	336	ok	_INIT_0
+0x10c00	342	ok	FUN_00010c00
+0x1105c	603	ok	FUN_0001105c
+0x110b8	620	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::_mcleanup
+0x2300c		external	<EXTERNAL>::mkdir
+0x23010		external	<EXTERNAL>::__cxa_atexit
+0x23014		external	<EXTERNAL>::abort
+0x23018		external	<EXTERNAL>::fopen
+0x2301c		external	<EXTERNAL>::direct_messages_derror
+0x23020		external	<EXTERNAL>::__monstartup
+0x23024		external	<EXTERNAL>::__libc_start_main
+0x23028		external	<EXTERNAL>::DirectFBCreate
+0x2302c		external	<EXTERNAL>::fprintf
+0x23030		external	<EXTERNAL>::putchar
+0x23034		external	<EXTERNAL>::__errno_location
+0x23038		external	<EXTERNAL>::direct_messages_error
+0x2303c		external	<EXTERNAL>::direct_messages_perror
+0x23040		external	<EXTERNAL>::fclose
+0x23044		external	<EXTERNAL>::strlen
+0x23048		external	<EXTERNAL>::snprintf
+0x2304c		external	<EXTERNAL>::strcmp
+0x23050		external	<EXTERNAL>::puts
+0x23054		external	<EXTERNAL>::DirectFBInit
+0x23058		external	<EXTERNAL>::fputs
+0x2305c		external	<EXTERNAL>::printf
+0x23060		external	<EXTERNAL>::fputc
+0x23064		external	<EXTERNAL>::__gnu_mcount_nc

@@ -1,0 +1,635 @@
+address	line	status	symbol
+0x17800	1	ok	_DT_INIT
+0x17824	8	ok	<EXTERNAL>::pthread_mutex_unlock
+0x17840	17	ok	<EXTERNAL>::strstr
+0x1784c	26	ok	<EXTERNAL>::raise
+0x17858	35	ok	<EXTERNAL>::pthread_cond_broadcast
+0x17864	44	ok	<EXTERNAL>::gmtime_r
+0x17870	53	ok	<EXTERNAL>::strcmp
+0x1787c	62	ok	<EXTERNAL>::__cxa_finalize
+0x17888	69	ok	<EXTERNAL>::strtol
+0x17894	78	ok	<EXTERNAL>::strcspn
+0x178a0	87	ok	<EXTERNAL>::trunc
+0x178ac	96	ok	<EXTERNAL>::read
+0x178b8	105	ok	<EXTERNAL>::pthread_mutex_destroy
+0x178c4	114	ok	<EXTERNAL>::mktime
+0x178d0	123	ok	<EXTERNAL>::memmove
+0x178dc	132	ok	<EXTERNAL>::free
+0x178e0	139	ok	<EXTERNAL>::free
+0x178ec	146	ok	<EXTERNAL>::pthread_mutex_lock
+0x178f8	155	ok	<EXTERNAL>::nanosleep
+0x17904	164	ok	<EXTERNAL>::clock_gettime
+0x17914	173	ok	<EXTERNAL>::memcpy
+0x17920	182	ok	<EXTERNAL>::mmap64
+0x1792c	191	ok	<EXTERNAL>::pthread_mutex_init
+0x17938	200	ok	<EXTERNAL>::time
+0x17944	209	ok	<EXTERNAL>::pow
+0x17950	218	ok	<EXTERNAL>::memcmp
+0x1795c	227	ok	<EXTERNAL>::sincos
+0x17968	234	ok	<EXTERNAL>::llrint
+0x17974	243	ok	<EXTERNAL>::pthread_cond_init
+0x17980	252	ok	<EXTERNAL>::sysconf
+0x1799c	261	ok	<EXTERNAL>::localtime_r
+0x179a8	270	ok	<EXTERNAL>::pthread_cond_destroy
+0x179b4	279	ok	<EXTERNAL>::__fxstat64
+0x179c0	288	ok	<EXTERNAL>::hypot
+0x179cc	297	ok	<EXTERNAL>::strtoll
+0x179d8	306	ok	<EXTERNAL>::log
+0x179e4	315	ok	<EXTERNAL>::strcpy
+0x179f0	324	ok	<EXTERNAL>::gettimeofday
+0x179fc	333	ok	<EXTERNAL>::floor
+0x17a08	342	ok	<EXTERNAL>::open64
+0x17a14	351	ok	<EXTERNAL>::getenv
+0x17a20	360	ok	<EXTERNAL>::mkstemp64
+0x17a2c	369	ok	<EXTERNAL>::strftime
+0x17a44	378	ok	<EXTERNAL>::clock
+0x17a50	387	ok	<EXTERNAL>::strtoul
+0x17a5c	396	ok	<EXTERNAL>::strlen
+0x17a68	405	ok	<EXTERNAL>::strchr
+0x17a74	414	ok	<EXTERNAL>::fprintf
+0x17a80	423	ok	<EXTERNAL>::posix_memalign
+0x17a8c	432	ok	<EXTERNAL>::__errno_location
+0x17a98	441	ok	<EXTERNAL>::snprintf
+0x17aa4	450	ok	<EXTERNAL>::__isoc99_sscanf
+0x17ab4	457	ok	<EXTERNAL>::memset
+0x17ac0	466	ok	<EXTERNAL>::strtod
+0x17acc	475	ok	<EXTERNAL>::ceil
+0x17ad8	484	ok	<EXTERNAL>::memchr
+0x17ae4	493	ok	<EXTERNAL>::munmap
+0x17ae8	502	ok	<EXTERNAL>::munmap
+0x17af4	511	ok	<EXTERNAL>::fcntl64
+0x17b00	518	ok	<EXTERNAL>::__xpg_strerror_r
+0x17b0c	525	ok	<EXTERNAL>::strrchr
+0x17b18	534	ok	<EXTERNAL>::vsnprintf
+0x17b24	543	ok	<EXTERNAL>::pthread_cond_wait
+0x17b30	552	ok	<EXTERNAL>::isatty
+0x17b4c	561	ok	<EXTERNAL>::strncmp
+0x17b58	570	ok	<EXTERNAL>::pthread_cond_signal
+0x17b64	579	ok	<EXTERNAL>::abort
+0x17b70	586	ok	<EXTERNAL>::close
+0x17b7c	595	ok	<EXTERNAL>::exp
+0x17b88	604	ok	<EXTERNAL>::atan2
+0x17b94	613	ok	<EXTERNAL>::strspn
+0x17ba0	622	ok	av_blowfish_init
+0x17c54	681	ok	FUN_00017c54
+0x18568	896	ok	av_cast5_init
+0x18600	953	ok	avpriv_float_dsp_init
+0x18668	968	ok	avpriv_float_dsp_alloc
+0x186a4	980	ok	av_lfg_init
+0x186f8	1010	ok	avpriv_init_lls
+0x1872c	1020	ok	av_ripemd_init
+0x188b4	1079	ok	av_sha_init
+0x189d0	1120	ok	av_sha512_init
+0x18c50	1208	ok	FUN_00018c50
+0x18c74	1215	ok	FUN_00018c74
+0x18ca0	1221	ok	FUN_00018ca0
+0x18cd4	1227	ok	_FINI_0
+0x18d14	1238	ok	_INIT_0
+0x18d18	1244	ok	av_adler32_update
+0x18da8	1282	ok	FUN_00018da8
+0x18e14	1311	ok	FUN_00018e14
+0x18e8c	1343	ok	av_aes_alloc
+0x18e94	1350	ok	av_aes_crypt
+0x19258	1511	ok	av_aes_init
+0x196b4	1766	ok	av_audio_fifo_free
+0x196fc	1802	ok	av_audio_fifo_alloc
+0x197b4	1855	ok	av_audio_fifo_realloc
+0x19800	1881	ok	av_audio_fifo_read
+0x19864	1921	ok	av_audio_fifo_drain
+0x198ac	1956	ok	av_audio_fifo_reset
+0x198d0	1974	ok	av_audio_fifo_size
+0x198d4	1980	ok	av_audio_fifo_space
+0x198dc	1986	ok	av_audio_fifo_write
+0x19964	2026	ok	av_strstart
+0x199b0	2057	ok	av_stristart
+0x19a04	2097	ok	av_stristr
+0x19a28	2118	ok	av_strnstr
+0x19a64	2144	ok	av_strlcpy
+0x19aac	2184	ok	av_strlcat
+0x19ad8	2200	ok	av_strlcatf
+0x19b10	2220	ok	av_asprintf
+0x19b60	2249	ok	av_d2str
+0x19b94	2261	ok	av_get_token
+0x19c60	2340	ok	av_strtok
+0x19cac	2369	ok	av_strcasecmp
+0x19ce8	2390	ok	av_strncasecmp
+0x19d2c	2415	ok	av_basename
+0x19d40	2427	ok	av_dirname
+0x19d60	2440	ok	av_escape
+0x19db8	2460	ok	av_isdigit
+0x19dc4	2466	ok	av_isgraph
+0x19dd0	2472	ok	av_isspace
+0x19de4	2481	ok	av_isxdigit
+0x19e10	2496	ok	av_match_name
+0x19e5c	2525	ok	av_utf8_decode
+0x1a054	2635	ok	av_match_list
+0x1a0ec	2684	ok	av_base64_decode
+0x1a22c	2777	ok	av_base64_encode
+0x1a300	2851	ok	av_blowfish_crypt_ecb
+0x1aa64	2974	ok	av_blowfish_crypt
+0x1ac2c	3080	ok	av_bprint_init
+0x1acac	3124	ok	av_bprint_init_for_buffer
+0x1acbc	3135	ok	av_bprintf
+0x1adac	3225	ok	av_vbprintf
+0x1ae94	3311	ok	av_bprint_chars
+0x1af80	3407	ok	av_bprint_append_data
+0x1b06c	3503	ok	av_bprint_strftime
+0x1b1f0	3637	ok	av_bprint_get_buffer
+0x1b2a8	3717	ok	av_bprint_clear
+0x1b2b8	3727	ok	av_bprint_finalize
+0x1b320	3773	ok	av_bprint_escape
+0x1b5e0	3939	ok	av_buffer_default_free
+0x1b5e8	3946	ok	FUN_0001b5e8
+0x1b658	3992	ok	av_buffer_create
+0x1b6c8	4027	ok	av_buffer_alloc
+0x1b70c	4046	ok	av_buffer_allocz
+0x1b728	4058	ok	av_buffer_ref
+0x1b75c	4088	ok	av_buffer_unref
+0x1b7a4	4117	ok	av_buffer_is_writable
+0x1b7c8	4128	ok	av_buffer_get_opaque
+0x1b7d0	4134	ok	av_buffer_get_ref_count
+0x1b7d8	4140	ok	av_buffer_make_writable
+0x1b814	4163	ok	av_buffer_realloc
+0x1b8dc	4225	ok	av_buffer_pool_init
+0x1b91c	4245	ok	av_buffer_pool_uninit
+0x1b980	4288	ok	av_buffer_pool_get
+0x1ba20	4344	ok	av_cast5_alloc
+0x1ba28	4351	ok	av_cast5_crypt
+0x1c438	4626	ok	av_get_channel_layout_nb_channels
+0x1c494	4643	ok	av_bprint_channel_layout
+0x1c5b0	4690	ok	av_get_channel_layout_string
+0x1c5dc	4702	ok	av_get_default_channel_layout
+0x1c618	4724	ok	FUN_0001c618
+0x1c7f4	4820	ok	av_get_channel_layout
+0x1c7fc	4827	ok	av_get_channel_layout_channel_index
+0x1c834	4842	ok	av_get_channel_name
+0x1c88c	4865	ok	av_get_channel_description
+0x1c8f0	4888	ok	av_channel_layout_extract_channel
+0x1c960	4912	ok	av_get_standard_channel_layout
+0x1c9a4	4932	ok	av_force_cpu_flags
+0x1c9e4	4944	ok	av_get_cpu_flags
+0x1c9fc	4954	ok	av_set_cpu_flags_mask
+0x1ca1c	4966	ok	av_parse_cpu_flags
+0x1ca50	4982	ok	av_parse_cpu_caps
+0x1ca7c	4992	ok	av_cpu_count
+0x1cab0	5007	ok	av_crc_init
+0x1cc14	5075	ok	av_crc_get_table
+0x1cc60	5090	ok	av_crc
+0x1cd1c	5120	ok	FUN_0001cd1c
+0x1ce90	5188	ok	FUN_0001ce90
+0x1d06c	5255	ok	FUN_0001d06c
+0x1d244	5322	ok	FUN_0001d244
+0x1d35c	5420	ok	av_des_init
+0x1d3c8	5460	ok	av_des_crypt
+0x1d3e0	5467	ok	av_des_mac
+0x1d404	5474	ok	av_dict_count
+0x1d40c	5486	ok	av_dict_get
+0x1d4e4	5550	ok	av_dict_set
+0x1d66c	5663	ok	av_dict_set_int
+0x1d69c	5674	ok	av_dict_parse_string
+0x1d75c	5715	ok	av_dict_free
+0x1d798	5738	ok	av_dict_copy
+0x1d7d4	5750	ok	av_dict_get_string
+0x1d8d8	5801	ok	av_display_rotation_get
+0x1d990	5823	ok	av_display_rotation_set
+0x1da20	5849	ok	av_display_matrix_flip
+0x1daa8	5885	ok	av_downmix_info_update_side_data
+0x1dac8	5897	ok	av_strerror
+0x1db48	5925	ok	FUN_0001db48
+0x1db90	5969	ok	FUN_0001db90
+0x1dc70	6047	ok	FUN_0001dc70
+0x1e4f4	6488	ok	av_strtod
+0x1e5f4	6553	ok	av_expr_free
+0x1e628	6569	ok	FUN_0001e628
+0x1e6d8	6610	ok	FUN_0001e6d8
+0x1e7a0	6660	ok	FUN_0001e7a0
+0x1f0e8	7289	ok	FUN_0001f0e8
+0x1f280	7387	ok	FUN_0001f280
+0x1f33c	7439	ok	av_expr_parse
+0x1f450	7545	ok	av_expr_eval
+0x1fd24	8001	ok	av_expr_parse_and_eval
+0x1fd94	8032	ok	av_fifo_free
+0x1fdac	8043	ok	av_fifo_freep
+0x1fdc0	8054	ok	av_fifo_reset
+0x1fdd0	8064	ok	av_fifo_alloc_array
+0x1fe18	8089	ok	av_fifo_alloc
+0x1fe48	8111	ok	av_fifo_size
+0x1fe50	8117	ok	av_fifo_space
+0x1fe60	8130	ok	av_fifo_generic_write
+0x1fedc	8188	ok	av_fifo_drain
+0x1ff08	8204	ok	av_fifo_generic_read
+0x1ff64	8235	ok	av_fifo_realloc2
+0x1ffc4	8271	ok	av_fifo_grow
+0x20004	8299	ok	av_file_map
+0x2011c	8360	ok	av_file_unmap
+0x20120	8369	ok	av_tempfile
+0x201a4	8404	ok	avpriv_open
+0x201f0	8422	ok	av_fopen_utf8
+0x20254	8468	ok	FUN_00020254
+0x203a0	8559	ok	FUN_000203a0
+0x2042c	8603	ok	avpriv_alloc_fixed_dsp
+0x20588	8614	ok	avpriv_scalarproduct_float_c
+0x205ac	8637	ok	av_frame_get_best_effort_timestamp
+0x205b4	8643	ok	av_frame_set_best_effort_timestamp
+0x205bc	8652	ok	av_frame_get_pkt_duration
+0x205c4	8658	ok	av_frame_set_pkt_duration
+0x205cc	8666	ok	av_frame_get_pkt_pos
+0x205d4	8672	ok	av_frame_set_pkt_pos
+0x205dc	8680	ok	av_frame_get_channel_layout
+0x205e4	8686	ok	av_frame_set_channel_layout
+0x205ec	8695	ok	av_frame_get_channels
+0x205f4	8701	ok	av_frame_set_channels
+0x205fc	8708	ok	av_frame_get_sample_rate
+0x20604	8714	ok	av_frame_set_sample_rate
+0x2060c	8721	ok	av_frame_get_metadata
+0x20614	8727	ok	av_frame_set_metadata
+0x2061c	8734	ok	av_frame_get_decode_error_flags
+0x20624	8740	ok	av_frame_set_decode_error_flags
+0x2062c	8747	ok	av_frame_get_pkt_size
+0x20634	8753	ok	av_frame_set_pkt_size
+0x2063c	8760	ok	av_frame_get_colorspace
+0x20644	8766	ok	av_frame_set_colorspace
+0x2064c	8773	ok	av_frame_get_color_range
+0x20654	8779	ok	av_frame_set_color_range
+0x2065c	8786	ok	avpriv_frame_get_metadatap
+0x20664	8792	ok	av_frame_set_qp_table
+0x20688	8806	ok	av_frame_get_qp_table
+0x206a8	8822	ok	av_get_colorspace_name
+0x206c0	8831	ok	av_frame_alloc
+0x2074c	8868	ok	av_frame_unref
+0x20858	8935	ok	av_frame_free
+0x20874	8949	ok	av_frame_get_buffer
+0x20b38	9149	ok	av_frame_move_ref
+0x20bd4	9185	ok	av_frame_is_writable
+0x20c2c	9221	ok	av_frame_get_plane_buffer
+0x20d3c	9314	ok	av_frame_new_side_data
+0x20da8	9350	ok	av_frame_copy_props
+0x20fa0	9506	ok	av_frame_get_side_data
+0x20fd0	9526	ok	av_frame_copy
+0x21144	9607	ok	av_frame_ref
+0x212d4	9749	ok	av_frame_clone
+0x21300	9762	ok	av_frame_make_writable
+0x213a8	9808	ok	av_frame_remove_side_data
+0x21410	9844	ok	av_frame_side_data_name
+0x21478	9869	ok	av_hash_names
+0x21490	9878	ok	av_hash_get_name
+0x214a0	9884	ok	av_hash_get_size
+0x214b4	9890	ok	av_hash_alloc
+0x21584	9966	ok	av_hash_init
+0x2161c	10018	ok	av_hash_update
+0x21688	10058	ok	av_hash_final
+0x216d4	10100	ok	av_hash_final_bin
+0x2171c	10121	ok	av_hash_final_hex
+0x21774	10151	ok	av_hash_final_b64
+0x217d0	10175	ok	av_hash_freep
+0x217e8	10185	ok	av_hmac_alloc
+0x218f4	10257	ok	av_hmac_free
+0x2190c	10268	ok	av_hmac_init
+0x21990	10309	ok	av_hmac_update
+0x21998	10318	ok	av_hmac_final
+0x21a10	10355	ok	av_hmac_calc
+0x21a40	10365	ok	av_image_fill_max_pixsteps
+0x21b34	10429	ok	av_image_get_linesize
+0x21bb0	10465	ok	av_image_fill_linesizes
+0x21d24	10618	ok	av_image_fill_pointers
+0x21e84	10712	ok	avpriv_set_systematic_pal2
+0x21f38	10763	ok	av_image_check_size
+0x21f9c	10787	ok	av_image_alloc
+0x22078	10835	ok	av_image_check_sar
+0x220ec	10864	ok	av_image_copy_plane
+0x221a0	10893	ok	av_image_copy
+0x222c4	10964	ok	av_image_fill_arrays
+0x2234c	10985	ok	av_image_get_buffer_size
+0x2239c	11008	ok	av_image_copy_to_buffer
+0x224e8	11102	ok	av_log2
+0x224f8	11108	ok	av_log2_16bit
+0x224fc	11114	ok	av_ctz
+0x22508	11140	ok	av_bmg_get
+0x22654	11179	ok	avpriv_solve_lls
+0x22864	11339	ok	FUN_00022864
+0x229e4	11407	ok	av_log_default_callback
+0x22fb8	11710	ok	av_default_item_name
+0x22fc0	11716	ok	av_default_get_category
+0x22fc8	11722	ok	av_log_format_line
+0x23204	11813	ok	av_vlog
+0x23220	11825	ok	av_log
+0x23264	11851	ok	av_log_get_level
+0x23270	11857	ok	av_log_set_level
+0x2327c	11864	ok	av_log_set_flags
+0x23288	11871	ok	av_log_get_flags
+0x23294	11877	ok	av_log_set_callback
+0x232a0	11884	ok	avpriv_request_sample
+0x232e0	11897	ok	avpriv_report_missing_feature
+0x23310	11907	ok	FUN_00023310
+0x23340	11915	ok	av_lzo1x_decode
+0x23674	12228	ok	av_gcd
+0x236ac	12249	ok	av_rescale_rnd
+0x239ec	12395	ok	av_rescale
+0x23a04	12402	ok	av_rescale_q_rnd
+0x23a2c	12411	ok	av_rescale_q
+0x23a58	12419	ok	av_compare_ts
+0x23b80	12483	ok	av_compare_mod
+0x23bb4	12505	ok	av_rescale_delta
+0x23d80	12593	ok	av_add_stable
+0x23e58	12630	ok	FUN_00023e58
+0x24650	12827	ok	av_md5_alloc
+0x24658	12834	ok	av_md5_init
+0x2468c	12845	ok	av_md5_update
+0x24718	12890	ok	av_md5_final
+0x24794	12913	ok	av_md5_sum
+0x247bc	12924	ok	av_max_alloc
+0x247c8	12931	ok	av_malloc
+0x24804	12952	ok	av_realloc
+0x2482c	12967	ok	av_realloc_array
+0x2485c	12984	ok	av_free
+0x24860	12991	ok	av_realloc_f
+0x248a8	13008	ok	av_reallocp_array
+0x248d0	13028	ok	av_freep
+0x248e0	13036	ok	av_reallocp
+0x2490c	13054	ok	av_mallocz
+0x24924	13066	ok	av_calloc
+0x2494c	13084	ok	av_strdup
+0x24974	13101	ok	av_strndup
+0x249a8	13123	ok	av_memdup
+0x249c8	13135	ok	av_dynarray_add_nofree
+0x24a10	13170	ok	av_dynarray_add
+0x24a60	13203	ok	av_dynarray2_add
+0x24ad4	13237	ok	av_memcpy_backptr
+0x24c7c	13396	ok	av_fast_realloc
+0x24cac	13415	ok	av_fast_malloc
+0x24ce0	13438	ok	av_murmur3_alloc
+0x24ce8	13445	ok	av_murmur3_init_seeded
+0x24d04	13464	ok	av_murmur3_init
+0x24d18	13471	ok	av_murmur3_update
+0x251d8	13731	ok	av_murmur3_final
+0x25368	13796	ok	FUN_00025368
+0x25560	13876	ok	FUN_00025560
+0x25670	13939	ok	FUN_00025670
+0x25738	14003	ok	FUN_00025738
+0x25928	14064	ok	FUN_00025928
+0x259e4	14136	ok	av_opt_next
+0x25a14	14158	ok	av_next_option
+0x25a18	14180	ok	av_opt_set_defaults2
+0x25c3c	14277	ok	av_opt_set_defaults
+0x25c44	14284	ok	av_opt_get_key_value
+0x25d0c	14349	ok	av_opt_free
+0x25d50	14375	ok	av_opt_child_next
+0x25d5c	14389	ok	av_opt_child_class_next
+0x25d68	14403	ok	av_opt_find2
+0x25e94	14469	ok	av_opt_set_bin
+0x25f2c	14510	ok	av_opt_set_image_size
+0x25fb4	14542	ok	av_opt_set_video_rate
+0x261fc	14641	ok	av_opt_set_sample_fmt
+0x262dc	14693	ok	av_opt_set_channel_layout
+0x2633c	14721	ok	av_opt_set_dict_val
+0x2638c	14745	ok	av_opt_get
+0x2670c	14914	ok	av_opt_get_image_size
+0x26774	14946	ok	av_opt_get_pixel_fmt
+0x267d8	14969	ok	av_opt_get_channel_layout
+0x26838	14998	ok	av_opt_get_dict_val
+0x2687c	15020	ok	av_opt_find
+0x26890	15027	ok	FUN_00026890
+0x26c30	15221	ok	av_opt_eval_flags
+0x26c58	15236	ok	av_opt_eval_int
+0x26c84	15251	ok	av_opt_eval_int64
+0x26cb0	15266	ok	av_opt_eval_float
+0x26cdc	15281	ok	av_opt_eval_double
+0x26d08	15296	ok	av_opt_eval_q
+0x26d34	15311	ok	av_get_string
+0x26e90	15389	ok	av_opt_query_ranges_default
+0x27040	15494	ok	av_opt_set
+0x27358	15631	ok	av_set_string3
+0x27384	15645	ok	av_set_options_string
+0x274a0	15709	ok	av_opt_set_from_string
+0x27610	15815	ok	av_opt_set_dict2
+0x27698	15846	ok	av_opt_set_dict
+0x276a0	15853	ok	av_get_q
+0x277bc	15937	ok	av_opt_get_sample_fmt
+0x27820	15960	ok	av_opt_set_pixel_fmt
+0x27910	16008	ok	av_opt_get_video_rate
+0x27a08	16093	ok	av_opt_get_double
+0x27ae8	16162	ok	av_opt_get_int
+0x27bd8	16233	ok	av_opt_flag_is_set
+0x27c48	16253	ok	av_get_double
+0x27d30	16315	ok	av_get_int
+0x27e10	16387	ok	av_opt_get_q
+0x27f08	16471	ok	av_opt_set_double
+0x280d8	16550	ok	av_opt_set_int
+0x282a0	16627	ok	av_opt_set_q
+0x28488	16714	ok	av_set_double
+0x28658	16801	ok	av_set_int
+0x28820	16884	ok	av_set_q
+0x28a08	16974	ok	av_opt_ptr
+0x28a2c	16990	ok	av_opt_copy
+0x28bf8	17122	ok	av_opt_query_ranges
+0x28c3c	17142	ok	av_opt_freep_ranges
+0x28c9c	17180	ok	FUN_00028c9c
+0x292a8	17421	ok	av_opt_show2
+0x292e4	17433	ok	av_opt_is_set_to_default
+0x29604	17601	ok	av_opt_is_set_to_default_by_name
+0x29638	17621	ok	av_opt_serialize
+0x297a8	17686	ok	av_parse_ratio
+0x29834	17708	ok	av_parse_video_size
+0x298cc	17759	ok	av_parse_video_rate
+0x299d0	17828	ok	av_parse_color
+0x29bec	17953	ok	av_get_known_color_name
+0x29c1c	17971	ok	av_small_strptime
+0x29ec0	18180	ok	av_timegm
+0x29f60	18209	ok	av_parse_time
+0x2a27c	18434	ok	av_find_info_tag
+0x2a35c	18516	ok	av_read_image_line
+0x2a524	18656	ok	av_write_image_line
+0x2a644	18740	ok	av_get_pix_fmt_name
+0x2a668	18749	ok	av_get_pix_fmt
+0x2a74c	18812	ok	av_get_bits_per_pixel
+0x2a7ac	18836	ok	av_get_padded_bits_per_pixel
+0x2a854	18870	ok	av_get_pix_fmt_string
+0x2a8b0	18888	ok	av_pix_fmt_desc_get
+0x2a8d4	18897	ok	FUN_0002a8d4
+0x2ad00	19141	ok	av_pix_fmt_desc_next
+0x2ad38	19158	ok	av_pix_fmt_desc_get_id
+0x2ad6c	19177	ok	av_pix_fmt_get_chroma_sub_sample
+0x2ad8c	19191	ok	av_pix_fmt_count_planes
+0x2ae0c	19222	ok	FUN_0002ae0c
+0x2b3a4	19416	ok	av_pix_fmt_swap_endianness
+0x2b458	19460	ok	av_get_pix_fmt_loss
+0x2b47c	19480	ok	av_find_best_pix_fmt_of_2
+0x2b52c	19526	ok	av_color_range_name
+0x2b544	19535	ok	av_color_primaries_name
+0x2b55c	19544	ok	av_color_transfer_name
+0x2b574	19553	ok	av_color_space_name
+0x2b58c	19562	ok	av_chroma_location_name
+0x2b5f0	19571	ok	FUN_0002b5f0
+0x2b72c	19666	ok	FUN_0002b72c
+0x2b7e8	19723	ok	FUN_0002b7e8
+0x2b948	19822	ok	av_pixelutils_get_sad_fn
+0x2b988	19844	ok	av_get_random_seed
+0x2bb80	19940	ok	av_reduce
+0x2beac	20138	ok	av_mul_q
+0x2bef8	20154	ok	av_div_q
+0x2bf20	20163	ok	av_add_q
+0x2bf70	20182	ok	av_sub_q
+0x2bf9c	20190	ok	av_d2q
+0x2c0f8	20241	ok	av_nearer_q
+0x2c204	20301	ok	av_find_nearest_q_idx
+0x2c24c	20329	ok	av_rc4_init
+0x2c2cc	20381	ok	av_rc4_crypt
+0x2c340	20429	ok	FUN_0002c340
+0x2cfe8	20798	ok	FUN_0002cfe8
+0x2e3f8	21420	ok	av_ripemd_alloc
+0x2e400	21427	ok	av_ripemd_update
+0x2e49c	21474	ok	av_ripemd_final
+0x2e56c	21506	ok	av_get_sample_fmt_name
+0x2e584	21515	ok	av_get_sample_fmt
+0x2e648	21582	ok	av_get_alt_sample_fmt
+0x2e66c	21596	ok	av_get_packed_sample_fmt
+0x2e690	21610	ok	av_get_planar_sample_fmt
+0x2e6b0	21624	ok	av_get_sample_fmt_string
+0x2e70c	21650	ok	av_get_bytes_per_sample
+0x2e728	21659	ok	av_sample_fmt_is_planar
+0x2e744	21668	ok	av_samples_get_buffer_size
+0x2e804	21725	ok	av_samples_fill_arrays
+0x2e860	21760	ok	av_samples_copy
+0x2e90c	21819	ok	av_samples_set_silence
+0x2e98c	21859	ok	av_samples_alloc
+0x2ea00	21884	ok	av_samples_alloc_array_and_samples
+0x2ea5c	21912	ok	FUN_0002ea5c
+0x2fa70	22367	ok	FUN_0002fa70
+0x31734	23082	ok	av_sha_alloc
+0x3173c	23089	ok	av_sha_update
+0x317cc	23128	ok	av_sha_final
+0x318b0	23198	ok	FUN_000318b0
+0x3c5e8	26349	ok	av_sha512_alloc
+0x3c5f0	26356	ok	av_sha512_update
+0x3c680	26395	ok	av_sha512_final
+0x3c770	26452	ok	av_stereo3d_alloc
+0x3c778	26459	ok	av_stereo3d_create_side_data
+0x3c794	26476	ok	av_thread_message_queue_alloc
+0x3c834	26524	ok	av_thread_message_queue_free
+0x3c85c	26537	ok	av_thread_message_queue_send
+0x3c8d8	26577	ok	av_thread_message_queue_recv
+0x3c964	26615	ok	av_thread_message_queue_set_err_send
+0x3c988	26625	ok	av_thread_message_queue_set_err_recv
+0x3c9ac	26635	ok	av_gettime
+0x3c9d0	26644	ok	av_gettime_relative
+0x3ca04	26653	ok	av_gettime_relative_is_monotonic
+0x3ca08	26659	ok	av_usleep
+0x3ca54	26678	ok	av_timecode_adjust_ntsc_framenum2
+0x3ca98	26705	ok	av_timecode_get_smpte_from_framenum
+0x3cb80	26732	ok	av_timecode_make_string
+0x3ccf0	26788	ok	av_timecode_make_smpte_tc_string
+0x3cd90	26844	ok	av_timecode_make_mpeg_tc_string
+0x3cdd0	26860	ok	av_timecode_check_frame_rate
+0x3ce2c	26883	ok	av_timecode_init
+0x3cef0	26919	ok	av_timecode_init_from_string
+0x3d058	26977	ok	av_tree_node_alloc
+0x3d060	26984	ok	av_tree_find
+0x3d0c8	27026	ok	av_tree_insert
+0x3d23c	27130	ok	av_tree_destroy
+0x3d25c	27142	ok	av_tree_enumerate
+0x3d2b0	27173	ok	avutil_version
+0x3d2cc	27182	ok	avutil_configuration
+0x3d2d8	27190	ok	avutil_license
+0x3d2e4	27196	ok	av_get_media_type_string
+0x3d328	27215	ok	av_get_picture_type_char
+0x3d340	27224	ok	av_int_list_length_for_size
+0x3d408	27286	ok	av_get_time_base_q
+0x3d420	27294	ok	FUN_0003d420
+0x3e040	27466	ok	av_xtea_init
+0x3e05c	27486	ok	av_xtea_crypt
+0x3e158	27532	ok	FUN_0003e158
+0x3e3b4	27558	ok	FUN_0003e3b4
+0x3e3d0	27569	ok	FUN_0003e3d0
+0x3e3d6	27618	ok	FUN_0003e3d6
+0x3e664	27663	ok	FUN_0003e664
+0x3e98c	27674	ok	FUN_0003e98c
+0x3e99c	27788	ok	FUN_0003e99c
+0x3e9f8	27911	ok	FUN_0003e9f8
+0x3eaa4	27946	ok	FUN_0003eaa4
+0x3ead8	27961	ok	FUN_0003ead8
+0x3eb20	27975	ok	FUN_0003eb20
+0x3ec34	28071	ok	_DT_FINI
+0x6b000		external	<EXTERNAL>::pthread_mutex_unlock
+0x6b004		external	<EXTERNAL>::fdopen
+0x6b008		external	<EXTERNAL>::strstr
+0x6b00c		external	<EXTERNAL>::raise
+0x6b010		external	<EXTERNAL>::pthread_cond_broadcast
+0x6b014		external	<EXTERNAL>::gmtime_r
+0x6b018		external	<EXTERNAL>::strcmp
+0x6b01c		external	<EXTERNAL>::__cxa_finalize
+0x6b020		external	<EXTERNAL>::strtol
+0x6b024		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x6b028		external	<EXTERNAL>::strcspn
+0x6b02c		external	<EXTERNAL>::trunc
+0x6b030		external	<EXTERNAL>::read
+0x6b034		external	<EXTERNAL>::pthread_mutex_destroy
+0x6b038		external	<EXTERNAL>::mktime
+0x6b03c		external	<EXTERNAL>::memmove
+0x6b040		external	<EXTERNAL>::free
+0x6b044		external	<EXTERNAL>::pthread_mutex_lock
+0x6b048		external	<EXTERNAL>::nanosleep
+0x6b04c		external	<EXTERNAL>::clock_gettime
+0x6b050		external	<EXTERNAL>::memcpy
+0x6b054		external	<EXTERNAL>::mmap64
+0x6b058		external	<EXTERNAL>::pthread_mutex_init
+0x6b05c		external	<EXTERNAL>::time
+0x6b060		external	<EXTERNAL>::pow
+0x6b064		external	<EXTERNAL>::memcmp
+0x6b068		external	<EXTERNAL>::sincos
+0x6b06c		external	<EXTERNAL>::llrint
+0x6b070		external	<EXTERNAL>::pthread_cond_init
+0x6b074		external	<EXTERNAL>::sysconf
+0x6b078		external	<EXTERNAL>::realloc
+0x6b07c		external	<EXTERNAL>::localtime_r
+0x6b080		external	<EXTERNAL>::pthread_cond_destroy
+0x6b084		external	<EXTERNAL>::__fxstat64
+0x6b08c		external	<EXTERNAL>::hypot
+0x6b090		external	<EXTERNAL>::strtoll
+0x6b094		external	<EXTERNAL>::log
+0x6b098		external	<EXTERNAL>::strcpy
+0x6b09c		external	<EXTERNAL>::gettimeofday
+0x6b0a0		external	<EXTERNAL>::floor
+0x6b0a4		external	<EXTERNAL>::open64
+0x6b0a8		external	<EXTERNAL>::acos
+0x6b0ac		external	<EXTERNAL>::getenv
+0x6b0b0		external	<EXTERNAL>::mkstemp64
+0x6b0b4		external	<EXTERNAL>::strftime
+0x6b0b8		external	<EXTERNAL>::__gmon_start__
+0x6b0bc		external	<EXTERNAL>::clock
+0x6b0c0		external	<EXTERNAL>::sin
+0x6b0c4		external	<EXTERNAL>::strtoul
+0x6b0c8		external	<EXTERNAL>::strlen
+0x6b0cc		external	<EXTERNAL>::strchr
+0x6b0d0		external	<EXTERNAL>::fprintf
+0x6b0d4		external	<EXTERNAL>::posix_memalign
+0x6b0d8		external	<EXTERNAL>::__errno_location
+0x6b0dc		external	<EXTERNAL>::snprintf
+0x6b0e0		external	<EXTERNAL>::__isoc99_sscanf
+0x6b0e4		external	<EXTERNAL>::tan
+0x6b0e8		external	<EXTERNAL>::memset
+0x6b0ec		external	<EXTERNAL>::tanh
+0x6b0f0		external	<EXTERNAL>::strtod
+0x6b0f4		external	<EXTERNAL>::atan
+0x6b0f8		external	<EXTERNAL>::asin
+0x6b0fc		external	<EXTERNAL>::cosh
+0x6b100		external	<EXTERNAL>::ceil
+0x6b104		external	<EXTERNAL>::memchr
+0x6b108		external	<EXTERNAL>::munmap
+0x6b10c		external	<EXTERNAL>::fcntl64
+0x6b110		external	<EXTERNAL>::__xpg_strerror_r
+0x6b114		external	<EXTERNAL>::strrchr
+0x6b118		external	<EXTERNAL>::vsnprintf
+0x6b11c		external	<EXTERNAL>::fabs
+0x6b120		external	<EXTERNAL>::pthread_cond_wait
+0x6b124		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x6b128		external	<EXTERNAL>::sinh
+0x6b12c		external	<EXTERNAL>::isatty
+0x6b130		external	<EXTERNAL>::fputs
+0x6b134		external	<EXTERNAL>::strncmp
+0x6b138		external	<EXTERNAL>::pthread_cond_signal
+0x6b13c		external	<EXTERNAL>::abort
+0x6b140		external	<EXTERNAL>::close
+0x6b144		external	<EXTERNAL>::exp
+0x6b148		external	<EXTERNAL>::atan2
+0x6b14c		external	<EXTERNAL>::strspn
+0x6b150		external	<EXTERNAL>::cos

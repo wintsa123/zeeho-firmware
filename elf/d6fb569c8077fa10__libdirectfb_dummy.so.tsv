@@ -1,0 +1,21 @@
+address	line	status	symbol
+0x10620	1	ok	_DT_INIT
+0x10640	8	ok	<EXTERNAL>::dfb_layers_register
+0x10678	15	ok	<EXTERNAL>::dfb_screens_register
+0x10684	22	ok	<EXTERNAL>::__cxa_finalize
+0x10690	29	ok	directfb_dummy
+0x106c0	36	ok	FUN_000106c0
+0x106e4	43	ok	FUN_000106e4
+0x10710	49	ok	FUN_00010710
+0x10744	55	ok	_FINI_0
+0x10784	66	ok	_INIT_0
+0x108ec	72	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::dfb_layers_register
+0x22004		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x22008		external	<EXTERNAL>::direct_snputs
+0x2200c		external	<EXTERNAL>::__gmon_start__
+0x22010		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x22014		external	<EXTERNAL>::direct_modules_register
+0x22018		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2201c		external	<EXTERNAL>::dfb_screens_register
+0x22028		external	<EXTERNAL>::__cxa_finalize

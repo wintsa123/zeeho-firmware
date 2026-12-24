@@ -1,0 +1,85 @@
+address	line	status	symbol
+0x10b40	1	ok	_DT_INIT
+0x10b60	8	ok	<EXTERNAL>::dfb_surface_lock_buffer
+0x10b6c	15	ok	<EXTERNAL>::memcmp
+0x10b78	24	ok	<EXTERNAL>::direct_thread_destroy
+0x10b90	31	ok	<EXTERNAL>::direct_thread_cancel
+0x10b9c	38	ok	<EXTERNAL>::pthread_cond_wait
+0x10bac	47	ok	<EXTERNAL>::memset
+0x10bb8	56	ok	<EXTERNAL>::pthread_cond_timedwait
+0x10bc4	65	ok	<EXTERNAL>::direct_thread_join
+0x10bd0	72	ok	<EXTERNAL>::dfb_surface_unlock_buffer
+0x10bdc	79	ok	<EXTERNAL>::direct_messages_error
+0x10be8	86	ok	<EXTERNAL>::direct_thread_is_canceled
+0x10bf4	93	ok	<EXTERNAL>::direct_util_recursive_pthread_mutex_init
+0x10c00	100	ok	<EXTERNAL>::gettimeofday
+0x10c1c	109	ok	<EXTERNAL>::direct_thread_create
+0x10c28	116	ok	<EXTERNAL>::pthread_mutex_unlock
+0x10c34	125	ok	<EXTERNAL>::dfb_scale_linear_32
+0x10c40	132	ok	<EXTERNAL>::pthread_mutex_lock
+0x10c4c	141	ok	<EXTERNAL>::pthread_cond_signal
+0x10c58	150	ok	<EXTERNAL>::pthread_cond_destroy
+0x10c64	159	ok	<EXTERNAL>::pthread_mutex_destroy
+0x10c70	168	ok	<EXTERNAL>::raise
+0x10c7c	177	ok	<EXTERNAL>::direct_calloc
+0x10c88	184	ok	<EXTERNAL>::direct_messages_warn
+0x10ca4	191	ok	<EXTERNAL>::snprintf
+0x10cb0	200	ok	<EXTERNAL>::pthread_cond_init
+0x10cbc	209	ok	<EXTERNAL>::pthread_setcancelstate
+0x10cc8	218	ok	<EXTERNAL>::__cxa_finalize
+0x10cd8	225	ok	<EXTERNAL>::direct_free
+0x10ce8	232	ok	IDirectFBVideoProvider_Gif_dtor
+0x10cf4	239	ok	IDirectFBVideoProvider_Gif_ctor
+0x10d00	246	ok	FUN_00010d00
+0x10d24	253	ok	FUN_00010d24
+0x10d50	259	ok	FUN_00010d50
+0x10d84	265	ok	_FINI_0
+0x10dc4	276	ok	_INIT_0
+0x10de0	282	ok	FUN_00010de0
+0x11080	302	ok	FUN_00011080
+0x11274	392	ok	FUN_00011274
+0x112ec	433	ok	FUN_000112ec
+0x11348	447	ok	FUN_00011348
+0x11364	458	ok	FUN_00011364
+0x113a4	491	ok	FUN_000113a4
+0x116a8	588	ok	FUN_000116a8
+0x11738	615	ok	FUN_00011738
+0x11818	677	ok	FUN_00011818
+0x11a7c	825	ok	FUN_00011a7c
+0x12258	1222	ok	FUN_00012258
+0x1278c	1248	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::dfb_surface_lock_buffer
+0x24004		external	<EXTERNAL>::memcmp
+0x24008		external	<EXTERNAL>::direct_thread_destroy
+0x2400c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x24010		external	<EXTERNAL>::__gmon_start__
+0x24014		external	<EXTERNAL>::direct_thread_cancel
+0x24018		external	<EXTERNAL>::pthread_cond_wait
+0x2401c		external	<EXTERNAL>::memset
+0x24020		external	<EXTERNAL>::pthread_cond_timedwait
+0x24024		external	<EXTERNAL>::direct_thread_join
+0x24028		external	<EXTERNAL>::dfb_surface_unlock_buffer
+0x2402c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24030		external	<EXTERNAL>::direct_messages_error
+0x24034		external	<EXTERNAL>::direct_thread_is_canceled
+0x24038		external	<EXTERNAL>::direct_util_recursive_pthread_mutex_init
+0x2403c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x24040		external	<EXTERNAL>::gettimeofday
+0x24044		external	<EXTERNAL>::DirectUnregisterInterface
+0x24048		external	<EXTERNAL>::direct_thread_create
+0x2404c		external	<EXTERNAL>::pthread_mutex_unlock
+0x24050		external	<EXTERNAL>::dfb_scale_linear_32
+0x24054		external	<EXTERNAL>::pthread_mutex_lock
+0x24058		external	<EXTERNAL>::pthread_cond_signal
+0x2405c		external	<EXTERNAL>::pthread_cond_destroy
+0x24060		external	<EXTERNAL>::pthread_mutex_destroy
+0x24064		external	<EXTERNAL>::raise
+0x24068		external	<EXTERNAL>::direct_calloc
+0x2406c		external	<EXTERNAL>::direct_messages_warn
+0x24074		external	<EXTERNAL>::DirectRegisterInterface
+0x24078		external	<EXTERNAL>::snprintf
+0x2407c		external	<EXTERNAL>::pthread_cond_init
+0x24080		external	<EXTERNAL>::pthread_setcancelstate
+0x24084		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x24088		external	<EXTERNAL>::__cxa_finalize
+0x2408c		external	<EXTERNAL>::direct_free

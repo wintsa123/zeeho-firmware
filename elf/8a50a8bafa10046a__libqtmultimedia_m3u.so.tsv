@@ -1,0 +1,151 @@
+address	line	status	symbol
+0x115e4	1	ok	_DT_INIT
+0x11604	8	ok	<EXTERNAL>::QMediaPlaylistIOPlugin::~QMediaPlaylistIOPlugin
+0x11610	15	ok	<EXTERNAL>::QMediaContent::QMediaContent
+0x1161c	22	ok	<EXTERNAL>::QFileInfo::QFileInfo
+0x11628	29	ok	<EXTERNAL>::QUrl::isRelative
+0x11634	36	ok	<EXTERNAL>::QString::trimmed
+0x11650	43	ok	<EXTERNAL>::qstrcmp
+0x1165c	50	ok	<EXTERNAL>::QListData::detach
+0x11668	57	ok	<EXTERNAL>::QIODevice::isOpen
+0x11674	64	ok	<EXTERNAL>::QUrl::QUrl
+0x11680	71	ok	<EXTERNAL>::QUrl::~QUrl
+0x1168c	78	ok	<EXTERNAL>::QIODevice::isReadable
+0x1169c	85	ok	<EXTERNAL>::QMediaContent::isNull
+0x116a8	92	ok	<EXTERNAL>::operator.delete
+0x116b4	99	ok	<EXTERNAL>::__aeabi_atexit
+0x116c0	106	ok	<EXTERNAL>::QTextStream::readLine
+0x116cc	113	ok	<EXTERNAL>::QFile::exists
+0x116d8	120	ok	<EXTERNAL>::QString::endsWith
+0x116e4	127	ok	<EXTERNAL>::QArrayData::deallocate
+0x116f0	134	ok	<EXTERNAL>::QUrl::resolved
+0x1170c	141	ok	<EXTERNAL>::QMediaContent::~QMediaContent
+0x11718	148	ok	<EXTERNAL>::QMediaContent::canonicalUrl
+0x11724	155	ok	<EXTERNAL>::QUrl::QUrl
+0x11730	162	ok	<EXTERNAL>::endl
+0x1173c	169	ok	<EXTERNAL>::QUrl::toString
+0x11748	176	ok	<EXTERNAL>::QFileInfo::isReadable
+0x11754	183	ok	<EXTERNAL>::QTextStream::atEnd
+0x11760	190	ok	<EXTERNAL>::__cxa_guard_acquire
+0x1176c	197	ok	<EXTERNAL>::QFileInfo::~QFileInfo
+0x11778	204	ok	<EXTERNAL>::QUrl::fromUserInput
+0x11784	211	ok	<EXTERNAL>::QFile::QFile
+0x11790	218	ok	<EXTERNAL>::QMediaPlaylistIOPlugin::QMediaPlaylistIOPlugin
+0x1179c	226	ok	<EXTERNAL>::operator.new
+0x117a8	235	ok	<EXTERNAL>::QUrl::toLocalFile
+0x117c4	242	ok	<EXTERNAL>::QUrl::isEmpty
+0x117d0	249	ok	<EXTERNAL>::QMediaContent::QMediaContent
+0x117dc	256	ok	<EXTERNAL>::QIODevice::isWritable
+0x117e8	263	ok	<EXTERNAL>::QMediaPlaylistReader::~QMediaPlaylistReader
+0x117f4	270	ok	<EXTERNAL>::QTextStream::QTextStream
+0x11800	277	ok	<EXTERNAL>::QMediaContent::operator=
+0x1180c	284	ok	<EXTERNAL>::QString::toLower
+0x11818	291	ok	<EXTERNAL>::QString::operator==
+0x11824	298	ok	<EXTERNAL>::__cxa_guard_release
+0x11840	305	ok	<EXTERNAL>::QTextStream::operator<<
+0x1184c	312	ok	<EXTERNAL>::QUrl::fromLocalFile
+0x11858	319	ok	<EXTERNAL>::strcmp
+0x11864	328	ok	<EXTERNAL>::QListData::detach_grow
+0x11870	335	ok	<EXTERNAL>::QMediaPlaylistWriter::~QMediaPlaylistWriter
+0x1187c	342	ok	<EXTERNAL>::QListData::append
+0x11888	349	ok	<EXTERNAL>::QUrl::scheme
+0x118a0	356	ok	<EXTERNAL>::__cxa_finalize
+0x118ac	363	ok	<EXTERNAL>::QUrl::QUrl
+0x118b8	370	ok	<EXTERNAL>::QMediaContent::QMediaContent
+0x118c4	377	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x118d0	384	ok	entry
+0x118f4	391	ok	FUN_000118f4
+0x11920	397	ok	FUN_00011920
+0x11954	403	ok	_FINI_0
+0x11994	414	ok	_INIT_0
+0x11998	420	ok	FUN_00011998
+0x119c4	436	ok	FUN_000119c4
+0x119ec	445	ok	FUN_000119ec
+0x11a14	454	ok	FUN_00011a14
+0x11c40	462	ok	FUN_00011c40
+0x11c88	478	ok	FUN_00011c88
+0x11c9c	486	ok	FUN_00011c9c
+0x11cc8	497	ok	FUN_00011cc8
+0x11cda	505	ok	FUN_00011cda
+0x11d04	526	ok	FUN_00011d04
+0x11d1e	538	ok	FUN_00011d1e
+0x11d54	557	ok	FUN_00011d54
+0x11d6a	569	ok	FUN_00011d6a
+0x11e08	607	ok	FUN_00011e08
+0x11e3c	629	ok	FUN_00011e3c
+0x11e9c	663	ok	FUN_00011e9c
+0x120cc	773	ok	FUN_000120cc
+0x12170	809	ok	qt_plugin_query_metadata
+0x1217c	815	ok	qt_plugin_instance
+0x12240	843	ok	FUN_00012240
+0x1225a	858	ok	FUN_0001225a
+0x12274	870	ok	FUN_00012274
+0x12280	877	ok	FUN_00012280
+0x122d4	915	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::QMediaPlaylistIOPlugin::~QMediaPlaylistIOPlugin
+0x24004		external	<EXTERNAL>::QObject::eventFilter
+0x24008		external	<EXTERNAL>::QObject::childEvent
+0x2400c		external	<EXTERNAL>::QMediaContent::QMediaContent
+0x24014		external	<EXTERNAL>::QFileInfo::QFileInfo
+0x24018		external	<EXTERNAL>::QUrl::isRelative
+0x2401c		external	<EXTERNAL>::QString::trimmed
+0x24020		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x24024		external	<EXTERNAL>::QObject::disconnectNotify
+0x24028		external	<EXTERNAL>::qstrcmp
+0x2402c		external	<EXTERNAL>::QListData::detach
+0x24030		external	<EXTERNAL>::QIODevice::isOpen
+0x24034		external	<EXTERNAL>::QUrl::QUrl
+0x24038		external	<EXTERNAL>::QUrl::~QUrl
+0x2403c		external	<EXTERNAL>::QIODevice::isReadable
+0x24040		external	<EXTERNAL>::QMediaContent::isNull
+0x24044		external	<EXTERNAL>::QObject::customEvent
+0x24048		external	<EXTERNAL>::operator.delete
+0x2404c		external	<EXTERNAL>::__aeabi_atexit
+0x24050		external	<EXTERNAL>::QTextStream::readLine
+0x24058		external	<EXTERNAL>::QFile::exists
+0x2405c		external	<EXTERNAL>::QObject::timerEvent
+0x24060		external	<EXTERNAL>::QString::endsWith
+0x24064		external	<EXTERNAL>::QArrayData::deallocate
+0x24068		external	<EXTERNAL>::QUrl::resolved
+0x24074		external	<EXTERNAL>::QMediaPlaylistIOPlugin::qt_metacall
+0x24078		external	<EXTERNAL>::QMediaContent::~QMediaContent
+0x2407c		external	<EXTERNAL>::QMediaContent::canonicalUrl
+0x24080		external	<EXTERNAL>::QUrl::QUrl
+0x24084		external	<EXTERNAL>::endl
+0x24088		external	<EXTERNAL>::QUrl::toString
+0x2408c		external	<EXTERNAL>::QFileInfo::isReadable
+0x24090		external	<EXTERNAL>::QTextStream::atEnd
+0x24094		external	<EXTERNAL>::__cxa_guard_acquire
+0x24098		external	<EXTERNAL>::QFileInfo::~QFileInfo
+0x2409c		external	<EXTERNAL>::QUrl::fromUserInput
+0x240a0		external	<EXTERNAL>::QFile::QFile
+0x240a4		external	<EXTERNAL>::QMediaPlaylistIOPlugin::QMediaPlaylistIOPlugin
+0x240a8		external	<EXTERNAL>::operator.new
+0x240ac		external	<EXTERNAL>::QUrl::toLocalFile
+0x240b0		external	<EXTERNAL>::QListData::dispose
+0x240b4		external	<EXTERNAL>::QUrl::isEmpty
+0x240b8		external	<EXTERNAL>::QMediaContent::QMediaContent
+0x240bc		external	<EXTERNAL>::QIODevice::isWritable
+0x240c4		external	<EXTERNAL>::QMediaPlaylistReader::~QMediaPlaylistReader
+0x240c8		external	<EXTERNAL>::QTextStream::QTextStream
+0x240cc		external	<EXTERNAL>::QMediaContent::operator=
+0x240d0		external	<EXTERNAL>::QString::toLower
+0x240d4		external	<EXTERNAL>::QString::operator==
+0x240d8		external	<EXTERNAL>::__cxa_guard_release
+0x240dc		external	<EXTERNAL>::QMediaPlaylistIOPlugin::qt_metacast
+0x240e4		external	<EXTERNAL>::QTextStream::operator<<
+0x240e8		external	<EXTERNAL>::QUrl::fromLocalFile
+0x240ec		external	<EXTERNAL>::strcmp
+0x240f0		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x240f4		external	<EXTERNAL>::QObject::connectNotify
+0x240f8		external	<EXTERNAL>::QObject::event
+0x240fc		external	<EXTERNAL>::QListData::detach_grow
+0x24100		external	<EXTERNAL>::QMediaPlaylistWriter::~QMediaPlaylistWriter
+0x24104		external	<EXTERNAL>::QListData::append
+0x24108		external	<EXTERNAL>::QUrl::scheme
+0x2410c		external	<EXTERNAL>::__gmon_start__
+0x24110		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x24114		external	<EXTERNAL>::__cxa_finalize
+0x24118		external	<EXTERNAL>::QUrl::QUrl
+0x2411c		external	<EXTERNAL>::QMediaContent::QMediaContent
+0x24120		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef

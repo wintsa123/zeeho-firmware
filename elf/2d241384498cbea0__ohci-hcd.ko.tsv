@@ -1,0 +1,151 @@
+address	line	status	symbol
+0x10024	1	ok	FUN_00010024
+0x10148	106	ok	FUN_00010148
+0x1018c	123	ok	FUN_0001018c
+0x10248	178	ok	ohci_get_frame
+0x10254	184	ok	ohci_shutdown
+0x102b0	200	ok	ohci_init_driver
+0x10374	231	ok	show_eanble_psu
+0x10378	237	ok	ohci_platform_suspend
+0x1037c	243	ok	FUN_0001037c
+0x103c8	274	ok	FUN_000103c8
+0x10410	304	ok	FUN_00010410
+0x104b0	346	ok	FUN_000104b0
+0x106a0	496	ok	ohci_hub_control
+0x109ac	716	ok	debug_close
+0x109c8	731	ok	fill_periodic_buffer
+0x10b9c	849	ok	FUN_00010b9c
+0x10bdc	863	ok	debug_registers_open
+0x10c00	880	ok	debug_periodic_open
+0x10c24	897	ok	debug_async_open
+0x10c48	914	ok	debug_output
+0x10cbc	946	ok	ohci_get_port_status_from_register
+0x10cdc	957	ok	FUN_00010cdc
+0x10d00	972	ok	ohci_notifier_call
+0x10d70	999	ok	store_eanble_psu
+0x10dcc	1021	ok	ohci_irq_tasklet
+0x10e28	1042	ok	FUN_00010e28
+0x10e7c	1076	ok	FUN_00010e7c
+0x10ea8	1087	ok	FUN_00010ea8
+0x11034	1181	ok	fill_async_buffer
+0x11078	1210	ok	ohci_urb_enqueue
+0x117c0	1652	ok	FUN_000117c0
+0x118b0	1714	ok	FUN_000118b0
+0x11bc8	1865	ok	fill_registers_buffer
+0x12158	2168	ok	FUN_00012158
+0x1223c	2233	ok	FUN_0001223c
+0x12344	2301	ok	FUN_00012344
+0x126a8	2530	ok	FUN_000126a8
+0x12804	2614	ok	ohci_bus_suspend
+0x12844	2633	ok	ohci_endpoint_disable
+0x1292c	2689	ok	ohci_urb_dequeue
+0x12988	2717	ok	FUN_00012988
+0x12a38	2766	ok	io_watchdog_func
+0x12cb4	2912	ok	ohci_stop
+0x12db8	2964	ok	FUN_00012db8
+0x1307c	3102	ok	ohci_setup
+0x130b0	3117	ok	ohci_platform_reset
+0x13120	3147	ok	FUN_00013120
+0x13458	3314	ok	ohci_restart
+0x13538	3371	ok	FUN_00013538
+0x13790	3519	ok	ohci_hub_status_data
+0x13a5c	3669	ok	ohci_resume
+0x13b24	3714	ok	ohci_suspend
+0x13b88	3742	ok	ohci_platform_resume
+0x13c18	3779	ok	ohci_bus_resume
+0x13c70	3805	ok	ohci_reset_thread
+0x1416c	4018	ok	ohci_start
+0x14198	4032	ok	ohci_platform_start
+0x141c4	4046	ok	ohci_irq
+0x1436c	4159	ok	ohci_platform_remove
+0x143ca	4177	ok	store_get_td_retry_time
+0x14412	4194	ok	show_get_td_retry_time
+0x1443c	4202	ok	ohci_platform_probe
+0x14634	4303	ok	init_module
+0x1470c	4350	ok	cleanup_module
+0x18000		external	<EXTERNAL>::free_irq
+0x18008		external	<EXTERNAL>::dma_pool_create
+0x1800c		external	<EXTERNAL>::usb_hcd_resume_root_hub
+0x18010		external	<EXTERNAL>::usb_hcd_unlink_urb_from_ep
+0x18014		external	<EXTERNAL>::platform_driver_unregister
+0x18018		external	<EXTERNAL>::usb_hc_died
+0x18020		external	<EXTERNAL>::platform_get_irq
+0x18024		external	<EXTERNAL>::ctrl_rx_squelch
+0x18028		external	<EXTERNAL>::complete
+0x18030		external	<EXTERNAL>::dev_warn
+0x18034		external	<EXTERNAL>::finish_wait
+0x1803c		external	<EXTERNAL>::usb_switch
+0x18040		external	<EXTERNAL>::scnprintf
+0x18044		external	<EXTERNAL>::up
+0x18048		external	<EXTERNAL>::iounmap
+0x1804c		external	<EXTERNAL>::kstrtouint
+0x18050		external	<EXTERNAL>::kfree
+0x18054		external	<EXTERNAL>::enable_irq
+0x18058		external	<EXTERNAL>::usb_disabled
+0x1805c		external	<EXTERNAL>::prepare_to_wait_event
+0x18060		external	<EXTERNAL>::kthread_should_stop
+0x18064		external	<EXTERNAL>::__wake_up
+0x18068		external	<EXTERNAL>::free_pages
+0x1806c		external	<EXTERNAL>::msleep_interruptible
+0x18070		external	<EXTERNAL>::__release_region
+0x18074		external	<EXTERNAL>::wake_up_process
+0x18078		external	<EXTERNAL>::dma_pool_alloc
+0x1807c		external	<EXTERNAL>::schedule
+0x18088		external	<EXTERNAL>::kmem_cache_alloc
+0x18090		external	<EXTERNAL>::usb_psu_handle
+0x18094		external	<EXTERNAL>::usb_hcd_check_unlink_urb
+0x18098		external	<EXTERNAL>::usb_unregister_notify
+0x1809c		external	<EXTERNAL>::device_create_file
+0x180a4		external	<EXTERNAL>::synchronize_irq
+0x180a8		external	<EXTERNAL>::dma_alloc_from_coherent
+0x180ac		external	<EXTERNAL>::__aeabi_idiv
+0x180b0		external	<EXTERNAL>::init_wait_entry
+0x180bc		external	<EXTERNAL>::dma_release_from_coherent
+0x180c0		external	<EXTERNAL>::dma_pool_free
+0x180c8		external	<EXTERNAL>::mod_timer
+0x180cc		external	<EXTERNAL>::tasklet_init
+0x180d0		external	<EXTERNAL>::platform_get_resource
+0x180d4		external	<EXTERNAL>::down
+0x180d8		external	<EXTERNAL>::usb_calc_bus_time
+0x180dc		external	<EXTERNAL>::mutex_lock
+0x180e0		external	<EXTERNAL>::warn_slowpath_null
+0x180e4		external	<EXTERNAL>::debugfs_remove
+0x180ec		external	<EXTERNAL>::__tasklet_schedule
+0x180f0		external	<EXTERNAL>::ioremap
+0x180f4		external	<EXTERNAL>::kthread_stop
+0x180f8		external	<EXTERNAL>::printk
+0x180fc		external	<EXTERNAL>::__mutex_init
+0x18100		external	<EXTERNAL>::dev_err
+0x18108		external	<EXTERNAL>::usb_hcd_link_urb_to_ep
+0x1810c		external	<EXTERNAL>::memset
+0x18110		external	<EXTERNAL>::__memzero
+0x18114		external	<EXTERNAL>::__aeabi_uidiv
+0x18118		external	<EXTERNAL>::__init_waitqueue_head
+0x1811c		external	<EXTERNAL>::usb_put_hcd
+0x18124		external	<EXTERNAL>::__platform_driver_register
+0x18128		external	<EXTERNAL>::kthread_create_on_node
+0x1812c		external	<EXTERNAL>::sprintf
+0x18130		external	<EXTERNAL>::dma_pool_destroy
+0x18134		external	<EXTERNAL>::debugfs_create_file
+0x18138		external	<EXTERNAL>::usb_hcd_giveback_urb
+0x1813c		external	<EXTERNAL>::mutex_unlock
+0x18140		external	<EXTERNAL>::init_timer_key
+0x18148		external	<EXTERNAL>::sg_next
+0x1814c		external	<EXTERNAL>::__aeabi_uidivmod
+0x18150		external	<EXTERNAL>::usb_hcd_poll_rh_status
+0x18158		external	<EXTERNAL>::usb_create_hcd
+0x18164		external	<EXTERNAL>::usb_register_notify
+0x18168		external	<EXTERNAL>::schedule_timeout_uninterruptible
+0x1816c		external	<EXTERNAL>::usb_remove_hcd
+0x18174		external	<EXTERNAL>::del_timer
+0x1817c		external	<EXTERNAL>::debugfs_create_dir
+0x18180		external	<EXTERNAL>::usb_add_hcd
+0x18184		external	<EXTERNAL>::simple_read_from_buffer
+0x18188		external	<EXTERNAL>::get_zeroed_page
+0x1818c		external	<EXTERNAL>::msleep
+0x18190		external	<EXTERNAL>::__kmalloc
+0x18198		external	<EXTERNAL>::detech_start
+0x1819c		external	<EXTERNAL>::__request_region
+0x181a0		external	<EXTERNAL>::device_remove_file
+0x181a4		external	<EXTERNAL>::usb_root_hub_lost_power
+0x181a8		external	<EXTERNAL>::disable_irq

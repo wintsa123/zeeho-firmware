@@ -1,0 +1,191 @@
+address	line	status	symbol
+0x13350	1	ok	_DT_INIT
+0x13370	8	ok	<EXTERNAL>::Parameter::read
+0x1337c	15	ok	<EXTERNAL>::Parameter::data
+0x13388	22	ok	<EXTERNAL>::operator.new[]
+0x13394	31	ok	<EXTERNAL>::operator.delete[]
+0x133ac	38	ok	<EXTERNAL>::Parameter::Parameter
+0x133b8	45	ok	<EXTERNAL>::TransCaller::stall
+0x133c4	52	ok	<EXTERNAL>::TransCaller::TransCaller
+0x133d0	60	ok	PlayerService::~PlayerService
+0x133dc	67	ok	<EXTERNAL>::playback::PePlayer::PePlayer
+0x133e8	74	ok	playback::SwapPlayer::SwapPlayer
+0x133f4	81	ok	<EXTERNAL>::memset
+0x13400	90	ok	<EXTERNAL>::Parameter::writeDouble
+0x1340c	97	ok	<EXTERNAL>::Parameter::writeBool
+0x13418	104	ok	<EXTERNAL>::playback::FFmpegMetaData::FFmpegMetaData
+0x13424	111	ok	<EXTERNAL>::Parameter::writeString
+0x13430	118	ok	<EXTERNAL>::free
+0x1343c	125	ok	playback::ServerPlayer::ServerPlayer
+0x13448	133	ok	<EXTERNAL>::Parameter::write
+0x13454	140	ok	<EXTERNAL>::__gxx_personality_v0
+0x13460	147	ok	<EXTERNAL>::Parameter::writeChar
+0x1346c	154	ok	<EXTERNAL>::Parameter::size
+0x13478	161	ok	<EXTERNAL>::XOSAL::ShareMemory::info
+0x13484	168	ok	<EXTERNAL>::playback::PePlayer::state
+0x13490	175	ok	<EXTERNAL>::Parameter::~Parameter
+0x1349c	182	ok	<EXTERNAL>::strlen
+0x134a8	191	ok	playback::ServerPlayer::~ServerPlayer
+0x134b4	198	ok	<EXTERNAL>::Parameter::readInt
+0x134c0	205	ok	<EXTERNAL>::Parameter::writeLongLong
+0x134cc	212	ok	<EXTERNAL>::memcpy
+0x134d8	221	ok	<EXTERNAL>::__cxa_end_cleanup
+0x134e4	228	ok	<EXTERNAL>::Parameter::writeInt
+0x134f0	235	ok	<EXTERNAL>::Parameter::readString
+0x134fc	242	ok	<EXTERNAL>::playback::FFmpegMetaData::~FFmpegMetaData
+0x13508	249	ok	<EXTERNAL>::TransCaller::run
+0x13514	256	ok	<EXTERNAL>::Parameter::readDouble
+0x13520	263	ok	<EXTERNAL>::strdup
+0x1352c	272	ok	<EXTERNAL>::malloc
+0x13538	281	ok	<EXTERNAL>::Parameter::readLongLong
+0x13544	288	ok	playback::SwapPlayer::isLocalFile
+0x13550	295	ok	MetaDataService::~MetaDataService
+0x1355c	302	ok	<EXTERNAL>::Parameter::readBool
+0x13568	309	ok	<EXTERNAL>::LogPrint
+0x13574	316	ok	playback::SwapPlayer::~SwapPlayer
+0x13580	323	ok	<EXTERNAL>::strncmp
+0x13590	332	ok	<EXTERNAL>::operator.delete
+0x1359c	339	ok	<EXTERNAL>::operator.new
+0x135a8	348	ok	<EXTERNAL>::XOSAL::ShareMemory::data
+0x135b4	355	ok	<EXTERNAL>::exit
+0x135c0	362	ok	<EXTERNAL>::__cxa_finalize
+0x135cc	369	ok	playback::SwapPlayer::~SwapPlayer
+0x135d8	376	ok	entry
+0x135fc	383	ok	FUN_000135fc
+0x13628	389	ok	FUN_00013628
+0x1365c	395	ok	_FINI_0
+0x1369c	406	ok	_INIT_0
+0x136a0	412	ok	MetaDataService::name
+0x136ac	418	ok	MetaDataService::destroyCallee
+0x136b8	430	ok	MetaDataService::~MetaDataService
+0x136e4	441	ok	MetaDataService::~MetaDataService
+0x136f8	449	ok	MetaDataService::createCallee
+0x13744	465	ok	MetaDataService::MetaDataService
+0x13788	478	ok	PlayerService::name
+0x13794	484	ok	Callee::~Callee
+0x137a4	491	ok	PlayerService::~PlayerService
+0x137d0	502	ok	PlayerService::~PlayerService
+0x137e4	510	ok	PlayerService::createCallee
+0x1380c	522	ok	PlayerService::destroyCallee
+0x13834	538	ok	Callee::~Callee
+0x13838	544	ok	PlayerService::PlayerService
+0x1387c	557	ok	ServerMetaData::transform
+0x14048	841	ok	ServerMetaData::~ServerMetaData
+0x14070	850	ok	ServerMetaData::~ServerMetaData
+0x1409c	859	ok	ServerMetaData::~ServerMetaData
+0x140cc	869	ok	ServerMetaData::~ServerMetaData
+0x14100	879	ok	playback::ServerPlayer::~ServerPlayer
+0x14128	888	ok	playback::ServerPlayer::~ServerPlayer
+0x14130	895	ok	playback::ServerPlayer::~ServerPlayer
+0x14138	902	ok	playback::ServerPlayer::~ServerPlayer
+0x1414c	910	ok	playback::ServerPlayer::~ServerPlayer
+0x14154	917	ok	playback::ServerPlayer::~ServerPlayer
+0x1415c	924	ok	playback::ServerPlayer::transform
+0x14620	1109	ok	playback::ServerPlayer::transform
+0x14628	1116	ok	playback::ServerPlayer::prepared
+0x14674	1134	ok	playback::ServerPlayer::playbackFinish
+0x146c0	1152	ok	playback::ServerPlayer::aboutToFinish
+0x1470c	1170	ok	playback::ServerPlayer::ServerPlayer
+0x1474c	1183	ok	playback::ServerPlayer::durationChanged
+0x147e0	1210	ok	playback::ServerPlayer::positionChanged
+0x148ec	1248	ok	playback::ServerPlayer::stateChanged
+0x1497c	1274	ok	playback::ServerPlayer::volumeChanged
+0x14a0c	1300	ok	playback::ServerPlayer::bufferingProgessChanged
+0x14a9c	1326	ok	playback::ServerPlayer::streamChanged
+0x14b38	1353	ok	playback::ServerPlayer::seekableChanged
+0x14bc8	1379	ok	playback::ServerPlayer::error
+0x14c58	1405	ok	playback::ServerPlayer::speedChanged
+0x14cf4	1432	ok	playback::ServerPlayer::mediaAvailableChanged
+0x14d90	1459	ok	playback::ServerPlayer::subtitleChanged
+0x14e38	1487	ok	playback::ServerPlayer::resumeDataChanged
+0x14ecc	1513	ok	playback::SwapPlayer::~SwapPlayer
+0x14f00	1527	ok	playback::SwapPlayer::~SwapPlayer
+0x14f14	1535	ok	playback::SwapPlayer::setSubUrl
+0x14f60	1551	ok	playback::SwapPlayer::play
+0x14fac	1567	ok	playback::SwapPlayer::stop
+0x14ff8	1583	ok	playback::SwapPlayer::prepare
+0x15044	1601	ok	playback::SwapPlayer::isSeekable
+0x15094	1619	ok	playback::SwapPlayer::isLive
+0x150e4	1637	ok	playback::SwapPlayer::seek
+0x15130	1655	ok	playback::SwapPlayer::pause
+0x1517c	1671	ok	playback::SwapPlayer::reset
+0x151c8	1687	ok	playback::SwapPlayer::state
+0x15218	1705	ok	playback::SwapPlayer::duration
+0x15268	1721	ok	playback::SwapPlayer::position
+0x152b8	1737	ok	playback::SwapPlayer::setSpeed
+0x15304	1754	ok	playback::SwapPlayer::getSpeed
+0x15350	1770	ok	playback::SwapPlayer::setVolume
+0x1539c	1786	ok	playback::SwapPlayer::getVolume
+0x153e8	1802	ok	playback::SwapPlayer::setStream
+0x15434	1818	ok	playback::SwapPlayer::getStream
+0x15480	1834	ok	playback::SwapPlayer::getLastFrame
+0x154c8	1848	ok	playback::SwapPlayer::setProperty
+0x1551c	1864	ok	playback::SwapPlayer::getProperty
+0x15570	1880	ok	playback::SwapPlayer::SwapPlayer
+0x1561c	1910	ok	playback::SwapPlayer::isLocalFile
+0x156c4	1938	ok	playback::SwapPlayer::setUrl
+0x158d4	2024	ok	_DT_FINI
+0x28000		external	<EXTERNAL>::Parameter::read
+0x28004		external	<EXTERNAL>::Parameter::data
+0x28008		external	<EXTERNAL>::playback::FFmpegMetaData::videoAttr
+0x2800c		external	<EXTERNAL>::operator.new[]
+0x28014		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x28018		external	<EXTERNAL>::operator.delete[]
+0x2801c		external	<EXTERNAL>::__gmon_start__
+0x28020		external	<EXTERNAL>::playback::FFmpegMetaData::travmeta
+0x28024		external	<EXTERNAL>::Parameter::Parameter
+0x28028		external	<EXTERNAL>::TransCaller::stall
+0x2802c		external	<EXTERNAL>::TransCaller::TransCaller
+0x28030		external	<EXTERNAL>::playback::PePlayer::PePlayer
+0x28038		external	<EXTERNAL>::memset
+0x2803c		external	<EXTERNAL>::Parameter::writeDouble
+0x28040		external	<EXTERNAL>::playback::FFmpegMetaData::duration
+0x28044		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x28048		external	<EXTERNAL>::Parameter::writeBool
+0x2804c		external	<EXTERNAL>::__cxa_pure_virtual
+0x28050		external	<EXTERNAL>::playback::FFmpegMetaData::FFmpegMetaData
+0x28054		external	<EXTERNAL>::Parameter::writeString
+0x28058		external	<EXTERNAL>::free
+0x2805c		external	<EXTERNAL>::Parameter::write
+0x28060		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x28064		external	<EXTERNAL>::playback::FFmpegMetaData::isSeekable
+0x28068		external	<EXTERNAL>::playback::FFmpegMetaData::metadata
+0x2806c		external	<EXTERNAL>::__gxx_personality_v0
+0x28070		external	<EXTERNAL>::Parameter::writeChar
+0x28074		external	<EXTERNAL>::Callee::transform
+0x28078		external	<EXTERNAL>::Parameter::size
+0x2807c		external	<EXTERNAL>::Callee::transform
+0x28080		external	<EXTERNAL>::XOSAL::ShareMemory::info
+0x28084		external	<EXTERNAL>::playback::PePlayer::state
+0x28088		external	<EXTERNAL>::Parameter::~Parameter
+0x2808c		external	<EXTERNAL>::strlen
+0x28090		external	<EXTERNAL>::Parameter::readInt
+0x28094		external	<EXTERNAL>::Parameter::writeLongLong
+0x28098		external	<EXTERNAL>::memcpy
+0x2809c		external	<EXTERNAL>::__cxa_end_cleanup
+0x280a0		external	<EXTERNAL>::playback::FFmpegMetaData::subtitleAttr
+0x280a4		external	<EXTERNAL>::Parameter::writeInt
+0x280a8		external	<EXTERNAL>::Parameter::readString
+0x280ac		external	<EXTERNAL>::playback::FFmpegMetaData::~FFmpegMetaData
+0x280b0		external	<EXTERNAL>::playback::FFmpegMetaData::type
+0x280b4		external	<EXTERNAL>::TransCaller::run
+0x280b8		external	<EXTERNAL>::Parameter::readDouble
+0x280bc		external	<EXTERNAL>::playback::FFmpegMetaData::programNum
+0x280c8		external	<EXTERNAL>::strdup
+0x280cc		external	<EXTERNAL>::malloc
+0x280d0		external	<EXTERNAL>::playback::FFmpegMetaData::thumbnail
+0x280d4		external	<EXTERNAL>::playback::FFmpegMetaData::videoTrackNum
+0x280d8		external	<EXTERNAL>::Parameter::readLongLong
+0x280dc		external	<EXTERNAL>::playback::FFmpegMetaData::bitrate
+0x280e0		external	<EXTERNAL>::Parameter::readBool
+0x280e4		external	<EXTERNAL>::LogPrint
+0x280e8		external	<EXTERNAL>::playback::FFmpegMetaData::audioTrackNum
+0x280ec		external	<EXTERNAL>::strncmp
+0x280f0		external	<EXTERNAL>::operator.delete
+0x280f4		external	<EXTERNAL>::playback::FFmpegMetaData::audioAttr
+0x280f8		external	<EXTERNAL>::playback::FFmpegMetaData::subtitleTrackNum
+0x280fc		external	<EXTERNAL>::operator.new
+0x28100		external	<EXTERNAL>::XOSAL::ShareMemory::data
+0x28104		external	<EXTERNAL>::exit
+0x28110		external	<EXTERNAL>::__cxa_finalize
+0x28114		external	<EXTERNAL>::playback::FFmpegMetaData::setUrl

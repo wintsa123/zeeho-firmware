@@ -1,0 +1,410 @@
+address	line	status	symbol
+0x13290	1	ok	_DT_INIT
+0x132b0	8	ok	<EXTERNAL>::QByteArray::startsWith
+0x132bc	15	ok	<EXTERNAL>::QWindow::mapToGlobal
+0x132c8	22	ok	<EXTERNAL>::QDBusAbstractInterface::isValid
+0x132d8	29	ok	<EXTERNAL>::QDBusArgument::QDBusArgument
+0x132e4	36	ok	<EXTERNAL>::QColor::QColor
+0x132f0	43	ok	<EXTERNAL>::QByteArray::trimmed
+0x13300	50	ok	<EXTERNAL>::QMetaObject::activate
+0x1330c	57	ok	<EXTERNAL>::QPlatformInputContext::QPlatformInputContext
+0x13328	64	ok	<EXTERNAL>::QDBusArgument::operator>>
+0x13334	71	ok	<EXTERNAL>::QHashData::allocateNode
+0x13340	78	ok	<EXTERNAL>::QInputMethodEvent::setCommitString
+0x1334c	85	ok	<EXTERNAL>::QDBusArgument::atEnd
+0x13358	92	ok	<EXTERNAL>::QDBusAbstractInterface::QDBusAbstractInterface
+0x13364	102	ok	<EXTERNAL>::QString::reallocData
+0x13370	109	ok	<EXTERNAL>::__aeabi_uidivmod
+0x1337c	116	ok	<EXTERNAL>::QDBusPendingCall::QDBusPendingCall
+0x13398	123	ok	<EXTERNAL>::QDBusConnection::~QDBusConnection
+0x133a4	130	ok	<EXTERNAL>::QColor::QColor
+0x133b0	137	ok	<EXTERNAL>::QDBusArgument::operator>>
+0x133bc	144	ok	<EXTERNAL>::QDBusConnection::connectToBus
+0x133c8	151	ok	<EXTERNAL>::QVariant::QVariant
+0x133d4	158	ok	<EXTERNAL>::QDBusPendingCall::~QDBusPendingCall
+0x133e0	165	ok	<EXTERNAL>::QDir::homePath
+0x133ec	172	ok	<EXTERNAL>::QMessageLogger::warning
+0x133f8	179	ok	<EXTERNAL>::QDBusAbstractInterface::~QDBusAbstractInterface
+0x13404	186	ok	<EXTERNAL>::QString::fromLocal8Bit_helper
+0x13410	193	ok	<EXTERNAL>::QDBusPendingReplyData::QDBusPendingReplyData
+0x1341c	200	ok	<EXTERNAL>::QTextFormat::~QTextFormat
+0x13428	207	ok	<EXTERNAL>::QDBusArgument::endArray
+0x13438	214	ok	<EXTERNAL>::QVariant::~QVariant
+0x13444	221	ok	<EXTERNAL>::QDBusPendingCall::reply
+0x13450	228	ok	<EXTERNAL>::QFile::~QFile
+0x1345c	235	ok	<EXTERNAL>::QDBusConnection::localMachineId
+0x1347c	242	ok	<EXTERNAL>::operator.delete
+0x13488	249	ok	<EXTERNAL>::QPlatformInputContextPlugin::QPlatformInputContextPlugin
+0x13494	258	ok	<EXTERNAL>::__aeabi_atexit
+0x134a0	265	ok	<EXTERNAL>::QPlatformInputContext::qt_metacall
+0x134ac	272	ok	<EXTERNAL>::QDBusMessage::~QDBusMessage
+0x134b8	279	ok	<EXTERNAL>::QDBusAbstractInterface::qt_metacall
+0x134c8	286	ok	<EXTERNAL>::QArrayData::deallocate
+0x134d4	293	ok	<EXTERNAL>::QHashData::rehash
+0x134e0	300	ok	<EXTERNAL>::QTextCharFormat::QTextCharFormat
+0x134f0	307	ok	<EXTERNAL>::QDBusArgument::~QDBusArgument
+0x134fc	314	ok	<EXTERNAL>::kill
+0x13508	323	ok	<EXTERNAL>::QBrush::operator.cast.to.QVariant
+0x13514	330	ok	<EXTERNAL>::QDBusConnection::isConnected
+0x13520	337	ok	<EXTERNAL>::QVariant::convert
+0x1352c	344	ok	<EXTERNAL>::QVariant::userType
+0x13538	351	ok	<EXTERNAL>::QByteArray::startsWith
+0x13544	358	ok	<EXTERNAL>::QVariant::QVariant
+0x13550	365	ok	<EXTERNAL>::QDBusPendingReplyData::setMetaTypes
+0x1355c	372	ok	<EXTERNAL>::QString::fromLatin1_helper
+0x13568	379	ok	<EXTERNAL>::QEvent::~QEvent
+0x13574	386	ok	<EXTERNAL>::QColor::operator.cast.to.QVariant
+0x13580	393	ok	QCoreApplication::sendEvent
+0x1358c	400	ok	<EXTERNAL>::QFileDevice::atEnd
+0x13598	407	ok	<EXTERNAL>::QPlatformInputContext::commit
+0x135a4	414	ok	<EXTERNAL>::QDBusArgument::endStructure
+0x135b0	421	ok	<EXTERNAL>::QByteArray::mid
+0x135bc	428	ok	<EXTERNAL>::QTextFormat::QTextFormat
+0x135d8	435	ok	<EXTERNAL>::QDBusPendingReplyData::assign
+0x135e4	442	ok	<EXTERNAL>::QPlatformInputContext::reset
+0x135f0	449	ok	<EXTERNAL>::QDBusArgument::beginStructure
+0x135fc	456	ok	<EXTERNAL>::QTextCharFormat::setUnderlineStyle
+0x13608	463	ok	<EXTERNAL>::__cxa_guard_acquire
+0x13614	470	ok	<EXTERNAL>::QDBusPendingReplyData::~QDBusPendingReplyData
+0x13620	477	ok	<EXTERNAL>::QPlatformInputContextPlugin::~QPlatformInputContextPlugin
+0x1362c	485	ok	<EXTERNAL>::QGuiApplication::focusWindow
+0x13638	492	ok	<EXTERNAL>::QFile::QFile
+0x13644	499	ok	<EXTERNAL>::QString::append
+0x13650	506	ok	<EXTERNAL>::QDBusArgument::beginMap
+0x1365c	513	ok	<EXTERNAL>::QString::operator=
+0x13668	520	ok	<EXTERNAL>::operator.new
+0x13684	529	ok	<EXTERNAL>::QHashData::free_helper
+0x13690	536	ok	<EXTERNAL>::qDBusReplyFill
+0x1369c	543	ok	<EXTERNAL>::QByteArray::indexOf
+0x136a8	550	ok	<EXTERNAL>::QTextFormat::~QTextFormat
+0x136b4	557	ok	<EXTERNAL>::QVariant::constData
+0x136c0	564	ok	<EXTERNAL>::QObject::connect
+0x136cc	571	ok	<EXTERNAL>::QBrush::~QBrush
+0x136d8	578	ok	<EXTERNAL>::QString::compare
+0x136e4	585	ok	<EXTERNAL>::qHash
+0x136f0	592	ok	<EXTERNAL>::QDBusArgument::QDBusArgument
+0x136fc	599	ok	<EXTERNAL>::QPlatformInputContext::~QPlatformInputContext
+0x13708	606	ok	<EXTERNAL>::__cxa_guard_release
+0x13714	613	ok	<EXTERNAL>::strlen
+0x13720	622	ok	<EXTERNAL>::QDBusArgument::endMap
+0x1372c	629	ok	<EXTERNAL>::QIODevice::readLine
+0x13738	636	ok	<EXTERNAL>::QArrayData::allocate
+0x13744	643	ok	<EXTERNAL>::QDBusArgument::beginArray
+0x13750	650	ok	<EXTERNAL>::QDBusArgument::endMapEntry
+0x1375c	657	ok	<EXTERNAL>::QDBusArgument::beginMapEntry
+0x13768	664	ok	<EXTERNAL>::QInputMethodEvent::QInputMethodEvent
+0x13774	672	ok	<EXTERNAL>::QMetaObject::normalizedType
+0x13780	679	ok	<EXTERNAL>::QMetaType::registerNormalizedType
+0x1378c	686	ok	<EXTERNAL>::strcmp
+0x13798	695	ok	<EXTERNAL>::QDBusPendingCall::waitForFinished
+0x137a4	702	ok	<EXTERNAL>::QVariant::QVariant
+0x137b0	709	ok	<EXTERNAL>::QBrush::QBrush
+0x137bc	716	ok	<EXTERNAL>::QInputMethod::cursorRectangle
+0x137c8	723	ok	<EXTERNAL>::QGuiApplication::focusObject
+0x137d4	730	ok	<EXTERNAL>::QTextFormat::operator.cast.to.QVariant
+0x137e0	737	ok	<EXTERNAL>::QPlatformInputContext::inputMethodAccepted
+0x137ec	744	ok	<EXTERNAL>::QInputMethodEvent::QInputMethodEvent
+0x13818	751	ok	<EXTERNAL>::QDBusError::QDBusError
+0x13824	758	ok	<EXTERNAL>::QDBusError::isValid
+0x13830	765	ok	<EXTERNAL>::QByteArray::QByteArray
+0x1383c	772	ok	<EXTERNAL>::QListData::detach_grow
+0x13848	779	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x13854	786	ok	<EXTERNAL>::QListData::append
+0x13860	793	ok	<EXTERNAL>::QGuiApplication::inputMethod
+0x1386c	800	ok	<EXTERNAL>::operator==
+0x13878	807	ok	<EXTERNAL>::QByteArray::toInt
+0x13884	814	ok	<EXTERNAL>::getenv
+0x1389c	823	ok	<EXTERNAL>::QDBusArgument::operator>>
+0x138a8	830	ok	<EXTERNAL>::QByteArray::left
+0x138b4	837	ok	<EXTERNAL>::QHashData::detach_helper
+0x138c0	846	ok	<EXTERNAL>::QDBusArgument::operator=
+0x138cc	853	ok	<EXTERNAL>::__cxa_finalize
+0x138d8	860	ok	<EXTERNAL>::QFile::open
+0x138e4	867	ok	<EXTERNAL>::QTextFormat::setProperty
+0x138f0	874	ok	<EXTERNAL>::QDBusAbstractInterface::asyncCallWithArgumentList
+0x1390c	881	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x13918	888	ok	entry
+0x1393c	895	ok	FUN_0001393c
+0x13968	901	ok	FUN_00013968
+0x1399c	907	ok	_FINI_0
+0x139dc	918	ok	_INIT_0
+0x139e0	924	ok	FUN_000139e0
+0x13a18	945	ok	FUN_00013a18
+0x13a52	966	ok	FUN_00013a52
+0x13a7e	980	ok	FUN_00013a7e
+0x13a98	989	ok	FUN_00013a98
+0x13af0	1016	ok	FUN_00013af0
+0x13c4c	1024	ok	FUN_00013c4c
+0x13cc8	1053	ok	FUN_00013cc8
+0x13d08	1075	ok	FUN_00013d08
+0x13f00	1105	ok	FUN_00013f00
+0x1422c	1246	ok	FUN_0001422c
+0x1449c	1360	ok	FUN_0001449c
+0x1454c	1393	ok	FUN_0001454c
+0x14562	1404	ok	FUN_00014562
+0x14586	1420	ok	FUN_00014586
+0x1459a	1432	ok	FUN_0001459a
+0x145be	1448	ok	FUN_000145be
+0x145fc	1469	ok	FUN_000145fc
+0x14640	1484	ok	FUN_00014640
+0x14664	1502	ok	FUN_00014664
+0x1468c	1515	ok	FUN_0001468c
+0x146c0	1532	ok	FUN_000146c0
+0x146ea	1553	ok	FUN_000146ea
+0x146fe	1565	ok	FUN_000146fe
+0x14718	1577	ok	FUN_00014718
+0x1472e	1591	ok	FUN_0001472e
+0x1476c	1613	ok	FUN_0001476c
+0x1479a	1629	ok	FUN_0001479a
+0x147b4	1639	ok	FUN_000147b4
+0x147d2	1651	ok	FUN_000147d2
+0x147e8	1662	ok	QCoreApplication::sendEvent
+0x14814	1675	ok	FUN_00014814
+0x14894	1694	ok	FUN_00014894
+0x148b0	1703	ok	FUN_000148b0
+0x148c6	1715	ok	FUN_000148c6
+0x148ec	1726	ok	FUN_000148ec
+0x14954	1746	ok	FUN_00014954
+0x1496c	1758	ok	FUN_0001496c
+0x149a4	1769	ok	FUN_000149a4
+0x149b8	1777	ok	FUN_000149b8
+0x14a8c	1830	ok	FUN_00014a8c
+0x14b02	1865	ok	FUN_00014b02
+0x14b7a	1894	ok	FUN_00014b7a
+0x14bac	1912	ok	FUN_00014bac
+0x14c88	1952	ok	FUN_00014c88
+0x14d24	1981	ok	FUN_00014d24
+0x14dfc	2023	ok	FUN_00014dfc
+0x14e74	2052	ok	FUN_00014e74
+0x14f48	2091	ok	FUN_00014f48
+0x14f78	2102	ok	FUN_00014f78
+0x14f98	2110	ok	FUN_00014f98
+0x14fac	2118	ok	FUN_00014fac
+0x14fdc	2129	ok	FUN_00014fdc
+0x14ffc	2137	ok	FUN_00014ffc
+0x15010	2145	ok	FUN_00015010
+0x1503c	2159	ok	FUN_0001503c
+0x1506e	2175	ok	FUN_0001506e
+0x150b0	2189	ok	FUN_000150b0
+0x150c2	2197	ok	FUN_000150c2
+0x150dc	2205	ok	FUN_000150dc
+0x150ee	2213	ok	FUN_000150ee
+0x15118	2227	ok	FUN_00015118
+0x1512a	2235	ok	FUN_0001512a
+0x15154	2245	ok	FUN_00015154
+0x15190	2253	ok	FUN_00015190
+0x151c4	2266	ok	FUN_000151c4
+0x152cc	2324	ok	FUN_000152cc
+0x15308	2338	ok	FUN_00015308
+0x153b0	2381	ok	FUN_000153b0
+0x154e0	2442	ok	FUN_000154e0
+0x15528	2461	ok	FUN_00015528
+0x155be	2493	ok	FUN_000155be
+0x15634	2517	ok	FUN_00015634
+0x1565a	2533	ok	FUN_0001565a
+0x15670	2541	ok	FUN_00015670
+0x15704	2564	ok	FUN_00015704
+0x15754	2583	ok	FUN_00015754
+0x157ac	2605	ok	FUN_000157ac
+0x15808	2638	ok	FUN_00015808
+0x15920	2711	ok	FUN_00015920
+0x1599c	2747	ok	qt_plugin_query_metadata
+0x159f8	2753	ok	qt_plugin_instance
+0x15ac8	2782	ok	FUN_00015ac8
+0x15ae0	2790	ok	FUN_00015ae0
+0x15af2	2798	ok	FUN_00015af2
+0x15b0c	2813	ok	FUN_00015b0c
+0x15b26	2825	ok	FUN_00015b26
+0x15b32	2832	ok	FUN_00015b32
+0x15b9c	2870	ok	FUN_00015b9c
+0x15bf8	3004	ok	FUN_00015bf8
+0x15cac	3022	ok	FUN_00015cac
+0x15e34	3118	ok	FUN_00015e34
+0x15e6a	3141	ok	FUN_00015e6a
+0x15ed8	3159	ok	FUN_00015ed8
+0x15ef0	3172	ok	FUN_00015ef0
+0x15f18	3189	ok	FUN_00015f18
+0x15f30	3200	ok	FUN_00015f30
+0x15fb0	3219	ok	FUN_00015fb0
+0x1604c	3242	ok	FUN_0001604c
+0x16060	3251	ok	FUN_00016060
+0x160ec	3275	ok	FUN_000160ec
+0x16178	3300	ok	FUN_00016178
+0x16190	3309	ok	FUN_00016190
+0x161a8	3318	ok	FUN_000161a8
+0x161c4	3328	ok	FUN_000161c4
+0x16264	3352	ok	FUN_00016264
+0x16280	3366	ok	FUN_00016280
+0x16290	3373	ok	FUN_00016290
+0x162a0	3380	ok	FUN_000162a0
+0x162b0	3387	ok	FUN_000162b0
+0x162c0	3394	ok	FUN_000162c0
+0x162f0	3416	ok	FUN_000162f0
+0x16300	3423	ok	FUN_00016300
+0x16310	3430	ok	FUN_00016310
+0x16320	3437	ok	FUN_00016320
+0x16330	3444	ok	FUN_00016330
+0x16340	3451	ok	FUN_00016340
+0x16360	3465	ok	FUN_00016360
+0x16370	3472	ok	FUN_00016370
+0x16380	3479	ok	FUN_00016380
+0x16390	3486	ok	FUN_00016390
+0x163b8	3496	ok	FUN_000163b8
+0x163e0	3506	ok	FUN_000163e0
+0x16410	3518	ok	FUN_00016410
+0x16468	3532	ok	FUN_00016468
+0x16a28	3868	ok	FUN_00016a28
+0x16a88	3886	ok	FUN_00016a88
+0x16aa4	3896	ok	FUN_00016aa4
+0x16b44	3924	ok	FUN_00016b44
+0x16b5c	3933	ok	_DT_FINI
+0x2a000		external	<EXTERNAL>::QByteArray::startsWith
+0x2a004		external	<EXTERNAL>::QWindow::mapToGlobal
+0x2a008		external	<EXTERNAL>::QDBusAbstractInterface::isValid
+0x2a00c		external	<EXTERNAL>::QDBusArgument::QDBusArgument
+0x2a010		external	<EXTERNAL>::QColor::QColor
+0x2a014		external	<EXTERNAL>::QByteArray::trimmed
+0x2a018		external	<EXTERNAL>::QMetaObject::activate
+0x2a01c		external	<EXTERNAL>::QPlatformInputContext::QPlatformInputContext
+0x2a020		external	<EXTERNAL>::QPlatformInputContext::update
+0x2a024		external	<EXTERNAL>::QObject::eventFilter
+0x2a028		external	<EXTERNAL>::QObject::childEvent
+0x2a02c		external	<EXTERNAL>::QDBusArgument::operator>>
+0x2a030		external	<EXTERNAL>::QHashData::allocateNode
+0x2a034		external	<EXTERNAL>::QInputMethodEvent::setCommitString
+0x2a038		external	<EXTERNAL>::QDBusArgument::atEnd
+0x2a040		external	<EXTERNAL>::QDBusAbstractInterface::QDBusAbstractInterface
+0x2a044		external	<EXTERNAL>::QString::reallocData
+0x2a048		external	<EXTERNAL>::__aeabi_uidivmod
+0x2a04c		external	<EXTERNAL>::QPlatformInputContext::keyboardRect
+0x2a050		external	<EXTERNAL>::QPlatformInputContext::showInputPanel
+0x2a054		external	<EXTERNAL>::QDBusPendingCall::QDBusPendingCall
+0x2a058		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x2a060		external	<EXTERNAL>::QDBusConnection::~QDBusConnection
+0x2a064		external	<EXTERNAL>::QColor::QColor
+0x2a068		external	<EXTERNAL>::QDBusArgument::operator>>
+0x2a06c		external	<EXTERNAL>::QDBusConnection::connectToBus
+0x2a070		external	<EXTERNAL>::QObject::disconnectNotify
+0x2a078		external	<EXTERNAL>::QVariant::QVariant
+0x2a080		external	<EXTERNAL>::QDBusPendingCall::~QDBusPendingCall
+0x2a084		external	<EXTERNAL>::QDir::homePath
+0x2a088		external	<EXTERNAL>::QMessageLogger::warning
+0x2a08c		external	<EXTERNAL>::QDBusAbstractInterface::~QDBusAbstractInterface
+0x2a090		external	<EXTERNAL>::QString::fromLocal8Bit_helper
+0x2a094		external	<EXTERNAL>::QDBusPendingReplyData::QDBusPendingReplyData
+0x2a098		external	<EXTERNAL>::QTextFormat::~QTextFormat
+0x2a09c		external	<EXTERNAL>::QDBusArgument::endArray
+0x2a0a0		external	<EXTERNAL>::QVariant::~QVariant
+0x2a0a4		external	<EXTERNAL>::QDBusPendingCall::reply
+0x2a0a8		external	<EXTERNAL>::QFile::~QFile
+0x2a0ac		external	<EXTERNAL>::QDBusConnection::localMachineId
+0x2a0b0		external	<EXTERNAL>::QDBusAbstractInterface::qt_metacast
+0x2a0b4		external	<EXTERNAL>::QObject::customEvent
+0x2a0b8		external	<EXTERNAL>::operator.delete
+0x2a0bc		external	<EXTERNAL>::QPlatformInputContextPlugin::QPlatformInputContextPlugin
+0x2a0c0		external	<EXTERNAL>::QPlatformInputContext::isInputPanelVisible
+0x2a0c4		external	<EXTERNAL>::__aeabi_atexit
+0x2a0c8		external	<EXTERNAL>::QPlatformInputContext::qt_metacall
+0x2a0cc		external	<EXTERNAL>::QDBusMessage::~QDBusMessage
+0x2a0d0		external	<EXTERNAL>::QDBusAbstractInterface::qt_metacall
+0x2a0d4		external	<EXTERNAL>::QObject::timerEvent
+0x2a0d8		external	<EXTERNAL>::QArrayData::deallocate
+0x2a0dc		external	<EXTERNAL>::QHashData::rehash
+0x2a0e4		external	<EXTERNAL>::QTextCharFormat::QTextCharFormat
+0x2a0ec		external	<EXTERNAL>::QPlatformInputContext::filterEvent
+0x2a0f0		external	<EXTERNAL>::QDBusArgument::~QDBusArgument
+0x2a0f4		external	<EXTERNAL>::kill
+0x2a0f8		external	<EXTERNAL>::QBrush::operator.cast.to.QVariant
+0x2a0fc		external	<EXTERNAL>::QDBusConnection::isConnected
+0x2a100		external	<EXTERNAL>::QPlatformInputContext::hideInputPanel
+0x2a104		external	<EXTERNAL>::QVariant::convert
+0x2a108		external	<EXTERNAL>::QVariant::userType
+0x2a10c		external	<EXTERNAL>::QByteArray::startsWith
+0x2a110		external	<EXTERNAL>::QVariant::QVariant
+0x2a114		external	<EXTERNAL>::QDBusPendingReplyData::setMetaTypes
+0x2a118		external	<EXTERNAL>::QString::fromLatin1_helper
+0x2a11c		external	<EXTERNAL>::QDBusAbstractInterface::connectNotify
+0x2a120		external	<EXTERNAL>::QEvent::~QEvent
+0x2a124		external	<EXTERNAL>::QColor::operator.cast.to.QVariant
+0x2a128		external	<EXTERNAL>::QFileDevice::atEnd
+0x2a12c		external	<EXTERNAL>::QPlatformInputContext::commit
+0x2a130		external	<EXTERNAL>::QDBusArgument::endStructure
+0x2a134		external	<EXTERNAL>::QByteArray::mid
+0x2a138		external	<EXTERNAL>::QPlatformInputContext::locale
+0x2a140		external	<EXTERNAL>::QTextFormat::QTextFormat
+0x2a144		external	<EXTERNAL>::QPlatformInputContextPlugin::qt_metacall
+0x2a148		external	<EXTERNAL>::QDBusPendingReplyData::assign
+0x2a14c		external	<EXTERNAL>::QPlatformInputContext::reset
+0x2a150		external	<EXTERNAL>::QDBusArgument::beginStructure
+0x2a154		external	<EXTERNAL>::QTextCharFormat::setUnderlineStyle
+0x2a15c		external	<EXTERNAL>::__cxa_guard_acquire
+0x2a160		external	<EXTERNAL>::QDBusPendingReplyData::~QDBusPendingReplyData
+0x2a164		external	<EXTERNAL>::QPlatformInputContextPlugin::~QPlatformInputContextPlugin
+0x2a168		external	<EXTERNAL>::QGuiApplication::focusWindow
+0x2a16c		external	<EXTERNAL>::QFile::QFile
+0x2a170		external	<EXTERNAL>::QString::append
+0x2a174		external	<EXTERNAL>::QDBusArgument::beginMap
+0x2a17c		external	<EXTERNAL>::QString::operator=
+0x2a180		external	<EXTERNAL>::operator.new
+0x2a184		external	<EXTERNAL>::QListData::dispose
+0x2a188		external	<EXTERNAL>::QHashData::free_helper
+0x2a18c		external	<EXTERNAL>::qDBusReplyFill
+0x2a194		external	<EXTERNAL>::QByteArray::indexOf
+0x2a198		external	<EXTERNAL>::QTextFormat::~QTextFormat
+0x2a19c		external	<EXTERNAL>::QVariant::constData
+0x2a1a0		external	<EXTERNAL>::QObject::connect
+0x2a1a4		external	<EXTERNAL>::QBrush::~QBrush
+0x2a1a8		external	<EXTERNAL>::QString::compare
+0x2a1b0		external	<EXTERNAL>::qHash
+0x2a1b4		external	<EXTERNAL>::QDBusArgument::QDBusArgument
+0x2a1b8		external	<EXTERNAL>::QPlatformInputContext::isAnimating
+0x2a1c0		external	<EXTERNAL>::QPlatformInputContext::~QPlatformInputContext
+0x2a1c4		external	<EXTERNAL>::__cxa_guard_release
+0x2a1c8		external	<EXTERNAL>::strlen
+0x2a1cc		external	<EXTERNAL>::QDBusArgument::endMap
+0x2a1d0		external	<EXTERNAL>::QIODevice::readLine
+0x2a1d4		external	<EXTERNAL>::QArrayData::allocate
+0x2a1d8		external	<EXTERNAL>::QDBusArgument::beginArray
+0x2a1dc		external	<EXTERNAL>::QDBusArgument::endMapEntry
+0x2a1e0		external	<EXTERNAL>::QPlatformInputContext::inputDirection
+0x2a1e4		external	<EXTERNAL>::QDBusArgument::beginMapEntry
+0x2a1e8		external	<EXTERNAL>::QInputMethodEvent::QInputMethodEvent
+0x2a1ec		external	<EXTERNAL>::QMetaObject::normalizedType
+0x2a1f0		external	<EXTERNAL>::QMetaType::registerNormalizedType
+0x2a1f4		external	<EXTERNAL>::strcmp
+0x2a1f8		external	<EXTERNAL>::QDBusPendingCall::waitForFinished
+0x2a1fc		external	<EXTERNAL>::QVariant::QVariant
+0x2a200		external	<EXTERNAL>::QBrush::QBrush
+0x2a204		external	<EXTERNAL>::QInputMethod::cursorRectangle
+0x2a208		external	<EXTERNAL>::QGuiApplication::focusObject
+0x2a20c		external	<EXTERNAL>::QTextFormat::operator.cast.to.QVariant
+0x2a210		external	<EXTERNAL>::QPlatformInputContext::inputMethodAccepted
+0x2a214		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2a218		external	<EXTERNAL>::QInputMethodEvent::QInputMethodEvent
+0x2a21c		external	<EXTERNAL>::QCoreApplication::notifyInternal
+0x2a220		external	<EXTERNAL>::QPlatformInputContext::qt_metacast
+0x2a224		external	<EXTERNAL>::QDBusError::QDBusError
+0x2a22c		external	<EXTERNAL>::QObject::connectNotify
+0x2a230		external	<EXTERNAL>::QObject::event
+0x2a234		external	<EXTERNAL>::QDBusError::isValid
+0x2a238		external	<EXTERNAL>::QByteArray::QByteArray
+0x2a23c		external	<EXTERNAL>::QDBusAbstractInterface::disconnectNotify
+0x2a240		external	<EXTERNAL>::QListData::detach_grow
+0x2a244		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x2a248		external	<EXTERNAL>::QListData::append
+0x2a24c		external	<EXTERNAL>::QGuiApplication::inputMethod
+0x2a250		external	<EXTERNAL>::operator==
+0x2a254		external	<EXTERNAL>::QByteArray::toInt
+0x2a258		external	<EXTERNAL>::getenv
+0x2a25c		external	<EXTERNAL>::__gmon_start__
+0x2a260		external	<EXTERNAL>::QDBusArgument::operator>>
+0x2a264		external	<EXTERNAL>::QByteArray::left
+0x2a268		external	<EXTERNAL>::QHashData::detach_helper
+0x2a26c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2a270		external	<EXTERNAL>::QDBusArgument::operator=
+0x2a274		external	<EXTERNAL>::__cxa_finalize
+0x2a278		external	<EXTERNAL>::QFile::open
+0x2a27c		external	<EXTERNAL>::QTextFormat::setProperty
+0x2a280		external	<EXTERNAL>::QDBusAbstractInterface::asyncCallWithArgumentList
+0x2a284		external	<EXTERNAL>::QPlatformInputContextPlugin::qt_metacast
+0x2a288		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef

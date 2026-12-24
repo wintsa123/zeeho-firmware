@@ -1,0 +1,34 @@
+address	line	status	symbol
+0x10630	1	ok	_DT_INIT
+0x1065c	8	ok	<EXTERNAL>::__android_log_print
+0x10668	15	ok	<EXTERNAL>::ioctl
+0x10674	24	ok	<EXTERNAL>::open64
+0x10680	33	ok	<EXTERNAL>::close
+0x1068c	42	ok	<EXTERNAL>::__cxa_finalize
+0x10698	49	ok	entry
+0x106bc	56	ok	FUN_000106bc
+0x106e8	62	ok	FUN_000106e8
+0x1071c	68	ok	_FINI_0
+0x1075c	79	ok	_INIT_0
+0x10760	85	ok	rttrack_dump_header
+0x107d0	108	ok	rttrack_dump_module
+0x10844	135	ok	rttrack_dump_allparam
+0x108b8	162	ok	rttrack_dump_parambyidx
+0x1094c	202	ok	rttrack_set_paramvalue_ll
+0x109e8	246	ok	rttrack_set_paramvalue_int
+0x10a80	287	ok	rttrack_set_paramvalue_str
+0x10b18	328	ok	rttrack_set_paramname_str
+0x10bb4	369	ok	rttrack_set_param_ll
+0x10c58	415	ok	rttrack_set_param_int
+0x10cf8	458	ok	rttrack_set_param_str
+0x10d98	501	ok	rttrack_req_trackidx
+0x10e28	533	ok	rttrack_init_module
+0x10ec0	568	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x23004		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23008		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2300c		external	<EXTERNAL>::__android_log_print
+0x23010		external	<EXTERNAL>::ioctl
+0x23014		external	<EXTERNAL>::open64
+0x23018		external	<EXTERNAL>::close
+0x2301c		external	<EXTERNAL>::__cxa_finalize

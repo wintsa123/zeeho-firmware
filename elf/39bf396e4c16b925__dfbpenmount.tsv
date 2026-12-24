@@ -1,0 +1,53 @@
+address	line	status	symbol
+0x107bc	1	ok	_DT_INIT
+0x107dc	8	ok	<EXTERNAL>::open
+0x107e8	17	ok	<EXTERNAL>::abort
+0x107f4	24	ok	<EXTERNAL>::__libc_start_main
+0x10800	31	ok	<EXTERNAL>::getenv
+0x1080c	40	ok	<EXTERNAL>::strchr
+0x10828	49	ok	<EXTERNAL>::memset
+0x10834	58	ok	<EXTERNAL>::read
+0x10840	67	ok	<EXTERNAL>::DirectFBCreate
+0x1084c	74	ok	<EXTERNAL>::DirectFBError
+0x10858	81	ok	<EXTERNAL>::strcpy
+0x10864	90	ok	<EXTERNAL>::printf
+0x10870	99	ok	<EXTERNAL>::strstr
+0x1087c	108	ok	<EXTERNAL>::close
+0x10888	117	ok	<EXTERNAL>::__monstartup
+0x10894	124	ok	<EXTERNAL>::puts
+0x108a0	133	ok	<EXTERNAL>::nanosleep
+0x108ac	142	ok	<EXTERNAL>::DirectFBInit
+0x108b8	149	ok	<EXTERNAL>::sprintf
+0x108c4	158	ok	<EXTERNAL>::__gnu_mcount_nc
+0x108d0	165	ok	FUN_000108d0
+0x10d60	383	ok	_INIT_1
+0x10d70	389	ok	entry
+0x10db8	401	ok	__gmon_start__
+0x10df8	413	ok	FUN_00010df8
+0x10e1c	425	ok	FUN_00010e1c
+0x10e40	431	ok	FUN_00010e40
+0x10e6c	437	ok	_FINI_0
+0x10e84	447	ok	_INIT_0
+0x10e88	453	ok	FUN_00010e88
+0x10ee8	470	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::_mcleanup
+0x2300c		external	<EXTERNAL>::strcpy
+0x23010		external	<EXTERNAL>::open
+0x23014		external	<EXTERNAL>::strchr
+0x23018		external	<EXTERNAL>::memset
+0x2301c		external	<EXTERNAL>::__cxa_atexit
+0x23020		external	<EXTERNAL>::abort
+0x23024		external	<EXTERNAL>::__monstartup
+0x23028		external	<EXTERNAL>::strstr
+0x2302c		external	<EXTERNAL>::__libc_start_main
+0x23030		external	<EXTERNAL>::DirectFBCreate
+0x23034		external	<EXTERNAL>::puts
+0x23038		external	<EXTERNAL>::close
+0x2303c		external	<EXTERNAL>::getenv
+0x23040		external	<EXTERNAL>::DirectFBInit
+0x23044		external	<EXTERNAL>::read
+0x23048		external	<EXTERNAL>::DirectFBError
+0x2304c		external	<EXTERNAL>::printf
+0x23050		external	<EXTERNAL>::sprintf
+0x23054		external	<EXTERNAL>::nanosleep
+0x23058		external	<EXTERNAL>::__gnu_mcount_nc

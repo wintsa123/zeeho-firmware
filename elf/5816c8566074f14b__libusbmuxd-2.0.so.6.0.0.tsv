@@ -1,0 +1,245 @@
+address	line	status	symbol
+0x11724	1	ok	_DT_INIT
+0x11744	8	ok	<EXTERNAL>::pthread_mutex_unlock
+0x11748	17	ok	<EXTERNAL>::pthread_mutex_unlock
+0x11754	26	ok	<EXTERNAL>::calloc
+0x11760	35	ok	<EXTERNAL>::plist_array_get_size
+0x1176c	42	ok	usbmuxd_recv_timeout
+0x11778	49	ok	<EXTERNAL>::__pthread_register_cancel
+0x11784	56	ok	<EXTERNAL>::plist_dict_set_item
+0x11790	63	ok	<EXTERNAL>::strcmp
+0x1179c	72	ok	<EXTERNAL>::__cxa_finalize
+0x117a8	79	ok	<EXTERNAL>::strtol
+0x117b4	88	ok	<EXTERNAL>::setsockopt
+0x117c0	97	ok	<EXTERNAL>::getifaddrs
+0x117cc	104	ok	<EXTERNAL>::read
+0x117e8	113	ok	<EXTERNAL>::fflush
+0x117f4	122	ok	<EXTERNAL>::memmove
+0x11800	131	ok	<EXTERNAL>::free
+0x1180c	138	ok	<EXTERNAL>::gai_strerror
+0x11818	147	ok	<EXTERNAL>::pthread_mutex_lock
+0x1181c	156	ok	<EXTERNAL>::pthread_mutex_lock
+0x11838	165	ok	<EXTERNAL>::memcpy
+0x11844	174	ok	usbmuxd_device_list_free
+0x11870	181	ok	<EXTERNAL>::memcmp
+0x1187c	190	ok	<EXTERNAL>::select
+0x11888	199	ok	<EXTERNAL>::sleep
+0x11894	208	ok	<EXTERNAL>::freeifaddrs
+0x118a0	215	ok	<EXTERNAL>::strdup
+0x118ac	224	ok	<EXTERNAL>::unlink
+0x118b8	233	ok	<EXTERNAL>::plist_dict_get_item
+0x118c4	240	ok	<EXTERNAL>::realloc
+0x118d0	249	ok	<EXTERNAL>::strcasecmp
+0x118dc	258	ok	<EXTERNAL>::plist_from_xml
+0x118e8	265	ok	<EXTERNAL>::perror
+0x118f4	272	ok	<EXTERNAL>::__xstat
+0x11900	281	ok	<EXTERNAL>::accept
+0x1190c	290	ok	<EXTERNAL>::fwrite
+0x11918	299	ok	<EXTERNAL>::getsockopt
+0x11924	308	ok	usbmuxd_events_unsubscribe
+0x11930	315	ok	<EXTERNAL>::plist_get_string_val
+0x1194c	322	ok	<EXTERNAL>::getenv
+0x11958	331	ok	<EXTERNAL>::malloc
+0x11964	340	ok	<EXTERNAL>::strerror
+0x11970	349	ok	<EXTERNAL>::pthread_once
+0x11974	358	ok	<EXTERNAL>::pthread_once
+0x1198c	367	ok	<EXTERNAL>::plist_free
+0x11998	374	ok	<EXTERNAL>::pselect
+0x119a4	384	ok	<EXTERNAL>::plist_get_data_val
+0x119b0	391	ok	<EXTERNAL>::strlen
+0x119bc	400	ok	<EXTERNAL>::inotify_init
+0x119c8	409	ok	<EXTERNAL>::fprintf
+0x119d4	418	ok	<EXTERNAL>::inotify_add_watch
+0x119e0	427	ok	<EXTERNAL>::__errno_location
+0x119ec	436	ok	<EXTERNAL>::bind
+0x119f8	445	ok	<EXTERNAL>::fcntl
+0x11a04	454	ok	<EXTERNAL>::memset
+0x11a10	463	ok	<EXTERNAL>::__pthread_unregister_cancel
+0x11a1c	470	ok	<EXTERNAL>::strncpy
+0x11a28	479	ok	<EXTERNAL>::pthread_cancel
+0x11a2c	488	ok	<EXTERNAL>::pthread_cancel
+0x11a38	497	ok	<EXTERNAL>::plist_copy
+0x11a44	504	ok	<EXTERNAL>::stpncpy
+0x11a50	513	ok	<EXTERNAL>::__pthread_unwind_next
+0x11a5c	520	ok	<EXTERNAL>::pthread_kill
+0x11a68	529	ok	usbmuxd_get_device_list
+0x11a74	536	ok	<EXTERNAL>::shutdown
+0x11a78	545	ok	<EXTERNAL>::shutdown
+0x11a84	554	ok	<EXTERNAL>::strrchr
+0x11a90	563	ok	<EXTERNAL>::listen
+0x11a9c	572	ok	<EXTERNAL>::plist_new_data
+0x11aa8	579	ok	<EXTERNAL>::plist_get_uint_val
+0x11ac4	586	ok	<EXTERNAL>::__sigsetjmp
+0x11ad0	593	ok	<EXTERNAL>::plist_get_node_type
+0x11ae0	600	ok	<EXTERNAL>::sprintf
+0x11aec	609	ok	<EXTERNAL>::plist_new_uint
+0x11af8	616	ok	<EXTERNAL>::plist_array_get_item
+0x11b14	623	ok	<EXTERNAL>::plist_new_string
+0x11b20	630	ok	<EXTERNAL>::freeaddrinfo
+0x11b2c	637	ok	<EXTERNAL>::getaddrinfo
+0x11b38	646	ok	<EXTERNAL>::inet_ntop
+0x11b44	655	ok	<EXTERNAL>::socket
+0x11b50	664	ok	<EXTERNAL>::inotify_rm_watch
+0x11b5c	673	ok	<EXTERNAL>::strncmp
+0x11b68	682	ok	<EXTERNAL>::recv
+0x11b74	691	ok	<EXTERNAL>::close
+0x11b78	700	ok	<EXTERNAL>::close
+0x11b94	709	ok	<EXTERNAL>::connect
+0x11ba0	718	ok	<EXTERNAL>::plist_to_xml
+0x11bac	725	ok	<EXTERNAL>::__assert_fail
+0x11bb8	732	ok	<EXTERNAL>::plist_new_dict
+0x11bc4	739	ok	entry
+0x11be8	746	ok	FUN_00011be8
+0x11c14	752	ok	FUN_00011c14
+0x11c48	758	ok	_FINI_0
+0x11c88	769	ok	_INIT_0
+0x11c8c	775	ok	FUN_00011c8c
+0x11ce0	800	ok	FUN_00011ce0
+0x11dc0	852	ok	FUN_00011dc0
+0x11f94	947	ok	FUN_00011f94
+0x12038	970	ok	FUN_00012038
+0x12134	1019	ok	FUN_00012134
+0x1216c	1034	ok	FUN_0001216c
+0x12194	1042	ok	FUN_00012194
+0x12210	1066	ok	FUN_00012210
+0x12278	1091	ok	FUN_00012278
+0x122c8	1107	ok	FUN_000122c8
+0x12318	1129	ok	FUN_00012318
+0x125c8	1242	ok	FUN_000125c8
+0x12b0c	1500	ok	FUN_00012b0c
+0x12c58	1564	ok	FUN_00012c58
+0x13200	1882	ok	usbmuxd_events_subscribe
+0x1337c	1945	ok	usbmuxd_events_unsubscribe
+0x1346c	1998	ok	usbmuxd_subscribe
+0x134a4	2068	ok	usbmuxd_unsubscribe
+0x134bc	2076	ok	usbmuxd_get_device_list
+0x13898	2242	ok	usbmuxd_device_list_free
+0x138ac	2252	ok	usbmuxd_get_device_by_udid
+0x13950	2312	ok	usbmuxd_get_device
+0x13a68	2408	ok	usbmuxd_activate
+0x13bd8	2465	ok	usbmuxd_deactivate
+0x13d50	2524	ok	usbmuxd_connect
+0x13fa0	2621	ok	usbmuxd_disconnect
+0x13fa4	2630	ok	usbmuxd_send
+0x14070	2679	ok	usbmuxd_recv_timeout
+0x14090	2698	ok	usbmuxd_recv
+0x140a4	2705	ok	usbmuxd_read_buid
+0x141fc	2774	ok	usbmuxd_read_pair_record
+0x14384	2855	ok	usbmuxd_save_pair_record_with_device_id
+0x14504	2923	ok	usbmuxd_save_pair_record
+0x14510	2930	ok	usbmuxd_delete_pair_record
+0x14654	2986	ok	usbmuxd_config_pair_record
+0x147dc	3047	ok	libusbmuxd_set_use_inotify
+0x147e8	3054	ok	libusbmuxd_set_debug_level
+0x1492c	3062	ok	FUN_0001492c
+0x14b5c	3156	ok	FUN_00014b5c
+0x14ff0	3234	ok	FUN_00014ff0
+0x15254	3354	ok	FUN_00015254
+0x15440	3440	ok	FUN_00015440
+0x15458	3451	ok	<EXTERNAL>::shutdown
+0x1545c	3460	ok	<EXTERNAL>::close
+0x15460	3469	ok	FUN_00015460
+0x154e0	3495	ok	FUN_000154e0
+0x154f4	3502	ok	FUN_000154f4
+0x15508	3509	ok	FUN_00015508
+0x15534	3522	ok	FUN_00015534
+0x15544	3529	ok	FUN_00015544
+0x15548	3535	ok	FUN_00015548
+0x15550	3542	ok	FUN_00015550
+0x15560	3551	ok	<EXTERNAL>::pthread_cancel
+0x15570	3560	ok	<EXTERNAL>::pthread_mutex_lock
+0x15574	3569	ok	<EXTERNAL>::pthread_mutex_unlock
+0x15578	3578	ok	<EXTERNAL>::pthread_once
+0x1557c	3587	ok	FUN_0001557c
+0x155c0	3610	ok	FUN_000155c0
+0x155d4	3619	ok	FUN_000155d4
+0x1564c	3661	ok	FUN_0001564c
+0x156ac	3686	ok	FUN_000156ac
+0x156cc	3708	ok	_DT_FINI
+0x28000		external	<EXTERNAL>::pthread_mutex_unlock
+0x28004		external	<EXTERNAL>::calloc
+0x28008		external	<EXTERNAL>::plist_array_get_size
+0x28010		external	<EXTERNAL>::__pthread_register_cancel
+0x28014		external	<EXTERNAL>::plist_dict_set_item
+0x28018		external	<EXTERNAL>::strcmp
+0x2801c		external	<EXTERNAL>::__cxa_finalize
+0x28020		external	<EXTERNAL>::strtol
+0x28024		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x28028		external	<EXTERNAL>::setsockopt
+0x2802c		external	<EXTERNAL>::getifaddrs
+0x28030		external	<EXTERNAL>::read
+0x28034		external	<EXTERNAL>::pthread_mutex_destroy
+0x28038		external	<EXTERNAL>::fflush
+0x2803c		external	<EXTERNAL>::memmove
+0x28040		external	<EXTERNAL>::free
+0x28044		external	<EXTERNAL>::gai_strerror
+0x28048		external	<EXTERNAL>::pthread_mutex_lock
+0x2804c		external	<EXTERNAL>::pthread_detach
+0x28050		external	<EXTERNAL>::memcpy
+0x28054		external	<EXTERNAL>::pthread_mutex_init
+0x28058		external	<EXTERNAL>::memcmp
+0x2805c		external	<EXTERNAL>::select
+0x28060		external	<EXTERNAL>::sleep
+0x28064		external	<EXTERNAL>::freeifaddrs
+0x28068		external	<EXTERNAL>::strdup
+0x2806c		external	<EXTERNAL>::unlink
+0x28070		external	<EXTERNAL>::plist_dict_get_item
+0x28074		external	<EXTERNAL>::realloc
+0x28078		external	<EXTERNAL>::strcasecmp
+0x2807c		external	<EXTERNAL>::plist_from_xml
+0x28080		external	<EXTERNAL>::perror
+0x28084		external	<EXTERNAL>::__xstat
+0x28088		external	<EXTERNAL>::accept
+0x28090		external	<EXTERNAL>::fwrite
+0x28094		external	<EXTERNAL>::getsockopt
+0x28098		external	<EXTERNAL>::plist_get_string_val
+0x2809c		external	<EXTERNAL>::pthread_create
+0x280a0		external	<EXTERNAL>::getenv
+0x280a4		external	<EXTERNAL>::malloc
+0x280a8		external	<EXTERNAL>::strerror
+0x280ac		external	<EXTERNAL>::pthread_once
+0x280b0		external	<EXTERNAL>::__gmon_start__
+0x280b4		external	<EXTERNAL>::plist_free
+0x280b8		external	<EXTERNAL>::pselect
+0x280bc		external	<EXTERNAL>::plist_get_data_val
+0x280c0		external	<EXTERNAL>::strlen
+0x280c4		external	<EXTERNAL>::inotify_init
+0x280c8		external	<EXTERNAL>::fprintf
+0x280cc		external	<EXTERNAL>::inotify_add_watch
+0x280d0		external	<EXTERNAL>::__errno_location
+0x280d4		external	<EXTERNAL>::bind
+0x280d8		external	<EXTERNAL>::fcntl
+0x280dc		external	<EXTERNAL>::memset
+0x280e0		external	<EXTERNAL>::__pthread_unregister_cancel
+0x280e4		external	<EXTERNAL>::strncpy
+0x280e8		external	<EXTERNAL>::pthread_cancel
+0x280ec		external	<EXTERNAL>::plist_copy
+0x280f0		external	<EXTERNAL>::stpncpy
+0x280f4		external	<EXTERNAL>::__pthread_unwind_next
+0x280f8		external	<EXTERNAL>::pthread_kill
+0x280fc		external	<EXTERNAL>::shutdown
+0x28100		external	<EXTERNAL>::strrchr
+0x28104		external	<EXTERNAL>::listen
+0x28108		external	<EXTERNAL>::plist_new_data
+0x2810c		external	<EXTERNAL>::plist_get_uint_val
+0x28110		external	<EXTERNAL>::pthread_join
+0x28114		external	<EXTERNAL>::__sigsetjmp
+0x28118		external	<EXTERNAL>::plist_get_node_type
+0x2811c		external	<EXTERNAL>::sprintf
+0x28120		external	<EXTERNAL>::plist_new_uint
+0x28124		external	<EXTERNAL>::plist_array_get_item
+0x28128		external	<EXTERNAL>::plist_new_string
+0x2812c		external	<EXTERNAL>::freeaddrinfo
+0x28130		external	<EXTERNAL>::getaddrinfo
+0x28134		external	<EXTERNAL>::inet_ntop
+0x28138		external	<EXTERNAL>::socket
+0x28140		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x28144		external	<EXTERNAL>::inotify_rm_watch
+0x28148		external	<EXTERNAL>::strncmp
+0x2814c		external	<EXTERNAL>::recv
+0x28150		external	<EXTERNAL>::close
+0x28154		external	<EXTERNAL>::send
+0x28158		external	<EXTERNAL>::connect
+0x2815c		external	<EXTERNAL>::plist_to_xml
+0x28160		external	<EXTERNAL>::__assert_fail
+0x28164		external	<EXTERNAL>::plist_new_dict

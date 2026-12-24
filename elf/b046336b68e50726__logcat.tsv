@@ -1,0 +1,114 @@
+address	line	status	symbol
+0x10d44	1	ok	_DT_INIT
+0x10d64	8	ok	<EXTERNAL>::android_log_formatFromString
+0x10d70	15	ok	<EXTERNAL>::strerror
+0x10d7c	24	ok	<EXTERNAL>::android_log_addFilterRule
+0x10d88	31	ok	<EXTERNAL>::android_log_setPrintFormat
+0x10d94	38	ok	<EXTERNAL>::abort
+0x10da0	45	ok	<EXTERNAL>::android_log_processBinaryLogBuffer
+0x10dac	52	ok	<EXTERNAL>::__libc_start_main
+0x10dc4	59	ok	<EXTERNAL>::rename
+0x10dd0	68	ok	<EXTERNAL>::getenv
+0x10ddc	77	ok	<EXTERNAL>::android_log_shouldPrintLine
+0x10de8	84	ok	<EXTERNAL>::android_log_printLogLine
+0x10df4	91	ok	<EXTERNAL>::android_log_processLogBuffer
+0x10e00	98	ok	<EXTERNAL>::perror
+0x10e1c	105	ok	<EXTERNAL>::free
+0x10e28	112	ok	<EXTERNAL>::read
+0x10e34	121	ok	<EXTERNAL>::android_openEventTagMap
+0x10e40	128	ok	<EXTERNAL>::write
+0x10e4c	137	ok	<EXTERNAL>::access
+0x10e58	146	ok	<EXTERNAL>::ioctl
+0x10e64	155	ok	<EXTERNAL>::android_log_format_new
+0x10e70	162	ok	<EXTERNAL>::android_log_addFilterString
+0x10e7c	169	ok	<EXTERNAL>::strlen
+0x10e88	178	ok	<EXTERNAL>::getopt
+0x10e94	187	ok	<EXTERNAL>::strcpy
+0x10ea0	196	ok	<EXTERNAL>::printf
+0x10eac	205	ok	<EXTERNAL>::open64
+0x10eb8	214	ok	<EXTERNAL>::atoi
+0x10ec4	223	ok	<EXTERNAL>::asprintf
+0x10ed0	232	ok	<EXTERNAL>::strstr
+0x10edc	241	ok	<EXTERNAL>::select
+0x10ee8	250	ok	<EXTERNAL>::close
+0x10ef4	259	ok	<EXTERNAL>::fprintf
+0x10f00	268	ok	<EXTERNAL>::strdup
+0x10f0c	277	ok	<EXTERNAL>::malloc
+0x10f18	286	ok	<EXTERNAL>::strcat
+0x10f24	295	ok	<EXTERNAL>::dup2
+0x10f30	304	ok	<EXTERNAL>::snprintf
+0x10f40	313	ok	<EXTERNAL>::operator.delete
+0x10f4c	320	ok	<EXTERNAL>::logprint_run_tests
+0x10f58	327	ok	<EXTERNAL>::operator.new
+0x10f64	336	ok	<EXTERNAL>::strpbrk
+0x10f70	345	ok	<EXTERNAL>::strcmp
+0x10f7c	354	ok	<EXTERNAL>::exit
+0x10f88	361	ok	<EXTERNAL>::__errno_location
+0x10f98	370	ok	<EXTERNAL>::fputs
+0x10fa4	379	ok	FUN_00010fa4
+0x118cc	847	ok	entry
+0x118fc	858	ok	FUN_000118fc
+0x11920	865	ok	FUN_00011920
+0x11944	871	ok	FUN_00011944
+0x11970	877	ok	_FINI_0
+0x11988	887	ok	_INIT_0
+0x1198c	893	ok	FUN_0001198c
+0x119b8	922	ok	FUN_000119b8
+0x119fc	933	ok	FUN_000119fc
+0x11a20	952	ok	FUN_00011a20
+0x11a94	973	ok	FUN_00011a94
+0x11ab4	985	ok	FUN_00011ab4
+0x11c4c	1065	ok	FUN_00011c4c
+0x11c78	1083	ok	FUN_00011c78
+0x11ca8	1097	ok	FUN_00011ca8
+0x11cec	1114	ok	FUN_00011cec
+0x11cf8	1121	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x24004		external	<EXTERNAL>::__gmon_start__
+0x2401c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x24020		external	<EXTERNAL>::malloc
+0x24024		external	<EXTERNAL>::android_log_setPrintFormat
+0x24028		external	<EXTERNAL>::strpbrk
+0x2402c		external	<EXTERNAL>::android_log_printLogLine
+0x24030		external	<EXTERNAL>::__errno_location
+0x24034		external	<EXTERNAL>::fputs
+0x24038		external	<EXTERNAL>::strcat
+0x2403c		external	<EXTERNAL>::operator.new
+0x24040		external	<EXTERNAL>::free
+0x24044		external	<EXTERNAL>::printf
+0x24048		external	<EXTERNAL>::read
+0x2404c		external	<EXTERNAL>::__libc_start_main
+0x24050		external	<EXTERNAL>::__fxstat64
+0x24054		external	<EXTERNAL>::android_log_addFilterString
+0x24058		external	<EXTERNAL>::perror
+0x2405c		external	<EXTERNAL>::strdup
+0x24060		external	<EXTERNAL>::open64
+0x24064		external	<EXTERNAL>::fprintf
+0x24068		external	<EXTERNAL>::abort
+0x2406c		external	<EXTERNAL>::rename
+0x24070		external	<EXTERNAL>::select
+0x24074		external	<EXTERNAL>::close
+0x24078		external	<EXTERNAL>::dup2
+0x2407c		external	<EXTERNAL>::strlen
+0x24080		external	<EXTERNAL>::android_log_addFilterRule
+0x24084		external	<EXTERNAL>::strerror
+0x24088		external	<EXTERNAL>::exit
+0x2408c		external	<EXTERNAL>::asprintf
+0x24090		external	<EXTERNAL>::operator.delete
+0x24094		external	<EXTERNAL>::android_log_format_new
+0x24098		external	<EXTERNAL>::android_log_processLogBuffer
+0x2409c		external	<EXTERNAL>::ioctl
+0x240a0		external	<EXTERNAL>::strcpy
+0x240a4		external	<EXTERNAL>::android_log_formatFromString
+0x240a8		external	<EXTERNAL>::getenv
+0x240ac		external	<EXTERNAL>::write
+0x240b0		external	<EXTERNAL>::access
+0x240b4		external	<EXTERNAL>::strcmp
+0x240b8		external	<EXTERNAL>::getopt
+0x240bc		external	<EXTERNAL>::atoi
+0x240c0		external	<EXTERNAL>::android_openEventTagMap
+0x240c4		external	<EXTERNAL>::android_log_processBinaryLogBuffer
+0x240c8		external	<EXTERNAL>::android_log_shouldPrintLine
+0x240cc		external	<EXTERNAL>::strstr
+0x240d0		external	<EXTERNAL>::snprintf
+0x240d4		external	<EXTERNAL>::logprint_run_tests

@@ -1,0 +1,149 @@
+address	line	status	symbol
+0x12d14	1	ok	_DT_INIT
+0x12d34	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x12d40	15	ok	<EXTERNAL>::android::String8::setTo
+0x12d4c	22	ok	<EXTERNAL>::android::String8::~String8
+0x12d58	29	ok	sp_volume::SPVolumeImpl::~SPVolumeImpl
+0x12d64	36	ok	<EXTERNAL>::memcmp
+0x12d70	45	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x12d7c	52	ok	<EXTERNAL>::android::String8::String8
+0x12d94	59	ok	sp_volume::SPVolumeImpl::SPVolumeImpl
+0x12da0	66	ok	android::sp<volume::VolumeManager>::~sp
+0x12dac	73	ok	sp_volume::SPVolumeManagerCallbackWapper::~SPVolumeManagerCallbackWapper
+0x12db8	82	ok	android::sp<volume::VolumeItf>::~sp
+0x12dc4	89	ok	<EXTERNAL>::__assert_fail
+0x12dd0	96	ok	sp_volume::SPVolumeManagerCallback::~SPVolumeManagerCallback
+0x12ddc	104	ok	sp_volume::SPVolumeManagerImpl::~SPVolumeManagerImpl
+0x12dec	111	ok	<EXTERNAL>::__android_log_print
+0x12dfc	118	ok	sp_volume::SPVolumeManagerCallbackWapper::setCB
+0x12e08	127	ok	<EXTERNAL>::__gxx_personality_v0
+0x12e18	134	ok	<EXTERNAL>::pthread_mutex_unlock
+0x12e24	143	ok	<EXTERNAL>::pthread_mutex_lock
+0x12e30	152	ok	<EXTERNAL>::volume::VolumeManager::VolumeManager
+0x12e3c	159	ok	<EXTERNAL>::strlen
+0x12e48	168	ok	sp_volume::SPVolumeManagerImpl::SPVolumeManagerImpl
+0x12e54	175	ok	<EXTERNAL>::android::RefBase::decStrong
+0x12e60	182	ok	<EXTERNAL>::__cxa_end_cleanup
+0x12e6c	189	ok	<EXTERNAL>::pthread_mutex_destroy
+0x12e78	198	ok	sp_volume::SPVolumeManagerCallbackWapper::SPVolumeManagerCallbackWapper
+0x12e84	207	ok	android::sp<volume::VolumeManager>::operator=
+0x12e90	216	ok	<EXTERNAL>::pthread_mutex_init
+0x12e9c	225	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x12ea8	232	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x12eb4	239	ok	<EXTERNAL>::android::RefBase::RefBase
+0x12ec0	246	ok	std::operator==
+0x12ecc	253	ok	<EXTERNAL>::__dynamic_cast
+0x12ed8	260	ok	<EXTERNAL>::std::__throw_logic_error
+0x12ee4	267	ok	android::sp<sp_volume::SPVolumeManagerCallbackWapper>::~sp
+0x12ef0	276	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x12efc	283	ok	android::sp<volume::VolumeManagerNotifierItf>::~sp
+0x12f08	291	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x12f18	298	ok	<EXTERNAL>::operator.delete
+0x12f24	305	ok	sp_volume::SPVolumeManagerImpl::checkVersion
+0x12f30	313	ok	<EXTERNAL>::operator.new
+0x12f3c	322	ok	<EXTERNAL>::__cxa_finalize
+0x12f48	329	ok	entry
+0x12f6c	336	ok	FUN_00012f6c
+0x12f98	342	ok	FUN_00012f98
+0x12fcc	348	ok	_FINI_0
+0x1300c	359	ok	_INIT_0
+0x13010	365	ok	sp_volume::SPVolumeManagerImpl::startup
+0x13018	374	ok	sp_volume::SPVolumeManagerImpl::startup
+0x1302a	381	ok	sp_volume::SPVolumeManagerImpl::shutdown
+0x13032	390	ok	sp_volume::SPVolumeManagerImpl::shutdown
+0x13044	397	ok	sp_volume::SPVolumeManagerImpl::getVolumeCount
+0x1304c	406	ok	sp_volume::SPVolumeManagerImpl::getVolumeCount
+0x1305e	413	ok	sp_volume::SPVolumeManagerImpl::setConfigFile
+0x13066	422	ok	sp_volume::SPVolumeManagerImpl::setConfigFile
+0x13078	430	ok	sp_volume::SPVolumeManagerImpl::getVersion
+0x130b4	447	ok	sp_volume::SPVolumeManagerImpl::getVersion
+0x130c8	456	ok	sp_volume::SPVolumeManagerImpl::freeVolume
+0x13100	470	ok	sp_volume::SPVolumeManagerImpl::freeVolume
+0x13114	478	ok	sp_volume::SPVolumeManagerImpl::UnregisterCallback
+0x13164	502	ok	sp_volume::SPVolumeManagerImpl::UnregisterCallback
+0x13178	511	ok	FUN_00013178
+0x131cc	539	ok	sp_volume::SPVolumeManagerCallback::SPVolumeManagerCallback
+0x131e4	547	ok	sp_volume::SPVolumeManagerCallback::~SPVolumeManagerCallback
+0x131e6	554	ok	sp_volume::SPVolumeManagerCallback::~SPVolumeManagerCallback
+0x131fc	563	ok	sp_volume::SPVolumeManager::ReleaseInstance
+0x13270	591	ok	android::sp<volume::VolumeManagerNotifierItf>::~sp
+0x1328c	604	ok	sp_volume::SPVolumeManagerImpl::RegisterCallback
+0x1335c	655	ok	sp_volume::SPVolumeManagerImpl::RegisterCallback
+0x1336e	664	ok	android::sp<volume::VolumeItf>::~sp
+0x13388	676	ok	sp_volume::SPVolumeManagerImpl::getVolume
+0x133c8	689	ok	sp_volume::SPVolumeManagerImpl::getVolume
+0x133da	696	ok	std::operator==
+0x13400	719	ok	sp_volume::SPVolumeManagerImpl::checkVersion
+0x1349c	746	ok	android::sp<volume::VolumeManager>::~sp
+0x134b6	759	ok	android::sp<sp_volume::SPVolumeManagerCallbackWapper>::~sp
+0x134d0	773	ok	android::sp<volume::VolumeManager>::operator=
+0x13550	791	ok	sp_volume::SPVolumeManagerImpl::~SPVolumeManagerImpl
+0x13558	809	ok	sp_volume::SPVolumeManagerImpl::~SPVolumeManagerImpl
+0x13560	823	ok	sp_volume::SPVolumeManagerImpl::~SPVolumeManagerImpl
+0x1360c	832	ok	sp_volume::SPVolumeManagerImpl::SPVolumeManagerImpl
+0x13614	857	ok	sp_volume::SPVolumeManagerImpl::SPVolumeManagerImpl
+0x1361c	879	ok	sp_volume::SPVolumeManager::create
+0x13670	899	ok	sp_volume::SPVolumeImpl::getUuid
+0x13674	905	ok	sp_volume::SPVolumeImpl::getLabel
+0x13678	911	ok	sp_volume::SPVolumeImpl::getFormat
+0x1367c	917	ok	sp_volume::SPVolumeImpl::getVersion
+0x13680	923	ok	sp_volume::SPVolumeImpl::getAccessPath
+0x13684	929	ok	sp_volume::SPVolumeImpl::getName
+0x13688	935	ok	sp_volume::SPVolumeImpl::getDevicePath
+0x1368c	941	ok	sp_volume::SPVolumeImpl::getMountPath
+0x13690	947	ok	sp_volume::SPVolumeImpl::getMbrPath
+0x13694	953	ok	sp_volume::SPVolumeManagerCallbackWapper::onEvent
+0x13698	959	ok	sp_volume::SPVolumeImpl::SPVolumeImpl
+0x137fc	993	ok	sp_volume::SPVolumeImpl::~SPVolumeImpl
+0x1385c	1009	ok	sp_volume::SPVolumeManagerCallbackWapper::attach
+0x138a2	1029	ok	sp_volume::SPVolumeManagerCallbackWapper::attach
+0x138b4	1037	ok	sp_volume::SPVolumeManagerCallbackWapper::detach
+0x138fa	1057	ok	sp_volume::SPVolumeManagerCallbackWapper::detach
+0x1390c	1065	ok	sp_volume::SPVolumeManagerCallbackWapper::SPVolumeManagerCallbackWapper
+0x13938	1082	ok	sp_volume::SPVolumeManagerCallbackWapper::SPVolumeManagerCallbackWapper
+0x139e0	1095	ok	sp_volume::SPVolumeManagerCallbackWapper::~SPVolumeManagerCallbackWapper
+0x139e8	1110	ok	sp_volume::SPVolumeManagerCallbackWapper::~SPVolumeManagerCallbackWapper
+0x139fa	1119	ok	sp_volume::SPVolumeManagerCallbackWapper::~SPVolumeManagerCallbackWapper
+0x13a0c	1128	ok	sp_volume::SPVolumeManagerCallbackWapper::~SPVolumeManagerCallbackWapper
+0x13a20	1138	ok	sp_volume::SPVolumeManagerCallbackWapper::~SPVolumeManagerCallbackWapper
+0x13a32	1147	ok	sp_volume::SPVolumeManagerCallbackWapper::~SPVolumeManagerCallbackWapper
+0x13a44	1156	ok	sp_volume::SPVolumeManagerCallbackWapper::~SPVolumeManagerCallbackWapper
+0x13a4c	1172	ok	sp_volume::SPVolumeManagerCallbackWapper::setCB
+0x13a66	1183	ok	sp_volume::SPVolumeManagerCallbackWapper::onEvent
+0x13a6c	1191	ok	_DT_FINI
+0x26000		external	<EXTERNAL>::android::RefBase::incStrong
+0x26004		external	<EXTERNAL>::android::String8::setTo
+0x26008		external	<EXTERNAL>::android::String8::~String8
+0x2600c		external	<EXTERNAL>::memcmp
+0x26010		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x26014		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x26018		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x2601c		external	<EXTERNAL>::android::String8::String8
+0x26020		external	<EXTERNAL>::__gmon_start__
+0x26024		external	<EXTERNAL>::__assert_fail
+0x26028		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2602c		external	<EXTERNAL>::__cxa_pure_virtual
+0x26030		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x26034		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x26038		external	<EXTERNAL>::__android_log_print
+0x2603c		external	<EXTERNAL>::__gxx_personality_v0
+0x26040		external	<EXTERNAL>::pthread_mutex_unlock
+0x26044		external	<EXTERNAL>::pthread_mutex_lock
+0x26048		external	<EXTERNAL>::volume::VolumeManager::VolumeManager
+0x2604c		external	<EXTERNAL>::strlen
+0x26050		external	<EXTERNAL>::android::RefBase::decStrong
+0x26054		external	<EXTERNAL>::__cxa_end_cleanup
+0x26058		external	<EXTERNAL>::pthread_mutex_destroy
+0x2605c		external	<EXTERNAL>::pthread_mutex_init
+0x26060		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x26064		external	<EXTERNAL>::android::RefBase::~RefBase
+0x26070		external	<EXTERNAL>::android::RefBase::RefBase
+0x26074		external	<EXTERNAL>::__dynamic_cast
+0x26078		external	<EXTERNAL>::std::__throw_logic_error
+0x2607c		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x26080		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x26084		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x26088		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x2608c		external	<EXTERNAL>::operator.delete
+0x26090		external	<EXTERNAL>::operator.new
+0x26098		external	<EXTERNAL>::__cxa_finalize

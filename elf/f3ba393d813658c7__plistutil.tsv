@@ -1,0 +1,74 @@
+address	line	status	symbol
+0x10950	1	ok	_DT_INIT
+0x10970	8	ok	<EXTERNAL>::calloc
+0x1097c	17	ok	<EXTERNAL>::strcmp
+0x10988	26	ok	<EXTERNAL>::printf
+0x10994	35	ok	<EXTERNAL>::fopen
+0x109a0	44	ok	<EXTERNAL>::read
+0x109ac	53	ok	<EXTERNAL>::free
+0x109b8	60	ok	<EXTERNAL>::ferror
+0x109c4	69	ok	<EXTERNAL>::memcpy
+0x109d0	78	ok	<EXTERNAL>::realloc
+0x109dc	87	ok	<EXTERNAL>::plist_from_xml
+0x109e8	94	ok	<EXTERNAL>::fwrite
+0x109f4	103	ok	<EXTERNAL>::fread
+0x10a00	112	ok	<EXTERNAL>::plist_to_bin
+0x10a0c	119	ok	<EXTERNAL>::puts
+0x10a18	128	ok	<EXTERNAL>::malloc
+0x10a24	137	ok	<EXTERNAL>::__libc_start_main
+0x10a30	144	ok	<EXTERNAL>::strerror
+0x10a3c	153	ok	<EXTERNAL>::__fxstat
+0x10a54	162	ok	<EXTERNAL>::exit
+0x10a60	169	ok	<EXTERNAL>::plist_free
+0x10a6c	176	ok	<EXTERNAL>::__errno_location
+0x10a78	185	ok	<EXTERNAL>::memset
+0x10a84	194	ok	<EXTERNAL>::putchar
+0x10a90	203	ok	<EXTERNAL>::fileno
+0x10a9c	212	ok	<EXTERNAL>::plist_from_bin
+0x10aa8	219	ok	<EXTERNAL>::fclose
+0x10ab4	228	ok	<EXTERNAL>::strrchr
+0x10ac0	237	ok	<EXTERNAL>::plist_is_binary
+0x10acc	244	ok	<EXTERNAL>::strncmp
+0x10ad8	253	ok	<EXTERNAL>::abort
+0x10ae4	260	ok	<EXTERNAL>::plist_to_xml
+0x10af0	267	ok	FUN_00010af0
+0x10ff4	494	ok	entry
+0x11024	505	ok	FUN_00011024
+0x11048	512	ok	FUN_00011048
+0x1106c	518	ok	FUN_0001106c
+0x11098	524	ok	_FINI_0
+0x110b0	534	ok	_INIT_0
+0x110b4	540	ok	FUN_000110b4
+0x110f8	557	ok	_DT_FINI
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x2300c		external	<EXTERNAL>::fread
+0x23010		external	<EXTERNAL>::plist_free
+0x23014		external	<EXTERNAL>::memset
+0x23018		external	<EXTERNAL>::fopen
+0x2301c		external	<EXTERNAL>::free
+0x23020		external	<EXTERNAL>::fileno
+0x23024		external	<EXTERNAL>::abort
+0x23028		external	<EXTERNAL>::exit
+0x2302c		external	<EXTERNAL>::realloc
+0x23030		external	<EXTERNAL>::__libc_start_main
+0x23034		external	<EXTERNAL>::__errno_location
+0x23038		external	<EXTERNAL>::putchar
+0x2303c		external	<EXTERNAL>::ferror
+0x23040		external	<EXTERNAL>::__fxstat
+0x23044		external	<EXTERNAL>::calloc
+0x23048		external	<EXTERNAL>::fclose
+0x2304c		external	<EXTERNAL>::plist_to_xml
+0x23050		external	<EXTERNAL>::plist_from_xml
+0x23054		external	<EXTERNAL>::plist_to_bin
+0x23058		external	<EXTERNAL>::plist_is_binary
+0x2305c		external	<EXTERNAL>::strcmp
+0x23060		external	<EXTERNAL>::strerror
+0x23064		external	<EXTERNAL>::plist_from_bin
+0x23068		external	<EXTERNAL>::puts
+0x2306c		external	<EXTERNAL>::strncmp
+0x23070		external	<EXTERNAL>::memcpy
+0x23074		external	<EXTERNAL>::printf
+0x23078		external	<EXTERNAL>::read
+0x2307c		external	<EXTERNAL>::malloc
+0x23080		external	<EXTERNAL>::strrchr
+0x23084		external	<EXTERNAL>::fwrite

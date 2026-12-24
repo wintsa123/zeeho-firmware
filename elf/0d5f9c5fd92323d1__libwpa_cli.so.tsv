@@ -1,0 +1,411 @@
+address	line	status	symbol
+0x15428	1	ok	_DT_INIT
+0x15448	8	ok	eloop_run
+0x15454	15	ok	<EXTERNAL>::open
+0x15460	24	ok	wpa_config_parse_string
+0x1546c	31	ok	<EXTERNAL>::qsort
+0x15478	38	ok	<EXTERNAL>::daemon
+0x15484	47	ok	<EXTERNAL>::strerror
+0x15490	56	ok	eloop_register_sock
+0x1549c	63	ok	<EXTERNAL>::fileno
+0x154a8	72	ok	eloop_cancel_timeout
+0x154b4	79	ok	<EXTERNAL>::unsetenv
+0x154b8	88	ok	<EXTERNAL>::unsetenv
+0x154c4	97	ok	<EXTERNAL>::connect
+0x154d0	106	ok	wpa_ctrl_detach
+0x154dc	113	ok	<EXTERNAL>::random
+0x154e0	122	ok	<EXTERNAL>::random
+0x154ec	131	ok	tokenize_cmd
+0x154f8	138	ok	<EXTERNAL>::vprintf
+0x15504	147	ok	<EXTERNAL>::localtime
+0x15510	156	ok	<EXTERNAL>::memcmp
+0x1551c	165	ok	cli_txt_list_del_word
+0x15528	172	ok	<EXTERNAL>::syslog
+0x15534	179	ok	os_get_time
+0x15540	186	ok	<EXTERNAL>::clock_gettime
+0x1554c	195	ok	<EXTERNAL>::signal
+0x15564	204	ok	<EXTERNAL>::vsnprintf
+0x15570	213	ok	wpa_ctrl_request
+0x1557c	220	ok	<EXTERNAL>::fclose
+0x15588	229	ok	<EXTERNAL>::recv
+0x15594	238	ok	os_sleep
+0x155a0	245	ok	<EXTERNAL>::strchr
+0x155b0	254	ok	<EXTERNAL>::putchar
+0x155bc	263	ok	<EXTERNAL>::strcasecmp
+0x155d8	272	ok	<EXTERNAL>::fopen
+0x155e4	281	ok	<EXTERNAL>::mktime
+0x155f0	290	ok	<EXTERNAL>::memset
+0x155fc	299	ok	eloop_init
+0x15608	306	ok	<EXTERNAL>::strrchr
+0x15614	315	ok	wpa_ctrl_pending
+0x15620	322	ok	os_strlcpy
+0x1562c	329	ok	<EXTERNAL>::perror
+0x15638	336	ok	cli_txt_list_add
+0x15644	343	ok	<EXTERNAL>::usleep
+0x15654	352	ok	wpa_ctrl_open2
+0x15664	359	ok	<EXTERNAL>::free
+0x15670	366	ok	<EXTERNAL>::read
+0x1567c	375	ok	<EXTERNAL>::write
+0x15688	384	ok	<EXTERNAL>::access
+0x15694	393	ok	<EXTERNAL>::openlog
+0x156a0	400	ok	<EXTERNAL>::gettimeofday
+0x156ac	409	ok	<EXTERNAL>::fseek
+0x156b8	418	ok	eloop_unregister_sock
+0x156c8	425	ok	<EXTERNAL>::pthread_mutex_unlock
+0x156d4	434	ok	<EXTERNAL>::socket
+0x156e0	443	ok	<EXTERNAL>::fflush
+0x156ec	452	ok	wpa_ctrl_close
+0x156f8	459	ok	<EXTERNAL>::pthread_mutex_lock
+0x15704	468	ok	<EXTERNAL>::strlen
+0x15714	477	ok	<EXTERNAL>::unlink
+0x15720	486	ok	<EXTERNAL>::pthread_create
+0x1572c	496	ok	<EXTERNAL>::execv
+0x15738	505	ok	eloop_unregister_read_sock
+0x15754	512	ok	<EXTERNAL>::memcpy
+0x15760	521	ok	wpa_debug_open_file
+0x15770	528	ok	dup_binstr
+0x1577c	535	ok	str_starts
+0x15788	542	ok	<EXTERNAL>::ftell
+0x15794	551	ok	<EXTERNAL>::alarm
+0x157a0	560	ok	<EXTERNAL>::strcpy
+0x157ac	569	ok	wpa_debug_close_file
+0x157b8	576	ok	<EXTERNAL>::waitpid
+0x157c4	585	ok	cstr_token
+0x157d0	592	ok	write_cmd
+0x157e0	599	ok	<EXTERNAL>::printf
+0x157ec	608	ok	cli_txt_list_get
+0x157f8	615	ok	<EXTERNAL>::atoi
+0x15804	624	ok	os_get_random
+0x15810	631	ok	eloop_register_timeout
+0x1581c	638	ok	wpa_cli_exec_command
+0x15828	645	ok	<EXTERNAL>::bind
+0x15834	654	ok	<EXTERNAL>::fdopen
+0x15840	663	ok	<EXTERNAL>::srandom
+0x1584c	670	ok	<EXTERNAL>::strstr
+0x15858	679	ok	<EXTERNAL>::select
+0x15864	688	ok	<EXTERNAL>::close
+0x15870	697	ok	cli_txt_list_del_addr
+0x1587c	704	ok	<EXTERNAL>::strncasecmp
+0x1588c	713	ok	<EXTERNAL>::setvbuf
+0x15898	722	ok	<EXTERNAL>::__ctype_b_loc
+0x158a4	731	ok	<EXTERNAL>::fprintf
+0x158b0	740	ok	forced_memzero
+0x158c0	747	ok	<EXTERNAL>::strdup
+0x158cc	756	ok	os_zalloc
+0x158d8	763	ok	<EXTERNAL>::malloc
+0x158e4	772	ok	<EXTERNAL>::fputc
+0x158f0	781	ok	<EXTERNAL>::getcwd
+0x158fc	790	ok	cli_txt_list_flush
+0x15908	797	ok	<EXTERNAL>::send
+0x15914	806	ok	int_array_len
+0x15920	813	ok	<EXTERNAL>::memmove
+0x1592c	822	ok	printf_encode
+0x15938	829	ok	os_get_reltime
+0x15944	836	ok	<EXTERNAL>::puts
+0x15950	845	ok	printf_decode
+0x1595c	852	ok	eloop_register_read_sock
+0x15968	859	ok	<EXTERNAL>::getpid
+0x15974	868	ok	bin_clear_free
+0x15990	875	ok	<EXTERNAL>::fork
+0x1599c	884	ok	hex2byte
+0x159a8	891	ok	wpa_ctrl_attach
+0x159b4	898	ok	hwaddr_aton
+0x159c0	905	ok	cli_txt_list_add_word
+0x159cc	912	ok	<EXTERNAL>::vfprintf
+0x159d8	921	ok	<EXTERNAL>::snprintf
+0x159e4	930	ok	wpa_ctrl_recv
+0x159f0	937	ok	wpa_ctrl_get_fd
+0x159fc	944	ok	<EXTERNAL>::fread
+0x15a08	953	ok	<EXTERNAL>::fcntl
+0x15a14	962	ok	<EXTERNAL>::strncmp
+0x15a20	971	ok	<EXTERNAL>::gmtime
+0x15a2c	980	ok	<EXTERNAL>::nanosleep
+0x15a38	989	ok	<EXTERNAL>::realloc
+0x15a44	998	ok	wpa_debug_print_timestamp
+0x15a50	1005	ok	cli_txt_list_del
+0x15a60	1012	ok	cli_txt_list_free
+0x15a6c	1019	ok	hexstr2bin
+0x15a78	1026	ok	get_cmd_arg_num
+0x15a84	1033	ok	<EXTERNAL>::fchmod
+0x15a90	1042	ok	eloop_terminate
+0x15a9c	1049	ok	<EXTERNAL>::setenv
+0x15aa0	1058	ok	<EXTERNAL>::setenv
+0x15aac	1067	ok	<EXTERNAL>::strcmp
+0x15ab8	1076	ok	<EXTERNAL>::exit
+0x15ac4	1083	ok	<EXTERNAL>::__errno_location
+0x15ad0	1092	ok	<EXTERNAL>::__cxa_finalize
+0x15adc	1099	ok	<EXTERNAL>::vsyslog
+0x15aec	1106	ok	eloop_register_signal
+0x15af8	1113	ok	cli_txt_list_add_addr
+0x15b04	1120	ok	<EXTERNAL>::fputs
+0x15b14	1129	ok	wpa_printf
+0x15b20	1136	ok	eloop_destroy
+0x15b2c	1143	ok	entry
+0x15b50	1150	ok	FUN_00015b50
+0x15b7c	1156	ok	FUN_00015b7c
+0x15bb0	1162	ok	_FINI_0
+0x15bf0	1173	ok	_INIT_0
+0x15e64	1179	ok	FUN_00015e64
+0x15f00	1217	ok	FUN_00015f00
+0x15f3a	1243	ok	FUN_00015f3a
+0x15f5e	1259	ok	FUN_00015f5e
+0x16554	1609	ok	FUN_00016554
+0x16684	1654	ok	FUN_00016684
+0x16768	1706	ok	FUN_00016768
+0x167d0	1727	ok	FUN_000167d0
+0x1681c	1749	ok	FUN_0001681c
+0x168f0	1767	ok	FUN_000168f0
+0x169cc	1835	ok	FUN_000169cc
+0x16a0c	1854	ok	FUN_00016a0c
+0x16c68	1991	ok	FUN_00016c68
+0x16cb8	2021	ok	FUN_00016cb8
+0x16d58	2079	ok	FUN_00016d58
+0x16ef4	2191	ok	FUN_00016ef4
+0x17da8	2229	ok	FUN_00017da8
+0x17e30	2249	ok	FUN_00017e30
+0x17e88	2278	ok	FUN_00017e88
+0x17fa8	2307	ok	FUN_00017fa8
+0x1864c	2355	ok	FUN_0001864c
+0x18700	2398	ok	FUN_00018700
+0x18780	2433	ok	FUN_00018780
+0x18830	2451	ok	wpa_cli_attach
+0x18a50	2578	ok	wpa_cli_detach
+0x18ab8	2604	ok	wpa_cli_register_cmd_sock
+0x18ae8	2618	ok	wpa_cli_unregister_cmd_sock
+0x18b0c	2632	ok	wpa_cli_exec_command
+0x18bc8	2683	ok	wpa_cli_get_network
+0x18c44	2710	ok	wpa_ctrl_open2
+0x18da4	2785	ok	wpa_ctrl_open
+0x18daa	2792	ok	wpa_ctrl_close
+0x18dcc	2806	ok	wpa_ctrl_request
+0x18fa4	2910	ok	wpa_ctrl_attach
+0x18fa8	2931	ok	wpa_ctrl_detach
+0x18fac	2952	ok	wpa_ctrl_recv
+0x18fc4	2965	ok	wpa_ctrl_pending
+0x19056	3008	ok	wpa_ctrl_get_fd
+0x1905c	3014	ok	wpa_debug_print_timestamp
+0x1909c	3033	ok	wpa_debug_open_syslog
+0x190bc	3041	ok	wpa_debug_close_syslog
+0x190cc	3051	ok	wpa_printf
+0x19140	3083	ok	FUN_00019140
+0x192b0	3173	ok	FUN_000192b0
+0x1948c	3290	ok	wpa_hexdump
+0x194ac	3299	ok	wpa_hexdump_key
+0x194d0	3308	ok	wpa_hexdump_ascii
+0x194ec	3317	ok	wpa_hexdump_ascii_key
+0x1950c	3326	ok	wpa_debug_open_file
+0x195b8	3368	ok	wpa_debug_close_file
+0x195d8	3380	ok	wpa_debug_reopen_file
+0x1960c	3403	ok	wpa_debug_setup_stdout
+0x19620	3410	ok	wpa_msg_register_cb
+0x1962c	3417	ok	wpa_msg_register_ifname_cb
+0x19638	3424	ok	wpa_msg
+0x196e8	3457	ok	wpa_msg_ctrl
+0x1975c	3482	ok	wpa_msg_global
+0x197e0	3508	ok	wpa_msg_global_ctrl
+0x19854	3533	ok	wpa_msg_no_global
+0x198d8	3559	ok	wpa_msg_global_only
+0x1995c	3583	ok	hostapd_logger_register_cb
+0x19968	3590	ok	hostapd_logger
+0x19a0c	3623	ok	debug_level_str
+0x19a24	3637	ok	str_to_debug_level
+0x19aaa	3681	ok	FUN_00019aaa
+0x19b04	3715	ok	FUN_00019b04
+0x19b30	3733	ok	hex2byte
+0x19b54	3750	ok	FUN_00019b54
+0x19b88	3779	ok	hwaddr_aton
+0x19b98	3788	ok	hwaddr_masked_aton
+0x19be2	3812	ok	hwaddr_compact_aton
+0x19c1a	3839	ok	hwaddr_aton2
+0x19c66	3871	ok	hexstr2bin
+0x19c8e	3891	ok	hwaddr_mask_txt
+0x19d18	3920	ok	inc_byte_array
+0x19d30	3938	ok	buf_shift_right
+0x19d58	3952	ok	wpa_get_ntp_timestamp
+0x19d88	3971	ok	wpa_scnprintf
+0x19db4	3987	ok	wpa_snprintf_hex_sep
+0x19e14	4018	ok	wpa_snprintf_hex
+0x19e22	4025	ok	wpa_snprintf_hex_uppercase
+0x19e30	4032	ok	printf_encode
+0x19edc	4101	ok	printf_decode
+0x19fd4	4199	ok	wpa_ssid_txt
+0x19ff4	4211	ok	__hide_aliasing_typecast
+0x19ff6	4217	ok	is_hex
+0x1a00e	4234	ok	has_ctrl_char
+0x1a028	4250	ok	has_newline
+0x1a03e	4267	ok	merge_byte_arrays
+0x1a09e	4299	ok	dup_binstr
+0x1a0c4	4317	ok	wpa_config_parse_string
+0x1a178	4372	ok	freq_range_list_parse
+0x1a20c	4412	ok	freq_range_list_includes
+0x1a238	4428	ok	freq_range_list_str
+0x1a2e0	4481	ok	int_array_len
+0x1a2f2	4491	ok	int_array_concat
+0x1a352	4526	ok	int_array_sort_unique
+0x1a394	4564	ok	int_array_add_unique
+0x1a3d4	4594	ok	random_mac_addr
+0x1a3f8	4611	ok	random_mac_addr_keep_oui
+0x1a41e	4628	ok	cstr_token
+0x1a470	4667	ok	str_token
+0x1a48a	4681	ok	utf8_unescape
+0x1a4ec	4727	ok	utf8_escape
+0x1a546	4764	ok	is_ctrl_char
+0x1a552	4770	ok	ssid_parse
+0x1a5c0	4813	ok	str_starts
+0x1a5de	4824	ok	rssi_to_rcpi
+0x1a5fe	4839	ok	get_param
+0x1a642	4868	ok	forced_memzero
+0x1a650	4875	ok	str_clear_free
+0x1a66e	4889	ok	bin_clear_free
+0x1a684	4900	ok	cli_txt_list_free
+0x1a6a0	4917	ok	cli_txt_list_flush
+0x1a6b4	4926	ok	cli_txt_list_get
+0x1a6d6	4944	ok	cli_txt_list_del
+0x1a6e8	4957	ok	cli_txt_list_del_addr
+0x1a738	4978	ok	cli_txt_list_del_word
+0x1a770	4999	ok	cli_txt_list_add
+0x1a7aa	5032	ok	cli_txt_list_add_addr
+0x1a800	5057	ok	cli_txt_list_add_word
+0x1a83e	5081	ok	cli_txt_list_array
+0x1a880	5111	ok	get_cmd_arg_num
+0x1a8aa	5137	ok	write_cmd
+0x1a918	5166	ok	tokenize_cmd
+0x1a964	5198	ok	os_sleep
+0x1a97e	5211	ok	os_get_time
+0x1a996	5224	ok	os_get_reltime
+0x1a9e8	5255	ok	os_mktime
+0x1aa6c	5297	ok	os_gmtime
+0x1aaa4	5321	ok	os_daemonize
+0x1aaf8	5345	ok	os_daemonize_terminate
+0x1ab00	5355	ok	os_get_random
+0x1ab48	5378	ok	os_random
+0x1ab4c	5387	ok	os_rel2abs_path
+0x1abf0	5439	ok	os_program_init
+0x1ac0c	5455	ok	os_program_deinit
+0x1ac0e	5461	ok	os_setenv
+0x1ac12	5470	ok	os_unsetenv
+0x1ac16	5479	ok	os_readfile
+0x1ac90	5511	ok	os_file_exists
+0x1aca0	5520	ok	os_fdatasync
+0x1acbe	5534	ok	os_zalloc
+0x1acc6	5541	ok	os_strlcpy
+0x1acfe	5574	ok	os_memcmp_const
+0x1ad18	5587	ok	os_memdup
+0x1ad36	5599	ok	os_exec
+0x1adec	5657	ok	FUN_0001adec
+0x1ae0c	5669	ok	FUN_0001ae0c
+0x1ae32	5691	ok	FUN_0001ae32
+0x1ae86	5731	ok	FUN_0001ae86
+0x1aefc	5745	ok	FUN_0001aefc
+0x1af58	5779	ok	FUN_0001af58
+0x1af98	5798	ok	FUN_0001af98
+0x1afd8	5823	ok	eloop_init
+0x1b01c	5844	ok	eloop_sock_requeue
+0x1b020	5850	ok	eloop_register_sock
+0x1b098	5889	ok	eloop_register_read_sock
+0x1b0d0	5903	ok	eloop_unregister_sock
+0x1b134	5930	ok	eloop_unregister_read_sock
+0x1b158	5939	ok	eloop_register_timeout
+0x1b20c	5999	ok	eloop_cancel_timeout
+0x1b26c	6023	ok	eloop_cancel_timeout_one
+0x1b2ec	6066	ok	eloop_is_timeout_registered
+0x1b31c	6082	ok	eloop_deplete_timeout
+0x1b39c	6114	ok	eloop_replenish_timeout
+0x1b41c	6146	ok	eloop_register_signal
+0x1b46c	6169	ok	eloop_register_signal_terminate
+0x1b48e	6183	ok	eloop_register_signal_reconfig
+0x1b498	6190	ok	eloop_run
+0x1b6ac	6301	ok	eloop_terminate
+0x1b6b8	6308	ok	eloop_destroy
+0x1b748	6341	ok	eloop_terminated
+0x1b75c	6347	ok	eloop_wait_for_read_sock
+0x1b7a0	6368	ok	_DT_FINI
+0x35000		external	<EXTERNAL>::open
+0x35004		external	<EXTERNAL>::qsort
+0x35008		external	<EXTERNAL>::daemon
+0x3500c		external	<EXTERNAL>::strerror
+0x35010		external	<EXTERNAL>::fileno
+0x35014		external	<EXTERNAL>::unsetenv
+0x35018		external	<EXTERNAL>::connect
+0x3501c		external	<EXTERNAL>::random
+0x35020		external	<EXTERNAL>::vprintf
+0x35024		external	<EXTERNAL>::localtime
+0x35028		external	<EXTERNAL>::memcmp
+0x3502c		external	<EXTERNAL>::syslog
+0x35030		external	<EXTERNAL>::clock_gettime
+0x35034		external	<EXTERNAL>::signal
+0x35038		external	<EXTERNAL>::__gmon_start__
+0x3503c		external	<EXTERNAL>::vsnprintf
+0x35040		external	<EXTERNAL>::fclose
+0x35044		external	<EXTERNAL>::recv
+0x35048		external	<EXTERNAL>::strchr
+0x3504c		external	<EXTERNAL>::putchar
+0x35050		external	<EXTERNAL>::strcasecmp
+0x35054		external	<EXTERNAL>::calloc
+0x35058		external	<EXTERNAL>::fopen
+0x3505c		external	<EXTERNAL>::mktime
+0x35060		external	<EXTERNAL>::memset
+0x35064		external	<EXTERNAL>::strrchr
+0x35068		external	<EXTERNAL>::perror
+0x3506c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x35070		external	<EXTERNAL>::usleep
+0x35074		external	<EXTERNAL>::free
+0x35078		external	<EXTERNAL>::read
+0x3507c		external	<EXTERNAL>::write
+0x35080		external	<EXTERNAL>::access
+0x35084		external	<EXTERNAL>::openlog
+0x35088		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x3508c		external	<EXTERNAL>::gettimeofday
+0x35090		external	<EXTERNAL>::fseek
+0x35094		external	<EXTERNAL>::pthread_mutex_unlock
+0x35098		external	<EXTERNAL>::socket
+0x3509c		external	<EXTERNAL>::fflush
+0x350a0		external	<EXTERNAL>::pthread_mutex_lock
+0x350a4		external	<EXTERNAL>::strlen
+0x350a8		external	<EXTERNAL>::unlink
+0x350ac		external	<EXTERNAL>::pthread_create
+0x350b0		external	<EXTERNAL>::execv
+0x350b4		external	<EXTERNAL>::fdatasync
+0x350b8		external	<EXTERNAL>::memcpy
+0x350bc		external	<EXTERNAL>::ftell
+0x350c0		external	<EXTERNAL>::alarm
+0x350c4		external	<EXTERNAL>::strcpy
+0x350c8		external	<EXTERNAL>::waitpid
+0x350cc		external	<EXTERNAL>::printf
+0x350d0		external	<EXTERNAL>::atoi
+0x350d4		external	<EXTERNAL>::bind
+0x350d8		external	<EXTERNAL>::fdopen
+0x350dc		external	<EXTERNAL>::srandom
+0x350e0		external	<EXTERNAL>::strstr
+0x350e4		external	<EXTERNAL>::select
+0x350e8		external	<EXTERNAL>::close
+0x350ec		external	<EXTERNAL>::strncasecmp
+0x350f0		external	<EXTERNAL>::setvbuf
+0x350f4		external	<EXTERNAL>::__ctype_b_loc
+0x350f8		external	<EXTERNAL>::fprintf
+0x350fc		external	<EXTERNAL>::strdup
+0x35100		external	<EXTERNAL>::malloc
+0x35104		external	<EXTERNAL>::fputc
+0x35108		external	<EXTERNAL>::getcwd
+0x3510c		external	<EXTERNAL>::send
+0x35110		external	<EXTERNAL>::memmove
+0x35114		external	<EXTERNAL>::puts
+0x3511c		external	<EXTERNAL>::getpid
+0x35120		external	<EXTERNAL>::closelog
+0x35124		external	<EXTERNAL>::fork
+0x35128		external	<EXTERNAL>::vfprintf
+0x3512c		external	<EXTERNAL>::snprintf
+0x35130		external	<EXTERNAL>::fread
+0x35134		external	<EXTERNAL>::fcntl
+0x35138		external	<EXTERNAL>::strncmp
+0x3513c		external	<EXTERNAL>::gmtime
+0x35140		external	<EXTERNAL>::nanosleep
+0x35144		external	<EXTERNAL>::realloc
+0x35148		external	<EXTERNAL>::fchmod
+0x3514c		external	<EXTERNAL>::setenv
+0x35150		external	<EXTERNAL>::strcmp
+0x35154		external	<EXTERNAL>::exit
+0x35158		external	<EXTERNAL>::__errno_location
+0x3515c		external	<EXTERNAL>::__cxa_finalize
+0x35160		external	<EXTERNAL>::vsyslog
+0x35164		external	<EXTERNAL>::fputs

@@ -1,0 +1,162 @@
+address	line	status	symbol
+0x11434	1	ok	_init
+0x11454	10	ok	UpgradeHostIFDataSendShortMsg
+0x11460	17	ok	<EXTERNAL>::open
+0x1146c	26	ok	is_linux_log_enable
+0x11478	33	ok	<EXTERNAL>::localtime
+0x11484	42	ok	smReset
+0x11490	49	ok	UpgradeHostIFDataSendSync
+0x1149c	56	ok	UpgradeHostDisconnectReq
+0x114a8	63	ok	<EXTERNAL>::clock_gettime
+0x114c0	72	ok	<EXTERNAL>::vsnprintf
+0x114cc	81	ok	smSetUpgradeFilePath
+0x114d8	88	ok	UpgradeHostSetSerialHandle
+0x114e4	95	ok	__log_print
+0x114f0	102	ok	<EXTERNAL>::pthread_cond_wait
+0x114fc	111	ok	get_time_s
+0x11508	118	ok	<EXTERNAL>::memset
+0x11524	127	ok	<EXTERNAL>::usleep
+0x11530	136	ok	smSetState
+0x1153c	143	ok	<EXTERNAL>::free
+0x11548	150	ok	<EXTERNAL>::read
+0x11554	159	ok	<EXTERNAL>::write
+0x11560	168	ok	UpgradeHostIFDataSendData
+0x1156c	175	ok	smGetState
+0x11578	182	ok	<EXTERNAL>::access
+0x11584	191	ok	<EXTERNAL>::gettimeofday
+0x11590	200	ok	__err_print
+0x1159c	207	ok	<EXTERNAL>::tcgetattr
+0x115a8	216	ok	<EXTERNAL>::pthread_mutex_unlock
+0x115b4	225	ok	<EXTERNAL>::tcflush
+0x115c0	234	ok	UpgradeHostConnectReq
+0x115c4	241	ok	UpgradeHostConnectReq
+0x115d0	248	ok	<EXTERNAL>::ioctl
+0x115ec	257	ok	<EXTERNAL>::pthread_mutex_lock
+0x115f8	266	ok	<EXTERNAL>::strlen
+0x11604	275	ok	<EXTERNAL>::pthread_create
+0x11610	285	ok	<EXTERNAL>::memcpy
+0x1161c	294	ok	<EXTERNAL>::pthread_cond_signal
+0x11628	303	ok	smProgress
+0x1162c	310	ok	smProgress
+0x11638	317	ok	<EXTERNAL>::strcpy
+0x11644	326	ok	<EXTERNAL>::pthread_cond_destroy
+0x11650	335	ok	<EXTERNAL>::pthread_mutex_destroy
+0x1165c	344	ok	<EXTERNAL>::printf
+0x11668	353	ok	smStart
+0x11674	360	ok	<EXTERNAL>::raise
+0x11680	369	ok	<EXTERNAL>::pthread_mutex_init
+0x1168c	378	ok	UpgradeHostIFDataSendAction
+0x11698	385	ok	<EXTERNAL>::close
+0x116a4	394	ok	<EXTERNAL>::fprintf
+0x116b0	403	ok	__android_log_vprint
+0x116bc	410	ok	<EXTERNAL>::malloc
+0x116c8	419	ok	<EXTERNAL>::cfsetospeed
+0x116d4	428	ok	getTimeStamp
+0x116e0	435	ok	<EXTERNAL>::strtok
+0x116ec	444	ok	UpgradeSMHandleMsg
+0x116f8	451	ok	<EXTERNAL>::sleep
+0x11704	460	ok	UpgradeHostIFClientSendData
+0x11710	467	ok	<EXTERNAL>::tcsetattr
+0x1171c	476	ok	<EXTERNAL>::lseek
+0x11738	485	ok	send_version_date
+0x11744	492	ok	bt_serial_open
+0x11750	499	ok	<EXTERNAL>::pthread_cond_init
+0x1175c	508	ok	<EXTERNAL>::strncmp
+0x11768	517	ok	bt_serial_close
+0x11774	524	ok	<EXTERNAL>::cfsetispeed
+0x11780	533	ok	<EXTERNAL>::pthread_cancel
+0x1178c	542	ok	<EXTERNAL>::__cxa_finalize
+0x11798	549	ok	<EXTERNAL>::sprintf
+0x117a4	558	ok	<EXTERNAL>::pthread_join
+0x117b0	567	ok	entry
+0x117d4	574	ok	FUN_000117d4
+0x11838	580	ok	_FINI_0
+0x11878	591	ok	_INIT_0
+0x118a4	600	ok	__log_print
+0x118c2	612	ok	__err_print
+0x118e0	624	ok	get_time_s
+0x118f8	637	ok	get_time_ms
+0x11924	652	ok	bt_serial_open
+0x11b40	770	ok	bt_serial_close
+0x11b5c	782	ok	ThreadUpgradeTimeout
+0x11be8	805	ok	ThreadMsgHandle
+0x11cfc	857	ok	ThreadComRead
+0x11ee8	962	ok	send_version_date
+0x12000	1037	ok	upgrade_uart
+0x12124	1082	ok	BtDFU
+0x12140	1128	ok	GetProgress
+0x12144	1135	ok	GetDFUError
+0x12148	1141	ok	FUN_00012148
+0x122a4	1188	ok	UpgradeHostSetDeviceHandle
+0x122c0	1198	ok	UpgradeHostSetSerialHandle
+0x122d0	1206	ok	UpgradeHostIFClientSendData
+0x1230c	1222	ok	UpgradeHostConnectReq
+0x12334	1234	ok	UpgradeHostDisconnectReq
+0x1235c	1246	ok	UpgradeHostReportIdle
+0x12364	1253	ok	UpgradeHostIFDataSendShortMsg
+0x12392	1274	ok	UpgradeHostIFDataSendSync
+0x123fc	1299	ok	UpgradeHostIFDataSendData
+0x124dc	1358	ok	UpgradeHostIFDataSendAction
+0x12510	1377	ok	UpgradeHostIFDataSendError
+0x12548	1399	ok	smSetUpgradeFilePath
+0x125d4	1431	ok	smReleaseFilePath
+0x125f4	1441	ok	smSetState
+0x12600	1448	ok	smGetState
+0x1260c	1454	ok	smStart
+0x12610	1461	ok	smReset
+0x1263c	1482	ok	smProgress
+0x12648	1488	ok	UpgradeSMHandleMsg
+0x129c8	1674	ok	is_linux_log_enable
+0x129dc	1680	ok	getTimeStamp
+0x12a40	1701	ok	__android_log_print
+0x12ae4	1727	ok	__android_log_vprint
+0x12b60	1751	ok	FUN_00012b60
+0x12e1c	1800	ok	FUN_00012e1c
+0x12e28	1807	ok	_fini
+0x24000		external	<EXTERNAL>::open
+0x24004		external	<EXTERNAL>::localtime
+0x24008		external	<EXTERNAL>::clock_gettime
+0x2400c		external	<EXTERNAL>::__gmon_start__
+0x24010		external	<EXTERNAL>::_Jv_RegisterClasses
+0x24014		external	<EXTERNAL>::vsnprintf
+0x24018		external	<EXTERNAL>::pthread_cond_wait
+0x2401c		external	<EXTERNAL>::memset
+0x24020		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24024		external	<EXTERNAL>::usleep
+0x24028		external	<EXTERNAL>::free
+0x2402c		external	<EXTERNAL>::read
+0x24030		external	<EXTERNAL>::write
+0x24034		external	<EXTERNAL>::access
+0x24038		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2403c		external	<EXTERNAL>::gettimeofday
+0x24040		external	<EXTERNAL>::tcgetattr
+0x24044		external	<EXTERNAL>::pthread_mutex_unlock
+0x24048		external	<EXTERNAL>::tcflush
+0x2404c		external	<EXTERNAL>::ioctl
+0x24050		external	<EXTERNAL>::pthread_mutex_lock
+0x24054		external	<EXTERNAL>::strlen
+0x24058		external	<EXTERNAL>::pthread_create
+0x2405c		external	<EXTERNAL>::memcpy
+0x24060		external	<EXTERNAL>::pthread_cond_signal
+0x24064		external	<EXTERNAL>::strcpy
+0x24068		external	<EXTERNAL>::pthread_cond_destroy
+0x2406c		external	<EXTERNAL>::pthread_mutex_destroy
+0x24070		external	<EXTERNAL>::printf
+0x24074		external	<EXTERNAL>::raise
+0x24078		external	<EXTERNAL>::pthread_mutex_init
+0x2407c		external	<EXTERNAL>::close
+0x24080		external	<EXTERNAL>::fprintf
+0x24084		external	<EXTERNAL>::malloc
+0x24088		external	<EXTERNAL>::cfsetospeed
+0x2408c		external	<EXTERNAL>::strtok
+0x24090		external	<EXTERNAL>::sleep
+0x24094		external	<EXTERNAL>::tcsetattr
+0x2409c		external	<EXTERNAL>::lseek
+0x240a0		external	<EXTERNAL>::__fxstat
+0x240a4		external	<EXTERNAL>::pthread_cond_init
+0x240a8		external	<EXTERNAL>::strncmp
+0x240ac		external	<EXTERNAL>::cfsetispeed
+0x240b0		external	<EXTERNAL>::pthread_cancel
+0x240b4		external	<EXTERNAL>::__cxa_finalize
+0x240b8		external	<EXTERNAL>::sprintf
+0x240bc		external	<EXTERNAL>::pthread_join

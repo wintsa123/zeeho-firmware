@@ -1,0 +1,58 @@
+address	line	status	symbol
+0x10e6c	1	ok	_DT_INIT
+0x10e8c	8	ok	<EXTERNAL>::std::__cxx11::string::string
+0x10e98	15	ok	CarPlayAutoTrace::~CarPlayAutoTrace
+0x10ea4	22	ok	ScreenStreamPlayerStubImpl::~ScreenStreamPlayerStubImpl
+0x10ebc	30	ok	<EXTERNAL>::operator.delete
+0x10ec8	37	ok	<EXTERNAL>::memset
+0x10ed4	46	ok	ScreenStreamPlayerStubImpl::ScreenStreamPlayerStubImpl
+0x10ee0	54	ok	<EXTERNAL>::__android_log_print
+0x10eec	61	ok	<EXTERNAL>::__gxx_personality_v0
+0x10ef8	68	ok	<EXTERNAL>::video::SPVideoUiRender::destroy
+0x10f04	75	ok	<EXTERNAL>::strlen
+0x10f10	84	ok	<EXTERNAL>::__cxa_end_cleanup
+0x10f1c	91	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x10f28	98	ok	CarPlayAutoTrace::CarPlayAutoTrace
+0x10f34	107	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x10f40	114	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x10f4c	121	ok	<EXTERNAL>::operator.new
+0x10f58	130	ok	<EXTERNAL>::video::SPVideoUiRender::create
+0x10f64	137	ok	<EXTERNAL>::__cxa_finalize
+0x10f70	144	ok	entry
+0x10f94	151	ok	FUN_00010f94
+0x10fc0	157	ok	FUN_00010fc0
+0x10ff4	163	ok	_FINI_0
+0x11034	174	ok	_INIT_0
+0x11038	180	ok	ScreenStreamPlayerStubImpl::processFrame
+0x11080	205	ok	FUN_00011080
+0x110c8	227	ok	ScreenStreamPlayerStubImpl::updatePCRTicks
+0x110f0	242	ok	CarPlayAutoTrace::CarPlayAutoTrace
+0x11140	255	ok	CarPlayAutoTrace::~CarPlayAutoTrace
+0x11170	265	ok	ScreenStreamPlayerStubImpl::~ScreenStreamPlayerStubImpl
+0x111e4	287	ok	ScreenStreamPlayerStubImpl::~ScreenStreamPlayerStubImpl
+0x111f8	296	ok	ScreenStreamPlayerStubImpl::start
+0x1125c	312	ok	ScreenStreamPlayerStubImpl::stop
+0x112c0	328	ok	ScreenStreamPlayerStubImpl::setPlayerParams
+0x113c4	388	ok	ScreenStreamPlayerStubImpl::ScreenStreamPlayerStubImpl
+0x11444	407	ok	videoPlayerCreate
+0x114c4	426	ok	videoPlayerDestroy
+0x11530	445	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::std::__cxx11::string::string
+0x23004		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x23008		external	<EXTERNAL>::__gmon_start__
+0x2300c		external	<EXTERNAL>::operator.delete
+0x23010		external	<EXTERNAL>::memset
+0x23014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23018		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2301c		external	<EXTERNAL>::__android_log_print
+0x23020		external	<EXTERNAL>::__gxx_personality_v0
+0x23024		external	<EXTERNAL>::video::SPVideoUiRender::destroy
+0x23028		external	<EXTERNAL>::strlen
+0x2302c		external	<EXTERNAL>::__cxa_end_cleanup
+0x23030		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x23038		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x2303c		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x23040		external	<EXTERNAL>::operator.new
+0x23044		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x23048		external	<EXTERNAL>::video::SPVideoUiRender::create
+0x23050		external	<EXTERNAL>::__cxa_finalize

@@ -1,0 +1,92 @@
+address	line	status	symbol
+0x10a6c	1	ok	_DT_INIT
+0x10a8c	8	ok	<EXTERNAL>::iconv_close
+0x10a98	17	ok	<EXTERNAL>::iconv
+0x10aa4	27	ok	<EXTERNAL>::strcmp
+0x10ab0	36	ok	<EXTERNAL>::strtol
+0x10abc	45	ok	<EXTERNAL>::printf
+0x10ac8	54	ok	<EXTERNAL>::fopen
+0x10ad4	63	ok	<EXTERNAL>::trie_retrieve
+0x10ae0	70	ok	<EXTERNAL>::trie_delete
+0x10aec	77	ok	<EXTERNAL>::fgets
+0x10af8	86	ok	<EXTERNAL>::alpha_map_new
+0x10b04	93	ok	<EXTERNAL>::trie_store
+0x10b10	100	ok	<EXTERNAL>::fwrite
+0x10b1c	109	ok	<EXTERNAL>::trie_new
+0x10b28	116	ok	<EXTERNAL>::puts
+0x10b34	125	ok	<EXTERNAL>::iconv_open
+0x10b40	134	ok	<EXTERNAL>::__libc_start_main
+0x10b58	141	ok	<EXTERNAL>::__ctype_b_loc
+0x10b64	150	ok	<EXTERNAL>::exit
+0x10b70	157	ok	<EXTERNAL>::trie_is_dirty
+0x10b7c	164	ok	<EXTERNAL>::strlen
+0x10b88	173	ok	<EXTERNAL>::strchr
+0x10b94	182	ok	<EXTERNAL>::fprintf
+0x10ba0	191	ok	<EXTERNAL>::alpha_char_strlen
+0x10bac	198	ok	<EXTERNAL>::snprintf
+0x10bb8	207	ok	<EXTERNAL>::__isoc99_sscanf
+0x10bc4	214	ok	<EXTERNAL>::trie_enumerate
+0x10bd0	221	ok	<EXTERNAL>::fclose
+0x10bdc	230	ok	<EXTERNAL>::trie_free
+0x10be8	237	ok	<EXTERNAL>::alpha_map_add_range
+0x10bf4	244	ok	<EXTERNAL>::setlocale
+0x10c00	253	ok	<EXTERNAL>::alpha_map_free
+0x10c0c	260	ok	<EXTERNAL>::nl_langinfo
+0x10c18	269	ok	<EXTERNAL>::trie_save
+0x10c24	276	ok	<EXTERNAL>::trie_new_from_file
+0x10c30	283	ok	<EXTERNAL>::abort
+0x10c3c	290	ok	FUN_00010c3c
+0x10f00	418	ok	entry
+0x10f30	429	ok	FUN_00010f30
+0x10f54	436	ok	FUN_00010f54
+0x10f78	442	ok	FUN_00010f78
+0x10fa4	448	ok	_FINI_0
+0x10fbc	458	ok	_INIT_0
+0x10fc0	464	ok	FUN_00010fc0
+0x110b4	514	ok	FUN_000110b4
+0x11100	545	ok	FUN_00011100
+0x111c0	564	ok	FUN_000111c0
+0x111f4	576	ok	FUN_000111f4
+0x11244	609	ok	FUN_00011244
+0x112c0	630	ok	FUN_000112c0
+0x11454	701	ok	FUN_00011454
+0x114c0	730	ok	FUN_000114c0
+0x116c4	834	ok	FUN_000116c4
+0x1177c	874	ok	FUN_0001177c
+0x117c0	891	ok	_DT_FINI
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x2300c		external	<EXTERNAL>::trie_retrieve
+0x23010		external	<EXTERNAL>::trie_store
+0x23014		external	<EXTERNAL>::strchr
+0x23018		external	<EXTERNAL>::alpha_map_free
+0x2301c		external	<EXTERNAL>::fopen
+0x23020		external	<EXTERNAL>::abort
+0x23024		external	<EXTERNAL>::iconv_close
+0x23028		external	<EXTERNAL>::trie_new
+0x2302c		external	<EXTERNAL>::exit
+0x23030		external	<EXTERNAL>::trie_enumerate
+0x23034		external	<EXTERNAL>::alpha_map_add_range
+0x23038		external	<EXTERNAL>::strtol
+0x2303c		external	<EXTERNAL>::trie_delete
+0x23040		external	<EXTERNAL>::__libc_start_main
+0x23044		external	<EXTERNAL>::fprintf
+0x23048		external	<EXTERNAL>::fgets
+0x2304c		external	<EXTERNAL>::trie_new_from_file
+0x23050		external	<EXTERNAL>::trie_free
+0x23054		external	<EXTERNAL>::iconv_open
+0x23058		external	<EXTERNAL>::strlen
+0x2305c		external	<EXTERNAL>::fclose
+0x23060		external	<EXTERNAL>::__ctype_b_loc
+0x23064		external	<EXTERNAL>::snprintf
+0x23068		external	<EXTERNAL>::strcmp
+0x2306c		external	<EXTERNAL>::alpha_char_strlen
+0x23070		external	<EXTERNAL>::puts
+0x23074		external	<EXTERNAL>::nl_langinfo
+0x23078		external	<EXTERNAL>::trie_save
+0x2307c		external	<EXTERNAL>::__isoc99_sscanf
+0x23080		external	<EXTERNAL>::setlocale
+0x23084		external	<EXTERNAL>::printf
+0x23088		external	<EXTERNAL>::trie_is_dirty
+0x2308c		external	<EXTERNAL>::iconv
+0x23090		external	<EXTERNAL>::alpha_map_new
+0x23094		external	<EXTERNAL>::fwrite

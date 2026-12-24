@@ -1,0 +1,1475 @@
+address	line	status	symbol
+0x35cbc	1	ok	_DT_INIT
+0x35cdc	8	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_range_insert<unsigned_char*>
+0x35ce8	15	ok	<EXTERNAL>::service_utils::MessageQueue::MessageQueue
+0x35cf4	23	ok	android::sp<spbt::BpBlueToothCallbackImpl>::~sp
+0x35d00	31	ok	spbt::BlueToothCallBackHandle::setMicMuteStatus
+0x35d0c	38	ok	<EXTERNAL>::android::RefBase::incStrong
+0x35d18	45	ok	android::wp<android::IBinder::DeathRecipient>::~wp
+0x35d24	53	ok	spbt::BlueToothCallBackHandle::btSrv_isDiscovering
+0x35d30	60	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_erase
+0x35d3c	71	ok	spbt::IBlueTooth::asInterface
+0x35d48	78	ok	spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf
+0x35d64	86	ok	spbt::AutoConnectDevice::btSrv_getAutoConnConfig
+0x35d70	93	ok	spbt::BtDenyListEventHadnlder::getDenyConnection
+0x35d7c	102	ok	<EXTERNAL>::abort
+0x35d88	109	ok	BTPhone_create
+0x35d94	116	ok	spbt::ChannelUnit::getDataReceiver
+0x35da0	123	ok	android::sp<android::IBinder>::~sp
+0x35dac	130	ok	<EXTERNAL>::strzcmp16
+0x35db8	137	ok	<EXTERNAL>::operator.new[]
+0x35dc4	146	ok	BTCall_dump
+0x35dd0	153	ok	spbt::AutoConnectDroppedDevice::stopAutoConnectDroppedDevice
+0x35ddc	161	ok	<EXTERNAL>::__cxa_begin_catch
+0x35dec	168	ok	<EXTERNAL>::BT_GL_MutexUnlock
+0x35df8	175	ok	<EXTERNAL>::BTPhoneMgr_BTPhone_hangupCall
+0x35e04	182	ok	spbt::BlueToothCallbackQueue::pendEventBTServiceCbk
+0x35e10	189	ok	<EXTERNAL>::memcmp
+0x35e1c	198	ok	<EXTERNAL>::BTPhoneMgr_BTPhone_holdCall
+0x35e28	205	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::~BnInterface
+0x35e34	214	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::erase[abi:cxx11]
+0x35e40	224	ok	<EXTERNAL>::service_utils::MessageQueue::sendMessageDelayed
+0x35e4c	231	ok	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x35e58	238	ok	spbt::BlueToothDataReceiverServer::~BlueToothDataReceiverServer
+0x35e64	246	ok	BTCall_resetCall
+0x35e70	253	ok	spbt::AutoConnectDevice::setAutoConnectSpecific
+0x35e9c	260	ok	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x35ea8	267	ok	spbt::BlueTooth::getCallbackBpByKey
+0x35eb4	274	ok	spbt::RfcommFilterEventHandler::getInstance
+0x35ed0	281	ok	spbt::PreTreatmentEvent::BTRfcommCbk
+0x35edc	288	ok	BTPhone_updateCievCallHeldStatusChange
+0x35ee8	295	ok	android::sp<spbt::BnBlueToothDataReceiver>::~sp
+0x35ef4	303	ok	<EXTERNAL>::operator.delete[]
+0x35f00	310	ok	spbt::BtDenyListEventHadnlder::getInstance
+0x35f0c	317	ok	<EXTERNAL>::android::Parcel::writeInt32
+0x35f18	324	ok	spbt::AutoConnectDevice::setAutoConnectAllBonded
+0x35f24	331	ok	<EXTERNAL>::BTSrv_getLocalBtName
+0x35f30	338	ok	<EXTERNAL>::clock_gettime
+0x35f3c	347	ok	<EXTERNAL>::signal
+0x35f48	356	ok	spbt::BlueToothSemWaitAndPost::BlueToothSemWaitAndPost
+0x35f54	365	ok	<EXTERNAL>::android::RefBase::createWeak
+0x35f60	372	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::~BpInterface
+0x35f6c	381	ok	spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf
+0x35f78	389	ok	spbt::AutoConnectDevice::getInstance
+0x35f84	396	ok	<EXTERNAL>::BTPhoneMgr_BTPhone_acceptCall
+0x35f90	403	ok	<EXTERNAL>::android::Parcel::~Parcel
+0x35f9c	410	ok	android::BpInterface<spbt::IBlueToothCallback>::~BpInterface
+0x35fa8	419	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::BpInterface
+0x35fb4	428	ok	spbt::BtRemoveBond::setBtBondedRemovingStatus
+0x35fc0	435	ok	spbt::BlueTooth::AddTimer
+0x35fcc	442	ok	<EXTERNAL>::android::RefBase::weakref_type::attemptIncStrong
+0x35fd8	449	ok	<EXTERNAL>::BTPhoneMgr_BTPhone_toggleHandsfree
+0x36004	456	ok	std::vector<unsigned_int,std::allocator<unsigned_int>>::_M_realloc_insert<unsigned_int_const&>
+0x36010	464	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::emplace_back<unsigned_char>
+0x3601c	472	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x36038	480	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x36044	487	ok	spbt::BlueToothDataReceiverDeath::BlueToothDataReceiverDeath
+0x36050	496	ok	spbt::BtRemoveBond::setMaxPairedDevice
+0x3605c	503	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::_M_erase
+0x36068	514	ok	BTCall_clearInfo
+0x36074	521	ok	spbt::ProfileConnectManager::ProfileConnectManager
+0x36080	528	ok	<EXTERNAL>::BT_GL_MutexLock
+0x3609c	535	ok	spbt::BnBlueToothDataReceiver::~BnBlueToothDataReceiver
+0x360ac	543	ok	std::__copy_move<false,true,std::random_access_iterator_tag>::__copy_m<unsigned_char>
+0x360b8	553	ok	spbt::IBlueToothCallback::~IBlueToothCallback
+0x360c4	560	ok	spbt::IBlueTooth::getInterfaceDescriptor
+0x360c8	567	ok	spbt::IBlueTooth::getInterfaceDescriptor
+0x360e4	574	ok	<EXTERNAL>::BT_GL_MutexDelete
+0x360f0	581	ok	spbt::BTCBKQueueMsgHandler::BTCBKQueueMsgHandler
+0x3610c	590	ok	std::vector<int,std::allocator<int>>::_M_realloc_insert<int_const&>
+0x36118	597	ok	android::sp<spbt::ChannelUnit>::sp
+0x36124	604	ok	std::vector<spbt::BTServiceEvent,std::allocator<spbt::BTServiceEvent>>::_M_realloc_insert<spbt::BTServiceEvent_const&>
+0x36130	613	ok	BTPhonebookParser_getParserBuf
+0x3613c	620	ok	spbt::IBlueToothDataReceiver::IBlueToothDataReceiver
+0x36148	627	ok	spbt::BpBlueTooth::~BpBlueTooth
+0x36154	634	ok	spbt::IBlueToothDataReceiver::~IBlueToothDataReceiver
+0x36160	641	ok	<EXTERNAL>::sem_getvalue
+0x3616c	650	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_erase
+0x36178	661	ok	spbt::BlueToothServerToApplicationEventHandler::getInstance
+0x36184	670	ok	BTPhonebookParser_vCardParser
+0x36190	677	ok	<EXTERNAL>::std::__throw_length_error
+0x3619c	684	ok	<EXTERNAL>::sem_init
+0x361a8	693	ok	<EXTERNAL>::__cxa_guard_release
+0x361b8	700	ok	<EXTERNAL>::operator.delete
+0x361c8	707	ok	<EXTERNAL>::memset
+0x361d4	716	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_emplace_unique<std::pair<int,int>>
+0x361e0	725	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_copy<std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_Alloc_node>
+0x361ec	741	ok	spbt::BtRemoveBond::getInstance
+0x361f8	748	ok	spbt::BTUTF8CharCheck::isUTF8_2_HEAD
+0x36204	755	ok	BTPhone_sm_do_sm
+0x36210	762	ok	spbt::AutoConnectDevice::setAutoConnectFirstBonded
+0x3621c	769	ok	spbt::BtRemoveBond::isBtBondedRemoving
+0x36228	776	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,unsigned_int>>
+0x36244	788	ok	std::vector<_DeviceProfileConnectInform,std::allocator<_DeviceProfileConnectInform>>::_M_realloc_insert<_DeviceProfileConnectInform_const&>
+0x36250	797	ok	spbt::BpBlueToothDataReceiver::BpBlueToothDataReceiver
+0x3626c	805	ok	spbt::ChannelUnit::operator==
+0x36278	812	ok	<EXTERNAL>::BTSrv_getLocalBtAddr
+0x36294	819	ok	std::__equal<true>::equal<unsigned_char>
+0x362a0	828	ok	android::sp<spbt::ChannelUnit>::~sp
+0x362ac	835	ok	android::sp<service_utils::MessageQueue>::~sp
+0x362b8	842	ok	android::sp<android::MessageHandler>::~sp
+0x362c4	849	ok	<EXTERNAL>::android::IInterface::~IInterface
+0x362d0	856	ok	<EXTERNAL>::android::defaultServiceManager
+0x362ec	863	ok	android::sp<spbt::BlueToothDataReceiverItf>::~sp
+0x362f8	871	ok	BTPhone_init
+0x36304	878	ok	spbt::BlueToothDataReceiverServer::connectBlueToothService
+0x36310	886	ok	spbt::ChannelUnit::~ChannelUnit
+0x3631c	893	ok	<EXTERNAL>::BTSrv_connect
+0x36328	900	ok	spbt::IBlueTooth::~IBlueTooth
+0x36354	907	ok	spbt::BlueToothServerToApplicationEventHandler::establishCallback
+0x36360	914	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::_M_erase
+0x3637c	925	ok	<EXTERNAL>::usleep
+0x3638c	934	ok	<EXTERNAL>::__aeabi_atexit
+0x36398	941	ok	spbt::IBlueToothCallback::asInterface
+0x363a4	948	ok	BTPhone_updateClcc
+0x363b0	955	ok	<EXTERNAL>::BT_GL_Free
+0x363bc	962	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::clear
+0x363c8	973	ok	spbt::BpBlueToothCallback::~BpBlueToothCallback
+0x363d4	980	ok	android::BpInterface<spbt::IBlueToothCallback>::BpInterface
+0x363e0	989	ok	spbt::BlueToothCallBackHandle::btSrv_getState
+0x363ec	996	ok	<EXTERNAL>::android::Parcel::read
+0x363f8	1003	ok	spbt::BnBlueTooth::addBTPhoneHistoryRecordIndex
+0x36404	1010	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::BnInterface
+0x36410	1017	ok	<EXTERNAL>::free
+0x3641c	1024	ok	android::wp<android::IBinder::DeathRecipient>::wp<spbt::BTApplicationDeathRecipient>
+0x36428	1033	ok	BTPhone_deinit
+0x36434	1040	ok	<EXTERNAL>::android::BBinder::BBinder
+0x36440	1047	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::_M_insert_unique<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>
+0x3644c	1059	ok	<EXTERNAL>::BT_GL_Malloc
+0x36458	1066	ok	std::__lexicographical_compare<true>::__lc<unsigned_char,unsigned_char>
+0x36468	1076	ok	spbt::BlueTooth::DeleteTimer
+0x36474	1083	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::_M_emplace_unique<std::pair<int,android::sp<spbt::IBlueToothCallback>>>
+0x36484	1093	ok	<EXTERNAL>::__android_log_print
+0x36490	1100	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x3649c	1108	ok	spbt::BluetoothDataReceiverClient::~BluetoothDataReceiverClient
+0x364a8	1116	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::erase[abi:cxx11]
+0x364b4	1126	ok	<EXTERNAL>::android::Parcel::readInt32
+0x364c0	1133	ok	spbt::BlueToothCallBackHandle::btSrv_getScanMode
+0x364cc	1140	ok	<EXTERNAL>::__gxx_personality_v0
+0x364d8	1147	ok	<EXTERNAL>::android::String16::~String16
+0x364e4	1154	ok	spbt::BlueToothCallBackHandle::setIsBtOffToTurnON
+0x364f0	1161	ok	spbt::BlueToothCallBackHandle::BlueToothCallBackHandle
+0x364fc	1169	ok	BTCall_clone
+0x36508	1176	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_copy<std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_Alloc_node>
+0x36514	1192	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x36520	1201	ok	android::sp<spbt::BTApplicationDeathRecipient>::sp
+0x3652c	1210	ok	BTPhone_updateClccFinished
+0x36538	1217	ok	spbt::IBlueToothDataReceiver::getInterfaceDescriptor
+0x3653c	1224	ok	spbt::IBlueToothDataReceiver::getInterfaceDescriptor
+0x3654c	1231	ok	<EXTERNAL>::BTSrv_removeBond
+0x36558	1238	ok	std::vector<unsigned_int,std::allocator<unsigned_int>>::push_back
+0x36564	1247	ok	BTCall_updateByCiev
+0x36570	1254	ok	spbt::BnBlueTooth::getBTPhoneHistoryRecordIndex
+0x3657c	1261	ok	spbt::BTUTF8CharCheck::changeUTF8CharEndToValid
+0x36588	1269	ok	BTCall_init
+0x36594	1276	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,int>>
+0x365a0	1287	ok	BTCall_setDirection
+0x365ac	1294	ok	BTPhone_sm_getState
+0x365c8	1301	ok	android::sp<android::IInterface>::~sp
+0x365d4	1308	ok	android::BpInterface<spbt::IBlueTooth>::BpInterface
+0x365e0	1316	ok	<EXTERNAL>::strlen
+0x365ec	1325	ok	spbt::BpBlueToothDataReceiver::~BpBlueToothDataReceiver
+0x365f8	1333	ok	android::sp<spbt::IBlueTooth>::~sp
+0x36604	1340	ok	<EXTERNAL>::android::Parcel::write
+0x36610	1347	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::find
+0x3661c	1358	ok	std::_Vector_base<unsigned_int,std::allocator<unsigned_int>>::~_Vector_base
+0x36628	1367	ok	android::wp<android::IBinder::DeathRecipient>::wp<spbt::BlueToothDataReceiverDeath>
+0x36634	1376	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base
+0x36640	1385	ok	<EXTERNAL>::android::IInterface::IInterface
+0x3664c	1392	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::~BpInterface
+0x36658	1401	ok	<EXTERNAL>::memcpy
+0x36664	1410	ok	spbt::BTUTF8CharCheck::isUTF8_3_HEAD
+0x36670	1417	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
+0x3667c	1426	ok	<EXTERNAL>::BTPhoneMgr_BTPhone_PressDtmf
+0x36688	1433	ok	BTCall_addCallNumber
+0x36694	1440	ok	spbt::BlueToothCallBackHandle::BTServiceCbkHandle
+0x366a0	1447	ok	<EXTERNAL>::__cxa_guard_abort
+0x366ac	1454	ok	spbt::BtPhoneCallStatus::getInstance
+0x366b8	1461	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::swap
+0x366c4	1472	ok	<EXTERNAL>::android::RefBase::decStrong
+0x366d0	1479	ok	spbt::AutoConnectDevice::btSrv_setMaxPairDeviceNumber
+0x366dc	1486	ok	spbt::BlueToothCallBackHandle::btAddrIsExistInVec
+0x366e8	1495	ok	<EXTERNAL>::android::String16::String16
+0x366f4	1502	ok	spbt::BpBlueToothCallbackImpl::BpBlueToothCallbackImpl
+0x36700	1510	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,char*>,std::_Select1st<std::pair<unsigned_int_const,char*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,char*>>>::_M_erase
+0x3670c	1521	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x36718	1528	ok	spbt::BtRemoveBond::btSrv_removeBond
+0x36734	1535	ok	<EXTERNAL>::alarm
+0x36750	1544	ok	spbt::AutoConnectDevice::connectFisrtDevice
+0x3677c	1551	ok	BTPhone_updateCievCallStatusChange
+0x36788	1558	ok	<EXTERNAL>::sem_post
+0x36794	1567	ok	<EXTERNAL>::__cxa_end_cleanup
+0x367b0	1574	ok	spbt::BlueToothServerToApplicationEventHandler::releaseCallback
+0x367bc	1581	ok	spbt::BpBlueToothCallback::BpBlueToothCallback
+0x367c8	1589	ok	spbt::BluetoothDataReceiverClient::findChannel
+0x367d4	1596	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::find
+0x367e0	1607	ok	BTPhonebookParser_atDataParser
+0x367ec	1614	ok	spbt::BlueToothRfcommDataReceiver::~BlueToothRfcommDataReceiver
+0x367f8	1622	ok	spbt::ProfileConnectManager::BTRfcommCbkRecordProfileStatus
+0x36804	1629	ok	spbt::RfcommFilterEventHandler::btRfcommMgr_bondCallBack
+0x36810	1638	ok	BTPhonebookParser_init
+0x3681c	1645	ok	android::sp<spbt::IBlueToothDataReceiver>::sp
+0x36828	1653	ok	android::sp<spbt::BTApplicationDeathRecipient>::~sp
+0x36834	1661	ok	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x36840	1668	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x3684c	1675	ok	spbt::BnBlueTooth::releaseBTPhoneHistoryRecordBuffer
+0x36858	1682	ok	spbt::BpBlueTooth::BpBlueTooth
+0x36864	1689	ok	spbt::ChannelUnit::clearPort
+0x36870	1696	ok	spbt::BtScanTimeout::getInstance
+0x3687c	1703	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::insert<unsigned_char*,void>
+0x36888	1710	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x36894	1717	ok	spbt::BtDenyListEventHadnlder::btConnectClearAllProfileDenyList
+0x368a0	1724	ok	spbt::BlueTooth::BlueTooth
+0x368ac	1731	ok	<EXTERNAL>::__cxa_end_catch
+0x368b8	1738	ok	<EXTERNAL>::__cxa_guard_acquire
+0x368c4	1745	ok	<EXTERNAL>::android::IInterface::asBinder
+0x368d0	1752	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x368ec	1759	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x368f8	1766	ok	spbt::RfcommFilterEventHandler::btRfcommMgr_unbondCallBackByKey
+0x36914	1775	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x36920	1783	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_emplace_equal<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,unsigned_int>>
+0x3692c	1796	ok	<EXTERNAL>::BTPhoneMgr_BTPhone_rejectCall
+0x36938	1803	ok	spbt::BlueTooth::~BlueTooth
+0x36944	1810	ok	<EXTERNAL>::android::Parcel::Parcel
+0x36950	1817	ok	spbt::BlueToothCallbackQueue::BlueToothCallbackQueue
+0x3695c	1824	ok	spbt::ChannelUnit::operator==
+0x36968	1831	ok	spbt::AutoConnectDevice::btSrv_setAutoConnConfig
+0x36974	1838	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::clear
+0x36980	1849	ok	std::_Rb_tree_header::_Rb_tree_header
+0x3698c	1856	ok	spbt::IBlueToothDataReceiver::asInterface
+0x36998	1863	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::~BnInterface
+0x369a4	1872	ok	<EXTERNAL>::BTSrv_disconnect
+0x369b0	1879	ok	spbt::BlueToothServerToApplicationEventHandler::BTPhoneCbk
+0x369bc	1886	ok	BTCall_deinit
+0x369c8	1893	ok	spbt::RfcommFilterEventHandler::getUUidFromEvent
+0x369d8	1900	ok	spbt::AutoConnectDevice::btSrv_startAutoConnection
+0x369e4	1907	ok	spbt::BlueToothServerToApplicationEventHandler::getCallbackBpByKey
+0x369f0	1914	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_Rb_tree
+0x369fc	1923	ok	<EXTERNAL>::malloc
+0x36a08	1932	ok	BTCall_setStatus
+0x36a14	1939	ok	spbt::ProfileConnectManager::init
+0x36a20	1946	ok	spbt::RfcommFilterEventHandler::btRfcommMgr_unbondCallBack
+0x36a2c	1955	ok	android::BpInterface<spbt::IBlueTooth>::~BpInterface
+0x36a38	1963	ok	spbt::BlueToothCallBackHandle::getInstance
+0x36a44	1970	ok	<EXTERNAL>::android::RefBase::RefBase
+0x36a50	1977	ok	<EXTERNAL>::spbt::BlueToothOperationFactory::createOperate
+0x36a6c	1984	ok	spbt::AutoConnectDevice::isDeviceConnectConfigProfile
+0x36a78	1991	ok	<EXTERNAL>::android::Parcel::readStrongBinder
+0x36a84	1998	ok	<EXTERNAL>::sem_timedwait
+0x36a90	2007	ok	spbt::IBlueTooth::IBlueTooth
+0x36a9c	2014	ok	spbt::BpBlueToothCallback::~BpBlueToothCallback
+0x36ab8	2021	ok	BTPhone_updateCievCallSetupStatusChange
+0x36ad4	2028	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_erase
+0x36ae0	2039	ok	spbt::ChannelUnit::operator==
+0x36aec	2046	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x36af8	2053	ok	std::operator<
+0x36b14	2062	ok	spbt::BTApplicationDeathRecipient::BTApplicationDeathRecipient
+0x36b20	2071	ok	spbt::IBlueToothCallback::~IBlueToothCallback
+0x36b2c	2078	ok	<EXTERNAL>::__dynamic_cast
+0x36b38	2085	ok	<EXTERNAL>::std::__throw_logic_error
+0x36b44	2092	ok	BTPhone_sm_init
+0x36b60	2099	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x36b6c	2106	ok	spbt::AutoConnectDevice::isDeviceConnectNumberFull
+0x36b78	2113	ok	spbt::IBlueToothCallback::IBlueToothCallback
+0x36b84	2120	ok	<EXTERNAL>::android::BBinder::~BBinder
+0x36b90	2127	ok	spbt::ChannelUnit::ChannelUnit
+0x36b9c	2134	ok	<EXTERNAL>::BTPhoneMgr_BTPhone_dial
+0x36ba8	2141	ok	std::__cxx11::string::_M_construct<char_const*>
+0x36bb4	2148	ok	spbt::BtDenyListEventHadnlder::cleanDenyConnection
+0x36bc0	2156	ok	BTCall_setConferenceCall
+0x36bdc	2163	ok	<EXTERNAL>::BT_GL_MutexCreate
+0x36be8	2170	ok	<EXTERNAL>::memmove
+0x36bf4	2179	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::erase
+0x36c00	2190	ok	spbt::ProfileConnectManager::getInstance
+0x36c0c	2197	ok	android::BpInterface<spbt::IBlueToothCallback>::~BpInterface
+0x36c18	2206	ok	std::__cxx11::_List_base<android::sp<spbt::ChannelUnit>,std::allocator<android::sp<spbt::ChannelUnit>>>::_M_clear
+0x36c24	2217	ok	spbt::BluetoothDataReceiverClient::findChannel
+0x36c30	2226	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::~_Rb_tree
+0x36c3c	2237	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x36c48	2244	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x36c54	2251	ok	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x36c60	2258	ok	std::vector<spbt::_BTAddr,std::allocator<spbt::_BTAddr>>::_M_realloc_insert<spbt::_BTAddr_const&>
+0x36c7c	2267	ok	spbt::BnBlueTooth::BnBlueTooth
+0x36c88	2274	ok	android::BnInterface<spbt::IBlueTooth>::BnInterface
+0x36c94	2281	ok	<EXTERNAL>::__cxa_throw_bad_array_new_length
+0x36ca0	2288	ok	spbt::BlueToothRfcommDataReceiver::BlueToothRfcommDataReceiver
+0x36cac	2297	ok	spbt::ProfileConnectManager::BTRfcommCbkRecordRfcommStatus
+0x36cb8	2304	ok	spbt::ProfileConnectManager::isNoneProfileConnected
+0x36cd4	2312	ok	<EXTERNAL>::android::Parcel::checkInterface
+0x36ce0	2319	ok	spbt::AutoConnectDevice::isDeviceInRecordConnectedDeviceList
+0x36cec	2326	ok	spbt::ProfileConnectManager::getHandleByUUidAndAddress
+0x36cf8	2335	ok	spbt::BlueToothDataReceiverDeath::~BlueToothDataReceiverDeath
+0x36d04	2343	ok	BTPhone_destroy
+0x36d10	2350	ok	spbt::RfcommFilterEventHandler::findUUidBondCallBACK
+0x36d1c	2357	ok	android::BpInterface<spbt::IBlueTooth>::~BpInterface
+0x36d28	2365	ok	android::sp<spbt::IBlueToothCallback>::sp
+0x36d34	2373	ok	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x36d40	2380	ok	spbt::BluetoothDataReceiverClient::freeChannel
+0x36d4c	2387	ok	spbt::BnBlueToothDataReceiver::BnBlueToothDataReceiver
+0x36d58	2394	ok	spbt::BlueToothCallBackHandle::deleteVecElementByBTAddr
+0x36d64	2403	ok	BTPhone_sm_deinit
+0x36d70	2410	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::~_Rb_tree
+0x36d8c	2421	ok	<EXTERNAL>::android::BBinder::onTransact
+0x36d98	2428	ok	std::__cxx11::list<android::sp<spbt::ChannelUnit>,std::allocator<android::sp<spbt::ChannelUnit>>>::erase
+0x36da4	2437	ok	spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl
+0x36db0	2445	ok	spbt::BTUTF8CharCheck::BTAudioCbk
+0x36dbc	2452	ok	android::sp<spbt::IBlueToothDataReceiver>::~sp
+0x36dc8	2460	ok	<EXTERNAL>::strncmp
+0x36dd4	2469	ok	spbt::BtScanTimeout::btSrv_getDiscoverableTimeout
+0x36de0	2476	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x36dec	2483	ok	spbt::BtDenyListEventHadnlder::setDenyConnection
+0x36df8	2492	ok	spbt::ChannelUnit::setPort
+0x36e04	2499	ok	spbt::BlueToothSemWaitAndPost::~BlueToothSemWaitAndPost
+0x36e10	2507	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x36e1c	2514	ok	android::sp<android::IServiceManager>::~sp
+0x36e28	2521	ok	spbt::IBlueToothDataReceiver::~IBlueToothDataReceiver
+0x36e34	2528	ok	<EXTERNAL>::operator.delete
+0x36e40	2535	ok	<EXTERNAL>::__cxa_rethrow
+0x36e4c	2542	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::erase[abi:cxx11]
+0x36e58	2552	ok	android::sp<spbt::BlueToothDataReceiverDeath>::~sp
+0x36e74	2560	ok	<EXTERNAL>::operator.new
+0x36e80	2569	ok	spbt::BluetoothDataReceiverClient::isAllocateChannel
+0x36e8c	2576	ok	spbt::ProfileConnectManager::btSrv_getConnectionState
+0x36e98	2583	ok	spbt::BpBlueToothCallback::BpBlueToothCallback
+0x36ea4	2591	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::push_back
+0x36ec0	2598	ok	spbt::BTApplicationDeathRecipient::~BTApplicationDeathRecipient
+0x36ecc	2606	ok	spbt::BTCBKQueueMsgHandler::~BTCBKQueueMsgHandler
+0x36ed8	2613	ok	android::sp<android::MessageHandler>::sp<spbt::BTCBKQueueMsgHandler>
+0x36ee4	2622	ok	android::sp<spbt::IBlueToothCallback>::~sp
+0x36ef0	2629	ok	<EXTERNAL>::service_utils::MessageQueue::start
+0x36efc	2636	ok	spbt::BTUTF8CharCheck::isUTF8_4_HEAD
+0x36f08	2643	ok	spbt::IBlueToothCallback::getInterfaceDescriptor
+0x36f14	2650	ok	spbt::BlueToothServerToApplicationEventHandler::getCallbackBp
+0x36f20	2657	ok	spbt::BtScanTimeout::btSrv_setDiscoverableTimeout
+0x36f2c	2664	ok	android::sp<spbt::BluetoothDataReceiverClient>::~sp
+0x36f38	2672	ok	spbt::BTUTF8CharCheck::checkLastUTF8HeadInChar
+0x36f44	2680	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_check_len
+0x36f50	2689	ok	<EXTERNAL>::__cxa_finalize
+0x36f5c	2696	ok	spbt::AutoConnectDroppedDevice::getInstance
+0x36f6c	2703	ok	spbt::AutoConnectDevice::btSrv_stopAutoConnection
+0x36f88	2710	ok	bt_phone_send_mgr_msg
+0x36f94	2717	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_M_create_storage
+0x36fa0	2726	ok	spbt::IBlueTooth::~IBlueTooth
+0x36fac	2733	ok	android::sp<spbt::BlueToothRfcommDataReceiver>::~sp
+0x36fb8	2741	ok	spbt::BlueToothServerToApplicationEventHandler::findCallbackBpKey
+0x36fc4	2750	ok	spbt::BlueToothCallBackHandle::getMicMuteStatus
+0x36fd0	2757	ok	spbt::ProfileConnectManager::getHandleByAddressAndIndex
+0x36ff0	2766	ok	entry
+0x37030	2777	ok	_INIT_2
+0x37070	2786	ok	_INIT_3
+0x370a4	2799	ok	_INIT_4
+0x370e4	2807	ok	FUN_000370e4
+0x37108	2814	ok	FUN_00037108
+0x37134	2820	ok	FUN_00037134
+0x37168	2826	ok	_FINI_0
+0x371a8	2837	ok	_INIT_0
+0x371ac	2843	ok	spbt::BnBlueToothDataReceiver::sendData
+0x371b0	2849	ok	spbt::IBlueToothDataReceiver::getInterfaceDescriptor
+0x371cc	2855	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::onAsBinder
+0x371d0	2863	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::onAsBinder
+0x371d4	2871	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::getInterfaceDescriptor
+0x371d8	2878	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::getInterfaceDescriptor
+0x371e0	2887	ok	spbt::BnBlueToothDataReceiver::onTransact
+0x373b8	2977	ok	spbt::BnBlueToothDataReceiver::onTransact
+0x373c0	2986	ok	FUN_000373c0
+0x373f0	3002	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::queryLocalInterface
+0x37448	3038	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::queryLocalInterface
+0x37450	3047	ok	spbt::BpBlueToothDataReceiver::sendRfcommConnect
+0x374dc	3070	ok	spbt::BpBlueToothDataReceiver::sendRfcommDisconnect
+0x37566	3093	ok	spbt::BpBlueToothDataReceiver::sendRfcommData
+0x375dc	3114	ok	spbt::BpBlueToothDataReceiver::sendData
+0x376ac	3178	ok	spbt::IBlueToothDataReceiver::IBlueToothDataReceiver
+0x376c8	3194	ok	spbt::IBlueToothDataReceiver::IBlueToothDataReceiver
+0x37744	3204	ok	spbt::IBlueToothDataReceiver::~IBlueToothDataReceiver
+0x377c0	3218	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::~BpInterface
+0x377c8	3235	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::~BpInterface
+0x377d0	3248	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::~BpInterface
+0x377e0	3257	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::~BpInterface
+0x377e6	3266	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::~BpInterface
+0x377fa	3276	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::~BpInterface
+0x3780a	3285	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::~BpInterface
+0x37810	3294	ok	spbt::IBlueToothDataReceiver::~IBlueToothDataReceiver
+0x37818	3304	ok	spbt::IBlueToothDataReceiver::~IBlueToothDataReceiver
+0x3782a	3311	ok	spbt::IBlueToothDataReceiver::~IBlueToothDataReceiver
+0x3783e	3320	ok	spbt::IBlueToothDataReceiver::~IBlueToothDataReceiver
+0x37850	3327	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::BnInterface
+0x3788c	3345	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::BnInterface
+0x37950	3358	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::~BnInterface
+0x37958	3375	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::~BnInterface
+0x37960	3388	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::~BnInterface
+0x37970	3397	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::~BnInterface
+0x37976	3406	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::~BnInterface
+0x3798a	3416	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::~BnInterface
+0x3799a	3425	ok	android::BnInterface<spbt::IBlueToothDataReceiver>::~BnInterface
+0x379a0	3434	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::BpInterface
+0x379e0	3452	ok	spbt::BpBlueToothDataReceiver::BpBlueToothDataReceiver
+0x37a34	3465	ok	spbt::BpBlueToothDataReceiver::BpBlueToothDataReceiver
+0x37a54	3482	ok	android::BpInterface<spbt::IBlueToothDataReceiver>::BpInterface
+0x37aa8	3493	ok	android::sp<android::IInterface>::~sp
+0x37ac4	3506	ok	spbt::IBlueToothDataReceiver::asInterface
+0x37b8c	3542	ok	android::sp<spbt::BlueToothDataReceiverItf>::~sp
+0x37ba8	3555	ok	spbt::BnBlueToothDataReceiver::BnBlueToothDataReceiver
+0x37cb0	3573	ok	spbt::BnBlueToothDataReceiver::~BnBlueToothDataReceiver
+0x37cb8	3597	ok	spbt::BnBlueToothDataReceiver::~BnBlueToothDataReceiver
+0x37cc0	3619	ok	spbt::BnBlueToothDataReceiver::~BnBlueToothDataReceiver
+0x37cd2	3627	ok	spbt::BnBlueToothDataReceiver::~BnBlueToothDataReceiver
+0x37cda	3635	ok	spbt::BnBlueToothDataReceiver::~BnBlueToothDataReceiver
+0x37cee	3644	ok	spbt::BnBlueToothDataReceiver::~BnBlueToothDataReceiver
+0x37d00	3652	ok	spbt::BnBlueToothDataReceiver::~BnBlueToothDataReceiver
+0x37d08	3660	ok	spbt::BnBlueToothDataReceiver::BnBlueToothDataReceiver
+0x37db8	3681	ok	spbt::BpBlueToothDataReceiver::~BpBlueToothDataReceiver
+0x37dc0	3694	ok	spbt::BpBlueToothDataReceiver::~BpBlueToothDataReceiver
+0x37dc6	3702	ok	spbt::BpBlueToothDataReceiver::~BpBlueToothDataReceiver
+0x37dd6	3710	ok	spbt::BpBlueToothDataReceiver::~BpBlueToothDataReceiver
+0x37dea	3719	ok	spbt::BpBlueToothDataReceiver::~BpBlueToothDataReceiver
+0x37df0	3727	ok	spbt::BpBlueToothDataReceiver::~BpBlueToothDataReceiver
+0x37e00	3735	ok	spbt::BpBlueToothDataReceiver::~BpBlueToothDataReceiver
+0x37e08	3751	ok	android::BnInterface<spbt::IBlueTooth>::onAsBinder
+0x37e0c	3758	ok	spbt::BlueTooth::registerBTCallback
+0x37e44	3767	ok	spbt::BlueTooth::unregisterBTCallback
+0x37e7c	3776	ok	spbt::BlueTooth::btSrv_startAutoConnectionAddr
+0x37eb4	3784	ok	spbt::BlueTooth::btSrv_setBondedDevice
+0x37eec	3792	ok	spbt::BlueTooth::btSrv_enable_ex
+0x37f24	3800	ok	spbt::BlueTooth::btSrv_isScoAudioOn
+0x37f5c	3808	ok	spbt::BlueTooth::btSrv_isA2dpInOn
+0x37f94	3816	ok	spbt::BlueTooth::btSrv_isA2dpOutOn
+0x37fcc	3824	ok	spbt::BlueTooth::btSrv_setPinReply
+0x38004	3833	ok	spbt::BlueTooth::btSrv_setLocalPin
+0x3803c	3841	ok	spbt::BlueTooth::btSrv_getLocalPin
+0x38074	3849	ok	spbt::BlueTooth::btSrv_setPairingConfirmation
+0x380ac	3858	ok	spbt::BlueTooth::btSrv_setPairMode
+0x380e4	3867	ok	spbt::BlueTooth::btSrv_userReset
+0x3811c	3875	ok	spbt::BlueTooth::btSrv_factoryReset
+0x38154	3883	ok	spbt::BlueTooth::btSrv_setDutMode
+0x3818c	3891	ok	spbt::BlueTooth::btSrv_setLocalUuid
+0x381c4	3900	ok	spbt::BlueTooth::btSrv_getDeviceUuid
+0x381fc	3909	ok	spbt::BlueTooth::btSrv_getVersion
+0x38234	3917	ok	spbt::BlueTooth::btSrv_regSdpRfcommUuid
+0x3826c	3926	ok	spbt::BlueTooth::btSrv_unregSdpRfcommUuid
+0x382a4	3935	ok	spbt::BlueTooth::btSrv_getLocalOobData
+0x382dc	3944	ok	spbt::BlueTooth::btSrv_getPhoneCurrentTime
+0x38314	3952	ok	spbt::BlueTooth::btSrv_GattregGattUuid
+0x3834c	3960	ok	spbt::BlueTooth::btSrv_GattunregGattUuid
+0x38384	3968	ok	spbt::BlueTooth::btSrv_GattaddPrimaryService
+0x383bc	3976	ok	spbt::BlueTooth::btSrv_GattaddCharacService
+0x383f4	3986	ok	spbt::BlueTooth::btSrv_GattaddDescripService
+0x3842c	3996	ok	spbt::BlueTooth::btSrv_GattaddAllService
+0x38464	4004	ok	spbt::BlueTooth::btSrv_GattWriteData
+0x3849c	4014	ok	spbt::BlueTooth::btSrv_GattDisconnect
+0x384d4	4022	ok	spbt::BlueTooth::btSrv_GattSetEventMask
+0x3850c	4031	ok	spbt::BlueTooth::btSrvTest_txInit
+0x38544	4039	ok	spbt::BlueTooth::btSrvTest_rxInit
+0x3857c	4047	ok	spbt::BlueTooth::btSrvTest_vcoInit
+0x385b4	4055	ok	spbt::BlueTooth::btSrvTest_setHop
+0x385ec	4063	ok	spbt::BlueTooth::btSrvTest_setEdrType
+0x38624	4072	ok	spbt::BlueTooth::btSrvTest_setTransMode
+0x3865c	4081	ok	spbt::BlueTooth::btSrvTest_setPattern
+0x38694	4089	ok	spbt::BlueTooth::btSrvTest_sendPackagedCmd
+0x386cc	4097	ok	spbt::BlueTooth::btSrvTest_setTxPackageType
+0x38704	4107	ok	spbt::BlueTooth::btSrvTest_vcoSwitchHop
+0x3873c	4115	ok	spbt::BlueTooth::btSrvTest_reset
+0x38774	4123	ok	spbt::BlueTooth::btSrvTest_setTxPowerLeavel
+0x387ac	4133	ok	spbt::BlueTooth::btSrvTest_pcInit
+0x387e4	4141	ok	spbt::BlueTooth::btSrvTest_setPower
+0x3881c	4149	ok	spbt::BlueTooth::btSrvTest_micLoopback
+0x38854	4157	ok	spbt::BlueTooth::btSrvTest_pcDeinit
+0x3888c	4165	ok	spbt::BlueTooth::btPhoneMgr_isCallProgressing
+0x388c4	4173	ok	spbt::BlueTooth::btPhoneMgr_isPhonebookDownloading
+0x388fc	4181	ok	spbt::BlueTooth::btPhoneMgr_isHistoryDownloading
+0x38934	4189	ok	spbt::BlueTooth::btPhoneMgr_getIncomingCallPhone
+0x3896c	4197	ok	spbt::BlueTooth::btPhoneMgr_getOutgoingCallPhone
+0x389a4	4205	ok	spbt::BlueTooth::btPhoneMgr_getProgressCallPhone
+0x389dc	4213	ok	spbt::BlueTooth::btPhoneMgr_getIncomingCallNum
+0x38a14	4222	ok	spbt::BlueTooth::btPhoneMgr_getOutgoingCallNum
+0x38a4c	4231	ok	spbt::BlueTooth::btPhoneMgr_allowHfpAudio
+0x38a84	4239	ok	spbt::BlueTooth::btPhoneMgr_disallowHfpAudio
+0x38abc	4247	ok	spbt::BlueTooth::btPhoneMgr_setRingtone
+0x38af4	4256	ok	spbt::BlueTooth::btPhoneMgr_clearRingtone
+0x38b2c	4264	ok	spbt::BlueTooth::btPhoneMgr_setPlayRingtoneMode
+0x38b64	4274	ok	spbt::BlueTooth::btPhoneMgr_setSpkVol
+0x38b9c	4283	ok	spbt::BlueTooth::btPhoneMgr_SendATCmd_ClCC
+0x38bd4	4291	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_getScoSamplingRate
+0x38c0c	4301	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_getVRStatus
+0x38c44	4310	ok	spbt::BlueTooth::btPhoneMgr_BTPhonebook_loadHistoryLogData
+0x38c7c	4320	ok	spbt::BlueTooth::btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly
+0x38cb4	4331	ok	spbt::BlueTooth::btPhoneMgr_BTPhonebook_cancelReloadPhonebook
+0x38cec	4340	ok	spbt::BlueTooth::btPhoneMgr_BTPhonebook_pullVcardList
+0x38d24	4350	ok	spbt::BlueTooth::btPhoneMgr_pbap_test_init
+0x38d5c	4358	ok	spbt::BlueTooth::btPhoneMgr_pbap_test_deinit
+0x38d94	4366	ok	spbt::BlueTooth::btPhoneMgr_pbap_test_connect
+0x38dcc	4374	ok	spbt::BlueTooth::btPhoneMgr_pbap_test_disconnect
+0x38e04	4382	ok	spbt::BlueTooth::btPhoneMgr_pbap_test_getPhoneBook
+0x38e3c	4390	ok	spbt::BlueTooth::btPhoneMgr_pbap_test_setFeature
+0x38e74	4398	ok	spbt::BlueTooth::btAudioMgr_allowAudioIn
+0x38eac	4406	ok	spbt::BlueTooth::btAudioMgr_disallowAudioIn
+0x38ee4	4414	ok	spbt::BlueTooth::btAudioMgr_getAudioStatus
+0x38f1c	4423	ok	spbt::BlueTooth::btAudioMgr_isDeviceAudioOccupied
+0x38f54	4432	ok	spbt::BlueTooth::btAudioMgr_getA2dpSampleRate
+0x38f8c	4442	ok	spbt::BlueTooth::btAudioMgr_isAvrcp14BrowsingChanelSupported
+0x38fc4	4452	ok	spbt::BlueTooth::btAudioMgr_getAvrcpVersion
+0x38ffc	4461	ok	spbt::BlueTooth::btAudioMgr_listPlayerSettingValidValues
+0x39034	4471	ok	spbt::BlueTooth::btAudioMgr_setAVRCPCoverPath
+0x3906c	4479	ok	spbt::BlueTooth::btAudioMgr_SendCmd_sendAvrcpPassThroughCommand
+0x390a4	4490	ok	spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayStatus
+0x390dc	4498	ok	spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue
+0x39114	4507	ok	spbt::BlueTooth::btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue
+0x3914c	4518	ok	spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpMusicInfo
+0x39184	4526	ok	spbt::BlueTooth::btAudioMgr_SendCmd_doNextGroup
+0x391bc	4534	ok	spbt::BlueTooth::btAudioMgr_SendCmd_doPreviousGroup
+0x391f4	4542	ok	spbt::BlueTooth::btAudioMgr_SendCmd_getPlayerInfo
+0x3922c	4551	ok	spbt::BlueTooth::btAudioMgr_SendCmd_setCurrentPlayer
+0x39264	4561	ok	spbt::BlueTooth::btAudioMgr_SendCmd_doFolderUp
+0x3929c	4570	ok	spbt::BlueTooth::btAudioMgr_SendCmd_doFolderDown
+0x392d4	4580	ok	spbt::BlueTooth::btAudioMgr_SendCmd_getFolderInfo
+0x3930c	4589	ok	spbt::BlueTooth::btAudioMgr_SendCmd_doPlayMedia
+0x39344	4599	ok	spbt::BlueTooth::btAudioMgr_SendCmd_doAddMediaToNowPlayingList
+0x3937c	4610	ok	spbt::BlueTooth::btAudioMgr_SendCmd_doSearchSong
+0x393b4	4619	ok	spbt::BlueTooth::btAudioMgr_SendCmd_getNowPlayingInfo
+0x393ec	4628	ok	spbt::BlueTooth::btAudioMgr_SendCmd_setAbsoluteVolume
+0x39424	4638	ok	spbt::BlueTooth::btSppMgr_sendData
+0x3945c	4646	ok	spbt::BlueTooth::btHidMgr_regDesc
+0x39494	4655	ok	spbt::BlueTooth::btHidMgr_regDesc_ex
+0x394cc	4664	ok	spbt::BlueTooth::btHidMgr_unregDesc
+0x39504	4672	ok	spbt::BlueTooth::btHidMgr_sendHidData
+0x3953c	4680	ok	spbt::BlueTooth::btRfcommMgr_regService
+0x39574	4688	ok	spbt::BlueTooth::btRfcommMgr_unregService
+0x395ac	4696	ok	spbt::BlueTooth::btRfcommMgr_connectReceiver
+0x395e4	4704	ok	spbt::BlueTooth::btRfcommMgr_disconnectReceiver
+0x3961c	4713	ok	spbt::BlueTooth::btRfcommMgr_getLocalProtocolVersion
+0x39654	4722	ok	spbt::BlueTooth::btRfcommMgr_connect
+0x3968c	4730	ok	spbt::BlueTooth::btRfcommMgr_disconnect
+0x396c4	4739	ok	spbt::BlueTooth::btRfcommMgr_sendData
+0x396fc	4748	ok	spbt::BlueTooth::bleGattMgr_regGattUuid
+0x39734	4756	ok	spbt::BlueTooth::bleGattMgr_unregGattUuid
+0x3976c	4764	ok	spbt::BlueTooth::bleGattMgr_StartDiscovery
+0x397a4	4772	ok	spbt::BlueTooth::bleGattMgr_CancelDiscovery
+0x397dc	4780	ok	spbt::BlueTooth::bleGattMgr_Connect
+0x39814	4789	ok	spbt::BlueTooth::bleGattMgr_Disconnect
+0x3984c	4797	ok	spbt::BlueTooth::bleGattMgr_getConnectionState
+0x39884	4807	ok	spbt::BlueTooth::bleGattMgr_WriteData
+0x398bc	4817	ok	spbt::BlueTooth::bleGattMgr_addPrimaryService
+0x398f4	4825	ok	spbt::BlueTooth::bleGattMgr_addCharacService
+0x3992c	4835	ok	spbt::BlueTooth::bleGattMgr_addDescripService
+0x39964	4845	ok	spbt::BlueTooth::bleGattMgr_addAllService
+0x3999c	4853	ok	spbt::BlueTooth::bleGattMgr_SetEventMask
+0x399d4	4862	ok	spbt::BlueTooth::bleGattMgr_SetAdvertiseData
+0x39a0c	4872	ok	spbt::BlueTooth::bleGattMgr_SetAdvertiseParam
+0x39a44	4880	ok	spbt::BlueTooth::bleGattMgr_SetAdvertiseStart
+0x39a7c	4890	ok	spbt::BlueTooth::bleGattMgr_SetAdvertiseStop
+0x39ab4	4898	ok	spbt::BlueTooth::bleGattMgr_server_send_response
+0x39aec	4908	ok	spbt::BlueTooth::bleInit
+0x39b24	4916	ok	spbt::BlueTooth::bleDeinit
+0x39b5c	4924	ok	spbt::BlueTooth::bleSetParam
+0x39b94	4932	ok	spbt::BlueTooth::bleGetAdvPower
+0x39bcc	4940	ok	spbt::BlueTooth::bleStartAdv
+0x39c04	4948	ok	spbt::BlueTooth::bleStartAdvEx
+0x39c3c	4956	ok	spbt::BlueTooth::bleStartAdvScanResponse
+0x39c74	4965	ok	spbt::BlueTooth::bleStopAdv
+0x39cac	4973	ok	android::BnInterface<spbt::IBlueTooth>::getInterfaceDescriptor
+0x39cb0	4980	ok	android::BnInterface<spbt::IBlueTooth>::getInterfaceDescriptor
+0x39cb8	4988	ok	spbt::BlueTooth::btSrv_deinitBTService
+0x39ce8	4996	ok	spbt::BlueTooth::btSrv_setScanMode
+0x39d20	5005	ok	spbt::BlueTooth::btSrv_cancelDiscovery
+0x39d50	5013	ok	spbt::BlueTooth::btSrv_startDiscovery
+0x39d80	5021	ok	spbt::BlueTooth::btSrv_getRemoteDevicesNum
+0x39db4	5029	ok	spbt::BlueTooth::btSrv_getRemoteDeviceByIndex
+0x39dec	5039	ok	spbt::BlueTooth::btSrv_getLocalBtName
+0x39e34	5053	ok	spbt::BlueTooth::btSrv_setLocalBtName
+0x39e78	5069	ok	spbt::BlueTooth::btSrv_getLocalBtAddr
+0x39ed0	5082	ok	spbt::BlueTooth::btSrv_setLocalBtAddr
+0x39ed8	5089	ok	spbt::BlueTooth::btSrv_disable
+0x39f08	5097	ok	spbt::BlueTooth::btSrv_removeBond_lib
+0x39f58	5107	ok	spbt::BlueTooth::btSrv_connect
+0x3a0c8	5170	ok	spbt::BlueTooth::btSrv_clearDenyConnection_lib
+0x3a118	5180	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_dial
+0x3a250	5224	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_PressDtmf
+0x3a32c	5258	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_acceptCall
+0x3a434	5298	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_holdCall
+0x3a53c	5337	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_toggleHandsfree
+0x3a644	5377	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_getProgressingCall
+0x3a698	5419	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_getHoldCall
+0x3a6ec	5461	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_getIncomingCall
+0x3a740	5503	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_getOutgoingCall
+0x3a794	5545	ok	spbt::BlueTooth::btSrv_getBtModuleName
+0x3a884	5561	ok	spbt::BlueTooth::btSrv_getRemoteDevice
+0x3a90c	5579	ok	spbt::BlueTooth::btSrv_createBond
+0x3a990	5595	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_rejectCall
+0x3aa68	5631	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_hangupCall
+0x3ab40	5667	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_activateVoiceRecognition
+0x3abc4	5685	ok	spbt::BlueTooth::btPhoneMgr_BTPhone_deactivateVoiceRecognition
+0x3ac48	5703	ok	FUN_0003ac48
+0x3ac50	5713	ok	spbt::AutoConnectDroppedDevice::~AutoConnectDroppedDevice
+0x3ac74	5722	ok	spbt::AutoConnectDevice::~AutoConnectDevice
+0x3ac98	5730	ok	android::BnInterface<spbt::IBlueTooth>::queryLocalInterface
+0x3acf0	5764	ok	android::BnInterface<spbt::IBlueTooth>::queryLocalInterface
+0x3acf8	5773	ok	std::_Rb_tree_header::_Rb_tree_header
+0x3ad08	5784	ok	spbt::BlueToothSemWaitAndPost::BlueToothSemWaitAndPost
+0x3ae24	5825	ok	spbt::BlueToothSemWaitAndPost::~BlueToothSemWaitAndPost
+0x3aee0	5842	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x3aee8	5858	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x3aef0	5870	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x3af00	5878	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x3af06	5886	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x3af1a	5895	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x3af2a	5903	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x3af30	5911	ok	spbt::BTCBKQueueMsgHandler::BTCBKQueueMsgHandler
+0x3af4c	5931	ok	spbt::BTCBKQueueMsgHandler::BTCBKQueueMsgHandler
+0x3af8c	5944	ok	spbt::BlueToothCallBackHandle::getInstance
+0x3aff0	5960	ok	spbt::BlueTooth::btSrv_getScanMode
+0x3b02c	5972	ok	spbt::BlueTooth::btSrv_isEnabled
+0x3b0a8	5994	ok	spbt::BlueTooth::btSrv_isBtOffToTurnON
+0x3b0e0	6015	ok	spbt::BlueTooth::btSrv_isRemoteDeviceAclConnected
+0x3b11c	6042	ok	spbt::BlueTooth::btSrv_isDiscovering
+0x3b158	6054	ok	spbt::BlueTooth::btSrv_getState
+0x3b194	6066	ok	spbt::BlueTooth::btSrv_enable
+0x3b1d4	6080	ok	spbt::BlueTooth::btPhoneMgr_muteMic
+0x3b210	6094	ok	spbt::BlueTooth::btPhoneMgr_isMicMute
+0x3b24c	6106	ok	spbt::AutoConnectDevice::getInstance
+0x3b2d0	6139	ok	spbt::BlueTooth::btSrv_startAutoConnection
+0x3b304	6150	ok	spbt::BlueTooth::btSrv_stopAutoConnection
+0x3b338	6159	ok	spbt::BlueTooth::btSrv_setAutoConnConfig
+0x3b394	6176	ok	spbt::BlueTooth::btSrv_getAutoConnConfig
+0x3b3cc	6188	ok	spbt::AutoConnectDroppedDevice::getInstance
+0x3b43c	6212	ok	spbt::BlueTooth::btSrv_setDropAutoConnectionSwitch
+0x3b470	6225	ok	spbt::BlueTooth::btSrv_setDroppedDeviceStopProfileFlag
+0x3b4a4	6238	ok	spbt::BlueTooth::btSrv_stopDroppedAutoConnection
+0x3b4d8	6252	ok	spbt::BtRemoveBond::getInstance
+0x3b520	6270	ok	spbt::BlueTooth::btSrv_getBondedDevicesNum
+0x3b58c	6292	ok	spbt::BlueTooth::btSrv_getBondedDeviceByIndex
+0x3b638	6339	ok	spbt::BtScanTimeout::getInstance
+0x3b680	6356	ok	spbt::BlueTooth::btSrv_getDiscoverableTimeout
+0x3b6d8	6372	ok	spbt::BlueTooth::btSrv_setDiscoverableTimeout
+0x3b72c	6388	ok	spbt::BtPhoneCallStatus::getInstance
+0x3b774	6405	ok	spbt::BlueTooth::BTPhoneDataCbk
+0x3b7d0	6429	ok	spbt::BlueTooth::DeleteTimer
+0x3b82c	6455	ok	spbt::BlueTooth::AddTimer
+0x3b8d0	6486	ok	spbt::BlueTooth::btRfcommMgr_getReceiverProcesser
+0x3b90c	6495	ok	spbt::BlueToothIBinderOperationFactory::getServiceName[abi:cxx11]
+0x3b934	6507	ok	android::sp<spbt::BluetoothDataReceiverClient>::~sp
+0x3b94e	6520	ok	android::sp<android::MessageHandler>::~sp
+0x3b968	6533	ok	android::sp<service_utils::MessageQueue>::~sp
+0x3b982	6546	ok	android::sp<android::MessageHandler>::sp<spbt::BTCBKQueueMsgHandler>
+0x3b9b4	6568	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::_M_erase
+0x3ba54	6591	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x3bb40	6609	ok	spbt::BlueTooth::BlueTooth
+0x3bb48	6632	ok	spbt::BlueTooth::BlueTooth
+0x3bb50	6654	ok	spbt::BlueToothIBinderOperationFactory::createOperate
+0x3bbec	6667	ok	spbt::BlueTooth::~BlueTooth
+0x3bbf4	6683	ok	spbt::BlueTooth::~BlueTooth
+0x3bbfc	6696	ok	spbt::BlueTooth::~BlueTooth
+0x3bc0c	6703	ok	spbt::BlueTooth::~BlueTooth
+0x3bc12	6710	ok	spbt::BlueTooth::~BlueTooth
+0x3bc26	6718	ok	spbt::BlueTooth::~BlueTooth
+0x3bc36	6725	ok	spbt::BlueTooth::~BlueTooth
+0x3bc3c	6732	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x3bc44	6746	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x3bc54	6753	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x3bc5a	6760	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x3bc6e	6768	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x3bc7e	6775	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x3bc84	6782	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,char*>,std::_Select1st<std::pair<unsigned_int_const,char*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,char*>>>::_M_erase
+0x3bca4	6800	ok	spbt::BlueToothCallbackQueue::BlueToothCallbackQueue
+0x3bdf0	6865	ok	spbt::BlueTooth::postEventBTServiceCbk
+0x3be70	7011	ok	spbt::BlueToothCallbackQueue::~BlueToothCallbackQueue
+0x3be9e	7030	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::_M_erase
+0x3bed0	7053	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_erase
+0x3bef0	7071	ok	spbt::BlueToothServerToApplicationEventHandler::~BlueToothServerToApplicationEventHandler
+0x3bf20	7088	ok	spbt::BlueToothServerToApplicationEventHandler::getInstance
+0x3bfcc	7128	ok	spbt::BlueTooth::BTPhoneCbk
+0x3c028	7154	ok	spbt::BlueTooth::BTPhoneBookCbk
+0x3c084	7180	ok	spbt::BlueTooth::BTAudioCbk
+0x3c12c	7215	ok	spbt::BlueTooth::BTSppCbk
+0x3c188	7241	ok	spbt::BlueTooth::BTHidCbk
+0x3c1e4	7267	ok	spbt::BlueTooth::BTGattCbk
+0x3c240	7293	ok	spbt::BlueTooth::establishCallback
+0x3c256	7304	ok	spbt::BlueTooth::getCallbackBpByKey
+0x3c26e	7313	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_erase
+0x3c294	7334	ok	spbt::RfcommFilterEventHandler::~RfcommFilterEventHandler
+0x3c2b8	7346	ok	spbt::RfcommFilterEventHandler::getInstance
+0x3c340	7374	ok	spbt::BlueTooth::releaseCallback
+0x3c360	7389	ok	spbt::BlueTooth::btRfcommMgr_bondCallBack
+0x3c3a0	7403	ok	spbt::BlueTooth::btRfcommMgr_unbondCallBack
+0x3c3e0	7417	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_erase
+0x3c406	7438	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::~_Rb_tree
+0x3c414	7450	ok	spbt::ProfileConnectManager::~ProfileConnectManager
+0x3c440	7466	ok	spbt::BtDenyListEventHadnlder::~BtDenyListEventHadnlder
+0x3c464	7478	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::clear
+0x3c47c	7495	ok	spbt::ProfileConnectManager::ProfileConnectManager
+0x3c514	7526	ok	spbt::ProfileConnectManager::getInstance
+0x3c578	7542	ok	spbt::BlueTooth::BTServiceCbk
+0x3c61c	7583	ok	spbt::BlueTooth::btSrv_initBTService
+0x3c6e4	7622	ok	spbt::BlueTooth::btSrv_getDeviceState
+0x3c8ec	7727	ok	spbt::BlueTooth::btSrv_removeBond
+0x3c9f8	7790	ok	spbt::BlueTooth::btSrv_getConnectionState
+0x3cab8	7820	ok	spbt::BlueTooth::btRfcommMgr_isRfcommDeviceHandleConnected
+0x3caf4	7895	ok	spbt::BlueTooth::btRfcommMgr_isRfcommDeviceHandleConnected
+0x3cb34	7969	ok	spbt::BlueTooth::btRfcommMgr_getUUidByHandle
+0x3cb70	8076	ok	spbt::BtDenyListEventHadnlder::getInstance
+0x3cbe4	8099	ok	spbt::BlueTooth::BTConnectionCbk
+0x3cc70	8134	ok	spbt::BlueTooth::btSrv_setDenyConnection
+0x3ccd8	8150	ok	spbt::BlueTooth::btSrv_clearDenyConnection
+0x3cd30	8164	ok	spbt::BlueTooth::btSrv_getDenyConnection
+0x3cd8c	8178	ok	spbt::BlueTooth::BTRfcommCbk
+0x3ce50	8225	ok	std::vector<unsigned_int,std::allocator<unsigned_int>>::_M_realloc_insert<unsigned_int_const&>
+0x3ceec	8292	ok	spbt::BlueTooth::btSrv_disconnect
+0x3d0c4	8384	ok	FUN_0003d0c4
+0x3d0fc	8416	ok	FUN_0003d0fc
+0x3d128	8434	ok	FUN_0003d128
+0x3d160	8461	ok	FUN_0003d160
+0x3d1c0	8484	ok	BTPhonebookParser_vCardParser
+0x3dd10	9069	ok	BTPhonebookParser_atDataParser
+0x3df7c	9216	ok	BTPhonebookParser_init
+0x3e000	9262	ok	BTPhonebookParser_getParserBuf
+0x3e3b0	9279	ok	FUN_0003e3b0
+0x3e730	9295	ok	BTPhone_sm_init
+0x3e74c	9303	ok	BTPhone_sm_deinit
+0x3e768	9311	ok	BTPhone_sm_getState
+0x3e784	9327	ok	BTPhone_sm_do_sm
+0x3e7dc	9351	ok	bt_phone_send_mgr_msg
+0x3e8b4	9409	ok	BTCall_init
+0x3e8cc	9416	ok	BTCall_deinit
+0x3e8e4	9423	ok	BTCall_clearInfo
+0x3e918	9442	ok	BTCall_resetCall
+0x3e944	9460	ok	BTCall_updateByCiev
+0x3e96c	9480	ok	BTCall_addCallNumber
+0x3e9bc	9503	ok	BTCall_setDirection
+0x3e9dc	9519	ok	BTCall_setStatus
+0x3e9fc	9535	ok	BTCall_setConferenceCall
+0x3ea24	9556	ok	BTCall_clone
+0x3ea6c	9579	ok	BTCall_dump
+0x3ea98	9588	ok	FUN_0003ea98
+0x3ead8	9610	ok	FUN_0003ead8
+0x3eb14	9640	ok	FUN_0003eb14
+0x3eb44	9657	ok	BTPhone_deinit
+0x3ebfc	9694	ok	BTPhone_create
+0x3ecb4	9741	ok	BTPhone_destroy
+0x3ed34	9777	ok	spbt::BtPhoneCallStatus::BTConnectionCbk
+0x3eda8	9808	ok	BTPhone_updateCallState
+0x3edfc	9829	ok	BTPhone_updateCievCallStatusChange
+0x3ef08	9922	ok	BTPhone_updateCievCallSetupStatusChange
+0x3f030	10038	ok	BTPhone_updateCievCallHeldStatusChange
+0x3f160	10152	ok	BTPhone_updateClcc
+0x3f22c	10199	ok	BTPhone_updateClccFinished
+0x3f278	10216	ok	spbt::BtPhoneCallStatus::BTPhoneDataCbk
+0x3f398	10286	ok	BTPhone_dump
+0x3f45c	10320	ok	BTPhone_isProgressing
+0x3f474	10339	ok	BTPhone_isProcessing
+0x3f484	10353	ok	BTPhone_isIncoming
+0x3f4a8	10372	ok	BTPhone_isOutgoing
+0x3f4cc	10391	ok	BTPhone_getCallNumber
+0x3f4e8	10409	ok	BTPhone_getProgressingCall
+0x3f56c	10444	ok	BTPhone_getHoldCall
+0x3f5f4	10479	ok	BTPhone_getIncomingCall
+0x3f680	10514	ok	BTPhone_getOutgoingCall
+0x3f70c	10549	ok	BTPhone_getDeviceCallInfo
+0x3f72c	10561	ok	std::__cxx11::string::_M_construct<char_const*>
+0x3f774	10583	ok	BTPhone_init
+0x3f8f0	10643	ok	spbt::BtPhoneCallStatus::BTServiceCbk
+0x3f938	10665	ok	spbt::IBlueToothCallback::getInterfaceDescriptor
+0x3f954	10671	ok	android::BpInterface<spbt::IBlueToothCallback>::onAsBinder
+0x3f958	10679	ok	spbt::BpBlueToothCallback::BTGattCbk
+0x3f98c	10687	ok	spbt::BpBlueToothCallback::BTRfcommCbk
+0x3f9c0	10696	ok	spbt::BpBlueToothCallback::BTHidCbk
+0x3f9f4	10704	ok	spbt::BpBlueToothCallback::BTSppCbk
+0x3fa28	10712	ok	spbt::BpBlueToothCallback::BTAudioCbk
+0x3fa5c	10720	ok	spbt::BpBlueToothCallback::BTPhoneBookCbk
+0x3fa90	10729	ok	spbt::BpBlueToothCallback::BTPhoneCbk
+0x3fac4	10737	ok	spbt::BpBlueToothCallback::BTConnectionCbk
+0x3faf8	10746	ok	spbt::BpBlueToothCallback::BTServiceCbk
+0x3fb2c	10755	ok	spbt::BpBlueToothCallbackImpl::BTServiceCbk
+0x3fccc	10821	ok	spbt::BpBlueToothCallbackImpl::BTPhoneCbk
+0x3fd50	10841	ok	spbt::BpBlueToothCallbackImpl::BTAudioCbk
+0x3ff98	10949	ok	spbt::BpBlueToothCallbackImpl::BTSppCbk
+0x400c4	10997	ok	spbt::BpBlueToothCallbackImpl::BTHidCbk
+0x40170	11021	ok	spbt::BpBlueToothCallbackImpl::BTRfcommCbk
+0x40448	11124	ok	spbt::BpBlueToothCallbackImpl::BTGattCbk
+0x40658	11215	ok	spbt::BpBlueToothCallbackImpl::BTConnectionCbk
+0x406f4	11240	ok	spbt::BpBlueToothCallbackImpl::BTPhoneBookCbk
+0x40c90	11552	ok	spbt::IBlueToothCallback::IBlueToothCallback
+0x40cac	11568	ok	spbt::IBlueToothCallback::IBlueToothCallback
+0x40d28	11578	ok	spbt::IBlueToothCallback::~IBlueToothCallback
+0x40da4	11592	ok	android::BpInterface<spbt::IBlueToothCallback>::~BpInterface
+0x40e14	11609	ok	spbt::BpBlueToothCallback::~BpBlueToothCallback
+0x40e1c	11625	ok	spbt::BpBlueToothCallback::~BpBlueToothCallback
+0x40e24	11638	ok	spbt::BpBlueToothCallback::~BpBlueToothCallback
+0x40e34	11645	ok	spbt::BpBlueToothCallback::~BpBlueToothCallback
+0x40e3a	11652	ok	spbt::BpBlueToothCallback::~BpBlueToothCallback
+0x40e4e	11661	ok	spbt::BpBlueToothCallback::~BpBlueToothCallback
+0x40e5e	11668	ok	spbt::BpBlueToothCallback::~BpBlueToothCallback
+0x40e64	11675	ok	android::BpInterface<spbt::IBlueToothCallback>::~BpInterface
+0x40e6c	11688	ok	android::BpInterface<spbt::IBlueToothCallback>::~BpInterface
+0x40e7c	11697	ok	android::BpInterface<spbt::IBlueToothCallback>::~BpInterface
+0x40e82	11706	ok	android::BpInterface<spbt::IBlueToothCallback>::~BpInterface
+0x40e96	11716	ok	android::BpInterface<spbt::IBlueToothCallback>::~BpInterface
+0x40ea6	11725	ok	android::BpInterface<spbt::IBlueToothCallback>::~BpInterface
+0x40eac	11734	ok	spbt::IBlueToothCallback::~IBlueToothCallback
+0x40eb4	11744	ok	spbt::IBlueToothCallback::~IBlueToothCallback
+0x40ec6	11751	ok	spbt::IBlueToothCallback::~IBlueToothCallback
+0x40eda	11760	ok	spbt::IBlueToothCallback::~IBlueToothCallback
+0x40eec	11767	ok	android::BpInterface<spbt::IBlueToothCallback>::BpInterface
+0x40f2c	11785	ok	spbt::BpBlueToothCallback::BpBlueToothCallback
+0x40f80	11798	ok	spbt::BpBlueToothCallback::BpBlueToothCallback
+0x40fa0	11815	ok	android::BpInterface<spbt::IBlueToothCallback>::BpInterface
+0x40ff4	11826	ok	spbt::IBlueToothCallback::asInterface
+0x41124	11862	ok	spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl
+0x4112c	11874	ok	spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl
+0x41132	11882	ok	spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl
+0x41142	11890	ok	spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl
+0x41156	11899	ok	spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl
+0x4115c	11907	ok	spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl
+0x4116c	11915	ok	spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl
+0x41174	11930	ok	FUN_00041174
+0x4118e	11942	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
+0x411da	11979	ok	FUN_000411da
+0x4121a	11995	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base
+0x4122a	12006	ok	android::sp<spbt::IBlueToothCallback>::~sp
+0x41244	12019	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::erase[abi:cxx11]
+0x41272	12038	ok	spbt::RfcommFilterEventHandler::btRfcommMgr_unbondCallBackByKey
+0x412a4	12059	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_check_len
+0x412d8	12088	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::push_back
+0x41354	12133	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::emplace_back<unsigned_char>
+0x413d0	12179	ok	spbt::RfcommFilterEventHandler::getUUidFromEvent
+0x414dc	12244	ok	std::__equal<true>::equal<unsigned_char>
+0x414f6	12260	ok	spbt::RfcommFilterEventHandler::findUUidBondCallBACK
+0x4154c	12289	ok	spbt::RfcommFilterEventHandler::btRfcommMgr_unbondCallBack
+0x415d2	12335	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_copy<std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_Alloc_node>
+0x41644	12372	ok	spbt::RfcommFilterEventHandler::BTRfcommCbk
+0x417e4	12482	ok	std::operator<
+0x41814	12506	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,int>>
+0x418d6	12579	ok	spbt::RfcommFilterEventHandler::btRfcommMgr_bondCallBack
+0x41960	12618	ok	FUN_00041960
+0x41a10	12661	ok	spbt::BtRemoveBond::BTServiceCbk
+0x41b30	12726	ok	spbt::BtRemoveBond::btSrv_removeBond
+0x41c8c	12796	ok	spbt::BtRemoveBond::setMaxPairedDevice
+0x41d00	12818	ok	spbt::BtRemoveBond::isBtBondedRemoving
+0x41d04	12824	ok	spbt::BtRemoveBond::setBtBondedRemovingStatus
+0x41d08	12831	ok	spbt::BtRemoveBond::BTConnectionCbk
+0x41dd4	12877	ok	spbt::BtRemoveBond::BTRfcommCbk
+0x41e9c	12921	ok	spbt::PreTreatmentEvent::BTRfcommCbk
+0x41fbc	12993	ok	FUN_00041fbc
+0x42020	13016	ok	FUN_00042020
+0x42080	13044	ok	spbt::BtDenyListEventHadnlder::BTConnectionCbk
+0x421e8	13110	ok	spbt::BtDenyListEventHadnlder::BTRfcommCbk
+0x42368	13178	ok	spbt::BtDenyListEventHadnlder::BTServiceCbk
+0x42408	13208	ok	spbt::BtDenyListEventHadnlder::setAllProfileDisconnectDevice
+0x4250c	13271	ok	spbt::BtDenyListEventHadnlder::isAllProfileDisconnectDevice
+0x42520	13279	ok	spbt::BtDenyListEventHadnlder::setMaxPairDevice
+0x42598	13303	ok	spbt::BtDenyListEventHadnlder::btConnectClearAllProfileDenyList
+0x426f8	13378	ok	spbt::BtDenyListEventHadnlder::timerProcess
+0x427b4	13412	ok	FUN_000427b4
+0x42844	13449	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::erase[abi:cxx11]
+0x42872	13468	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_M_create_storage
+0x42894	13490	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,unsigned_int>>
+0x42956	13564	ok	std::__copy_move<false,true,std::random_access_iterator_tag>::__copy_m<unsigned_char>
+0x4296e	13577	ok	FUN_0004296e
+0x429ae	13593	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_copy<std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_Alloc_node>
+0x42a1e	13630	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_Rb_tree
+0x42a64	13675	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_range_insert<unsigned_char*>
+0x42b64	13757	ok	spbt::BtDenyListEventHadnlder::getDenyConnection
+0x42c5c	13825	ok	spbt::BtDenyListEventHadnlder::cleanDenyConnection
+0x42df0	13968	ok	spbt::BtDenyListEventHadnlder::setDenyConnection
+0x42f10	14056	ok	spbt::BtScanTimeout::BTServiceCbk
+0x430c0	14105	ok	spbt::BtScanTimeout::btSrv_setDiscoverableTimeout
+0x431c4	14156	ok	spbt::BtScanTimeout::btSrv_getDiscoverableTimeout
+0x4320c	14173	ok	FUN_0004320c
+0x43288	14209	ok	spbt::AutoConnectDevice::btSrv_stopAutoConnection
+0x43354	14248	ok	spbt::AutoConnectDevice::btSrv_setAutoConnConfig
+0x4337c	14267	ok	spbt::AutoConnectDevice::btSrv_getAutoConnConfig
+0x433cc	14303	ok	spbt::AutoConnectDevice::btSrv_setMaxPairDeviceNumber
+0x43470	14345	ok	spbt::AutoConnectDevice::isDeviceConnectConfigProfile
+0x43524	14386	ok	spbt::AutoConnectDevice::isDeviceConnectNumberFull
+0x43614	14437	ok	spbt::AutoConnectDevice::setAutoConnectAllBonded
+0x4381c	14536	ok	spbt::AutoConnectDevice::setAutoConnectSpecific
+0x439d4	14620	ok	spbt::AutoConnectDevice::setAutoConnectFirstBonded
+0x43bc4	14715	ok	spbt::AutoConnectDevice::isDeviceInRecordConnectedDeviceList
+0x43c28	14754	ok	spbt::AutoConnectDevice::connectFisrtDevice
+0x43e0c	14830	ok	spbt::AutoConnectDevice::btSrv_startAutoConnection
+0x43f38	14883	ok	spbt::AutoConnectDevice::BTServiceCbk
+0x43fe0	14917	ok	spbt::AutoConnectDevice::debugList
+0x440d8	14953	ok	std::vector<spbt::_BTAddr,std::allocator<spbt::_BTAddr>>::_M_realloc_insert<spbt::_BTAddr_const&>
+0x44188	15021	ok	spbt::AutoConnectDevice::BTConnectionCbk
+0x442a4	15091	ok	FUN_000442a4
+0x442cc	15110	ok	FUN_000442cc
+0x442fc	15125	ok	FUN_000442fc
+0x44390	15174	ok	FUN_00044390
+0x443a2	15186	ok	std::vector<_DeviceProfileConnectInform,std::allocator<_DeviceProfileConnectInform>>::~vector
+0x443b4	15197	ok	spbt::ProfileConnectManager::BTServiceCbk
+0x44440	15238	ok	spbt::ProfileConnectManager::init
+0x44480	15254	ok	spbt::ProfileConnectManager::isNoneProfileConnected
+0x444d4	15278	ok	spbt::ProfileConnectManager::btSrv_getConnectionState
+0x44644	15350	ok	std::_Vector_base<unsigned_int,std::allocator<unsigned_int>>::~_Vector_base
+0x44654	15361	ok	std::vector<_DeviceProfileConnectInform,std::allocator<_DeviceProfileConnectInform>>::_M_realloc_insert<_DeviceProfileConnectInform_const&>
+0x44704	15446	ok	FUN_00044704
+0x44788	15482	ok	spbt::ProfileConnectManager::BTConnectionCbk
+0x448b0	15544	ok	std::vector<unsigned_int,std::allocator<unsigned_int>>::push_back
+0x448d2	15561	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::swap
+0x44948	15628	ok	spbt::ProfileConnectManager::debugRfcommList
+0x44b18	15704	ok	spbt::ProfileConnectManager::getUUidByHandle
+0x44c58	15808	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::insert<unsigned_char*,void>
+0x44c74	15819	ok	spbt::ProfileConnectManager::getHandleByUUidAndAddress
+0x44ef0	15997	ok	spbt::ProfileConnectManager::getHandleByAddressAndIndex
+0x45008	16073	ok	spbt::ProfileConnectManager::isRfcommDeviceHandleConnected
+0x45100	16143	ok	spbt::ProfileConnectManager::isRfcommDeviceHandleConnected
+0x451ec	16212	ok	spbt::ProfileConnectManager::isRfcommDeviceHandleConnected
+0x452dc	16280	ok	spbt::ProfileConnectManager::BTRfcommCbkRecordProfileStatus
+0x4544c	16373	ok	std::__lexicographical_compare<true>::__lc<unsigned_char,unsigned_char>
+0x45474	16398	ok	std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_emplace_equal<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,unsigned_int>>
+0x454f4	16453	ok	spbt::ProfileConnectManager::BTRfcommCbkRecordRfcommStatus
+0x45728	16615	ok	spbt::ProfileConnectManager::BTRfcommCbk
+0x4579c	16637	ok	spbt::EventHandler::BTServiceCbk
+0x457d0	16645	ok	spbt::EventHandler::BTConnectionCbk
+0x45804	16653	ok	spbt::EventHandler::BTPhoneCbk
+0x45838	16661	ok	spbt::EventHandler::BTPhoneBookCbk
+0x4586c	16669	ok	spbt::EventHandler::BTAudioCbk
+0x458a0	16677	ok	spbt::EventHandler::BTSppCbk
+0x458d4	16685	ok	spbt::EventHandler::BTHidCbk
+0x45908	16693	ok	spbt::EventHandler::BTRfcommCbk
+0x4593c	16701	ok	spbt::EventHandler::BTGattCbk
+0x45970	16709	ok	spbt::EventHandler::BTPhoneDataCbk
+0x45a10	16717	ok	spbt::BTCBKQueueMsgHandler::~BTCBKQueueMsgHandler
+0x45a18	16730	ok	spbt::BTCBKQueueMsgHandler::~BTCBKQueueMsgHandler
+0x45a28	16737	ok	spbt::BTCBKQueueMsgHandler::~BTCBKQueueMsgHandler
+0x45a38	16744	ok	spbt::BTCBKQueueMsgHandler::~BTCBKQueueMsgHandler
+0x45a4c	16753	ok	spbt::BTCBKQueueMsgHandler::~BTCBKQueueMsgHandler
+0x45a5c	16760	ok	spbt::BTCBKQueueMsgHandler::~BTCBKQueueMsgHandler
+0x45a6c	16767	ok	spbt::BTCBKQueueMsgHandler::~BTCBKQueueMsgHandler
+0x45a74	16781	ok	spbt::BlueToothCallbackQueue::pendEventBTServiceCbk
+0x45b64	16850	ok	spbt::BlueToothCallbackQueue::pendCallbackEvent
+0x45b84	16869	ok	spbt::BTCBKQueueMsgHandler::handleMessage
+0x45bc8	16896	ok	spbt::BTCBKQueueMsgHandler::handleMessage
+0x45bdc	16904	ok	std::vector<int,std::allocator<int>>::_M_realloc_insert<int_const&>
+0x45c78	16970	ok	std::vector<spbt::BTServiceEvent,std::allocator<spbt::BTServiceEvent>>::_M_realloc_insert<spbt::BTServiceEvent_const&>
+0x45d18	17038	ok	spbt::BlueToothCallbackQueue::postEventBTServiceCbk
+0x45eb8	17154	ok	spbt::AutoConnectDroppedDevice::connectDroppedDeviceProcess
+0x45fc0	17226	ok	FUN_00045fc0
+0x46058	17256	ok	spbt::AutoConnectDroppedDevice::stopAutoConnectDroppedDevice
+0x460f0	17287	ok	spbt::AutoConnectDroppedDevice::btSrv_stopDroppedAutoConnection
+0x4612c	17298	ok	spbt::AutoConnectDroppedDevice::BTServiceCbk
+0x463c4	17436	ok	FUN_000463c4
+0x463d6	17448	ok	android::sp<spbt::IBlueToothCallback>::sp
+0x463f2	17462	ok	spbt::BlueToothServerToApplicationEventHandler::getCallbackBp
+0x4642e	17486	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::~_Rb_tree
+0x4643c	17498	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::clear
+0x46454	17515	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::_M_emplace_unique<std::pair<int,android::sp<spbt::IBlueToothCallback>>>
+0x46514	17586	ok	spbt::BlueToothServerToApplicationEventHandler::BTServiceCbk
+0x46640	17654	ok	spbt::BlueToothServerToApplicationEventHandler::BTConnectionCbk
+0x4676c	17722	ok	spbt::BlueToothServerToApplicationEventHandler::BTPhoneCbk
+0x46898	17790	ok	spbt::BlueToothServerToApplicationEventHandler::BTPhoneBookCbk
+0x46a90	17892	ok	spbt::BlueToothServerToApplicationEventHandler::BTAudioCbk
+0x46bc0	17960	ok	spbt::BlueToothServerToApplicationEventHandler::BTSppCbk
+0x46cf0	18027	ok	spbt::BlueToothServerToApplicationEventHandler::BTHidCbk
+0x46e20	18094	ok	spbt::BlueToothServerToApplicationEventHandler::BTRfcommCbk
+0x46f50	18162	ok	spbt::BlueToothServerToApplicationEventHandler::BTGattCbk
+0x47080	18230	ok	std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::find
+0x470ac	18267	ok	spbt::BlueToothServerToApplicationEventHandler::releaseCallback
+0x47108	18297	ok	spbt::BlueToothServerToApplicationEventHandler::findCallbackBpKey
+0x47124	18314	ok	spbt::BlueToothServerToApplicationEventHandler::establishCallback
+0x47178	18336	ok	spbt::BlueToothServerToApplicationEventHandler::getCallbackBpByKey
+0x471a8	18359	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::find
+0x471d2	18396	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_emplace_unique<std::pair<int,int>>
+0x47268	18466	ok	std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::erase[abi:cxx11]
+0x4728c	18483	ok	spbt::BlueToothServerToApplicationEventHandler::registerBTCallback
+0x472d6	18510	ok	spbt::BlueToothServerToApplicationEventHandler::unregisterBTCallback
+0x4731c	18545	ok	spbt::BlueToothCallBackHandle::BlueToothCallBackHandle
+0x47390	18572	ok	spbt::BlueToothCallBackHandle::~BlueToothCallBackHandle
+0x473b4	18583	ok	spbt::BlueToothCallBackHandle::btAddrIsExistInVec
+0x473d8	18604	ok	spbt::BlueToothCallBackHandle::deleteVecElementByBTAddr
+0x4740c	18633	ok	spbt::BlueToothCallBackHandle::setIsBtOffToTurnON
+0x47440	18647	ok	spbt::BlueToothCallBackHandle::btSrv_isRemoteDeviceAclConnected
+0x47490	18665	ok	spbt::BlueToothCallBackHandle::btSrv_getState
+0x474c8	18679	ok	spbt::BlueToothCallBackHandle::btSrv_getScanMode
+0x47500	18693	ok	spbt::BlueToothCallBackHandle::btSrv_isDiscovering
+0x47538	18708	ok	spbt::BlueToothCallBackHandle::btSrv_isBtOffToTurnON
+0x47570	18723	ok	spbt::BlueToothCallBackHandle::setMicMuteStatus
+0x475a4	18737	ok	spbt::BlueToothCallBackHandle::getMicMuteStatus
+0x475dc	18751	ok	spbt::BlueToothCallBackHandle::BTServiceCbkHandle
+0x476b0	18824	ok	spbt::BlueToothCallBackHandle::BTServiceCbk
+0x47730	18851	ok	spbt::BTUTF8CharCheck::isUTF8_2_HEAD
+0x47740	18857	ok	spbt::BTUTF8CharCheck::isUTF8_3_HEAD
+0x47750	18863	ok	spbt::BTUTF8CharCheck::isUTF8_4_HEAD
+0x47760	18869	ok	spbt::BTUTF8CharCheck::checkLastUTF8HeadInChar
+0x477f8	18920	ok	spbt::BTUTF8CharCheck::changeUTF8CharEndToValid
+0x47890	18953	ok	spbt::BTUTF8CharCheck::BTAudioCbk
+0x47b68	19069	ok	spbt::IBlueTooth::getInterfaceDescriptor
+0x47b84	19075	ok	android::BpInterface<spbt::IBlueTooth>::onAsBinder
+0x47b88	19082	ok	spbt::BpBlueTooth::bleStopAdv
+0x47bc0	19090	ok	spbt::BpBlueTooth::bleStartAdvScanResponse
+0x47bf8	19099	ok	spbt::BpBlueTooth::bleStartAdvEx
+0x47c30	19107	ok	spbt::BpBlueTooth::bleStartAdv
+0x47c68	19115	ok	spbt::BpBlueTooth::bleGetAdvPower
+0x47ca0	19123	ok	spbt::BpBlueTooth::bleSetParam
+0x47cd8	19131	ok	spbt::BpBlueTooth::bleDeinit
+0x47d10	19139	ok	spbt::BpBlueTooth::bleInit
+0x47d48	19147	ok	spbt::BpBlueTooth::bleGattMgr_server_send_response
+0x47d80	19157	ok	spbt::BpBlueTooth::bleGattMgr_SetAdvertiseStop
+0x47db8	19165	ok	spbt::BpBlueTooth::bleGattMgr_SetAdvertiseStart
+0x47df0	19175	ok	spbt::BpBlueTooth::bleGattMgr_SetAdvertiseParam
+0x47e28	19184	ok	spbt::BpBlueTooth::bleGattMgr_SetAdvertiseData
+0x47e60	19194	ok	spbt::BpBlueTooth::bleGattMgr_SetEventMask
+0x47e98	19203	ok	spbt::BpBlueTooth::bleGattMgr_addAllService
+0x47ed0	19211	ok	spbt::BpBlueTooth::bleGattMgr_addDescripService
+0x47f08	19221	ok	spbt::BpBlueTooth::bleGattMgr_addCharacService
+0x47f40	19231	ok	spbt::BpBlueTooth::bleGattMgr_addPrimaryService
+0x47f78	19239	ok	spbt::BpBlueTooth::bleGattMgr_WriteData
+0x47fb0	19249	ok	spbt::BpBlueTooth::bleGattMgr_getConnectionState
+0x47fe8	19259	ok	spbt::BpBlueTooth::bleGattMgr_Disconnect
+0x48020	19267	ok	spbt::BpBlueTooth::bleGattMgr_Connect
+0x48058	19276	ok	spbt::BpBlueTooth::bleGattMgr_CancelDiscovery
+0x48090	19284	ok	spbt::BpBlueTooth::bleGattMgr_StartDiscovery
+0x480c8	19292	ok	spbt::BpBlueTooth::bleGattMgr_unregGattUuid
+0x48100	19300	ok	spbt::BpBlueTooth::bleGattMgr_regGattUuid
+0x48138	19308	ok	spbt::BpBlueTooth::btRfcommMgr_sendData
+0x48170	19317	ok	spbt::BpBlueTooth::btRfcommMgr_disconnect
+0x481a8	19326	ok	spbt::BpBlueTooth::btRfcommMgr_connect
+0x481e0	19334	ok	spbt::BpBlueTooth::btRfcommMgr_getLocalProtocolVersion
+0x48218	19343	ok	spbt::BpBlueTooth::btRfcommMgr_disconnectReceiver
+0x48250	19352	ok	spbt::BpBlueTooth::btRfcommMgr_connectReceiver
+0x48288	19360	ok	spbt::BpBlueTooth::btRfcommMgr_unregService
+0x482c0	19368	ok	spbt::BpBlueTooth::btRfcommMgr_regService
+0x482f8	19376	ok	spbt::BpBlueTooth::btRfcommMgr_unbondCallBack
+0x48330	19384	ok	spbt::BpBlueTooth::btRfcommMgr_bondCallBack
+0x48368	19392	ok	spbt::BpBlueTooth::btHidMgr_sendHidData
+0x483a0	19400	ok	spbt::BpBlueTooth::btHidMgr_unregDesc
+0x483d8	19408	ok	spbt::BpBlueTooth::btHidMgr_regDesc_ex
+0x48410	19417	ok	spbt::BpBlueTooth::btHidMgr_regDesc
+0x48448	19426	ok	spbt::BpBlueTooth::btSppMgr_sendData
+0x48480	19434	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_setAbsoluteVolume
+0x484b8	19444	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_getNowPlayingInfo
+0x484f0	19453	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_doSearchSong
+0x48528	19462	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_doAddMediaToNowPlayingList
+0x48560	19472	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_doPlayMedia
+0x48598	19482	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_getFolderInfo
+0x485d0	19491	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_doFolderDown
+0x48608	19501	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_doFolderUp
+0x48640	19510	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_setCurrentPlayer
+0x48678	19520	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_getPlayerInfo
+0x486b0	19529	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_doPreviousGroup
+0x486e8	19537	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_doNextGroup
+0x48720	19545	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_getAvrcpMusicInfo
+0x48758	19553	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue
+0x48790	19564	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue
+0x487c8	19573	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_getAvrcpPlayStatus
+0x48800	19581	ok	spbt::BpBlueTooth::btAudioMgr_SendCmd_sendAvrcpPassThroughCommand
+0x48838	19591	ok	spbt::BpBlueTooth::btAudioMgr_setAVRCPCoverPath
+0x48870	19599	ok	spbt::BpBlueTooth::btAudioMgr_listPlayerSettingValidValues
+0x488a8	19609	ok	spbt::BpBlueTooth::btAudioMgr_getAvrcpVersion
+0x488e0	19618	ok	spbt::BpBlueTooth::btAudioMgr_isAvrcp14BrowsingChanelSupported
+0x48918	19628	ok	spbt::BpBlueTooth::btAudioMgr_getA2dpSampleRate
+0x48950	19638	ok	spbt::BpBlueTooth::btAudioMgr_isDeviceAudioOccupied
+0x48988	19648	ok	spbt::BpBlueTooth::btAudioMgr_getAudioStatus
+0x489c0	19658	ok	spbt::BpBlueTooth::btAudioMgr_disallowAudioIn
+0x489f8	19666	ok	spbt::BpBlueTooth::btAudioMgr_allowAudioIn
+0x48a30	19674	ok	spbt::BpBlueTooth::btPhoneMgr_pbap_test_setFeature
+0x48a68	19682	ok	spbt::BpBlueTooth::btPhoneMgr_pbap_test_getPhoneBook
+0x48aa0	19690	ok	spbt::BpBlueTooth::btPhoneMgr_pbap_test_disconnect
+0x48ad8	19698	ok	spbt::BpBlueTooth::btPhoneMgr_pbap_test_connect
+0x48b10	19706	ok	spbt::BpBlueTooth::btPhoneMgr_pbap_test_deinit
+0x48b48	19714	ok	spbt::BpBlueTooth::btPhoneMgr_pbap_test_init
+0x48b80	19722	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhonebook_pullVcardList
+0x48bb8	19732	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhonebook_cancelReloadPhonebook
+0x48bf0	19740	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly
+0x48c28	19751	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhonebook_loadHistoryLogData
+0x48c60	19761	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_getOutgoingCall
+0x48c98	19771	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_getIncomingCall
+0x48cd0	19781	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_getHoldCall
+0x48d08	19791	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_getProgressingCall
+0x48d40	19801	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_toggleHandsfree
+0x48d78	19809	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_deactivateVoiceRecognition
+0x48db0	19817	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_activateVoiceRecognition
+0x48de8	19825	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_holdCall
+0x48e20	19833	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_hangupCall
+0x48e58	19841	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_rejectCall
+0x48e90	19849	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_acceptCall
+0x48ec8	19857	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_PressDtmf
+0x48f00	19866	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_dial
+0x48f38	19875	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_getVRStatus
+0x48f70	19885	ok	spbt::BpBlueTooth::btPhoneMgr_BTPhone_getScoSamplingRate
+0x48fa8	19895	ok	spbt::BpBlueTooth::btPhoneMgr_setSpkVol
+0x48fe0	19904	ok	spbt::BpBlueTooth::btPhoneMgr_setPlayRingtoneMode
+0x49018	19914	ok	spbt::BpBlueTooth::btPhoneMgr_clearRingtone
+0x49050	19922	ok	spbt::BpBlueTooth::btPhoneMgr_setRingtone
+0x49088	19931	ok	spbt::BpBlueTooth::btPhoneMgr_isMicMute
+0x490c0	19939	ok	spbt::BpBlueTooth::btPhoneMgr_muteMic
+0x490f8	19947	ok	spbt::BpBlueTooth::btPhoneMgr_disallowHfpAudio
+0x49130	19955	ok	spbt::BpBlueTooth::btPhoneMgr_allowHfpAudio
+0x49168	19963	ok	spbt::BpBlueTooth::btPhoneMgr_getOutgoingCallNum
+0x491a0	19972	ok	spbt::BpBlueTooth::btPhoneMgr_getIncomingCallNum
+0x491d8	19981	ok	spbt::BpBlueTooth::btPhoneMgr_getProgressCallPhone
+0x49210	19989	ok	spbt::BpBlueTooth::btPhoneMgr_getOutgoingCallPhone
+0x49248	19997	ok	spbt::BpBlueTooth::btPhoneMgr_getIncomingCallPhone
+0x49280	20005	ok	spbt::BpBlueTooth::btPhoneMgr_isHistoryDownloading
+0x492b8	20013	ok	spbt::BpBlueTooth::btPhoneMgr_isPhonebookDownloading
+0x492f0	20021	ok	spbt::BpBlueTooth::btPhoneMgr_isCallProgressing
+0x49328	20029	ok	spbt::BpBlueTooth::btSrvTest_pcDeinit
+0x49360	20037	ok	spbt::BpBlueTooth::btSrvTest_micLoopback
+0x49398	20045	ok	spbt::BpBlueTooth::btSrvTest_setPower
+0x493d0	20053	ok	spbt::BpBlueTooth::btSrvTest_pcInit
+0x49408	20061	ok	spbt::BpBlueTooth::btSrvTest_setTxPowerLeavel
+0x49440	20071	ok	spbt::BpBlueTooth::btSrvTest_reset
+0x49478	20079	ok	spbt::BpBlueTooth::btSrvTest_vcoSwitchHop
+0x494b0	20087	ok	spbt::BpBlueTooth::btSrvTest_setTxPackageType
+0x494e8	20097	ok	spbt::BpBlueTooth::btSrvTest_sendPackagedCmd
+0x49520	20105	ok	spbt::BpBlueTooth::btSrvTest_setPattern
+0x49558	20113	ok	spbt::BpBlueTooth::btSrvTest_setTransMode
+0x49590	20122	ok	spbt::BpBlueTooth::btSrvTest_setEdrType
+0x495c8	20131	ok	spbt::BpBlueTooth::btSrvTest_setHop
+0x49600	20139	ok	spbt::BpBlueTooth::btSrvTest_vcoInit
+0x49638	20147	ok	spbt::BpBlueTooth::btSrvTest_rxInit
+0x49670	20155	ok	spbt::BpBlueTooth::btSrvTest_txInit
+0x496a8	20163	ok	spbt::BpBlueTooth::btSrv_GattSetEventMask
+0x496e0	20172	ok	spbt::BpBlueTooth::btSrv_GattDisconnect
+0x49718	20180	ok	spbt::BpBlueTooth::btSrv_GattWriteData
+0x49750	20190	ok	spbt::BpBlueTooth::btSrv_GattaddAllService
+0x49788	20198	ok	spbt::BpBlueTooth::btSrv_GattaddDescripService
+0x497c0	20208	ok	spbt::BpBlueTooth::btSrv_GattaddCharacService
+0x497f8	20218	ok	spbt::BpBlueTooth::btSrv_GattaddPrimaryService
+0x49830	20226	ok	spbt::BpBlueTooth::btSrv_GattunregGattUuid
+0x49868	20234	ok	spbt::BpBlueTooth::btSrv_GattregGattUuid
+0x498a0	20242	ok	spbt::BpBlueTooth::btSrv_getPhoneCurrentTime
+0x498d8	20250	ok	spbt::BpBlueTooth::btSrv_getLocalOobData
+0x49910	20260	ok	spbt::BpBlueTooth::btSrv_unregSdpRfcommUuid
+0x49948	20269	ok	spbt::BpBlueTooth::btSrv_regSdpRfcommUuid
+0x49980	20278	ok	spbt::BpBlueTooth::btSrv_getVersion
+0x499b8	20287	ok	spbt::BpBlueTooth::btSrv_getDeviceUuid
+0x499f0	20296	ok	spbt::BpBlueTooth::btSrv_setLocalUuid
+0x49a28	20305	ok	spbt::BpBlueTooth::btSrv_setDutMode
+0x49a60	20313	ok	spbt::BpBlueTooth::btSrv_factoryReset
+0x49a98	20321	ok	spbt::BpBlueTooth::btSrv_userReset
+0x49ad0	20329	ok	spbt::BpBlueTooth::btSrv_getDenyConnection
+0x49b08	20338	ok	spbt::BpBlueTooth::btSrv_clearDenyConnection
+0x49b40	20346	ok	spbt::BpBlueTooth::btSrv_setDenyConnection
+0x49b78	20354	ok	spbt::BpBlueTooth::btSrv_getConnectionState
+0x49bb0	20364	ok	spbt::BpBlueTooth::btSrv_disconnect
+0x49be8	20373	ok	spbt::BpBlueTooth::btSrv_connect
+0x49c20	20382	ok	spbt::BpBlueTooth::btSrv_setPairMode
+0x49c58	20391	ok	spbt::BpBlueTooth::btSrv_setPairingConfirmation
+0x49c90	20400	ok	spbt::BpBlueTooth::btSrv_getLocalPin
+0x49cc8	20409	ok	spbt::BpBlueTooth::btSrv_setLocalPin
+0x49d00	20417	ok	spbt::BpBlueTooth::btSrv_setPinReply
+0x49d38	20426	ok	spbt::BpBlueTooth::btSrv_removeBond
+0x49d70	20434	ok	spbt::BpBlueTooth::btSrv_isA2dpOutOn
+0x49da8	20442	ok	spbt::BpBlueTooth::btSrv_isA2dpInOn
+0x49de0	20450	ok	spbt::BpBlueTooth::btSrv_isScoAudioOn
+0x49e18	20458	ok	spbt::BpBlueTooth::btSrv_setDiscoverableTimeout
+0x49e50	20466	ok	spbt::BpBlueTooth::btSrv_getDiscoverableTimeout
+0x49e88	20474	ok	spbt::BpBlueTooth::btSrv_disable
+0x49ec0	20482	ok	spbt::BpBlueTooth::btSrv_enable_ex
+0x49ef8	20490	ok	spbt::BpBlueTooth::btSrv_isBtOffToTurnON
+0x49f30	20498	ok	spbt::BpBlueTooth::btSrv_enable
+0x49f68	20506	ok	spbt::BpBlueTooth::btSrv_setLocalBtAddr
+0x49fa0	20514	ok	spbt::BpBlueTooth::btSrv_getLocalBtAddr
+0x49fd8	20523	ok	spbt::BpBlueTooth::btSrv_setLocalBtName
+0x4a010	20531	ok	spbt::BpBlueTooth::btSrv_getLocalBtName
+0x4a048	20540	ok	spbt::BpBlueTooth::btSrv_getDeviceState
+0x4a080	20549	ok	spbt::BpBlueTooth::btSrv_setBondedDevice
+0x4a0b8	20557	ok	spbt::BpBlueTooth::btSrv_getBondedDeviceByIndex
+0x4a0f0	20567	ok	spbt::BpBlueTooth::btSrv_getBondedDevicesNum
+0x4a128	20575	ok	spbt::BpBlueTooth::btSrv_createBond
+0x4a160	20583	ok	spbt::BpBlueTooth::btSrv_getRemoteDeviceByIndex
+0x4a198	20593	ok	spbt::BpBlueTooth::btSrv_getRemoteDevice
+0x4a1d0	20603	ok	spbt::BpBlueTooth::btSrv_getRemoteDevicesNum
+0x4a208	20611	ok	spbt::BpBlueTooth::btSrv_getState
+0x4a240	20619	ok	spbt::BpBlueTooth::btSrv_startDiscovery
+0x4a278	20627	ok	spbt::BpBlueTooth::btSrv_cancelDiscovery
+0x4a2b0	20635	ok	spbt::BpBlueTooth::btSrv_isDiscovering
+0x4a2e8	20643	ok	spbt::BpBlueTooth::btSrv_isRemoteDeviceAclConnected
+0x4a320	20653	ok	spbt::BpBlueTooth::btSrv_isEnabled
+0x4a358	20661	ok	spbt::BpBlueTooth::btSrv_getScanMode
+0x4a390	20669	ok	spbt::BpBlueTooth::btSrv_setScanMode
+0x4a3c8	20678	ok	spbt::BpBlueTooth::btSrv_stopDroppedAutoConnection
+0x4a400	20686	ok	spbt::BpBlueTooth::btSrv_setDropAutoConnectionSwitch
+0x4a438	20694	ok	spbt::BpBlueTooth::btSrv_startAutoConnectionAddr
+0x4a470	20702	ok	spbt::BpBlueTooth::btSrv_stopAutoConnection
+0x4a4a8	20710	ok	spbt::BpBlueTooth::btSrv_startAutoConnection
+0x4a4e0	20718	ok	spbt::BpBlueTooth::btSrv_deinitBTService
+0x4a518	20726	ok	spbt::BpBlueTooth::btSrv_initBTService
+0x4a550	20734	ok	spbt::BpBlueTooth::releaseCallback
+0x4a588	20742	ok	spbt::BpBlueTooth::establishCallback
+0x4a5c0	20751	ok	spbt::BpBlueTooth::unregisterBTCallback
+0x4a5f8	20760	ok	spbt::BpBlueTooth::registerBTCallback
+0x4a630	20769	ok	spbt::BTApplicationDeathRecipient::BTApplicationDeathRecipient
+0x4a694	20792	ok	spbt::BTApplicationDeathRecipient::BTApplicationDeathRecipient
+0x4a718	20812	ok	spbt::IBlueTooth::IBlueTooth
+0x4a734	20827	ok	spbt::IBlueTooth::IBlueTooth
+0x4a7b4	20836	ok	spbt::IBlueTooth::~IBlueTooth
+0x4a834	20849	ok	android::BpInterface<spbt::IBlueTooth>::~BpInterface
+0x4a83c	20865	ok	android::BpInterface<spbt::IBlueTooth>::~BpInterface
+0x4a844	20877	ok	android::BpInterface<spbt::IBlueTooth>::~BpInterface
+0x4a854	20885	ok	android::BpInterface<spbt::IBlueTooth>::~BpInterface
+0x4a85a	20893	ok	android::BpInterface<spbt::IBlueTooth>::~BpInterface
+0x4a86e	20902	ok	android::BpInterface<spbt::IBlueTooth>::~BpInterface
+0x4a87e	20910	ok	android::BpInterface<spbt::IBlueTooth>::~BpInterface
+0x4a884	20918	ok	spbt::IBlueTooth::~IBlueTooth
+0x4a88c	20927	ok	spbt::IBlueTooth::~IBlueTooth
+0x4a89e	20934	ok	spbt::IBlueTooth::~IBlueTooth
+0x4a8b2	20942	ok	spbt::IBlueTooth::~IBlueTooth
+0x4a8c4	20949	ok	spbt::BnBlueTooth::releaseBTPhoneHistoryRecordBuffer
+0x4a8f0	20960	ok	spbt::BnBlueTooth::addBTPhoneHistoryRecordIndex
+0x4a908	20967	ok	spbt::BnBlueTooth::getBTPhoneHistoryRecordIndex
+0x4a91c	20973	ok	android::BnInterface<spbt::IBlueTooth>::BnInterface
+0x4a958	20991	ok	android::BnInterface<spbt::IBlueTooth>::BnInterface
+0x4a9a8	21003	ok	spbt::BpBlueToothCallbackImpl::BpBlueToothCallbackImpl
+0x4a9fc	21015	ok	spbt::BpBlueToothCallbackImpl::BpBlueToothCallbackImpl
+0x4aa1c	21031	ok	android::wp<android::IBinder::DeathRecipient>::wp<spbt::BTApplicationDeathRecipient>
+0x4aa3e	21047	ok	android::wp<android::IBinder::DeathRecipient>::~wp
+0x4ab14	21057	ok	spbt::BTApplicationDeathRecipient::~BTApplicationDeathRecipient
+0x4ab1c	21083	ok	spbt::BTApplicationDeathRecipient::~BTApplicationDeathRecipient
+0x4ab24	21108	ok	spbt::BTApplicationDeathRecipient::~BTApplicationDeathRecipient
+0x4ab34	21116	ok	spbt::BTApplicationDeathRecipient::~BTApplicationDeathRecipient
+0x4ab48	21125	ok	spbt::BTApplicationDeathRecipient::~BTApplicationDeathRecipient
+0x4ab58	21133	ok	android::BpInterface<spbt::IBlueTooth>::BpInterface
+0x4ab98	21150	ok	spbt::BpBlueTooth::BpBlueTooth
+0x4abec	21162	ok	spbt::BpBlueTooth::BpBlueTooth
+0x4ac0c	21178	ok	android::BpInterface<spbt::IBlueTooth>::BpInterface
+0x4ac60	21189	ok	spbt::IBlueTooth::asInterface
+0x4ad28	21224	ok	android::sp<android::IBinder>::~sp
+0x4ad42	21236	ok	android::sp<spbt::BpBlueToothCallbackImpl>::~sp
+0x4ad5c	21249	ok	android::sp<spbt::BTApplicationDeathRecipient>::~sp
+0x4ad76	21262	ok	android::sp<spbt::BTApplicationDeathRecipient>::sp
+0x4ad92	21277	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x4adac	21290	ok	android::sp<spbt::IBlueToothDataReceiver>::~sp
+0x4aea4	21303	ok	spbt::BnBlueTooth::BnBlueTooth
+0x4aeac	21330	ok	spbt::BnBlueTooth::BnBlueTooth
+0x4aeb4	21355	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::_M_insert_unique<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>
+0x4af66	21424	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::erase
+0x4b014	21504	ok	spbt::BnBlueTooth::onTransact
+0x4d87c	22952	ok	spbt::BnBlueTooth::onTransact
+0x4d884	22961	ok	spbt::BTApplicationDeathRecipient::binderDied
+0x4d974	22991	ok	spbt::BpBlueTooth::~BpBlueTooth
+0x4d97c	23002	ok	spbt::BpBlueTooth::~BpBlueTooth
+0x4d982	23009	ok	spbt::BpBlueTooth::~BpBlueTooth
+0x4d992	23016	ok	spbt::BpBlueTooth::~BpBlueTooth
+0x4d9a6	23024	ok	spbt::BpBlueTooth::~BpBlueTooth
+0x4d9ac	23031	ok	spbt::BpBlueTooth::~BpBlueTooth
+0x4d9bc	23038	ok	spbt::BpBlueTooth::~BpBlueTooth
+0x4d9c4	23052	ok	spbt::BlueToothDataReceiverItf::processRfcommData
+0x4d9c6	23058	ok	spbt::BlueToothDataReceiverItf::processRfcommConnect
+0x4d9c8	23064	ok	spbt::BlueToothDataReceiverItf::processRfcommDisconnect
+0x4d9cc	23070	ok	spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf
+0x4d9f4	23080	ok	spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf
+0x4da04	23088	ok	spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf
+0x4da18	23097	ok	spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf
+0x4da28	23105	ok	spbt::BlueToothRfcommDataReceiver::processRfcommData
+0x4da94	23127	ok	spbt::BlueToothRfcommDataReceiver::processRfcommConnect
+0x4db28	23157	ok	spbt::BlueToothRfcommDataReceiver::processRfcommDisconnect
+0x4dc00	23187	ok	spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf
+0x4dc08	23200	ok	spbt::BlueToothRfcommDataReceiver::BlueToothRfcommDataReceiver
+0x4dc2c	23222	ok	spbt::BlueToothRfcommDataReceiver::BlueToothRfcommDataReceiver
+0x4dcb4	23234	ok	spbt::BlueToothRfcommDataReceiver::~BlueToothRfcommDataReceiver
+0x4dcbc	23246	ok	spbt::BlueToothRfcommDataReceiver::~BlueToothRfcommDataReceiver
+0x4dcce	23254	ok	spbt::BlueToothRfcommDataReceiver::~BlueToothRfcommDataReceiver
+0x4dce2	23263	ok	spbt::BlueToothRfcommDataReceiver::~BlueToothRfcommDataReceiver
+0x4dcf4	23271	ok	spbt::BlueToothRfcommDataReceiver::~BlueToothRfcommDataReceiver
+0x4dcfc	23286	ok	spbt::BlueToothDataReceiverServer::disconnectRfcommReceiver
+0x4dd06	23295	ok	android::sp<spbt::IBlueTooth>::~sp
+0x4dd6c	23307	ok	spbt::BlueToothDataReceiverServer::~BlueToothDataReceiverServer
+0x4dd74	23321	ok	spbt::BlueToothDataReceiverServer::~BlueToothDataReceiverServer
+0x4dd7c	23332	ok	spbt::BlueToothDataReceiverServer::~BlueToothDataReceiverServer
+0x4dd8e	23340	ok	spbt::BlueToothDataReceiverServer::~BlueToothDataReceiverServer
+0x4dda2	23349	ok	spbt::BlueToothDataReceiverServer::~BlueToothDataReceiverServer
+0x4ddb4	23357	ok	android::sp<android::IServiceManager>::~sp
+0x4ddd0	23370	ok	spbt::BlueToothDataReceiverServer::connectBlueToothService
+0x4df28	23423	ok	spbt::BlueToothDataReceiverServer::BlueToothDataReceiverServer
+0x4df70	23435	ok	spbt::BlueToothDataReceiverServer::BlueToothDataReceiverServer
+0x4df98	23452	ok	android::sp<spbt::BlueToothRfcommDataReceiver>::~sp
+0x4dfb2	23465	ok	android::sp<spbt::BnBlueToothDataReceiver>::~sp
+0x4dfcc	23478	ok	spbt::BlueToothDataReceiverServer::connectRfcommReceiver
+0x4e0b8	23523	ok	FUN_0004e0b8
+0x4e0e6	23539	ok	FUN_0004e0e6
+0x4e114	23555	ok	FUN_0004e114
+0x4e142	23571	ok	FUN_0004e142
+0x4e170	23587	ok	spbt::ChannelUnit::setPort
+0x4e174	23594	ok	spbt::ChannelUnit::clearPort
+0x4e17a	23601	ok	spbt::ChannelUnit::operator==
+0x4e18c	23610	ok	spbt::ChannelUnit::operator==
+0x4e196	23616	ok	spbt::BluetoothDataReceiverClient::isAllocateChannel
+0x4e1b6	23634	ok	android::sp<spbt::BlueToothDataReceiverDeath>::~sp
+0x4e1d0	23647	ok	spbt::ChannelUnit::ChannelUnit
+0x4e304	23671	ok	spbt::ChannelUnit::~ChannelUnit
+0x4e30c	23701	ok	spbt::ChannelUnit::~ChannelUnit
+0x4e314	23729	ok	spbt::ChannelUnit::~ChannelUnit
+0x4e326	23736	ok	spbt::ChannelUnit::~ChannelUnit
+0x4e33a	23744	ok	spbt::ChannelUnit::~ChannelUnit
+0x4e34c	23751	ok	spbt::ChannelUnit::ChannelUnit
+0x4e3b4	23777	ok	android::sp<spbt::IBlueToothDataReceiver>::sp
+0x4e3d0	23791	ok	spbt::ChannelUnit::getDataReceiver
+0x4e3de	23801	ok	spbt::ChannelUnit::operator==
+0x4e41e	23818	ok	android::sp<spbt::ChannelUnit>::~sp
+0x4e438	23830	ok	spbt::BlueToothDataReceiverDeath::BlueToothDataReceiverDeath
+0x4e4b8	23845	ok	spbt::BlueToothDataReceiverDeath::BlueToothDataReceiverDeath
+0x4e51a	23869	ok	android::sp<spbt::ChannelUnit>::sp
+0x4e536	23883	ok	spbt::BluetoothDataReceiverClient::findChannel
+0x4e568	23905	ok	spbt::BluetoothDataReceiverClient::bondPortToChannel
+0x4e5e0	23934	ok	spbt::BluetoothDataReceiverClient::getDataReceiver
+0x4e62c	23957	ok	spbt::BluetoothDataReceiverClient::findChannel
+0x4e660	23981	ok	spbt::BluetoothDataReceiverClient::unBondPortToChannel
+0x4e6d0	24009	ok	spbt::BluetoothDataReceiverClient::getDataReceiver
+0x4e71c	24031	ok	spbt::BluetoothDataReceiverClient::findChannel
+0x4e778	24062	ok	spbt::BluetoothDataReceiverClient::allocateChannel
+0x4e910	24127	ok	std::__cxx11::list<android::sp<spbt::ChannelUnit>,std::allocator<android::sp<spbt::ChannelUnit>>>::erase
+0x4e934	24143	ok	spbt::BluetoothDataReceiverClient::freeChannel
+0x4e998	24178	ok	spbt::BluetoothDataReceiverClient::freeChannel
+0x4ea24	24219	ok	spbt::BlueToothDataReceiverDeath::binderDied
+0x4eb3c	24269	ok	android::wp<android::IBinder::DeathRecipient>::wp<spbt::BlueToothDataReceiverDeath>
+0x4ec74	24285	ok	spbt::BlueToothDataReceiverDeath::~BlueToothDataReceiverDeath
+0x4ec7c	24325	ok	spbt::BlueToothDataReceiverDeath::~BlueToothDataReceiverDeath
+0x4ec84	24362	ok	spbt::BlueToothDataReceiverDeath::~BlueToothDataReceiverDeath
+0x4ec96	24370	ok	spbt::BlueToothDataReceiverDeath::~BlueToothDataReceiverDeath
+0x4ecaa	24379	ok	spbt::BlueToothDataReceiverDeath::~BlueToothDataReceiverDeath
+0x4ecbc	24387	ok	std::__cxx11::_List_base<android::sp<spbt::ChannelUnit>,std::allocator<android::sp<spbt::ChannelUnit>>>::_M_clear
+0x4ecdc	24409	ok	spbt::BluetoothDataReceiverClient::BluetoothDataReceiverClient
+0x4edb8	24438	ok	spbt::BluetoothDataReceiverClient::~BluetoothDataReceiverClient
+0x4edc0	24467	ok	spbt::BluetoothDataReceiverClient::~BluetoothDataReceiverClient
+0x4edc8	24494	ok	spbt::BluetoothDataReceiverClient::~BluetoothDataReceiverClient
+0x4edda	24502	ok	spbt::BluetoothDataReceiverClient::~BluetoothDataReceiverClient
+0x4edee	24511	ok	spbt::BluetoothDataReceiverClient::~BluetoothDataReceiverClient
+0x4ee00	24519	ok	spbt::BluetoothDataReceiverClient::BluetoothDataReceiverClient
+0x4ee50	24552	ok	_DT_FINI
+0x6c000		external	<EXTERNAL>::service_utils::MessageQueue::MessageQueue
+0x6c004		external	<EXTERNAL>::android::RefBase::incStrong
+0x6c008		external	<EXTERNAL>::BTPhoneMgr_BTPhone_activateVoiceRecognition
+0x6c00c		external	<EXTERNAL>::abort
+0x6c010		external	<EXTERNAL>::strzcmp16
+0x6c014		external	<EXTERNAL>::operator.new[]
+0x6c018		external	<EXTERNAL>::__cxa_begin_catch
+0x6c01c		external	<EXTERNAL>::BT_GL_MutexUnlock
+0x6c020		external	<EXTERNAL>::BTPhoneMgr_BTPhone_hangupCall
+0x6c024		external	<EXTERNAL>::memcmp
+0x6c028		external	<EXTERNAL>::BTPhoneMgr_BTPhone_holdCall
+0x6c02c		external	<EXTERNAL>::service_utils::MessageQueue::sendMessageDelayed
+0x6c030		external	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x6c034		external	<EXTERNAL>::BTPhoneMgr_BTPhone_deactivateVoiceRecognition
+0x6c038		external	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x6c03c		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x6c040		external	<EXTERNAL>::BTSrv_setDenyConnection
+0x6c044		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x6c048		external	<EXTERNAL>::operator.delete[]
+0x6c04c		external	<EXTERNAL>::android::IBinder::queryLocalInterface
+0x6c050		external	<EXTERNAL>::android::Parcel::writeInt32
+0x6c058		external	<EXTERNAL>::BTSrv_getLocalBtName
+0x6c05c		external	<EXTERNAL>::clock_gettime
+0x6c060		external	<EXTERNAL>::signal
+0x6c064		external	<EXTERNAL>::android::RefBase::createWeak
+0x6c068		external	<EXTERNAL>::BTPhoneMgr_BTPhone_acceptCall
+0x6c06c		external	<EXTERNAL>::android::Parcel::~Parcel
+0x6c070		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x6c074		external	<EXTERNAL>::android::RefBase::weakref_type::attemptIncStrong
+0x6c078		external	<EXTERNAL>::BTPhoneMgr_BTPhone_toggleHandsfree
+0x6c07c		external	<EXTERNAL>::__gmon_start__
+0x6c080		external	<EXTERNAL>::BTSrv_getRemoteDeviceByIndex
+0x6c084		external	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x6c088		external	<EXTERNAL>::BT_GL_MutexLock
+0x6c08c		external	<EXTERNAL>::BTSrv_disable
+0x6c090		external	<EXTERNAL>::BT_GL_MutexDelete
+0x6c094		external	<EXTERNAL>::BTSrv_initBTService
+0x6c098		external	<EXTERNAL>::sem_getvalue
+0x6c09c		external	<EXTERNAL>::android::BBinder::localBinder
+0x6c0a0		external	<EXTERNAL>::std::__throw_length_error
+0x6c0a4		external	<EXTERNAL>::sem_init
+0x6c0a8		external	<EXTERNAL>::__cxa_guard_release
+0x6c0ac		external	<EXTERNAL>::operator.delete
+0x6c0b0		external	<EXTERNAL>::memset
+0x6c0b8		external	<EXTERNAL>::BTSrv_getRemoteDevicesNum
+0x6c0bc		external	<EXTERNAL>::BTSrv_getLocalBtAddr
+0x6c0c0		external	<EXTERNAL>::android::BBinder::findObject
+0x6c0c4		external	<EXTERNAL>::android::IInterface::~IInterface
+0x6c0c8		external	<EXTERNAL>::android::defaultServiceManager
+0x6c0cc		external	<EXTERNAL>::BTSrv_getRemoteDevice
+0x6c0d0		external	<EXTERNAL>::android::BBinder::detachObject
+0x6c0d4		external	<EXTERNAL>::BTSrv_connect
+0x6c0d8		external	<EXTERNAL>::android::IBinder::remoteBinder
+0x6c0dc		external	<EXTERNAL>::android::BBinder::unlinkToDeath
+0x6c0e0		external	<EXTERNAL>::BTSrv_enable
+0x6c0e4		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x6c0e8		external	<EXTERNAL>::android::BBinder::pingBinder
+0x6c0ec		external	<EXTERNAL>::__cxa_pure_virtual
+0x6c0f0		external	<EXTERNAL>::BTSrv_clearDenyConnection
+0x6c0f4		external	<EXTERNAL>::usleep
+0x6c0f8		external	<EXTERNAL>::__aeabi_atexit
+0x6c0fc		external	<EXTERNAL>::BT_GL_Free
+0x6c100		external	<EXTERNAL>::android::Parcel::read
+0x6c104		external	<EXTERNAL>::free
+0x6c108		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x6c10c		external	<EXTERNAL>::android::BBinder::BBinder
+0x6c110		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x6c118		external	<EXTERNAL>::BT_GL_Malloc
+0x6c11c		external	<EXTERNAL>::__android_log_print
+0x6c120		external	<EXTERNAL>::android::Parcel::readInt32
+0x6c124		external	<EXTERNAL>::__gxx_personality_v0
+0x6c128		external	<EXTERNAL>::android::String16::~String16
+0x6c12c		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x6c130		external	<EXTERNAL>::android::BBinder::transact
+0x6c134		external	<EXTERNAL>::BTSrv_removeBond
+0x6c138		external	<EXTERNAL>::BTSrv_setScanMode
+0x6c13c		external	<EXTERNAL>::strlen
+0x6c140		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x6c144		external	<EXTERNAL>::android::Parcel::write
+0x6c148		external	<EXTERNAL>::android::IInterface::IInterface
+0x6c14c		external	<EXTERNAL>::android::BBinder::linkToDeath
+0x6c150		external	<EXTERNAL>::memcpy
+0x6c154		external	<EXTERNAL>::BTPhoneMgr_BTPhone_PressDtmf
+0x6c158		external	<EXTERNAL>::__cxa_guard_abort
+0x6c15c		external	<EXTERNAL>::android::RefBase::decStrong
+0x6c160		external	<EXTERNAL>::android::String16::String16
+0x6c164		external	<EXTERNAL>::std::__throw_bad_alloc
+0x6c168		external	<EXTERNAL>::alarm
+0x6c16c		external	<EXTERNAL>::BTSrv_setLocalBtAddr
+0x6c170		external	<EXTERNAL>::BTSrv_cancelDiscovery
+0x6c174		external	<EXTERNAL>::android::BBinder::attachObject
+0x6c178		external	<EXTERNAL>::sem_post
+0x6c17c		external	<EXTERNAL>::__cxa_end_cleanup
+0x6c180		external	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x6c184		external	<EXTERNAL>::std::_Rb_tree_increment
+0x6c188		external	<EXTERNAL>::__cxa_end_catch
+0x6c18c		external	<EXTERNAL>::__cxa_guard_acquire
+0x6c190		external	<EXTERNAL>::android::IInterface::asBinder
+0x6c194		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x6c198		external	<EXTERNAL>::android::RefBase::~RefBase
+0x6c19c		external	<EXTERNAL>::android::BBinder::getInterfaceDescriptor
+0x6c1a0		external	<EXTERNAL>::BTSrv_deinitBTService
+0x6c1a4		external	<EXTERNAL>::BTPhoneMgr_BTPhone_rejectCall
+0x6c1a8		external	<EXTERNAL>::android::Parcel::Parcel
+0x6c1b4		external	<EXTERNAL>::BTSrv_disconnect
+0x6c1b8		external	<EXTERNAL>::android::IBinder::localBinder
+0x6c1bc		external	<EXTERNAL>::malloc
+0x6c1c0		external	<EXTERNAL>::android::RefBase::RefBase
+0x6c1c4		external	<EXTERNAL>::spbt::BlueToothOperationFactory::createOperate
+0x6c1c8		external	<EXTERNAL>::BTSrv_getBondedDeviceByIndex
+0x6c1cc		external	<EXTERNAL>::android::Parcel::readStrongBinder
+0x6c1d0		external	<EXTERNAL>::sem_timedwait
+0x6c1d4		external	<EXTERNAL>::BTSrv_startDiscovery
+0x6c1d8		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x6c1dc		external	<EXTERNAL>::__dynamic_cast
+0x6c1e0		external	<EXTERNAL>::std::__throw_logic_error
+0x6c1e4		external	<EXTERNAL>::std::_Rb_tree_increment
+0x6c1e8		external	<EXTERNAL>::android::BBinder::~BBinder
+0x6c1ec		external	<EXTERNAL>::BTPhoneMgr_BTPhone_dial
+0x6c1f0		external	<EXTERNAL>::BT_GL_MutexCreate
+0x6c1f4		external	<EXTERNAL>::memmove
+0x6c1f8		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x6c1fc		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x6c200		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x6c204		external	<EXTERNAL>::android::BBinder::isBinderAlive
+0x6c208		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x6c20c		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x6c210		external	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x6c214		external	<EXTERNAL>::BTSrv_setLocalBtName
+0x6c218		external	<EXTERNAL>::__cxa_throw_bad_array_new_length
+0x6c21c		external	<EXTERNAL>::android::Parcel::checkInterface
+0x6c220		external	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x6c224		external	<EXTERNAL>::android::BBinder::dump
+0x6c228		external	<EXTERNAL>::android::IBinder::checkSubclass
+0x6c22c		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x6c230		external	<EXTERNAL>::android::BBinder::onTransact
+0x6c234		external	<EXTERNAL>::strncmp
+0x6c238		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x6c23c		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x6c240		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x6c244		external	<EXTERNAL>::operator.delete
+0x6c248		external	<EXTERNAL>::__cxa_rethrow
+0x6c24c		external	<EXTERNAL>::BTSrv_getBondedDevicesNum
+0x6c250		external	<EXTERNAL>::operator.new
+0x6c254		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x6c258		external	<EXTERNAL>::service_utils::MessageQueue::start
+0x6c264		external	<EXTERNAL>::__cxa_finalize
+0x6c26c		external	<EXTERNAL>::BTSrv_createBond

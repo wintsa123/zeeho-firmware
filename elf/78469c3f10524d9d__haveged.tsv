@@ -1,0 +1,127 @@
+address	line	status	symbol
+0x10e2c	1	ok	_DT_INIT
+0x10e4c	8	ok	<EXTERNAL>::strtol
+0x10e58	17	ok	<EXTERNAL>::socket_handler
+0x10e64	24	ok	<EXTERNAL>::printf
+0x10e70	33	ok	<EXTERNAL>::__isoc99_fscanf
+0x10e7c	40	ok	<EXTERNAL>::fopen
+0x10e88	49	ok	<EXTERNAL>::havege_run
+0x10e94	56	ok	<EXTERNAL>::safein
+0x10ea0	63	ok	<EXTERNAL>::sigprocmask
+0x10eac	72	ok	<EXTERNAL>::vsyslog
+0x10eb8	79	ok	<EXTERNAL>::getcmd
+0x10ec4	86	ok	<EXTERNAL>::signal
+0x10ed0	95	ok	<EXTERNAL>::havege_destroy
+0x10edc	102	ok	<EXTERNAL>::select
+0x10ee8	111	ok	<EXTERNAL>::stpcpy
+0x10ef4	120	ok	<EXTERNAL>::havege_rng
+0x10f00	127	ok	<EXTERNAL>::strdup
+0x10f0c	136	ok	<EXTERNAL>::accept4
+0x10f18	145	ok	<EXTERNAL>::havege_status_dump
+0x10f24	152	ok	<EXTERNAL>::unlink
+0x10f30	161	ok	<EXTERNAL>::safeout
+0x10f3c	168	ok	<EXTERNAL>::havege_version
+0x10f48	175	ok	<EXTERNAL>::accept
+0x10f54	184	ok	<EXTERNAL>::fwrite
+0x10f60	193	ok	<EXTERNAL>::ioctl
+0x10f6c	202	ok	<EXTERNAL>::gettimeofday
+0x10f78	211	ok	<EXTERNAL>::daemon
+0x10f84	220	ok	<EXTERNAL>::sigaddset
+0x10f90	229	ok	<EXTERNAL>::__libc_start_main
+0x10f9c	236	ok	<EXTERNAL>::strerror
+0x10fb4	245	ok	<EXTERNAL>::open
+0x10fc0	254	ok	<EXTERNAL>::getopt_long
+0x10fcc	261	ok	<EXTERNAL>::getpid
+0x10fd8	270	ok	<EXTERNAL>::exit
+0x10fe4	277	ok	<EXTERNAL>::pselect
+0x10ff0	287	ok	<EXTERNAL>::strlen
+0x10ffc	296	ok	<EXTERNAL>::havege_create
+0x11008	303	ok	<EXTERNAL>::fprintf
+0x11014	312	ok	<EXTERNAL>::__errno_location
+0x11020	321	ok	<EXTERNAL>::snprintf
+0x1102c	330	ok	<EXTERNAL>::fcntl
+0x11038	339	ok	<EXTERNAL>::strtod
+0x11044	348	ok	<EXTERNAL>::access
+0x11050	357	ok	<EXTERNAL>::fclose
+0x1105c	366	ok	<EXTERNAL>::cmd_connect
+0x11068	373	ok	<EXTERNAL>::sigemptyset
+0x11074	382	ok	<EXTERNAL>::vfprintf
+0x11080	391	ok	<EXTERNAL>::fputc
+0x1108c	400	ok	<EXTERNAL>::cmd_listen
+0x11098	407	ok	<EXTERNAL>::syslog
+0x110a4	414	ok	<EXTERNAL>::openlog
+0x110b0	421	ok	<EXTERNAL>::vsnprintf
+0x110bc	430	ok	<EXTERNAL>::abort
+0x110c8	437	ok	<EXTERNAL>::close
+0x110d8	446	ok	FUN_000110d8
+0x11da4	1085	ok	entry
+0x11dd4	1096	ok	FUN_00011dd4
+0x11df8	1103	ok	FUN_00011df8
+0x11e1c	1109	ok	FUN_00011e1c
+0x11e48	1115	ok	_FINI_0
+0x11e60	1125	ok	_INIT_0
+0x11e78	1131	ok	FUN_00011e78
+0x11edc	1151	ok	FUN_00011edc
+0x11f24	1177	ok	FUN_00011f24
+0x11fd0	1204	ok	FUN_00011fd0
+0x120a0	1244	ok	error_exit
+0x12174	1279	ok	FUN_00012174
+0x12674	1368	ok	FUN_00012674
+0x126d0	1491	ok	FUN_000126d0
+0x12700	1506	ok	FUN_00012700
+0x12748	1520	ok	FUN_00012748
+0x1278c	1537	ok	_DT_FINI
+0x25004		external	<EXTERNAL>::__gmon_start__
+0x2500c		external	<EXTERNAL>::open
+0x25010		external	<EXTERNAL>::syslog
+0x25014		external	<EXTERNAL>::socket_handler
+0x25018		external	<EXTERNAL>::accept
+0x2501c		external	<EXTERNAL>::havege_run
+0x25020		external	<EXTERNAL>::stpcpy
+0x25024		external	<EXTERNAL>::gettimeofday
+0x25028		external	<EXTERNAL>::__errno_location
+0x2502c		external	<EXTERNAL>::daemon
+0x25030		external	<EXTERNAL>::__isoc99_fscanf
+0x25034		external	<EXTERNAL>::fopen
+0x25038		external	<EXTERNAL>::cmd_listen
+0x2503c		external	<EXTERNAL>::printf
+0x25040		external	<EXTERNAL>::openlog
+0x25044		external	<EXTERNAL>::safein
+0x25048		external	<EXTERNAL>::__libc_start_main
+0x2504c		external	<EXTERNAL>::cmd_connect
+0x25050		external	<EXTERNAL>::strdup
+0x25054		external	<EXTERNAL>::sigprocmask
+0x25058		external	<EXTERNAL>::fprintf
+0x2505c		external	<EXTERNAL>::havege_destroy
+0x25060		external	<EXTERNAL>::select
+0x25064		external	<EXTERNAL>::sigaddset
+0x25068		external	<EXTERNAL>::fcntl
+0x2506c		external	<EXTERNAL>::abort
+0x25070		external	<EXTERNAL>::close
+0x25074		external	<EXTERNAL>::strlen
+0x25078		external	<EXTERNAL>::vsyslog
+0x2507c		external	<EXTERNAL>::getcmd
+0x25080		external	<EXTERNAL>::accept4
+0x25084		external	<EXTERNAL>::safeout
+0x25088		external	<EXTERNAL>::getopt_long
+0x2508c		external	<EXTERNAL>::sigemptyset
+0x25090		external	<EXTERNAL>::havege_version
+0x25094		external	<EXTERNAL>::strerror
+0x25098		external	<EXTERNAL>::getpid
+0x2509c		external	<EXTERNAL>::exit
+0x250a0		external	<EXTERNAL>::havege_status_dump
+0x250a4		external	<EXTERNAL>::strtod
+0x250a8		external	<EXTERNAL>::havege_create
+0x250ac		external	<EXTERNAL>::signal
+0x250b0		external	<EXTERNAL>::unlink
+0x250b4		external	<EXTERNAL>::vfprintf
+0x250b8		external	<EXTERNAL>::ioctl
+0x250bc		external	<EXTERNAL>::havege_rng
+0x250c0		external	<EXTERNAL>::fputc
+0x250c4		external	<EXTERNAL>::access
+0x250c8		external	<EXTERNAL>::fclose
+0x250cc		external	<EXTERNAL>::strtol
+0x250d0		external	<EXTERNAL>::snprintf
+0x250d4		external	<EXTERNAL>::vsnprintf
+0x250d8		external	<EXTERNAL>::pselect
+0x250dc		external	<EXTERNAL>::fwrite

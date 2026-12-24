@@ -1,0 +1,26 @@
+address	line	status	symbol
+0x104f4	1	ok	_DT_INIT
+0x10514	8	ok	<EXTERNAL>::abort
+0x10520	15	ok	<EXTERNAL>::__libc_start_main
+0x10538	22	ok	<EXTERNAL>::getopt
+0x10544	31	ok	<EXTERNAL>::printf
+0x10554	40	ok	<EXTERNAL>::puts
+0x10560	49	ok	libspvendordata.so::sp_vendor_data_read_int
+0x105d4	56	ok	entry
+0x10604	68	ok	FUN_00010604
+0x10628	75	ok	FUN_00010628
+0x1064c	81	ok	FUN_0001064c
+0x10678	87	ok	_FINI_0
+0x10690	97	ok	_INIT_0
+0x10694	103	ok	FUN_00010694
+0x106c0	112	ok	FUN_000106c0
+0x10704	129	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x22004		external	<EXTERNAL>::__gmon_start__
+0x22010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x22014		external	<EXTERNAL>::puts
+0x22018		external	libspvendordata.so::sp_vendor_data_read_int
+0x2201c		external	<EXTERNAL>::abort
+0x22020		external	<EXTERNAL>::getopt
+0x22024		external	<EXTERNAL>::printf
+0x22028		external	<EXTERNAL>::__libc_start_main

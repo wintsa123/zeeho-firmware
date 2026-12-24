@@ -1,0 +1,671 @@
+address	line	status	symbol
+0x151b4	1	ok	_DT_INIT
+0x151d4	8	ok	<EXTERNAL>::pthread_mutex_unlock
+0x151e0	17	ok	<EXTERNAL>::fdopen
+0x151ec	26	ok	<EXTERNAL>::sched_get_priority_min
+0x151f8	35	ok	<EXTERNAL>::calloc
+0x151fc	44	ok	<EXTERNAL>::calloc
+0x15208	53	ok	direct_realloc
+0x15214	62	ok	<EXTERNAL>::raise
+0x15220	71	ok	<EXTERNAL>::pthread_cond_broadcast
+0x15230	80	ok	direct_clock_set_time
+0x1523c	87	ok	direct_fifo_destroy
+0x15248	94	ok	<EXTERNAL>::fsync
+0x15264	103	ok	<EXTERNAL>::__pthread_register_cancel
+0x15270	110	ok	<EXTERNAL>::pthread_mutexattr_init
+0x1527c	119	ok	<EXTERNAL>::strcmp
+0x15280	128	ok	<EXTERNAL>::strcmp
+0x15290	137	ok	direct_log_init
+0x1529c	144	ok	<EXTERNAL>::__cxa_finalize
+0x152a8	151	ok	<EXTERNAL>::rewinddir
+0x152b4	158	ok	<EXTERNAL>::strtol
+0x152c0	167	ok	<EXTERNAL>::setsockopt
+0x152cc	176	ok	direct_getenv
+0x152d8	185	ok	direct_strdup
+0x152e4	194	ok	direct_base64_encode
+0x152f0	201	ok	direct_log_destroy
+0x152fc	208	ok	<EXTERNAL>::pthread_attr_destroy
+0x15308	217	ok	<EXTERNAL>::read
+0x15314	226	ok	<EXTERNAL>::pthread_mutex_destroy
+0x15330	235	ok	<EXTERNAL>::fflush
+0x1533c	244	ok	<EXTERNAL>::getuid
+0x15340	253	ok	<EXTERNAL>::getuid
+0x1534c	262	ok	<EXTERNAL>::sigprocmask
+0x15358	271	ok	direct_thread_set_name
+0x15364	278	ok	direct_map_lookup
+0x15370	285	ok	direct_log_domain_configure
+0x1537c	292	ok	direct_signals_initialize
+0x15388	299	ok	<EXTERNAL>::free
+0x1538c	306	ok	<EXTERNAL>::free
+0x15398	313	ok	direct_thread_create
+0x153a4	320	ok	direct_file_open
+0x153b0	327	ok	direct_map_create
+0x153bc	334	ok	<EXTERNAL>::fgets
+0x153d8	343	ok	<EXTERNAL>::pthread_mutex_lock
+0x153e4	352	ok	direct_futex_wait
+0x15404	359	ok	direct_trace_print_stack
+0x15410	366	ok	<EXTERNAL>::clock_gettime
+0x1541c	375	ok	<EXTERNAL>::pthread_self
+0x15428	384	ok	<EXTERNAL>::memcpy
+0x1542c	393	ok	<EXTERNAL>::memcpy
+0x1543c	402	ok	direct_futex_wake
+0x15448	409	ok	direct_futex_wait_timed
+0x15454	416	ok	direct_vsscanf
+0x15460	423	ok	<EXTERNAL>::pthread_mutex_init
+0x1546c	432	ok	<EXTERNAL>::pthread_attr_getschedpolicy
+0x15478	441	ok	<EXTERNAL>::lseek
+0x15484	450	ok	<EXTERNAL>::pthread_mutex_trylock
+0x15490	459	ok	<EXTERNAL>::pthread_attr_setstacksize
+0x1549c	468	ok	<EXTERNAL>::select
+0x154ac	477	ok	direct_free
+0x154b8	484	ok	direct_fifo_wakeup
+0x154c4	491	ok	<EXTERNAL>::backtrace_symbols
+0x154d0	498	ok	direct_print_interface_leaks
+0x154dc	505	ok	<EXTERNAL>::strdup
+0x154e0	514	ok	<EXTERNAL>::strdup
+0x154ec	523	ok	direct_thread_join
+0x154f8	530	ok	<EXTERNAL>::pthread_cond_init
+0x15518	539	ok	<EXTERNAL>::dlclose
+0x15528	546	ok	<EXTERNAL>::sysconf
+0x15534	555	ok	<EXTERNAL>::realloc
+0x15538	564	ok	<EXTERNAL>::realloc
+0x15544	573	ok	<EXTERNAL>::dup
+0x15550	582	ok	<EXTERNAL>::socketpair
+0x1555c	591	ok	<EXTERNAL>::dlerror
+0x15568	598	ok	direct_thread_self_name
+0x15574	605	ok	direct_thread_scheduler_name
+0x15580	612	ok	direct_sigprocmask
+0x1558c	619	ok	<EXTERNAL>::sigismember
+0x15598	628	ok	<EXTERNAL>::sigqueue
+0x155a4	637	ok	workaround_func
+0x155b0	644	ok	<EXTERNAL>::strcasecmp
+0x155b4	653	ok	<EXTERNAL>::strcasecmp
+0x155c0	662	ok	direct_messages_dlerror
+0x155d0	669	ok	direct_messages_error
+0x155dc	676	ok	<EXTERNAL>::geteuid
+0x155e0	685	ok	<EXTERNAL>::geteuid
+0x155f0	694	ok	direct_mutex_unlock
+0x15600	701	ok	direct_messages_bug
+0x1560c	708	ok	<EXTERNAL>::readlink
+0x15618	717	ok	<EXTERNAL>::sigaction
+0x15624	726	ok	<EXTERNAL>::fwrite
+0x15630	735	ok	direct_strcmp
+0x1563c	744	ok	direct_signals_block_all
+0x15648	751	ok	<EXTERNAL>::pthread_getschedparam
+0x15664	760	ok	<EXTERNAL>::usleep
+0x15668	769	ok	<EXTERNAL>::usleep
+0x15674	778	ok	DirectResultString
+0x15680	785	ok	<EXTERNAL>::pthread_attr_setschedparam
+0x1568c	794	ok	direct_thread_init
+0x15698	801	ok	direct_hash_init
+0x156a4	808	ok	<EXTERNAL>::gettimeofday
+0x156b0	817	ok	<EXTERNAL>::dlopen
+0x156bc	824	ok	direct_log_domain_log
+0x156c8	831	ok	<EXTERNAL>::pthread_create
+0x156d4	841	ok	direct_hash_deinit
+0x156e0	848	ok	<EXTERNAL>::opendir
+0x156ec	857	ok	direct_thread_self
+0x156f8	864	ok	<EXTERNAL>::sched_get_priority_max
+0x15704	873	ok	<EXTERNAL>::getenv
+0x15708	882	ok	<EXTERNAL>::getenv
+0x15714	891	ok	direct_hash_remove
+0x15720	898	ok	direct_thread_terminate
+0x1572c	905	ok	<EXTERNAL>::malloc
+0x15730	914	ok	<EXTERNAL>::malloc
+0x1573c	923	ok	<EXTERNAL>::sigaddset
+0x15748	932	ok	<EXTERNAL>::__fxstat
+0x15754	941	ok	<EXTERNAL>::pthread_attr_setschedpolicy
+0x15760	950	ok	<EXTERNAL>::backtrace
+0x1576c	957	ok	<EXTERNAL>::pthread_once
+0x15778	966	ok	direct_sscanf
+0x15784	973	ok	direct_fifo_pop
+0x1579c	980	ok	direct_fifo_wait_timed
+0x157a8	987	ok	<EXTERNAL>::open
+0x157b4	996	ok	<EXTERNAL>::pthread_mutexattr_settype
+0x157c0	1005	ok	<EXTERNAL>::kill
+0x157e0	1014	ok	<EXTERNAL>::syscall
+0x157ec	1023	ok	<EXTERNAL>::feof
+0x157f8	1032	ok	<EXTERNAL>::pthread_attr_setinheritsched
+0x15804	1041	ok	direct_strerror
+0x15810	1048	ok	<EXTERNAL>::strtoul
+0x15814	1057	ok	<EXTERNAL>::strtoul
+0x15820	1066	ok	<EXTERNAL>::strlen
+0x15824	1075	ok	<EXTERNAL>::strlen
+0x15830	1084	ok	<EXTERNAL>::mmap
+0x1583c	1093	ok	direct_strncasecmp
+0x15848	1102	ok	<EXTERNAL>::strchr
+0x15854	1111	ok	fastlz_decompress
+0x15858	1118	ok	fastlz_decompress
+0x15864	1125	ok	direct_strtok_r
+0x15870	1132	ok	direct_thread_destroy
+0x1587c	1139	ok	direct_malloc
+0x15888	1148	ok	direct_thread_policy_name
+0x15894	1155	ok	<EXTERNAL>::fprintf
+0x158a0	1164	ok	direct_log_set_default
+0x158ac	1171	ok	<EXTERNAL>::__isoc99_vsscanf
+0x158b0	1178	ok	<EXTERNAL>::__isoc99_vsscanf
+0x158bc	1185	ok	<EXTERNAL>::pthread_attr_init
+0x158c8	1194	ok	<EXTERNAL>::sigfillset
+0x158d4	1203	ok	direct_fifo_init
+0x158e0	1210	ok	<EXTERNAL>::__errno_location
+0x158ec	1219	ok	direct_gettid
+0x158f8	1226	ok	<EXTERNAL>::strncasecmp
+0x158fc	1235	ok	<EXTERNAL>::strncasecmp
+0x15918	1244	ok	<EXTERNAL>::__isoc99_sscanf
+0x15924	1251	ok	<EXTERNAL>::bind
+0x15930	1260	ok	<EXTERNAL>::setvbuf
+0x1593c	1269	ok	<EXTERNAL>::fcntl
+0x15948	1278	ok	<EXTERNAL>::clock_getres
+0x15954	1287	ok	direct_trace_print_stacks
+0x15960	1294	ok	<EXTERNAL>::memset
+0x1596c	1303	ok	<EXTERNAL>::__pthread_unregister_cancel
+0x15978	1310	ok	direct_log_default
+0x15984	1317	ok	<EXTERNAL>::clock_settime
+0x15994	1326	ok	<EXTERNAL>::pthread_cancel
+0x159a4	1335	ok	direct_clock_get_time
+0x159b0	1342	ok	direct_strcasecmp
+0x159bc	1351	ok	<EXTERNAL>::pthread_attr_getstacksize
+0x159c8	1360	ok	<EXTERNAL>::strtod
+0x159d4	1369	ok	<EXTERNAL>::write
+0x159e0	1378	ok	<EXTERNAL>::fileno
+0x159ec	1387	ok	<EXTERNAL>::__pthread_unwind_next
+0x159f8	1394	ok	<EXTERNAL>::access
+0x15a08	1403	ok	direct_fastlz_compress
+0x15a14	1410	ok	<EXTERNAL>::ftruncate
+0x15a20	1419	ok	<EXTERNAL>::fclose
+0x15a2c	1428	ok	direct_trim
+0x15a38	1435	ok	direct_thread_type_name
+0x15a44	1442	ok	direct_base64_decode
+0x15a50	1449	ok	<EXTERNAL>::munmap
+0x15a5c	1458	ok	<EXTERNAL>::pthread_cond_timedwait
+0x15a68	1467	ok	direct_map_destroy
+0x15a74	1474	ok	direct_messages_perror
+0x15a80	1481	ok	direct_md5_sum
+0x15a8c	1488	ok	<EXTERNAL>::pthread_setspecific
+0x15a98	1497	ok	direct_map_iterate
+0x15aa4	1504	ok	<EXTERNAL>::sigemptyset
+0x15ab0	1513	ok	<EXTERNAL>::popen
+0x15abc	1522	ok	direct_hash_lookup
+0x15ac8	1529	ok	direct_snprintf
+0x15ad4	1536	ok	<EXTERNAL>::strrchr
+0x15ae0	1545	ok	direct_strlen
+0x15af0	1554	ok	<EXTERNAL>::pthread_join
+0x15afc	1563	ok	<EXTERNAL>::__sigsetjmp
+0x15b08	1570	ok	<EXTERNAL>::readdir_r
+0x15b14	1579	ok	direct_log_deinit
+0x15b24	1586	ok	direct_log_printf
+0x15b40	1593	ok	<EXTERNAL>::sprintf
+0x15b4c	1602	ok	direct_log_unlock
+0x15b5c	1609	ok	direct_recursive_mutex_init
+0x15b68	1616	ok	<EXTERNAL>::vsnprintf
+0x15b6c	1625	ok	<EXTERNAL>::vsnprintf
+0x15b88	1634	ok	direct_hash_insert
+0x15b98	1641	ok	direct_mutex_lock
+0x15ba4	1648	ok	direct_log_lock
+0x15bb0	1655	ok	<EXTERNAL>::strpbrk
+0x15bbc	1664	ok	direct_fifo_wait
+0x15bc8	1671	ok	direct_thread_deinit
+0x15bd8	1678	ok	direct_calloc
+0x15be4	1687	ok	<EXTERNAL>::pthread_cond_wait
+0x15bf0	1696	ok	<EXTERNAL>::freeaddrinfo
+0x15c00	1703	ok	errno2result
+0x15c0c	1710	ok	<EXTERNAL>::getaddrinfo
+0x15c18	1719	ok	direct_strtoul
+0x15c24	1728	ok	<EXTERNAL>::inet_ntop
+0x15c28	1737	ok	<EXTERNAL>::inet_ntop
+0x15c34	1746	ok	<EXTERNAL>::socket
+0x15c40	1755	ok	direct_snputs
+0x15c4c	1762	ok	direct_futex
+0x15c5c	1769	ok	direct_messages_info
+0x15c68	1776	ok	direct_log_create
+0x15c74	1783	ok	__D_direct_thread_call_init_handlers
+0x15c80	1790	ok	<EXTERNAL>::sync
+0x15c84	1797	ok	<EXTERNAL>::sync
+0x15c94	1804	ok	direct_messages_warn
+0x15ca4	1811	ok	direct_messages_derror
+0x15cc0	1818	ok	direct_vsnprintf
+0x15ccc	1827	ok	direct_map_insert
+0x15cd8	1834	ok	direct_trace_debug_indent
+0x15ce4	1841	ok	<EXTERNAL>::strncmp
+0x15cf0	1850	ok	direct_signals_shutdown
+0x15cfc	1857	ok	<EXTERNAL>::pthread_cond_signal
+0x15d08	1866	ok	<EXTERNAL>::abort
+0x15d18	1873	ok	direct_mutex_deinit
+0x15d24	1880	ok	direct_print_memleaks
+0x15d30	1887	ok	<EXTERNAL>::recv
+0x15d3c	1896	ok	<EXTERNAL>::close
+0x15d48	1905	ok	<EXTERNAL>::send
+0x15d54	1914	ok	direct_fifo_pull
+0x15d70	1921	ok	<EXTERNAL>::connect
+0x15d7c	1930	ok	<EXTERNAL>::closedir
+0x15d88	1939	ok	<EXTERNAL>::pthread_mutexattr_destroy
+0x15d94	1948	ok	<EXTERNAL>::strspn
+0x15da4	1957	ok	<EXTERNAL>::pthread_getspecific
+0x15db0	1966	ok	direct_log_domain_vprintf
+0x15dc0	1973	ok	__D_deinit_all
+0x15df0	1988	ok	__D_init_all
+0x15e1c	2003	ok	FUN_00015e1c
+0x15e40	2010	ok	FUN_00015e40
+0x15e6c	2016	ok	FUN_00015e6c
+0x15ea0	2022	ok	_FINI_0
+0x15ee0	2033	ok	_INIT_0
+0x15ee4	2039	ok	direct_armasm_memcpy
+0x16370	2559	ok	direct_clock_get_micros
+0x1637c	2566	ok	direct_clock_get_millis
+0x16398	2577	ok	direct_clock_get_abs_micros
+0x163a0	2584	ok	direct_clock_get_abs_millis
+0x16408	2595	ok	FUN_00016408
+0x16470	2629	ok	__D_conf_init
+0x164c8	2645	ok	__D_conf_deinit
+0x164f0	2656	ok	direct_config_set
+0x16f6c	3173	ok	direct_config_get
+0x16fb4	3203	ok	direct_config_get_int_value
+0x16fe4	3218	ok	direct_debug_at_always
+0x17024	3228	ok	FUN_00017024
+0x1708c	3275	ok	__D_direct_init
+0x1709c	3282	ok	__D_direct_deinit
+0x170b8	3295	ok	direct_cleanup_handler_add
+0x17168	3338	ok	direct_cleanup_handler_remove
+0x171c8	3377	ok	direct_initialize
+0x17228	3400	ok	direct_shutdown
+0x1725c	3412	ok	DirectResult__init
+0x173f0	3457	ok	DirectResult__deinit
+0x173fc	3464	ok	direct_fastlz_compress
+0x17410	3471	ok	direct_fastlz_decompress
+0x17414	3478	ok	direct_fastlz_compress_multi
+0x174b8	3530	ok	direct_fifo_init
+0x174cc	3542	ok	direct_fifo_destroy
+0x174d0	3548	ok	direct_fifo_push
+0x17538	3599	ok	direct_fifo_pull
+0x175a0	3656	ok	direct_fifo_pop
+0x17604	3708	ok	direct_fifo_wait
+0x17650	3743	ok	direct_fifo_wait_timed
+0x176a0	3778	ok	direct_fifo_wakeup
+0x17e4c	3786	ok	fastlz_compress
+0x17e58	4380	ok	fastlz_decompress
+0x180f0	4591	ok	fastlz_compress_level
+0x1811c	5188	ok	direct_hash_init
+0x1812c	5199	ok	direct_hash_create
+0x18174	5214	ok	direct_hash_deinit
+0x18188	5224	ok	direct_hash_destroy
+0x1819c	5232	ok	direct_hash_count
+0x181a0	5238	ok	direct_hash_insert
+0x183c4	5360	ok	direct_hash_remove
+0x1847c	5406	ok	direct_hash_lookup
+0x184c4	5440	ok	direct_hash_iterate
+0x18508	5469	ok	__D_interface_init
+0x18514	5476	ok	__D_interface_deinit
+0x18520	5483	ok	workaround_func
+0x18524	5489	ok	DirectRegisterInterface
+0x18574	5518	ok	DirectUnregisterInterface
+0x18624	5568	ok	DirectProbeInterface
+0x18634	5577	ok	DirectGetInterface
+0x18cec	5924	ok	__D_interface_dbg_init
+0x18cf0	5930	ok	__D_interface_dbg_deinit
+0x18cf4	5936	ok	direct_print_interface_leaks
+0x18cf8	5942	ok	__D_log_init
+0x18d1c	5954	ok	__D_log_deinit
+0x18d3c	5963	ok	direct_log_create
+0x18db0	5986	ok	direct_log_destroy
+0x18ddc	5998	ok	direct_log_set_default
+0x18dec	6005	ok	direct_log_default
+0x18e00	6017	ok	direct_log_printf
+0x18ee4	6067	ok	direct_log_lock
+0x18efc	6082	ok	direct_log_unlock
+0x18f14	6097	ok	direct_log_set_buffer
+0x18f50	6122	ok	direct_log_flush
+0x18f88	6147	ok	FUN_00018f88
+0x1908c	6214	ok	__D_log_domain_init
+0x190a0	6222	ok	__D_log_domain_deinit
+0x190b0	6229	ok	direct_log_domain_configure
+0x191d8	6290	ok	direct_log_domain_check
+0x1920c	6312	ok	direct_log_domain_vprintf
+0x1938c	6383	ok	direct_log_domain_log
+0x1957c	6508	ok	FUN_0001957c
+0x195d8	6544	ok	direct_map_create
+0x19670	6579	ok	direct_map_destroy
+0x19684	6587	ok	direct_map_insert
+0x1981c	6696	ok	direct_map_remove
+0x198a4	6726	ok	direct_map_lookup
+0x198cc	6745	ok	direct_map_iterate
+0x19900	6770	ok	__D_mem_init
+0x19904	6776	ok	__D_mem_deinit
+0x19908	6782	ok	direct_print_memleaks
+0x1990c	6788	ok	<EXTERNAL>::memcpy
+0x19910	6797	ok	direct_find_best_memcpy
+0x19aa4	6904	ok	direct_print_memcpy_routines
+0x19b14	6929	ok	direct_messages_info
+0x19b4c	6945	ok	direct_messages_error
+0x19b8c	6962	ok	direct_messages_derror
+0x19bd4	6979	ok	direct_messages_perror
+0x19c1c	6996	ok	direct_messages_dlerror
+0x19c60	7011	ok	direct_messages_once
+0x19cb0	7026	ok	direct_messages_unimplemented
+0x19cd8	7034	ok	direct_messages_bug
+0x19d24	7048	ok	direct_messages_warn
+0x19d70	7063	ok	FUN_00019d70
+0x19d90	7076	ok	FUN_00019d90
+0x19e54	7120	ok	direct_modules_register
+0x19f68	7206	ok	direct_modules_unregister
+0x19fd4	7243	ok	direct_modules_explore_directory
+0x1a188	7359	ok	direct_module_ref
+0x1a1b8	7378	ok	direct_module_unref
+0x1a1d4	7396	ok	direct_vsnprintf
+0x1a1d8	7405	ok	direct_snprintf
+0x1a1f4	7415	ok	direct_print
+0x1a264	7451	ok	FUN_0001a264
+0x1a340	7509	ok	direct_processor_init
+0x1a3e8	7547	ok	direct_processor_destroy
+0x1a450	7574	ok	direct_processor_allocate
+0x1a498	7592	ok	direct_processor_post
+0x1a4e4	7654	ok	direct_processor_recycle
+0x1a4ec	7661	ok	__D_result_init
+0x1a4f8	7668	ok	__D_result_deinit
+0x1a504	7675	ok	DirectResultTypeRegister
+0x1a55c	7699	ok	DirectResultTypeUnregister
+0x1a59c	7718	ok	DirectResultString
+0x1a60c	7747	ok	direct_serial_wait
+0x1a664	7785	ok	direct_serial_notify
+0x1a6ac	7824	ok	FUN_0001a6ac
+0x1af50	7850	ok	direct_signals_initialize
+0x1b028	7911	ok	direct_signals_shutdown
+0x1b044	7919	ok	direct_signals_block_all
+0x1b060	7929	ok	direct_signal_handler_add
+0x1b110	7975	ok	direct_signal_handler_remove
+0x1b178	8011	ok	FUN_0001b178
+0x1b1b0	8037	ok	FUN_0001b1b0
+0x1b354	8128	ok	FUN_0001b354
+0x1b3f4	8168	ok	FUN_0001b3f4
+0x1b4a0	8226	ok	FUN_0001b4a0
+0x1b5e0	8307	ok	FUN_0001b5e0
+0x1b864	8503	ok	FUN_0001b864
+0x1b914	8558	ok	FUN_0001b914
+0x1b99c	8594	ok	FUN_0001b99c
+0x1bae0	8688	ok	FUN_0001bae0
+0x1bbf0	8735	ok	FUN_0001bbf0
+0x1bc74	8774	ok	FUN_0001bc74
+0x1bd2c	8828	ok	FUN_0001bd2c
+0x1bdfc	8875	ok	FUN_0001bdfc
+0x1bf60	8919	ok	FUN_0001bf60
+0x1c028	8975	ok	FUN_0001c028
+0x1c254	9032	ok	FUN_0001c254
+0x1c290	9059	ok	FUN_0001c290
+0x1c2cc	9086	ok	FUN_0001c2cc
+0x1c3e4	9133	ok	FUN_0001c3e4
+0x1c550	9194	ok	FUN_0001c550
+0x1c6e0	9229	ok	FUN_0001c6e0
+0x1db54	10282	ok	FUN_0001db54
+0x1db98	10301	ok	FUN_0001db98
+0x1e038	10541	ok	direct_stream_create
+0x1e204	10628	ok	direct_stream_dup
+0x1e20c	10635	ok	direct_stream_fileno
+0x1e210	10641	ok	direct_stream_seekable
+0x1e21c	10647	ok	direct_stream_remote
+0x1e228	10653	ok	direct_stream_mime
+0x1e22c	10659	ok	direct_stream_offset
+0x1e230	10665	ok	direct_stream_length
+0x1e23c	10677	ok	direct_stream_wait
+0x1e248	10691	ok	direct_stream_peek
+0x1e280	10709	ok	direct_stream_read
+0x1e2b0	10726	ok	direct_stream_seek
+0x1e2d8	10748	ok	direct_stream_destroy
+0x1e2f4	10763	ok	direct_futex_wait
+0x1e36c	10784	ok	direct_futex_wait_timed
+0x1e420	10814	ok	direct_futex_wake
+0x1e484	10832	ok	direct_trace_lookup_symbol
+0x1e488	10838	ok	direct_trace_lookup_file
+0x1e494	10847	ok	direct_trace_print_stack
+0x1e498	10853	ok	direct_trace_print_stacks
+0x1e49c	10859	ok	direct_trace_debug_indent
+0x1e4a0	10865	ok	direct_trace_copy_buffer
+0x1e4a4	10871	ok	direct_trace_free_buffer
+0x1e4a8	10877	ok	FUN_0001e4a8
+0x1e4f0	10913	ok	FUN_0001e4f0
+0x1e534	10949	ok	FUN_0001e534
+0x1e560	10964	ok	FUN_0001e560
+0x1e668	11049	ok	direct_tree_new
+0x1e674	11056	ok	direct_tree_destroy
+0x1e6a0	11073	ok	direct_tree_insert
+0x1e6d0	11089	ok	direct_tree_lookup
+0x1e700	11120	ok	__D_thread_init
+0x1e70c	11127	ok	__D_thread_deinit
+0x1e718	11134	ok	direct_thread_add_init_handler
+0x1e79c	11170	ok	direct_thread_remove_init_handler
+0x1e7f4	11206	ok	__D_direct_thread_call_init_handlers
+0x1e828	11230	ok	direct_thread_create
+0x1e8e0	11274	ok	direct_thread_wait
+0x1e9a0	11318	ok	direct_thread_notify
+0x1e9dc	11339	ok	direct_thread_lock
+0x1e9e4	11346	ok	direct_thread_unlock
+0x1e9ec	11353	ok	direct_thread_terminate
+0x1e9f8	11375	ok	direct_thread_destroy
+0x1ea18	11387	ok	direct_thread_get_tid
+0x1ea1c	11393	ok	direct_thread_is_canceled
+0x1ea20	11399	ok	direct_thread_is_joined
+0x1ea24	11405	ok	direct_thread_get_name
+0x1ea28	11411	ok	direct_thread_type_name
+0x1ea90	11432	ok	direct_thread_scheduler_name
+0x1eac4	11447	ok	direct_thread_policy_name
+0x1eaf8	11462	ok	FUN_0001eaf8
+0x1ec10	11527	ok	__D_util_init
+0x1ed80	11568	ok	__D_util_deinit
+0x1ed84	11574	ok	direct_strerror
+0x1edb0	11586	ok	errno2result
+0x1edd0	11595	ok	direct_sscanf
+0x1edec	11602	ok	direct_strlen
+0x1edf0	11611	ok	direct_trim
+0x1ee24	11639	ok	direct_strcmp
+0x1ee28	11648	ok	direct_strtoul
+0x1ee2c	11657	ok	direct_strtok_r
+0x1ee74	11684	ok	direct_snputs
+0x1eeac	11712	ok	direct_base64_encode
+0x1ef9c	11763	ok	direct_base64_decode
+0x1f0cc	11850	ok	direct_md5_sum
+0x1f210	11972	ok	direct_bsearch
+0x1f258	12002	ok	direct_uuid_generate
+0x1f290	12020	ok	direct_clock_get_time
+0x1f410	12092	ok	direct_clock_set_time
+0x1f52c	12150	ok	direct_clock_resolution
+0x1f674	12225	ok	direct_clock_set_start
+0x1f6ac	12242	ok	direct_try_open
+0x1f774	12287	ok	direct_util_recursive_pthread_mutex_init
+0x1f7d8	12307	ok	direct_file_open
+0x1f804	12325	ok	direct_file_read
+0x1f828	12344	ok	direct_file_write
+0x1f84c	12363	ok	direct_file_seek
+0x1f86c	12379	ok	direct_file_seek_to
+0x1f88c	12395	ok	direct_file_close
+0x1f8c0	12416	ok	direct_file_map
+0x1f904	12440	ok	direct_file_unmap
+0x1f920	12455	ok	direct_file_get_info
+0x1f94c	12473	ok	direct_file_dup
+0x1f974	12492	ok	direct_fgets
+0x1f9d4	12525	ok	direct_popen
+0x1fa28	12558	ok	direct_pclose
+0x1fa54	12575	ok	direct_readlink
+0x1fa78	12594	ok	direct_access
+0x1fa94	12610	ok	FUN_0001fa94
+0x1fb18	12617	ok	direct_log_init
+0x1ff28	12781	ok	direct_log_deinit
+0x1ff34	12788	ok	direct_malloc
+0x1ff38	12797	ok	direct_calloc
+0x1ff3c	12806	ok	direct_realloc
+0x1ff40	12815	ok	direct_strdup
+0x1ff44	12824	ok	direct_free
+0x1ff48	12831	ok	direct_mutex_init
+0x1ff64	12846	ok	direct_recursive_mutex_init
+0x1ffd4	12871	ok	direct_mutex_lock
+0x1ffec	12889	ok	direct_mutex_unlock
+0x20004	12907	ok	direct_mutex_trylock
+0x2001c	12925	ok	direct_mutex_deinit
+0x20034	12943	ok	direct_sigaction
+0x20050	12959	ok	direct_pagesize
+0x20058	12966	ok	direct_page_align
+0x2006c	12975	ok	direct_getpid
+0x20070	12982	ok	direct_gettid
+0x20088	12995	ok	direct_tgkill
+0x200a8	13014	ok	direct_trap
+0x20138	13034	ok	direct_kill
+0x20150	13049	ok	direct_sync
+0x20154	13056	ok	direct_socketpair
+0x2016c	13071	ok	direct_sigprocmask
+0x20184	13086	ok	direct_getuid
+0x20188	13095	ok	direct_geteuid
+0x2018c	13104	ok	direct_getenv
+0x20190	13113	ok	direct_futex
+0x2030c	13146	ok	direct_thread_init
+0x20520	13243	ok	direct_thread_deinit
+0x20594	13276	ok	direct_thread_self
+0x205cc	13291	ok	direct_thread_self_name
+0x20608	13312	ok	direct_thread_set_name
+0x206c0	13354	ok	direct_thread_cancel
+0x206cc	13362	ok	direct_thread_detach
+0x206d8	13370	ok	direct_thread_testcancel
+0x206e4	13380	ok	direct_thread_join
+0x20710	13402	ok	direct_thread_sleep
+0x20714	13411	ok	direct_strcasecmp
+0x20718	13420	ok	direct_strncasecmp
+0x2071c	13429	ok	direct_vsscanf
+0x20720	13436	ok	direct_inet_ntop
+0x20728	13445	ok	FUN_00020728
+0x20984	13471	ok	FUN_00020984
+0x209a0	13482	ok	FUN_000209a0
+0x20a4c	13517	ok	FUN_00020a4c
+0x20b60	13613	ok	FUN_00020b60
+0x20b70	13620	ok	_DT_FINI
+0x37000		external	<EXTERNAL>::pthread_mutex_unlock
+0x37004		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x37008		external	<EXTERNAL>::fdopen
+0x3700c		external	<EXTERNAL>::sched_get_priority_min
+0x37010		external	<EXTERNAL>::calloc
+0x37014		external	<EXTERNAL>::raise
+0x37018		external	<EXTERNAL>::pthread_cond_broadcast
+0x3701c		external	<EXTERNAL>::fsync
+0x37020		external	<EXTERNAL>::__pthread_register_cancel
+0x37024		external	<EXTERNAL>::pthread_mutexattr_init
+0x37028		external	<EXTERNAL>::strcmp
+0x3702c		external	<EXTERNAL>::__cxa_finalize
+0x37030		external	<EXTERNAL>::rewinddir
+0x37034		external	<EXTERNAL>::strtol
+0x37038		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x3703c		external	<EXTERNAL>::setsockopt
+0x37040		external	<EXTERNAL>::pthread_attr_destroy
+0x37044		external	<EXTERNAL>::read
+0x37048		external	<EXTERNAL>::pthread_mutex_destroy
+0x3704c		external	<EXTERNAL>::fflush
+0x37050		external	<EXTERNAL>::getuid
+0x37054		external	<EXTERNAL>::sigprocmask
+0x37058		external	<EXTERNAL>::free
+0x3705c		external	<EXTERNAL>::fgets
+0x37060		external	<EXTERNAL>::pthread_mutex_lock
+0x37064		external	<EXTERNAL>::pthread_detach
+0x37068		external	<EXTERNAL>::clock_gettime
+0x3706c		external	<EXTERNAL>::pthread_self
+0x37070		external	<EXTERNAL>::memcpy
+0x37074		external	<EXTERNAL>::pthread_mutex_init
+0x37078		external	<EXTERNAL>::pthread_attr_getschedpolicy
+0x3707c		external	<EXTERNAL>::lseek
+0x37080		external	<EXTERNAL>::pthread_mutex_trylock
+0x37084		external	<EXTERNAL>::pthread_attr_setstacksize
+0x37088		external	<EXTERNAL>::select
+0x3708c		external	<EXTERNAL>::backtrace_symbols
+0x37090		external	<EXTERNAL>::strdup
+0x37094		external	<EXTERNAL>::pthread_cond_init
+0x37098		external	<EXTERNAL>::pthread_key_create
+0x3709c		external	<EXTERNAL>::dlclose
+0x370a0		external	<EXTERNAL>::sysconf
+0x370a4		external	<EXTERNAL>::realloc
+0x370a8		external	<EXTERNAL>::dup
+0x370ac		external	<EXTERNAL>::socketpair
+0x370b0		external	<EXTERNAL>::dlerror
+0x370b4		external	<EXTERNAL>::sigismember
+0x370b8		external	<EXTERNAL>::sigqueue
+0x370bc		external	<EXTERNAL>::strcasecmp
+0x370c0		external	<EXTERNAL>::geteuid
+0x370c4		external	<EXTERNAL>::readlink
+0x370c8		external	<EXTERNAL>::sigaction
+0x370d0		external	<EXTERNAL>::fwrite
+0x370d4		external	<EXTERNAL>::pthread_getschedparam
+0x370d8		external	<EXTERNAL>::strtoll
+0x370dc		external	<EXTERNAL>::usleep
+0x370e0		external	<EXTERNAL>::pthread_attr_setschedparam
+0x370e4		external	<EXTERNAL>::gettimeofday
+0x370e8		external	<EXTERNAL>::dlopen
+0x370ec		external	<EXTERNAL>::pthread_create
+0x370f0		external	<EXTERNAL>::opendir
+0x370f4		external	<EXTERNAL>::sched_get_priority_max
+0x370f8		external	<EXTERNAL>::getenv
+0x370fc		external	<EXTERNAL>::malloc
+0x37100		external	<EXTERNAL>::sigaddset
+0x37104		external	<EXTERNAL>::__fxstat
+0x37108		external	<EXTERNAL>::pthread_attr_setschedpolicy
+0x3710c		external	<EXTERNAL>::backtrace
+0x37110		external	<EXTERNAL>::pthread_once
+0x37114		external	<EXTERNAL>::__gmon_start__
+0x37118		external	<EXTERNAL>::open
+0x3711c		external	<EXTERNAL>::pthread_mutexattr_settype
+0x37120		external	<EXTERNAL>::kill
+0x37124		external	<EXTERNAL>::getpid
+0x37128		external	<EXTERNAL>::syscall
+0x3712c		external	<EXTERNAL>::feof
+0x37130		external	<EXTERNAL>::pthread_attr_setinheritsched
+0x37134		external	<EXTERNAL>::strtoul
+0x37138		external	<EXTERNAL>::strlen
+0x3713c		external	<EXTERNAL>::mmap
+0x37140		external	<EXTERNAL>::strchr
+0x37144		external	<EXTERNAL>::fprintf
+0x37148		external	<EXTERNAL>::__isoc99_vsscanf
+0x3714c		external	<EXTERNAL>::pthread_attr_init
+0x37150		external	<EXTERNAL>::sigfillset
+0x37154		external	<EXTERNAL>::__errno_location
+0x37158		external	<EXTERNAL>::strncasecmp
+0x3715c		external	<EXTERNAL>::__cxa_atexit
+0x37160		external	<EXTERNAL>::__isoc99_sscanf
+0x37164		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x37168		external	<EXTERNAL>::bind
+0x3716c		external	<EXTERNAL>::setvbuf
+0x37170		external	<EXTERNAL>::fcntl
+0x37174		external	<EXTERNAL>::clock_getres
+0x37178		external	<EXTERNAL>::memset
+0x3717c		external	<EXTERNAL>::__pthread_unregister_cancel
+0x37180		external	<EXTERNAL>::clock_settime
+0x37184		external	<EXTERNAL>::pthread_cancel
+0x37188		external	<EXTERNAL>::pthread_attr_getstacksize
+0x3718c		external	<EXTERNAL>::strtod
+0x37190		external	<EXTERNAL>::write
+0x37194		external	<EXTERNAL>::fileno
+0x37198		external	<EXTERNAL>::__pthread_unwind_next
+0x3719c		external	<EXTERNAL>::access
+0x371a0		external	<EXTERNAL>::ftruncate
+0x371a4		external	<EXTERNAL>::fclose
+0x371a8		external	<EXTERNAL>::munmap
+0x371ac		external	<EXTERNAL>::pthread_cond_timedwait
+0x371b0		external	<EXTERNAL>::pthread_setspecific
+0x371b4		external	<EXTERNAL>::sigemptyset
+0x371b8		external	<EXTERNAL>::popen
+0x371bc		external	<EXTERNAL>::strrchr
+0x371c0		external	<EXTERNAL>::pthread_join
+0x371c4		external	<EXTERNAL>::__sigsetjmp
+0x371c8		external	<EXTERNAL>::readdir_r
+0x371cc		external	<EXTERNAL>::sprintf
+0x371d0		external	<EXTERNAL>::vsnprintf
+0x371d4		external	<EXTERNAL>::strpbrk
+0x371d8		external	<EXTERNAL>::pthread_cond_wait
+0x371dc		external	<EXTERNAL>::freeaddrinfo
+0x371e0		external	<EXTERNAL>::getaddrinfo
+0x371e4		external	<EXTERNAL>::inet_ntop
+0x371e8		external	<EXTERNAL>::socket
+0x371ec		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x371f0		external	<EXTERNAL>::sync
+0x371f4		external	<EXTERNAL>::pthread_testcancel
+0x371f8		external	<EXTERNAL>::strncmp
+0x371fc		external	<EXTERNAL>::pthread_cond_signal
+0x37200		external	<EXTERNAL>::abort
+0x37204		external	<EXTERNAL>::recv
+0x37208		external	<EXTERNAL>::close
+0x3720c		external	<EXTERNAL>::send
+0x37210		external	<EXTERNAL>::connect
+0x37214		external	<EXTERNAL>::closedir
+0x37218		external	<EXTERNAL>::pthread_mutexattr_destroy
+0x3721c		external	<EXTERNAL>::strspn
+0x37220		external	<EXTERNAL>::pthread_getspecific

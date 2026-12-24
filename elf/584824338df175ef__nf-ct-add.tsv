@@ -1,0 +1,61 @@
+address	line	status	symbol
+0x109c8	1	ok	_DT_INIT
+0x109e8	8	ok	<EXTERNAL>::abort
+0x109f4	15	ok	<EXTERNAL>::nl_cli_ct_parse_status
+0x10a00	22	ok	<EXTERNAL>::nl_cli_ct_parse_mark
+0x10a0c	29	ok	<EXTERNAL>::nl_cli_fatal
+0x10a18	36	ok	<EXTERNAL>::__libc_start_main
+0x10a24	43	ok	<EXTERNAL>::nl_cli_ct_alloc
+0x10a3c	50	ok	<EXTERNAL>::nl_cli_ct_parse_src_port
+0x10a48	57	ok	<EXTERNAL>::nl_cli_print_version
+0x10a54	64	ok	<EXTERNAL>::nl_cli_alloc_socket
+0x10a60	71	ok	<EXTERNAL>::nfnl_ct_set_family
+0x10a6c	78	ok	<EXTERNAL>::nfnl_ct_add
+0x10a78	85	ok	<EXTERNAL>::nl_cli_ct_parse_timeout
+0x10a84	92	ok	<EXTERNAL>::nl_cli_ct_parse_protocol
+0x10a90	99	ok	<EXTERNAL>::getopt_long
+0x10a9c	106	ok	<EXTERNAL>::nl_cli_ct_parse_dst
+0x10aa8	113	ok	<EXTERNAL>::nl_cli_ct_parse_zone
+0x10ab4	120	ok	<EXTERNAL>::nl_cli_ct_parse_family
+0x10ac0	127	ok	<EXTERNAL>::printf
+0x10acc	136	ok	<EXTERNAL>::nl_object_dump
+0x10ad8	143	ok	<EXTERNAL>::puts
+0x10ae4	152	ok	<EXTERNAL>::nl_geterror
+0x10af0	159	ok	<EXTERNAL>::nl_cli_ct_parse_src
+0x10afc	166	ok	<EXTERNAL>::nl_cli_ct_parse_dst_port
+0x10b08	173	ok	<EXTERNAL>::nl_cli_connect
+0x10b14	180	ok	<EXTERNAL>::exit
+0x10dd4	187	ok	entry
+0x10e04	199	ok	FUN_00010e04
+0x10e28	206	ok	FUN_00010e28
+0x10e4c	212	ok	FUN_00010e4c
+0x10e78	218	ok	_FINI_0
+0x10e90	228	ok	_INIT_0
+0x10e94	234	ok	FUN_00010e94
+0x10ed8	251	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x2300c		external	<EXTERNAL>::nl_cli_ct_parse_family
+0x23010		external	<EXTERNAL>::nl_geterror
+0x23014		external	<EXTERNAL>::nl_object_dump
+0x23018		external	<EXTERNAL>::abort
+0x2301c		external	<EXTERNAL>::exit
+0x23020		external	<EXTERNAL>::__libc_start_main
+0x23024		external	<EXTERNAL>::nl_cli_alloc_socket
+0x23028		external	<EXTERNAL>::nl_cli_ct_parse_protocol
+0x2302c		external	<EXTERNAL>::getopt_long
+0x23030		external	<EXTERNAL>::nl_cli_connect
+0x23034		external	<EXTERNAL>::nfnl_ct_add
+0x23038		external	<EXTERNAL>::nl_cli_ct_parse_dst_port
+0x2303c		external	<EXTERNAL>::nfnl_ct_set_family
+0x23040		external	<EXTERNAL>::nl_cli_ct_parse_zone
+0x23044		external	<EXTERNAL>::nl_cli_ct_parse_mark
+0x23048		external	<EXTERNAL>::nl_cli_print_version
+0x2304c		external	<EXTERNAL>::puts
+0x23050		external	<EXTERNAL>::nl_cli_ct_parse_src
+0x23054		external	<EXTERNAL>::nl_cli_ct_alloc
+0x23058		external	<EXTERNAL>::nl_cli_ct_parse_dst
+0x2305c		external	<EXTERNAL>::nl_cli_ct_parse_status
+0x23060		external	<EXTERNAL>::nl_cli_ct_parse_timeout
+0x23064		external	<EXTERNAL>::nl_cli_fatal
+0x23068		external	<EXTERNAL>::nl_cli_ct_parse_src_port
+0x2306c		external	<EXTERNAL>::printf

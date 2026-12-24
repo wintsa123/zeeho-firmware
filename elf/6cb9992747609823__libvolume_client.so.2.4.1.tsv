@@ -1,0 +1,138 @@
+address	line	status	symbol
+0x12564	1	ok	_DT_INIT
+0x12584	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x12590	15	ok	android::sp<volume::IVolumeManager>::~sp
+0x1259c	22	ok	android::sp<volume::VolumeManagerNotifierProxy>::operator=
+0x125a8	31	ok	android::sp<android::IBinder>::~sp
+0x125b4	38	ok	android::wp<android::IBinder::DeathRecipient>::wp<volume::VolumeManagerDeathNotifier>
+0x125c0	47	ok	<EXTERNAL>::android::RefBase::createWeak
+0x125cc	54	ok	<EXTERNAL>::android::ProcessState::setProcessName
+0x125e4	61	ok	<EXTERNAL>::volume::BnVolumeManagerNotifier::BnVolumeManagerNotifier
+0x125f0	69	ok	volume::VolumeManager::~VolumeManager
+0x125fc	76	ok	<EXTERNAL>::android::defaultServiceManager
+0x12608	83	ok	<EXTERNAL>::__assert_fail
+0x12614	90	ok	<EXTERNAL>::volume::IVolumeManager::asInterface
+0x12620	97	ok	<EXTERNAL>::volume::VolumeManagerNotifierProxy::VolumeManagerNotifierProxy
+0x1262c	105	ok	<EXTERNAL>::usleep
+0x1263c	114	ok	<EXTERNAL>::__aeabi_atexit
+0x12648	121	ok	volume::VolumeManagerDeathNotifier::~VolumeManagerDeathNotifier
+0x12654	129	ok	<EXTERNAL>::__android_log_print
+0x12660	136	ok	<EXTERNAL>::android::ProcessState::startThreadPool
+0x1266c	143	ok	<EXTERNAL>::__gxx_personality_v0
+0x12678	150	ok	<EXTERNAL>::pthread_mutex_unlock
+0x12684	159	ok	<EXTERNAL>::android::String16::~String16
+0x12690	166	ok	<EXTERNAL>::pthread_mutex_lock
+0x1269c	175	ok	<EXTERNAL>::android::RefBase::decStrong
+0x126a8	182	ok	<EXTERNAL>::android::String16::String16
+0x126b4	189	ok	android::wp<volume::VolumeManagerNotifierItf>::wp
+0x126c0	198	ok	<EXTERNAL>::__cxa_end_cleanup
+0x126cc	205	ok	<EXTERNAL>::pthread_mutex_destroy
+0x126d8	214	ok	<EXTERNAL>::pthread_mutex_init
+0x126e4	223	ok	<EXTERNAL>::android::IInterface::asBinder
+0x126f0	230	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x126fc	237	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x12708	245	ok	<EXTERNAL>::android::RefBase::RefBase
+0x12714	252	ok	android::wp<volume::VolumeManagerNotifierItf>::~wp
+0x12720	260	ok	android::sp<android::ProcessState>::~sp
+0x1272c	267	ok	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x12738	274	ok	android::sp<volume::VolumeManagerNotifierItf>::~sp
+0x12744	282	ok	<EXTERNAL>::android::ProcessState::self
+0x12750	289	ok	android::sp<android::IServiceManager>::~sp
+0x1275c	296	ok	<EXTERNAL>::operator.delete
+0x12768	303	ok	<EXTERNAL>::operator.new
+0x12774	312	ok	<EXTERNAL>::exit
+0x12780	319	ok	<EXTERNAL>::__cxa_finalize
+0x1278c	326	ok	volume::VolumeManagerDeathNotifier::VolumeManagerDeathNotifier
+0x12798	334	ok	entry
+0x12848	357	ok	FUN_00012848
+0x1286c	364	ok	FUN_0001286c
+0x12898	370	ok	FUN_00012898
+0x128cc	376	ok	_FINI_0
+0x1290c	387	ok	_INIT_0
+0x12910	393	ok	volume::VolumeManager::startup
+0x12920	402	ok	volume::VolumeManager::startup
+0x12934	409	ok	volume::VolumeManager::shutdown
+0x12944	418	ok	volume::VolumeManager::shutdown
+0x12958	425	ok	volume::VolumeManager::getVolumeCount
+0x12968	434	ok	volume::VolumeManager::getVolumeCount
+0x1297c	441	ok	volume::VolumeManager::getVolume
+0x12994	448	ok	volume::VolumeManager::getVolume
+0x129a8	455	ok	volume::VolumeManager::setConfigFile
+0x129b8	464	ok	volume::VolumeManager::setConfigFile
+0x129cc	471	ok	volume::VolumeManager::getServerVersion
+0x129e4	478	ok	volume::VolumeManager::getServerVersion
+0x129f6	485	ok	android::sp<volume::IVolumeManager>::~sp
+0x12a10	498	ok	android::sp<volume::VolumeManagerDeathNotifier>::~sp
+0x12a2a	511	ok	android::sp<volume::VolumeManagerNotifierProxy>::~sp
+0x12a44	524	ok	android::sp<volume::IVolumeManagerNotifier>::~sp
+0x12a60	537	ok	volume::VolumeManagerDeathNotifier::binderDied
+0x12a80	545	ok	android::Mutex::~Mutex
+0x12a8c	552	ok	volume::VolumeManagerDeathNotifier::VolumeManagerDeathNotifier
+0x12aa8	570	ok	volume::VolumeManagerDeathNotifier::VolumeManagerDeathNotifier
+0x12ad0	580	ok	android::sp<android::IBinder>::~sp
+0x12aea	592	ok	android::wp<android::IBinder::DeathRecipient>::wp<volume::VolumeManagerDeathNotifier>
+0x12bc4	608	ok	volume::VolumeManagerDeathNotifier::~VolumeManagerDeathNotifier
+0x12bcc	639	ok	volume::VolumeManagerDeathNotifier::~VolumeManagerDeathNotifier
+0x12bd4	667	ok	volume::VolumeManagerDeathNotifier::~VolumeManagerDeathNotifier
+0x12be4	675	ok	volume::VolumeManagerDeathNotifier::~VolumeManagerDeathNotifier
+0x12bf8	684	ok	volume::VolumeManagerDeathNotifier::~VolumeManagerDeathNotifier
+0x12c08	692	ok	android::sp<android::IServiceManager>::~sp
+0x12c22	705	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x12c3c	718	ok	android::sp<android::ProcessState>::~sp
+0x12c58	731	ok	FUN_00012c58
+0x12ee4	817	ok	android::sp<volume::VolumeManagerNotifierItf>::~sp
+0x12f00	830	ok	volume::VolumeManager::VolumeManager
+0x12f90	848	ok	volume::VolumeManager::VolumeManager
+0x12ffc	869	ok	android::wp<volume::VolumeManagerNotifierItf>::wp
+0x1301e	887	ok	android::wp<volume::VolumeManagerNotifierItf>::~wp
+0x13032	897	ok	android::sp<volume::VolumeManagerNotifierProxy>::operator=
+0x1319c	915	ok	volume::VolumeManager::~VolumeManager
+0x131a4	960	ok	volume::VolumeManager::~VolumeManager
+0x131ac	1006	ok	volume::VolumeManager::~VolumeManager
+0x131be	1013	ok	volume::VolumeManager::~VolumeManager
+0x131d0	1020	ok	volume::VolumeManager::~VolumeManager
+0x131e4	1028	ok	volume::VolumeManager::~VolumeManager
+0x131f6	1035	ok	volume::VolumeManager::~VolumeManager
+0x13208	1042	ok	volume::VolumeManager::setNotifier
+0x1335c	1104	ok	volume::VolumeManager::setNotifier
+0x13370	1111	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::android::RefBase::incStrong
+0x25004		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x25008		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2500c		external	<EXTERNAL>::android::RefBase::createWeak
+0x25010		external	<EXTERNAL>::android::ProcessState::setProcessName
+0x25014		external	<EXTERNAL>::__gmon_start__
+0x25018		external	<EXTERNAL>::volume::BnVolumeManagerNotifier::BnVolumeManagerNotifier
+0x2501c		external	<EXTERNAL>::android::defaultServiceManager
+0x25020		external	<EXTERNAL>::__assert_fail
+0x25024		external	<EXTERNAL>::volume::IVolumeManager::asInterface
+0x25028		external	<EXTERNAL>::volume::VolumeManagerNotifierProxy::VolumeManagerNotifierProxy
+0x2502c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x25030		external	<EXTERNAL>::__cxa_pure_virtual
+0x25034		external	<EXTERNAL>::usleep
+0x25038		external	<EXTERNAL>::__aeabi_atexit
+0x2503c		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x25040		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x25044		external	<EXTERNAL>::__android_log_print
+0x25048		external	<EXTERNAL>::android::ProcessState::startThreadPool
+0x2504c		external	<EXTERNAL>::__gxx_personality_v0
+0x25050		external	<EXTERNAL>::pthread_mutex_unlock
+0x25054		external	<EXTERNAL>::android::String16::~String16
+0x25058		external	<EXTERNAL>::pthread_mutex_lock
+0x2505c		external	<EXTERNAL>::android::RefBase::decStrong
+0x25060		external	<EXTERNAL>::android::String16::String16
+0x25064		external	<EXTERNAL>::__cxa_end_cleanup
+0x25068		external	<EXTERNAL>::pthread_mutex_destroy
+0x2506c		external	<EXTERNAL>::pthread_mutex_init
+0x25070		external	<EXTERNAL>::android::IInterface::asBinder
+0x25074		external	<EXTERNAL>::android::RefBase::~RefBase
+0x2507c		external	<EXTERNAL>::android::RefBase::RefBase
+0x25080		external	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x25084		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x25088		external	<EXTERNAL>::android::ProcessState::self
+0x2508c		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x25090		external	<EXTERNAL>::operator.delete
+0x25094		external	<EXTERNAL>::operator.new
+0x25098		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x2509c		external	<EXTERNAL>::exit
+0x250a4		external	<EXTERNAL>::__cxa_finalize

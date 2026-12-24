@@ -1,0 +1,131 @@
+address	line	status	symbol
+0x10af0	1	ok	_DT_INIT
+0x10b10	8	ok	<EXTERNAL>::calloc
+0x10b1c	17	ok	<EXTERNAL>::raise
+0x10b28	26	ok	<EXTERNAL>::strcmp
+0x10b34	35	ok	<EXTERNAL>::printf
+0x10b40	44	ok	<EXTERNAL>::fopen
+0x10b4c	53	ok	<EXTERNAL>::read
+0x10b58	62	ok	<EXTERNAL>::free
+0x10b64	69	ok	<EXTERNAL>::fgets
+0x10b70	78	ok	<EXTERNAL>::memcpy
+0x10b7c	87	ok	<EXTERNAL>::signal
+0x10b88	96	ok	<EXTERNAL>::lseek
+0x10b94	105	ok	<EXTERNAL>::strdup
+0x10ba0	114	ok	<EXTERNAL>::realloc
+0x10bac	123	ok	<EXTERNAL>::atoll
+0x10bb8	133	ok	<EXTERNAL>::fwrite
+0x10bc4	142	ok	<EXTERNAL>::lseek64
+0x10bd0	151	ok	<EXTERNAL>::opendir
+0x10bdc	160	ok	<EXTERNAL>::puts
+0x10be8	169	ok	<EXTERNAL>::malloc
+0x10bf4	178	ok	<EXTERNAL>::__libc_start_main
+0x10c00	185	ok	<EXTERNAL>::strerror
+0x10c18	194	ok	<EXTERNAL>::open
+0x10c24	203	ok	<EXTERNAL>::exit
+0x10c30	210	ok	<EXTERNAL>::strlen
+0x10c3c	219	ok	<EXTERNAL>::fprintf
+0x10c48	228	ok	<EXTERNAL>::getpagesize
+0x10c54	237	ok	<EXTERNAL>::__errno_location
+0x10c60	246	ok	<EXTERNAL>::snprintf
+0x10c6c	255	ok	<EXTERNAL>::__isoc99_sscanf
+0x10c78	262	ok	<EXTERNAL>::putchar
+0x10c84	271	ok	<EXTERNAL>::strncpy
+0x10c90	280	ok	<EXTERNAL>::write
+0x10c9c	289	ok	<EXTERNAL>::asprintf
+0x10ca8	298	ok	<EXTERNAL>::fclose
+0x10cb4	307	ok	<EXTERNAL>::readdir
+0x10cc0	316	ok	<EXTERNAL>::qsort
+0x10ccc	323	ok	<EXTERNAL>::getline
+0x10cd8	332	ok	<EXTERNAL>::strncmp
+0x10ce4	341	ok	<EXTERNAL>::abort
+0x10cf0	348	ok	<EXTERNAL>::close
+0x10cfc	357	ok	<EXTERNAL>::closedir
+0x10d08	366	ok	entry
+0x10d38	377	ok	FUN_00010d38
+0x10d5c	384	ok	FUN_00010d5c
+0x10d80	390	ok	FUN_00010d80
+0x10dac	396	ok	_FINI_0
+0x10dc4	406	ok	_INIT_0
+0x10dc8	412	ok	FUN_00010dc8
+0x11034	505	ok	FUN_00011034
+0x11b44	782	ok	FUN_00011b44
+0x11b78	791	ok	FUN_00011b78
+0x11c2c	831	ok	FUN_00011c2c
+0x11c72	859	ok	FUN_00011c72
+0x11cb0	868	ok	FUN_00011cb0
+0x11cf0	877	ok	FUN_00011cf0
+0x11d30	886	ok	FUN_00011d30
+0x11d70	895	ok	FUN_00011d70
+0x11db0	904	ok	FUN_00011db0
+0x11e68	949	ok	FUN_00011e68
+0x11f80	1014	ok	FUN_00011f80
+0x11fea	1045	ok	FUN_00011fea
+0x12054	1076	ok	FUN_00012054
+0x1208c	1093	ok	FUN_0001208c
+0x1216c	1149	ok	FUN_0001216c
+0x1222a	1181	ok	FUN_0001222a
+0x12256	1190	ok	FUN_00012256
+0x123c2	1254	ok	FUN_000123c2
+0x12442	1283	ok	FUN_00012442
+0x1258c	1331	ok	FUN_0001258c
+0x125ec	1352	ok	FUN_000125ec
+0x12848	1472	ok	FUN_00012848
+0x12890	1487	ok	FUN_00012890
+0x12ada	1576	ok	FUN_00012ada
+0x12b06	1585	ok	FUN_00012b06
+0x12cbc	1661	ok	FUN_00012cbc
+0x12cec	1677	ok	FUN_00012cec
+0x12d3c	1691	ok	FUN_00012d3c
+0x12d58	1698	ok	FUN_00012d58
+0x12dde	1716	ok	FUN_00012dde
+0x12e7c	1743	ok	FUN_00012e7c
+0x12ea2	1753	ok	FUN_00012ea2
+0x12f5c	1783	ok	FUN_00012f5c
+0x13030	1813	ok	FUN_00013030
+0x132e0	1862	ok	FUN_000132e0
+0x1331c	1873	ok	FUN_0001331c
+0x13430	1969	ok	FUN_00013430
+0x13474	1986	ok	_DT_FINI
+0x25008		external	<EXTERNAL>::__gmon_start__
+0x25010		external	<EXTERNAL>::malloc
+0x25014		external	<EXTERNAL>::open
+0x25018		external	<EXTERNAL>::__errno_location
+0x2501c		external	<EXTERNAL>::fopen
+0x25020		external	<EXTERNAL>::lseek64
+0x25024		external	<EXTERNAL>::printf
+0x25028		external	<EXTERNAL>::free
+0x2502c		external	<EXTERNAL>::read
+0x25030		external	<EXTERNAL>::realloc
+0x25034		external	<EXTERNAL>::__libc_start_main
+0x25038		external	<EXTERNAL>::strdup
+0x2503c		external	<EXTERNAL>::closedir
+0x25040		external	<EXTERNAL>::fprintf
+0x25044		external	<EXTERNAL>::__isoc99_sscanf
+0x25048		external	<EXTERNAL>::abort
+0x2504c		external	<EXTERNAL>::getpagesize
+0x25050		external	<EXTERNAL>::close
+0x25054		external	<EXTERNAL>::strlen
+0x25058		external	<EXTERNAL>::putchar
+0x2505c		external	<EXTERNAL>::strerror
+0x25060		external	<EXTERNAL>::exit
+0x25064		external	<EXTERNAL>::asprintf
+0x25068		external	<EXTERNAL>::memcpy
+0x2506c		external	<EXTERNAL>::strncpy
+0x25070		external	<EXTERNAL>::signal
+0x25074		external	<EXTERNAL>::getline
+0x25078		external	<EXTERNAL>::raise
+0x2507c		external	<EXTERNAL>::strncmp
+0x25080		external	<EXTERNAL>::atoll
+0x25084		external	<EXTERNAL>::readdir
+0x25088		external	<EXTERNAL>::qsort
+0x2508c		external	<EXTERNAL>::opendir
+0x25090		external	<EXTERNAL>::write
+0x25094		external	<EXTERNAL>::fclose
+0x25098		external	<EXTERNAL>::strcmp
+0x2509c		external	<EXTERNAL>::fgets
+0x250a0		external	<EXTERNAL>::lseek
+0x250a4		external	<EXTERNAL>::snprintf
+0x250a8		external	<EXTERNAL>::calloc
+0x250ac		external	<EXTERNAL>::puts
+0x250b0		external	<EXTERNAL>::fwrite

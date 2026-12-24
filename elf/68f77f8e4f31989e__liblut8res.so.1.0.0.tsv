@@ -1,0 +1,91 @@
+address	line	status	symbol
+0x41031130	1	ok	_DT_INIT
+0x41031150	8	ok	QVector<unsigned_int>::~QVector
+0x4103115c	15	ok	<EXTERNAL>::QImage::QImage
+0x41031168	22	ok	QTypedArrayData<unsigned_int>::deallocate
+0x41031174	29	ok	<EXTERNAL>::__cxa_rethrow
+0x41031180	36	ok	QDebug::~QDebug
+0x4103118c	43	ok	<EXTERNAL>::__gxx_personality_v0
+0x41031198	50	ok	<EXTERNAL>::QPixmap::fromImage
+0x410311a4	57	ok	QVector<unsigned_int>::reallocData
+0x410311b0	64	ok	<EXTERNAL>::QMessageLogger::debug
+0x410311bc	71	ok	<EXTERNAL>::memset
+0x410311cc	80	ok	<EXTERNAL>::QArrayData::deallocate
+0x410311d8	87	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x410311e4	94	ok	<EXTERNAL>::QTextStream::operator<<
+0x410311f0	101	ok	<EXTERNAL>::std::terminate
+0x410311fc	108	ok	<EXTERNAL>::QString::chop
+0x41031208	115	ok	<EXTERNAL>::qt_message_output
+0x41031214	122	ok	<EXTERNAL>::qBadAlloc
+0x41031220	129	ok	<EXTERNAL>::QTextStream::operator<<
+0x4103122c	136	ok	QDebug::operator<<
+0x41031238	143	ok	<EXTERNAL>::QImage::setColorTable
+0x41031244	150	ok	<EXTERNAL>::operator.delete
+0x41031250	157	ok	<EXTERNAL>::operator.new
+0x4103125c	166	ok	<EXTERNAL>::QString::endsWith
+0x41031268	173	ok	<EXTERNAL>::__cxa_begin_catch
+0x41031274	180	ok	QVector<unsigned_int>::QVector
+0x41031280	187	ok	QDebug::operator<<
+0x4103128c	194	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x41031298	201	ok	<EXTERNAL>::memcpy
+0x410312a4	210	ok	<EXTERNAL>::__cxa_end_catch
+0x410312b0	217	ok	<EXTERNAL>::strlen
+0x410312cc	226	ok	packImage
+0x410312d8	233	ok	<EXTERNAL>::QTextStream::operator<<
+0x410312e4	240	ok	QTypedArrayData<unsigned_int>::allocate
+0x410312f0	247	ok	<EXTERNAL>::__cxa_end_cleanup
+0x410312fc	254	ok	QString::~QString
+0x41031308	261	ok	packNoPLTEImage
+0x41031320	268	ok	<EXTERNAL>::__cxa_finalize
+0x4103132c	275	ok	QtPrivate::RefCount::deref
+0x41031338	282	ok	entry
+0x4103135c	289	ok	FUN_4103135c
+0x41031388	295	ok	FUN_41031388
+0x410313bc	301	ok	_FINI_0
+0x410313fc	312	ok	_INIT_0
+0x41031400	318	ok	QtPrivate::RefCount::deref
+0x4103142a	339	ok	QString::~QString
+0x41031444	351	ok	QDebug::operator<<
+0x4103145e	361	ok	QDebug::operator<<
+0x410314ac	381	ok	QTypedArrayData<unsigned_int>::allocate
+0x410314b8	388	ok	QVector<unsigned_int>::QVector
+0x4103152e	430	ok	QTypedArrayData<unsigned_int>::deallocate
+0x41031536	437	ok	QVector<unsigned_int>::~QVector
+0x4103154c	449	ok	QVector<unsigned_int>::reallocData
+0x4103162c	507	ok	packImage
+0x41031710	543	ok	packPixmap
+0x4103172a	554	ok	QDebug::~QDebug
+0x41031798	583	ok	packNoPLTEImage
+0x41031834	611	ok	packNoPLTEPixmap
+0x41031850	622	ok	_DT_FINI
+0x4145e000		external	<EXTERNAL>::QImage::QImage
+0x4145e004		external	<EXTERNAL>::__cxa_rethrow
+0x4145e008		external	<EXTERNAL>::__gxx_personality_v0
+0x4145e00c		external	<EXTERNAL>::QPixmap::fromImage
+0x4145e010		external	<EXTERNAL>::QMessageLogger::debug
+0x4145e014		external	<EXTERNAL>::memset
+0x4145e018		external	<EXTERNAL>::QArrayData::deallocate
+0x4145e01c		external	<EXTERNAL>::QTextStream::~QTextStream
+0x4145e020		external	<EXTERNAL>::QTextStream::operator<<
+0x4145e028		external	<EXTERNAL>::std::terminate
+0x4145e02c		external	<EXTERNAL>::QString::chop
+0x4145e030		external	<EXTERNAL>::qt_message_output
+0x4145e034		external	<EXTERNAL>::qBadAlloc
+0x4145e038		external	<EXTERNAL>::QTextStream::operator<<
+0x4145e03c		external	<EXTERNAL>::QImage::setColorTable
+0x4145e044		external	<EXTERNAL>::operator.delete
+0x4145e048		external	<EXTERNAL>::operator.new
+0x4145e04c		external	<EXTERNAL>::QString::endsWith
+0x4145e050		external	<EXTERNAL>::__cxa_begin_catch
+0x4145e054		external	<EXTERNAL>::QString::fromUtf8_helper
+0x4145e058		external	<EXTERNAL>::memcpy
+0x4145e05c		external	<EXTERNAL>::__cxa_end_catch
+0x4145e060		external	<EXTERNAL>::strlen
+0x4145e064		external	<EXTERNAL>::QArrayData::allocate
+0x4145e068		external	<EXTERNAL>::QTextStream::operator<<
+0x4145e06c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x4145e070		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x4145e074		external	<EXTERNAL>::__cxa_end_cleanup
+0x4145e078		external	<EXTERNAL>::__gmon_start__
+0x4145e07c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x4145e080		external	<EXTERNAL>::__cxa_finalize

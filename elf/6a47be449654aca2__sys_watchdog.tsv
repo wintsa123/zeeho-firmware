@@ -1,0 +1,55 @@
+address	line	status	symbol
+0x105a4	1	ok	_DT_INIT
+0x105c4	8	ok	<EXTERNAL>::abort
+0x105d0	15	ok	<EXTERNAL>::__libc_start_main
+0x105e8	22	ok	<EXTERNAL>::memset
+0x105f4	31	ok	<EXTERNAL>::__assert_fail
+0x10600	38	ok	<EXTERNAL>::getopt_long
+0x1060c	45	ok	<EXTERNAL>::strlen
+0x10618	54	ok	<EXTERNAL>::IPC_FunctionCall_timeout
+0x10624	61	ok	<EXTERNAL>::memcpy
+0x10630	70	ok	<EXTERNAL>::atoi
+0x1063c	79	ok	<EXTERNAL>::fprintf
+0x10648	88	ok	<EXTERNAL>::sleep
+0x10654	97	ok	<EXTERNAL>::strcmp
+0x10660	106	ok	<EXTERNAL>::exit
+0x10670	113	ok	<EXTERNAL>::fputs
+0x1067c	122	ok	FUN_0001067c
+0x10898	246	ok	entry
+0x108c8	257	ok	FUN_000108c8
+0x108ec	264	ok	FUN_000108ec
+0x10910	270	ok	FUN_00010910
+0x1093c	276	ok	_FINI_0
+0x10954	286	ok	_INIT_0
+0x10958	292	ok	FUN_00010958
+0x109b0	304	ok	FUN_000109b0
+0x10a50	324	ok	FUN_00010a50
+0x10ba0	371	ok	FUN_00010ba0
+0x10c24	387	ok	FUN_00010c24
+0x10c80	411	ok	FUN_00010c80
+0x10d54	449	ok	FUN_00010d54
+0x10d9c	470	ok	FUN_00010d9c
+0x10de4	491	ok	FUN_00010de4
+0x10e28	512	ok	FUN_00010e28
+0x10e70	533	ok	FUN_00010e70
+0x10eb8	555	ok	FUN_00010eb8
+0x10f24	585	ok	FUN_00010f24
+0x10f78	610	ok	FUN_00010f78
+0x10fcc	635	ok	FUN_00010fcc
+0x1104c	669	ok	FUN_0001104c
+0x11090	686	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x23014		external	<EXTERNAL>::memset
+0x23018		external	<EXTERNAL>::strlen
+0x2301c		external	<EXTERNAL>::IPC_FunctionCall_timeout
+0x23020		external	<EXTERNAL>::sleep
+0x23024		external	<EXTERNAL>::fputs
+0x23028		external	<EXTERNAL>::abort
+0x2302c		external	<EXTERNAL>::__assert_fail
+0x23030		external	<EXTERNAL>::getopt_long
+0x23034		external	<EXTERNAL>::fprintf
+0x23038		external	<EXTERNAL>::exit
+0x2303c		external	<EXTERNAL>::__libc_start_main
+0x23040		external	<EXTERNAL>::memcpy
+0x23044		external	<EXTERNAL>::atoi
+0x23048		external	<EXTERNAL>::strcmp

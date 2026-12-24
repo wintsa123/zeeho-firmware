@@ -1,0 +1,161 @@
+address	line	status	symbol
+0x11190	1	ok	_DT_INIT
+0x111b0	8	ok	<EXTERNAL>::XML_SetCommentHandler
+0x111bc	15	ok	<EXTERNAL>::XML_ParserCreateNS
+0x111c8	22	ok	<EXTERNAL>::XML_GetBuffer
+0x111d4	29	ok	<EXTERNAL>::XML_SetNamespaceDeclHandler
+0x111e0	36	ok	<EXTERNAL>::XML_SetUnknownEncodingHandler
+0x111ec	43	ok	<EXTERNAL>::XML_GetErrorCode
+0x11208	50	ok	<EXTERNAL>::fopen
+0x11214	59	ok	<EXTERNAL>::XML_GetCurrentByteIndex
+0x11220	66	ok	<EXTERNAL>::XML_SetEntityDeclHandler
+0x1122c	73	ok	<EXTERNAL>::read
+0x11238	82	ok	<EXTERNAL>::XML_ExternalEntityParserCreate
+0x11244	89	ok	<EXTERNAL>::XML_SetDoctypeDeclHandler
+0x11250	96	ok	<EXTERNAL>::XML_ParserCreate
+0x1125c	103	ok	<EXTERNAL>::free
+0x11268	110	ok	<EXTERNAL>::XML_GetBase
+0x11274	117	ok	<EXTERNAL>::XML_GetCurrentLineNumber
+0x11280	124	ok	<EXTERNAL>::XML_SetNotationDeclHandler
+0x1128c	131	ok	<EXTERNAL>::memcpy
+0x11298	140	ok	<EXTERNAL>::XML_SetExternalEntityRefHandler
+0x112a4	147	ok	<EXTERNAL>::XML_SetCdataSectionHandler
+0x112b0	154	ok	<EXTERNAL>::XML_GetCurrentColumnNumber
+0x112bc	161	ok	<EXTERNAL>::XML_SetCharacterDataHandler
+0x112c8	168	ok	<EXTERNAL>::perror
+0x112d4	175	ok	<EXTERNAL>::XML_ParserFree
+0x112e0	182	ok	<EXTERNAL>::XML_GetIdAttributeIndex
+0x112ec	189	ok	<EXTERNAL>::XML_SetDefaultHandler
+0x112fc	196	ok	<EXTERNAL>::fwrite
+0x11308	205	ok	<EXTERNAL>::XML_SetUserData
+0x11314	212	ok	<EXTERNAL>::strcpy
+0x11320	221	ok	<EXTERNAL>::XML_Parse
+0x1132c	228	ok	<EXTERNAL>::malloc
+0x11338	237	ok	<EXTERNAL>::__libc_start_main
+0x11344	244	ok	<EXTERNAL>::__fxstat
+0x1135c	253	ok	<EXTERNAL>::open
+0x11368	262	ok	<EXTERNAL>::exit
+0x11374	269	ok	<EXTERNAL>::XML_ParseBuffer
+0x11380	276	ok	<EXTERNAL>::strlen
+0x1138c	285	ok	<EXTERNAL>::strchr
+0x11398	294	ok	<EXTERNAL>::XML_SetNotStandaloneHandler
+0x113a8	301	ok	<EXTERNAL>::fprintf
+0x113b4	310	ok	<EXTERNAL>::XML_UseParserAsHandlerArg
+0x113c0	317	ok	<EXTERNAL>::XML_SetBase
+0x113cc	324	ok	<EXTERNAL>::XML_GetFeatureList
+0x113d8	331	ok	<EXTERNAL>::setvbuf
+0x113e4	340	ok	<EXTERNAL>::fclose
+0x113f0	349	ok	<EXTERNAL>::XML_SetParamEntityParsing
+0x113fc	356	ok	<EXTERNAL>::XML_ErrorString
+0x11408	363	ok	<EXTERNAL>::XML_SetProcessingInstructionHandler
+0x11414	370	ok	<EXTERNAL>::strrchr
+0x11420	379	ok	<EXTERNAL>::XML_GetSpecifiedAttributeCount
+0x1142c	386	ok	<EXTERNAL>::XML_SetElementHandler
+0x11438	393	ok	<EXTERNAL>::fputc
+0x11448	402	ok	<EXTERNAL>::putc
+0x11454	411	ok	<EXTERNAL>::remove
+0x11460	420	ok	<EXTERNAL>::qsort
+0x1146c	427	ok	<EXTERNAL>::XML_ExpatVersion
+0x11478	434	ok	<EXTERNAL>::XML_GetCurrentByteCount
+0x11484	441	ok	<EXTERNAL>::fputs
+0x11490	450	ok	<EXTERNAL>::abort
+0x1149c	457	ok	<EXTERNAL>::close
+0x114b8	466	ok	FUN_000114b8
+0x11a94	810	ok	entry
+0x11ac4	821	ok	FUN_00011ac4
+0x11ae8	828	ok	FUN_00011ae8
+0x11b0c	834	ok	FUN_00011b0c
+0x11b38	840	ok	_FINI_0
+0x11b50	850	ok	_INIT_0
+0x11b64	856	ok	FUN_00011b64
+0x11c38	914	ok	FUN_00011c38
+0x11ca8	927	ok	FUN_00011ca8
+0x11d04	946	ok	FUN_00011d04
+0x11dd4	984	ok	FUN_00011dd4
+0x11f58	1024	ok	FUN_00011f58
+0x11f7c	1033	ok	FUN_00011f7c
+0x11ff8	1062	ok	FUN_00011ff8
+0x12138	1121	ok	FUN_00012138
+0x12190	1145	ok	FUN_00012190
+0x12208	1167	ok	FUN_00012208
+0x12324	1214	ok	FUN_00012324
+0x1238c	1226	ok	FUN_0001238c
+0x123d8	1240	ok	FUN_000123d8
+0x12490	1252	ok	FUN_00012490
+0x124dc	1268	ok	FUN_000124dc
+0x12510	1280	ok	FUN_00012510
+0x12614	1340	ok	FUN_00012614
+0x12680	1362	ok	FUN_00012680
+0x126b0	1381	ok	FUN_000126b0
+0x127ac	1439	ok	FUN_000127ac
+0x127f4	1466	ok	FUN_000127f4
+0x12850	1494	ok	FUN_00012850
+0x1289c	1513	ok	FUN_0001289c
+0x12924	1550	ok	FUN_00012924
+0x12930	1556	ok	FUN_00012930
+0x12a5c	1616	ok	FUN_00012a5c
+0x12aa0	1633	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x25008		external	<EXTERNAL>::__gmon_start__
+0x25010		external	<EXTERNAL>::malloc
+0x25014		external	<EXTERNAL>::__fxstat
+0x25018		external	<EXTERNAL>::open
+0x2501c		external	<EXTERNAL>::XML_SetExternalEntityRefHandler
+0x25020		external	<EXTERNAL>::XML_SetNotStandaloneHandler
+0x25024		external	<EXTERNAL>::XML_SetProcessingInstructionHandler
+0x25028		external	<EXTERNAL>::fputs
+0x2502c		external	<EXTERNAL>::XML_GetErrorCode
+0x25030		external	<EXTERNAL>::XML_GetCurrentByteIndex
+0x25034		external	<EXTERNAL>::XML_SetEntityDeclHandler
+0x25038		external	<EXTERNAL>::XML_GetFeatureList
+0x2503c		external	<EXTERNAL>::fopen
+0x25040		external	<EXTERNAL>::XML_ExpatVersion
+0x25044		external	<EXTERNAL>::XML_GetCurrentByteCount
+0x25048		external	<EXTERNAL>::remove
+0x2504c		external	<EXTERNAL>::XML_SetDoctypeDeclHandler
+0x25050		external	<EXTERNAL>::free
+0x25054		external	<EXTERNAL>::XML_GetCurrentColumnNumber
+0x25058		external	<EXTERNAL>::XML_GetIdAttributeIndex
+0x2505c		external	<EXTERNAL>::setvbuf
+0x25060		external	<EXTERNAL>::read
+0x25064		external	<EXTERNAL>::XML_ExternalEntityParserCreate
+0x25068		external	<EXTERNAL>::XML_SetCharacterDataHandler
+0x2506c		external	<EXTERNAL>::XML_Parse
+0x25070		external	<EXTERNAL>::__libc_start_main
+0x25074		external	<EXTERNAL>::XML_SetNotationDeclHandler
+0x25078		external	<EXTERNAL>::perror
+0x2507c		external	<EXTERNAL>::strchr
+0x25080		external	<EXTERNAL>::strrchr
+0x25084		external	<EXTERNAL>::fprintf
+0x25088		external	<EXTERNAL>::XML_ErrorString
+0x2508c		external	<EXTERNAL>::XML_ParserCreate
+0x25090		external	<EXTERNAL>::abort
+0x25094		external	<EXTERNAL>::XML_SetBase
+0x25098		external	<EXTERNAL>::close
+0x2509c		external	<EXTERNAL>::XML_GetBuffer
+0x250a0		external	<EXTERNAL>::strlen
+0x250a4		external	<EXTERNAL>::XML_GetSpecifiedAttributeCount
+0x250a8		external	<EXTERNAL>::XML_DefaultCurrent
+0x250ac		external	<EXTERNAL>::exit
+0x250b0		external	<EXTERNAL>::putc
+0x250b4		external	<EXTERNAL>::memcpy
+0x250b8		external	<EXTERNAL>::XML_GetCurrentLineNumber
+0x250bc		external	<EXTERNAL>::XML_ParserFree
+0x250c0		external	<EXTERNAL>::strcpy
+0x250c4		external	<EXTERNAL>::fputc
+0x250c8		external	<EXTERNAL>::qsort
+0x250cc		external	<EXTERNAL>::fclose
+0x250d0		external	<EXTERNAL>::strcmp
+0x250d4		external	<EXTERNAL>::XML_GetBase
+0x250d8		external	<EXTERNAL>::XML_SetUserData
+0x250dc		external	<EXTERNAL>::XML_SetCdataSectionHandler
+0x250e0		external	<EXTERNAL>::XML_SetUnknownEncodingHandler
+0x250e4		external	<EXTERNAL>::XML_SetDefaultHandler
+0x250e8		external	<EXTERNAL>::XML_ParseBuffer
+0x250ec		external	<EXTERNAL>::XML_UseParserAsHandlerArg
+0x250f0		external	<EXTERNAL>::XML_SetNamespaceDeclHandler
+0x250f4		external	<EXTERNAL>::XML_SetParamEntityParsing
+0x250f8		external	<EXTERNAL>::XML_SetElementHandler
+0x250fc		external	<EXTERNAL>::XML_SetCommentHandler
+0x25100		external	<EXTERNAL>::XML_ParserCreateNS
+0x25104		external	<EXTERNAL>::fwrite

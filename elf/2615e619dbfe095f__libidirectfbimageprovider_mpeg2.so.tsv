@@ -1,0 +1,144 @@
+address	line	status	symbol
+0x11560	1	ok	_DT_INIT
+0x11580	8	ok	MPEG2_next_start_code
+0x1158c	15	ok	MPEG2_Show_Bits
+0x11598	22	ok	MPEG2_Flush_Buffer32
+0x115a4	29	ok	<EXTERNAL>::dfb_surface_lock_buffer
+0x115bc	36	ok	MPEG2_Fill_Buffer
+0x115c8	43	ok	MPEG2_Get_Chroma_DC_dct_diff
+0x115d4	50	ok	MPEG2_Reference_IDCT
+0x115e0	57	ok	<EXTERNAL>::dfb_primary_layer_pixelformat
+0x115ec	64	ok	MPEG2_Initialize_Fast_IDCT
+0x115f8	71	ok	<EXTERNAL>::calloc
+0x11604	80	ok	MPEG2_Decode_MPEG2_Non_Intra_Block
+0x11610	87	ok	MPEG2_Fast_IDCT
+0x11620	94	ok	MPEG2_motion_vector
+0x1162c	101	ok	MPEG2_Initialize_Reference_IDCT
+0x11638	108	ok	MPEG2_Error
+0x11644	115	ok	<EXTERNAL>::floor
+0x11650	124	ok	<EXTERNAL>::dfb_surface_unlock_buffer
+0x1165c	131	ok	MPEG2_Get_macroblock_address_increment
+0x11668	138	ok	MPEG2_Get_coded_block_pattern
+0x11674	145	ok	MPEG2_Close
+0x11680	152	ok	<EXTERNAL>::free
+0x1168c	159	ok	MPEG2_motion_vectors
+0x11698	166	ok	MPEG2_Get_macroblock_type
+0x116b4	173	ok	MPEG2_Get_Bits1
+0x116c0	180	ok	<EXTERNAL>::dfb_scale_linear_32
+0x116cc	187	ok	<EXTERNAL>::cos
+0x116d8	196	ok	MPEG2_Initialize_Buffer
+0x116e4	203	ok	MPEG2_Output_Last_Frame_of_Sequence
+0x116f0	210	ok	MPEG2_Init
+0x116fc	217	ok	<EXTERNAL>::printf
+0x11708	226	ok	<EXTERNAL>::raise
+0x11714	235	ok	<EXTERNAL>::direct_calloc
+0x11720	242	ok	<EXTERNAL>::direct_messages_warn
+0x1172c	249	ok	MPEG2_Get_motion_code
+0x11738	256	ok	MPEG2_Get_Hdr
+0x11744	263	ok	MPEG2_Decode_MPEG1_Non_Intra_Block
+0x11750	270	ok	<EXTERNAL>::fwrite
+0x11760	279	ok	<EXTERNAL>::fprintf
+0x11770	288	ok	MPEG2_Get_Bits
+0x1177c	295	ok	MPEG2_slice_header
+0x11788	302	ok	<EXTERNAL>::malloc
+0x11794	311	ok	MPEG2_Decode_Picture
+0x117b0	318	ok	MPEG2_Decode_MPEG1_Intra_Block
+0x117c0	325	ok	<EXTERNAL>::puts
+0x117d0	334	ok	MPEG2_Flush_Buffer
+0x117dc	341	ok	MPEG2_Dual_Prime_Arithmetic
+0x117e8	348	ok	MPEG2_Decode_MPEG2_Intra_Block
+0x117f4	355	ok	MPEG2_Get_Luma_DC_dct_diff
+0x11800	362	ok	MPEG2_Decode
+0x1180c	369	ok	MPEG2_Get_dmvector
+0x11818	376	ok	MPEG2_marker_bit
+0x11828	383	ok	MPEG2_Write_Frame
+0x11834	390	ok	<EXTERNAL>::direct_malloc
+0x11840	397	ok	MPEG2_Get_Bits32
+0x1184c	404	ok	MPEG2_form_predictions
+0x11858	411	ok	<EXTERNAL>::__cxa_finalize
+0x11868	418	ok	<EXTERNAL>::direct_free
+0x11878	425	ok	IDirectFBImageProvider_MPEG2_dtor
+0x11884	432	ok	IDirectFBImageProvider_MPEG2_ctor
+0x11890	439	ok	FUN_00011890
+0x118b4	446	ok	FUN_000118b4
+0x118e0	452	ok	FUN_000118e0
+0x11914	458	ok	_FINI_0
+0x11954	469	ok	_INIT_0
+0x119a8	475	ok	FUN_000119a8
+0x119d4	489	ok	FUN_000119d4
+0x11b28	497	ok	FUN_00011b28
+0x11ce4	574	ok	MPEG2_Fill_Buffer
+0x11d58	611	ok	MPEG2_Show_Bits
+0x11d64	617	ok	MPEG2_Flush_Buffer
+0x11e10	673	ok	MPEG2_Initialize_Buffer
+0x11e2c	684	ok	MPEG2_Get_Bits
+0x11e44	694	ok	MPEG2_Get_Bits1
+0x11e4c	701	ok	MPEG2_Decode_MPEG1_Intra_Block
+0x120ac	852	ok	MPEG2_Decode_MPEG1_Non_Intra_Block
+0x122c4	981	ok	MPEG2_Decode_MPEG2_Intra_Block
+0x12534	1127	ok	MPEG2_Decode_MPEG2_Non_Intra_Block
+0x12748	1242	ok	FUN_00012748
+0x1276c	1257	ok	MPEG2_next_start_code
+0x12798	1269	ok	MPEG2_slice_header
+0x1282c	1309	ok	MPEG2_marker_bit
+0x12834	1316	ok	FUN_00012834
+0x12dcc	1571	ok	MPEG2_Get_Hdr
+0x13074	1707	ok	MPEG2_Decode_Picture
+0x13990	2289	ok	MPEG2_Output_Last_Frame_of_Sequence
+0x139ac	2300	ok	MPEG2_Get_macroblock_type
+0x13ae0	2368	ok	MPEG2_Get_motion_code
+0x13bc4	2413	ok	MPEG2_Get_dmvector
+0x13be8	2433	ok	MPEG2_Get_coded_block_pattern
+0x13c84	2462	ok	MPEG2_Get_macroblock_address_increment
+0x13d2c	2493	ok	MPEG2_Get_Luma_DC_dct_diff
+0x13db4	2522	ok	MPEG2_Get_Chroma_DC_dct_diff
+0x13e34	2552	ok	MPEG2_Fast_IDCT
+0x14144	2699	ok	MPEG2_Initialize_Fast_IDCT
+0x141a0	2728	ok	MPEG2_Initialize_Reference_IDCT
+0x14234	2766	ok	MPEG2_Reference_IDCT
+0x14324	2850	ok	FUN_00014324
+0x14370	2880	ok	MPEG2_motion_vector
+0x14450	2920	ok	MPEG2_motion_vectors
+0x14520	2950	ok	MPEG2_Dual_Prime_Arithmetic
+0x145ec	3004	ok	MPEG2_Init
+0x1469c	3059	ok	MPEG2_Close
+0x146a0	3065	ok	MPEG2_Error
+0x146c0	3072	ok	MPEG2_Decode
+0x14880	3190	ok	FUN_00014880
+0x14b40	3398	ok	FUN_00014b40
+0x14c3c	3445	ok	MPEG2_form_predictions
+0x15308	3663	ok	FUN_00015308
+0x1556c	3804	ok	FUN_0001556c
+0x159c8	4041	ok	MPEG2_Write_Frame
+0x15c5c	4180	ok	MPEG2_Flush_Buffer32
+0x15cc4	4210	ok	MPEG2_Get_Bits32
+0x15ce0	4221	ok	FUN_00015ce0
+0x15ce6	4270	ok	FUN_00015ce6
+0x15f74	4315	ok	FUN_00015f74
+0x15f9c	4326	ok	_DT_FINI
+0x29000		external	<EXTERNAL>::dfb_surface_lock_buffer
+0x29004		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x29008		external	<EXTERNAL>::__gmon_start__
+0x2900c		external	<EXTERNAL>::dfb_primary_layer_pixelformat
+0x29010		external	<EXTERNAL>::calloc
+0x29014		external	<EXTERNAL>::floor
+0x29018		external	<EXTERNAL>::dfb_surface_unlock_buffer
+0x2901c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x29020		external	<EXTERNAL>::free
+0x29024		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x29028		external	<EXTERNAL>::DirectUnregisterInterface
+0x2902c		external	<EXTERNAL>::dfb_scale_linear_32
+0x29030		external	<EXTERNAL>::cos
+0x29034		external	<EXTERNAL>::printf
+0x29038		external	<EXTERNAL>::raise
+0x2903c		external	<EXTERNAL>::direct_calloc
+0x29040		external	<EXTERNAL>::direct_messages_warn
+0x29044		external	<EXTERNAL>::fwrite
+0x29048		external	<EXTERNAL>::fprintf
+0x2904c		external	<EXTERNAL>::malloc
+0x29050		external	<EXTERNAL>::DirectRegisterInterface
+0x29054		external	<EXTERNAL>::puts
+0x2905c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x29060		external	<EXTERNAL>::direct_malloc
+0x29064		external	<EXTERNAL>::__cxa_finalize
+0x29068		external	<EXTERNAL>::direct_free

@@ -1,0 +1,112 @@
+address	line	status	symbol
+0x108b8	1	ok	_DT_INIT
+0x108d8	8	ok	<EXTERNAL>::open
+0x108e4	17	ok	<EXTERNAL>::strerror
+0x108f0	26	ok	<EXTERNAL>::abort
+0x108fc	33	ok	<EXTERNAL>::memcmp
+0x10908	42	ok	<EXTERNAL>::__libc_start_main
+0x10914	49	ok	<EXTERNAL>::epoll_create
+0x1092c	58	ok	<EXTERNAL>::bt_gpio_ctl
+0x10938	65	ok	<EXTERNAL>::memset
+0x10944	74	ok	<EXTERNAL>::writev
+0x10950	83	ok	<EXTERNAL>::usleep
+0x1095c	92	ok	<EXTERNAL>::cfmakeraw
+0x10968	99	ok	<EXTERNAL>::free
+0x10974	106	ok	<EXTERNAL>::read
+0x10980	115	ok	<EXTERNAL>::write
+0x1098c	124	ok	<EXTERNAL>::tcgetattr
+0x10998	133	ok	<EXTERNAL>::tcflush
+0x109a4	142	ok	<EXTERNAL>::epoll_wait
+0x109b0	151	ok	<EXTERNAL>::printf
+0x109bc	160	ok	<EXTERNAL>::close
+0x109c8	169	ok	<EXTERNAL>::malloc
+0x109d4	178	ok	<EXTERNAL>::cfsetospeed
+0x109e0	187	ok	<EXTERNAL>::puts
+0x109ec	196	ok	<EXTERNAL>::tcsetattr
+0x109f8	205	ok	<EXTERNAL>::timerfd_create
+0x10a04	214	ok	<EXTERNAL>::timerfd_settime
+0x10a10	223	ok	<EXTERNAL>::epoll_ctl
+0x10a1c	232	ok	<EXTERNAL>::exit
+0x10a28	239	ok	<EXTERNAL>::cfsetispeed
+0x10a34	248	ok	<EXTERNAL>::__errno_location
+0x10a40	257	ok	<EXTERNAL>::__cxa_finalize
+0x10a4c	264	ok	entry
+0x10a94	276	ok	FUN_00010a94
+0x10ab8	283	ok	FUN_00010ab8
+0x10ae4	289	ok	FUN_00010ae4
+0x10b18	295	ok	_FINI_0
+0x10b58	306	ok	_INIT_0
+0x10b5c	312	ok	FUN_00010b5c
+0x10d82	404	ok	FUN_00010d82
+0x10df8	438	ok	FUN_00010df8
+0x10fb4	503	ok	FUN_00010fb4
+0x10fe4	511	ok	FUN_00010fe4
+0x1105c	533	ok	FUN_0001105c
+0x110d0	554	ok	FUN_000110d0
+0x11164	582	ok	FUN_00011164
+0x11188	588	ok	FUN_00011188
+0x111c2	599	ok	FUN_000111c2
+0x1122c	616	ok	FUN_0001122c
+0x1129c	635	ok	FUN_0001129c
+0x112b2	642	ok	FUN_000112b2
+0x1130c	657	ok	FUN_0001130c
+0x1134c	670	ok	FUN_0001134c
+0x113a4	684	ok	FUN_000113a4
+0x1140c	695	ok	FUN_0001140c
+0x1144e	705	ok	FUN_0001144e
+0x11470	715	ok	FUN_00011470
+0x11508	750	ok	FUN_00011508
+0x11714	823	ok	FUN_00011714
+0x11908	889	ok	FUN_00011908
+0x11970	904	ok	FUN_00011970
+0x11c08	982	ok	FUN_00011c08
+0x11cf0	1010	ok	FUN_00011cf0
+0x11dcc	1045	ok	FUN_00011dcc
+0x11fe4	1124	ok	FUN_00011fe4
+0x1212c	1174	ok	FUN_0001212c
+0x12440	1346	ok	FUN_00012440
+0x12924	1484	ok	FUN_00012924
+0x12a70	1533	ok	FUN_00012a70
+0x12b34	1559	ok	FUN_00012b34
+0x12bf8	1585	ok	FUN_00012bf8
+0x12d10	1611	ok	FUN_00012d10
+0x12ee0	1676	ok	FUN_00012ee0
+0x12f54	1688	ok	FUN_00012f54
+0x1333c	1773	ok	FUN_0001333c
+0x13370	1781	ok	FUN_00013370
+0x13398	1789	ok	FUN_00013398
+0x133c0	1797	ok	FUN_000133c0
+0x13404	1814	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::open
+0x25004		external	<EXTERNAL>::strerror
+0x25008		external	<EXTERNAL>::abort
+0x2500c		external	<EXTERNAL>::memcmp
+0x25010		external	<EXTERNAL>::__libc_start_main
+0x25014		external	<EXTERNAL>::epoll_create
+0x25018		external	<EXTERNAL>::__gmon_start__
+0x2501c		external	<EXTERNAL>::bt_gpio_ctl
+0x25020		external	<EXTERNAL>::memset
+0x25024		external	<EXTERNAL>::writev
+0x25028		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2502c		external	<EXTERNAL>::usleep
+0x25030		external	<EXTERNAL>::cfmakeraw
+0x25034		external	<EXTERNAL>::free
+0x25038		external	<EXTERNAL>::read
+0x2503c		external	<EXTERNAL>::write
+0x25040		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x25044		external	<EXTERNAL>::tcgetattr
+0x25048		external	<EXTERNAL>::tcflush
+0x2504c		external	<EXTERNAL>::epoll_wait
+0x25050		external	<EXTERNAL>::printf
+0x25054		external	<EXTERNAL>::close
+0x25058		external	<EXTERNAL>::malloc
+0x2505c		external	<EXTERNAL>::cfsetospeed
+0x25060		external	<EXTERNAL>::puts
+0x25064		external	<EXTERNAL>::tcsetattr
+0x25068		external	<EXTERNAL>::timerfd_create
+0x2506c		external	<EXTERNAL>::timerfd_settime
+0x25070		external	<EXTERNAL>::epoll_ctl
+0x25074		external	<EXTERNAL>::exit
+0x25078		external	<EXTERNAL>::cfsetispeed
+0x2507c		external	<EXTERNAL>::__errno_location
+0x25080		external	<EXTERNAL>::__cxa_finalize

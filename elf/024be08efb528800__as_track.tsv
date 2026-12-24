@@ -1,0 +1,62 @@
+address	line	status	symbol
+0x108b4	1	ok	_DT_INIT
+0x108d4	8	ok	<EXTERNAL>::abort
+0x108e0	15	ok	<EXTERNAL>::srand
+0x108ec	22	ok	<EXTERNAL>::AudioGetSysTimeMs
+0x108f8	29	ok	<EXTERNAL>::__libc_start_main
+0x10910	36	ok	<EXTERNAL>::__isoc99_sscanf
+0x1091c	43	ok	<EXTERNAL>::fclose
+0x10928	52	ok	<EXTERNAL>::fopen
+0x10934	61	ok	<EXTERNAL>::strrchr
+0x10940	70	ok	<EXTERNAL>::free
+0x1094c	77	ok	<EXTERNAL>::fseek
+0x10958	86	ok	<EXTERNAL>::audioPrint
+0x10964	94	ok	<EXTERNAL>::feof
+0x10970	103	ok	<EXTERNAL>::strtol
+0x1097c	112	ok	<EXTERNAL>::AudioCreator::createAudioTrack
+0x10988	119	ok	<EXTERNAL>::time
+0x10994	128	ok	<EXTERNAL>::malloc
+0x109a0	137	ok	<EXTERNAL>::AudioLogInit
+0x109ac	144	ok	<EXTERNAL>::__aeabi_idiv
+0x109b8	151	ok	<EXTERNAL>::rand
+0x109c4	160	ok	<EXTERNAL>::fread
+0x109d0	169	ok	<EXTERNAL>::strncmp
+0x109dc	178	ok	<EXTERNAL>::strcmp
+0x109e8	187	ok	<EXTERNAL>::exit
+0x109f4	194	ok	FUN_000109f4
+0x116fc	652	ok	entry
+0x1172c	663	ok	FUN_0001172c
+0x11750	670	ok	FUN_00011750
+0x11774	676	ok	FUN_00011774
+0x117a0	682	ok	_FINI_0
+0x117b8	692	ok	_INIT_0
+0x117bc	698	ok	AudioTrack::setVolume
+0x117c4	707	ok	AudioTrack::write
+0x117d8	717	ok	FUN_000117d8
+0x1181c	734	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x23010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x23014		external	<EXTERNAL>::fread
+0x23018		external	<EXTERNAL>::audioPrint
+0x2301c		external	<EXTERNAL>::fseek
+0x23020		external	<EXTERNAL>::abort
+0x23024		external	<EXTERNAL>::fopen
+0x23028		external	<EXTERNAL>::free
+0x2302c		external	<EXTERNAL>::exit
+0x23030		external	<EXTERNAL>::strtol
+0x23034		external	<EXTERNAL>::__libc_start_main
+0x23038		external	<EXTERNAL>::AudioCreator::createAudioTrack
+0x2303c		external	<EXTERNAL>::time
+0x23040		external	<EXTERNAL>::fclose
+0x23044		external	<EXTERNAL>::__aeabi_idiv
+0x23048		external	<EXTERNAL>::AudioGetSysTimeMs
+0x2304c		external	<EXTERNAL>::strcmp
+0x23050		external	<EXTERNAL>::strncmp
+0x23054		external	<EXTERNAL>::srand
+0x23058		external	<EXTERNAL>::__isoc99_sscanf
+0x2305c		external	<EXTERNAL>::AudioLogInit
+0x23060		external	<EXTERNAL>::strrchr
+0x23064		external	<EXTERNAL>::feof
+0x23068		external	<EXTERNAL>::malloc
+0x2306c		external	<EXTERNAL>::rand

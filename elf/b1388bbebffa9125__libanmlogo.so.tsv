@@ -1,0 +1,18 @@
+address	line	status	symbol
+0x10354	1	ok	_DT_INIT
+0x10380	8	ok	liblog.so::__android_log_print
+0x1038c	15	ok	<EXTERNAL>::IPC_FunctionCall
+0x10398	22	ok	<EXTERNAL>::__cxa_finalize
+0x103a4	29	ok	entry
+0x103c8	36	ok	FUN_000103c8
+0x103f4	42	ok	FUN_000103f4
+0x10428	48	ok	_FINI_0
+0x10468	59	ok	_INIT_0
+0x1046c	65	ok	anm_logo_stop_pe
+0x104c0	79	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::__gmon_start__
+0x22004		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x22008		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2200c		external	liblog.so::__android_log_print
+0x22010		external	<EXTERNAL>::IPC_FunctionCall
+0x22014		external	<EXTERNAL>::__cxa_finalize

@@ -1,0 +1,161 @@
+address	line	status	symbol
+0x11508	1	ok	_DT_INIT
+0x11528	8	ok	rwflow_initialize_info
+0x11534	15	ok	rwflow_find_last_update_page
+0x11540	22	ok	vendor_data_fast_load
+0x1154c	29	ok	<EXTERNAL>::strerror
+0x11558	38	ok	vendor_data_write
+0x11564	45	ok	<EXTERNAL>::memcmp
+0x11570	54	ok	rwflow_erase_block
+0x1157c	61	ok	<EXTERNAL>::sysconf
+0x11588	70	ok	sp_vendor_data_init
+0x11594	77	ok	vendor_data_release_lock
+0x115a0	84	ok	rwflow_find_next_writable_page
+0x115b8	91	ok	vendor_data_get_lock
+0x115c4	98	ok	<EXTERNAL>::strncpy
+0x115d0	107	ok	<EXTERNAL>::fclose
+0x115dc	116	ok	<EXTERNAL>::fgets
+0x115e8	125	ok	<EXTERNAL>::strchr
+0x115f4	134	ok	rwflow_tag_bad_block
+0x11600	141	ok	<EXTERNAL>::memset
+0x1160c	150	ok	vendor_data_check_chunk
+0x11618	157	ok	<EXTERNAL>::perror
+0x11624	164	ok	rwflow_release_info
+0x11630	171	ok	<EXTERNAL>::free
+0x1163c	178	ok	<EXTERNAL>::read
+0x11648	187	ok	<EXTERNAL>::write
+0x11654	196	ok	vendor_data_count_crc
+0x11660	203	ok	<EXTERNAL>::__android_log_print
+0x1166c	210	ok	<EXTERNAL>::pthread_mutex_unlock
+0x11678	219	ok	vendor_data_read_and_compare
+0x11684	226	ok	<EXTERNAL>::ioctl
+0x11690	235	ok	vendor_data_read
+0x1169c	242	ok	<EXTERNAL>::pthread_mutex_lock
+0x116a8	251	ok	<EXTERNAL>::strlen
+0x116b4	260	ok	vendor_data_extract_raw
+0x116c0	267	ok	rwflow_align2page
+0x116cc	274	ok	<EXTERNAL>::memcpy
+0x116d8	283	ok	<EXTERNAL>::fopen64
+0x116e4	292	ok	<EXTERNAL>::strtol
+0x116f0	301	ok	<EXTERNAL>::open64
+0x116fc	310	ok	vendor_data_recover
+0x11708	317	ok	vendor_data_init_chunk
+0x11714	324	ok	<EXTERNAL>::raise
+0x11720	333	ok	vendor_data_load
+0x1172c	340	ok	sp_vendor_data_release
+0x11738	347	ok	<EXTERNAL>::fcntl64
+0x11744	354	ok	<EXTERNAL>::strstr
+0x11750	363	ok	<EXTERNAL>::close
+0x1175c	372	ok	<EXTERNAL>::lseek64
+0x11768	381	ok	<EXTERNAL>::malloc
+0x11774	390	ok	<EXTERNAL>::mmap64
+0x11780	399	ok	vendor_data_recover_block
+0x1178c	406	ok	vendor_data_msync
+0x11798	413	ok	<EXTERNAL>::strtok
+0x117a4	422	ok	vendor_data_read_partition
+0x117b0	429	ok	vendor_data_parse_offset
+0x117bc	436	ok	<EXTERNAL>::getpid
+0x117c8	445	ok	<EXTERNAL>::munmap
+0x117d4	454	ok	vendor_data_write_partition
+0x117e0	461	ok	rwflow_count_good_block
+0x117f0	468	ok	<EXTERNAL>::msync
+0x117fc	477	ok	vendor_data_lock
+0x11808	484	ok	vendor_data_insert_crc
+0x11814	491	ok	<EXTERNAL>::strcmp
+0x11820	500	ok	vendor_data_check
+0x1182c	507	ok	<EXTERNAL>::__errno_location
+0x11838	516	ok	rwflow_find_first_good_block
+0x11844	523	ok	<EXTERNAL>::__cxa_finalize
+0x11850	530	ok	<EXTERNAL>::sprintf
+0x11860	539	ok	entry
+0x11884	546	ok	FUN_00011884
+0x118b0	552	ok	FUN_000118b0
+0x118e4	558	ok	_FINI_0
+0x11924	569	ok	_INIT_0
+0x11928	575	ok	FUN_00011928
+0x11b84	652	ok	vendor_data_msync
+0x11ba8	662	ok	vendor_data_read_and_compare
+0x11cbc	710	ok	vendor_data_count_crc
+0x11d14	761	ok	vendor_data_insert_crc
+0x11d78	783	ok	vendor_data_check
+0x11dd8	808	ok	FUN_00011dd8
+0x123c4	1024	ok	vendor_data_read_partition
+0x124a8	1064	ok	vendor_data_recover_block
+0x126d4	1140	ok	vendor_data_write_partition
+0x1297c	1229	ok	vendor_data_recover
+0x12a78	1277	ok	vendor_data_read
+0x12be4	1326	ok	vendor_data_load
+0x12c84	1357	ok	vendor_data_fast_load
+0x12dd8	1408	ok	sp_vendor_data_release
+0x12e94	1451	ok	sp_vendor_data_finalize
+0x12ee4	1460	ok	vendor_data_parse_offset
+0x13010	1516	ok	vendor_data_check_chunk
+0x13058	1539	ok	vendor_data_init_chunk
+0x13240	1603	ok	sp_vendor_data_init
+0x13538	1713	ok	vendor_data_write
+0x137cc	1791	ok	vendor_data_extract_raw
+0x138e4	1825	ok	vendor_data_check_content
+0x13948	1843	ok	vendor_data_lock
+0x139cc	1883	ok	vendor_data_get_lock
+0x13a7c	1912	ok	vendor_data_release_lock
+0x13aa0	1921	ok	sp_vendor_data_read_bool
+0x13bb0	1965	ok	sp_vendor_data_read_int
+0x13ce4	2031	ok	sp_vendor_data_read_string
+0x13dc0	2064	ok	sp_vendor_data_write_bool
+0x13e78	2109	ok	sp_vendor_data_write_int
+0x13f58	2149	ok	sp_vendor_data_write_string
+0x14008	2188	ok	dump_chunk
+0x14198	2259	ok	rwflow_align2page
+0x141e4	2276	ok	rwflow_align2block
+0x14230	2293	ok	rwflow_initialize_info
+0x143ac	2372	ok	rwflow_release_info
+0x143d4	2403	ok	rwflow_find_first_good_block
+0x14458	2426	ok	rwflow_count_good_block
+0x144e0	2451	ok	rwflow_find_last_update_page
+0x146a8	2552	ok	rwflow_find_next_writable_page
+0x14860	2657	ok	rwflow_tag_bad_block
+0x148f8	2674	ok	rwflow_erase_block
+0x14960	2693	ok	FUN_00014960
+0x14bbc	2719	ok	FUN_00014bbc
+0x14bd8	2730	ok	FUN_00014bd8
+0x14c84	2765	ok	FUN_00014c84
+0x14d98	2861	ok	_DT_FINI
+0x28000		external	<EXTERNAL>::strerror
+0x28004		external	<EXTERNAL>::memcmp
+0x28008		external	<EXTERNAL>::sysconf
+0x2800c		external	<EXTERNAL>::__gmon_start__
+0x28010		external	<EXTERNAL>::strncpy
+0x28014		external	<EXTERNAL>::fclose
+0x28018		external	<EXTERNAL>::fgets
+0x2801c		external	<EXTERNAL>::strchr
+0x28020		external	<EXTERNAL>::memset
+0x28024		external	<EXTERNAL>::perror
+0x28028		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2802c		external	<EXTERNAL>::free
+0x28030		external	<EXTERNAL>::read
+0x28034		external	<EXTERNAL>::write
+0x28038		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2803c		external	<EXTERNAL>::__android_log_print
+0x28040		external	<EXTERNAL>::pthread_mutex_unlock
+0x28044		external	<EXTERNAL>::ioctl
+0x28048		external	<EXTERNAL>::pthread_mutex_lock
+0x2804c		external	<EXTERNAL>::strlen
+0x28050		external	<EXTERNAL>::memcpy
+0x28054		external	<EXTERNAL>::fopen64
+0x28058		external	<EXTERNAL>::strtol
+0x2805c		external	<EXTERNAL>::open64
+0x28060		external	<EXTERNAL>::raise
+0x28064		external	<EXTERNAL>::fcntl64
+0x28068		external	<EXTERNAL>::strstr
+0x2806c		external	<EXTERNAL>::close
+0x28070		external	<EXTERNAL>::lseek64
+0x28074		external	<EXTERNAL>::malloc
+0x28078		external	<EXTERNAL>::mmap64
+0x2807c		external	<EXTERNAL>::strtok
+0x28080		external	<EXTERNAL>::getpid
+0x28084		external	<EXTERNAL>::munmap
+0x28088		external	<EXTERNAL>::msync
+0x2808c		external	<EXTERNAL>::strcmp
+0x28090		external	<EXTERNAL>::__errno_location
+0x28094		external	<EXTERNAL>::__cxa_finalize
+0x28098		external	<EXTERNAL>::sprintf

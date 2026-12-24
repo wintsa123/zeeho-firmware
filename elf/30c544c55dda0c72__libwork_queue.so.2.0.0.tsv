@@ -1,0 +1,127 @@
+address	line	status	symbol
+0x1197c	1	ok	_DT_INIT
+0x1199c	8	ok	libutils.so::android::RefBase::incStrong
+0x119a8	15	ok	service_utils::AccThread::join
+0x119b4	22	ok	<EXTERNAL>::operator.new[]
+0x119c0	31	ok	<EXTERNAL>::__cxa_begin_catch
+0x119cc	38	ok	service_utils::AccSemaphore::~AccSemaphore
+0x119d8	45	ok	<EXTERNAL>::pthread_attr_setschedpolicy
+0x119f0	54	ok	<EXTERNAL>::sched_yield
+0x119f4	63	ok	<EXTERNAL>::sched_yield
+0x11a00	72	ok	service_utils::AccWorkQueueThread::~AccWorkQueueThread
+0x11a0c	79	ok	<EXTERNAL>::std::__throw_length_error
+0x11a18	86	ok	<EXTERNAL>::sem_init
+0x11a24	95	ok	<EXTERNAL>::operator.delete
+0x11a30	102	ok	service_utils::AccSemaphore::down
+0x11a3c	109	ok	<EXTERNAL>::sem_destroy
+0x11a48	118	ok	<EXTERNAL>::pthread_attr_setschedparam
+0x11a54	127	ok	android::sp<service_utils::AccWorkItem>::~sp
+0x11a60	134	ok	std::operator-
+0x11a6c	141	ok	<EXTERNAL>::__android_log_print
+0x11a78	148	ok	<EXTERNAL>::__gxx_personality_v0
+0x11a84	155	ok	<EXTERNAL>::pthread_mutex_unlock
+0x11a90	164	ok	<EXTERNAL>::pthread_setschedparam
+0x11a9c	173	ok	service_utils::AccThread::~AccThread
+0x11aa8	180	ok	service_utils::AccWorkQueue::dequeueWork
+0x11ab4	187	ok	<EXTERNAL>::pthread_mutex_lock
+0x11ac0	196	ok	<EXTERNAL>::pthread_create
+0x11acc	206	ok	libutils.so::android::RefBase::decStrong
+0x11ad8	213	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x11ae4	220	ok	std::deque<android::sp<service_utils::AccWorkItem>,std::allocator<android::sp<service_utils::AccWorkItem>>>::~deque
+0x11af0	231	ok	<EXTERNAL>::sem_post
+0x11afc	240	ok	<EXTERNAL>::__cxa_end_cleanup
+0x11b08	247	ok	<EXTERNAL>::pthread_mutex_destroy
+0x11b14	256	ok	android::sp<service_utils::AccWorkItem>::sp
+0x11b20	264	ok	service_utils::AccThread::start
+0x11b2c	271	ok	<EXTERNAL>::__cxa_end_catch
+0x11b38	278	ok	service_utils::AccThread::~AccThread
+0x11b44	285	ok	<EXTERNAL>::pthread_attr_init
+0x11b54	294	ok	service_utils::AccSemaphore::up
+0x11b60	301	ok	<EXTERNAL>::memmove
+0x11b6c	310	ok	service_utils::AccThread::yield
+0x11b78	317	ok	<EXTERNAL>::prctl
+0x11b84	326	ok	<EXTERNAL>::pthread_attr_destroy
+0x11b90	335	ok	std::_Deque_base<android::sp<service_utils::AccWorkItem>,std::allocator<android::sp<service_utils::AccWorkItem>>>::~_Deque_base
+0x11b9c	346	ok	<EXTERNAL>::operator.delete
+0x11ba8	353	ok	service_utils::AccThread::setPriority
+0x11bb4	360	ok	<EXTERNAL>::__cxa_rethrow
+0x11bc0	367	ok	<EXTERNAL>::operator.new
+0x11bcc	376	ok	std::deque<android::sp<service_utils::AccWorkItem>,std::allocator<android::sp<service_utils::AccWorkItem>>>::_M_push_back_aux<android::sp<service_utils::AccWorkItem>const&>
+0x11bd8	388	ok	std::_Destroy_aux<false>::__destroy<android::sp<service_utils::AccWorkItem>*>
+0x11be4	396	ok	<EXTERNAL>::operator.delete[]
+0x11bf0	403	ok	<EXTERNAL>::sem_wait
+0x11bfc	412	ok	<EXTERNAL>::__cxa_finalize
+0x11c08	419	ok	<EXTERNAL>::pthread_join
+0x11c14	428	ok	entry
+0x11c38	435	ok	FUN_00011c38
+0x11c64	441	ok	FUN_00011c64
+0x11c98	447	ok	_FINI_0
+0x11cd8	458	ok	_INIT_0
+0x11cdc	464	ok	service_utils::AccSemaphore::AccSemaphore
+0x11cec	471	ok	service_utils::AccSemaphore::AccSemaphore
+0x11cfc	478	ok	service_utils::AccSemaphore::~AccSemaphore
+0x11d08	485	ok	service_utils::AccSemaphore::down
+0x11d16	494	ok	service_utils::AccSemaphore::up
+0x11d24	503	ok	service_utils::AccThread::callback
+0x11d30	510	ok	service_utils::AccThread::~AccThread
+0x11d64	521	ok	service_utils::AccThread::~AccThread
+0x11d78	529	ok	service_utils::AccThread::start
+0x11de4	549	ok	service_utils::AccThread::join
+0x11e02	566	ok	service_utils::AccThread::id
+0x11e06	572	ok	service_utils::AccThread::yield
+0x11e0a	579	ok	service_utils::AccThread::setPriority
+0x11e2c	594	ok	service_utils::AccWorkQueueThread::~AccWorkQueueThread
+0x11e4c	603	ok	service_utils::AccWorkQueueThread::~AccWorkQueueThread
+0x11e60	612	ok	service_utils::AccWorkQueue::start
+0x11ef8	655	ok	service_utils::AccWorkQueue::shutdown
+0x11f6a	682	ok	android::sp<service_utils::AccWorkItem>::~sp
+0x11f84	695	ok	android::sp<service_utils::AccWorkItem>::sp
+0x11fa0	709	ok	std::_Deque_base<android::sp<service_utils::AccWorkItem>,std::allocator<android::sp<service_utils::AccWorkItem>>>::~_Deque_base
+0x11fc6	731	ok	std::operator-
+0x11fe8	739	ok	std::deque<android::sp<service_utils::AccWorkItem>,std::allocator<android::sp<service_utils::AccWorkItem>>>::_M_push_back_aux<android::sp<service_utils::AccWorkItem>const&>
+0x120fc	825	ok	service_utils::AccWorkQueue::queueWork
+0x12146	847	ok	service_utils::AccWorkQueue::dequeueWork
+0x121d8	886	ok	service_utils::AccWorkQueueThread::run
+0x12238	906	ok	std::_Destroy_aux<false>::__destroy<android::sp<service_utils::AccWorkItem>*>
+0x1224e	916	ok	std::deque<android::sp<service_utils::AccWorkItem>,std::allocator<android::sp<service_utils::AccWorkItem>>>::~deque
+0x122d0	954	ok	service_utils::AccWorkQueue::~AccWorkQueue
+0x12304	969	ok	_DT_FINI
+0x24000		external	libutils.so::android::RefBase::incStrong
+0x24004		external	<EXTERNAL>::operator.new[]
+0x24008		external	<EXTERNAL>::__cxa_begin_catch
+0x2400c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x24010		external	<EXTERNAL>::pthread_attr_setschedpolicy
+0x24014		external	<EXTERNAL>::__gmon_start__
+0x24018		external	<EXTERNAL>::sched_yield
+0x2401c		external	<EXTERNAL>::std::__throw_length_error
+0x24020		external	<EXTERNAL>::sem_init
+0x24024		external	<EXTERNAL>::operator.delete
+0x24028		external	<EXTERNAL>::sem_destroy
+0x2402c		external	<EXTERNAL>::pthread_attr_setschedparam
+0x24030		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24034		external	<EXTERNAL>::__cxa_pure_virtual
+0x24038		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2403c		external	<EXTERNAL>::__android_log_print
+0x24040		external	<EXTERNAL>::__gxx_personality_v0
+0x24044		external	<EXTERNAL>::pthread_mutex_unlock
+0x24048		external	<EXTERNAL>::pthread_setschedparam
+0x2404c		external	<EXTERNAL>::pthread_mutex_lock
+0x24050		external	<EXTERNAL>::pthread_create
+0x24054		external	libutils.so::android::RefBase::decStrong
+0x24058		external	<EXTERNAL>::std::__throw_bad_alloc
+0x2405c		external	<EXTERNAL>::sem_post
+0x24060		external	<EXTERNAL>::__cxa_end_cleanup
+0x24064		external	<EXTERNAL>::pthread_mutex_destroy
+0x24068		external	<EXTERNAL>::__cxa_end_catch
+0x24070		external	<EXTERNAL>::pthread_attr_init
+0x24074		external	<EXTERNAL>::memmove
+0x24078		external	<EXTERNAL>::prctl
+0x2407c		external	<EXTERNAL>::pthread_attr_destroy
+0x24080		external	<EXTERNAL>::operator.delete
+0x24084		external	<EXTERNAL>::__cxa_rethrow
+0x24088		external	<EXTERNAL>::operator.new
+0x2408c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x24090		external	<EXTERNAL>::operator.delete[]
+0x24094		external	<EXTERNAL>::sem_wait
+0x2409c		external	<EXTERNAL>::__cxa_finalize
+0x240a0		external	<EXTERNAL>::pthread_join

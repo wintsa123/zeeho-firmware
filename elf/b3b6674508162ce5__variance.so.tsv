@@ -1,0 +1,31 @@
+address	line	status	symbol
+0x10498	1	ok	_DT_INIT
+0x104b8	8	ok	<EXTERNAL>::calloc
+0x104c4	17	ok	<EXTERNAL>::__cxa_finalize
+0x104d0	24	ok	<EXTERNAL>::free
+0x104dc	31	ok	<EXTERNAL>::tslib_parse_vars
+0x104e8	38	ok	<EXTERNAL>::puts
+0x104f4	47	ok	<EXTERNAL>::malloc
+0x1050c	56	ok	<EXTERNAL>::strtoul
+0x10518	65	ok	<EXTERNAL>::__errno_location
+0x10524	74	ok	<EXTERNAL>::memset
+0x10530	83	ok	entry
+0x10554	90	ok	FUN_00010554
+0x10580	96	ok	FUN_00010580
+0x105b4	102	ok	_FINI_0
+0x105f4	113	ok	_INIT_0
+0x105f8	119	ok	FUN_000105f8
+0x1076c	232	ok	variance_mod_init
+0x10bf0	260	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::calloc
+0x22004		external	<EXTERNAL>::__cxa_finalize
+0x22008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2200c		external	<EXTERNAL>::free
+0x22010		external	<EXTERNAL>::tslib_parse_vars
+0x22014		external	<EXTERNAL>::puts
+0x22018		external	<EXTERNAL>::malloc
+0x2201c		external	<EXTERNAL>::__gmon_start__
+0x22020		external	<EXTERNAL>::strtoul
+0x22024		external	<EXTERNAL>::__errno_location
+0x22028		external	<EXTERNAL>::memset
+0x2202c		external	<EXTERNAL>::_ITM_registerTMCloneTable

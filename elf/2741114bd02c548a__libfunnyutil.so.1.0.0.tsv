@@ -1,0 +1,578 @@
+address	line	status	symbol
+0x18ab4	1	ok	_DT_INIT
+0x18ad4	8	ok	<EXTERNAL>::QVariant::QVariant
+0x18ae0	15	ok	QFunnyPlayerSessionPrivate::setMedia
+0x18aec	22	ok	<EXTERNAL>::QSemaphore::acquire
+0x18af8	29	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x18b04	36	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::~QList
+0x18b10	45	ok	QFunnyPlayerSessionPrivate::pause
+0x18b1c	52	ok	QFunnyPlayerSessionPrivate::setState
+0x18b28	59	ok	QFunnyMetaDataSession::detect
+0x18b34	68	ok	QMap<QFunnyPlayerSession::MessageId,QVariant>::QMap
+0x18b40	77	ok	QFunnyPlayerSessionPrivate::openMetadata
+0x18b4c	84	ok	<EXTERNAL>::QImage::QImage
+0x18b58	91	ok	<EXTERNAL>::QMediaTimeRange::~QMediaTimeRange
+0x18b64	98	ok	<EXTERNAL>::QListData::erase
+0x18b74	105	ok	QFunnyPlayerSessionPrivate::playbackRate
+0x18b80	112	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::detach_helper
+0x18b8c	119	ok	QFunnyPlayerSessionPrivate::setResumeData
+0x18b98	127	ok	<EXTERNAL>::QString::toUtf8_helper
+0x18ba8	134	ok	<EXTERNAL>::QMetaObject::activate
+0x18bb4	141	ok	QMapNode<QFunnyPlayerSession::MessageId,QVariant>::copy
+0x18bc0	150	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x18bcc	157	ok	QFunnyPlayerSession::playbackRateChanged
+0x18bd8	164	ok	QMapNode<QString,QVariant>::destroySubTree
+0x18be4	171	ok	QFunnyPlayerSession::durationChanged
+0x18bf4	178	ok	<EXTERNAL>::QMapDataBase::freeData
+0x18c04	185	ok	<EXTERNAL>::free
+0x18c10	192	ok	<EXTERNAL>::QTextStream::operator<<
+0x18c1c	199	ok	QFunnyPlayerSessionPrivate::stop
+0x18c28	206	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::removeFirst
+0x18c34	213	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::append
+0x18c40	222	ok	<EXTERNAL>::QVariant::QVariant
+0x18c4c	229	ok	<EXTERNAL>::QObject::qt_metacall
+0x18c50	236	ok	<EXTERNAL>::QObject::qt_metacall
+0x18c5c	243	ok	qRegisterMetaType<QFunnyPlayerSession::VideoAttribute>
+0x18c68	252	ok	<EXTERNAL>::QVariant::toDouble
+0x18c74	259	ok	<EXTERNAL>::QVariant::toInt
+0x18c80	266	ok	<EXTERNAL>::QTextStream::operator<<
+0x18c8c	273	ok	QFunnyMetaDataSession::updateTrickPlayFlag
+0x18c98	281	ok	<EXTERNAL>::QSemaphore::QSemaphore
+0x18ca8	288	ok	QDebug::maybeSpace
+0x18cb4	295	ok	<EXTERNAL>::strncmp
+0x18cc0	304	ok	<EXTERNAL>::__cxa_rethrow
+0x18ccc	311	ok	QDebug::~QDebug
+0x18cd8	318	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::node_copy
+0x18ce4	328	ok	QFunnyMetaDataSession::updateTotalTime
+0x18cf0	336	ok	QFunnyPlayerSession::bufferingProgressChanged
+0x18cfc	343	ok	QMetaTypeId<QMediaPlayer::AudioStreamInfo>::qt_metatype_id
+0x18d08	350	ok	QFunnyPlayerSession::mutedStateChanged
+0x18d14	357	ok	<EXTERNAL>::QMutex::QMutex
+0x18d20	364	ok	<EXTERNAL>::__gxx_personality_v0
+0x18d2c	371	ok	<EXTERNAL>::playback::SPPlayer::destroy
+0x18d38	378	ok	QFunnyMetaDataSession::SubCharToQstring
+0x18d44	385	ok	<EXTERNAL>::QMessageLogger::debug
+0x18d50	392	ok	<EXTERNAL>::QVariant::operator=
+0x18d5c	399	ok	QFunnyPlayerSession::metaDataChanged
+0x18d68	407	ok	<EXTERNAL>::operator<
+0x18d74	414	ok	QString::toStdString[abi:cxx11]
+0x18d90	421	ok	QFunnyPlayerSession::mediaMessageChanged
+0x18d9c	428	ok	QMutexLocker::QMutexLocker
+0x18da8	435	ok	<EXTERNAL>::QImage::~QImage
+0x18db4	442	ok	<EXTERNAL>::operator<<
+0x18dc0	449	ok	<EXTERNAL>::QMetaType::registerNormalizedTypedef
+0x18dcc	456	ok	QFunnyPlayerSession::waitMessageDone
+0x18dd8	463	ok	QMap<QFunnyPlayerSession::MessageId,QVariant>::~QMap
+0x18de4	472	ok	<EXTERNAL>::QVariant::QVariant
+0x18df0	479	ok	QFunnyPlayerSession::volumeChanged
+0x18dfc	486	ok	<EXTERNAL>::QListData::detach
+0x18e18	493	ok	<EXTERNAL>::QTextStream::operator<<
+0x18e24	500	ok	QString::fromUtf8
+0x18e30	507	ok	<EXTERNAL>::QString::QString
+0x18e3c	514	ok	<EXTERNAL>::QVariant::~QVariant
+0x18e48	521	ok	QString::QString
+0x18e54	528	ok	QFunnyPlayerSessionPrivate::setMuted
+0x18e60	535	ok	<EXTERNAL>::QString::fromAscii_helper
+0x18e6c	542	ok	<EXTERNAL>::uchardet_new
+0x18e78	549	ok	QFunnyPlayerSession::duration
+0x18e84	556	ok	<EXTERNAL>::QMessageLogger::debug
+0x18e90	563	ok	QFunnyPlayerSessionPrivate::listUnlock
+0x18e9c	570	ok	QFunnyPlayerSessionPrivate::prepareDone
+0x18ea8	577	ok	<EXTERNAL>::memset
+0x18eb4	586	ok	QFunnyPlayerSession::error
+0x18ec0	593	ok	QFunnyMetaDataSession::fromCharToQstring
+0x18ecc	600	ok	QFunnyPlayerSession::isVideoAvailable
+0x18ed8	607	ok	QFunnyPlayerSessionPrivate::setAudioStream
+0x18ee4	615	ok	QFunnyPlayerSession::actMessage
+0x18ef0	622	ok	<EXTERNAL>::QMapDataBase::freeNodeAndRebalance
+0x18efc	629	ok	qRegisterMetaType<QFunnyPlayerSession::MessageId>
+0x18f08	638	ok	QMapData<QString,QVariant>::createNode
+0x18f14	646	ok	QFunnyPlayerSessionPrivate::getAudioAttribute
+0x18f20	655	ok	<EXTERNAL>::snprintf
+0x18f2c	664	ok	<EXTERNAL>::uchardet_delete
+0x18f38	671	ok	QString::fromUtf8
+0x18f44	678	ok	<EXTERNAL>::QArrayData::deallocate
+0x18f50	685	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x18f5c	692	ok	qRegisterMetaType<QFunnyPlayerSession::SubtitleAttribute>
+0x18f68	701	ok	<EXTERNAL>::QVariant::QVariant
+0x18f74	708	ok	<EXTERNAL>::QTextCodec::toUnicode
+0x18f80	715	ok	<EXTERNAL>::QSemaphore::~QSemaphore
+0x18f8c	722	ok	<EXTERNAL>::QSemaphore::release
+0x18f98	729	ok	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x18fa4	736	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::detach_helper_grow
+0x18fb0	745	ok	qRegisterMetaType<QFunnyPlayerSession::PlayerState>
+0x18fbc	754	ok	<EXTERNAL>::QMediaTimeRange::QMediaTimeRange
+0x18fc8	761	ok	QFunnyPlayerSession::videoAvailableChanged
+0x18fd4	768	ok	QFunnyPlayerSessionPrivate::getSubtitleAttribute
+0x18fe0	777	ok	<EXTERNAL>::std::terminate
+0x18fec	784	ok	<EXTERNAL>::spplfctrl::SPPlatformControl::GetInstance
+0x18ff8	791	ok	QFunnyMetaDataSession::fillMetadataMap
+0x19004	798	ok	<EXTERNAL>::QString::chop
+0x19010	805	ok	<EXTERNAL>::QMediaTimeRange::operator=
+0x1901c	812	ok	QtPrivate::RefCount::ref
+0x19028	819	ok	<EXTERNAL>::qt_message_output
+0x19034	826	ok	<EXTERNAL>::QVariant::convert
+0x19040	833	ok	<EXTERNAL>::QVariant::userType
+0x1904c	840	ok	<EXTERNAL>::QVariant::QVariant
+0x19058	847	ok	QMap<QString,QVariant>::~QMap
+0x1905c	854	ok	QMap<QString,QVariant>::~QMap
+0x19068	861	ok	<EXTERNAL>::playback::SPMetaData::destroy
+0x19074	868	ok	QFunnyPlayerSession::audioAvailableChanged
+0x19080	875	ok	qRegisterMetaType<QFunnyPlayerSession::PlayerMetaData>
+0x1908c	884	ok	<EXTERNAL>::QTextStream::operator<<
+0x19098	891	ok	QFunnyPlayerSession::stateChanged
+0x190a4	898	ok	QFunnyMetaDataSession::updateAudioMetadata
+0x190b0	907	ok	QMapData<QString,QVariant>::destroy
+0x190bc	914	ok	QFunnyPlayerSession::handleMessage
+0x190c8	921	ok	<EXTERNAL>::playback::SPPlayer::create
+0x190d4	928	ok	QFunnyPlayerSessionPrivate::play
+0x190e0	935	ok	<EXTERNAL>::QTextCodec::codecForName
+0x190ec	942	ok	<EXTERNAL>::QVariant::QVariant
+0x190f8	949	ok	<EXTERNAL>::playback::SPMetaData::create
+0x19104	956	ok	QFunnyPlayerSession::positionChanged
+0x19110	963	ok	<EXTERNAL>::QMutex::~QMutex
+0x1911c	970	ok	<EXTERNAL>::operator<<
+0x19128	977	ok	QFunnyPlayerSessionPrivate::seek
+0x19138	984	ok	<EXTERNAL>::operator.delete
+0x19144	991	ok	QFunnyPlayerSession::playbackComplete
+0x19150	998	ok	<EXTERNAL>::QPaintDevice::QPaintDevice
+0x1915c	1005	ok	<EXTERNAL>::QString::operator=
+0x19168	1012	ok	<EXTERNAL>::operator.new
+0x19184	1021	ok	<EXTERNAL>::QVariant::QVariant
+0x19190	1028	ok	QMap<QString,QVariant>::QMap
+0x1919c	1035	ok	<EXTERNAL>::QTextStream::operator<<
+0x191a8	1042	ok	QFunnyPlayerSession::setVideoOutput
+0x191b4	1049	ok	QtPrivate::QVariantValueHelper<int>::metaType
+0x191c0	1057	ok	<EXTERNAL>::QString::endsWith
+0x191cc	1064	ok	<EXTERNAL>::QMutex::lock
+0x191d8	1071	ok	<EXTERNAL>::__cxa_begin_catch
+0x191e4	1078	ok	<EXTERNAL>::QImage::QImage
+0x191f0	1085	ok	QDebug::operator<<
+0x191fc	1092	ok	QFunnyPlayerSessionPrivate::getID3Pic
+0x19208	1099	ok	<EXTERNAL>::QObject::QObject
+0x19214	1106	ok	QFunnyMetaDataSession::updateVideoMetadata
+0x19220	1113	ok	<EXTERNAL>::QMapDataBase::freeTree
+0x1922c	1120	ok	QMetaTypeId<QFunnyPlayerSession::PlayerState>::qt_metatype_id
+0x19238	1127	ok	QDebug::operator<<
+0x19244	1134	ok	QFunnyPlayerSession::playSessionMessage
+0x19250	1141	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x1925c	1148	ok	QFunnyPlayerSession::availablePlaybackRanges
+0x19268	1155	ok	QMediaPlayer::AudioStreamInfo::~AudioStreamInfo
+0x1926c	1162	ok	QMediaPlayer::AudioStreamInfo::~AudioStreamInfo
+0x19278	1169	ok	<EXTERNAL>::QVariant::constData
+0x19284	1176	ok	QByteArray::~QByteArray
+0x19290	1183	ok	<EXTERNAL>::QObject::connect
+0x1929c	1190	ok	QFunnyPlayerSessionPrivate::setVolume
+0x192a8	1197	ok	QString::operator=
+0x192b4	1204	ok	<EXTERNAL>::memcpy
+0x192c0	1213	ok	QFunnyPlayerSessionPrivate::listLock
+0x192cc	1220	ok	<EXTERNAL>::__cxa_end_catch
+0x192d8	1227	ok	<EXTERNAL>::malloc
+0x192f4	1236	ok	<EXTERNAL>::strlen
+0x19300	1245	ok	QMetaTypeId<QMediaPlayer::ResumeData>::qt_metatype_id
+0x1930c	1252	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::begin
+0x19318	1259	ok	QMapNode<QString,QVariant>::copy
+0x19324	1266	ok	QFunnyMetaDataSession::updateAVMetadata
+0x19330	1274	ok	QFunnyMetaDataSession::~QFunnyMetaDataSession
+0x1933c	1281	ok	QFunnyPlayerSessionPrivate::setSubtitleOnOff
+0x19348	1289	ok	QMetaTypeId<QMediaPlayer::SubtitleInfo>::qt_metatype_id
+0x19354	1296	ok	QFunnyPlayerSession::isAudioAvailable
+0x19360	1303	ok	<EXTERNAL>::uchardet_data_end
+0x1936c	1310	ok	QMetaTypeId<QFunnyPlayerSession::MessageId>::qt_metatype_id
+0x19378	1317	ok	QMap<QString,QVariant>::insert
+0x19384	1325	ok	<EXTERNAL>::QVariant::toUInt
+0x19390	1332	ok	QFunnyMetaDataSession::updateSubtitleMetadata
+0x193ac	1339	ok	<EXTERNAL>::QVariant::QVariant
+0x193b8	1346	ok	<EXTERNAL>::uchardet_handle_data
+0x193c4	1353	ok	<EXTERNAL>::QMetaObject::normalizedType
+0x193d4	1360	ok	<EXTERNAL>::QMutex::unlock
+0x193e0	1367	ok	qRegisterMetaType<QFunnyPlayerSession::AudioAttribute>
+0x193ec	1376	ok	<EXTERNAL>::QVariant::QVariant
+0x193f8	1383	ok	<EXTERNAL>::QMetaType::registerNormalizedType
+0x19404	1390	ok	<EXTERNAL>::QTextStream::operator<<
+0x19410	1397	ok	<EXTERNAL>::QMapDataBase::createNode
+0x1941c	1404	ok	QMapData<QFunnyPlayerSession::MessageId,QVariant>::createNode
+0x19428	1412	ok	QFunnyPlayerSession::seekableChanged
+0x19434	1419	ok	QFunnyMetaDataSession::getSysCodec
+0x19440	1426	ok	<EXTERNAL>::QVariant::QVariant
+0x1944c	1433	ok	<EXTERNAL>::strcmp
+0x19458	1442	ok	<EXTERNAL>::QVariant::toBool
+0x19464	1449	ok	QFunnyPlayerSession::metadataChanged
+0x19470	1456	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x1947c	1463	ok	QFunnyPlayerSession::~QFunnyPlayerSession
+0x19488	1470	ok	<EXTERNAL>::spplfctrl::SPPlatformControl::ReleaseInstance
+0x19494	1477	ok	<EXTERNAL>::strncpy
+0x194a0	1486	ok	<EXTERNAL>::QObject::~QObject
+0x194ac	1493	ok	QtPrivate::QVariantValueHelper<bool>::metaType
+0x194b8	1501	ok	<EXTERNAL>::QMediaTimeRange::QMediaTimeRange
+0x194c4	1509	ok	QFunnyPlayerSessionPrivate::init
+0x194d0	1516	ok	<EXTERNAL>::__cxa_end_cleanup
+0x194dc	1523	ok	QFunnyPlayerSession::enableMessageWait
+0x194e8	1530	ok	QMapNode<QFunnyPlayerSession::MessageId,QVariant>::destroySubTree
+0x194f4	1539	ok	QString::~QString
+0x194f8	1546	ok	QString::~QString
+0x19504	1553	ok	<EXTERNAL>::uchardet_get_charset
+0x19510	1560	ok	<EXTERNAL>::QByteArray::QByteArray
+0x1951c	1567	ok	<EXTERNAL>::QListData::detach_grow
+0x19528	1574	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x19534	1581	ok	<EXTERNAL>::QListData::append
+0x19540	1588	ok	QFunnyPlayerSessionPrivate::navQueueCallBack
+0x1954c	1595	ok	<EXTERNAL>::std::__throw_logic_error
+0x19558	1602	ok	QFunnyPlayerSessionPrivate::~QFunnyPlayerSessionPrivate
+0x19564	1610	ok	QMetaTypeId<QMediaPlayer::MediaMessage>::qt_metatype_id
+0x19570	1617	ok	QFunnyMetaDataSession::QFunnyMetaDataSession
+0x19588	1626	ok	<EXTERNAL>::QMediaTimeRange::QMediaTimeRange
+0x19594	1633	ok	QFunnyPlayerSessionPrivate::setSubtitleNum
+0x195a0	1641	ok	<EXTERNAL>::__cxa_finalize
+0x195ac	1648	ok	QMapData<QFunnyPlayerSession::MessageId,QVariant>::destroy
+0x195b8	1657	ok	<EXTERNAL>::QMapDataBase::createData
+0x195c4	1664	ok	QtPrivate::RefCount::deref
+0x195d0	1671	ok	QFunnyMetaDataSession::updateID3Pic
+0x195dc	1678	ok	QFunnyPlayerSessionPrivate::setPlaybackRate
+0x195e8	1686	ok	entry
+0x19678	1703	ok	FUN_00019678
+0x1969c	1710	ok	FUN_0001969c
+0x196c8	1716	ok	FUN_000196c8
+0x196fc	1722	ok	_FINI_0
+0x1973c	1733	ok	_INIT_0
+0x19740	1739	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::ResumeData,true>::Destruct
+0x19742	1746	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::ResumeData,true>::Construct
+0x19754	1756	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Destruct
+0x19756	1763	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Construct
+0x1975e	1773	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Destruct
+0x19760	1780	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Construct
+0x19768	1790	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerMetaData,true>::Destruct
+0x1976a	1797	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerMetaData,true>::Construct
+0x19784	1824	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::AudioAttribute,true>::Destruct
+0x19786	1831	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::AudioAttribute,true>::Construct
+0x197a0	1859	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::VideoAttribute,true>::Destruct
+0x197a2	1866	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::VideoAttribute,true>::Construct
+0x197c6	1897	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::SubtitleAttribute,true>::Destruct
+0x197c8	1904	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::SubtitleAttribute,true>::Construct
+0x197e2	1931	ok	MSPCBK_NavQueue::~MSPCBK_NavQueue
+0x197e4	1937	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::ResumeData,true>::Create
+0x19814	1954	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Create
+0x1982e	1971	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Create
+0x19848	1988	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerMetaData,true>::Create
+0x19880	2030	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::AudioAttribute,true>::Create
+0x198bc	2075	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::SubtitleAttribute,true>::Create
+0x198f4	2117	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::ResumeData,true>::Delete
+0x19900	2128	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Delete
+0x1990a	2139	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Delete
+0x19914	2150	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerMetaData,true>::Delete
+0x1991e	2161	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::AudioAttribute,true>::Delete
+0x19928	2172	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::VideoAttribute,true>::Delete
+0x19932	2183	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::SubtitleAttribute,true>::Delete
+0x1993c	2194	ok	MSPCBK_NavQueue::~MSPCBK_NavQueue
+0x1994a	2201	ok	FUN_0001994a
+0x1995e	2212	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::VideoAttribute,true>::Create
+0x1999e	2256	ok	FUN_0001999e
+0x199a4	2263	ok	QtPrivate::RefCount::ref
+0x199c8	2281	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::SubtitleInfo,true>::Construct
+0x199f0	2298	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::SubtitleInfo,true>::Create
+0x19a24	2318	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::AudioStreamInfo,true>::Create
+0x19a68	2345	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::AudioStreamInfo,true>::Construct
+0x19aa0	2367	ok	QtPrivate::RefCount::deref
+0x19aca	2388	ok	QByteArray::~QByteArray
+0x19ae4	2400	ok	QString::QString
+0x19b06	2417	ok	QString::~QString
+0x19b20	2429	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::SubtitleInfo,true>::Destruct
+0x19b24	2437	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::SubtitleInfo,true>::Delete
+0x19b3c	2449	ok	QString::toStdString[abi:cxx11]
+0x19ba8	2484	ok	QDebug::maybeSpace
+0x19bbc	2493	ok	QDebug::operator<<
+0x19bd0	2501	ok	QDebug::operator<<
+0x19c18	2519	ok	QMetaTypeId<QMediaPlayer::ResumeData>::qt_metatype_id
+0x19ca4	2545	ok	MSPCBK_NavQueue::resumeDataChanged
+0x19cf4	2562	ok	QMetaTypeId<QMediaPlayer::SubtitleInfo>::qt_metatype_id
+0x19d80	2588	ok	QMetaTypeId<QMediaPlayer::AudioStreamInfo>::qt_metatype_id
+0x19e0c	2616	ok	QMutexLocker::QMutexLocker
+0x19e28	2627	ok	QFunnyPlayerSessionPrivate::seek
+0x19f38	2677	ok	QFunnyPlayerSessionPrivate::setVolume
+0x1a034	2758	ok	QFunnyPlayerSessionPrivate::setMuted
+0x1a178	2860	ok	QFunnyPlayerSessionPrivate::openVideoThumbnail
+0x1a214	2903	ok	QFunnyPlayerSessionPrivate::setAudioStream
+0x1a450	2999	ok	QFunnyPlayerSessionPrivate::resumePlay
+0x1a498	3013	ok	QFunnyPlayerSessionPrivate::listLock
+0x1a4ec	3037	ok	QFunnyPlayerSessionPrivate::listUnlock
+0x1a540	3061	ok	QFunnyPlayerSessionPrivate::getID3Pic
+0x1a630	3122	ok	QFunnyPlayerSessionPrivate::position
+0x1a690	3147	ok	QFunnyPlayerSessionPrivate::duration
+0x1a6e4	3176	ok	QFunnyPlayerSessionPrivate::playbackRate
+0x1a7a4	3226	ok	QFunnyPlayerSessionPrivate::setState
+0x1a800	3254	ok	QFunnyPlayerSessionPrivate::pause
+0x1a9bc	3351	ok	QFunnyPlayerSessionPrivate::stop
+0x1ab64	3418	ok	QFunnyPlayerSessionPrivate::setPlaybackRate
+0x1af40	3573	ok	QFunnyPlayerSessionPrivate::init
+0x1b0a8	3674	ok	QFunnyPlayerSessionPrivate::setResumeData
+0x1b110	3702	ok	QFunnyPlayerSessionPrivate::getSubtitleAttribute
+0x1b1a4	3747	ok	QFunnyPlayerSessionPrivate::getAudioAttribute
+0x1b238	3791	ok	QMediaPlayer::AudioStreamInfo::~AudioStreamInfo
+0x1b24c	3799	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::AudioStreamInfo,true>::Destruct
+0x1b250	3807	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::AudioStreamInfo,true>::Delete
+0x1b268	3819	ok	QFunnyPlayerSession::metadataInvoke
+0x1b3bc	3885	ok	QFunnyPlayerSession::getID3Pic
+0x1b3ca	3892	ok	QFunnyPlayerSession::getCurrentAudioStream
+0x1b3d0	3898	ok	QFunnyPlayerSession::enableMessageWait
+0x1b450	3934	ok	QFunnyPlayerSession::waitMessageDone
+0x1b4d8	3971	ok	QFunnyPlayerSession::setVideoOutput
+0x1b4da	3977	ok	QFunnyPlayerSession::duration
+0x1b4e0	3984	ok	QFunnyPlayerSession::state
+0x1b4e6	3990	ok	QFunnyPlayerSession::position
+0x1b4ec	3997	ok	QFunnyPlayerSession::playbackRate
+0x1b4f2	4006	ok	QFunnyPlayerSession::volume
+0x1b4f8	4012	ok	QFunnyPlayerSession::isMuted
+0x1b500	4018	ok	QFunnyPlayerSession::isAudioAvailable
+0x1b50c	4024	ok	QFunnyPlayerSession::isVideoAvailable
+0x1b518	4030	ok	QFunnyPlayerSessionPrivate::navQueueCallBack
+0x1b6e4	4127	ok	MSPCBK_NavQueue::bufferingProgessChanged
+0x1b710	4140	ok	MSPCBK_NavQueue::positionChanged
+0x1b73c	4155	ok	QFunnyPlayerSession::isSeekable
+0x1b744	4161	ok	QFunnyPlayerSession::availablePlaybackRanges
+0x1b754	4171	ok	qRegisterMetaType<QFunnyPlayerSession::MessageId>
+0x1b808	4214	ok	qRegisterMetaType<QFunnyPlayerSession::PlayerState>
+0x1b8bc	4261	ok	qRegisterMetaType<QFunnyPlayerSession::PlayerMetaData>
+0x1b970	4310	ok	qRegisterMetaType<QFunnyPlayerSession::AudioAttribute>
+0x1ba24	4359	ok	qRegisterMetaType<QFunnyPlayerSession::VideoAttribute>
+0x1bad8	4408	ok	qRegisterMetaType<QFunnyPlayerSession::SubtitleAttribute>
+0x1bb8c	4457	ok	QMapData<QString,QVariant>::createNode
+0x1bbee	4472	ok	QMapNode<QString,QVariant>::copy
+0x1bc56	4510	ok	QMap<QString,QVariant>::QMap
+0x1bc9c	4539	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMap<QString,QVariant>,true>::Construct
+0x1bcc0	4552	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMap<QString,QVariant>,true>::Create
+0x1bd00	4569	ok	QMapData<QFunnyPlayerSession::MessageId,QVariant>::createNode
+0x1bd54	4581	ok	QMapNode<QFunnyPlayerSession::MessageId,QVariant>::copy
+0x1bdbc	4624	ok	QMap<QFunnyPlayerSession::MessageId,QVariant>::QMap
+0x1be02	4656	ok	FUN_0001be02
+0x1be26	4667	ok	QMapNode<QString,QVariant>::destroySubTree
+0x1be4a	4681	ok	QMap<QString,QVariant>::~QMap
+0x1be74	4699	ok	QFunnyPlayerSessionPrivate::setSubtitleOnOff
+0x1bfe0	4768	ok	QFunnyPlayerSessionPrivate::prepareDone
+0x1c138	4836	ok	QFunnyPlayerSession::QFunnyPlayerSession
+0x1c324	4914	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMap<QString,QVariant>,true>::Destruct
+0x1c328	4922	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMap<QString,QVariant>,true>::Delete
+0x1c340	4933	ok	QFunnyPlayerSessionPrivate::openMetadata
+0x1c42c	4984	ok	QMapNode<QFunnyPlayerSession::MessageId,QVariant>::destroySubTree
+0x1c448	5000	ok	QMapData<QFunnyPlayerSession::MessageId,QVariant>::destroy
+0x1c468	5015	ok	QMap<QFunnyPlayerSession::MessageId,QVariant>::~QMap
+0x1c47e	5030	ok	FUN_0001c47e
+0x1c4a2	5046	ok	FUN_0001c4a2
+0x1c4c4	5055	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::~QList
+0x1c4dc	5069	ok	QFunnyPlayerSession::stop
+0x1c538	5091	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::node_copy
+0x1c59c	5111	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::detach_helper_grow
+0x1c65e	5140	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::append
+0x1c6bc	5158	ok	QFunnyPlayerSession::manageActList
+0x1c8d0	5266	ok	QtPrivate::QVariantValueHelper<int>::metaType
+0x1c8fa	5289	ok	QtPrivate::QVariantValueHelper<bool>::metaType
+0x1c928	5312	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::detach_helper
+0x1c984	5335	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::begin
+0x1c9ac	5348	ok	QList<QMap<QFunnyPlayerSession::MessageId,QVariant>>::removeFirst
+0x1c9fc	5375	ok	QDebug::~QDebug
+0x1ca6c	5404	ok	MSPCBK_NavQueue::subtitleChanged
+0x1cbd0	5461	ok	MSPCBK_NavQueue::mediaAvailableChanged
+0x1cc50	5488	ok	MSPCBK_NavQueue::aboutToFinish
+0x1ccb4	5511	ok	MSPCBK_NavQueue::playbackFinish
+0x1cd3c	5539	ok	MSPCBK_NavQueue::prepared
+0x1cdb0	5564	ok	MSPCBK_NavQueue::speedChanged
+0x1ce58	5595	ok	MSPCBK_NavQueue::error
+0x1cee8	5624	ok	MSPCBK_NavQueue::seekableChanged
+0x1cf9c	5661	ok	MSPCBK_NavQueue::streamChanged
+0x1d01c	5687	ok	MSPCBK_NavQueue::volumeChanged
+0x1d088	5711	ok	MSPCBK_NavQueue::stateChanged
+0x1d118	5740	ok	MSPCBK_NavQueue::durationChanged
+0x1d1c0	5772	ok	QFunnyPlayerSessionPrivate::~QFunnyPlayerSessionPrivate
+0x1d2e4	5844	ok	QFunnyPlayerSession::~QFunnyPlayerSession
+0x1d32c	5866	ok	QFunnyPlayerSession::~QFunnyPlayerSession
+0x1d340	5875	ok	QFunnyPlayerSessionPrivate::setMedia
+0x1d868	6083	ok	QFunnyPlayerSessionPrivate::play
+0x1dbcc	6220	ok	QFunnyPlayerSessionPrivate::setSubtitleNum
+0x1de84	6347	ok	QFunnyPlayerSession::actMessage
+0x1e274	6571	ok	QFunnyPlayerSession::handleMessage
+0x1e304	6598	ok	FUN_0001e304
+0x1e360	6626	ok	QString::fromUtf8
+0x1e380	6636	ok	QString::fromUtf8
+0x1e3a8	6656	ok	FUN_0001e3a8
+0x1e422	6681	ok	FUN_0001e422
+0x1e498	6706	ok	QString::operator=
+0x1e4bc	6721	ok	QFunnyMetaDataSession::QFunnyMetaDataSession
+0x1e4e8	6733	ok	QFunnyMetaDataSession::~QFunnyMetaDataSession
+0x1e508	6742	ok	QFunnyMetaDataSession::~QFunnyMetaDataSession
+0x1e51c	6751	ok	QFunnyMetaDataSession::updateAudioMetadata
+0x1e790	6901	ok	QFunnyMetaDataSession::getSysCodec
+0x1e80c	6933	ok	QFunnyMetaDataSession::detect
+0x1e990	7021	ok	QFunnyMetaDataSession::fromCharToQstring
+0x1eac4	7117	ok	QFunnyMetaDataSession::updateTrickPlayFlag
+0x1ead4	7128	ok	QFunnyMetaDataSession::updateTotalTime
+0x1eae6	7139	ok	QMapData<QString,QVariant>::destroy
+0x1eb06	7150	ok	QMap<QString,QVariant>::insert
+0x1ebb4	7202	ok	QFunnyMetaDataSession::fillMetadataMap
+0x1f1f8	7465	ok	QFunnyMetaDataSession::SubCharToQstring
+0x1f3c0	7575	ok	QFunnyMetaDataSession::updateVideoMetadata
+0x1f524	7681	ok	QFunnyMetaDataSession::updateSubtitleMetadata
+0x1f678	7775	ok	QFunnyMetaDataSession::updateAVMetadata
+0x1f71c	7823	ok	QFunnyMetaDataSession::updateID3Pic
+0x1f844	7902	ok	QMediaStringDefine::QMediaStringDefine
+0x1f846	7908	ok	QMediaStringDefine::~QMediaStringDefine
+0x1f848	7914	ok	QMediaStringDefine::getVideoCodecString
+0x1f8b8	7950	ok	QMediaStringDefine::getAudioCodecString
+0x1f978	8012	ok	QMediaStringDefine::getLanguageString
+0x1fa6c	8083	ok	QFunnyMetaDataSession::metaObject
+0x1fa94	8095	ok	QFunnyMetaDataSession::qt_metacast
+0x1fac0	8114	ok	QFunnyMetaDataSession::qt_metacall
+0x1fac4	8121	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaMessage,true>::Destruct
+0x1fac6	8128	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaMessage,true>::Construct
+0x1face	8138	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaMessage,true>::Create
+0x1fae8	8155	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaMessage,true>::Delete
+0x1faf4	8166	ok	QFunnyPlayerSession::metaObject
+0x1fb1c	8178	ok	QFunnyPlayerSession::durationChanged
+0x1fb4c	8187	ok	QFunnyPlayerSession::positionChanged
+0x1fb7c	8196	ok	QFunnyPlayerSession::stateChanged
+0x1fbac	8210	ok	QFunnyPlayerSession::metaDataChanged
+0x1fbd8	8225	ok	QFunnyPlayerSession::metadataChanged
+0x1fc04	8237	ok	QFunnyPlayerSession::volumeChanged
+0x1fc34	8251	ok	QFunnyPlayerSession::mutedStateChanged
+0x1fc68	8264	ok	QFunnyPlayerSession::audioAvailableChanged
+0x1fc9c	8277	ok	QFunnyPlayerSession::videoAvailableChanged
+0x1fcd0	8290	ok	QFunnyPlayerSession::bufferingProgressChanged
+0x1fd00	8304	ok	QFunnyPlayerSession::playbackRateChanged
+0x1fd30	8318	ok	QFunnyPlayerSession::playbackComplete
+0x1fd50	8325	ok	QFunnyPlayerSession::seekableChanged
+0x1fd84	8338	ok	QFunnyPlayerSession::error
+0x1fdb4	8348	ok	QFunnyPlayerSession::playSessionMessage
+0x1fde8	8368	ok	QFunnyPlayerSession::mediaMessageChanged
+0x1fe18	8378	ok	FUN_0001fe18
+0x1fe20	8385	ok	QMetaTypeId<QMediaPlayer::MediaMessage>::qt_metatype_id
+0x1feac	8411	ok	QMetaTypeId<QFunnyPlayerSession::MessageId>::qt_metatype_id
+0x1ff38	8439	ok	QMetaTypeId<QFunnyPlayerSession::PlayerState>::qt_metatype_id
+0x1ffc4	8467	ok	FUN_0001ffc4
+0x20324	8652	ok	QFunnyPlayerSession::qt_metacast
+0x20354	8671	ok	QFunnyPlayerSession::qt_metacall
+0x20384	8690	ok	_DT_FINI
+0x36000		external	<EXTERNAL>::QVariant::QVariant
+0x36004		external	<EXTERNAL>::QSemaphore::acquire
+0x36008		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x3600c		external	<EXTERNAL>::QImage::QImage
+0x36010		external	<EXTERNAL>::QMediaTimeRange::~QMediaTimeRange
+0x36018		external	<EXTERNAL>::QListData::erase
+0x3601c		external	<EXTERNAL>::QString::toUtf8_helper
+0x36020		external	<EXTERNAL>::QMetaObject::activate
+0x36024		external	<EXTERNAL>::QObject::eventFilter
+0x36028		external	<EXTERNAL>::QObject::childEvent
+0x3602c		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x36030		external	<EXTERNAL>::QMapDataBase::freeData
+0x36038		external	<EXTERNAL>::free
+0x36040		external	<EXTERNAL>::QTextStream::operator<<
+0x3604c		external	<EXTERNAL>::QVariant::QVariant
+0x36050		external	<EXTERNAL>::QObject::qt_metacall
+0x36054		external	<EXTERNAL>::QVariant::toDouble
+0x36058		external	<EXTERNAL>::QVariant::toInt
+0x3605c		external	<EXTERNAL>::QTextStream::operator<<
+0x36060		external	<EXTERNAL>::QSemaphore::QSemaphore
+0x36064		external	<EXTERNAL>::strncmp
+0x36068		external	<EXTERNAL>::__cxa_rethrow
+0x3606c		external	<EXTERNAL>::QMutex::QMutex
+0x36070		external	<EXTERNAL>::__gxx_personality_v0
+0x36074		external	<EXTERNAL>::playback::SPPlayer::destroy
+0x36078		external	<EXTERNAL>::QMessageLogger::debug
+0x3607c		external	<EXTERNAL>::QVariant::operator=
+0x36080		external	<EXTERNAL>::operator<
+0x36084		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x36088		external	<EXTERNAL>::QImage::~QImage
+0x3608c		external	<EXTERNAL>::operator<<
+0x36090		external	<EXTERNAL>::QObject::disconnectNotify
+0x36094		external	<EXTERNAL>::QMetaType::registerNormalizedTypedef
+0x36098		external	<EXTERNAL>::QVariant::QVariant
+0x360a0		external	<EXTERNAL>::QListData::detach
+0x360a8		external	<EXTERNAL>::QTextStream::operator<<
+0x360ac		external	<EXTERNAL>::QString::QString
+0x360b8		external	<EXTERNAL>::QVariant::~QVariant
+0x360bc		external	<EXTERNAL>::QString::fromAscii_helper
+0x360c0		external	<EXTERNAL>::uchardet_new
+0x360c4		external	<EXTERNAL>::QMessageLogger::debug
+0x360c8		external	<EXTERNAL>::QObject::customEvent
+0x360d4		external	<EXTERNAL>::memset
+0x360d8		external	<EXTERNAL>::QMapDataBase::freeNodeAndRebalance
+0x360dc		external	<EXTERNAL>::snprintf
+0x360e0		external	<EXTERNAL>::uchardet_delete
+0x360e4		external	<EXTERNAL>::QObject::timerEvent
+0x360e8		external	<EXTERNAL>::QArrayData::deallocate
+0x360ec		external	<EXTERNAL>::QTextStream::~QTextStream
+0x360f4		external	<EXTERNAL>::QVariant::QVariant
+0x360fc		external	<EXTERNAL>::QTextCodec::toUnicode
+0x36100		external	<EXTERNAL>::QSemaphore::~QSemaphore
+0x36108		external	<EXTERNAL>::QSemaphore::release
+0x3610c		external	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x36114		external	<EXTERNAL>::QMediaTimeRange::QMediaTimeRange
+0x3611c		external	<EXTERNAL>::std::terminate
+0x36120		external	<EXTERNAL>::spplfctrl::SPPlatformControl::GetInstance
+0x36128		external	<EXTERNAL>::QString::chop
+0x3612c		external	<EXTERNAL>::QMediaTimeRange::operator=
+0x36130		external	<EXTERNAL>::qt_message_output
+0x36134		external	<EXTERNAL>::QVariant::convert
+0x36138		external	<EXTERNAL>::QVariant::userType
+0x3613c		external	<EXTERNAL>::QVariant::QVariant
+0x36140		external	<EXTERNAL>::playback::SPMetaData::destroy
+0x36144		external	<EXTERNAL>::QTextStream::operator<<
+0x36148		external	<EXTERNAL>::playback::SPPlayer::create
+0x3614c		external	<EXTERNAL>::QTextCodec::codecForName
+0x36150		external	<EXTERNAL>::QVariant::QVariant
+0x36154		external	<EXTERNAL>::playback::SPMetaData::create
+0x3615c		external	<EXTERNAL>::QMutex::~QMutex
+0x36160		external	<EXTERNAL>::operator<<
+0x3616c		external	<EXTERNAL>::operator.delete
+0x36178		external	<EXTERNAL>::QPaintDevice::QPaintDevice
+0x3617c		external	<EXTERNAL>::QString::operator=
+0x36184		external	<EXTERNAL>::operator.new
+0x36188		external	<EXTERNAL>::QListData::dispose
+0x3618c		external	<EXTERNAL>::QVariant::QVariant
+0x36190		external	<EXTERNAL>::QTextStream::operator<<
+0x36194		external	<EXTERNAL>::QString::endsWith
+0x36198		external	<EXTERNAL>::QMutex::lock
+0x3619c		external	<EXTERNAL>::__cxa_begin_catch
+0x361a0		external	<EXTERNAL>::QImage::QImage
+0x361ac		external	<EXTERNAL>::QObject::QObject
+0x361b0		external	<EXTERNAL>::QMapDataBase::freeTree
+0x361b4		external	<EXTERNAL>::QString::fromUtf8_helper
+0x361b8		external	<EXTERNAL>::QVariant::constData
+0x361bc		external	<EXTERNAL>::QObject::connect
+0x361c0		external	<EXTERNAL>::memcpy
+0x361c4		external	<EXTERNAL>::__cxa_end_catch
+0x361c8		external	<EXTERNAL>::malloc
+0x361cc		external	<EXTERNAL>::QObject::qt_metacast
+0x361d0		external	<EXTERNAL>::strlen
+0x361d4		external	<EXTERNAL>::uchardet_data_end
+0x361dc		external	<EXTERNAL>::QVariant::toUInt
+0x361e0		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x361e4		external	<EXTERNAL>::QVariant::QVariant
+0x361e8		external	<EXTERNAL>::uchardet_handle_data
+0x361ec		external	<EXTERNAL>::QMetaObject::normalizedType
+0x361f0		external	<EXTERNAL>::QMutex::unlock
+0x361f8		external	<EXTERNAL>::QVariant::QVariant
+0x361fc		external	<EXTERNAL>::QMetaType::registerNormalizedType
+0x36204		external	<EXTERNAL>::QTextStream::operator<<
+0x36208		external	<EXTERNAL>::QMapDataBase::createNode
+0x3620c		external	<EXTERNAL>::QVariant::QVariant
+0x36210		external	<EXTERNAL>::strcmp
+0x36214		external	<EXTERNAL>::QVariant::toBool
+0x36218		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x3621c		external	<EXTERNAL>::spplfctrl::SPPlatformControl::ReleaseInstance
+0x36220		external	<EXTERNAL>::strncpy
+0x36224		external	<EXTERNAL>::QObject::~QObject
+0x36228		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x3622c		external	<EXTERNAL>::QMediaTimeRange::QMediaTimeRange
+0x36230		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x36234		external	<EXTERNAL>::QObject::connectNotify
+0x3623c		external	<EXTERNAL>::__cxa_end_cleanup
+0x36240		external	<EXTERNAL>::uchardet_get_charset
+0x36244		external	<EXTERNAL>::QObject::event
+0x36248		external	<EXTERNAL>::QByteArray::QByteArray
+0x3624c		external	<EXTERNAL>::QListData::detach_grow
+0x36250		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x36254		external	<EXTERNAL>::QListData::append
+0x36258		external	<EXTERNAL>::std::__throw_logic_error
+0x3625c		external	<EXTERNAL>::__gmon_start__
+0x36260		external	<EXTERNAL>::QMediaTimeRange::QMediaTimeRange
+0x36264		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x36268		external	<EXTERNAL>::__cxa_finalize
+0x3626c		external	<EXTERNAL>::QMapDataBase::createData

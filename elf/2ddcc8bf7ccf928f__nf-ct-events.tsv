@@ -1,0 +1,45 @@
+address	line	status	symbol
+0x107cc	1	ok	_DT_INIT
+0x107ec	8	ok	<EXTERNAL>::abort
+0x107f8	15	ok	<EXTERNAL>::nl_cli_fatal
+0x10804	22	ok	<EXTERNAL>::__libc_start_main
+0x1081c	29	ok	<EXTERNAL>::nl_join_groups
+0x10828	36	ok	<EXTERNAL>::nl_cli_alloc_socket
+0x10834	43	ok	<EXTERNAL>::nl_msg_parse
+0x10840	50	ok	<EXTERNAL>::nl_socket_modify_cb
+0x1084c	57	ok	<EXTERNAL>::printf
+0x10858	66	ok	<EXTERNAL>::fwrite
+0x10864	75	ok	<EXTERNAL>::nl_recvmsgs_default
+0x10870	82	ok	<EXTERNAL>::nl_object_dump
+0x1087c	89	ok	<EXTERNAL>::nl_geterror
+0x10888	96	ok	<EXTERNAL>::nlmsg_hdr
+0x10894	103	ok	<EXTERNAL>::nl_cli_connect
+0x108a0	110	ok	<EXTERNAL>::__errno_location
+0x108ac	119	ok	<EXTERNAL>::nl_socket_disable_seq_check
+0x108b8	126	ok	FUN_000108b8
+0x10958	169	ok	entry
+0x10988	180	ok	FUN_00010988
+0x109ac	187	ok	FUN_000109ac
+0x109d0	193	ok	FUN_000109d0
+0x109fc	199	ok	_FINI_0
+0x10a14	209	ok	_INIT_0
+0x10a18	215	ok	FUN_00010a18
+0x10ad0	279	ok	FUN_00010ad0
+0x10b14	296	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::__gmon_start__
+0x2200c		external	<EXTERNAL>::nl_geterror
+0x22010		external	<EXTERNAL>::nlmsg_hdr
+0x22014		external	<EXTERNAL>::nl_join_groups
+0x22018		external	<EXTERNAL>::nl_socket_modify_cb
+0x2201c		external	<EXTERNAL>::nl_recvmsgs_default
+0x22020		external	<EXTERNAL>::nl_socket_disable_seq_check
+0x22024		external	<EXTERNAL>::nl_object_dump
+0x22028		external	<EXTERNAL>::abort
+0x2202c		external	<EXTERNAL>::nl_msg_parse
+0x22030		external	<EXTERNAL>::__libc_start_main
+0x22034		external	<EXTERNAL>::nl_cli_alloc_socket
+0x22038		external	<EXTERNAL>::__errno_location
+0x2203c		external	<EXTERNAL>::nl_cli_connect
+0x22040		external	<EXTERNAL>::nl_cli_fatal
+0x22044		external	<EXTERNAL>::printf
+0x22048		external	<EXTERNAL>::fwrite

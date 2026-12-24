@@ -1,0 +1,56 @@
+address	line	status	symbol
+0x10724	1	ok	_DT_INIT
+0x10744	8	ok	<EXTERNAL>::strcmp
+0x10750	17	ok	<EXTERNAL>::printf
+0x1075c	26	ok	<EXTERNAL>::read
+0x10768	35	ok	<EXTERNAL>::execvp
+0x10774	44	ok	<EXTERNAL>::execlp
+0x10780	53	ok	<EXTERNAL>::waitpid
+0x1078c	62	ok	<EXTERNAL>::__libc_start_main
+0x10798	69	ok	<EXTERNAL>::strerror
+0x107b0	78	ok	<EXTERNAL>::kill
+0x107bc	87	ok	<EXTERNAL>::exit
+0x107c8	94	ok	<EXTERNAL>::strchr
+0x107d4	103	ok	<EXTERNAL>::fprintf
+0x107e0	112	ok	<EXTERNAL>::__errno_location
+0x107ec	121	ok	<EXTERNAL>::memset
+0x107f8	130	ok	<EXTERNAL>::dbus_setenv
+0x10804	137	ok	<EXTERNAL>::pipe
+0x10810	146	ok	<EXTERNAL>::fork
+0x1081c	155	ok	<EXTERNAL>::sprintf
+0x10828	164	ok	<EXTERNAL>::strncmp
+0x10834	173	ok	<EXTERNAL>::abort
+0x10840	180	ok	<EXTERNAL>::close
+0x1084c	189	ok	<EXTERNAL>::__assert_fail
+0x10858	196	ok	FUN_00010858
+0x10e80	473	ok	entry
+0x10eb0	484	ok	FUN_00010eb0
+0x10ed4	491	ok	FUN_00010ed4
+0x10ef8	497	ok	FUN_00010ef8
+0x10f24	503	ok	_FINI_0
+0x10f3c	513	ok	_INIT_0
+0x10f40	519	ok	FUN_00010f40
+0x10f84	536	ok	_DT_FINI
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x2300c		external	<EXTERNAL>::execvp
+0x23010		external	<EXTERNAL>::strchr
+0x23014		external	<EXTERNAL>::memset
+0x23018		external	<EXTERNAL>::abort
+0x2301c		external	<EXTERNAL>::__assert_fail
+0x23020		external	<EXTERNAL>::exit
+0x23024		external	<EXTERNAL>::__libc_start_main
+0x23028		external	<EXTERNAL>::kill
+0x2302c		external	<EXTERNAL>::fprintf
+0x23030		external	<EXTERNAL>::dbus_setenv
+0x23034		external	<EXTERNAL>::waitpid
+0x23038		external	<EXTERNAL>::__errno_location
+0x2303c		external	<EXTERNAL>::pipe
+0x23040		external	<EXTERNAL>::execlp
+0x23044		external	<EXTERNAL>::fork
+0x23048		external	<EXTERNAL>::strcmp
+0x2304c		external	<EXTERNAL>::strerror
+0x23050		external	<EXTERNAL>::strncmp
+0x23054		external	<EXTERNAL>::close
+0x23058		external	<EXTERNAL>::printf
+0x2305c		external	<EXTERNAL>::read
+0x23060		external	<EXTERNAL>::sprintf

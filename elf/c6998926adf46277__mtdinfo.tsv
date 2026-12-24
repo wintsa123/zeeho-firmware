@@ -1,0 +1,151 @@
+address	line	status	symbol
+0x10b48	1	ok	_DT_INIT
+0x10b68	8	ok	<EXTERNAL>::calloc
+0x10b74	17	ok	<EXTERNAL>::raise
+0x10b80	26	ok	<EXTERNAL>::strcmp
+0x10b8c	35	ok	<EXTERNAL>::printf
+0x10b98	44	ok	<EXTERNAL>::read
+0x10ba8	53	ok	<EXTERNAL>::free
+0x10bb4	60	ok	<EXTERNAL>::memcpy
+0x10bc0	69	ok	<EXTERNAL>::lseek
+0x10bcc	78	ok	<EXTERNAL>::memcmp
+0x10bd8	87	ok	<EXTERNAL>::__xstat
+0x10be4	96	ok	<EXTERNAL>::fwrite
+0x10bf0	105	ok	<EXTERNAL>::ioctl
+0x10bfc	114	ok	<EXTERNAL>::strcpy
+0x10c08	123	ok	<EXTERNAL>::gettimeofday
+0x10c14	132	ok	<EXTERNAL>::opendir
+0x10c20	141	ok	<EXTERNAL>::puts
+0x10c2c	150	ok	<EXTERNAL>::malloc
+0x10c38	159	ok	<EXTERNAL>::__libc_start_main
+0x10c44	166	ok	<EXTERNAL>::strerror
+0x10c50	175	ok	<EXTERNAL>::__fxstat
+0x10c68	184	ok	<EXTERNAL>::open
+0x10c74	193	ok	<EXTERNAL>::getopt_long
+0x10c80	200	ok	<EXTERNAL>::getpid
+0x10c8c	209	ok	<EXTERNAL>::exit
+0x10c98	216	ok	<EXTERNAL>::strlen
+0x10ca4	225	ok	<EXTERNAL>::srand
+0x10cb0	232	ok	<EXTERNAL>::fprintf
+0x10cbc	241	ok	<EXTERNAL>::__errno_location
+0x10cc8	250	ok	<EXTERNAL>::__isoc99_sscanf
+0x10cd4	257	ok	<EXTERNAL>::memset
+0x10ce4	266	ok	<EXTERNAL>::putchar
+0x10cf0	275	ok	<EXTERNAL>::strtoull
+0x10cfc	284	ok	<EXTERNAL>::write
+0x10d08	293	ok	<EXTERNAL>::memchr
+0x10d14	302	ok	<EXTERNAL>::access
+0x10d20	311	ok	<EXTERNAL>::readdir
+0x10d2c	320	ok	<EXTERNAL>::sprintf
+0x10d38	329	ok	<EXTERNAL>::abort
+0x10d44	336	ok	<EXTERNAL>::close
+0x10d50	345	ok	<EXTERNAL>::closedir
+0x10d60	354	ok	FUN_00010d60
+0x11014	460	ok	entry
+0x11044	471	ok	FUN_00011044
+0x11068	478	ok	FUN_00011068
+0x1108c	484	ok	FUN_0001108c
+0x110b8	490	ok	_FINI_0
+0x110d0	500	ok	_INIT_0
+0x110d4	506	ok	FUN_000110d4
+0x11164	536	ok	FUN_00011164
+0x11364	644	ok	FUN_00011364
+0x11720	812	ok	FUN_00011720
+0x1185c	879	ok	FUN_0001185c
+0x118d0	908	ok	FUN_000118d0
+0x11a50	947	ok	FUN_00011a50
+0x11abc	1001	ok	FUN_00011abc
+0x11b40	1070	ok	FUN_00011b40
+0x11dcc	1178	ok	FUN_00011dcc
+0x11fec	1274	ok	FUN_00011fec
+0x1205c	1297	ok	FUN_0001205c
+0x120a4	1325	ok	FUN_000120a4
+0x121fc	1383	ok	FUN_000121fc
+0x123ac	1473	ok	FUN_000123ac
+0x12438	1513	ok	FUN_00012438
+0x12708	1647	ok	FUN_00012708
+0x12744	1659	ok	FUN_00012744
+0x128f4	1748	ok	FUN_000128f4
+0x12b70	1798	ok	FUN_00012b70
+0x12c1c	1828	ok	FUN_00012c1c
+0x12c78	1848	ok	FUN_00012c78
+0x12e38	1941	ok	FUN_00012e38
+0x12e94	1961	ok	FUN_00012e94
+0x12eac	2049	ok	FUN_00012eac
+0x133a8	2280	ok	FUN_000133a8
+0x1350c	2350	ok	FUN_0001350c
+0x1352c	2357	ok	FUN_0001352c
+0x1354c	2364	ok	FUN_0001354c
+0x136f0	2436	ok	FUN_000136f0
+0x13700	2443	ok	FUN_00013700
+0x1378c	2477	ok	FUN_0001378c
+0x13828	2509	ok	FUN_00013828
+0x139ac	2537	ok	FUN_000139ac
+0x13b0c	2598	ok	FUN_00013b0c
+0x13ec8	2769	ok	FUN_00013ec8
+0x14050	2834	ok	FUN_00014050
+0x14084	2841	ok	FUN_00014084
+0x140b8	2848	ok	FUN_000140b8
+0x141f8	2921	ok	FUN_000141f8
+0x142d8	2970	ok	FUN_000142d8
+0x143f0	3010	ok	FUN_000143f0
+0x14434	3031	ok	FUN_00014434
+0x14460	3044	ok	FUN_00014460
+0x145c8	3095	ok	FUN_000145c8
+0x14728	3149	ok	FUN_00014728
+0x147a8	3178	ok	FUN_000147a8
+0x147dc	3197	ok	FUN_000147dc
+0x14820	3223	ok	FUN_00014820
+0x14978	3282	ok	FUN_00014978
+0x14998	3292	ok	FUN_00014998
+0x14e3c	3483	ok	FUN_00014e3c
+0x14e60	3493	ok	FUN_00014e60
+0x150d8	3519	ok	FUN_000150d8
+0x150de	3568	ok	FUN_000150de
+0x1536c	3613	ok	FUN_0001536c
+0x15388	3624	ok	FUN_00015388
+0x15428	3659	ok	FUN_00015428
+0x15464	3670	ok	FUN_00015464
+0x15578	3766	ok	FUN_00015578
+0x155bc	3783	ok	_DT_FINI
+0x29004		external	<EXTERNAL>::__gmon_start__
+0x2900c		external	<EXTERNAL>::malloc
+0x29010		external	<EXTERNAL>::__fxstat
+0x29014		external	<EXTERNAL>::open
+0x29018		external	<EXTERNAL>::gettimeofday
+0x2901c		external	<EXTERNAL>::__errno_location
+0x29020		external	<EXTERNAL>::srand
+0x29024		external	<EXTERNAL>::printf
+0x29028		external	<EXTERNAL>::free
+0x2902c		external	<EXTERNAL>::read
+0x29030		external	<EXTERNAL>::memchr
+0x29034		external	<EXTERNAL>::__libc_start_main
+0x29038		external	<EXTERNAL>::closedir
+0x2903c		external	<EXTERNAL>::fprintf
+0x29040		external	<EXTERNAL>::__isoc99_sscanf
+0x29044		external	<EXTERNAL>::abort
+0x29048		external	<EXTERNAL>::close
+0x2904c		external	<EXTERNAL>::strlen
+0x29050		external	<EXTERNAL>::putchar
+0x29054		external	<EXTERNAL>::getopt_long
+0x29058		external	<EXTERNAL>::strerror
+0x2905c		external	<EXTERNAL>::getpid
+0x29060		external	<EXTERNAL>::exit
+0x29064		external	<EXTERNAL>::__xstat
+0x29068		external	<EXTERNAL>::memset
+0x2906c		external	<EXTERNAL>::memcpy
+0x29070		external	<EXTERNAL>::raise
+0x29074		external	<EXTERNAL>::ioctl
+0x29078		external	<EXTERNAL>::memcmp
+0x2907c		external	<EXTERNAL>::strcpy
+0x29080		external	<EXTERNAL>::readdir
+0x29084		external	<EXTERNAL>::opendir
+0x29088		external	<EXTERNAL>::write
+0x2908c		external	<EXTERNAL>::access
+0x29090		external	<EXTERNAL>::strcmp
+0x29094		external	<EXTERNAL>::sprintf
+0x29098		external	<EXTERNAL>::lseek
+0x2909c		external	<EXTERNAL>::strtoull
+0x290a0		external	<EXTERNAL>::calloc
+0x290a4		external	<EXTERNAL>::puts
+0x290a8		external	<EXTERNAL>::fwrite

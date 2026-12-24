@@ -1,0 +1,220 @@
+address	line	status	symbol
+0x15380	1	ok	_DT_INIT
+0x153a0	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x153ac	15	ok	<EXTERNAL>::std::__cxx11::string::string
+0x153b8	22	ok	<EXTERNAL>::android::String8::~String8
+0x153c4	29	ok	<EXTERNAL>::__cxa_begin_catch
+0x153d0	36	ok	android::sp<accessory::ServiceReply>::~sp
+0x153dc	43	ok	network::WMServiceItem::WMServiceItem
+0x153e8	50	ok	android::sp<network::WMSItemCommon>::sp
+0x15400	58	ok	android::sp<accessory::ServiceClient>::~sp
+0x1540c	65	ok	network::WMSItemConfig::WMSItemConfig
+0x15418	73	ok	network::WifiStaEventDetail::~WifiStaEventDetail
+0x15424	80	ok	<EXTERNAL>::accessory::ServiceDiscoverer::bindTo
+0x15430	87	ok	accessory::ServiceItem::ServiceItem
+0x1543c	94	ok	network::WifiManagerItf::~WifiManagerItf
+0x15448	101	ok	<EXTERNAL>::operator.delete
+0x15454	108	ok	<EXTERNAL>::accessory::ServiceDiscoverer::self
+0x15460	115	ok	<EXTERNAL>::__assert_fail
+0x1546c	122	ok	network::WifiServiceInfo::~WifiServiceInfo
+0x15478	129	ok	android::sp<accessory::ServiceItem>::~sp
+0x15494	136	ok	<EXTERNAL>::gettimeofday
+0x154a0	145	ok	<EXTERNAL>::__android_log_print
+0x154ac	152	ok	<EXTERNAL>::__gxx_personality_v0
+0x154b8	159	ok	network::WifiManagerNotifyListener::~WifiManagerNotifyListener
+0x154c4	167	ok	network::WMServiceItem::~WMServiceItem
+0x154d0	174	ok	accessory::ServiceItem::~ServiceItem
+0x154dc	181	ok	network::SoftapConfig::SoftapConfig
+0x154e8	188	ok	<EXTERNAL>::android::RefBase::decStrong
+0x154f4	195	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x15500	202	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1550c	209	ok	<EXTERNAL>::__cxa_end_catch
+0x15518	216	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x15524	223	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x15530	230	ok	network::WifiManager::WifiManager
+0x1553c	237	ok	network::WifiManagerItf::~WifiManagerItf
+0x15548	244	ok	network::WifiManagerNotifyListener::WifiManagerNotifyListener
+0x15554	253	ok	<EXTERNAL>::android::RefBase::RefBase
+0x15560	260	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x1556c	267	ok	android::sp<network::WifiEventListenerItf>::~sp
+0x15578	275	ok	accessory::ServiceItem::~ServiceItem
+0x15584	282	ok	network::WMSItemCommon::WMSItemCommon
+0x15590	289	ok	android::sp<accessory::ServiceInfo>::~sp
+0x1559c	296	ok	network::WMServiceItem::~WMServiceItem
+0x155a8	303	ok	<EXTERNAL>::android::String8::String8
+0x155b4	310	ok	android::sp<accessory::ServiceNotifyListener>::~sp
+0x155c0	318	ok	<EXTERNAL>::network::WMServiceProtocol::WMServiceProtocol
+0x155cc	325	ok	network::WifiManager::~WifiManager
+0x155d8	332	ok	android::sp<accessory::ServiceItem>::sp<network::WMSItemCommon>
+0x155e4	341	ok	android::sp<network::WMSItemCommon>::~sp
+0x155f0	348	ok	network::WifiServiceInfo::WifiServiceInfo
+0x155fc	355	ok	network::WifiManagerItf::WifiManagerItf
+0x15608	362	ok	<EXTERNAL>::operator.delete
+0x15614	369	ok	<EXTERNAL>::__cxa_rethrow
+0x15620	376	ok	<EXTERNAL>::operator.new
+0x1562c	385	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x15638	392	ok	<EXTERNAL>::__cxa_finalize
+0x15644	399	ok	std::vector<network::SubElement,std::allocator<network::SubElement>>::vector
+0x15650	408	ok	entry
+0x15680	417	ok	FUN_00015680
+0x156a4	424	ok	FUN_000156a4
+0x156d0	430	ok	FUN_000156d0
+0x15704	436	ok	_FINI_0
+0x15744	447	ok	_INIT_0
+0x15748	453	ok	network::WifiServiceInfo::servicename
+0x15754	459	ok	android::sp<network::WifiManager>::~sp
+0x1576e	472	ok	network::WifiServiceInfo::protocol
+0x1578c	487	ok	FUN_0001578c
+0x157fc	497	ok	accessory::ServiceItem::~ServiceItem
+0x15804	512	ok	accessory::ServiceItem::~ServiceItem
+0x1580c	522	ok	accessory::ServiceItem::~ServiceItem
+0x1581c	529	ok	accessory::ServiceItem::~ServiceItem
+0x15830	537	ok	accessory::ServiceItem::~ServiceItem
+0x158b4	544	ok	network::WifiManagerItf::~WifiManagerItf
+0x158bc	559	ok	network::WifiManagerItf::~WifiManagerItf
+0x158c4	570	ok	network::WifiManagerItf::~WifiManagerItf
+0x158d4	577	ok	network::WifiManagerItf::~WifiManagerItf
+0x158e8	585	ok	network::WifiManagerItf::~WifiManagerItf
+0x158f8	592	ok	accessory::ServiceItem::ServiceItem
+0x15914	609	ok	accessory::ServiceItem::ServiceItem
+0x15930	617	ok	network::WMServiceItem::WMServiceItem
+0x1594c	632	ok	network::WMServiceItem::WMServiceItem
+0x159c8	641	ok	network::WMServiceItem::~WMServiceItem
+0x15a6c	654	ok	network::WMServiceItem::~WMServiceItem
+0x15a74	663	ok	network::WMServiceItem::~WMServiceItem
+0x15a84	670	ok	network::WMServiceItem::~WMServiceItem
+0x15a98	678	ok	network::WMServiceItem::~WMServiceItem
+0x15aa8	685	ok	network::WMSItemCommon::WMSItemCommon
+0x15ab2	706	ok	network::WMSItemCommon::WMSItemCommon
+0x15abc	724	ok	network::WifiServiceInfo::WifiServiceInfo
+0x15b18	748	ok	network::WifiServiceInfo::WifiServiceInfo
+0x15b90	765	ok	FUN_00015b90
+0x15c74	804	ok	FUN_00015c74
+0x15cd0	825	ok	network::WifiManager::setWifiEventListener
+0x15d58	851	ok	network::WifiManager::setWifiEventListener
+0x15d6a	858	ok	network::WifiManagerNotifyListener::WifiManagerNotifyListener
+0x15d88	879	ok	network::WifiManagerNotifyListener::WifiManagerNotifyListener
+0x15db4	891	ok	network::WifiStaEventDetail::~WifiStaEventDetail
+0x15dd0	901	ok	network::WifiManagerNotifyListener::onNotify
+0x15ff8	1000	ok	network::WifiManagerItf::WifiManagerItf
+0x16024	1021	ok	network::WifiManagerItf::WifiManagerItf
+0x16050	1031	ok	std::vector<network::SubElement,std::allocator<network::SubElement>>::vector
+0x160ee	1070	ok	network::SoftapConfig::SoftapConfig
+0x161bc	1103	ok	network::WMSItemConfig::WMSItemConfig
+0x16228	1116	ok	network::WMSItemConfig::WMSItemConfig
+0x1626a	1134	ok	android::sp<accessory::ServiceClient>::~sp
+0x16284	1147	ok	android::sp<network::WifiEventListenerItf>::~sp
+0x1629e	1160	ok	android::sp<accessory::ServiceNotifyListener>::~sp
+0x163c4	1173	ok	network::WifiManager::~WifiManager
+0x163cc	1198	ok	network::WifiManager::~WifiManager
+0x163d4	1222	ok	network::WifiManager::~WifiManager
+0x163e6	1229	ok	network::WifiManager::~WifiManager
+0x163fa	1237	ok	network::WifiManager::~WifiManager
+0x1640c	1244	ok	android::sp<accessory::ServiceInfo>::~sp
+0x1664c	1257	ok	network::WifiManager::WifiManager
+0x16654	1309	ok	network::WifiManager::WifiManager
+0x1665c	1363	ok	network::WifiManager::self
+0x166c8	1385	ok	android::sp<accessory::ServiceItem>::~sp
+0x166e2	1398	ok	android::sp<accessory::ServiceReply>::~sp
+0x166fc	1411	ok	network::WifiManager::getVersion[abi:cxx11]
+0x167e8	1453	ok	network::WifiManager::getVersion[abi:cxx11]
+0x167fc	1460	ok	network::WifiManager::setWifiApConfig
+0x168dc	1500	ok	network::WifiManager::setWifiApConfig
+0x168ee	1507	ok	android::sp<network::WMSItemCommon>::sp
+0x1690a	1518	ok	android::sp<network::WMSItemCommon>::~sp
+0x16924	1531	ok	android::sp<accessory::ServiceItem>::sp<network::WMSItemCommon>
+0x16940	1546	ok	network::WifiManager::getWifiState
+0x16a3c	1589	ok	network::WifiManager::getWifiState
+0x16a50	1596	ok	network::WifiManager::setWifiApAttribute
+0x16b58	1641	ok	network::WifiManager::setWifiApAttribute
+0x16b6c	1649	ok	network::WifiManager::getWifiApAttribute
+0x16c78	1695	ok	network::WifiManager::getWifiApAttribute
+0x16c8c	1703	ok	network::WifiManager::clearWifiApConfig
+0x16d7c	1744	ok	network::WifiManager::clearWifiApConfig
+0x16d90	1751	ok	network::WifiManager::enableWifiAp
+0x16e8c	1794	ok	network::WifiManager::enableWifiAp
+0x16ea0	1801	ok	network::WifiManager::disableWifiAp
+0x16f9c	1844	ok	network::WifiManager::disableWifiAp
+0x16fb0	1851	ok	network::WifiManager::enableWifiSta
+0x170b0	1894	ok	network::WifiManager::enableWifiSta
+0x170c4	1901	ok	network::WifiManager::disableWifiSta
+0x171c4	1944	ok	network::WifiManager::disableWifiSta
+0x171d8	1951	ok	network::WifiManager::staScan
+0x172d8	1994	ok	network::WifiManager::staScan
+0x172ec	2001	ok	network::WifiManager::staConnect
+0x17410	2049	ok	network::WifiManager::staConnect
+0x17424	2058	ok	network::WifiManager::staDisconnect
+0x17524	2101	ok	network::WifiManager::staDisconnect
+0x17538	2108	ok	network::WifiManager::staIgnoreNetwork
+0x17644	2152	ok	network::WifiManager::staIgnoreNetwork
+0x17658	2160	ok	network::WifiManager::setP2pDeviceName
+0x17758	2203	ok	network::WifiManager::setP2pDeviceName
+0x1776c	2210	ok	network::WifiManager::setMiraCastPort
+0x17868	2253	ok	network::WifiManager::setMiraCastPort
+0x1787c	2260	ok	network::WifiManager::setMiraCastDeviceType
+0x17978	2303	ok	network::WifiManager::setMiraCastDeviceType
+0x1798c	2310	ok	network::WifiManager::enableWifiP2p
+0x17a8c	2353	ok	network::WifiManager::enableWifiP2p
+0x17aa0	2360	ok	network::WifiManager::disableWifiP2p
+0x17ba0	2403	ok	network::WifiManager::disableWifiP2p
+0x17bb4	2410	ok	network::WifiManager::startP2pGroup
+0x17cbc	2454	ok	network::WifiManager::startP2pGroup
+0x17cd0	2461	ok	network::WifiManager::stopP2pGroup
+0x17dd0	2504	ok	network::WifiManager::stopP2pGroup
+0x17de4	2511	ok	network::WifiManager::startP2pListen
+0x17eec	2555	ok	network::WifiManager::startP2pListen
+0x17f00	2562	ok	network::WifiManager::stopP2pListen
+0x18000	2605	ok	network::WifiManager::stopP2pListen
+0x18014	2612	ok	network::WifiManager::p2pConnect
+0x18120	2656	ok	network::WifiManager::p2pConnect
+0x18134	2663	ok	network::WifiManager::p2pDisconnect
+0x18234	2706	ok	network::WifiManager::p2pDisconnect
+0x18248	2713	ok	network::WifiManager::getP2pGoInfo
+0x18364	2761	ok	network::WifiManager::getP2pGoInfo
+0x183d4	2770	ok	network::WifiManagerNotifyListener::~WifiManagerNotifyListener
+0x183dc	2782	ok	network::WifiManagerNotifyListener::~WifiManagerNotifyListener
+0x183ec	2790	ok	network::WifiManagerNotifyListener::~WifiManagerNotifyListener
+0x18400	2799	ok	network::WifiManagerNotifyListener::~WifiManagerNotifyListener
+0x18410	2807	ok	network::WifiManagerNotifyListener::~WifiManagerNotifyListener
+0x1848c	2823	ok	network::WifiServiceInfo::~WifiServiceInfo
+0x18494	2840	ok	network::WifiServiceInfo::~WifiServiceInfo
+0x184a4	2847	ok	network::WifiServiceInfo::~WifiServiceInfo
+0x184b8	2855	ok	network::WifiServiceInfo::~WifiServiceInfo
+0x184c8	2862	ok	network::WifiServiceInfo::~WifiServiceInfo
+0x184d0	2882	ok	_DT_FINI
+0x2c000		external	<EXTERNAL>::android::RefBase::incStrong
+0x2c004		external	<EXTERNAL>::std::__cxx11::string::string
+0x2c008		external	<EXTERNAL>::android::String8::~String8
+0x2c010		external	<EXTERNAL>::__cxa_begin_catch
+0x2c014		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x2c018		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2c01c		external	<EXTERNAL>::__gmon_start__
+0x2c020		external	<EXTERNAL>::accessory::ServiceDiscoverer::bindTo
+0x2c024		external	<EXTERNAL>::operator.delete
+0x2c028		external	<EXTERNAL>::accessory::ServiceDiscoverer::self
+0x2c02c		external	<EXTERNAL>::__assert_fail
+0x2c030		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2c034		external	<EXTERNAL>::__cxa_pure_virtual
+0x2c038		external	<EXTERNAL>::__aeabi_atexit
+0x2c03c		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x2c040		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2c044		external	<EXTERNAL>::gettimeofday
+0x2c048		external	<EXTERNAL>::__android_log_print
+0x2c050		external	<EXTERNAL>::__gxx_personality_v0
+0x2c058		external	<EXTERNAL>::android::RefBase::decStrong
+0x2c05c		external	<EXTERNAL>::std::__throw_bad_alloc
+0x2c060		external	<EXTERNAL>::__cxa_end_cleanup
+0x2c068		external	<EXTERNAL>::__cxa_end_catch
+0x2c06c		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x2c070		external	<EXTERNAL>::android::RefBase::~RefBase
+0x2c07c		external	<EXTERNAL>::android::RefBase::RefBase
+0x2c080		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x2c084		external	<EXTERNAL>::android::String8::String8
+0x2c088		external	<EXTERNAL>::network::WMServiceProtocol::WMServiceProtocol
+0x2c08c		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x2c090		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x2c094		external	<EXTERNAL>::operator.delete
+0x2c098		external	<EXTERNAL>::__cxa_rethrow
+0x2c09c		external	<EXTERNAL>::operator.new
+0x2c0a0		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x2c0a8		external	<EXTERNAL>::__cxa_finalize

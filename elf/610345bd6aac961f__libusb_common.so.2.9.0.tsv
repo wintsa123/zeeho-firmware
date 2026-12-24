@@ -1,0 +1,889 @@
+address	line	status	symbol
+0x27de4	1	ok	_DT_INIT
+0x27e04	8	ok	android::Mutex::Autolock::~Autolock
+0x27e10	15	ok	<EXTERNAL>::android::RefBase::incStrong
+0x27e1c	22	ok	usb::IUsbDeviceNotifier::IUsbDeviceNotifier
+0x27e28	29	ok	android::wp<android::IBinder::DeathRecipient>::~wp
+0x27e34	37	ok	android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::~SortedVector
+0x27e40	46	ok	android::sp<usb::UsbConfig>::~sp
+0x27e4c	53	ok	android::BnInterface<usb::IUsbDeviceNotifier>::BnInterface
+0x27e58	60	ok	usb::UsbManagerNotifierDeathRecipient::~UsbManagerNotifierDeathRecipient
+0x27e64	69	ok	usb::IUsbHostNotifier::~IUsbHostNotifier
+0x27e70	76	ok	android::sp<usb::UsbManagerNotifierProxy>::~sp
+0x27e7c	84	ok	<EXTERNAL>::android::String8::~String8
+0x27e88	91	ok	libbinder.so::android::IPCThreadState::self
+0x27e94	98	ok	android::BnInterface<usb::IUsbHostNotifier>::BnInterface
+0x27ea0	105	ok	android::sp<usb::UsbManagerNotifierDeathRecipient>::~sp
+0x27eac	114	ok	android::sp<android::IBinder>::~sp
+0x27eb8	121	ok	<EXTERNAL>::strzcmp16
+0x27ec4	128	ok	libbinder.so::android::Parcel::writeInterfaceToken
+0x27ed0	135	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x27edc	142	ok	android::BpInterface<usb::IUsbManagerNotifier>::~BpInterface
+0x27ee8	151	ok	libbinder.so::android::Parcel::writeInt32
+0x27ef4	158	ok	android::BnInterface<usb::IUsbDeviceNotifier>::~BnInterface
+0x27f00	167	ok	usb::IUsbHostNotifier::~IUsbHostNotifier
+0x27f0c	174	ok	<EXTERNAL>::android::RefBase::createWeak
+0x27f18	181	ok	usb::BpUsbManager::~BpUsbManager
+0x27f24	188	ok	libbinder.so::android::Parcel::~Parcel
+0x27f40	195	ok	<EXTERNAL>::android::String8::String8
+0x27f4c	202	ok	<EXTERNAL>::android::RefBase::weakref_type::attemptIncStrong
+0x27f58	209	ok	usb::BnUsbManagerNotifier::~BnUsbManagerNotifier
+0x27f70	216	ok	usb::BpUsbManagerNotifier::~BpUsbManagerNotifier
+0x27f7c	223	ok	usb::UsbConfig::UsbConfig
+0x27f88	230	ok	usb::UsbDevice::~UsbDevice
+0x27f94	237	ok	usb::BnUsbHostNotifier::~BnUsbHostNotifier
+0x27fa0	244	ok	android::sp<usb::UsbHostNotifierWapper>::sp
+0x27fac	252	ok	android::wp<usb::UsbHostNotifierItf>::~wp
+0x27fb8	259	ok	usb::UsbHostNotifierWapper::UsbHostNotifierWapper
+0x27fc4	267	ok	libbinder.so::android::Parcel::readCString
+0x27fd0	274	ok	android::sp<usb::UsbManagerImplItf>::~sp
+0x27fdc	281	ok	android::Mutex::lock
+0x27fe8	288	ok	<EXTERNAL>::android::String8::append
+0x27ff4	295	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x28000	302	ok	android::BpInterface<usb::IUsbHostNotifier>::~BpInterface
+0x2800c	310	ok	android::BpInterface<usb::IUsbDeviceNotifier>::BpInterface
+0x28018	319	ok	usb::BnUsbManager::~BnUsbManager
+0x28024	326	ok	usb::BpUsbDeviceNotifier::~BpUsbDeviceNotifier
+0x28040	333	ok	libbinder.so::android::IInterface::~IInterface
+0x2804c	340	ok	<EXTERNAL>::__assert_fail
+0x28058	347	ok	usb::IUsbManagerNotifier::~IUsbManagerNotifier
+0x28064	354	ok	android::sp<usb::UsbHostNotifierItf>::~sp
+0x28070	361	ok	android::BnInterface<usb::IUsbManagerNotifier>::~BnInterface
+0x2807c	370	ok	android::BpInterface<usb::IUsbHostNotifier>::BpInterface
+0x28088	379	ok	android::wp<usb::UsbManagerNotifierItf>::wp<usb::UsbManagerNotifierWapper>
+0x28094	388	ok	android::sp<usb::UsbHostNotifierProxy>::~sp
+0x280a0	395	ok	usb::UsbDevice::UsbDevice
+0x280ac	405	ok	android::sp<usb::IUsbManagerNotifier>::~sp
+0x280d8	412	ok	usb::IUsbDeviceNotifier::~IUsbDeviceNotifier
+0x280e4	419	ok	usb::IUsbManagerNotifier::getInterfaceDescriptor
+0x280e8	426	ok	usb::IUsbManagerNotifier::getInterfaceDescriptor
+0x280f4	433	ok	libbinder.so::android::Parcel::writeStrongBinder
+0x28100	440	ok	libbinder.so::android::Parcel::read
+0x2810c	447	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::~SortedVector
+0x28118	458	ok	<EXTERNAL>::write
+0x28124	467	ok	usb::BpUsbDeviceNotifier::BpUsbDeviceNotifier
+0x28130	474	ok	libbinder.so::android::IPCThreadState::getCallingPid
+0x2813c	481	ok	libbinder.so::android::BBinder::BBinder
+0x28148	488	ok	usb::BpUsbHostNotifier::~BpUsbHostNotifier
+0x28154	495	ok	usb::IUsbDeviceNotifier::getInterfaceDescriptor
+0x28158	502	ok	usb::IUsbDeviceNotifier::getInterfaceDescriptor
+0x28174	509	ok	usb::IUsbHostNotifier::asInterface
+0x28180	516	ok	<EXTERNAL>::__android_log_print
+0x2818c	523	ok	android::BnInterface<usb::IUsbManager>::~BnInterface
+0x28198	531	ok	android::BpInterface<usb::IUsbManagerNotifier>::BpInterface
+0x281a4	540	ok	android::wp<usb::UsbHostNotifierItf>::wp<usb::UsbHostNotifierWapper>
+0x281b0	549	ok	libbinder.so::android::Parcel::readInt32
+0x281bc	556	ok	<EXTERNAL>::__gxx_personality_v0
+0x281c8	563	ok	<EXTERNAL>::pthread_mutex_unlock
+0x281d4	572	ok	<EXTERNAL>::android::String16::~String16
+0x281e0	579	ok	android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::~SortedVector
+0x281ec	588	ok	android::sp<usb::UsbManagerNotifierDeathRecipient>::sp
+0x281f8	597	ok	android::BnInterface<usb::IUsbManagerNotifier>::~BnInterface
+0x28204	606	ok	usb::UsbHostNotifierProxy::UsbHostNotifierProxy
+0x28210	613	ok	android::sp<usb::UsbManagerNotifierItf>::~sp
+0x2821c	620	ok	android::BpInterface<usb::IUsbDeviceNotifier>::~BpInterface
+0x28228	629	ok	android::sp<usb::UsbHostNotifierDeathRecipient>::~sp
+0x28234	637	ok	<EXTERNAL>::pthread_mutex_lock
+0x28240	646	ok	android::sp<android::IInterface>::~sp
+0x2824c	653	ok	<EXTERNAL>::__android_log_assert
+0x28258	660	ok	libbinder.so::android::Parcel::write
+0x28264	667	ok	usb::UsbDeviceNotifierWapper::~UsbDeviceNotifierWapper
+0x28270	675	ok	android::sp<usb::UsbInterface>::~sp
+0x2827c	682	ok	libbinder.so::android::IInterface::IInterface
+0x28288	689	ok	libbinder.so::android::IPCThreadState::getCallingUid
+0x28294	696	ok	android::sp<usb::IUsbDeviceNotifier>::~sp
+0x282a0	703	ok	usb::BnUsbDeviceNotifier::~BnUsbDeviceNotifier
+0x282ac	710	ok	<EXTERNAL>::android::RefBase::decStrong
+0x282b8	717	ok	usb::UsbInterface::~UsbInterface
+0x282c4	724	ok	<EXTERNAL>::android::String16::String16
+0x282d0	731	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x282dc	738	ok	android::SortedVector<android::sp<usb::UsbInterface>>::~SortedVector
+0x282e8	747	ok	android::wp<usb::UsbManagerNotifierItf>::~wp
+0x282f4	754	ok	usb::IUsbHostNotifier::IUsbHostNotifier
+0x28300	761	ok	<EXTERNAL>::__cxa_end_cleanup
+0x2830c	768	ok	<EXTERNAL>::pthread_mutex_destroy
+0x28318	777	ok	android::sp<usb::UsbHostNotifierDeathRecipient>::sp
+0x28324	786	ok	usb::UsbDeviceNotifierProxy::~UsbDeviceNotifierProxy
+0x28330	793	ok	android::sp<usb::BnUsbManager>::~sp
+0x2833c	800	ok	android::wp<usb::UsbDeviceNotifierItf>::promote
+0x28348	807	ok	libbinder.so::android::BpRefBase::BpRefBase
+0x28354	814	ok	usb::UsbHostNotifierProxy::~UsbHostNotifierProxy
+0x28360	821	ok	android::BpInterface<usb::IUsbManager>::~BpInterface
+0x2836c	829	ok	<EXTERNAL>::android::VectorImpl::clear
+0x28378	836	ok	usb::deserializeUsbDevice
+0x28384	843	ok	libbinder.so::android::Parcel::writeCString
+0x28390	850	ok	<EXTERNAL>::pthread_mutex_init
+0x2839c	859	ok	usb::UsbManagerNotifierWapper::UsbManagerNotifierWapper
+0x283a8	867	ok	libbinder.so::android::Parcel::readExceptionCode
+0x283b4	874	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x283c0	881	ok	usb::BpUsbManager::BpUsbManager
+0x283cc	888	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x283d8	896	ok	android::BpInterface<usb::IUsbHostNotifier>::~BpInterface
+0x283e4	904	ok	usb::IUsbManagerNotifier::IUsbManagerNotifier
+0x283f0	911	ok	libbinder.so::android::Parcel::Parcel
+0x283fc	918	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::~SortedVector
+0x28408	929	ok	android::sp<usb::IUsbHostNotifier>::~sp
+0x28414	936	ok	android::BnInterface<usb::IUsbHostNotifier>::~BnInterface
+0x28420	944	ok	usb::IUsbManagerNotifier::~IUsbManagerNotifier
+0x2842c	951	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::~SortedVector
+0x28438	962	ok	android::BpInterface<usb::IUsbManager>::BpInterface
+0x28444	970	ok	android::sp<usb::UsbDeviceNotifierItf>::~sp
+0x28450	977	ok	usb::IUsbManager::~IUsbManager
+0x2845c	984	ok	android::IBinder::DeathRecipient::~DeathRecipient
+0x28468	991	ok	usb::IUsbManager::IUsbManager
+0x28474	998	ok	<EXTERNAL>::android::RefBase::RefBase
+0x28480	1005	ok	libbinder.so::android::Parcel::readStrongBinder
+0x2848c	1012	ok	android::BnInterface<usb::IUsbDeviceNotifier>::~BnInterface
+0x28498	1021	ok	android::wp<usb::UsbHostNotifierItf>::promote
+0x284a4	1028	ok	android::sp<usb::UsbManagerNotifierWapper>::sp
+0x284b0	1036	ok	usb::serializeUsbDevice
+0x284bc	1043	ok	libbinder.so::android::Parcel::readString8
+0x284c8	1050	ok	usb::UsbHostNotifierDeathRecipient::UsbHostNotifierDeathRecipient
+0x284d4	1059	ok	usb::UsbInterface::UsbInterface
+0x284e0	1067	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x284ec	1074	ok	usb::IUsbManager::getInterfaceDescriptor
+0x284f0	1081	ok	usb::IUsbManager::getInterfaceDescriptor
+0x284fc	1088	ok	libbinder.so::android::BBinder::~BBinder
+0x28508	1095	ok	<EXTERNAL>::memmove
+0x28514	1104	ok	android::sp<usb::UsbHostNotifierWapper>::~sp
+0x28520	1111	ok	usb::IUsbManagerNotifier::asInterface
+0x2852c	1118	ok	usb::BpUsbHostNotifier::BpUsbHostNotifier
+0x28538	1125	ok	usb::IUsbManager::~IUsbManager
+0x28544	1132	ok	usb::IUsbDeviceNotifier::~IUsbDeviceNotifier
+0x28550	1139	ok	android::sp<usb::UsbConfigItf>::~sp
+0x2855c	1146	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x28568	1153	ok	android::sp<usb::UsbDeviceItf>::~sp
+0x28574	1160	ok	libbinder.so::android::BpRefBase::~BpRefBase
+0x28580	1167	ok	android::BpInterface<usb::IUsbManagerNotifier>::~BpInterface
+0x2859c	1176	ok	usb::UsbHostNotifierWapper::~UsbHostNotifierWapper
+0x285a8	1183	ok	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x285b4	1191	ok	<EXTERNAL>::android::RefBase::weakref_type::incWeak
+0x285c0	1198	ok	android::sp<usb::UsbDevice>::~sp
+0x285cc	1205	ok	libbinder.so::android::Parcel::checkInterface
+0x285d8	1212	ok	usb::UsbManagerNotifierDeathRecipient::UsbManagerNotifierDeathRecipient
+0x285e4	1221	ok	android::BnInterface<usb::IUsbManagerNotifier>::BnInterface
+0x285f0	1228	ok	usb::UsbConfig::~UsbConfig
+0x285fc	1235	ok	android::BpInterface<usb::IUsbDeviceNotifier>::~BpInterface
+0x28608	1244	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::~SortedVector
+0x28614	1255	ok	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x28620	1262	ok	usb::UsbManagerNotifierProxy::UsbManagerNotifierProxy
+0x2862c	1269	ok	libbinder.so::android::Parcel::writeString8
+0x28638	1276	ok	usb::BpUsbManagerNotifier::BpUsbManagerNotifier
+0x28648	1284	ok	libbinder.so::android::BBinder::onTransact
+0x28654	1291	ok	<EXTERNAL>::snprintf
+0x28660	1300	ok	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x2866c	1307	ok	android::sp<usb::UsbManagerNotifierWapper>::~sp
+0x28678	1315	ok	usb::UsbHostNotifierDeathRecipient::~UsbHostNotifierDeathRecipient
+0x28684	1324	ok	usb::IUsbHostNotifier::getInterfaceDescriptor
+0x28688	1331	ok	usb::IUsbHostNotifier::getInterfaceDescriptor
+0x28694	1338	ok	android::sp<usb::UsbInterface>::sp
+0x286a0	1345	ok	android::sp<usb::UsbInterfaceItf>::~sp
+0x286ac	1352	ok	<EXTERNAL>::operator.delete
+0x286b8	1359	ok	android::BnInterface<usb::IUsbManager>::~BnInterface
+0x286c4	1367	ok	<EXTERNAL>::android::SortedVectorImpl::remove
+0x286e0	1374	ok	<EXTERNAL>::operator.new
+0x286ec	1383	ok	android::BnInterface<usb::IUsbManager>::BnInterface
+0x286f8	1390	ok	android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::~SortedVector
+0x28704	1399	ok	usb::UsbManagerNotifierWapper::~UsbManagerNotifierWapper
+0x28710	1407	ok	usb::UsbManagerNotifierProxy::~UsbManagerNotifierProxy
+0x2871c	1415	ok	<EXTERNAL>::android::RefBase::renameRefs
+0x28728	1422	ok	<EXTERNAL>::__cxa_finalize
+0x28734	1429	ok	android::BpInterface<usb::IUsbManager>::~BpInterface
+0x28740	1437	ok	usb::IUsbDeviceNotifier::asInterface
+0x2874c	1444	ok	android::BnInterface<usb::IUsbHostNotifier>::~BnInterface
+0x28758	1452	ok	entry
+0x28798	1460	ok	_INIT_2
+0x287d8	1469	ok	_INIT_3
+0x28818	1477	ok	_INIT_4
+0x28858	1486	ok	FUN_00028858
+0x2887c	1493	ok	FUN_0002887c
+0x288a8	1499	ok	FUN_000288a8
+0x288dc	1505	ok	_FINI_0
+0x2891c	1516	ok	_INIT_0
+0x28920	1522	ok	usb::IUsbManager::getInterfaceDescriptor
+0x2893c	1528	ok	usb::BnUsbManager::startup
+0x2894e	1541	ok	usb::BnUsbManager::shutdown
+0x28960	1554	ok	usb::BnUsbManager::configUsbEnumerateScheme
+0x28972	1567	ok	usb::BnUsbManager::configHostEnumFeature
+0x2898c	1580	ok	usb::BnUsbManager::checkAoaModeSupport
+0x2899e	1593	ok	usb::BnUsbManager::configAoaFeature
+0x289b0	1606	ok	usb::BnUsbManager::aoaModeSwitchFilter
+0x289c2	1619	ok	usb::BnUsbManager::configAoaTimeoutAction
+0x289d4	1632	ok	usb::BnUsbManager::configAoaEnable
+0x289e6	1645	ok	usb::BnUsbManager::configAppleFunction
+0x289f8	1658	ok	usb::BnUsbManager::configUsbFunction
+0x28a0a	1671	ok	usb::BnUsbManager::configAppleIapNodeName
+0x28a1c	1684	ok	usb::BnUsbManager::configAppleEanNodeName
+0x28a2e	1697	ok	usb::BnUsbManager::setAutoAppleRoleSwitch
+0x28a40	1710	ok	usb::BnUsbManager::appleRoleSwitch
+0x28a52	1723	ok	usb::BnUsbManager::isAppleCarplaySupport
+0x28a64	1736	ok	usb::BnUsbManager::configAppleEanStringName
+0x28a76	1749	ok	usb::BnUsbManager::requestHiCarNcmSwitch
+0x28a8e	1762	ok	usb::BnUsbManager::getUsbSerialNumber[abi:cxx11]
+0x28aa8	1774	ok	usb::BnUsbManager::power
+0x28ac2	1787	ok	usb::BnUsbManager::reset
+0x28ad4	1800	ok	usb::BnUsbManager::getUsbDeviceCount
+0x28ae6	1813	ok	usb::BnUsbManager::getUsbDevice
+0x28b00	1825	ok	usb::BnUsbManager::usbDeviceIsActived
+0x28b12	1838	ok	usb::BnUsbManager::getServerVersion
+0x28b2c	1848	ok	usb::BnUsbManager::configMessageEvent
+0x28b3e	1861	ok	usb::BnUsbManager::setUsbTestMode
+0x28b50	1874	ok	usb::BnUsbManager::setUsbBcMode
+0x28b6a	1887	ok	usb::BnUsbManager::getUsbBcMode
+0x28b7c	1900	ok	usb::BnUsbManager::setMaxHubTier
+0x28b8e	1913	ok	usb::BnUsbManager::addSupportClass
+0x28ba2	1926	ok	usb::BnUsbManager::removeSupportClass
+0x28bb6	1939	ok	usb::BnUsbManager::setUsbCertification
+0x28bca	1952	ok	usb::BnUsbManager::getUsbCertificationSetting
+0x28bde	1965	ok	android::BnInterface<usb::IUsbManager>::onAsBinder
+0x28be2	1972	ok	android::BnInterface<usb::IUsbManager>::getInterfaceDescriptor
+0x28be6	1979	ok	android::BnInterface<usb::IUsbManager>::getInterfaceDescriptor
+0x28bec	1987	ok	android::BpInterface<usb::IUsbManager>::onAsBinder
+0x28bf0	1994	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_construct
+0x28c00	2011	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_construct
+0x28c10	2028	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_construct
+0x28c20	2045	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_construct
+0x28c30	2062	ok	usb::BpUsbManager::startup
+0x28c9a	2081	ok	usb::BpUsbManager::shutdown
+0x28d04	2100	ok	usb::BpUsbManager::getUsbDeviceCount
+0x28d6e	2119	ok	usb::BpUsbManager::getUsbCertificationSetting
+0x28dd8	2138	ok	usb::BpUsbManager::addNotifier
+0x28e4c	2158	ok	usb::BpUsbManager::removeNotifier
+0x28ec0	2178	ok	usb::BpUsbManager::addHostNotifier
+0x28f34	2198	ok	usb::BpUsbManager::removeHostNotifier
+0x28fa8	2218	ok	usb::BpUsbManager::configUsbEnumerateScheme
+0x290b4	2256	ok	usb::BpUsbManager::configHostEnumFeature
+0x29138	2277	ok	usb::BpUsbManager::checkAoaModeSupport
+0x29248	2314	ok	usb::BpUsbManager::configAoaTimeoutAction
+0x29354	2352	ok	usb::BpUsbManager::configAoaEnable
+0x29460	2386	ok	usb::BpUsbManager::configAppleFunction
+0x294d4	2406	ok	usb::BpUsbManager::configUsbFunction
+0x29548	2426	ok	usb::BpUsbManager::setAutoAppleRoleSwitch
+0x295bc	2447	ok	usb::BpUsbManager::appleRoleSwitch
+0x29630	2468	ok	usb::BpUsbManager::isAppleCarplaySupport
+0x296a6	2489	ok	usb::BpUsbManager::power
+0x29728	2511	ok	usb::BpUsbManager::reset
+0x2979c	2532	ok	usb::BpUsbManager::usbDeviceIsActived
+0x298b4	2569	ok	usb::BpUsbManager::configMessageEvent
+0x299c8	2607	ok	usb::BpUsbManager::setUsbTestMode
+0x29a3c	2628	ok	usb::BpUsbManager::setUsbBcMode
+0x29abe	2650	ok	usb::BpUsbManager::getUsbBcMode
+0x29b32	2671	ok	usb::BpUsbManager::setMaxHubTier
+0x29ba6	2692	ok	usb::BpUsbManager::addSupportClass
+0x29c1a	2713	ok	usb::BpUsbManager::removeSupportClass
+0x29c8e	2734	ok	usb::BpUsbManager::setUsbCertification
+0x29d04	2755	ok	usb::BpUsbManager::configAoaFeature
+0x29da0	2779	ok	usb::BpUsbManager::aoaModeSwitchFilter
+0x29eac	2817	ok	usb::BpUsbManager::configAppleIapNodeName
+0x29f48	2843	ok	usb::BpUsbManager::configAppleEanNodeName
+0x29fe4	2869	ok	usb::BpUsbManager::configAppleEanStringName
+0x2a084	2895	ok	usb::BpUsbManager::requestHiCarNcmSwitch
+0x2a18c	2931	ok	usb::BpUsbManager::getUsbSerialNumber[abi:cxx11]
+0x2a24c	2964	ok	usb::BpUsbManager::getUsbDevice
+0x2a2c8	2984	ok	usb::BpUsbManager::getServerVersion
+0x2a3b0	3014	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::~SortedVector
+0x2a3d8	3028	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::~SortedVector
+0x2a3ec	3041	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::~SortedVector
+0x2a414	3055	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::~SortedVector
+0x2a428	3068	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::~SortedVector
+0x2a450	3082	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::~SortedVector
+0x2a464	3095	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::~SortedVector
+0x2a48c	3109	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::~SortedVector
+0x2a4a0	3122	ok	FUN_0002a4a0
+0x2a4d0	3138	ok	FUN_0002a4d0
+0x2a4f8	3180	ok	FUN_0002a4f8
+0x2a520	3210	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_compare
+0x2a538	3230	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_compare
+0x2a550	3250	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_compare
+0x2a568	3270	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_compare
+0x2a580	3290	ok	FUN_0002a580
+0x2a5ac	3313	ok	android::BnInterface<usb::IUsbManager>::queryLocalInterface
+0x2a5e4	3332	ok	android::BnInterface<usb::IUsbManager>::queryLocalInterface
+0x2a5ec	3341	ok	android::Mutex::Autolock::~Autolock
+0x2a5fa	3348	ok	android::Mutex::lock
+0x2a604	3357	ok	usb::IUsbManager::IUsbManager
+0x2a620	3372	ok	usb::IUsbManager::IUsbManager
+0x2a69c	3381	ok	usb::IUsbManager::~IUsbManager
+0x2a718	3394	ok	android::BpInterface<usb::IUsbManager>::~BpInterface
+0x2a720	3410	ok	android::BpInterface<usb::IUsbManager>::~BpInterface
+0x2a728	3422	ok	android::BpInterface<usb::IUsbManager>::~BpInterface
+0x2a738	3430	ok	android::BpInterface<usb::IUsbManager>::~BpInterface
+0x2a73e	3438	ok	android::BpInterface<usb::IUsbManager>::~BpInterface
+0x2a752	3447	ok	android::BpInterface<usb::IUsbManager>::~BpInterface
+0x2a762	3455	ok	android::BpInterface<usb::IUsbManager>::~BpInterface
+0x2a768	3463	ok	usb::IUsbManager::~IUsbManager
+0x2a770	3472	ok	usb::IUsbManager::~IUsbManager
+0x2a782	3479	ok	usb::IUsbManager::~IUsbManager
+0x2a796	3487	ok	usb::IUsbManager::~IUsbManager
+0x2a7a8	3494	ok	android::IBinder::DeathRecipient::~DeathRecipient
+0x2a7b8	3506	ok	android::IBinder::DeathRecipient::~DeathRecipient
+0x2a7d4	3514	ok	android::IBinder::DeathRecipient::~DeathRecipient
+0x2a7fc	3525	ok	android::IBinder::DeathRecipient::~DeathRecipient
+0x2a824	3534	ok	android::IBinder::DeathRecipient::~DeathRecipient
+0x2a834	3541	ok	android::BnInterface<usb::IUsbManager>::BnInterface
+0x2a870	3559	ok	android::BnInterface<usb::IUsbManager>::BnInterface
+0x2a938	3571	ok	android::BnInterface<usb::IUsbManager>::~BnInterface
+0x2a940	3587	ok	android::BnInterface<usb::IUsbManager>::~BnInterface
+0x2a948	3599	ok	android::BnInterface<usb::IUsbManager>::~BnInterface
+0x2a958	3607	ok	android::BnInterface<usb::IUsbManager>::~BnInterface
+0x2a95e	3615	ok	android::BnInterface<usb::IUsbManager>::~BnInterface
+0x2a972	3624	ok	android::BnInterface<usb::IUsbManager>::~BnInterface
+0x2a982	3632	ok	android::BnInterface<usb::IUsbManager>::~BnInterface
+0x2a988	3640	ok	android::BpInterface<usb::IUsbManager>::BpInterface
+0x2a9c8	3657	ok	usb::BpUsbManager::BpUsbManager
+0x2aa1c	3669	ok	usb::BpUsbManager::BpUsbManager
+0x2aa3c	3685	ok	android::BpInterface<usb::IUsbManager>::BpInterface
+0x2aa90	3696	ok	android::sp<usb::UsbDeviceItf>::~sp
+0x2aaaa	3708	ok	android::sp<android::IInterface>::~sp
+0x2aac4	3721	ok	usb::IUsbManager::asInterface
+0x2ab8c	3756	ok	android::sp<usb::BnUsbManager>::~sp
+0x2ac08	3768	ok	usb::UsbManagerNotifierDeathRecipient::~UsbManagerNotifierDeathRecipient
+0x2ac10	3784	ok	usb::UsbManagerNotifierDeathRecipient::~UsbManagerNotifierDeathRecipient
+0x2ac18	3797	ok	usb::UsbManagerNotifierDeathRecipient::~UsbManagerNotifierDeathRecipient
+0x2ac28	3806	ok	usb::UsbManagerNotifierDeathRecipient::~UsbManagerNotifierDeathRecipient
+0x2ac3c	3816	ok	usb::UsbManagerNotifierDeathRecipient::~UsbManagerNotifierDeathRecipient
+0x2acac	3825	ok	usb::UsbHostNotifierDeathRecipient::~UsbHostNotifierDeathRecipient
+0x2acb4	3841	ok	usb::UsbHostNotifierDeathRecipient::~UsbHostNotifierDeathRecipient
+0x2acbc	3854	ok	usb::UsbHostNotifierDeathRecipient::~UsbHostNotifierDeathRecipient
+0x2accc	3863	ok	usb::UsbHostNotifierDeathRecipient::~UsbHostNotifierDeathRecipient
+0x2ace0	3873	ok	usb::UsbHostNotifierDeathRecipient::~UsbHostNotifierDeathRecipient
+0x2acf0	3882	ok	FUN_0002acf0
+0x2adb0	3928	ok	usb::UsbManagerNotifierDeathRecipient::UsbManagerNotifierDeathRecipient
+0x2adc4	3937	ok	usb::UsbManagerNotifierDeathRecipient::UsbManagerNotifierDeathRecipient
+0x2add8	3946	ok	FUN_0002add8
+0x2ae98	3992	ok	usb::UsbHostNotifierDeathRecipient::UsbHostNotifierDeathRecipient
+0x2aeac	4001	ok	usb::UsbHostNotifierDeathRecipient::UsbHostNotifierDeathRecipient
+0x2aec0	4010	ok	android::sp<usb::UsbManagerNotifierWapper>::sp
+0x2aedc	4024	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_splat
+0x2af04	4042	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_copy
+0x2af2e	4064	ok	android::sp<usb::UsbManagerNotifierWapper>::~sp
+0x2af48	4077	ok	FUN_0002af48
+0x2af72	4091	ok	FUN_0002af72
+0x2af9c	4105	ok	usb::BnUsbManager::dump
+0x2b108	4166	ok	usb::BnUsbManager::dump
+0x2b110	4173	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_destroy
+0x2b126	4193	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_move_backward
+0x2b15a	4213	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_move_forward
+0x2b18a	4240	ok	android::wp<usb::UsbManagerNotifierItf>::wp<usb::UsbManagerNotifierWapper>
+0x2b1b6	4261	ok	android::wp<usb::UsbManagerNotifierItf>::~wp
+0x2b1ca	4271	ok	android::sp<usb::UsbHostNotifierWapper>::sp
+0x2b1e6	4285	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_splat
+0x2b20e	4303	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_copy
+0x2b238	4324	ok	android::sp<usb::UsbHostNotifierWapper>::~sp
+0x2b252	4337	ok	FUN_0002b252
+0x2b27c	4351	ok	FUN_0002b27c
+0x2b2a6	4365	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_destroy
+0x2b2bc	4385	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_move_backward
+0x2b2f0	4405	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_move_forward
+0x2b320	4431	ok	android::wp<usb::UsbHostNotifierItf>::wp<usb::UsbHostNotifierWapper>
+0x2b34c	4452	ok	android::wp<usb::UsbHostNotifierItf>::~wp
+0x2b360	4462	ok	android::sp<usb::UsbManagerNotifierProxy>::~sp
+0x2b37a	4475	ok	android::sp<usb::UsbHostNotifierProxy>::~sp
+0x2b394	4488	ok	android::sp<usb::UsbManagerImplItf>::~sp
+0x2b3ae	4501	ok	android::sp<usb::UsbManagerNotifierItf>::~sp
+0x2b3c8	4514	ok	android::sp<usb::UsbHostNotifierItf>::~sp
+0x2b698	4527	ok	usb::BnUsbManager::BnUsbManager
+0x2b6a2	4605	ok	usb::BnUsbManager::BnUsbManager
+0x2b6ac	4683	ok	android::sp<usb::UsbManagerNotifierDeathRecipient>::~sp
+0x2b6c6	4697	ok	FUN_0002b6c6
+0x2b6f0	4712	ok	usb::UsbManagerNotifierDeathRecipient::binderDied
+0x2b7a4	4751	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_destroy
+0x2b7ba	4771	ok	android::sp<usb::UsbManagerNotifierDeathRecipient>::sp
+0x2b7d6	4786	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_move_forward
+0x2b806	4813	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_splat
+0x2b82e	4832	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_copy
+0x2b858	4854	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_move_backward
+0x2b88c	4876	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x2b8a8	4889	ok	usb::BnUsbManager::addNotifier
+0x2ba74	4969	ok	android::wp<android::IBinder::DeathRecipient>::~wp
+0x2ba88	4979	ok	usb::BnUsbManager::removeNotifier
+0x2bc28	5076	ok	android::sp<usb::UsbHostNotifierDeathRecipient>::~sp
+0x2bc42	5089	ok	FUN_0002bc42
+0x2bc6c	5104	ok	usb::UsbHostNotifierDeathRecipient::binderDied
+0x2bd20	5143	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_destroy
+0x2bd36	5163	ok	android::sp<usb::UsbHostNotifierDeathRecipient>::sp
+0x2bd54	5178	ok	usb::BnUsbManager::addHostNotifier
+0x2bf20	5257	ok	usb::BnUsbManager::removeHostNotifier
+0x2c0c0	5353	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_move_forward
+0x2c0f0	5380	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_splat
+0x2c118	5399	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_copy
+0x2c142	5421	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_move_backward
+0x2c176	5443	ok	android::sp<android::IBinder>::~sp
+0x2c190	5455	ok	usb::BnUsbManager::onTransact
+0x2c76c	5802	ok	usb::BnUsbManager::onTransact
+0x2c820	5811	ok	usb::BnUsbManager::~BnUsbManager
+0x2c828	5842	ok	usb::BnUsbManager::~BnUsbManager
+0x2c82e	5849	ok	usb::BnUsbManager::~BnUsbManager
+0x2c83e	5856	ok	usb::BnUsbManager::~BnUsbManager
+0x2c852	5864	ok	usb::BnUsbManager::~BnUsbManager
+0x2c858	5871	ok	usb::BnUsbManager::~BnUsbManager
+0x2c868	5878	ok	usb::BnUsbManager::~BnUsbManager
+0x2c8d8	5912	ok	usb::BpUsbManager::~BpUsbManager
+0x2c8e0	5923	ok	usb::BpUsbManager::~BpUsbManager
+0x2c8e6	5930	ok	usb::BpUsbManager::~BpUsbManager
+0x2c8f6	5937	ok	usb::BpUsbManager::~BpUsbManager
+0x2c90a	5945	ok	usb::BpUsbManager::~BpUsbManager
+0x2c910	5952	ok	usb::BpUsbManager::~BpUsbManager
+0x2c920	5959	ok	usb::BpUsbManager::~BpUsbManager
+0x2c928	5973	ok	usb::UsbInterface::getClass
+0x2c92c	5979	ok	usb::UsbInterface::getSubClass
+0x2c930	5985	ok	usb::UsbInterface::getProtocol
+0x2c934	5991	ok	usb::UsbConfig::getMaxPower
+0x2c938	5997	ok	usb::UsbDevice::getDeviceId
+0x2c93c	6003	ok	usb::UsbDevice::getBusNumber
+0x2c940	6009	ok	usb::UsbDevice::getDevice
+0x2c944	6015	ok	usb::UsbDevice::getClass
+0x2c948	6021	ok	usb::UsbDevice::getSubClass
+0x2c94c	6027	ok	usb::UsbDevice::getVendorId
+0x2c950	6033	ok	usb::UsbDevice::getProductId
+0x2c954	6039	ok	usb::UsbDevice::getProtocol
+0x2c958	6045	ok	usb::UsbDevice::getInterfaceCount
+0x2c95c	6051	ok	android::SortedVector<android::sp<usb::UsbInterface>>::do_construct
+0x2c96a	6065	ok	android::SortedVector<android::sp<usb::UsbInterface>>::do_compare
+0x2c982	6083	ok	usb::UsbDevice::getInterface
+0x2c9a2	6098	ok	usb::UsbDevice::getConfig
+0x2c9be	6113	ok	android::ReferenceMover::move_references<usb::UsbInterface>(android::sp<usb::UsbInterface>*,android::sp<usb::UsbInterface>const*,unsigned_int)::Renamer::operator()
+0x2c9e4	6131	ok	android::SortedVector<android::sp<usb::UsbInterface>>::do_destroy
+0x2ca08	6152	ok	android::SortedVector<android::sp<usb::UsbInterface>>::~SortedVector
+0x2ca30	6163	ok	android::SortedVector<android::sp<usb::UsbInterface>>::~SortedVector
+0x2ca44	6173	ok	usb::UsbInterface::UsbInterface
+0x2ca68	6195	ok	usb::UsbInterface::UsbInterface
+0x2ca9c	6212	ok	FUN_0002ca9c
+0x2cb00	6251	ok	usb::UsbInterface::~UsbInterface
+0x2cb08	6262	ok	usb::UsbInterface::~UsbInterface
+0x2cb1a	6269	ok	usb::UsbInterface::~UsbInterface
+0x2cb2e	6277	ok	usb::UsbInterface::~UsbInterface
+0x2cb40	6284	ok	usb::UsbInterface::~UsbInterface
+0x2cb48	6299	ok	usb::UsbConfig::UsbConfig
+0x2cb68	6318	ok	usb::UsbConfig::UsbConfig
+0x2cbf0	6328	ok	usb::UsbConfig::~UsbConfig
+0x2cbf8	6339	ok	usb::UsbConfig::~UsbConfig
+0x2cc0a	6346	ok	usb::UsbConfig::~UsbConfig
+0x2cc1e	6354	ok	usb::UsbConfig::~UsbConfig
+0x2cc30	6361	ok	usb::UsbConfig::~UsbConfig
+0x2cc38	6376	ok	android::sp<usb::UsbConfig>::~sp
+0x2ccd4	6388	ok	usb::UsbDevice::~UsbDevice
+0x2ccdc	6408	ok	usb::UsbDevice::~UsbDevice
+0x2cce4	6424	ok	usb::UsbDevice::~UsbDevice
+0x2ccf6	6431	ok	usb::UsbDevice::~UsbDevice
+0x2cd0a	6439	ok	usb::UsbDevice::~UsbDevice
+0x2cd1c	6446	ok	FUN_0002cd1c
+0x2ce50	6512	ok	usb::UsbDevice::UsbDevice
+0x2ce84	6523	ok	usb::UsbDevice::UsbDevice
+0x2ceb6	6534	ok	android::sp<usb::UsbInterface>::sp
+0x2ced2	6548	ok	android::SortedVector<android::sp<usb::UsbInterface>>::do_splat
+0x2ceec	6564	ok	android::SortedVector<android::sp<usb::UsbInterface>>::do_copy
+0x2cf08	6581	ok	android::ReferenceMover::move_references<usb::UsbInterface>
+0x2cf3c	6597	ok	android::SortedVector<android::sp<usb::UsbInterface>>::do_move_backward
+0x2cf46	6607	ok	android::SortedVector<android::sp<usb::UsbInterface>>::do_move_forward
+0x2cf50	6617	ok	android::sp<usb::UsbConfigItf>::~sp
+0x2cf6a	6629	ok	android::sp<usb::UsbInterfaceItf>::~sp
+0x2cf84	6642	ok	usb::serializeUsbDevice
+0x2d0ae	6689	ok	android::sp<usb::UsbInterface>::~sp
+0x2d0c8	6701	ok	android::sp<usb::UsbDevice>::~sp
+0x2d0e4	6713	ok	usb::deserializeUsbDevice
+0x2d29c	6784	ok	usb::IUsbManagerNotifier::getInterfaceDescriptor
+0x2d2b8	6790	ok	usb::BnUsbManagerNotifier::onEvent
+0x2d2c0	6799	ok	android::BnInterface<usb::IUsbManagerNotifier>::onAsBinder
+0x2d2c4	6807	ok	android::BnInterface<usb::IUsbManagerNotifier>::getInterfaceDescriptor
+0x2d2c8	6814	ok	android::BnInterface<usb::IUsbManagerNotifier>::getInterfaceDescriptor
+0x2d2ce	6823	ok	android::BpInterface<usb::IUsbManagerNotifier>::onAsBinder
+0x2d2d2	6831	ok	usb::BpUsbManagerNotifier::onEvent
+0x2d34e	6851	ok	usb::BnUsbManagerNotifier::onTransact
+0x2d3b4	6878	ok	usb::BnUsbManagerNotifier::onTransact
+0x2d3bc	6887	ok	FUN_0002d3bc
+0x2d3ec	6903	ok	android::BnInterface<usb::IUsbManagerNotifier>::queryLocalInterface
+0x2d444	6937	ok	android::BnInterface<usb::IUsbManagerNotifier>::queryLocalInterface
+0x2d44c	6946	ok	usb::IUsbManagerNotifier::IUsbManagerNotifier
+0x2d468	6962	ok	usb::IUsbManagerNotifier::IUsbManagerNotifier
+0x2d4e4	6972	ok	usb::IUsbManagerNotifier::~IUsbManagerNotifier
+0x2d560	6986	ok	android::BpInterface<usb::IUsbManagerNotifier>::~BpInterface
+0x2d568	7003	ok	android::BpInterface<usb::IUsbManagerNotifier>::~BpInterface
+0x2d570	7016	ok	android::BpInterface<usb::IUsbManagerNotifier>::~BpInterface
+0x2d580	7025	ok	android::BpInterface<usb::IUsbManagerNotifier>::~BpInterface
+0x2d586	7034	ok	android::BpInterface<usb::IUsbManagerNotifier>::~BpInterface
+0x2d59a	7044	ok	android::BpInterface<usb::IUsbManagerNotifier>::~BpInterface
+0x2d5aa	7053	ok	android::BpInterface<usb::IUsbManagerNotifier>::~BpInterface
+0x2d5b0	7062	ok	usb::IUsbManagerNotifier::~IUsbManagerNotifier
+0x2d5b8	7072	ok	usb::IUsbManagerNotifier::~IUsbManagerNotifier
+0x2d5ca	7079	ok	usb::IUsbManagerNotifier::~IUsbManagerNotifier
+0x2d5de	7088	ok	usb::IUsbManagerNotifier::~IUsbManagerNotifier
+0x2d5f0	7095	ok	android::BnInterface<usb::IUsbManagerNotifier>::BnInterface
+0x2d62c	7113	ok	android::BnInterface<usb::IUsbManagerNotifier>::BnInterface
+0x2d6f0	7126	ok	android::BnInterface<usb::IUsbManagerNotifier>::~BnInterface
+0x2d6f8	7143	ok	android::BnInterface<usb::IUsbManagerNotifier>::~BnInterface
+0x2d700	7156	ok	android::BnInterface<usb::IUsbManagerNotifier>::~BnInterface
+0x2d710	7165	ok	android::BnInterface<usb::IUsbManagerNotifier>::~BnInterface
+0x2d716	7174	ok	android::BnInterface<usb::IUsbManagerNotifier>::~BnInterface
+0x2d72a	7184	ok	android::BnInterface<usb::IUsbManagerNotifier>::~BnInterface
+0x2d73a	7193	ok	android::BnInterface<usb::IUsbManagerNotifier>::~BnInterface
+0x2d740	7202	ok	android::BpInterface<usb::IUsbManagerNotifier>::BpInterface
+0x2d780	7220	ok	usb::BpUsbManagerNotifier::BpUsbManagerNotifier
+0x2d7d4	7233	ok	usb::BpUsbManagerNotifier::BpUsbManagerNotifier
+0x2d7f4	7250	ok	android::BpInterface<usb::IUsbManagerNotifier>::BpInterface
+0x2d848	7261	ok	usb::IUsbManagerNotifier::asInterface
+0x2d910	7297	ok	usb::BnUsbManagerNotifier::BnUsbManagerNotifier
+0x2d9ac	7320	ok	usb::BnUsbManagerNotifier::BnUsbManagerNotifier
+0x2da84	7345	ok	usb::BnUsbManagerNotifier::~BnUsbManagerNotifier
+0x2da8c	7359	ok	usb::BnUsbManagerNotifier::~BnUsbManagerNotifier
+0x2da92	7366	ok	usb::BnUsbManagerNotifier::~BnUsbManagerNotifier
+0x2daa2	7373	ok	usb::BnUsbManagerNotifier::~BnUsbManagerNotifier
+0x2dab6	7382	ok	usb::BnUsbManagerNotifier::~BnUsbManagerNotifier
+0x2dabc	7389	ok	usb::BnUsbManagerNotifier::~BnUsbManagerNotifier
+0x2dacc	7396	ok	usb::BnUsbManagerNotifier::~BnUsbManagerNotifier
+0x2db3c	7413	ok	usb::BpUsbManagerNotifier::~BpUsbManagerNotifier
+0x2db44	7426	ok	usb::BpUsbManagerNotifier::~BpUsbManagerNotifier
+0x2db4a	7433	ok	usb::BpUsbManagerNotifier::~BpUsbManagerNotifier
+0x2db5a	7440	ok	usb::BpUsbManagerNotifier::~BpUsbManagerNotifier
+0x2db6e	7449	ok	usb::BpUsbManagerNotifier::~BpUsbManagerNotifier
+0x2db74	7456	ok	usb::BpUsbManagerNotifier::~BpUsbManagerNotifier
+0x2db84	7463	ok	usb::BpUsbManagerNotifier::~BpUsbManagerNotifier
+0x2db8c	7479	ok	android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_construct
+0x2db9e	7494	ok	android::ReferenceMover::move_references<usb::UsbManagerNotifierItf>(android::wp<usb::UsbManagerNotifierItf>*,android::wp<usb::UsbManagerNotifierItf>const*,unsigned_int)::Renamer::operator()
+0x2dbb0	7506	ok	android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_copy
+0x2dbda	7533	ok	android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_destroy
+0x2dbf8	7550	ok	android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::~SortedVector
+0x2dc20	7561	ok	android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::~SortedVector
+0x2dc34	7571	ok	usb::UsbManagerNotifierProxy::size
+0x2dc54	7579	ok	android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_splat
+0x2dc76	7602	ok	android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_compare
+0x2dc94	7630	ok	usb::UsbManagerNotifierProxy::addNotifier
+0x2dcc2	7642	ok	usb::UsbManagerNotifierProxy::removeNotifier
+0x2dcf0	7654	ok	usb::UsbManagerNotifierProxy::UsbManagerNotifierProxy
+0x2dd44	7671	ok	usb::UsbManagerNotifierProxy::UsbManagerNotifierProxy
+0x2de34	7684	ok	usb::UsbManagerNotifierProxy::~UsbManagerNotifierProxy
+0x2de3c	7700	ok	usb::UsbManagerNotifierProxy::~UsbManagerNotifierProxy
+0x2de4e	7708	ok	usb::UsbManagerNotifierProxy::~UsbManagerNotifierProxy
+0x2de60	7716	ok	usb::UsbManagerNotifierProxy::~UsbManagerNotifierProxy
+0x2de74	7725	ok	usb::UsbManagerNotifierProxy::~UsbManagerNotifierProxy
+0x2de86	7733	ok	usb::UsbManagerNotifierProxy::~UsbManagerNotifierProxy
+0x2de98	7741	ok	usb::UsbManagerNotifierProxy::~UsbManagerNotifierProxy
+0x2dea0	7758	ok	usb::UsbManagerNotifierProxy::onEvent
+0x2df26	7791	ok	usb::UsbManagerNotifierProxy::onEvent
+0x2df38	7799	ok	android::ReferenceMover::move_references<usb::UsbManagerNotifierItf>
+0x2df6c	7815	ok	android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_move_backward
+0x2df76	7825	ok	android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_move_forward
+0x2df80	7835	ok	usb::UsbManagerNotifierWapper::onEvent
+0x2df88	7844	ok	usb::UsbManagerNotifierWapper::onEvent
+0x2df9a	7852	ok	android::sp<usb::IUsbManagerNotifier>::~sp
+0x2e030	7865	ok	usb::UsbManagerNotifierWapper::~UsbManagerNotifierWapper
+0x2e038	7881	ok	usb::UsbManagerNotifierWapper::~UsbManagerNotifierWapper
+0x2e040	7896	ok	usb::UsbManagerNotifierWapper::~UsbManagerNotifierWapper
+0x2e052	7904	ok	usb::UsbManagerNotifierWapper::~UsbManagerNotifierWapper
+0x2e064	7912	ok	usb::UsbManagerNotifierWapper::~UsbManagerNotifierWapper
+0x2e078	7921	ok	usb::UsbManagerNotifierWapper::~UsbManagerNotifierWapper
+0x2e08a	7929	ok	usb::UsbManagerNotifierWapper::~UsbManagerNotifierWapper
+0x2e1b8	7937	ok	usb::UsbManagerNotifierWapper::UsbManagerNotifierWapper
+0x2e1c2	7974	ok	usb::UsbManagerNotifierWapper::UsbManagerNotifierWapper
+0x2e1cc	8010	ok	usb::IUsbHostNotifier::getInterfaceDescriptor
+0x2e1e8	8016	ok	usb::BnUsbHostNotifier::onEvent
+0x2e1f0	8025	ok	usb::BnUsbHostNotifier::attach
+0x2e1f8	8034	ok	usb::BnUsbHostNotifier::detach
+0x2e200	8043	ok	android::BnInterface<usb::IUsbHostNotifier>::onAsBinder
+0x2e204	8050	ok	android::BnInterface<usb::IUsbHostNotifier>::getInterfaceDescriptor
+0x2e208	8057	ok	android::BnInterface<usb::IUsbHostNotifier>::getInterfaceDescriptor
+0x2e20e	8066	ok	android::BpInterface<usb::IUsbHostNotifier>::onAsBinder
+0x2e212	8073	ok	usb::BpUsbHostNotifier::onEvent
+0x2e28e	8093	ok	usb::BpUsbHostNotifier::attach
+0x2e2fc	8112	ok	usb::BpUsbHostNotifier::detach
+0x2e36a	8131	ok	FUN_0002e36a
+0x2e398	8147	ok	android::BnInterface<usb::IUsbHostNotifier>::queryLocalInterface
+0x2e3f0	8181	ok	android::BnInterface<usb::IUsbHostNotifier>::queryLocalInterface
+0x2e3f8	8190	ok	usb::IUsbHostNotifier::IUsbHostNotifier
+0x2e414	8205	ok	usb::IUsbHostNotifier::IUsbHostNotifier
+0x2e490	8214	ok	usb::IUsbHostNotifier::~IUsbHostNotifier
+0x2e50c	8227	ok	android::BpInterface<usb::IUsbHostNotifier>::~BpInterface
+0x2e514	8243	ok	android::BpInterface<usb::IUsbHostNotifier>::~BpInterface
+0x2e51c	8255	ok	android::BpInterface<usb::IUsbHostNotifier>::~BpInterface
+0x2e52c	8263	ok	android::BpInterface<usb::IUsbHostNotifier>::~BpInterface
+0x2e532	8271	ok	android::BpInterface<usb::IUsbHostNotifier>::~BpInterface
+0x2e546	8280	ok	android::BpInterface<usb::IUsbHostNotifier>::~BpInterface
+0x2e556	8288	ok	android::BpInterface<usb::IUsbHostNotifier>::~BpInterface
+0x2e55c	8296	ok	usb::IUsbHostNotifier::~IUsbHostNotifier
+0x2e564	8305	ok	usb::IUsbHostNotifier::~IUsbHostNotifier
+0x2e576	8312	ok	usb::IUsbHostNotifier::~IUsbHostNotifier
+0x2e58a	8320	ok	usb::IUsbHostNotifier::~IUsbHostNotifier
+0x2e59c	8327	ok	android::BnInterface<usb::IUsbHostNotifier>::BnInterface
+0x2e5d8	8345	ok	android::BnInterface<usb::IUsbHostNotifier>::BnInterface
+0x2e69c	8357	ok	android::BnInterface<usb::IUsbHostNotifier>::~BnInterface
+0x2e6a4	8373	ok	android::BnInterface<usb::IUsbHostNotifier>::~BnInterface
+0x2e6ac	8385	ok	android::BnInterface<usb::IUsbHostNotifier>::~BnInterface
+0x2e6bc	8393	ok	android::BnInterface<usb::IUsbHostNotifier>::~BnInterface
+0x2e6c2	8401	ok	android::BnInterface<usb::IUsbHostNotifier>::~BnInterface
+0x2e6d6	8410	ok	android::BnInterface<usb::IUsbHostNotifier>::~BnInterface
+0x2e6e6	8418	ok	android::BnInterface<usb::IUsbHostNotifier>::~BnInterface
+0x2e6ec	8426	ok	android::BpInterface<usb::IUsbHostNotifier>::BpInterface
+0x2e72c	8444	ok	usb::BpUsbHostNotifier::BpUsbHostNotifier
+0x2e780	8457	ok	usb::BpUsbHostNotifier::BpUsbHostNotifier
+0x2e7a0	8474	ok	android::BpInterface<usb::IUsbHostNotifier>::BpInterface
+0x2e7f4	8485	ok	usb::IUsbHostNotifier::asInterface
+0x2e8bc	8520	ok	usb::BnUsbHostNotifier::BnUsbHostNotifier
+0x2e958	8543	ok	usb::BnUsbHostNotifier::BnUsbHostNotifier
+0x2e9c0	8568	ok	usb::BnUsbHostNotifier::onTransact
+0x2ea8c	8615	ok	usb::BnUsbHostNotifier::onTransact
+0x2eb04	8624	ok	usb::BnUsbHostNotifier::~BnUsbHostNotifier
+0x2eb0c	8637	ok	usb::BnUsbHostNotifier::~BnUsbHostNotifier
+0x2eb12	8644	ok	usb::BnUsbHostNotifier::~BnUsbHostNotifier
+0x2eb22	8651	ok	usb::BnUsbHostNotifier::~BnUsbHostNotifier
+0x2eb36	8659	ok	usb::BnUsbHostNotifier::~BnUsbHostNotifier
+0x2eb3c	8666	ok	usb::BnUsbHostNotifier::~BnUsbHostNotifier
+0x2eb4c	8673	ok	usb::BnUsbHostNotifier::~BnUsbHostNotifier
+0x2ebbc	8689	ok	usb::BpUsbHostNotifier::~BpUsbHostNotifier
+0x2ebc4	8701	ok	usb::BpUsbHostNotifier::~BpUsbHostNotifier
+0x2ebca	8708	ok	usb::BpUsbHostNotifier::~BpUsbHostNotifier
+0x2ebda	8715	ok	usb::BpUsbHostNotifier::~BpUsbHostNotifier
+0x2ebee	8723	ok	usb::BpUsbHostNotifier::~BpUsbHostNotifier
+0x2ebf4	8730	ok	usb::BpUsbHostNotifier::~BpUsbHostNotifier
+0x2ec04	8737	ok	usb::BpUsbHostNotifier::~BpUsbHostNotifier
+0x2ec0c	8752	ok	android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_construct
+0x2ec1e	8767	ok	android::ReferenceMover::move_references<usb::UsbHostNotifierItf>(android::wp<usb::UsbHostNotifierItf>*,android::wp<usb::UsbHostNotifierItf>const*,unsigned_int)::Renamer::operator()
+0x2ec30	8779	ok	android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_copy
+0x2ec5a	8806	ok	android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_destroy
+0x2ec78	8823	ok	android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::~SortedVector
+0x2eca0	8834	ok	android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::~SortedVector
+0x2ecb4	8844	ok	usb::UsbHostNotifierProxy::size
+0x2ecd4	8851	ok	android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_splat
+0x2ecf6	8874	ok	android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_compare
+0x2ed14	8902	ok	usb::UsbHostNotifierProxy::addNotifier
+0x2ed42	8914	ok	usb::UsbHostNotifierProxy::removeNotifier
+0x2ed70	8926	ok	usb::UsbHostNotifierProxy::UsbHostNotifierProxy
+0x2edc4	8943	ok	usb::UsbHostNotifierProxy::UsbHostNotifierProxy
+0x2eeb4	8956	ok	usb::UsbHostNotifierProxy::~UsbHostNotifierProxy
+0x2eebc	8972	ok	usb::UsbHostNotifierProxy::~UsbHostNotifierProxy
+0x2eece	8979	ok	usb::UsbHostNotifierProxy::~UsbHostNotifierProxy
+0x2eee0	8986	ok	usb::UsbHostNotifierProxy::~UsbHostNotifierProxy
+0x2eef4	8995	ok	usb::UsbHostNotifierProxy::~UsbHostNotifierProxy
+0x2ef06	9002	ok	usb::UsbHostNotifierProxy::~UsbHostNotifierProxy
+0x2ef18	9009	ok	usb::UsbHostNotifierProxy::~UsbHostNotifierProxy
+0x2ef20	9026	ok	android::wp<usb::UsbHostNotifierItf>::promote
+0x2ef4a	9041	ok	usb::UsbHostNotifierProxy::onEvent
+0x2efb0	9067	ok	usb::UsbHostNotifierProxy::onEvent
+0x2efc2	9075	ok	usb::UsbHostNotifierProxy::attach
+0x2f024	9101	ok	usb::UsbHostNotifierProxy::attach
+0x2f036	9108	ok	usb::UsbHostNotifierProxy::detach
+0x2f098	9134	ok	usb::UsbHostNotifierProxy::detach
+0x2f0ac	9141	ok	android::ReferenceMover::move_references<usb::UsbHostNotifierItf>
+0x2f0e0	9157	ok	android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_move_backward
+0x2f0ea	9167	ok	android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_move_forward
+0x2f0f4	9177	ok	usb::UsbHostNotifierWapper::onEvent
+0x2f0fc	9186	ok	usb::UsbHostNotifierWapper::onEvent
+0x2f10e	9194	ok	usb::UsbHostNotifierWapper::attach
+0x2f116	9203	ok	usb::UsbHostNotifierWapper::attach
+0x2f128	9210	ok	usb::UsbHostNotifierWapper::detach
+0x2f130	9219	ok	usb::UsbHostNotifierWapper::detach
+0x2f142	9226	ok	android::sp<usb::IUsbHostNotifier>::~sp
+0x2f1d8	9239	ok	usb::UsbHostNotifierWapper::~UsbHostNotifierWapper
+0x2f1e0	9255	ok	usb::UsbHostNotifierWapper::~UsbHostNotifierWapper
+0x2f1e8	9270	ok	usb::UsbHostNotifierWapper::~UsbHostNotifierWapper
+0x2f1fa	9277	ok	usb::UsbHostNotifierWapper::~UsbHostNotifierWapper
+0x2f20c	9284	ok	usb::UsbHostNotifierWapper::~UsbHostNotifierWapper
+0x2f220	9293	ok	usb::UsbHostNotifierWapper::~UsbHostNotifierWapper
+0x2f232	9300	ok	usb::UsbHostNotifierWapper::~UsbHostNotifierWapper
+0x2f360	9307	ok	usb::UsbHostNotifierWapper::UsbHostNotifierWapper
+0x2f36a	9344	ok	usb::UsbHostNotifierWapper::UsbHostNotifierWapper
+0x2f374	9380	ok	usb::IUsbDeviceNotifier::getInterfaceDescriptor
+0x2f390	9386	ok	usb::BnUsbDeviceNotifier::onEvent
+0x2f398	9395	ok	usb::BnUsbDeviceNotifier::attach
+0x2f3a0	9404	ok	usb::BnUsbDeviceNotifier::detach
+0x2f3a8	9413	ok	android::BnInterface<usb::IUsbDeviceNotifier>::onAsBinder
+0x2f3ac	9421	ok	android::BnInterface<usb::IUsbDeviceNotifier>::getInterfaceDescriptor
+0x2f3b0	9428	ok	android::BnInterface<usb::IUsbDeviceNotifier>::getInterfaceDescriptor
+0x2f3b6	9437	ok	android::BpInterface<usb::IUsbDeviceNotifier>::onAsBinder
+0x2f3ba	9445	ok	usb::BpUsbDeviceNotifier::onEvent
+0x2f436	9465	ok	usb::BpUsbDeviceNotifier::attach
+0x2f4a4	9484	ok	usb::BpUsbDeviceNotifier::detach
+0x2f512	9503	ok	FUN_0002f512
+0x2f540	9519	ok	android::BnInterface<usb::IUsbDeviceNotifier>::queryLocalInterface
+0x2f598	9553	ok	android::BnInterface<usb::IUsbDeviceNotifier>::queryLocalInterface
+0x2f5a0	9562	ok	usb::IUsbDeviceNotifier::IUsbDeviceNotifier
+0x2f5bc	9578	ok	usb::IUsbDeviceNotifier::IUsbDeviceNotifier
+0x2f638	9588	ok	usb::IUsbDeviceNotifier::~IUsbDeviceNotifier
+0x2f6b4	9602	ok	android::BpInterface<usb::IUsbDeviceNotifier>::~BpInterface
+0x2f6bc	9619	ok	android::BpInterface<usb::IUsbDeviceNotifier>::~BpInterface
+0x2f6c4	9632	ok	android::BpInterface<usb::IUsbDeviceNotifier>::~BpInterface
+0x2f6d4	9641	ok	android::BpInterface<usb::IUsbDeviceNotifier>::~BpInterface
+0x2f6da	9650	ok	android::BpInterface<usb::IUsbDeviceNotifier>::~BpInterface
+0x2f6ee	9660	ok	android::BpInterface<usb::IUsbDeviceNotifier>::~BpInterface
+0x2f6fe	9669	ok	android::BpInterface<usb::IUsbDeviceNotifier>::~BpInterface
+0x2f704	9678	ok	usb::IUsbDeviceNotifier::~IUsbDeviceNotifier
+0x2f70c	9688	ok	usb::IUsbDeviceNotifier::~IUsbDeviceNotifier
+0x2f71e	9695	ok	usb::IUsbDeviceNotifier::~IUsbDeviceNotifier
+0x2f732	9704	ok	usb::IUsbDeviceNotifier::~IUsbDeviceNotifier
+0x2f744	9711	ok	android::BnInterface<usb::IUsbDeviceNotifier>::BnInterface
+0x2f780	9729	ok	android::BnInterface<usb::IUsbDeviceNotifier>::BnInterface
+0x2f844	9742	ok	android::BnInterface<usb::IUsbDeviceNotifier>::~BnInterface
+0x2f84c	9759	ok	android::BnInterface<usb::IUsbDeviceNotifier>::~BnInterface
+0x2f854	9772	ok	android::BnInterface<usb::IUsbDeviceNotifier>::~BnInterface
+0x2f864	9781	ok	android::BnInterface<usb::IUsbDeviceNotifier>::~BnInterface
+0x2f86a	9790	ok	android::BnInterface<usb::IUsbDeviceNotifier>::~BnInterface
+0x2f87e	9800	ok	android::BnInterface<usb::IUsbDeviceNotifier>::~BnInterface
+0x2f88e	9809	ok	android::BnInterface<usb::IUsbDeviceNotifier>::~BnInterface
+0x2f894	9818	ok	android::BpInterface<usb::IUsbDeviceNotifier>::BpInterface
+0x2f8d4	9836	ok	usb::BpUsbDeviceNotifier::BpUsbDeviceNotifier
+0x2f928	9849	ok	usb::BpUsbDeviceNotifier::BpUsbDeviceNotifier
+0x2f948	9866	ok	android::BpInterface<usb::IUsbDeviceNotifier>::BpInterface
+0x2f99c	9877	ok	usb::IUsbDeviceNotifier::asInterface
+0x2fa64	9913	ok	android::sp<usb::UsbDeviceNotifierItf>::~sp
+0x2fa80	9926	ok	usb::BnUsbDeviceNotifier::BnUsbDeviceNotifier
+0x2fb1c	9949	ok	usb::BnUsbDeviceNotifier::BnUsbDeviceNotifier
+0x2fb84	9974	ok	usb::BnUsbDeviceNotifier::onTransact
+0x2fc80	10025	ok	usb::BnUsbDeviceNotifier::onTransact
+0x2fcf8	10034	ok	usb::BnUsbDeviceNotifier::~BnUsbDeviceNotifier
+0x2fd00	10048	ok	usb::BnUsbDeviceNotifier::~BnUsbDeviceNotifier
+0x2fd06	10055	ok	usb::BnUsbDeviceNotifier::~BnUsbDeviceNotifier
+0x2fd16	10062	ok	usb::BnUsbDeviceNotifier::~BnUsbDeviceNotifier
+0x2fd2a	10071	ok	usb::BnUsbDeviceNotifier::~BnUsbDeviceNotifier
+0x2fd30	10078	ok	usb::BnUsbDeviceNotifier::~BnUsbDeviceNotifier
+0x2fd40	10085	ok	usb::BnUsbDeviceNotifier::~BnUsbDeviceNotifier
+0x2fdb0	10102	ok	usb::BpUsbDeviceNotifier::~BpUsbDeviceNotifier
+0x2fdb8	10115	ok	usb::BpUsbDeviceNotifier::~BpUsbDeviceNotifier
+0x2fdbe	10122	ok	usb::BpUsbDeviceNotifier::~BpUsbDeviceNotifier
+0x2fdce	10129	ok	usb::BpUsbDeviceNotifier::~BpUsbDeviceNotifier
+0x2fde2	10138	ok	usb::BpUsbDeviceNotifier::~BpUsbDeviceNotifier
+0x2fde8	10145	ok	usb::BpUsbDeviceNotifier::~BpUsbDeviceNotifier
+0x2fdf8	10152	ok	usb::BpUsbDeviceNotifier::~BpUsbDeviceNotifier
+0x2fe00	10168	ok	android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_construct
+0x2fe12	10183	ok	android::ReferenceMover::move_references<usb::UsbDeviceNotifierItf>(android::wp<usb::UsbDeviceNotifierItf>*,android::wp<usb::UsbDeviceNotifierItf>const*,unsigned_int)::Renamer::operator()
+0x2fe24	10195	ok	android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_copy
+0x2fe4e	10222	ok	android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_destroy
+0x2fe6c	10239	ok	android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::~SortedVector
+0x2fe94	10250	ok	android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::~SortedVector
+0x2fea8	10260	ok	usb::UsbDeviceNotifierProxy::size
+0x2fec8	10267	ok	android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_splat
+0x2feea	10290	ok	android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_compare
+0x2ff08	10318	ok	usb::UsbDeviceNotifierProxy::addNotifier
+0x2ff36	10330	ok	usb::UsbDeviceNotifierProxy::removeNotifier
+0x2ff64	10342	ok	usb::UsbDeviceNotifierProxy::UsbDeviceNotifierProxy
+0x2ffb8	10359	ok	usb::UsbDeviceNotifierProxy::UsbDeviceNotifierProxy
+0x300a8	10372	ok	usb::UsbDeviceNotifierProxy::~UsbDeviceNotifierProxy
+0x300b0	10388	ok	usb::UsbDeviceNotifierProxy::~UsbDeviceNotifierProxy
+0x300c2	10395	ok	usb::UsbDeviceNotifierProxy::~UsbDeviceNotifierProxy
+0x300d4	10402	ok	usb::UsbDeviceNotifierProxy::~UsbDeviceNotifierProxy
+0x300e8	10411	ok	usb::UsbDeviceNotifierProxy::~UsbDeviceNotifierProxy
+0x300fa	10418	ok	usb::UsbDeviceNotifierProxy::~UsbDeviceNotifierProxy
+0x3010c	10425	ok	usb::UsbDeviceNotifierProxy::~UsbDeviceNotifierProxy
+0x30114	10442	ok	android::wp<usb::UsbDeviceNotifierItf>::promote
+0x3013e	10457	ok	usb::UsbDeviceNotifierProxy::onEvent
+0x301a4	10483	ok	usb::UsbDeviceNotifierProxy::onEvent
+0x301b6	10491	ok	usb::UsbDeviceNotifierProxy::attach
+0x30218	10517	ok	usb::UsbDeviceNotifierProxy::attach
+0x3022a	10524	ok	usb::UsbDeviceNotifierProxy::detach
+0x3028c	10550	ok	usb::UsbDeviceNotifierProxy::detach
+0x302a0	10557	ok	android::ReferenceMover::move_references<usb::UsbDeviceNotifierItf>
+0x302d4	10573	ok	android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_move_backward
+0x302de	10583	ok	android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_move_forward
+0x302e8	10593	ok	usb::UsbDeviceNotifierWapper::onEvent
+0x302f0	10602	ok	usb::UsbDeviceNotifierWapper::onEvent
+0x30302	10610	ok	usb::UsbDeviceNotifierWapper::attach
+0x3030a	10619	ok	usb::UsbDeviceNotifierWapper::attach
+0x3031c	10626	ok	usb::UsbDeviceNotifierWapper::detach
+0x30324	10635	ok	usb::UsbDeviceNotifierWapper::detach
+0x30336	10642	ok	android::sp<usb::IUsbDeviceNotifier>::~sp
+0x303cc	10655	ok	usb::UsbDeviceNotifierWapper::~UsbDeviceNotifierWapper
+0x303d4	10671	ok	usb::UsbDeviceNotifierWapper::~UsbDeviceNotifierWapper
+0x303dc	10686	ok	usb::UsbDeviceNotifierWapper::~UsbDeviceNotifierWapper
+0x303ee	10694	ok	usb::UsbDeviceNotifierWapper::~UsbDeviceNotifierWapper
+0x30400	10702	ok	usb::UsbDeviceNotifierWapper::~UsbDeviceNotifierWapper
+0x30414	10711	ok	usb::UsbDeviceNotifierWapper::~UsbDeviceNotifierWapper
+0x30426	10719	ok	usb::UsbDeviceNotifierWapper::~UsbDeviceNotifierWapper
+0x30554	10727	ok	usb::UsbDeviceNotifierWapper::UsbDeviceNotifierWapper
+0x3055e	10764	ok	usb::UsbDeviceNotifierWapper::UsbDeviceNotifierWapper
+0x30568	10800	ok	_DT_FINI
+0x49004		external	<EXTERNAL>::android::RefBase::incStrong
+0x49008		external	<EXTERNAL>::android::String8::~String8
+0x4900c		external	libbinder.so::android::IPCThreadState::self
+0x49010		external	<EXTERNAL>::strzcmp16
+0x49014		external	libbinder.so::android::Parcel::writeInterfaceToken
+0x49018		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x4901c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x49020		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x49024		external	libbinder.so::android::IBinder::queryLocalInterface
+0x49028		external	libbinder.so::android::Parcel::writeInt32
+0x49030		external	<EXTERNAL>::android::RefBase::createWeak
+0x49034		external	libbinder.so::android::Parcel::~Parcel
+0x49038		external	libbinder.so::android::BpRefBase::onLastStrongRef
+0x4903c		external	<EXTERNAL>::android::String8::String8
+0x49040		external	<EXTERNAL>::android::RefBase::weakref_type::attemptIncStrong
+0x49044		external	<EXTERNAL>::__gmon_start__
+0x49048		external	libbinder.so::android::Parcel::readCString
+0x4904c		external	<EXTERNAL>::android::String8::append
+0x49050		external	libbinder.so::android::BBinder::localBinder
+0x49054		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x4905c		external	libbinder.so::android::BBinder::findObject
+0x49060		external	libbinder.so::android::IInterface::~IInterface
+0x49064		external	<EXTERNAL>::__assert_fail
+0x49068		external	libbinder.so::android::BBinder::detachObject
+0x4906c		external	libbinder.so::android::IBinder::remoteBinder
+0x49070		external	libbinder.so::android::BBinder::unlinkToDeath
+0x49074		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x49078		external	libbinder.so::android::BBinder::pingBinder
+0x4907c		external	<EXTERNAL>::__cxa_pure_virtual
+0x49080		external	<EXTERNAL>::__aeabi_atexit
+0x49084		external	libbinder.so::android::Parcel::writeStrongBinder
+0x49088		external	libbinder.so::android::Parcel::read
+0x4908c		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x49090		external	<EXTERNAL>::write
+0x49094		external	libbinder.so::android::IPCThreadState::getCallingPid
+0x49098		external	libbinder.so::android::BBinder::BBinder
+0x4909c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x490a4		external	<EXTERNAL>::__android_log_print
+0x490a8		external	libbinder.so::android::Parcel::readInt32
+0x490ac		external	<EXTERNAL>::__gxx_personality_v0
+0x490b0		external	<EXTERNAL>::pthread_mutex_unlock
+0x490b4		external	<EXTERNAL>::android::String16::~String16
+0x490b8		external	libbinder.so::android::BBinder::transact
+0x490bc		external	<EXTERNAL>::pthread_mutex_lock
+0x490c0		external	<EXTERNAL>::__android_log_assert
+0x490c4		external	libbinder.so::android::BpRefBase::onFirstRef
+0x490c8		external	libbinder.so::android::Parcel::write
+0x490cc		external	libbinder.so::android::IInterface::IInterface
+0x490d0		external	libbinder.so::android::IPCThreadState::getCallingUid
+0x490d4		external	libbinder.so::android::BBinder::linkToDeath
+0x490d8		external	<EXTERNAL>::android::RefBase::decStrong
+0x490dc		external	<EXTERNAL>::android::String16::String16
+0x490e0		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x490e4		external	libbinder.so::android::BBinder::attachObject
+0x490e8		external	<EXTERNAL>::__cxa_end_cleanup
+0x490ec		external	<EXTERNAL>::pthread_mutex_destroy
+0x490f0		external	libbinder.so::android::BpRefBase::BpRefBase
+0x490f4		external	<EXTERNAL>::android::VectorImpl::clear
+0x490f8		external	libbinder.so::android::Parcel::writeCString
+0x490fc		external	<EXTERNAL>::pthread_mutex_init
+0x49100		external	libbinder.so::android::Parcel::readExceptionCode
+0x49104		external	<EXTERNAL>::android::RefBase::~RefBase
+0x49108		external	libbinder.so::android::BBinder::getInterfaceDescriptor
+0x4910c		external	libbinder.so::android::Parcel::Parcel
+0x49118		external	libbinder.so::android::IBinder::localBinder
+0x4911c		external	<EXTERNAL>::android::RefBase::RefBase
+0x49120		external	libbinder.so::android::Parcel::readStrongBinder
+0x49124		external	libbinder.so::android::Parcel::readString8
+0x49128		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x4912c		external	libbinder.so::android::BBinder::~BBinder
+0x49130		external	<EXTERNAL>::memmove
+0x49134		external	libbinder.so::android::BpRefBase::onIncStrongAttempted
+0x49138		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x4913c		external	libbinder.so::android::BBinder::isBinderAlive
+0x49140		external	libbinder.so::android::BpRefBase::onLastStrongRef
+0x49144		external	libbinder.so::android::BpRefBase::onIncStrongAttempted
+0x49148		external	libbinder.so::android::BpRefBase::~BpRefBase
+0x4914c		external	<EXTERNAL>::android::RefBase::renameRefId
+0x49150		external	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x49154		external	<EXTERNAL>::android::RefBase::weakref_type::incWeak
+0x49158		external	libbinder.so::android::Parcel::checkInterface
+0x4915c		external	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x49160		external	libbinder.so::android::BBinder::dump
+0x49164		external	libbinder.so::android::Parcel::writeString8
+0x49168		external	libbinder.so::android::IBinder::checkSubclass
+0x4916c		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x49170		external	libbinder.so::android::BBinder::onTransact
+0x49174		external	<EXTERNAL>::snprintf
+0x49178		external	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x4917c		external	libbinder.so::android::BpRefBase::onFirstRef
+0x49180		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x49184		external	<EXTERNAL>::operator.delete
+0x49188		external	<EXTERNAL>::android::SortedVectorImpl::remove
+0x4918c		external	<EXTERNAL>::android::RefBase::renameRefId
+0x49190		external	<EXTERNAL>::operator.new
+0x49194		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x491a0		external	<EXTERNAL>::android::RefBase::renameRefs
+0x491a4		external	<EXTERNAL>::__cxa_finalize

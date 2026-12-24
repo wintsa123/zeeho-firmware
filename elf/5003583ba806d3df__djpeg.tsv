@@ -1,0 +1,111 @@
+address	line	status	symbol
+0x10be8	1	ok	_DT_INIT
+0x10c08	8	ok	<EXTERNAL>::raise
+0x10c14	17	ok	<EXTERNAL>::jpeg_stdio_src
+0x10c20	24	ok	<EXTERNAL>::jpeg_skip_scanlines
+0x10c2c	31	ok	<EXTERNAL>::fopen
+0x10c38	40	ok	<EXTERNAL>::fflush
+0x10c44	49	ok	<EXTERNAL>::free
+0x10c50	56	ok	<EXTERNAL>::ferror
+0x10c5c	65	ok	<EXTERNAL>::jpeg_add_quant_table
+0x10c68	72	ok	<EXTERNAL>::memcpy
+0x10c74	81	ok	<EXTERNAL>::jpeg_start_decompress
+0x10c80	88	ok	<EXTERNAL>::realloc
+0x10c90	97	ok	<EXTERNAL>::fwrite
+0x10c9c	106	ok	<EXTERNAL>::fread
+0x10ca8	115	ok	<EXTERNAL>::jpeg_std_error
+0x10cb4	122	ok	<EXTERNAL>::jpeg_destroy_decompress
+0x10cc0	129	ok	<EXTERNAL>::__libc_start_main
+0x10ccc	136	ok	<EXTERNAL>::jpeg_calc_output_dimensions
+0x10cd8	143	ok	<EXTERNAL>::__ctype_tolower_loc
+0x10cf0	152	ok	<EXTERNAL>::__ctype_b_loc
+0x10cfc	161	ok	<EXTERNAL>::exit
+0x10d08	168	ok	<EXTERNAL>::jpeg_set_marker_processor
+0x10d14	175	ok	<EXTERNAL>::fprintf
+0x10d20	184	ok	<EXTERNAL>::jpeg_mem_src
+0x10d2c	191	ok	<EXTERNAL>::ungetc
+0x10d38	200	ok	<EXTERNAL>::jpeg_quality_scaling
+0x10d44	207	ok	<EXTERNAL>::__isoc99_sscanf
+0x10d60	214	ok	<EXTERNAL>::fclose
+0x10d6c	223	ok	<EXTERNAL>::jpeg_finish_decompress
+0x10d78	230	ok	<EXTERNAL>::jpeg_crop_scanline
+0x10d84	237	ok	<EXTERNAL>::fputc
+0x10d90	246	ok	<EXTERNAL>::putc
+0x10d9c	255	ok	<EXTERNAL>::jpeg_read_header
+0x10da8	262	ok	<EXTERNAL>::jpeg_CreateDecompress
+0x10db4	269	ok	<EXTERNAL>::abort
+0x10dc0	276	ok	<EXTERNAL>::getc
+0x10dcc	285	ok	<EXTERNAL>::jpeg_read_scanlines
+0x112b4	292	ok	entry
+0x112e4	304	ok	FUN_000112e4
+0x11308	311	ok	FUN_00011308
+0x1132c	317	ok	FUN_0001132c
+0x11358	323	ok	_FINI_0
+0x11370	333	ok	_INIT_0
+0x11374	339	ok	FUN_00011374
+0x113f0	377	ok	FUN_000113f0
+0x113fc	383	ok	FUN_000113fc
+0x11408	389	ok	FUN_00011408
+0x1164c	428	ok	FUN_0001164c
+0x11cd0	725	ok	FUN_00011cd0
+0x11e68	848	ok	FUN_00011e68
+0x11f08	889	ok	FUN_00011f08
+0x11fc4	938	ok	FUN_00011fc4
+0x12228	1072	ok	FUN_00012228
+0x122d4	1117	ok	FUN_000122d4
+0x12354	1164	ok	FUN_00012354
+0x12470	1218	ok	FUN_00012470
+0x126c8	1322	ok	FUN_000126c8
+0x128e8	1364	ok	FUN_000128e8
+0x12a0c	1474	ok	FUN_00012a0c
+0x12df0	1644	ok	FUN_00012df0
+0x12ff0	1682	ok	FUN_00012ff0
+0x13074	1701	ok	FUN_00013074
+0x13124	1748	ok	FUN_00013124
+0x1367c	2189	ok	FUN_0001367c
+0x13780	2284	ok	FUN_00013780
+0x13954	2402	ok	FUN_00013954
+0x13c44	2606	ok	FUN_00013c44
+0x1407c	2687	ok	FUN_0001407c
+0x14204	2739	ok	FUN_00014204
+0x14260	2762	ok	FUN_00014260
+0x1451c	2811	ok	FUN_0001451c
+0x14560	2828	ok	_DT_FINI
+0x27004		external	<EXTERNAL>::__gmon_start__
+0x2700c		external	<EXTERNAL>::jpeg_calc_output_dimensions
+0x27010		external	<EXTERNAL>::fflush
+0x27014		external	<EXTERNAL>::fopen
+0x27018		external	<EXTERNAL>::jpeg_quality_scaling
+0x2701c		external	<EXTERNAL>::jpeg_finish_decompress
+0x27020		external	<EXTERNAL>::getc
+0x27024		external	<EXTERNAL>::free
+0x27028		external	<EXTERNAL>::ferror
+0x2702c		external	<EXTERNAL>::realloc
+0x27030		external	<EXTERNAL>::__libc_start_main
+0x27034		external	<EXTERNAL>::jpeg_skip_scanlines
+0x27038		external	<EXTERNAL>::fprintf
+0x2703c		external	<EXTERNAL>::fread
+0x27040		external	<EXTERNAL>::jpeg_destroy_decompress
+0x27044		external	<EXTERNAL>::__ctype_tolower_loc
+0x27048		external	<EXTERNAL>::__isoc99_sscanf
+0x2704c		external	<EXTERNAL>::abort
+0x27050		external	<EXTERNAL>::jpeg_set_marker_processor
+0x27054		external	<EXTERNAL>::jpeg_stdio_src
+0x27058		external	<EXTERNAL>::jpeg_std_error
+0x2705c		external	<EXTERNAL>::jpeg_start_decompress
+0x27060		external	<EXTERNAL>::jpeg_read_scanlines
+0x27064		external	<EXTERNAL>::exit
+0x27068		external	<EXTERNAL>::memset
+0x2706c		external	<EXTERNAL>::putc
+0x27070		external	<EXTERNAL>::memcpy
+0x27074		external	<EXTERNAL>::jpeg_mem_src
+0x27078		external	<EXTERNAL>::raise
+0x2707c		external	<EXTERNAL>::jpeg_CreateDecompress
+0x27080		external	<EXTERNAL>::ungetc
+0x27084		external	<EXTERNAL>::fputc
+0x27088		external	<EXTERNAL>::fclose
+0x2708c		external	<EXTERNAL>::__ctype_b_loc
+0x27090		external	<EXTERNAL>::jpeg_crop_scanline
+0x27094		external	<EXTERNAL>::jpeg_read_header
+0x27098		external	<EXTERNAL>::jpeg_add_quant_table
+0x2709c		external	<EXTERNAL>::fwrite

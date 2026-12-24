@@ -1,0 +1,105 @@
+address	line	status	symbol
+0x10d24	1	ok	_DT_INIT
+0x10d44	8	ok	<EXTERNAL>::dfb_layer_id
+0x10d50	15	ok	<EXTERNAL>::abort
+0x10d5c	22	ok	<EXTERNAL>::__libc_start_main
+0x10d68	29	ok	<EXTERNAL>::dfb_surface_dump_buffer
+0x10d74	36	ok	<EXTERNAL>::dfb_layers_enumerate
+0x10d80	43	ok	<EXTERNAL>::dfb_surface_pools_enumerate
+0x10d8c	50	ok	<EXTERNAL>::putchar
+0x10da8	59	ok	<EXTERNAL>::fusion_ref_stat
+0x10db4	66	ok	<EXTERNAL>::dfb_wm_enum_windows
+0x10dc0	73	ok	<EXTERNAL>::dfb_layer_get_level
+0x10dcc	80	ok	<EXTERNAL>::dfb_layer_region_get_surface
+0x10dd8	87	ok	<EXTERNAL>::dfb_windowstack_lock
+0x10de4	94	ok	<EXTERNAL>::DirectFBCreate
+0x10df0	101	ok	<EXTERNAL>::dfb_core_enum_surfaces
+0x10dfc	108	ok	<EXTERNAL>::fflush
+0x10e08	117	ok	<EXTERNAL>::DirectFBError
+0x10e14	124	ok	<EXTERNAL>::fusion_ref_down
+0x10e20	131	ok	<EXTERNAL>::direct_thread_sleep
+0x10e2c	138	ok	<EXTERNAL>::printf
+0x10e38	147	ok	<EXTERNAL>::raise
+0x10e44	156	ok	<EXTERNAL>::dfb_layer_context_get_primary_region
+0x10e50	163	ok	<EXTERNAL>::direct_clock_get_millis
+0x10e5c	170	ok	<EXTERNAL>::__monstartup
+0x10e68	177	ok	<EXTERNAL>::dfb_core_enum_layer_contexts
+0x10e74	184	ok	<EXTERNAL>::setvbuf
+0x10e80	193	ok	<EXTERNAL>::CoreLayer_GetPrimaryContext
+0x10e8c	200	ok	<EXTERNAL>::fprintf
+0x10e98	209	ok	<EXTERNAL>::malloc
+0x10eb4	218	ok	<EXTERNAL>::dfb_layer_context_windowstack
+0x10ec0	225	ok	<EXTERNAL>::dfb_surface_pool_enumerate
+0x10ecc	232	ok	<EXTERNAL>::puts
+0x10ed8	241	ok	<EXTERNAL>::putc
+0x10ee4	250	ok	<EXTERNAL>::snprintf
+0x10ef0	259	ok	<EXTERNAL>::DirectFBInit
+0x10efc	266	ok	<EXTERNAL>::strcmp
+0x10f08	275	ok	<EXTERNAL>::dfb_windowstack_unlock
+0x10f14	282	ok	<EXTERNAL>::__gnu_mcount_nc
+0x10f20	289	ok	<EXTERNAL>::fputs
+0x10f30	298	ok	FUN_00010f30
+0x1128c	450	ok	_INIT_1
+0x1129c	456	ok	entry
+0x112e4	468	ok	__gmon_start__
+0x11324	480	ok	FUN_00011324
+0x11348	492	ok	FUN_00011348
+0x1136c	498	ok	FUN_0001136c
+0x11398	504	ok	_FINI_0
+0x113b0	514	ok	_INIT_0
+0x11560	520	ok	FUN_00011560
+0x11744	544	ok	FUN_00011744
+0x11964	638	ok	FUN_00011964
+0x119be	676	ok	FUN_000119be
+0x11a0e	701	ok	FUN_00011a0e
+0x11c74	789	ok	FUN_00011c74
+0x11ed0	907	ok	FUN_00011ed0
+0x1212c	933	ok	FUN_0001212c
+0x12148	944	ok	FUN_00012148
+0x1214e	993	ok	FUN_0001214e
+0x123dc	1038	ok	FUN_000123dc
+0x123f8	1049	ok	FUN_000123f8
+0x124a4	1084	ok	FUN_000124a4
+0x125b8	1180	ok	FUN_000125b8
+0x12618	1197	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::_mcleanup
+0x2500c		external	<EXTERNAL>::direct_thread_sleep
+0x25010		external	<EXTERNAL>::malloc
+0x25014		external	<EXTERNAL>::fusion_ref_down
+0x25018		external	<EXTERNAL>::fputs
+0x2501c		external	<EXTERNAL>::dfb_layer_get_level
+0x25020		external	<EXTERNAL>::fflush
+0x25024		external	<EXTERNAL>::dfb_surface_pool_enumerate
+0x25028		external	<EXTERNAL>::printf
+0x2502c		external	<EXTERNAL>::dfb_core_enum_layer_contexts
+0x25030		external	<EXTERNAL>::setvbuf
+0x25034		external	<EXTERNAL>::direct_clock_get_millis
+0x25038		external	<EXTERNAL>::dfb_layer_id
+0x2503c		external	<EXTERNAL>::__libc_start_main
+0x25040		external	<EXTERNAL>::dfb_layer_region_get_surface
+0x25044		external	<EXTERNAL>::__monstartup
+0x25048		external	<EXTERNAL>::fprintf
+0x2504c		external	<EXTERNAL>::abort
+0x25050		external	<EXTERNAL>::dfb_layers_enumerate
+0x25054		external	<EXTERNAL>::dfb_surface_pools_enumerate
+0x25058		external	<EXTERNAL>::putchar
+0x2505c		external	<EXTERNAL>::dfb_windowstack_unlock
+0x25060		external	<EXTERNAL>::__cxa_atexit
+0x25064		external	<EXTERNAL>::DirectFBCreate
+0x25068		external	<EXTERNAL>::putc
+0x2506c		external	<EXTERNAL>::dfb_surface_dump_buffer
+0x25070		external	<EXTERNAL>::CoreLayer_GetPrimaryContext
+0x25074		external	<EXTERNAL>::dfb_layer_context_windowstack
+0x25078		external	<EXTERNAL>::raise
+0x2507c		external	<EXTERNAL>::dfb_wm_enum_windows
+0x25080		external	<EXTERNAL>::dfb_core_enum_surfaces
+0x25084		external	<EXTERNAL>::fputc
+0x25088		external	<EXTERNAL>::DirectFBError
+0x2508c		external	<EXTERNAL>::strcmp
+0x25090		external	<EXTERNAL>::dfb_windowstack_lock
+0x25094		external	<EXTERNAL>::dfb_layer_context_get_primary_region
+0x25098		external	<EXTERNAL>::fusion_ref_stat
+0x2509c		external	<EXTERNAL>::snprintf
+0x250a0		external	<EXTERNAL>::puts
+0x250a4		external	<EXTERNAL>::__gnu_mcount_nc
+0x250a8		external	<EXTERNAL>::DirectFBInit

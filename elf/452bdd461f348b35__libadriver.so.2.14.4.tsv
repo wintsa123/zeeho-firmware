@@ -1,0 +1,594 @@
+address	line	status	symbol
+0x17e28	1	ok	_DT_INIT
+0x17e48	8	ok	<EXTERNAL>::open
+0x17e54	17	ok	AudioFile_Read
+0x17e60	24	ok	AudioAutoDump::resume
+0x17e6c	31	ok	PerformanceChecker::PerformanceChecker
+0x17e88	41	ok	<EXTERNAL>::strerror
+0x17e94	50	ok	AudioAutoDump::_findDumpInfo
+0x17ea0	57	ok	SpHandsfree::~SpHandsfree
+0x17eac	64	ok	<EXTERNAL>::powf
+0x17eb8	73	ok	<EXTERNAL>::mmap
+0x17ec4	82	ok	AudioFile_Open
+0x17ed0	89	ok	<EXTERNAL>::operator.new[]
+0x17edc	98	ok	AUDIF_HW_Init
+0x17ee8	105	ok	AUDTrkMgr_Track_Destroy
+0x17ef4	112	ok	asGetBitDepth
+0x17f00	119	ok	AudioAutoDump::_clearDumpInfoList
+0x17f0c	126	ok	AudioGetSysTimeMs
+0x17f18	133	ok	AudioAutoDump::~AudioAutoDump
+0x17f24	140	ok	<EXTERNAL>::operator.delete[]
+0x17f30	147	ok	AUDTrkMgr_Track_Create
+0x17f3c	154	ok	SpSnd::SpSnd
+0x17f48	161	ok	<EXTERNAL>::clock_gettime
+0x17f54	170	ok	AUDIF_SoundEffectCmd
+0x17f60	177	ok	AUDIF_Set_DumpPtr
+0x17f6c	184	ok	<EXTERNAL>::pthread_attr_setschedpolicy
+0x17f84	193	ok	plf_mem_init
+0x17f90	200	ok	AudioAutoDump::write
+0x17f9c	207	ok	AudioSleep
+0x17fa8	214	ok	SpMediaStream::SpMediaStream
+0x17fb4	221	ok	FS_Write
+0x17fd0	228	ok	plf_mem_alloc
+0x17fdc	235	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x17fe8	242	ok	AUDIF_Free_Bsbuf_Virt
+0x17ff4	249	ok	<EXTERNAL>::vsnprintf
+0x18000	258	ok	ShareMemory::ShareMemory
+0x1800c	265	ok	SpAdcWithAec::~SpAdcWithAec
+0x18018	272	ok	AUDIF_AppCmd
+0x18024	279	ok	SpAdcWithRt::SpAdcWithRt
+0x18030	286	ok	<EXTERNAL>::strncpy
+0x18040	295	ok	<EXTERNAL>::fclose
+0x1804c	304	ok	<EXTERNAL>::fgets
+0x18058	313	ok	<EXTERNAL>::getenv
+0x18064	322	ok	<EXTERNAL>::strchr
+0x18070	331	ok	<EXTERNAL>::putchar
+0x18080	340	ok	AUDIF_Get_Bsbuf_Free
+0x1808c	347	ok	GetFileSize64
+0x18098	354	ok	AUDIF_Get_Bsbuf_Size
+0x180a4	361	ok	AUDIF_GET_MPADDR
+0x180b0	368	ok	AudioAutoDump::suspend
+0x180bc	375	ok	SpAudSysController::convertSource
+0x180c8	382	ok	<EXTERNAL>::calloc
+0x180d8	391	ok	AUDIF_Get_Bsbuf_Used
+0x180e4	398	ok	SpAudSysController::convertChannelIdx
+0x180f0	405	ok	<EXTERNAL>::fopen
+0x1810c	414	ok	<EXTERNAL>::shmat
+0x18118	423	ok	<EXTERNAL>::sched_get_priority_max
+0x18124	432	ok	AudioFile_Seek
+0x18130	439	ok	<EXTERNAL>::operator.delete
+0x1813c	446	ok	<EXTERNAL>::memset
+0x1814c	455	ok	plf_mem_free_virt
+0x18158	462	ok	SpRiscSound::~SpRiscSound
+0x18164	469	ok	<EXTERNAL>::IPC_RegFunc
+0x18170	476	ok	SpMainAudio::~SpMainAudio
+0x1817c	483	ok	AUDIF_CmdProcess
+0x18188	490	ok	SpRiscFifo::~SpRiscFifo
+0x18194	497	ok	SpMediaStream::getBsAvg
+0x181a0	504	ok	AUDIF_GetRiscSoundShareBufferPhys
+0x181ac	511	ok	ShareMemory::data
+0x181b8	518	ok	<EXTERNAL>::fsync
+0x181c4	527	ok	SpRiscFifo::SpRiscFifo
+0x181d0	534	ok	<EXTERNAL>::pthread_attr_setschedparam
+0x181dc	543	ok	AudioAutoDump::_checkTagType
+0x181e8	550	ok	ShareMemory::~ShareMemory
+0x181f4	557	ok	plf_cache_invalidate
+0x18200	564	ok	AUDIF_Clean_Audio_Buf
+0x1820c	571	ok	AUDIF_Set_BarrierPtr
+0x18218	578	ok	<EXTERNAL>::shmdt
+0x18238	587	ok	<EXTERNAL>::__aeabi_atexit
+0x18254	594	ok	_FS_OpenFileHandle
+0x18270	601	ok	SpAudSysController::convertDbToUint32
+0x18280	608	ok	<EXTERNAL>::free
+0x1828c	615	ok	<EXTERNAL>::read
+0x1829c	624	ok	<EXTERNAL>::write
+0x182a8	633	ok	AudioAutoDump::_storeDumpInfoList
+0x182b4	640	ok	<EXTERNAL>::__android_log_print
+0x182c0	647	ok	audioPrint
+0x182cc	655	ok	AUDIF_Get_Bsbuf_Phys
+0x182d8	662	ok	AUDIF_Get_DumpPtr
+0x182e4	669	ok	<EXTERNAL>::__gxx_personality_v0
+0x182f4	676	ok	<EXTERNAL>::pthread_mutex_unlock
+0x18300	685	ok	AudioAutoDump::AudioAutoDump
+0x1830c	693	ok	FS_Fstat
+0x18318	700	ok	AUDIF_MixerCmd
+0x18324	707	ok	<EXTERNAL>::fflush
+0x18340	716	ok	VolumeMapper::convertLinearToDb
+0x1834c	723	ok	AUDIF_AcodecCmd
+0x18358	730	ok	<EXTERNAL>::ioctl
+0x18364	739	ok	<EXTERNAL>::IPC_Init
+0x18370	746	ok	<EXTERNAL>::pthread_mutex_lock
+0x1837c	755	ok	<EXTERNAL>::strlen
+0x18388	764	ok	SpRiscSound::SpRiscSound
+0x18394	771	ok	AUDIF_DpsCmd
+0x183a0	778	ok	plf_mem_noncache_alloc
+0x183ac	785	ok	FS_Seek
+0x183b8	792	ok	AudioFile_Write
+0x183c4	799	ok	<EXTERNAL>::pthread_create
+0x183d0	809	ok	<EXTERNAL>::memcpy
+0x183dc	818	ok	PerformanceChecker::~PerformanceChecker
+0x183e8	825	ok	<EXTERNAL>::feof
+0x183f4	834	ok	<EXTERNAL>::IPC_FunctionCall
+0x18400	841	ok	<EXTERNAL>::pthread_attr_setinheritsched
+0x1840c	850	ok	<EXTERNAL>::strtol
+0x18418	859	ok	<EXTERNAL>::strcpy
+0x18424	868	ok	<EXTERNAL>::__cxa_end_cleanup
+0x18430	875	ok	SpMediaStream::~SpMediaStream
+0x1843c	882	ok	AudioAutoDump::_init
+0x18448	889	ok	FS_Read
+0x18454	896	ok	FS_Open
+0x18460	903	ok	<EXTERNAL>::pthread_mutex_destroy
+0x1846c	912	ok	<EXTERNAL>::printf
+0x18478	921	ok	SpAdcWithRt::~SpAdcWithRt
+0x18484	928	ok	VolumeMapper::~VolumeMapper
+0x18490	935	ok	<EXTERNAL>::pthread_mutex_init
+0x1849c	944	ok	AUDTrkMgr_CmdProcess
+0x184ac	951	ok	<EXTERNAL>::close
+0x184b8	960	ok	<EXTERNAL>::fwrite
+0x184c4	969	ok	SpAdc::SpAdc
+0x184d0	976	ok	SpMainAudio::getBsAvg
+0x184dc	983	ok	ShareMemory::size
+0x184e8	990	ok	AudioFile_Close
+0x184f4	997	ok	_FS_GetFileTempReadBuffer
+0x18500	1004	ok	asGetChannelNumber
+0x1850c	1011	ok	AUDIF_DspInfoCmd
+0x18518	1018	ok	<EXTERNAL>::strdup
+0x18524	1027	ok	SpMainAudio::SpMainAudio
+0x18530	1034	ok	<EXTERNAL>::malloc
+0x1853c	1043	ok	plf_mem_free
+0x18548	1050	ok	SpAudSysController::convertSeat
+0x18564	1057	ok	<EXTERNAL>::pthread_attr_init
+0x18570	1066	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x1857c	1073	ok	<EXTERNAL>::__aeabi_uldivmod
+0x18588	1080	ok	audioLog
+0x18594	1087	ok	<EXTERNAL>::sleep
+0x185b0	1096	ok	VolumeMapper::convertDbToLinear
+0x185cc	1103	ok	AUDIF_Get_BarrierPtr
+0x185d8	1110	ok	AUDIF_VolumeCmd
+0x185e4	1117	ok	SpAudSysController::convertState
+0x185f0	1124	ok	AUDIF_Get_Bsbuf_Base
+0x18610	1131	ok	<EXTERNAL>::puts
+0x1861c	1140	ok	SpAdc::~SpAdc
+0x18628	1147	ok	FS_Close
+0x18634	1154	ok	<EXTERNAL>::shmctl
+0x18640	1163	ok	_FS_CloseFileHandle
+0x1864c	1170	ok	<EXTERNAL>::pthread_attr_destroy
+0x18658	1179	ok	<EXTERNAL>::lseek
+0x18664	1188	ok	<EXTERNAL>::munmap
+0x18670	1197	ok	<EXTERNAL>::__fxstat
+0x1867c	1206	ok	AudioAutoDump::_deinit
+0x18688	1213	ok	SpHandsfree::SpHandsfree
+0x18694	1220	ok	SpMainAudio::updateShareBuffer
+0x186b0	1227	ok	plf_mem_phys2virt
+0x186bc	1234	ok	AudioAutoDump::_updateDumpConfigFile
+0x186d8	1241	ok	<EXTERNAL>::snprintf
+0x186e4	1250	ok	<EXTERNAL>::strncmp
+0x186f0	1259	ok	regs0_init
+0x186fc	1266	ok	AUDIF_GetRiscSoundShareBufferUnCache
+0x18708	1273	ok	<EXTERNAL>::operator.delete
+0x18714	1280	ok	SpAudSysController::convertFifoIdx
+0x18720	1287	ok	<EXTERNAL>::operator.new
+0x1872c	1296	ok	AUDTrkMgr_Set_DumpPtr
+0x18738	1303	ok	<EXTERNAL>::strcmp
+0x18744	1312	ok	<EXTERNAL>::exit
+0x18750	1319	ok	AUDIF_GET_MPSIZE
+0x1875c	1326	ok	plf_cache_clean
+0x18768	1333	ok	<EXTERNAL>::__errno_location
+0x18774	1342	ok	GetFileSize
+0x18780	1349	ok	AUDIF_GetRiscSoundShareBufferSize
+0x1878c	1356	ok	<EXTERNAL>::__cxa_finalize
+0x18798	1363	ok	SpSnd::~SpSnd
+0x187a4	1370	ok	<EXTERNAL>::getpagesize
+0x187b0	1379	ok	<EXTERNAL>::shmget
+0x187bc	1388	ok	_FS_GetOneFromPool
+0x187c8	1395	ok	entry
+0x187fc	1405	ok	_INIT_2
+0x18830	1415	ok	_INIT_3
+0x18864	1425	ok	_INIT_4
+0x18898	1435	ok	_INIT_5
+0x188cc	1445	ok	_INIT_6
+0x18900	1455	ok	_INIT_7
+0x18934	1465	ok	_INIT_8
+0x18968	1475	ok	_INIT_9
+0x1899c	1485	ok	_INIT_10
+0x189f0	1499	ok	FUN_000189f0
+0x18a14	1506	ok	FUN_00018a14
+0x18a40	1512	ok	FUN_00018a40
+0x18a74	1518	ok	_FINI_0
+0x18ab4	1529	ok	_INIT_0
+0x18ab8	1535	ok	SpAdc::getOutTotalSize
+0x18abc	1541	ok	SpAdc::getInTotalSize
+0x18ac0	1547	ok	SpAdc::~SpAdc
+0x18b18	1564	ok	SpAdc::~SpAdc
+0x18b2c	1572	ok	SpAdc::init
+0x18b48	1584	ok	SpAdc::unInit
+0x18b68	1596	ok	SpAdc::write
+0x18ba8	1604	ok	SpAdc::getInFreeSize
+0x18bb0	1611	ok	SpAdc::getInUsedSize
+0x18bb8	1618	ok	SpAdc::control
+0x18bc4	1626	ok	SpAdc::read
+0x18d14	1683	ok	SpAdc::getConfig
+0x18d74	1702	ok	SpAdc::SpAdc
+0x18da4	1718	ok	loadAdcDriver
+0x18e60	1743	ok	AudioDriver::init
+0x18e68	1749	ok	AudioDriver::getShareBuffer
+0x18e6c	1755	ok	AudioDriver::getUsedBuffer
+0x18e70	1761	ok	AudioDriver::getFreeBuffer
+0x18e74	1767	ok	AudioDriver::getFillBuffer
+0x18e78	1773	ok	AudioDriver::flush
+0x18e7c	1779	ok	AudioDriver::stop
+0x18e80	1785	ok	AudioDriver::getSharedMem
+0x18e84	1791	ok	AudioDriver::setInBarPtr
+0x18e88	1797	ok	AudioDriver::dumpDataStart
+0x18e8c	1803	ok	AudioDriver::dumpDataStop
+0x18e90	1809	ok	AudioDriver::init
+0x18e94	1816	ok	AudioDriver::unInit
+0x18e98	1822	ok	AudioDriver::write
+0x18e9c	1828	ok	AudioDriver::getFreeSize
+0x18ea0	1834	ok	AudioDriver::configMixer
+0x18ea4	1840	ok	AudioMutex::~AudioMutex
+0x18eb0	1847	ok	SpAdcWithAec::getOutTotalSize
+0x18eb4	1853	ok	SpAdcWithAec::getInTotalSize
+0x18eb8	1859	ok	SpAdcWithAec::~SpAdcWithAec
+0x18efc	1871	ok	SpAdcWithAec::~SpAdcWithAec
+0x18f10	1879	ok	SpAdcWithAec::init
+0x19168	1951	ok	SpAdcWithAec::unInit
+0x191c4	1973	ok	SpAdcWithAec::getInFreeSize
+0x191cc	1980	ok	SpAdcWithAec::getOutUsedSize
+0x191d4	1987	ok	SpAdcWithAec::getInUsedSize
+0x191dc	1994	ok	SpAdcWithAec::control
+0x191e8	2002	ok	SpAdcWithAec::write
+0x192e0	2046	ok	SpAdcWithAec::getConfig
+0x19358	2077	ok	SpAdcWithAec::getOutFreeSize
+0x19374	2090	ok	SpAdcWithAec::read
+0x1950c	2160	ok	SpAdcWithAec::SpAdcWithAec
+0x1953c	2175	ok	loadAdcWithAecDriver
+0x19540	2181	ok	SpAdcWithRt::getInTotalSize
+0x19544	2187	ok	SpAdcWithRt::getSharedMem
+0x19558	2195	ok	SpAdcWithRt::write
+0x1955c	2201	ok	SpAdcWithRt::control
+0x19560	2207	ok	SpAdcWithRt::~SpAdcWithRt
+0x195a4	2219	ok	SpAdcWithRt::~SpAdcWithRt
+0x195b8	2227	ok	SpAdcWithRt::getInUsedSize
+0x195c0	2234	ok	SpAdcWithRt::getInFreeSize
+0x195c8	2241	ok	SpAdcWithRt::setInBarPtr
+0x195d8	2249	ok	SpAdcWithRt::stop
+0x1962c	2263	ok	SpAdcWithRt::init
+0x19be8	2520	ok	SpAdcWithRt::flush
+0x19d1c	2559	ok	SpAdcWithRt::unInit
+0x19d84	2578	ok	SpAdcWithRt::getConfig
+0x19dfc	2609	ok	SpAdcWithRt::read
+0x1a188	2777	ok	SpAdcWithRt::SpAdcWithRt
+0x1a208	2799	ok	loadAdcWithRtDriver
+0x1a260	2815	ok	SpAdcWithRt::getOutTotalSize
+0x1a264	2821	ok	SpAdcWithRt::getOutFreeSize
+0x1a268	2827	ok	SpAdcWithRt::getOutUsedSize
+0x1a270	2833	ok	SpAudSysController::convertChannelIdx
+0x1a2b4	2860	ok	SpAudSysController::convertSeat
+0x1a2c0	2874	ok	SpAudSysController::convertState
+0x1a2cc	2883	ok	SpAudSysController::convertSource
+0x1a2e8	2905	ok	SpAudSysController::convertFifoIdx
+0x1a2f4	2914	ok	SpAudSysController::convertDbToUint32
+0x1a320	2923	ok	SpAudSysController::control
+0x23c90	7988	ok	SpAudSysController::SpAudSysController
+0x23cd0	7997	ok	SpAudSysController::~SpAudSysController
+0x23d10	8006	ok	SpHandsfree::getOutTotalSize
+0x23d14	8012	ok	SpHandsfree::getInTotalSize
+0x23d18	8018	ok	SpHandsfree::~SpHandsfree
+0x23d5c	8030	ok	SpHandsfree::~SpHandsfree
+0x23d70	8038	ok	SpHandsfree::init
+0x23f48	8120	ok	SpHandsfree::unInit
+0x23f9c	8141	ok	SpHandsfree::getInFreeSize
+0x23fa4	8148	ok	SpHandsfree::getOutUsedSize
+0x23fac	8155	ok	SpHandsfree::getInUsedSize
+0x23fb4	8162	ok	SpHandsfree::control
+0x23fc0	8170	ok	SpHandsfree::read
+0x24078	8207	ok	SpHandsfree::write
+0x24170	8251	ok	SpHandsfree::getConfig
+0x241e8	8282	ok	SpHandsfree::getOutFreeSize
+0x24204	8295	ok	SpHandsfree::SpHandsfree
+0x24234	8310	ok	loadVoiceDriver
+0x2428c	8326	ok	SpMainAudio::getOutTotalSize
+0x24290	8332	ok	SpMainAudio::getInUsedSize
+0x24294	8338	ok	SpMainAudio::read
+0x24298	8344	ok	SpMainAudio::getShareBuffer
+0x242a0	8350	ok	SpMainAudio::getUsedBuffer
+0x242a8	8357	ok	SpMainAudio::getFillBuffer
+0x242d4	8378	ok	SpMainAudio::~SpMainAudio
+0x24348	8402	ok	SpMainAudio::~SpMainAudio
+0x2435c	8410	ok	SpMainAudio::dumpDataStop
+0x243b4	8423	ok	SpMainAudio::init
+0x2463c	8517	ok	SpMainAudio::init
+0x24b44	8671	ok	SpMainAudio::unInit
+0x24c3c	8717	ok	SpMainAudio::flush
+0x24e90	8782	ok	SpMainAudio::getOutUsedSize
+0x24e98	8789	ok	SpMainAudio::control
+0x24ea4	8797	ok	SpMainAudio::getFreeBuffer
+0x24ed0	8823	ok	SpMainAudio::dumpDataStart
+0x24f6c	8845	ok	SpMainAudio::getConfig
+0x24fd4	8870	ok	SpMainAudio::getOutFreeSize
+0x24ff4	8883	ok	SpMainAudio::SpMainAudio
+0x250a8	8934	ok	SpMainAudio::updateShareBuffer
+0x2515c	8967	ok	SpMainAudio::getBsAvg
+0x25184	8982	ok	SpMainAudio::write
+0x25530	9116	ok	loadMainAudioDriver
+0x25588	9132	ok	SpMediaStream::getOutTotalSize
+0x2558c	9138	ok	SpMediaStream::getInFreeSize
+0x25590	9144	ok	SpMediaStream::read
+0x25594	9150	ok	SpMediaStream::~SpMediaStream
+0x255d8	9162	ok	SpMediaStream::~SpMediaStream
+0x255ec	9170	ok	SpMediaStream::init
+0x25894	9276	ok	SpMediaStream::unInit
+0x25928	9306	ok	SpMediaStream::getOutUsedSize
+0x25930	9313	ok	SpMediaStream::control
+0x2593c	9321	ok	SpMediaStream::getConfig
+0x2599c	9346	ok	SpMediaStream::getOutFreeSize
+0x259b8	9359	ok	SpMediaStream::SpMediaStream
+0x25a3c	9397	ok	SpMediaStream::getBsAvg
+0x25a64	9412	ok	SpMediaStream::write
+0x25d44	9517	ok	loadMusicDriver
+0x25d9c	9533	ok	SpRiscFifo::getOutTotalSize
+0x25da0	9539	ok	SpRiscFifo::getInUsedSize
+0x25da4	9545	ok	SpRiscFifo::read
+0x25da8	9551	ok	SpRiscFifo::unInit
+0x25de8	9558	ok	SpRiscFifo::~SpRiscFifo
+0x25e44	9567	ok	SpRiscFifo::~SpRiscFifo
+0x25e58	9575	ok	SpRiscFifo::getOutFreeSize
+0x25e6c	9582	ok	SpRiscFifo::getOutUsedSize
+0x25e84	9589	ok	SpRiscFifo::init
+0x25f60	9622	ok	SpRiscFifo::control
+0x25f6c	9630	ok	SpRiscFifo::dumpDataStart
+0x25fb0	9639	ok	SpRiscFifo::dumpDataStop
+0x25ff4	9648	ok	SpRiscFifo::getConfig
+0x26054	9666	ok	SpRiscFifo::write
+0x260d4	9686	ok	SpRiscFifo::SpRiscFifo
+0x26154	9700	ok	loadRiscFifoDriver
+0x261ac	9716	ok	SpRiscSound::~SpRiscSound
+0x261b0	9722	ok	SpRiscSound::getOutTotalSize
+0x261b4	9728	ok	SpRiscSound::getInTotalSize
+0x261b8	9734	ok	SpRiscSound::~SpRiscSound
+0x261cc	9742	ok	SpRiscSound::getOutFreeSize
+0x261e0	9749	ok	SpRiscSound::getOutUsedSize
+0x261f8	9756	ok	SpRiscSound::init
+0x262ec	9794	ok	SpRiscSound::unInit
+0x2630c	9806	ok	SpRiscSound::getInFreeSize
+0x26314	9813	ok	SpRiscSound::getInUsedSize
+0x2631c	9820	ok	SpRiscSound::control
+0x26328	9828	ok	SpRiscSound::getConfig
+0x26384	9846	ok	SpRiscSound::write
+0x26400	9865	ok	SpRiscSound::read
+0x26568	9932	ok	SpRiscSound::SpRiscSound
+0x26598	9947	ok	loadDriver
+0x26710	10093	ok	SpSnd::getOutTotalSize
+0x26714	10099	ok	SpSnd::getInTotalSize
+0x26718	10105	ok	SpSnd::configMixer
+0x26724	10113	ok	SpSnd::~SpSnd
+0x26784	10131	ok	SpSnd::~SpSnd
+0x26798	10139	ok	SpSnd::read
+0x267fc	10149	ok	SpSnd::init
+0x268ec	10184	ok	SpSnd::getOutUsedSize
+0x268f4	10191	ok	SpSnd::control
+0x26900	10199	ok	SpSnd::init
+0x26b7c	10318	ok	SpSnd::write
+0x26b8c	10325	ok	SpSnd::getFreeSize
+0x26b94	10332	ok	SpSnd::dumpDataStart
+0x26bdc	10341	ok	SpSnd::dumpDataStop
+0x26c24	10350	ok	SpSnd::getConfig
+0x26c84	10369	ok	SpSnd::unInit
+0x26d18	10390	ok	SpSnd::getOutFreeSize
+0x26d34	10403	ok	SpSnd::write
+0x26e4c	10451	ok	SpSnd::unInit
+0x26eb0	10473	ok	SpSnd::SpSnd
+0x26ef8	10488	ok	loadSndDriver
+0x26fb4	10513	ok	plf_mem_alloc
+0x27078	10543	ok	plf_mem_noncache_alloc
+0x2713c	10573	ok	plf_mem_free
+0x271b4	10593	ok	plf_mem_init
+0x272d0	10624	ok	plf_mem_deinit
+0x27320	10643	ok	plf_mem_phys2virt
+0x27364	10663	ok	plf_mem_free_virt
+0x273d0	10683	ok	plf_cache_clean
+0x2746c	10706	ok	plf_cache_invalidate
+0x27508	10729	ok	IPC_FS_BeginHandler
+0x2751c	10736	ok	IPC_FS_ioctlHandler
+0x27544	10747	ok	IPC_FS_EndHandler
+0x27558	10754	ok	_FS_GetOneFromPool
+0x275b4	10793	ok	_FS_OpenFileHandle
+0x27618	10820	ok	_FS_CloseFileHandle
+0x27678	10853	ok	_FS_GetFileTempReadBuffer
+0x27714	10894	ok	FS_Open
+0x27804	10970	ok	IPC_FS_OpenHandler
+0x27830	10982	ok	FS_Seek
+0x27840	10989	ok	IPC_FS_SeekHandler
+0x27890	11007	ok	FS_Read
+0x278ec	11032	ok	IPC_FS_ReadHandler
+0x27934	11050	ok	FS_Close
+0x2794c	11059	ok	IPC_FS_CloseHandler
+0x2798c	11076	ok	FS_Fstat
+0x279b8	11091	ok	IPC_FS_GetFileStatSizeHandler
+0x279f8	11109	ok	FS_Write
+0x27a14	11122	ok	IPC_FS_WriteHandler
+0x27a64	11144	ok	GetFileSize
+0x27a90	11160	ok	IPC_FS_GetFileSizeHandler
+0x27ac8	11176	ok	GetFileSize64
+0x27af8	11187	ok	IPC_FS_GetFileSize64Handler
+0x27b40	11203	ok	IPC_REQ_FS_FUNC
+0x27b8c	11220	ok	AUDIF_HW_Init
+0x27c0c	11241	ok	AUDIF_GetRiscSoundShareBufferUnCache
+0x27c4c	11255	ok	AUDIF_GetRiscSoundShareBufferPhys
+0x27c8c	11269	ok	AUDIF_GetRiscSoundShareBufferSize
+0x27ccc	11283	ok	AUDIF_ResetDsp
+0x27d38	11313	ok	AUDIF_CmdProcess
+0x28334	11679	ok	AUDIF_SoundEffectCmd
+0x28410	11718	ok	AUDIF_AppCmd
+0x29108	12439	ok	AUDIF_AcodecCmd
+0x29234	12524	ok	AUDIF_DspInfoCmd
+0x29350	12576	ok	AUDIF_MixerCmd
+0x2950c	12715	ok	AUDIF_VolumeCmd
+0x29808	12900	ok	AUDIF_DpsCmd
+0x2989c	12922	ok	AUDIF_Get_DumpPtr
+0x2990c	12961	ok	AUDIF_Get_BarrierPtr
+0x2997c	13000	ok	AUDIF_Set_DumpPtr
+0x299f0	13036	ok	AUDIF_Set_BarrierPtr
+0x29a64	13072	ok	AUDIF_Get_Bsbuf_Free
+0x29ad4	13111	ok	AUDIF_Get_Bsbuf_Used
+0x29b44	13150	ok	AUDIF_Get_Bsbuf_Base
+0x29bf0	13203	ok	AUDIF_Get_Bsbuf_Phys
+0x29c60	13242	ok	AUDIF_Free_Bsbuf_Virt
+0x29ca8	13255	ok	AUDIF_Get_Bsbuf_Size
+0x29d18	13294	ok	AUDIF_Clean_Audio_Buf
+0x29d88	13331	ok	AUDIF_GET_MPADDR
+0x29e3c	13379	ok	AUDIF_GET_MPSIZE
+0x29eac	13413	ok	AUDTrkMgr_CmdProcess
+0x2a384	13690	ok	AUDTrkMgr_Track_Create
+0x2a41c	13740	ok	AUDTrkMgr_Track_Destroy
+0x2a488	13771	ok	AUDTrkMgr_Set_DumpPtr
+0x2a4f8	13802	ok	AUDTrkMgr_Get_BarrierPtr
+0x2a564	13836	ok	AUDTrkMgr_Get_FreeSize
+0x2a5d0	13870	ok	regs0_init
+0x2a634	13887	ok	regs0_deinit
+0x2a658	13897	ok	AudioFile_Open
+0x2a748	13949	ok	AudioFile_Seek
+0x2a79c	13968	ok	AudioFile_Read
+0x2a834	13995	ok	AudioFile_Write
+0x2a8cc	14022	ok	AudioFile_Close
+0x2a970	14054	ok	FUN_0002a970
+0x2a9b0	14062	ok	FUN_0002a9b0
+0x2ab94	14070	ok	FUN_0002ab94
+0x2ace4	14128	ok	AudioFileIPCFunction
+0x2ad74	14150	ok	AudioAutoDump::AudioAutoDump
+0x2ae48	14189	ok	AudioAutoDump::suspend
+0x2ae64	14198	ok	AudioAutoDump::resume
+0x2ae88	14207	ok	AudioAutoDump::write
+0x2aec0	14218	ok	AudioAutoDump::_deinit
+0x2aec4	14224	ok	AudioAutoDump::~AudioAutoDump
+0x2af0c	14242	ok	AudioAutoDump::_checkTagType
+0x2af60	14256	ok	AudioAutoDump::_findDumpInfo
+0x2afac	14279	ok	AudioAutoDump::_storeDumpInfoList
+0x2b130	14348	ok	AudioAutoDump::_clearDumpInfoList
+0x2b170	14373	ok	AudioAutoDump::_init
+0x2b238	14407	ok	AudioAutoDump::AudioAutoDump
+0x2b324	14449	ok	AudioAutoDump::_updateDumpConfigFile
+0x2b450	14496	ok	AudioAutoDump::clearDumpInfo
+0x2b484	14506	ok	AudioAutoDump::removeDumpInfo
+0x2b538	14552	ok	AudioAutoDump::addDumpInfo
+0x2b5f0	14585	ok	std::__cxx11::list<AudioDumpInfo*,std::allocator<AudioDumpInfo*>>::~list
+0x2b60c	14602	ok	FUN_0002b60c
+0x2b634	14616	ok	AudioLogInit
+0x2b638	14622	ok	audioLog
+0x2b67c	14646	ok	audioPrint
+0x2b778	14677	ok	AudioSleep
+0x2b7b4	14693	ok	AudioGetSysTimeMs
+0x2b82c	14713	ok	AudioGetSysTimeUs
+0x2b8a8	14733	ok	AudioGetTime
+0x2b90c	14753	ok	ShareMemory::ShareMemory
+0x2ba9c	14821	ok	ShareMemory::ShareMemory
+0x2bc48	14889	ok	ShareMemory::ShareMemory
+0x2be90	15008	ok	ShareMemory::~ShareMemory
+0x2c06c	15080	ok	ShareMemory::isCached
+0x2c070	15086	ok	ShareMemory::data
+0x2c074	15092	ok	ShareMemory::size
+0x2c078	15098	ok	ShareMemory::flush
+0x2c11c	15127	ok	ShareMemory::invalid
+0x2c1c0	15156	ok	ShareMemory::cacheSize
+0x2c1c4	15162	ok	ShareMemory::info
+0x2c1c8	15168	ok	asGetBitDepth
+0x2c1e0	15177	ok	asGetChannelNumber
+0x2c1f8	15186	ok	PerformanceChecker::PerformanceChecker
+0x2c218	15204	ok	PerformanceChecker::~PerformanceChecker
+0x2c294	15228	ok	VolumeMapper::~VolumeMapper
+0x2c320	15271	ok	VolumeMapper::~VolumeMapper
+0x2c334	15279	ok	VolumeMapper::VolumeMapper
+0x2c384	15305	ok	VolumeMapper::getGain
+0x2c3e8	15334	ok	VolumeMapper::getGainWithoutDefaultVal
+0x2c444	15361	ok	VolumeMapper::getVolumeWithDefaultVal
+0x2c488	15384	ok	VolumeMapper::getVolumeWithoutDefaultVal
+0x2c4e4	15411	ok	VolumeMapper::convertDb2FloatLinear
+0x2c518	15425	ok	VolumeMapper::convertFloatLinear2Db
+0x2c548	15476	ok	VolumeMapper::convertDbToLinear
+0x2c5d4	15516	ok	VolumeMapper::updateVolumeGain
+0x2c680	15557	ok	VolumeMapper::updateSourceLevel
+0x2c7ac	15602	ok	VolumeMapper::convertLinearToDb
+0x2c7c8	15611	ok	VolumeMapper::updateVolume
+0x2c864	15652	ok	audioMathLog10Extend
+0x2c918	15695	ok	audioMathPow10Extend
+0x2c940	15701	ok	_DT_FINI
+0x44000		external	<EXTERNAL>::open
+0x44004		external	<EXTERNAL>::strerror
+0x44008		external	<EXTERNAL>::powf
+0x4400c		external	<EXTERNAL>::mmap
+0x44010		external	<EXTERNAL>::operator.new[]
+0x44014		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x44018		external	<EXTERNAL>::operator.delete[]
+0x4401c		external	<EXTERNAL>::clock_gettime
+0x44020		external	<EXTERNAL>::pthread_attr_setschedpolicy
+0x44024		external	<EXTERNAL>::__gmon_start__
+0x44028		external	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x4402c		external	<EXTERNAL>::vsnprintf
+0x44030		external	<EXTERNAL>::strncpy
+0x44034		external	<EXTERNAL>::fclose
+0x44038		external	<EXTERNAL>::fgets
+0x4403c		external	<EXTERNAL>::getenv
+0x44040		external	<EXTERNAL>::strchr
+0x44044		external	<EXTERNAL>::putchar
+0x44048		external	<EXTERNAL>::calloc
+0x4404c		external	<EXTERNAL>::fopen
+0x44050		external	<EXTERNAL>::shmat
+0x44054		external	<EXTERNAL>::sched_get_priority_max
+0x44058		external	<EXTERNAL>::operator.delete
+0x4405c		external	<EXTERNAL>::memset
+0x44060		external	<EXTERNAL>::IPC_RegFunc
+0x44064		external	<EXTERNAL>::fsync
+0x44068		external	<EXTERNAL>::pthread_attr_setschedparam
+0x4406c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x44070		external	<EXTERNAL>::shmdt
+0x44074		external	<EXTERNAL>::usleep
+0x44078		external	<EXTERNAL>::__aeabi_atexit
+0x4407c		external	<EXTERNAL>::free
+0x44080		external	<EXTERNAL>::read
+0x44084		external	<EXTERNAL>::write
+0x44088		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x4408c		external	<EXTERNAL>::__android_log_print
+0x44090		external	<EXTERNAL>::__gxx_personality_v0
+0x44094		external	<EXTERNAL>::pthread_mutex_unlock
+0x44098		external	<EXTERNAL>::fflush
+0x4409c		external	<EXTERNAL>::ioctl
+0x440a0		external	<EXTERNAL>::IPC_Init
+0x440a4		external	<EXTERNAL>::pthread_mutex_lock
+0x440a8		external	<EXTERNAL>::strlen
+0x440ac		external	<EXTERNAL>::pthread_create
+0x440b0		external	<EXTERNAL>::memcpy
+0x440b4		external	<EXTERNAL>::feof
+0x440b8		external	<EXTERNAL>::IPC_FunctionCall
+0x440bc		external	<EXTERNAL>::pthread_attr_setinheritsched
+0x440c0		external	<EXTERNAL>::strtol
+0x440c4		external	<EXTERNAL>::strcpy
+0x440c8		external	<EXTERNAL>::__cxa_end_cleanup
+0x440cc		external	<EXTERNAL>::pthread_mutex_destroy
+0x440d0		external	<EXTERNAL>::printf
+0x440d4		external	<EXTERNAL>::pthread_mutex_init
+0x440d8		external	<EXTERNAL>::close
+0x440dc		external	<EXTERNAL>::fwrite
+0x440e4		external	<EXTERNAL>::strdup
+0x440e8		external	<EXTERNAL>::malloc
+0x440ec		external	<EXTERNAL>::pthread_attr_init
+0x440f0		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x440f4		external	<EXTERNAL>::__aeabi_uldivmod
+0x440f8		external	<EXTERNAL>::sleep
+0x440fc		external	<EXTERNAL>::puts
+0x44100		external	<EXTERNAL>::shmctl
+0x44104		external	<EXTERNAL>::pthread_attr_destroy
+0x44108		external	<EXTERNAL>::lseek
+0x4410c		external	<EXTERNAL>::munmap
+0x44110		external	<EXTERNAL>::__fxstat
+0x44114		external	<EXTERNAL>::snprintf
+0x44118		external	<EXTERNAL>::strncmp
+0x4411c		external	<EXTERNAL>::operator.delete
+0x44120		external	<EXTERNAL>::operator.new
+0x44124		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x44128		external	<EXTERNAL>::strcmp
+0x4412c		external	<EXTERNAL>::exit
+0x44134		external	<EXTERNAL>::__errno_location
+0x44138		external	<EXTERNAL>::__cxa_finalize
+0x4413c		external	<EXTERNAL>::getpagesize
+0x44140		external	<EXTERNAL>::shmget

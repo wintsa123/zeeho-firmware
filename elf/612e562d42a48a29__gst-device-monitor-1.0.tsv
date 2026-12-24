@@ -1,0 +1,140 @@
+address	line	status	symbol
+0x931c	1	ok	_init
+0x933c	10	ok	<EXTERNAL>::g_free
+0x9348	17	ok	<EXTERNAL>::gst_device_monitor_get_bus
+0x9354	24	ok	<EXTERNAL>::gst_value_serialize
+0x9360	31	ok	<EXTERNAL>::abort
+0x936c	38	ok	<EXTERNAL>::gst_object_unref
+0x9378	45	ok	<EXTERNAL>::gst_device_get_caps
+0x9384	52	ok	<EXTERNAL>::__libc_start_main
+0x9390	59	ok	<EXTERNAL>::gst_device_monitor_new
+0x939c	66	ok	<EXTERNAL>::g_print
+0x93a8	73	ok	<EXTERNAL>::g_option_context_free
+0x93b4	80	ok	<EXTERNAL>::gst_device_monitor_add_filter
+0x93cc	87	ok	<EXTERNAL>::g_clear_error
+0x93d8	94	ok	<EXTERNAL>::g_timer_new
+0x93e4	101	ok	<EXTERNAL>::g_printerr
+0x93f0	108	ok	<EXTERNAL>::g_value_get_uint
+0x93fc	115	ok	<EXTERNAL>::memset
+0x9408	124	ok	<EXTERNAL>::gst_caps_get_structure
+0x9414	131	ok	<EXTERNAL>::g_option_context_add_main_entries
+0x9420	138	ok	<EXTERNAL>::bindtextdomain
+0x942c	145	ok	<EXTERNAL>::gst_init_get_option_group
+0x9438	152	ok	<EXTERNAL>::gst_version_string
+0x9444	159	ok	<EXTERNAL>::gst_structure_free
+0x9450	166	ok	<EXTERNAL>::g_timer_elapsed
+0x945c	173	ok	<EXTERNAL>::g_main_loop_new
+0x9468	180	ok	<EXTERNAL>::bind_textdomain_codeset
+0x9474	187	ok	<EXTERNAL>::gst_device_monitor_stop
+0x9480	194	ok	<EXTERNAL>::gst_message_type_get_name
+0x948c	201	ok	<EXTERNAL>::g_strdup_printf
+0x9498	208	ok	<EXTERNAL>::gst_debug_log
+0x94a4	215	ok	<EXTERNAL>::gst_caps_get_size
+0x94b0	222	ok	<EXTERNAL>::gst_mini_object_unref
+0x94bc	229	ok	<EXTERNAL>::g_timer_destroy
+0x94c8	236	ok	<EXTERNAL>::g_option_context_parse
+0x94d4	243	ok	<EXTERNAL>::setlocale
+0x94e0	252	ok	<EXTERNAL>::gst_message_parse_device_removed
+0x94ec	259	ok	<EXTERNAL>::gst_device_monitor_start
+0x94f8	266	ok	<EXTERNAL>::g_option_context_add_group
+0x9504	273	ok	<EXTERNAL>::_gst_debug_category_new
+0x9510	280	ok	<EXTERNAL>::g_list_delete_link
+0x951c	287	ok	<EXTERNAL>::gst_structure_to_string
+0x9528	294	ok	<EXTERNAL>::g_get_prgname
+0x9534	301	ok	<EXTERNAL>::g_type_name
+0x9540	308	ok	<EXTERNAL>::g_source_remove
+0x954c	315	ok	<EXTERNAL>::g_strsplit
+0x9558	322	ok	<EXTERNAL>::gst_message_parse_device_added
+0x9564	329	ok	<EXTERNAL>::gst_device_monitor_get_devices
+0x9570	336	ok	<EXTERNAL>::gst_device_get_display_name
+0x957c	343	ok	<EXTERNAL>::g_main_loop_unref
+0x9588	350	ok	<EXTERNAL>::textdomain
+0x9594	357	ok	<EXTERNAL>::gst_caps_from_string
+0x95a0	364	ok	<EXTERNAL>::g_option_context_new
+0x95ac	371	ok	<EXTERNAL>::gst_bus_add_watch
+0x95b8	378	ok	<EXTERNAL>::gst_device_get_properties
+0x95c4	385	ok	<EXTERNAL>::g_strfreev
+0x95d0	392	ok	<EXTERNAL>::g_type_check_value_holds
+0x95dc	399	ok	<EXTERNAL>::gst_structure_foreach
+0x95e8	406	ok	<EXTERNAL>::g_quark_to_string
+0x95f4	413	ok	<EXTERNAL>::g_main_loop_run
+0x9600	420	ok	<EXTERNAL>::g_log
+0x960c	427	ok	<EXTERNAL>::g_set_prgname
+0x9618	434	ok	<EXTERNAL>::gst_device_get_device_class
+0x9624	441	ok	entry
+0x9660	449	ok	FUN_00009660
+0x9684	456	ok	FUN_00009684
+0x96fc	462	ok	_FINI_0
+0x9724	473	ok	_INIT_0
+0x9758	479	ok	FUN_00009758
+0x9778	486	ok	FUN_00009778
+0x98b8	524	ok	FUN_000098b8
+0x9a3c	577	ok	FUN_00009a3c
+0x9a84	589	ok	FUN_00009a84
+0x9b30	610	ok	FUN_00009b30
+0xa060	767	ok	FUN_0000a060
+0xa0c8	784	ok	_fini
+0x13000		external	<EXTERNAL>::g_free
+0x13004		external	<EXTERNAL>::gst_device_monitor_get_bus
+0x13008		external	<EXTERNAL>::gst_value_serialize
+0x1300c		external	<EXTERNAL>::abort
+0x13010		external	<EXTERNAL>::gst_object_unref
+0x13014		external	<EXTERNAL>::gst_device_get_caps
+0x13018		external	<EXTERNAL>::__libc_start_main
+0x1301c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x13020		external	<EXTERNAL>::gst_device_monitor_new
+0x13024		external	<EXTERNAL>::g_print
+0x13028		external	<EXTERNAL>::g_option_context_free
+0x1302c		external	<EXTERNAL>::gst_device_monitor_add_filter
+0x13030		external	<EXTERNAL>::__gmon_start__
+0x13038		external	<EXTERNAL>::g_clear_error
+0x1303c		external	<EXTERNAL>::g_timer_new
+0x13040		external	<EXTERNAL>::g_printerr
+0x13044		external	<EXTERNAL>::g_value_get_uint
+0x13048		external	<EXTERNAL>::memset
+0x1304c		external	<EXTERNAL>::gst_caps_get_structure
+0x13050		external	<EXTERNAL>::g_option_context_add_main_entries
+0x13054		external	<EXTERNAL>::bindtextdomain
+0x13058		external	<EXTERNAL>::gst_init_get_option_group
+0x1305c		external	<EXTERNAL>::gst_version_string
+0x13060		external	<EXTERNAL>::gst_structure_free
+0x13064		external	<EXTERNAL>::g_timer_elapsed
+0x13068		external	<EXTERNAL>::g_main_loop_new
+0x13070		external	<EXTERNAL>::bind_textdomain_codeset
+0x13074		external	<EXTERNAL>::gst_device_monitor_stop
+0x1307c		external	<EXTERNAL>::gst_message_type_get_name
+0x13080		external	<EXTERNAL>::g_strdup_printf
+0x13084		external	<EXTERNAL>::gst_debug_log
+0x13088		external	<EXTERNAL>::gst_caps_get_size
+0x1308c		external	<EXTERNAL>::gst_mini_object_unref
+0x13090		external	<EXTERNAL>::g_timer_destroy
+0x13094		external	<EXTERNAL>::g_option_context_parse
+0x13098		external	<EXTERNAL>::setlocale
+0x1309c		external	<EXTERNAL>::gst_message_parse_device_removed
+0x130a0		external	<EXTERNAL>::gst_device_monitor_start
+0x130a4		external	<EXTERNAL>::g_option_context_add_group
+0x130a8		external	<EXTERNAL>::_gst_debug_category_new
+0x130ac		external	<EXTERNAL>::g_list_delete_link
+0x130b0		external	<EXTERNAL>::gst_structure_to_string
+0x130b4		external	<EXTERNAL>::g_get_prgname
+0x130b8		external	<EXTERNAL>::g_type_name
+0x130bc		external	<EXTERNAL>::g_source_remove
+0x130c0		external	<EXTERNAL>::g_strsplit
+0x130c4		external	<EXTERNAL>::gst_message_parse_device_added
+0x130c8		external	<EXTERNAL>::gst_device_monitor_get_devices
+0x130cc		external	<EXTERNAL>::gst_device_get_display_name
+0x130d0		external	<EXTERNAL>::g_main_loop_unref
+0x130d4		external	<EXTERNAL>::textdomain
+0x130d8		external	<EXTERNAL>::gst_caps_from_string
+0x130dc		external	<EXTERNAL>::g_option_context_new
+0x130e0		external	<EXTERNAL>::gst_bus_add_watch
+0x130e4		external	<EXTERNAL>::gst_device_get_properties
+0x130e8		external	<EXTERNAL>::g_strfreev
+0x130ec		external	<EXTERNAL>::g_type_check_value_holds
+0x130f0		external	<EXTERNAL>::gst_structure_foreach
+0x130f4		external	<EXTERNAL>::g_quark_to_string
+0x130f8		external	<EXTERNAL>::g_main_loop_run
+0x130fc		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x13100		external	<EXTERNAL>::g_log
+0x13104		external	<EXTERNAL>::g_set_prgname
+0x13108		external	<EXTERNAL>::gst_device_get_device_class

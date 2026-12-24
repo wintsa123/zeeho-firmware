@@ -1,0 +1,148 @@
+address	line	status	symbol
+0x11510	1	ok	_DT_INIT
+0x11530	8	ok	<EXTERNAL>::strerror
+0x1153c	17	ok	<EXTERNAL>::std::__cxx11::string::string
+0x11548	24	ok	<EXTERNAL>::std::__cxx11::string::append
+0x11554	31	ok	<EXTERNAL>::spnetwork::SPNetworkManager::create
+0x11560	38	ok	<EXTERNAL>::abort
+0x1156c	45	ok	<EXTERNAL>::std::__cxx11::string::assign
+0x11578	52	ok	<EXTERNAL>::__libc_start_main
+0x11584	59	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x11590	66	ok	<EXTERNAL>::getline
+0x115a8	75	ok	<EXTERNAL>::fclose
+0x115b4	84	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x115c0	91	ok	<EXTERNAL>::system
+0x115cc	100	ok	<EXTERNAL>::strchr
+0x115d8	109	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x115e4	116	ok	<EXTERNAL>::operator.delete
+0x115f0	123	ok	<EXTERNAL>::memset
+0x115fc	132	ok	<EXTERNAL>::strrchr
+0x11608	141	ok	<EXTERNAL>::__assert_fail
+0x11614	148	ok	<EXTERNAL>::std::__cxx11::string::find
+0x11624	155	ok	<EXTERNAL>::__aeabi_atexit
+0x11630	162	ok	<EXTERNAL>::free
+0x1163c	169	ok	<EXTERNAL>::getopt_long
+0x11648	176	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x11660	183	ok	<EXTERNAL>::strlen
+0x1166c	192	ok	<EXTERNAL>::fopen64
+0x11678	201	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x11684	208	ok	<EXTERNAL>::spnetwork::SPWifiManager::ReleaseInstance
+0x11690	215	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1169c	222	ok	<EXTERNAL>::spnetwork::SPWifiManager::create
+0x116a8	229	ok	<EXTERNAL>::atoi
+0x116b4	238	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x116c0	245	ok	<EXTERNAL>::strstr
+0x116d0	254	ok	<EXTERNAL>::fprintf
+0x116dc	263	ok	<EXTERNAL>::strdup
+0x116e8	272	ok	<EXTERNAL>::malloc
+0x116f4	281	ok	<EXTERNAL>::sigaction
+0x11700	290	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x1170c	297	ok	<EXTERNAL>::spnetwork::SPNetworkManager::ReleaseInstance
+0x11718	304	ok	<EXTERNAL>::sleep
+0x11724	313	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x11730	320	ok	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x1173c	328	ok	<EXTERNAL>::snprintf
+0x11748	337	ok	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x11754	344	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x11760	351	ok	<EXTERNAL>::operator.delete
+0x1176c	358	ok	<EXTERNAL>::operator.new
+0x11778	367	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x11784	374	ok	<EXTERNAL>::exit
+0x11790	381	ok	<EXTERNAL>::__errno_location
+0x117a0	390	ok	<EXTERNAL>::fputs
+0x117ac	399	ok	FUN_000117ac
+0x11a54	517	ok	_INIT_1
+0x11ad0	530	ok	entry
+0x11b00	542	ok	FUN_00011b00
+0x11b24	549	ok	FUN_00011b24
+0x11b48	555	ok	FUN_00011b48
+0x11b74	561	ok	_FINI_0
+0x11b8c	571	ok	_INIT_0
+0x11bb0	577	ok	FUN_00011bb0
+0x11bde	588	ok	FUN_00011bde
+0x11bf4	599	ok	FUN_00011bf4
+0x11c1e	618	ok	FUN_00011c1e
+0x11d18	637	ok	FUN_00011d18
+0x11d38	645	ok	FUN_00011d38
+0x11d46	652	ok	FUN_00011d46
+0x11d54	659	ok	FUN_00011d54
+0x11d62	666	ok	FUN_00011d62
+0x11dd0	673	ok	FUN_00011dd0
+0x12078	818	ok	FUN_00012078
+0x120a0	827	ok	FUN_000120a0
+0x120ac	834	ok	FUN_000120ac
+0x120c0	842	ok	FUN_000120c0
+0x120e8	851	ok	FUN_000120e8
+0x120f4	858	ok	FUN_000120f4
+0x12108	866	ok	FUN_00012108
+0x122c0	909	ok	FUN_000122c0
+0x12308	931	ok	FUN_00012308
+0x123c4	975	ok	FUN_000123c4
+0x123e4	988	ok	FUN_000123e4
+0x12404	1001	ok	FUN_00012404
+0x12448	1017	ok	FUN_00012448
+0x12498	1034	ok	FUN_00012498
+0x124cc	1046	ok	FUN_000124cc
+0x12500	1058	ok	std::vector<network::SubElement,std::allocator<network::SubElement>>::~vector
+0x12524	1076	ok	network::SoftapConfig::SoftapConfig
+0x12640	1119	ok	network::SoftapConfig::~SoftapConfig
+0x1267c	1133	ok	FUN_0001267c
+0x12f3c	1451	ok	FUN_00012f3c
+0x13464	1681	ok	FUN_00013464
+0x1346e	1690	ok	FUN_0001346e
+0x13488	1701	ok	FUN_00013488
+0x13492	1710	ok	FUN_00013492
+0x134f0	1721	ok	_DT_FINI
+0x26000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x26004		external	<EXTERNAL>::__gmon_start__
+0x26014		external	<EXTERNAL>::malloc
+0x26018		external	<EXTERNAL>::__cxa_end_cleanup
+0x2601c		external	<EXTERNAL>::__errno_location
+0x26020		external	<EXTERNAL>::fputs
+0x26024		external	<EXTERNAL>::operator.new
+0x26028		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x2602c		external	<EXTERNAL>::free
+0x26030		external	<EXTERNAL>::sigaction
+0x26034		external	<EXTERNAL>::__libc_start_main
+0x26038		external	<EXTERNAL>::spnetwork::SPWifiManager::create
+0x2603c		external	<EXTERNAL>::std::__cxx11::string::compare
+0x26040		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x26044		external	<EXTERNAL>::strdup
+0x26048		external	<EXTERNAL>::strchr
+0x2604c		external	<EXTERNAL>::strrchr
+0x26050		external	<EXTERNAL>::__aeabi_atexit
+0x26054		external	<EXTERNAL>::fprintf
+0x26058		external	<EXTERNAL>::abort
+0x2605c		external	<EXTERNAL>::spnetwork::SPNetworkManager::ReleaseInstance
+0x26060		external	<EXTERNAL>::std::__cxx11::string::compare
+0x26064		external	<EXTERNAL>::strlen
+0x26068		external	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x2606c		external	<EXTERNAL>::spnetwork::SPNetworkManager::create
+0x26070		external	<EXTERNAL>::getopt_long
+0x26074		external	<EXTERNAL>::fopen64
+0x26078		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x2607c		external	<EXTERNAL>::strerror
+0x26080		external	<EXTERNAL>::std::__cxx11::string::string
+0x26084		external	<EXTERNAL>::exit
+0x26088		external	<EXTERNAL>::memset
+0x2608c		external	<EXTERNAL>::operator.delete
+0x26090		external	<EXTERNAL>::std::__cxx11::string::assign
+0x26094		external	<EXTERNAL>::__gxx_personality_v0
+0x26098		external	<EXTERNAL>::getline
+0x2609c		external	<EXTERNAL>::sleep
+0x260a0		external	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x260a4		external	<EXTERNAL>::std::__cxx11::string::find
+0x260a8		external	<EXTERNAL>::fclose
+0x260ac		external	<EXTERNAL>::system
+0x260b0		external	<EXTERNAL>::atoi
+0x260b4		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x260b8		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x260bc		external	<EXTERNAL>::__assert_fail
+0x260c0		external	<EXTERNAL>::spnetwork::SPWifiManager::ReleaseInstance
+0x260c4		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x260c8		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x260cc		external	<EXTERNAL>::operator.delete
+0x260d0		external	<EXTERNAL>::strstr
+0x260d4		external	<EXTERNAL>::snprintf
+0x260d8		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x260dc		external	<EXTERNAL>::std::__cxx11::string::append

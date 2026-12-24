@@ -1,0 +1,52 @@
+address	line	status	symbol
+0x1085c	1	ok	_DT_INIT
+0x1087c	8	ok	<EXTERNAL>::abort
+0x10888	15	ok	<EXTERNAL>::nl_cli_fatal
+0x10894	22	ok	<EXTERNAL>::__libc_start_main
+0x108ac	29	ok	<EXTERNAL>::putchar
+0x108b8	38	ok	<EXTERNAL>::strcasecmp
+0x108c4	47	ok	<EXTERNAL>::nl_socket_add_membership
+0x108d0	54	ok	<EXTERNAL>::nl_cli_alloc_socket
+0x108dc	61	ok	<EXTERNAL>::nl_socket_get_fd
+0x108e8	68	ok	<EXTERNAL>::nl_msg_parse
+0x108f4	75	ok	<EXTERNAL>::nl_socket_modify_cb
+0x10900	82	ok	<EXTERNAL>::printf
+0x1090c	91	ok	<EXTERNAL>::select
+0x10918	100	ok	<EXTERNAL>::fwrite
+0x10924	109	ok	<EXTERNAL>::nl_recvmsgs_default
+0x10930	116	ok	<EXTERNAL>::nl_object_dump
+0x1093c	123	ok	<EXTERNAL>::puts
+0x10948	132	ok	<EXTERNAL>::nl_geterror
+0x10954	139	ok	<EXTERNAL>::nl_cli_connect
+0x10960	146	ok	<EXTERNAL>::strcmp
+0x1096c	155	ok	<EXTERNAL>::nl_socket_disable_seq_check
+0x10978	162	ok	FUN_00010978
+0x10aec	249	ok	entry
+0x10b1c	260	ok	FUN_00010b1c
+0x10b40	267	ok	FUN_00010b40
+0x10b64	273	ok	FUN_00010b64
+0x10b90	279	ok	_FINI_0
+0x10ba8	289	ok	_INIT_0
+0x10c24	295	ok	FUN_00010c24
+0x10c68	312	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::__gmon_start__
+0x2200c		external	<EXTERNAL>::nl_geterror
+0x22010		external	<EXTERNAL>::nl_socket_modify_cb
+0x22014		external	<EXTERNAL>::select
+0x22018		external	<EXTERNAL>::nl_recvmsgs_default
+0x2201c		external	<EXTERNAL>::nl_socket_disable_seq_check
+0x22020		external	<EXTERNAL>::nl_object_dump
+0x22024		external	<EXTERNAL>::abort
+0x22028		external	<EXTERNAL>::nl_socket_get_fd
+0x2202c		external	<EXTERNAL>::nl_msg_parse
+0x22030		external	<EXTERNAL>::__libc_start_main
+0x22034		external	<EXTERNAL>::nl_cli_alloc_socket
+0x22038		external	<EXTERNAL>::putchar
+0x2203c		external	<EXTERNAL>::nl_socket_add_membership
+0x22040		external	<EXTERNAL>::nl_cli_connect
+0x22044		external	<EXTERNAL>::strcasecmp
+0x22048		external	<EXTERNAL>::strcmp
+0x2204c		external	<EXTERNAL>::puts
+0x22050		external	<EXTERNAL>::nl_cli_fatal
+0x22054		external	<EXTERNAL>::printf
+0x22058		external	<EXTERNAL>::fwrite

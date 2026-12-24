@@ -1,0 +1,329 @@
+address	line	status	symbol
+0x12784	1	ok	_DT_INIT
+0x127a4	8	ok	<EXTERNAL>::operator>>
+0x127b0	15	ok	<EXTERNAL>::QDBusArgument::operator<<
+0x127bc	22	ok	<EXTERNAL>::QDBusAbstractInterface::isValid
+0x127c8	29	ok	<EXTERNAL>::QDBusMetaType::registerMarshallOperators
+0x127d4	38	ok	<EXTERNAL>::QDBusArgument::endMapEntry
+0x127e0	45	ok	QByteArray::reserve
+0x127ec	52	ok	<EXTERNAL>::QMetaObject::activate
+0x127fc	59	ok	<EXTERNAL>::QMapDataBase::freeData
+0x12808	66	ok	<EXTERNAL>::QVariant::toString
+0x12818	73	ok	<EXTERNAL>::QObject::qt_metacall
+0x12824	80	ok	<EXTERNAL>::QDBusArgument::atEnd
+0x12830	87	ok	<EXTERNAL>::operator<
+0x1284c	94	ok	<EXTERNAL>::QDBusConnection::~QDBusConnection
+0x12858	101	ok	<EXTERNAL>::QVariant::QVariant
+0x12864	108	ok	<EXTERNAL>::QDBusPendingCall::~QDBusPendingCall
+0x12870	115	ok	<EXTERNAL>::QDBusContext::QDBusContext
+0x1287c	122	ok	<EXTERNAL>::QDBusAbstractInterface::asyncCall
+0x12888	132	ok	<EXTERNAL>::QListData::detach
+0x12898	139	ok	<EXTERNAL>::QDBusArgument::endMap
+0x128a8	146	ok	<EXTERNAL>::QVariant::~QVariant
+0x128c4	153	ok	<EXTERNAL>::QByteArray::append
+0x128d0	160	ok	<EXTERNAL>::QMetaType::unregisterConverterFunction
+0x128e0	167	ok	<EXTERNAL>::operator.delete
+0x128ec	174	ok	<EXTERNAL>::__aeabi_atexit
+0x128f8	181	ok	<EXTERNAL>::QDBusMessage::~QDBusMessage
+0x12904	188	ok	<EXTERNAL>::QDBusInterface::QDBusInterface
+0x12910	198	ok	<EXTERNAL>::QArrayData::deallocate
+0x1291c	205	ok	<EXTERNAL>::QDBusAbstractInterface::path
+0x12928	212	ok	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x12934	219	ok	<EXTERNAL>::QDBusPendingCallWatcher::QDBusPendingCallWatcher
+0x12940	228	ok	<EXTERNAL>::QObject::property
+0x1294c	235	ok	<EXTERNAL>::QDBusConnection::connect
+0x12958	244	ok	<EXTERNAL>::QMetaType::hasRegisteredConverterFunction
+0x12964	251	ok	<EXTERNAL>::QVariant::convert
+0x12970	258	ok	<EXTERNAL>::QVariant::userType
+0x1297c	265	ok	<EXTERNAL>::QByteArray::endsWith
+0x12988	272	ok	<EXTERNAL>::QVariant::QVariant
+0x12994	279	ok	<EXTERNAL>::QString::fromLatin1_helper
+0x129a0	286	ok	<EXTERNAL>::QDBusConnection::systemBus
+0x129ac	293	ok	<EXTERNAL>::QDBusConnection::lastError
+0x129b8	300	ok	<EXTERNAL>::QDBusContext::~QDBusContext
+0x129c4	307	ok	<EXTERNAL>::QMapNodeBase::previousNode
+0x129d0	314	ok	<EXTERNAL>::__cxa_guard_acquire
+0x129dc	321	ok	<EXTERNAL>::QDBusArgument::beginMap
+0x129e8	328	ok	<EXTERNAL>::QString::operator=
+0x129f4	335	ok	<EXTERNAL>::QMetaType::typeName
+0x12a00	342	ok	<EXTERNAL>::operator.new
+0x12a0c	351	ok	<EXTERNAL>::QListData::dispose
+0x12a18	358	ok	<EXTERNAL>::QDBusArgument::operator<<
+0x12a24	365	ok	<EXTERNAL>::qDBusReplyFill
+0x12a30	372	ok	<EXTERNAL>::QObject::QObject
+0x12a3c	379	ok	<EXTERNAL>::QDBusArgument::beginMapEntry
+0x12a48	386	ok	<EXTERNAL>::QMapDataBase::freeTree
+0x12a54	393	ok	<EXTERNAL>::QVariant::constData
+0x12a60	400	ok	<EXTERNAL>::QObject::connect
+0x12a6c	407	ok	<EXTERNAL>::QString::operator==
+0x12a78	414	ok	<EXTERNAL>::__cxa_guard_release
+0x12a94	421	ok	<EXTERNAL>::QDBusAbstractInterface::call
+0x12aa0	431	ok	<EXTERNAL>::QByteArray::append
+0x12aac	438	ok	<EXTERNAL>::QDBusMessage::QDBusMessage
+0x12ab8	445	ok	<EXTERNAL>::strlen
+0x12ac4	454	ok	<EXTERNAL>::QDBusArgument::endMap
+0x12ad0	461	ok	<EXTERNAL>::QVariant::toStringList
+0x12adc	468	ok	<EXTERNAL>::QDBusArgument::endMapEntry
+0x12ae8	475	ok	<EXTERNAL>::QDBusArgument::beginMapEntry
+0x12af4	482	ok	<EXTERNAL>::QVariant::toUInt
+0x12b00	489	ok	<EXTERNAL>::QString::compare_helper
+0x12b0c	496	ok	<EXTERNAL>::QDBusMessage::path
+0x12b18	503	ok	<EXTERNAL>::QMetaObject::normalizedType
+0x12b24	510	ok	<EXTERNAL>::QDBusContext::message
+0x12b30	517	ok	<EXTERNAL>::QMetaType::registerNormalizedType
+0x12b3c	524	ok	<EXTERNAL>::QMapDataBase::createNode
+0x12b48	531	ok	<EXTERNAL>::QVariant::QVariant
+0x12b54	538	ok	<EXTERNAL>::strcmp
+0x12b60	547	ok	<EXTERNAL>::QMapNodeBase::nextNode
+0x12b6c	554	ok	<EXTERNAL>::QVariant::toBool
+0x12b78	561	ok	<EXTERNAL>::QVariant::QVariant
+0x12b84	568	ok	<EXTERNAL>::QObject::~QObject
+0x12b90	575	ok	<EXTERNAL>::QDBusError::QDBusError
+0x12b9c	582	ok	<EXTERNAL>::QByteArray::append
+0x12bac	589	ok	<EXTERNAL>::QByteArray::reallocData
+0x12bb8	596	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x12bd0	603	ok	<EXTERNAL>::QDBusArgument::operator>>
+0x12bdc	610	ok	<EXTERNAL>::QDBusArgument::beginMap
+0x12be8	617	ok	<EXTERNAL>::__cxa_finalize
+0x12bf4	624	ok	<EXTERNAL>::QMapDataBase::createData
+0x12c00	631	ok	<EXTERNAL>::QMetaObject::className
+0x12c0c	638	ok	entry
+0x12c30	645	ok	FUN_00012c30
+0x12c5c	651	ok	FUN_00012c5c
+0x12c90	657	ok	_FINI_0
+0x12cd0	668	ok	_INIT_0
+0x12cd4	674	ok	FUN_00012cd4
+0x12cfc	683	ok	FUN_00012cfc
+0x12d24	692	ok	FUN_00012d24
+0x12d36	700	ok	FUN_00012d36
+0x12d7e	722	ok	FUN_00012d7e
+0x12de6	751	ok	FUN_00012de6
+0x12e4e	780	ok	FUN_00012e4e
+0x12e84	798	ok	FUN_00012e84
+0x12f78	848	ok	FUN_00012f78
+0x12f9a	866	ok	FUN_00012f9a
+0x12fc4	887	ok	FUN_00012fc4
+0x12fde	899	ok	FUN_00012fde
+0x13000	911	ok	FUN_00013000
+0x13078	952	ok	FUN_00013078
+0x130be	979	ok	FUN_000130be
+0x130e2	993	ok	FUN_000130e2
+0x1310c	1011	ok	FUN_0001310c
+0x13112	1018	ok	FUN_00013112
+0x1311c	1025	ok	FUN_0001311c
+0x13254	1084	ok	FUN_00013254
+0x1328c	1098	ok	FUN_0001328c
+0x134d6	1106	ok	FUN_000134d6
+0x13614	1168	ok	FUN_00013614
+0x1384c	1228	ok	FUN_0001384c
+0x1388c	1246	ok	FUN_0001388c
+0x1399e	1254	ok	FUN_0001399e
+0x139cc	1266	ok	FUN_000139cc
+0x13c20	1278	ok	FUN_00013c20
+0x13c60	1296	ok	FUN_00013c60
+0x13d72	1304	ok	FUN_00013d72
+0x13da0	1315	ok	FUN_00013da0
+0x13f40	1326	ok	FUN_00013f40
+0x13f80	1344	ok	FUN_00013f80
+0x14092	1352	ok	FUN_00014092
+0x140c0	1363	ok	FUN_000140c0
+0x141fc	1375	ok	FUN_000141fc
+0x1423c	1393	ok	FUN_0001423c
+0x144c2	1401	ok	FUN_000144c2
+0x144f0	1412	ok	FUN_000144f0
+0x14658	1424	ok	FUN_00014658
+0x14698	1442	ok	FUN_00014698
+0x146b0	1450	ok	FUN_000146b0
+0x148da	1483	ok	FUN_000148da
+0x149b8	1528	ok	FUN_000149b8
+0x149f8	1546	ok	FUN_000149f8
+0x14b0a	1554	ok	FUN_00014b0a
+0x14b38	1565	ok	FUN_00014b38
+0x14c68	1577	ok	FUN_00014c68
+0x14ca8	1595	ok	FUN_00014ca8
+0x14cc0	1603	ok	FUN_00014cc0
+0x14cf0	1614	ok	FUN_00014cf0
+0x14d40	1634	ok	FUN_00014d40
+0x15c0a	1642	ok	FUN_00015c0a
+0x15c4c	1694	ok	FUN_00015c4c
+0x15d20	1751	ok	FUN_00015d20
+0x15d30	1763	ok	FUN_00015d30
+0x15d50	1775	ok	FUN_00015d50
+0x15d6a	1787	ok	FUN_00015d6a
+0x15d80	1800	ok	FUN_00015d80
+0x15dbe	1813	ok	FUN_00015dbe
+0x15dd4	1824	ok	FUN_00015dd4
+0x15dec	1837	ok	FUN_00015dec
+0x15eba	1854	ok	FUN_00015eba
+0x15f06	1909	ok	FUN_00015f06
+0x15f54	1969	ok	FUN_00015f54
+0x15f7c	1982	ok	FUN_00015f7c
+0x15fb0	1999	ok	FUN_00015fb0
+0x15fca	2011	ok	FUN_00015fca
+0x15fe0	2025	ok	FUN_00015fe0
+0x15ffe	2035	ok	FUN_00015ffe
+0x16014	2046	ok	FUN_00016014
+0x16094	2066	ok	FUN_00016094
+0x16114	2086	ok	FUN_00016114
+0x16194	2106	ok	FUN_00016194
+0x16214	2129	ok	FUN_00016214
+0x16356	2169	ok	FUN_00016356
+0x163a0	2195	ok	FUN_000163a0
+0x163b6	2206	ok	FUN_000163b6
+0x163d2	2215	ok	FUN_000163d2
+0x16454	2243	ok	FUN_00016454
+0x16488	2259	ok	FUN_00016488
+0x164c4	2287	ok	FUN_000164c4
+0x16500	2315	ok	FUN_00016500
+0x16520	2326	ok	FUN_00016520
+0x165a8	2350	ok	FUN_000165a8
+0x1664a	2373	ok	FUN_0001664a
+0x1666e	2387	ok	FUN_0001666e
+0x1668e	2398	ok	FUN_0001668e
+0x166a8	2410	ok	FUN_000166a8
+0x166be	2421	ok	FUN_000166be
+0x166da	2430	ok	FUN_000166da
+0x16752	2471	ok	FUN_00016752
+0x16798	2498	ok	FUN_00016798
+0x167bc	2510	ok	FUN_000167bc
+0x167f0	2526	ok	FUN_000167f0
+0x168e8	2567	ok	FUN_000168e8
+0x16b0c	2631	ok	FUN_00016b0c
+0x16b94	2655	ok	FUN_00016b94
+0x16cd0	2716	ok	FUN_00016cd0
+0x16d34	2749	ok	FUN_00016d34
+0x16df4	2771	ok	FUN_00016df4
+0x16e18	2781	ok	FUN_00016e18
+0x16e38	2795	ok	FUN_00016e38
+0x16e58	2809	ok	FUN_00016e58
+0x16e78	2823	ok	FUN_00016e78
+0x16e98	2837	ok	FUN_00016e98
+0x17024	2945	ok	FUN_00017024
+0x17170	2969	ok	FUN_00017170
+0x1718c	2983	ok	FUN_0001718c
+0x171ac	2997	ok	FUN_000171ac
+0x171cc	3011	ok	FUN_000171cc
+0x171f0	3021	ok	FUN_000171f0
+0x17214	3035	ok	FUN_00017214
+0x17234	3049	ok	FUN_00017234
+0x17258	3063	ok	FUN_00017258
+0x1727c	3073	ok	FUN_0001727c
+0x172a0	3087	ok	FUN_000172a0
+0x172c4	3101	ok	FUN_000172c4
+0x172e8	3115	ok	FUN_000172e8
+0x1730c	3129	ok	FUN_0001730c
+0x1736c	3143	ok	FUN_0001736c
+0x1738c	3157	ok	FUN_0001738c
+0x173b0	3171	ok	FUN_000173b0
+0x173f8	3209	ok	FUN_000173f8
+0x17434	3216	ok	FUN_00017434
+0x1744e	3233	ok	FUN_0001744e
+0x174ac	3263	ok	FUN_000174ac
+0x17524	3300	ok	FUN_00017524
+0x17604	3363	ok	FUN_00017604
+0x17730	3449	ok	FUN_00017730
+0x17778	3470	ok	FUN_00017778
+0x17818	3515	ok	FUN_00017818
+0x17ba6	3533	ok	FUN_00017ba6
+0x17bc8	3549	ok	QByteArray::reserve
+0x17c04	3566	ok	FUN_00017c04
+0x17cb4	3593	ok	_DT_FINI
+0x2b000		external	<EXTERNAL>::operator>>
+0x2b004		external	<EXTERNAL>::QDBusArgument::operator<<
+0x2b008		external	<EXTERNAL>::QDBusAbstractInterface::isValid
+0x2b00c		external	<EXTERNAL>::QDBusMetaType::registerMarshallOperators
+0x2b010		external	<EXTERNAL>::QDBusArgument::endMapEntry
+0x2b014		external	<EXTERNAL>::QMetaObject::activate
+0x2b018		external	<EXTERNAL>::QObject::eventFilter
+0x2b01c		external	<EXTERNAL>::QObject::childEvent
+0x2b020		external	<EXTERNAL>::QMapDataBase::freeData
+0x2b028		external	<EXTERNAL>::QVariant::toString
+0x2b02c		external	<EXTERNAL>::QObject::qt_metacall
+0x2b030		external	<EXTERNAL>::QDBusArgument::atEnd
+0x2b034		external	<EXTERNAL>::operator<
+0x2b038		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x2b03c		external	<EXTERNAL>::QDBusConnection::~QDBusConnection
+0x2b040		external	<EXTERNAL>::QObject::disconnectNotify
+0x2b044		external	<EXTERNAL>::QVariant::QVariant
+0x2b048		external	<EXTERNAL>::QDBusPendingCall::~QDBusPendingCall
+0x2b04c		external	<EXTERNAL>::QDBusContext::QDBusContext
+0x2b054		external	<EXTERNAL>::QDBusAbstractInterface::asyncCall
+0x2b058		external	<EXTERNAL>::QListData::detach
+0x2b05c		external	<EXTERNAL>::QDBusArgument::endMap
+0x2b060		external	<EXTERNAL>::QVariant::~QVariant
+0x2b064		external	<EXTERNAL>::QMetaType::registerConverterFunction
+0x2b068		external	<EXTERNAL>::QByteArray::append
+0x2b06c		external	<EXTERNAL>::QMetaType::unregisterConverterFunction
+0x2b070		external	<EXTERNAL>::QObject::customEvent
+0x2b074		external	<EXTERNAL>::operator.delete
+0x2b078		external	<EXTERNAL>::__aeabi_atexit
+0x2b07c		external	<EXTERNAL>::QDBusMessage::~QDBusMessage
+0x2b080		external	<EXTERNAL>::QDBusInterface::QDBusInterface
+0x2b084		external	<EXTERNAL>::QObject::timerEvent
+0x2b088		external	<EXTERNAL>::QArrayData::deallocate
+0x2b090		external	<EXTERNAL>::QDBusAbstractInterface::path
+0x2b098		external	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x2b09c		external	<EXTERNAL>::QDBusPendingCallWatcher::QDBusPendingCallWatcher
+0x2b0a0		external	<EXTERNAL>::QObject::property
+0x2b0a4		external	<EXTERNAL>::QDBusConnection::connect
+0x2b0ac		external	<EXTERNAL>::QMetaType::hasRegisteredConverterFunction
+0x2b0b0		external	<EXTERNAL>::QVariant::convert
+0x2b0b4		external	<EXTERNAL>::QVariant::userType
+0x2b0b8		external	<EXTERNAL>::QByteArray::endsWith
+0x2b0bc		external	<EXTERNAL>::QVariant::QVariant
+0x2b0c0		external	<EXTERNAL>::QString::fromLatin1_helper
+0x2b0c4		external	<EXTERNAL>::QDBusConnection::systemBus
+0x2b0c8		external	<EXTERNAL>::QDBusConnection::lastError
+0x2b0cc		external	<EXTERNAL>::QDBusContext::~QDBusContext
+0x2b0d0		external	<EXTERNAL>::QMapNodeBase::previousNode
+0x2b0d8		external	<EXTERNAL>::__cxa_guard_acquire
+0x2b0dc		external	<EXTERNAL>::QDBusArgument::beginMap
+0x2b0e0		external	<EXTERNAL>::QString::operator=
+0x2b0e4		external	<EXTERNAL>::QMetaType::typeName
+0x2b0e8		external	<EXTERNAL>::operator.new
+0x2b0ec		external	<EXTERNAL>::QListData::dispose
+0x2b0f0		external	<EXTERNAL>::QDBusArgument::operator<<
+0x2b0f4		external	<EXTERNAL>::qDBusReplyFill
+0x2b0fc		external	<EXTERNAL>::QObject::QObject
+0x2b100		external	<EXTERNAL>::QDBusArgument::beginMapEntry
+0x2b104		external	<EXTERNAL>::QMapDataBase::freeTree
+0x2b108		external	<EXTERNAL>::QVariant::constData
+0x2b10c		external	<EXTERNAL>::QObject::connect
+0x2b110		external	<EXTERNAL>::QString::operator==
+0x2b114		external	<EXTERNAL>::__cxa_guard_release
+0x2b118		external	<EXTERNAL>::QObject::qt_metacast
+0x2b11c		external	<EXTERNAL>::QDBusAbstractInterface::call
+0x2b120		external	<EXTERNAL>::QByteArray::append
+0x2b124		external	<EXTERNAL>::QDBusMessage::QDBusMessage
+0x2b128		external	<EXTERNAL>::strlen
+0x2b12c		external	<EXTERNAL>::QDBusArgument::endMap
+0x2b130		external	<EXTERNAL>::QVariant::toStringList
+0x2b134		external	<EXTERNAL>::QDBusArgument::endMapEntry
+0x2b138		external	<EXTERNAL>::QDBusArgument::beginMapEntry
+0x2b13c		external	<EXTERNAL>::QVariant::toUInt
+0x2b140		external	<EXTERNAL>::QString::compare_helper
+0x2b144		external	<EXTERNAL>::QDBusMessage::path
+0x2b148		external	<EXTERNAL>::QMetaObject::normalizedType
+0x2b150		external	<EXTERNAL>::QDBusContext::message
+0x2b154		external	<EXTERNAL>::QMetaType::registerNormalizedType
+0x2b158		external	<EXTERNAL>::QMapDataBase::createNode
+0x2b15c		external	<EXTERNAL>::QVariant::QVariant
+0x2b160		external	<EXTERNAL>::strcmp
+0x2b164		external	<EXTERNAL>::QMapNodeBase::nextNode
+0x2b168		external	<EXTERNAL>::QVariant::toBool
+0x2b16c		external	<EXTERNAL>::QVariant::QVariant
+0x2b170		external	<EXTERNAL>::QObject::~QObject
+0x2b174		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2b178		external	<EXTERNAL>::QDBusError::QDBusError
+0x2b17c		external	<EXTERNAL>::QObject::connectNotify
+0x2b180		external	<EXTERNAL>::QByteArray::append
+0x2b184		external	<EXTERNAL>::QByteArray::reallocData
+0x2b188		external	<EXTERNAL>::QObject::event
+0x2b18c		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x2b190		external	<EXTERNAL>::__gmon_start__
+0x2b194		external	<EXTERNAL>::QDBusArgument::operator>>
+0x2b198		external	<EXTERNAL>::QDBusArgument::beginMap
+0x2b19c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2b1a0		external	<EXTERNAL>::__cxa_finalize
+0x2b1a4		external	<EXTERNAL>::QMapDataBase::createData
+0x2b1ac		external	<EXTERNAL>::QMetaObject::className

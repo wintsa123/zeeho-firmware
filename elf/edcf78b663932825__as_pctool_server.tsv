@@ -1,0 +1,160 @@
+address	line	status	symbol
+0x1101c	1	ok	_DT_INIT
+0x1103c	8	ok	<EXTERNAL>::open
+0x11048	17	ok	<EXTERNAL>::AudioCreator::createAudioVolumeSetting
+0x11054	24	ok	<EXTERNAL>::abort
+0x11060	31	ok	<EXTERNAL>::AudioThread::requestExitAndWait
+0x1106c	38	ok	<EXTERNAL>::__libc_start_main
+0x11084	45	ok	<EXTERNAL>::AudioSleep
+0x11090	52	ok	<EXTERNAL>::__isoc99_sscanf
+0x1109c	59	ok	<EXTERNAL>::vsnprintf
+0x110a8	68	ok	<EXTERNAL>::AudioThread::run
+0x110b4	75	ok	<EXTERNAL>::strtod
+0x110c0	84	ok	<EXTERNAL>::strchr
+0x110cc	93	ok	<EXTERNAL>::calloc
+0x110d8	102	ok	<EXTERNAL>::operator.delete
+0x110e4	109	ok	<EXTERNAL>::memset
+0x110f0	118	ok	<EXTERNAL>::AudioCreator::createAudioSourceSetting
+0x110fc	125	ok	<EXTERNAL>::__cxa_pure_virtual
+0x11108	132	ok	<EXTERNAL>::cfmakeraw
+0x11114	139	ok	<EXTERNAL>::free
+0x11120	146	ok	<EXTERNAL>::read
+0x1112c	155	ok	<EXTERNAL>::write
+0x11138	164	ok	<EXTERNAL>::audioPrint
+0x11144	172	ok	<EXTERNAL>::tcgetattr
+0x1115c	181	ok	<EXTERNAL>::tcflush
+0x11168	190	ok	<EXTERNAL>::AudioThread::requestExit
+0x11174	197	ok	<EXTERNAL>::AudioThread::readyToRun
+0x11180	204	ok	<EXTERNAL>::strlen
+0x1118c	213	ok	<EXTERNAL>::AudioCreator::createAudioAppSetting
+0x11198	220	ok	<EXTERNAL>::strtol
+0x111a4	229	ok	<EXTERNAL>::__cxa_end_cleanup
+0x111b0	236	ok	<EXTERNAL>::AudioThread::exitPending
+0x111bc	243	ok	<EXTERNAL>::close
+0x111c8	252	ok	<EXTERNAL>::AudioThread::join
+0x111d4	259	ok	<EXTERNAL>::AudioCreator::createAudioToolSetting
+0x111e0	266	ok	<EXTERNAL>::malloc
+0x111ec	275	ok	<EXTERNAL>::cfsetospeed
+0x111f8	284	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x11204	291	ok	<EXTERNAL>::strtok
+0x11210	300	ok	<EXTERNAL>::AudioThread::~AudioThread
+0x1121c	307	ok	<EXTERNAL>::puts
+0x11228	316	ok	<EXTERNAL>::tcsetattr
+0x11234	325	ok	<EXTERNAL>::AudioThread::AudioThread
+0x11240	332	ok	<EXTERNAL>::AudioCreator::createAudioMixerSetting
+0x1124c	339	ok	<EXTERNAL>::strncmp
+0x11258	348	ok	<EXTERNAL>::operator.delete
+0x11264	355	ok	<EXTERNAL>::operator.new
+0x11270	364	ok	<EXTERNAL>::strcmp
+0x1127c	373	ok	<EXTERNAL>::exit
+0x11288	380	ok	<EXTERNAL>::cfsetispeed
+0x11294	389	ok	<EXTERNAL>::sprintf
+0x112a0	398	ok	FUN_000112a0
+0x11348	428	ok	entry
+0x11378	439	ok	FUN_00011378
+0x1139c	446	ok	FUN_0001139c
+0x113c0	452	ok	FUN_000113c0
+0x113ec	458	ok	_FINI_0
+0x11404	468	ok	_INIT_0
+0x11420	474	ok	FUN_00011420
+0x1149c	500	ok	FUN_0001149c
+0x114b8	508	ok	FUN_000114b8
+0x11f4c	843	ok	FUN_00011f4c
+0x1242c	995	ok	FUN_0001242c
+0x12440	1005	ok	FUN_00012440
+0x12510	1036	ok	FUN_00012510
+0x12658	1092	ok	FUN_00012658
+0x12780	1129	ok	FUN_00012780
+0x12a24	1211	ok	FUN_00012a24
+0x12e84	1351	ok	FUN_00012e84
+0x13034	1422	ok	FUN_00013034
+0x13128	1458	ok	FUN_00013128
+0x13290	1499	ok	FUN_00013290
+0x13440	1547	ok	FUN_00013440
+0x136b8	1620	ok	FUN_000136b8
+0x14280	1912	ok	FUN_00014280
+0x14588	2009	ok	FUN_00014588
+0x146ec	2070	ok	FUN_000146ec
+0x14c4c	2161	ok	FUN_00014c4c
+0x14d00	2195	ok	FUN_00014d00
+0x14db4	2229	ok	FUN_00014db4
+0x14e68	2263	ok	FUN_00014e68
+0x14f1c	2297	ok	FUN_00014f1c
+0x14fd0	2331	ok	FUN_00014fd0
+0x15084	2365	ok	FUN_00015084
+0x15138	2399	ok	FUN_00015138
+0x151ec	2433	ok	FUN_000151ec
+0x152a0	2467	ok	FUN_000152a0
+0x15354	2501	ok	FUN_00015354
+0x15408	2535	ok	FUN_00015408
+0x154bc	2569	ok	FUN_000154bc
+0x15570	2603	ok	FUN_00015570
+0x15624	2637	ok	FUN_00015624
+0x156dc	2671	ok	FUN_000156dc
+0x15728	2700	ok	FUN_00015728
+0x1573c	2708	ok	FUN_0001573c
+0x157ac	2741	ok	FUN_000157ac
+0x157ec	2767	ok	FUN_000157ec
+0x158f0	2849	ok	FUN_000158f0
+0x15918	2859	ok	FUN_00015918
+0x159cc	2885	ok	FUN_000159cc
+0x159e0	2893	ok	FUN_000159e0
+0x15a48	2916	ok	FUN_00015a48
+0x1608c	3179	ok	FUN_0001608c
+0x16174	3208	ok	FUN_00016174
+0x161b0	3224	ok	FUN_000161b0
+0x161d0	3234	ok	FUN_000161d0
+0x16214	3251	ok	_DT_FINI
+0x29000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x29004		external	<EXTERNAL>::__gmon_start__
+0x29010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x29014		external	<EXTERNAL>::open
+0x29018		external	<EXTERNAL>::AudioCreator::createAudioAppSetting
+0x2901c		external	<EXTERNAL>::malloc
+0x29020		external	<EXTERNAL>::AudioThread::requestExitAndWait
+0x29024		external	<EXTERNAL>::__cxa_end_cleanup
+0x29028		external	<EXTERNAL>::AudioCreator::createAudioVolumeSetting
+0x2902c		external	<EXTERNAL>::operator.new
+0x29030		external	<EXTERNAL>::tcflush
+0x29034		external	<EXTERNAL>::free
+0x29038		external	<EXTERNAL>::read
+0x2903c		external	<EXTERNAL>::__libc_start_main
+0x29040		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x29044		external	<EXTERNAL>::strchr
+0x29048		external	<EXTERNAL>::AudioThread::join
+0x2904c		external	<EXTERNAL>::abort
+0x29050		external	<EXTERNAL>::__isoc99_sscanf
+0x29054		external	<EXTERNAL>::AudioCreator::createAudioSourceSetting
+0x29058		external	<EXTERNAL>::close
+0x2905c		external	<EXTERNAL>::AudioThread::~AudioThread
+0x29060		external	<EXTERNAL>::strlen
+0x29064		external	<EXTERNAL>::AudioThread::exitPending
+0x29068		external	<EXTERNAL>::AudioCreator::createAudioMixerSetting
+0x2906c		external	<EXTERNAL>::exit
+0x29070		external	<EXTERNAL>::strtod
+0x29074		external	<EXTERNAL>::memset
+0x29078		external	<EXTERNAL>::cfsetospeed
+0x2907c		external	<EXTERNAL>::operator.delete
+0x29080		external	<EXTERNAL>::cfmakeraw
+0x29084		external	<EXTERNAL>::__gxx_personality_v0
+0x29088		external	<EXTERNAL>::AudioThread::requestExit
+0x2908c		external	<EXTERNAL>::AudioThread::run
+0x29090		external	<EXTERNAL>::tcsetattr
+0x29094		external	<EXTERNAL>::cfsetispeed
+0x29098		external	<EXTERNAL>::audioPrint
+0x2909c		external	<EXTERNAL>::strncmp
+0x290a0		external	<EXTERNAL>::__cxa_pure_virtual
+0x290a4		external	<EXTERNAL>::write
+0x290a8		external	<EXTERNAL>::tcgetattr
+0x290ac		external	<EXTERNAL>::strtok
+0x290b0		external	<EXTERNAL>::strcmp
+0x290b4		external	<EXTERNAL>::sprintf
+0x290b8		external	<EXTERNAL>::AudioThread::readyToRun
+0x290bc		external	<EXTERNAL>::strtol
+0x290c0		external	<EXTERNAL>::AudioCreator::createAudioToolSetting
+0x290c4		external	<EXTERNAL>::AudioSleep
+0x290c8		external	<EXTERNAL>::vsnprintf
+0x290cc		external	<EXTERNAL>::operator.delete
+0x290d0		external	<EXTERNAL>::AudioThread::AudioThread
+0x290d4		external	<EXTERNAL>::calloc
+0x290d8		external	<EXTERNAL>::puts

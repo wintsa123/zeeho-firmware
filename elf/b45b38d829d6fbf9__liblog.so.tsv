@@ -1,0 +1,140 @@
+address	line	status	symbol
+0x421a1018	1	ok	_DT_INIT
+0x421a1038	8	ok	<EXTERNAL>::pthread_mutex_unlock
+0x421a1044	17	ok	android_closeEventTagMap
+0x421a1050	24	ok	<EXTERNAL>::calloc
+0x421a105c	33	ok	<EXTERNAL>::raise
+0x421a1068	42	ok	<EXTERNAL>::strcmp
+0x421a1074	51	ok	__android_log_buf_write
+0x421a1080	58	ok	<EXTERNAL>::__cxa_finalize
+0x421a108c	65	ok	<EXTERNAL>::strcspn
+0x421a109c	74	ok	<EXTERNAL>::free
+0x421a10a8	81	ok	<EXTERNAL>::pthread_mutex_lock
+0x421a10b4	90	ok	<EXTERNAL>::memcpy
+0x421a10c0	99	ok	__android_log_write
+0x421a10cc	106	ok	<EXTERNAL>::mmap64
+0x421a10d8	115	ok	<EXTERNAL>::time
+0x421a10e4	124	ok	<EXTERNAL>::strdup
+0x421a10f0	133	ok	<EXTERNAL>::localtime_r
+0x421a10fc	142	ok	android_log_addFilterRule
+0x421a1108	149	ok	<EXTERNAL>::strcat
+0x421a1114	158	ok	<EXTERNAL>::lseek64
+0x421a1120	167	ok	<EXTERNAL>::strcpy
+0x421a112c	176	ok	<EXTERNAL>::open64
+0x421a1138	185	ok	<EXTERNAL>::getenv
+0x421a1144	194	ok	<EXTERNAL>::malloc
+0x421a1150	203	ok	<EXTERNAL>::strerror
+0x421a115c	212	ok	<EXTERNAL>::strftime
+0x421a1168	221	ok	<EXTERNAL>::strsep
+0x421a1174	230	ok	<EXTERNAL>::__ctype_tolower_loc
+0x421a118c	239	ok	<EXTERNAL>::__ctype_b_loc
+0x421a1198	248	ok	<EXTERNAL>::getpid
+0x421a11a4	257	ok	<EXTERNAL>::strtoul
+0x421a11b0	266	ok	<EXTERNAL>::strlen
+0x421a11bc	275	ok	<EXTERNAL>::fprintf
+0x421a11c8	284	ok	<EXTERNAL>::__errno_location
+0x421a11d4	293	ok	<EXTERNAL>::snprintf
+0x421a11e0	302	ok	android_lookupEventTag
+0x421a11ec	309	ok	<EXTERNAL>::write
+0x421a11f8	318	ok	<EXTERNAL>::fileno
+0x421a1204	327	ok	<EXTERNAL>::access
+0x421a1210	336	ok	<EXTERNAL>::writev
+0x421a121c	345	ok	android_log_format_new
+0x421a1228	352	ok	android_log_addFilterString
+0x421a1234	359	ok	<EXTERNAL>::munmap
+0x421a1240	368	ok	android_log_formatLogLine
+0x421a124c	375	ok	<EXTERNAL>::vsnprintf
+0x421a1258	384	ok	<EXTERNAL>::atoi
+0x421a1264	393	ok	<EXTERNAL>::qsort
+0x421a1270	400	ok	<EXTERNAL>::strncat
+0x421a1280	409	ok	<EXTERNAL>::fputs
+0x421a128c	418	ok	<EXTERNAL>::strncmp
+0x421a1298	427	ok	<EXTERNAL>::close
+0x421a12a8	436	ok	entry
+0x421a12cc	443	ok	FUN_421a12cc
+0x421a12f8	449	ok	FUN_421a12f8
+0x421a132c	455	ok	_FINI_0
+0x421a136c	466	ok	_INIT_0
+0x421a1378	472	ok	FUN_421a1378
+0x421a14c4	516	ok	__android_log_dev_available
+0x421a14fc	533	ok	__android_log_write
+0x421a15fc	583	ok	__android_log_buf_write
+0x421a170c	637	ok	__android_log_vprint
+0x421a1732	648	ok	__android_log_print
+0x421a176a	660	ok	__android_log_buf_print
+0x421a17a8	673	ok	__android_log_assert
+0x421a1800	698	ok	__android_log_bwrite
+0x421a1828	712	ok	__android_log_btwrite
+0x421a1860	737	ok	__android_log_bswrite
+0x421a18a8	767	ok	FUN_421a18a8
+0x421a18ac	773	ok	FUN_421a18ac
+0x421a1a60	897	ok	android_log_shouldPrintLine
+0x421a1a8c	922	ok	android_log_format_new
+0x421a1aa0	933	ok	android_log_format_free
+0x421a1abc	949	ok	android_log_setPrintFormat
+0x421a1ac0	956	ok	android_log_formatFromString
+0x421a1bbc	1013	ok	android_log_addFilterRule
+0x421a1c94	1103	ok	android_log_addFilterString
+0x421a1ce8	1130	ok	android_log_processLogBuffer
+0x421a1d84	1187	ok	android_log_processBinaryLogBuffer
+0x421a1e98	1259	ok	android_log_formatLogLine
+0x421a21b8	1408	ok	android_log_printLogLine
+0x421a2248	1442	ok	logprint_run_tests
+0x421a233c	1466	ok	FUN_421a233c
+0x421a235c	1481	ok	android_closeEventTagMap
+0x421a2378	1492	ok	android_openEventTagMap
+0x421a26ec	1697	ok	android_lookupEventTag
+0x421a2720	1723	ok	FUN_421a2720
+0x421a2c34	1881	ok	FUN_421a2c34
+0x421a2c80	1898	ok	FUN_421a2c80
+0x421a2d30	1945	ok	fakeLogOpen
+0x421a2de0	1970	ok	fakeLogClose
+0x421a2dec	1979	ok	fakeLogWritev
+0x421a2e98	1988	ok	FUN_421a2e98
+0x421a2ed4	1999	ok	FUN_421a2ed4
+0x421a2fe8	2095	ok	_DT_FINI
+0x421b5000		external	<EXTERNAL>::pthread_mutex_unlock
+0x421b5004		external	<EXTERNAL>::calloc
+0x421b5008		external	<EXTERNAL>::raise
+0x421b500c		external	<EXTERNAL>::strcmp
+0x421b5010		external	<EXTERNAL>::__cxa_finalize
+0x421b5014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x421b5018		external	<EXTERNAL>::strcspn
+0x421b501c		external	<EXTERNAL>::free
+0x421b5020		external	<EXTERNAL>::pthread_mutex_lock
+0x421b5024		external	<EXTERNAL>::memcpy
+0x421b5028		external	<EXTERNAL>::mmap64
+0x421b502c		external	<EXTERNAL>::time
+0x421b5030		external	<EXTERNAL>::strdup
+0x421b5034		external	<EXTERNAL>::localtime_r
+0x421b503c		external	<EXTERNAL>::strcat
+0x421b5040		external	<EXTERNAL>::lseek64
+0x421b5044		external	<EXTERNAL>::strcpy
+0x421b5048		external	<EXTERNAL>::open64
+0x421b504c		external	<EXTERNAL>::getenv
+0x421b5050		external	<EXTERNAL>::malloc
+0x421b5054		external	<EXTERNAL>::strerror
+0x421b5058		external	<EXTERNAL>::strftime
+0x421b505c		external	<EXTERNAL>::strsep
+0x421b5060		external	<EXTERNAL>::__ctype_tolower_loc
+0x421b5064		external	<EXTERNAL>::__gmon_start__
+0x421b5068		external	<EXTERNAL>::__ctype_b_loc
+0x421b506c		external	<EXTERNAL>::getpid
+0x421b5070		external	<EXTERNAL>::strtoul
+0x421b5074		external	<EXTERNAL>::strlen
+0x421b5078		external	<EXTERNAL>::fprintf
+0x421b507c		external	<EXTERNAL>::__errno_location
+0x421b5080		external	<EXTERNAL>::snprintf
+0x421b5084		external	<EXTERNAL>::write
+0x421b5088		external	<EXTERNAL>::fileno
+0x421b508c		external	<EXTERNAL>::access
+0x421b5090		external	<EXTERNAL>::writev
+0x421b5094		external	<EXTERNAL>::munmap
+0x421b5098		external	<EXTERNAL>::vsnprintf
+0x421b509c		external	<EXTERNAL>::atoi
+0x421b50a0		external	<EXTERNAL>::qsort
+0x421b50a4		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x421b50a8		external	<EXTERNAL>::strncat
+0x421b50ac		external	<EXTERNAL>::fputs
+0x421b50b0		external	<EXTERNAL>::strncmp
+0x421b50b4		external	<EXTERNAL>::close

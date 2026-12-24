@@ -1,0 +1,41 @@
+address	line	status	symbol
+0x1071c	1	ok	_DT_INIT
+0x1073c	8	ok	<EXTERNAL>::dfb_surface_lock_buffer
+0x10754	15	ok	<EXTERNAL>::dfb_surface_unlock_buffer
+0x10760	22	ok	<EXTERNAL>::direct_messages_error
+0x1077c	29	ok	<EXTERNAL>::dfb_scale_linear_32
+0x10788	36	ok	<EXTERNAL>::direct_calloc
+0x10794	43	ok	<EXTERNAL>::direct_messages_warn
+0x107b0	50	ok	<EXTERNAL>::dfb_copy_buffer_32
+0x107bc	57	ok	<EXTERNAL>::direct_malloc
+0x107c8	64	ok	<EXTERNAL>::__cxa_finalize
+0x107d8	71	ok	<EXTERNAL>::direct_free
+0x107e4	78	ok	IDirectFBImageProvider_BMP_dtor
+0x107f0	85	ok	IDirectFBImageProvider_BMP_ctor
+0x107fc	92	ok	FUN_000107fc
+0x10820	99	ok	FUN_00010820
+0x1084c	105	ok	FUN_0001084c
+0x10880	111	ok	_FINI_0
+0x108c0	122	ok	_INIT_0
+0x108dc	128	ok	FUN_000108dc
+0x109f0	149	ok	FUN_000109f0
+0x10a14	168	ok	FUN_00010a14
+0x10a30	179	ok	FUN_00010a30
+0x10f20	474	ok	FUN_00010f20
+0x112cc	709	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::dfb_surface_lock_buffer
+0x23004		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x23008		external	<EXTERNAL>::__gmon_start__
+0x2300c		external	<EXTERNAL>::dfb_surface_unlock_buffer
+0x23010		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23014		external	<EXTERNAL>::direct_messages_error
+0x23018		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2301c		external	<EXTERNAL>::DirectUnregisterInterface
+0x23020		external	<EXTERNAL>::dfb_scale_linear_32
+0x23024		external	<EXTERNAL>::direct_calloc
+0x23028		external	<EXTERNAL>::direct_messages_warn
+0x23030		external	<EXTERNAL>::DirectRegisterInterface
+0x23034		external	<EXTERNAL>::dfb_copy_buffer_32
+0x23038		external	<EXTERNAL>::direct_malloc
+0x2303c		external	<EXTERNAL>::__cxa_finalize
+0x23040		external	<EXTERNAL>::direct_free

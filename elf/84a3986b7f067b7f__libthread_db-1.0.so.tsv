@@ -1,0 +1,95 @@
+address	line	status	symbol
+0x10e6c	1	ok	_DT_INIT
+0x10e8c	8	ok	<EXTERNAL>::ps_pdwrite
+0x10e98	15	ok	<EXTERNAL>::calloc
+0x10ea4	24	ok	<EXTERNAL>::raise
+0x10eb0	33	ok	<EXTERNAL>::__cxa_finalize
+0x10ecc	40	ok	<EXTERNAL>::free
+0x10ed8	47	ok	<EXTERNAL>::ps_lsetregs
+0x10ee4	54	ok	<EXTERNAL>::ps_getpid
+0x10ef0	61	ok	<EXTERNAL>::ps_lgetfpregs
+0x10efc	68	ok	<EXTERNAL>::ps_lsetfpregs
+0x10f14	75	ok	<EXTERNAL>::ps_lgetregs
+0x10f20	82	ok	td_thr_tlsbase
+0x10f2c	89	ok	<EXTERNAL>::memset
+0x10f38	98	ok	<EXTERNAL>::write
+0x10f44	107	ok	<EXTERNAL>::ps_pdread
+0x10f50	114	ok	<EXTERNAL>::ps_get_thread_area
+0x10f5c	121	ok	<EXTERNAL>::__assert_fail
+0x10f68	128	ok	entry
+0x10f8c	135	ok	FUN_00010f8c
+0x10fb8	141	ok	FUN_00010fb8
+0x10fec	147	ok	_FINI_0
+0x1102c	158	ok	_INIT_0
+0x11030	164	ok	td_init
+0x11058	174	ok	td_log
+0x11080	184	ok	td_ta_new
+0x11124	225	ok	td_ta_delete
+0x11178	251	ok	td_ta_get_nthreads
+0x11204	285	ok	td_ta_get_ph
+0x11250	306	ok	td_ta_map_id2thr
+0x1129c	328	ok	FUN_0001129c
+0x11438	431	ok	td_ta_map_lwp2thr
+0x114ec	476	ok	FUN_000114ec
+0x11648	581	ok	td_ta_thr_iter
+0x1171c	620	ok	td_ta_tsd_iter
+0x1186c	707	ok	td_thr_get_info
+0x11ae0	879	ok	td_thr_getfpregs
+0x11b94	918	ok	td_thr_getgregs
+0x11c38	957	ok	td_thr_getxregs
+0x11c60	967	ok	td_thr_getxregsize
+0x11c88	977	ok	td_thr_setfpregs
+0x11d24	1009	ok	td_thr_setgregs
+0x11dc0	1041	ok	td_thr_setprio
+0x11de8	1051	ok	td_thr_setsigpending
+0x11e10	1061	ok	td_thr_setxregs
+0x11e38	1071	ok	td_thr_sigsetmask
+0x11e60	1081	ok	td_thr_tsd
+0x11ff0	1193	ok	FUN_00011ff0
+0x12074	1225	ok	td_thr_validate
+0x1212c	1264	ok	td_thr_dbsuspend
+0x12154	1274	ok	td_thr_dbresume
+0x1217c	1284	ok	td_ta_setconcurrency
+0x121c0	1304	ok	td_ta_enable_stats
+0x12204	1324	ok	td_ta_reset_stats
+0x12248	1344	ok	td_ta_get_stats
+0x1228c	1364	ok	td_ta_event_addr
+0x12330	1410	ok	td_thr_event_enable
+0x123bc	1436	ok	td_thr_set_event
+0x124e8	1514	ok	td_thr_clear_event
+0x12614	1592	ok	td_thr_event_getmsg
+0x12884	1748	ok	td_ta_set_event
+0x129e4	1836	ok	td_ta_event_getmsg
+0x12be0	1957	ok	td_ta_clear_event
+0x12d40	2045	ok	td_symbol_list
+0x12d4c	2051	ok	FUN_00012d4c
+0x12d84	2062	ok	td_thr_tlsbase
+0x1304c	2256	ok	td_thr_tls_get_addr
+0x13094	2273	ok	FUN_00013094
+0x130e4	2303	ok	FUN_000130e4
+0x13178	2350	ok	FUN_00013178
+0x13200	2397	ok	FUN_00013200
+0x13280	2444	ok	FUN_00013280
+0x132e0	2482	ok	FUN_000132e0
+0x13338	2518	ok	FUN_00013338
+0x13594	2544	ok	FUN_00013594
+0x135bc	2555	ok	_DT_FINI
+0x26000		external	<EXTERNAL>::ps_pdwrite
+0x26004		external	<EXTERNAL>::calloc
+0x26008		external	<EXTERNAL>::raise
+0x2600c		external	<EXTERNAL>::__cxa_finalize
+0x26010		external	<EXTERNAL>::ps_pglobal_lookup
+0x26014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x26018		external	<EXTERNAL>::free
+0x2601c		external	<EXTERNAL>::ps_lsetregs
+0x26020		external	<EXTERNAL>::ps_getpid
+0x26024		external	<EXTERNAL>::ps_lgetfpregs
+0x26028		external	<EXTERNAL>::ps_lsetfpregs
+0x2602c		external	<EXTERNAL>::__gmon_start__
+0x26030		external	<EXTERNAL>::ps_lgetregs
+0x26034		external	<EXTERNAL>::memset
+0x26038		external	<EXTERNAL>::write
+0x2603c		external	<EXTERNAL>::ps_pdread
+0x26040		external	<EXTERNAL>::ps_get_thread_area
+0x26044		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x26048		external	<EXTERNAL>::__assert_fail

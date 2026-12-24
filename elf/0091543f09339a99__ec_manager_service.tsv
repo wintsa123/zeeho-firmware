@@ -1,0 +1,409 @@
+address	line	status	symbol
+0x120dc	1	ok	_DT_INIT
+0x120fc	8	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::onQuitting
+0x12108	15	ok	<EXTERNAL>::std::__cxx11::string::string
+0x12114	22	ok	libutils.so::android::ProcessCallStack::ProcessCallStack
+0x12120	29	ok	<EXTERNAL>::std::__cxx11::string::append
+0x1212c	36	ok	<EXTERNAL>::abort
+0x12138	43	ok	libutils.so::android::ProcessCallStack::update
+0x12144	50	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::addState
+0x12150	57	ok	<EXTERNAL>::memcmp
+0x1215c	66	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::getCurrentState
+0x12168	73	ok	<EXTERNAL>::__libc_start_main
+0x12174	80	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x12180	87	ok	<EXTERNAL>::signal
+0x1218c	96	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::deferMessage
+0x121a4	103	ok	libutils.so::android::ProcessCallStack::~ProcessCallStack
+0x121b0	110	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::haltedProcessMessage
+0x121bc	117	ok	<EXTERNAL>::std::__cxx11::string::string
+0x121c8	124	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::unhandledMessage
+0x121d4	131	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x121e0	138	ok	libutils.so::android::CallStack::update
+0x121f0	145	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::transitionTo
+0x121fc	152	ok	<EXTERNAL>::std::__throw_length_error
+0x12208	159	ok	<EXTERNAL>::__cxa_guard_release
+0x12218	166	ok	<EXTERNAL>::operator.delete
+0x12224	173	ok	<EXTERNAL>::memset
+0x12230	182	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::setInitialState
+0x1223c	189	ok	<EXTERNAL>::perror
+0x12248	196	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::quitNow
+0x12254	203	ok	<EXTERNAL>::std::__cxx11::string::find
+0x12260	210	ok	<EXTERNAL>::__aeabi_atexit
+0x1226c	217	ok	<EXTERNAL>::getopt_long
+0x12278	224	ok	<EXTERNAL>::__android_log_print
+0x12284	231	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x12290	238	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::addState
+0x122a0	245	ok	<EXTERNAL>::pthread_mutex_unlock
+0x122bc	254	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::onHalting
+0x122c8	261	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x122d4	270	ok	<EXTERNAL>::service_framework::IPCInt32::deserialization
+0x122e0	277	ok	<EXTERNAL>::service_framework::Announcer::self
+0x122f0	284	ok	<EXTERNAL>::pthread_mutex_lock
+0x122fc	293	ok	<EXTERNAL>::strlen
+0x12308	302	ok	<EXTERNAL>::memcpy
+0x12318	311	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::sendMessage
+0x12324	318	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x12330	325	ok	<EXTERNAL>::waitpid
+0x1233c	334	ok	<EXTERNAL>::backtrace
+0x12348	341	ok	<EXTERNAL>::pthread_mutex_destroy
+0x12354	350	ok	<EXTERNAL>::splus_detector::DeviceDetector::self
+0x12360	357	ok	<EXTERNAL>::atoi
+0x1236c	366	ok	<EXTERNAL>::pthread_mutex_init
+0x12378	375	ok	libutils.so::android::ProcessCallStack::dump
+0x12384	382	ok	libutils.so::android::CallStack::dump
+0x12390	389	ok	<EXTERNAL>::__cxa_guard_acquire
+0x1239c	396	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::sendMessage
+0x123a8	403	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x123b4	410	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::obtainMessage
+0x123c0	417	ok	libutils.so::android::CallStack::~CallStack
+0x123cc	424	ok	<EXTERNAL>::fprintf
+0x123d8	433	ok	<EXTERNAL>::sigaction
+0x123e4	442	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::StateMachine
+0x123f0	449	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x123fc	456	ok	<EXTERNAL>::fputc
+0x12408	465	ok	libutils.so::android::CallStack::CallStack
+0x12414	472	ok	<EXTERNAL>::backtrace_symbols_fd
+0x12420	479	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::recordLogRec
+0x1242c	486	ok	<EXTERNAL>::memmove
+0x12438	495	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x12444	502	ok	<EXTERNAL>::HierarchicalStateMachine::StateMachine::start
+0x12450	509	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x1245c	516	ok	<EXTERNAL>::HierarchicalStateMachine::atomic::add
+0x12468	523	ok	<EXTERNAL>::puts
+0x12474	532	ok	<EXTERNAL>::fork
+0x12480	541	ok	<EXTERNAL>::kill
+0x1248c	550	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x12498	557	ok	<EXTERNAL>::operator.delete
+0x124a4	564	ok	<EXTERNAL>::operator.new
+0x124b0	573	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x124bc	580	ok	<EXTERNAL>::std::__cxx11::string::append
+0x124c8	587	ok	<EXTERNAL>::exit
+0x124d4	594	ok	<EXTERNAL>::fputs
+0x124e0	603	ok	FUN_000124e0
+0x12848	765	ok	entry
+0x12878	776	ok	FUN_00012878
+0x1289c	783	ok	FUN_0001289c
+0x128c0	789	ok	FUN_000128c0
+0x128ec	795	ok	_FINI_0
+0x12904	805	ok	_INIT_0
+0x12c24	811	ok	FUN_00012c24
+0x12c56	833	ok	FUN_00012c56
+0x12c9c	855	ok	FUN_00012c9c
+0x12d00	862	partial	FUN_00012d00
+0x12e4c	950	ok	FUN_00012e4c
+0x12eca	972	ok	FUN_00012eca
+0x12f06	985	ok	FUN_00012f06
+0x12f16	992	ok	FUN_00012f16
+0x12f28	1002	ok	FUN_00012f28
+0x12f3e	1011	ok	FUN_00012f3e
+0x12f4c	1018	ok	FUN_00012f4c
+0x12f5a	1029	ok	FUN_00012f5a
+0x12f6a	1036	ok	FUN_00012f6a
+0x12f7a	1043	ok	FUN_00012f7a
+0x12fa8	1050	ok	FUN_00012fa8
+0x1301c	1080	ok	FUN_0001301c
+0x1305c	1108	ok	FUN_0001305c
+0x13094	1127	ok	FUN_00013094
+0x130bc	1138	ok	FUN_000130bc
+0x130e4	1149	ok	FUN_000130e4
+0x13196	1177	ok	FUN_00013196
+0x131bc	1196	ok	FUN_000131bc
+0x13320	1257	ok	FUN_00013320
+0x13358	1274	ok	FUN_00013358
+0x133f4	1302	ok	FUN_000133f4
+0x13500	1310	ok	FUN_00013500
+0x135b0	1389	ok	FUN_000135b0
+0x13696	1424	ok	FUN_00013696
+0x136e2	1464	ok	FUN_000136e2
+0x13744	1499	ok	FUN_00013744
+0x138b6	1600	ok	FUN_000138b6
+0x138ea	1615	ok	FUN_000138ea
+0x13902	1630	ok	FUN_00013902
+0x1391a	1645	ok	FUN_0001391a
+0x13928	1652	ok	FUN_00013928
+0x13938	1659	ok	FUN_00013938
+0x13964	1673	ok	FUN_00013964
+0x13994	1687	ok	FUN_00013994
+0x139c4	1695	ok	FUN_000139c4
+0x139ec	1709	ok	FUN_000139ec
+0x13a24	1727	ok	FUN_00013a24
+0x13a38	1735	ok	FUN_00013a38
+0x13a94	1758	ok	FUN_00013a94
+0x13aa4	1767	ok	FUN_00013aa4
+0x13ae4	1782	ok	FUN_00013ae4
+0x13b2c	1799	ok	FUN_00013b2c
+0x13b50	1822	ok	FUN_00013b50
+0x13b82	1837	ok	FUN_00013b82
+0x13bb4	1852	ok	FUN_00013bb4
+0x13be6	1867	ok	FUN_00013be6
+0x13c18	1882	ok	FUN_00013c18
+0x13c4a	1897	ok	FUN_00013c4a
+0x13c7c	1912	ok	FUN_00013c7c
+0x13cae	1927	ok	FUN_00013cae
+0x13ce0	1942	ok	FUN_00013ce0
+0x13d12	1957	ok	FUN_00013d12
+0x13d44	1972	ok	FUN_00013d44
+0x13d76	1987	ok	FUN_00013d76
+0x13da8	2002	ok	FUN_00013da8
+0x13dbe	2014	ok	FUN_00013dbe
+0x13dd8	2024	ok	FUN_00013dd8
+0x13df2	2034	ok	FUN_00013df2
+0x13e0e	2043	ok	FUN_00013e0e
+0x13e2a	2052	ok	FUN_00013e2a
+0x13e60	2061	ok	FUN_00013e60
+0x13e7a	2071	ok	FUN_00013e7a
+0x13ec6	2086	ok	FUN_00013ec6
+0x13ede	2094	ok	FUN_00013ede
+0x13ef6	2102	ok	FUN_00013ef6
+0x13f04	2109	ok	FUN_00013f04
+0x13f24	2121	ok	FUN_00013f24
+0x13fe8	2149	ok	FUN_00013fe8
+0x140ec	2188	ok	FUN_000140ec
+0x14128	2217	ok	FUN_00014128
+0x1417c	2240	ok	FUN_0001417c
+0x1419c	2252	ok	FUN_0001419c
+0x142c0	2294	ok	FUN_000142c0
+0x143c4	2369	ok	service_framework::IPCString::~IPCString
+0x143e8	2377	ok	service_framework::IPCString::~IPCString
+0x143fc	2385	ok	FUN_000143fc
+0x14430	2395	ok	FUN_00014430
+0x144cc	2433	ok	FUN_000144cc
+0x144e0	2441	ok	FUN_000144e0
+0x14520	2453	ok	FUN_00014520
+0x14534	2461	ok	FUN_00014534
+0x145bc	2481	ok	FUN_000145bc
+0x145d4	2489	ok	FUN_000145d4
+0x1464e	2498	ok	FUN_0001464e
+0x14664	2506	ok	FUN_00014664
+0x147cc	2581	ok	FUN_000147cc
+0x14804	2600	ok	FUN_00014804
+0x148b8	2628	ok	FUN_000148b8
+0x148c4	2634	ok	FUN_000148c4
+0x148ca	2641	ok	FUN_000148ca
+0x148f2	2662	ok	FUN_000148f2
+0x1491a	2683	ok	FUN_0001491a
+0x14942	2704	ok	FUN_00014942
+0x14a62	2725	ok	FUN_00014a62
+0x14a6a	2735	ok	FUN_00014a6a
+0x14ab0	2757	ok	FUN_00014ab0
+0x14b14	2764	ok	FUN_00014b14
+0x14b30	2772	ok	FUN_00014b30
+0x14bb6	2780	ok	FUN_00014bb6
+0x14be4	2791	ok	FUN_00014be4
+0x14c7c	2853	ok	FUN_00014c7c
+0x14c9e	2868	ok	FUN_00014c9e
+0x14cd4	2884	ok	FUN_00014cd4
+0x14d64	2898	ok	FUN_00014d64
+0x14db4	2918	ok	FUN_00014db4
+0x14e28	2940	ok	FUN_00014e28
+0x14eb4	2970	ok	FUN_00014eb4
+0x14f04	2990	ok	FUN_00014f04
+0x14f8e	3018	ok	FUN_00014f8e
+0x150a4	3066	ok	FUN_000150a4
+0x1537c	3120	ok	FUN_0001537c
+0x153b0	3138	ok	FUN_000153b0
+0x1541c	3162	ok	FUN_0001541c
+0x158d4	3189	ok	FUN_000158d4
+0x15910	3201	ok	FUN_00015910
+0x15926	3209	ok	FUN_00015926
+0x15950	3230	ok	FUN_00015950
+0x1597a	3251	ok	FUN_0001597a
+0x15b1c	3272	ok	FUN_00015b1c
+0x15b64	3294	ok	FUN_00015b64
+0x15c20	3301	ok	FUN_00015c20
+0x15c64	3308	ok	FUN_00015c64
+0x15cbc	3315	ok	FUN_00015cbc
+0x15ce4	3327	ok	FUN_00015ce4
+0x15d00	3335	ok	FUN_00015d00
+0x15d14	3343	ok	FUN_00015d14
+0x15d30	3351	ok	FUN_00015d30
+0x15d44	3359	ok	FUN_00015d44
+0x15d60	3367	ok	FUN_00015d60
+0x15d74	3375	ok	FUN_00015d74
+0x15d90	3383	ok	FUN_00015d90
+0x15da4	3391	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,void*(*)()>,std::_Select1st<std::pair<std::__cxx11::string_const,void*(*)()>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,void*(*)()>>>::_M_erase
+0x15dcc	3410	ok	FUN_00015dcc
+0x15df0	3421	ok	FUN_00015df0
+0x15e04	3429	ok	FUN_00015e04
+0x15e24	3437	ok	FUN_00015e24
+0x15e38	3445	ok	FUN_00015e38
+0x15ef4	3514	ok	FUN_00015ef4
+0x16048	3545	ok	FUN_00016048
+0x16060	3557	ok	FUN_00016060
+0x160a0	3569	ok	FUN_000160a0
+0x160b4	3581	ok	FUN_000160b4
+0x16980	3593	ok	FUN_00016980
+0x169c8	3615	ok	FUN_000169c8
+0x16b74	3622	ok	FUN_00016b74
+0x16bb8	3629	ok	FUN_00016bb8
+0x16bfc	3636	ok	FUN_00016bfc
+0x16c10	3643	ok	FUN_00016c10
+0x16c24	3650	ok	FUN_00016c24
+0x16c38	3657	ok	FUN_00016c38
+0x16c4c	3664	ok	FUN_00016c4c
+0x16cb8	3671	ok	FUN_00016cb8
+0x16ccc	3678	ok	FUN_00016ccc
+0x16cfc	3689	ok	FUN_00016cfc
+0x16d40	3696	ok	FUN_00016d40
+0x16d84	3703	ok	FUN_00016d84
+0x16d98	3710	ok	FUN_00016d98
+0x16e40	3720	ok	FUN_00016e40
+0x16e68	3732	ok	FUN_00016e68
+0x16e84	3740	ok	FUN_00016e84
+0x16e98	3748	ok	FUN_00016e98
+0x16eb4	3756	ok	FUN_00016eb4
+0x16ec8	3764	ok	FUN_00016ec8
+0x16ee4	3772	ok	FUN_00016ee4
+0x16ef8	3780	ok	FUN_00016ef8
+0x16f14	3788	ok	FUN_00016f14
+0x16f28	3796	ok	FUN_00016f28
+0x16f44	3804	ok	FUN_00016f44
+0x16f58	3812	ok	FUN_00016f58
+0x16f74	3820	ok	FUN_00016f74
+0x16f88	3828	ok	FUN_00016f88
+0x16fa4	3836	ok	FUN_00016fa4
+0x16fb8	3844	ok	FUN_00016fb8
+0x16fd4	3852	ok	FUN_00016fd4
+0x16fe8	3860	ok	FUN_00016fe8
+0x17004	3868	ok	FUN_00017004
+0x17018	3876	ok	FUN_00017018
+0x17034	3884	ok	FUN_00017034
+0x17048	3892	ok	FUN_00017048
+0x17064	3900	ok	FUN_00017064
+0x17078	3908	ok	FUN_00017078
+0x17094	3916	ok	FUN_00017094
+0x170a8	3924	ok	FUN_000170a8
+0x170c8	3932	ok	FUN_000170c8
+0x170dc	3940	ok	FUN_000170dc
+0x173e4	4027	ok	FUN_000173e4
+0x17460	4047	ok	FUN_00017460
+0x17474	4059	ok	FUN_00017474
+0x17510	4074	ok	FUN_00017510
+0x17544	4090	ok	FUN_00017544
+0x175d4	4104	ok	FUN_000175d4
+0x175e8	4116	ok	FUN_000175e8
+0x17684	4131	ok	FUN_00017684
+0x17698	4143	ok	FUN_00017698
+0x17734	4158	ok	FUN_00017734
+0x17748	4170	ok	FUN_00017748
+0x177c8	4182	ok	FUN_000177c8
+0x177f0	4194	ok	FUN_000177f0
+0x17850	4210	ok	FUN_00017850
+0x178ac	4228	ok	FUN_000178ac
+0x178d4	4240	ok	FUN_000178d4
+0x17924	4253	ok	FUN_00017924
+0x17978	4270	ok	FUN_00017978
+0x1798c	4282	ok	FUN_0001798c
+0x17a0c	4294	ok	FUN_00017a0c
+0x17a20	4306	ok	FUN_00017a20
+0x17a5c	4318	ok	FUN_00017a5c
+0x17a94	4331	ok	FUN_00017a94
+0x17aa8	4343	ok	FUN_00017aa8
+0x17b28	4355	ok	FUN_00017b28
+0x17b3c	4367	ok	FUN_00017b3c
+0x17b8a	4382	ok	FUN_00017b8a
+0x17bc0	4398	ok	FUN_00017bc0
+0x17c50	4412	ok	FUN_00017c50
+0x17dac	4421	ok	FUN_00017dac
+0x17de4	4439	ok	FUN_00017de4
+0x17df8	4447	ok	FUN_00017df8
+0x17e18	4456	ok	FUN_00017e18
+0x17e2c	4464	ok	FUN_00017e2c
+0x17e4c	4473	ok	FUN_00017e4c
+0x17e60	4481	ok	FUN_00017e60
+0x17e80	4490	ok	FUN_00017e80
+0x17e94	4498	ok	FUN_00017e94
+0x17eb4	4507	ok	FUN_00017eb4
+0x17ec8	4515	ok	FUN_00017ec8
+0x17ee8	4524	ok	FUN_00017ee8
+0x17efc	4532	ok	FUN_00017efc
+0x17f1c	4541	ok	FUN_00017f1c
+0x17f30	4549	ok	FUN_00017f30
+0x17f50	4558	ok	FUN_00017f50
+0x17fc2	4566	ok	FUN_00017fc2
+0x17fd0	4573	ok	FUN_00017fd0
+0x17fe4	4580	ok	FUN_00017fe4
+0x17ff4	4588	ok	FUN_00017ff4
+0x18004	4595	ok	FUN_00018004
+0x18048	4612	ok	_DT_FINI
+0x2c000		external	<EXTERNAL>::__gmon_start__
+0x2c028		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::addState
+0x2c02c		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::obtainMessage
+0x2c030		external	<EXTERNAL>::fork
+0x2c034		external	libutils.so::android::ProcessCallStack::ProcessCallStack
+0x2c038		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::unhandledMessage
+0x2c03c		external	<EXTERNAL>::abort
+0x2c040		external	<EXTERNAL>::std::__cxx11::string::find
+0x2c044		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x2c048		external	<EXTERNAL>::std::__cxx11::string::string
+0x2c04c		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x2c050		external	<EXTERNAL>::std::__cxx11::string::compare
+0x2c054		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::setInitialState
+0x2c058		external	<EXTERNAL>::pthread_mutex_lock
+0x2c05c		external	<EXTERNAL>::fputc
+0x2c060		external	<EXTERNAL>::__cxa_guard_release
+0x2c064		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::deferMessage
+0x2c068		external	<EXTERNAL>::service_framework::Announcer::self
+0x2c06c		external	<EXTERNAL>::__libc_start_main
+0x2c070		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::onQuitting
+0x2c074		external	<EXTERNAL>::std::__cxx11::string::compare
+0x2c078		external	<EXTERNAL>::std::__throw_bad_alloc
+0x2c07c		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::addState
+0x2c080		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x2c084		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::quitNow
+0x2c088		external	<EXTERNAL>::std::__cxx11::string::string
+0x2c08c		external	<EXTERNAL>::pthread_mutex_unlock
+0x2c090		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x2c094		external	<EXTERNAL>::memcpy
+0x2c098		external	<EXTERNAL>::memmove
+0x2c09c		external	<EXTERNAL>::fputs
+0x2c0a0		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::sendMessage
+0x2c0a4		external	<EXTERNAL>::__aeabi_atexit
+0x2c0a8		external	<EXTERNAL>::pthread_mutex_destroy
+0x2c0ac		external	libutils.so::android::ProcessCallStack::dump
+0x2c0b0		external	<EXTERNAL>::perror
+0x2c0b4		external	<EXTERNAL>::__cxa_guard_acquire
+0x2c0b8		external	<EXTERNAL>::puts
+0x2c0bc		external	libutils.so::android::ProcessCallStack::~ProcessCallStack
+0x2c0c0		external	<EXTERNAL>::service_framework::IPCInt32::deserialization
+0x2c0c4		external	<EXTERNAL>::kill
+0x2c0c8		external	<EXTERNAL>::execl
+0x2c0cc		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::sendMessage
+0x2c0d0		external	libutils.so::android::CallStack::update
+0x2c0d4		external	<EXTERNAL>::backtrace
+0x2c0d8		external	<EXTERNAL>::HierarchicalStateMachine::atomic::add
+0x2c0dc		external	<EXTERNAL>::operator.new
+0x2c0e0		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x2c0e4		external	<EXTERNAL>::signal
+0x2c0e8		external	libutils.so::android::CallStack::CallStack
+0x2c0ec		external	<EXTERNAL>::sigaction
+0x2c0f0		external	<EXTERNAL>::strlen
+0x2c0f4		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::transitionTo
+0x2c0f8		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::StateMachine
+0x2c0fc		external	<EXTERNAL>::std::__throw_length_error
+0x2c100		external	<EXTERNAL>::operator.delete
+0x2c104		external	<EXTERNAL>::fprintf
+0x2c108		external	<EXTERNAL>::exit
+0x2c10c		external	<EXTERNAL>::memcmp
+0x2c110		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::onHalting
+0x2c114		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::start
+0x2c118		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x2c11c		external	<EXTERNAL>::__android_log_print
+0x2c120		external	<EXTERNAL>::backtrace_symbols_fd
+0x2c124		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x2c128		external	<EXTERNAL>::splus_detector::DeviceDetector::self
+0x2c12c		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x2c130		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::haltedProcessMessage
+0x2c134		external	libutils.so::android::CallStack::dump
+0x2c138		external	<EXTERNAL>::pthread_mutex_init
+0x2c13c		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::recordLogRec
+0x2c140		external	<EXTERNAL>::std::__cxx11::string::append
+0x2c144		external	<EXTERNAL>::std::__cxx11::string::append
+0x2c148		external	<EXTERNAL>::HierarchicalStateMachine::StateMachine::getCurrentState
+0x2c14c		external	<EXTERNAL>::memset
+0x2c150		external	<EXTERNAL>::getopt_long
+0x2c154		external	libutils.so::android::ProcessCallStack::update
+0x2c158		external	<EXTERNAL>::atoi
+0x2c15c		external	libutils.so::android::CallStack::~CallStack
+0x2c160		external	<EXTERNAL>::operator.delete
+0x2c164		external	<EXTERNAL>::waitpid

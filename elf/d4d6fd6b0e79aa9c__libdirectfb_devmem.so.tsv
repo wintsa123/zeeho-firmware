@@ -1,0 +1,84 @@
+address	line	status	symbol
+0x10ce8	1	ok	_DT_INIT
+0x10d08	8	ok	<EXTERNAL>::open
+0x10d14	17	ok	<EXTERNAL>::mmap
+0x10d20	26	ok	<EXTERNAL>::dfb_surface_pool_leave
+0x10d2c	33	ok	<EXTERNAL>::core_arena_add_shared_field
+0x10d44	40	ok	<EXTERNAL>::dfb_surface_pool_destroy
+0x10d50	47	ok	<EXTERNAL>::fusion_ref_stat
+0x10d5c	54	ok	<EXTERNAL>::dfb_core_shmpool
+0x10d68	61	ok	<EXTERNAL>::fusion_shcalloc
+0x10d74	68	ok	<EXTERNAL>::direct_messages_error
+0x10d90	75	ok	<EXTERNAL>::dfb_gfxcard_memory_length
+0x10d9c	82	ok	<EXTERNAL>::dfb_core_get_part
+0x10da8	89	ok	<EXTERNAL>::dfb_surface_pool_join
+0x10db4	96	ok	<EXTERNAL>::direct_messages_perror
+0x10dc0	103	ok	<EXTERNAL>::raise
+0x10dcc	112	ok	<EXTERNAL>::direct_calloc
+0x10dd8	119	ok	<EXTERNAL>::direct_messages_warn
+0x10de4	126	ok	<EXTERNAL>::close
+0x10df0	135	ok	dfb_surfacemanager_destroy
+0x10dfc	142	ok	<EXTERNAL>::direct_messages_bug
+0x10e08	149	ok	<EXTERNAL>::core_arena_get_shared_field
+0x10e18	156	ok	dfb_surfacemanager_allocate
+0x10e24	163	ok	dfb_surfacemanager_create
+0x10e30	170	ok	<EXTERNAL>::dfb_surface_pool_initialize
+0x10e3c	177	ok	<EXTERNAL>::munmap
+0x10e48	186	ok	<EXTERNAL>::dfb_gfxcard_calc_buffer_size
+0x10e58	193	ok	<EXTERNAL>::fusion_shfree
+0x10e64	200	ok	<EXTERNAL>::__errno_location
+0x10e70	209	ok	<EXTERNAL>::__cxa_finalize
+0x10e7c	216	ok	<EXTERNAL>::direct_free
+0x10e88	223	ok	dfb_surfacemanager_deallocate
+0x10e98	230	ok	directfb_devmem
+0x10ec4	237	ok	FUN_00010ec4
+0x10ee8	244	ok	FUN_00010ee8
+0x10f14	250	ok	FUN_00010f14
+0x10f48	256	ok	_FINI_0
+0x10f88	267	ok	_INIT_0
+0x11078	273	ok	FUN_00011078
+0x11100	294	ok	FUN_00011100
+0x11228	346	ok	FUN_00011228
+0x11378	405	ok	FUN_00011378
+0x11580	470	ok	FUN_00011580
+0x11594	481	ok	FUN_00011594
+0x115f8	508	ok	FUN_000115f8
+0x11694	554	ok	dfb_surfacemanager_create
+0x11728	587	ok	dfb_surfacemanager_destroy
+0x1174c	606	ok	dfb_surfacemanager_allocate
+0x118d4	708	ok	dfb_surfacemanager_displace
+0x11aec	890	ok	dfb_surfacemanager_deallocate
+0x11b98	939	ok	FUN_00011b98
+0x11e54	988	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::open
+0x24004		external	<EXTERNAL>::mmap
+0x24008		external	<EXTERNAL>::dfb_surface_pool_leave
+0x2400c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x24010		external	<EXTERNAL>::core_arena_add_shared_field
+0x24014		external	<EXTERNAL>::__gmon_start__
+0x24018		external	<EXTERNAL>::dfb_surface_pool_destroy
+0x2401c		external	<EXTERNAL>::fusion_ref_stat
+0x24020		external	<EXTERNAL>::dfb_core_shmpool
+0x24024		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24028		external	<EXTERNAL>::fusion_shcalloc
+0x2402c		external	<EXTERNAL>::direct_messages_error
+0x24030		external	<EXTERNAL>::direct_modules_register
+0x24034		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x24038		external	<EXTERNAL>::dfb_gfxcard_memory_length
+0x2403c		external	<EXTERNAL>::dfb_core_get_part
+0x24040		external	<EXTERNAL>::dfb_surface_pool_join
+0x24044		external	<EXTERNAL>::direct_messages_perror
+0x24048		external	<EXTERNAL>::raise
+0x2404c		external	<EXTERNAL>::direct_calloc
+0x24050		external	<EXTERNAL>::direct_messages_warn
+0x24054		external	<EXTERNAL>::close
+0x24058		external	<EXTERNAL>::direct_messages_bug
+0x24060		external	<EXTERNAL>::core_arena_get_shared_field
+0x24064		external	<EXTERNAL>::dfb_surface_pool_initialize
+0x24068		external	<EXTERNAL>::munmap
+0x24070		external	<EXTERNAL>::dfb_gfxcard_calc_buffer_size
+0x24074		external	<EXTERNAL>::fusion_shfree
+0x24078		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x2407c		external	<EXTERNAL>::__errno_location
+0x24084		external	<EXTERNAL>::__cxa_finalize
+0x24088		external	<EXTERNAL>::direct_free

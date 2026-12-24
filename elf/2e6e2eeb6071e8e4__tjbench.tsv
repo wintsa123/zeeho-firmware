@@ -1,0 +1,178 @@
+address	line	status	symbol
+0x11120	1	ok	_DT_INIT
+0x11140	8	ok	<EXTERNAL>::calloc
+0x1114c	17	ok	<EXTERNAL>::tjAlloc
+0x11158	24	ok	<EXTERNAL>::raise
+0x11164	33	ok	<EXTERNAL>::tjGetErrorStr
+0x11170	40	ok	<EXTERNAL>::strtol
+0x1117c	49	ok	<EXTERNAL>::printf
+0x11188	58	ok	<EXTERNAL>::tjTransform
+0x11194	65	ok	<EXTERNAL>::fopen
+0x111a0	74	ok	<EXTERNAL>::longjmp
+0x111ac	81	ok	<EXTERNAL>::fflush
+0x111b8	90	ok	<EXTERNAL>::_setjmp
+0x111c4	99	ok	<EXTERNAL>::free
+0x111d0	106	ok	<EXTERNAL>::tjCompressFromYUV
+0x111dc	113	ok	<EXTERNAL>::ferror
+0x111e8	122	ok	<EXTERNAL>::memcpy
+0x111f4	131	ok	<EXTERNAL>::ftell
+0x11200	140	ok	<EXTERNAL>::tjInitTransform
+0x1120c	147	ok	<EXTERNAL>::tjFree
+0x11218	154	ok	<EXTERNAL>::tjBufSize
+0x11224	161	ok	<EXTERNAL>::tjEncodeYUV3
+0x11230	168	ok	<EXTERNAL>::tjInitCompress
+0x1123c	175	ok	<EXTERNAL>::strcasecmp
+0x1124c	184	ok	<EXTERNAL>::fwrite
+0x11258	193	ok	<EXTERNAL>::gettimeofday
+0x11264	202	ok	<EXTERNAL>::fread
+0x11270	211	ok	<EXTERNAL>::jpeg_std_error
+0x1127c	218	ok	<EXTERNAL>::puts
+0x11288	227	ok	<EXTERNAL>::tjDecodeYUV
+0x11294	234	ok	<EXTERNAL>::malloc
+0x112a0	243	ok	<EXTERNAL>::jpeg_destroy_decompress
+0x112ac	250	ok	<EXTERNAL>::log10
+0x112b8	259	ok	<EXTERNAL>::__libc_start_main
+0x112c4	266	ok	<EXTERNAL>::strerror
+0x112d0	275	ok	<EXTERNAL>::jpeg_calc_output_dimensions
+0x112dc	282	ok	<EXTERNAL>::__ctype_toupper_loc
+0x112f4	291	ok	<EXTERNAL>::tjInitDecompress
+0x11300	298	ok	<EXTERNAL>::exit
+0x1130c	305	ok	<EXTERNAL>::feof
+0x11318	314	ok	<EXTERNAL>::jpeg_CreateCompress
+0x11324	321	ok	<EXTERNAL>::strlen
+0x11330	330	ok	<EXTERNAL>::strchr
+0x1133c	339	ok	<EXTERNAL>::fprintf
+0x11348	348	ok	<EXTERNAL>::ungetc
+0x11354	357	ok	<EXTERNAL>::tjCompress2
+0x11360	364	ok	<EXTERNAL>::__errno_location
+0x1136c	373	ok	<EXTERNAL>::snprintf
+0x11378	382	ok	<EXTERNAL>::__isoc99_sscanf
+0x11384	389	ok	<EXTERNAL>::tjDecompressToYUV2
+0x11390	396	ok	<EXTERNAL>::tjDestroy
+0x113a0	403	ok	<EXTERNAL>::memset
+0x113ac	412	ok	<EXTERNAL>::putchar
+0x113b8	421	ok	<EXTERNAL>::tjGetScalingFactors
+0x113c4	428	ok	<EXTERNAL>::strtod
+0x113d0	437	ok	<EXTERNAL>::ceil
+0x113dc	446	ok	<EXTERNAL>::fclose
+0x113e8	455	ok	<EXTERNAL>::jpeg_destroy_compress
+0x113f4	462	ok	<EXTERNAL>::strrchr
+0x11400	471	ok	<EXTERNAL>::tjBufSizeYUV2
+0x1140c	478	ok	<EXTERNAL>::tjDecompressHeader3
+0x11418	485	ok	<EXTERNAL>::putc
+0x11424	494	ok	<EXTERNAL>::tjDecompress2
+0x11430	501	ok	<EXTERNAL>::fseek
+0x1143c	510	ok	<EXTERNAL>::jpeg_CreateDecompress
+0x11448	517	ok	<EXTERNAL>::abort
+0x11454	524	ok	<EXTERNAL>::getc
+0x11460	533	ok	FUN_00011460
+0x11e8c	984	ok	entry
+0x11ebc	995	ok	FUN_00011ebc
+0x11ee0	1002	ok	FUN_00011ee0
+0x11f04	1008	ok	FUN_00011f04
+0x11f30	1014	ok	_FINI_0
+0x11f48	1024	ok	_INIT_0
+0x12060	1030	ok	FUN_00012060
+0x120c8	1050	ok	FUN_000120c8
+0x129b8	1480	ok	FUN_000129b8
+0x133b0	1941	ok	FUN_000133b0
+0x13fec	2527	ok	FUN_00013fec
+0x142d8	2604	ok	FUN_000142d8
+0x14a9c	3134	ok	FUN_00014a9c
+0x14ab0	3145	ok	FUN_00014ab0
+0x14df8	3448	ok	FUN_00014df8
+0x150dc	3673	ok	FUN_000150dc
+0x150e8	3679	ok	FUN_000150e8
+0x1517c	3699	ok	FUN_0001517c
+0x15364	3910	ok	FUN_00015364
+0x1566c	4125	ok	FUN_0001566c
+0x15c4c	4471	ok	FUN_00015c4c
+0x15c78	4483	ok	FUN_00015c78
+0x15ce0	4519	ok	FUN_00015ce0
+0x15dac	4582	ok	FUN_00015dac
+0x15df0	4616	ok	FUN_00015df0
+0x15e68	4665	ok	FUN_00015e68
+0x15e90	4680	ok	FUN_00015e90
+0x15f64	4734	ok	FUN_00015f64
+0x15fc0	4768	ok	FUN_00015fc0
+0x15ff4	4802	ok	FUN_00015ff4
+0x16238	4948	ok	FUN_00016238
+0x1625c	4961	ok	FUN_0001625c
+0x167b4	5402	ok	FUN_000167b4
+0x168b8	5497	ok	FUN_000168b8
+0x16a8c	5615	ok	FUN_00016a8c
+0x16d7c	5819	ok	FUN_00016d7c
+0x17008	5900	ok	FUN_00017008
+0x1708c	5919	ok	FUN_0001708c
+0x17140	5966	ok	FUN_00017140
+0x173b8	5992	ok	FUN_000173b8
+0x173be	6041	ok	FUN_000173be
+0x1764c	6086	ok	FUN_0001764c
+0x17674	6097	ok	FUN_00017674
+0x176b8	6114	ok	_DT_FINI
+0x2b004		external	<EXTERNAL>::__gmon_start__
+0x2b00c		external	<EXTERNAL>::tjFree
+0x2b010		external	<EXTERNAL>::malloc
+0x2b014		external	<EXTERNAL>::jpeg_calc_output_dimensions
+0x2b018		external	<EXTERNAL>::jpeg_destroy_compress
+0x2b01c		external	<EXTERNAL>::_setjmp
+0x2b020		external	<EXTERNAL>::gettimeofday
+0x2b024		external	<EXTERNAL>::tjDecodeYUV
+0x2b028		external	<EXTERNAL>::__errno_location
+0x2b02c		external	<EXTERNAL>::fflush
+0x2b030		external	<EXTERNAL>::fopen
+0x2b034		external	<EXTERNAL>::tjGetScalingFactors
+0x2b038		external	<EXTERNAL>::getc
+0x2b03c		external	<EXTERNAL>::printf
+0x2b040		external	<EXTERNAL>::tjTransform
+0x2b044		external	<EXTERNAL>::free
+0x2b048		external	<EXTERNAL>::ferror
+0x2b04c		external	<EXTERNAL>::strcasecmp
+0x2b050		external	<EXTERNAL>::__libc_start_main
+0x2b054		external	<EXTERNAL>::tjEncodeYUV3
+0x2b058		external	<EXTERNAL>::strchr
+0x2b05c		external	<EXTERNAL>::strrchr
+0x2b060		external	<EXTERNAL>::tjInitTransform
+0x2b064		external	<EXTERNAL>::fprintf
+0x2b068		external	<EXTERNAL>::fread
+0x2b06c		external	<EXTERNAL>::jpeg_destroy_decompress
+0x2b070		external	<EXTERNAL>::__isoc99_sscanf
+0x2b074		external	<EXTERNAL>::tjBufSizeYUV2
+0x2b078		external	<EXTERNAL>::abort
+0x2b07c		external	<EXTERNAL>::tjInitCompress
+0x2b080		external	<EXTERNAL>::fseek
+0x2b084		external	<EXTERNAL>::strlen
+0x2b088		external	<EXTERNAL>::putchar
+0x2b08c		external	<EXTERNAL>::jpeg_std_error
+0x2b090		external	<EXTERNAL>::tjCompressFromYUV
+0x2b094		external	<EXTERNAL>::strerror
+0x2b098		external	<EXTERNAL>::exit
+0x2b09c		external	<EXTERNAL>::feof
+0x2b0a0		external	<EXTERNAL>::memset
+0x2b0a4		external	<EXTERNAL>::strtod
+0x2b0a8		external	<EXTERNAL>::ceil
+0x2b0ac		external	<EXTERNAL>::putc
+0x2b0b0		external	<EXTERNAL>::memcpy
+0x2b0b4		external	<EXTERNAL>::tjCompress2
+0x2b0b8		external	<EXTERNAL>::tjDestroy
+0x2b0bc		external	<EXTERNAL>::raise
+0x2b0c0		external	<EXTERNAL>::jpeg_CreateDecompress
+0x2b0c4		external	<EXTERNAL>::jpeg_CreateCompress
+0x2b0c8		external	<EXTERNAL>::ungetc
+0x2b0cc		external	<EXTERNAL>::tjDecompressHeader3
+0x2b0d0		external	<EXTERNAL>::fclose
+0x2b0d4		external	<EXTERNAL>::log10
+0x2b0d8		external	<EXTERNAL>::strtol
+0x2b0dc		external	<EXTERNAL>::__ctype_toupper_loc
+0x2b0e0		external	<EXTERNAL>::tjAlloc
+0x2b0e4		external	<EXTERNAL>::tjBufSize
+0x2b0e8		external	<EXTERNAL>::tjInitDecompress
+0x2b0ec		external	<EXTERNAL>::longjmp
+0x2b0f0		external	<EXTERNAL>::ftell
+0x2b0f4		external	<EXTERNAL>::snprintf
+0x2b0f8		external	<EXTERNAL>::calloc
+0x2b0fc		external	<EXTERNAL>::puts
+0x2b100		external	<EXTERNAL>::tjDecompressToYUV2
+0x2b104		external	<EXTERNAL>::tjDecompress2
+0x2b108		external	<EXTERNAL>::tjGetErrorStr
+0x2b10c		external	<EXTERNAL>::fwrite

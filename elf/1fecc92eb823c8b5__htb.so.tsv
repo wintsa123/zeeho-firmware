@@ -1,0 +1,46 @@
+address	line	status	symbol
+0x10628	1	ok	_DT_INIT
+0x1064c	8	ok	<EXTERNAL>::nl_cli_tc_register
+0x10658	15	ok	<EXTERNAL>::__cxa_finalize
+0x10664	22	ok	<EXTERNAL>::nl_cli_fatal
+0x10670	29	ok	<EXTERNAL>::nl_cli_parse_u32
+0x1067c	36	ok	<EXTERNAL>::rtnl_htb_set_prio
+0x10688	43	ok	<EXTERNAL>::rtnl_htb_set_defcls
+0x10694	50	ok	<EXTERNAL>::puts
+0x106a0	59	ok	<EXTERNAL>::rtnl_htb_set_rate
+0x106b8	66	ok	<EXTERNAL>::getopt_long
+0x106c4	73	ok	<EXTERNAL>::rtnl_htb_set_quantum
+0x106d0	80	ok	<EXTERNAL>::rtnl_htb_set_ceil
+0x106dc	87	ok	<EXTERNAL>::rtnl_htb_set_cbuffer
+0x106e8	94	ok	<EXTERNAL>::rtnl_htb_set_rbuffer
+0x106f8	101	ok	<EXTERNAL>::nl_cli_tc_unregister
+0x10704	108	ok	<EXTERNAL>::rtnl_htb_set_rate2quantum
+0x10710	115	ok	<EXTERNAL>::nl_size2int
+0x1071c	122	ok	entry
+0x1073c	130	ok	_INIT_1
+0x1075c	138	ok	FUN_0001075c
+0x10780	145	ok	FUN_00010780
+0x107ac	151	ok	FUN_000107ac
+0x107e0	157	ok	_FINI_0
+0x10820	168	ok	_INIT_0
+0x10824	174	ok	FUN_00010824
+0x10a24	292	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::nl_cli_tc_register
+0x23004		external	<EXTERNAL>::__cxa_finalize
+0x23008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2300c		external	<EXTERNAL>::nl_cli_fatal
+0x23010		external	<EXTERNAL>::nl_cli_parse_u32
+0x23014		external	<EXTERNAL>::rtnl_htb_set_prio
+0x23018		external	<EXTERNAL>::rtnl_htb_set_defcls
+0x2301c		external	<EXTERNAL>::puts
+0x23020		external	<EXTERNAL>::rtnl_htb_set_rate
+0x23024		external	<EXTERNAL>::__gmon_start__
+0x23028		external	<EXTERNAL>::getopt_long
+0x2302c		external	<EXTERNAL>::rtnl_htb_set_quantum
+0x23030		external	<EXTERNAL>::rtnl_htb_set_ceil
+0x23034		external	<EXTERNAL>::rtnl_htb_set_cbuffer
+0x23038		external	<EXTERNAL>::rtnl_htb_set_rbuffer
+0x2303c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23040		external	<EXTERNAL>::nl_cli_tc_unregister
+0x23044		external	<EXTERNAL>::rtnl_htb_set_rate2quantum
+0x2304c		external	<EXTERNAL>::nl_size2int

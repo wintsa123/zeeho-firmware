@@ -1,0 +1,137 @@
+address	line	status	symbol
+0x10dc4	1	ok	_DT_INIT
+0x10de4	8	ok	<EXTERNAL>::calloc
+0x10df0	17	ok	<EXTERNAL>::raise
+0x10dfc	26	ok	havege_ndcreate
+0x10e08	33	ok	<EXTERNAL>::strcmp
+0x10e14	42	ok	<EXTERNAL>::__cxa_finalize
+0x10e24	49	ok	<EXTERNAL>::strtol
+0x10e30	58	ok	<EXTERNAL>::setsockopt
+0x10e3c	67	ok	<EXTERNAL>::fopen
+0x10e48	76	ok	safein
+0x10e58	83	ok	<EXTERNAL>::free
+0x10e64	90	ok	<EXTERNAL>::fgets
+0x10e70	99	ok	<EXTERNAL>::clock_gettime
+0x10e7c	108	ok	<EXTERNAL>::memcpy
+0x10e88	117	ok	havege_test
+0x10e98	124	ok	<EXTERNAL>::memcmp
+0x10ea4	133	ok	safeout
+0x10eb0	140	ok	havege_ndread
+0x10ebc	147	ok	<EXTERNAL>::chdir
+0x10ec8	156	ok	havege_ndsetup
+0x10ed4	163	ok	<EXTERNAL>::getsockopt
+0x10ee0	172	ok	<EXTERNAL>::ioctl
+0x10eec	181	ok	<EXTERNAL>::chroot
+0x10ef8	190	ok	havege_tune
+0x10f04	197	ok	<EXTERNAL>::error_exit
+0x10f10	204	ok	<EXTERNAL>::opendir
+0x10f1c	213	ok	<EXTERNAL>::malloc
+0x10f34	222	ok	<EXTERNAL>::strlen
+0x10f40	231	ok	<EXTERNAL>::strchr
+0x10f4c	240	ok	<EXTERNAL>::fprintf
+0x10f58	249	ok	<EXTERNAL>::execv
+0x10f64	258	ok	<EXTERNAL>::__errno_location
+0x10f70	267	ok	havege_nddestroy
+0x10f7c	274	ok	<EXTERNAL>::snprintf
+0x10f88	283	ok	<EXTERNAL>::__isoc99_sscanf
+0x10f94	290	ok	<EXTERNAL>::bind
+0x10fa0	299	ok	<EXTERNAL>::memset
+0x10fac	308	ok	<EXTERNAL>::fclose
+0x10fb8	317	ok	<EXTERNAL>::strtok
+0x10fc4	326	ok	<EXTERNAL>::readdir
+0x10fd0	335	ok	<EXTERNAL>::listen
+0x10fdc	344	ok	havege_status
+0x10fe8	351	ok	<EXTERNAL>::qsort
+0x10ff4	358	ok	<EXTERNAL>::socket
+0x11000	367	ok	<EXTERNAL>::strncmp
+0x1100c	376	ok	<EXTERNAL>::recv
+0x11018	385	ok	<EXTERNAL>::close
+0x11024	394	ok	<EXTERNAL>::send
+0x11030	403	ok	<EXTERNAL>::connect
+0x1103c	412	ok	<EXTERNAL>::closedir
+0x11048	421	ok	entry
+0x1106c	428	ok	FUN_0001106c
+0x11098	434	ok	FUN_00011098
+0x110cc	440	ok	_FINI_0
+0x1110c	451	ok	_INIT_0
+0x1143c	457	ok	havege_create
+0x117dc	711	ok	havege_destroy
+0x11818	739	ok	havege_rng
+0x11848	764	ok	havege_run
+0x11860	774	ok	havege_status
+0x118ec	826	ok	havege_status_dump
+0x11af4	948	ok	havege_version
+0x11b74	973	ok	FUN_00011b74
+0x11d14	1008	ok	FUN_00011d14
+0x11de0	1090	ok	FUN_00011de0
+0x11ea8	1122	ok	FUN_00011ea8
+0x11efc	1144	ok	FUN_00011efc
+0x11f40	1165	ok	FUN_00011f40
+0x1202c	1235	ok	FUN_0001202c
+0x120a0	1260	ok	FUN_000120a0
+0x12190	1289	ok	FUN_00012190
+0x121b4	1302	ok	FUN_000121b4
+0x124f0	1495	ok	FUN_000124f0
+0x12570	1556	ok	havege_tune
+0x126f8	1640	ok	FUN_000126f8
+0x1271c	1649	ok	FUN_0001271c
+0x12750	1671	ok	FUN_00012750
+0x225ec	9710	ok	havege_nddestroy
+0x2261c	9728	ok	havege_ndcreate
+0x22718	9805	ok	havege_ndread
+0x2276c	9836	ok	havege_ndsetup
+0x228ac	9898	ok	FUN_000228ac
+0x22928	9940	ok	FUN_00022928
+0x23d40	10064	ok	havege_test
+0x23e60	10145	ok	cmd_listen
+0x23f68	10196	ok	cmd_connect
+0x24040	10236	ok	getcmd
+0x240d4	10276	ok	safein
+0x24178	10321	ok	safeout
+0x241d4	10353	ok	socket_handler
+0x24438	10459	ok	FUN_00024438
+0x24694	10485	ok	FUN_00024694
+0x2496c	10496	ok	_DT_FINI
+0x37000		external	<EXTERNAL>::calloc
+0x37004		external	<EXTERNAL>::raise
+0x37008		external	<EXTERNAL>::strcmp
+0x3700c		external	<EXTERNAL>::__cxa_finalize
+0x37010		external	<EXTERNAL>::strtol
+0x37014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x37018		external	<EXTERNAL>::setsockopt
+0x3701c		external	<EXTERNAL>::fopen
+0x37020		external	<EXTERNAL>::free
+0x37024		external	<EXTERNAL>::fgets
+0x37028		external	<EXTERNAL>::clock_gettime
+0x3702c		external	<EXTERNAL>::memcpy
+0x37030		external	<EXTERNAL>::memcmp
+0x37034		external	<EXTERNAL>::chdir
+0x3703c		external	<EXTERNAL>::getsockopt
+0x37040		external	<EXTERNAL>::ioctl
+0x37044		external	<EXTERNAL>::chroot
+0x37048		external	<EXTERNAL>::error_exit
+0x3704c		external	<EXTERNAL>::opendir
+0x37050		external	<EXTERNAL>::malloc
+0x37054		external	<EXTERNAL>::__gmon_start__
+0x37058		external	<EXTERNAL>::strlen
+0x3705c		external	<EXTERNAL>::strchr
+0x37060		external	<EXTERNAL>::fprintf
+0x37064		external	<EXTERNAL>::execv
+0x37068		external	<EXTERNAL>::__errno_location
+0x3706c		external	<EXTERNAL>::snprintf
+0x37070		external	<EXTERNAL>::__isoc99_sscanf
+0x37074		external	<EXTERNAL>::bind
+0x37078		external	<EXTERNAL>::memset
+0x3707c		external	<EXTERNAL>::fclose
+0x37080		external	<EXTERNAL>::strtok
+0x37084		external	<EXTERNAL>::readdir
+0x37088		external	<EXTERNAL>::listen
+0x3708c		external	<EXTERNAL>::qsort
+0x37090		external	<EXTERNAL>::socket
+0x37094		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x3709c		external	<EXTERNAL>::strncmp
+0x370a0		external	<EXTERNAL>::recv
+0x370a4		external	<EXTERNAL>::close
+0x370a8		external	<EXTERNAL>::send
+0x370ac		external	<EXTERNAL>::connect
+0x370b0		external	<EXTERNAL>::closedir

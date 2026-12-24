@@ -1,0 +1,127 @@
+address	line	status	symbol
+0x10b00	1	ok	_DT_INIT
+0x10b20	8	ok	<EXTERNAL>::strstr
+0x10b2c	17	ok	<EXTERNAL>::__nss_database_lookup2
+0x10b38	24	ok	<EXTERNAL>::strcmp
+0x10b44	33	ok	<EXTERNAL>::__cxa_finalize
+0x10b50	40	ok	<EXTERNAL>::fgetpos
+0x10b5c	49	ok	<EXTERNAL>::fopen
+0x10b68	58	ok	<EXTERNAL>::free
+0x10b74	65	ok	<EXTERNAL>::__internal_getnetgrent_r
+0x10b80	72	ok	<EXTERNAL>::__pthread_mutex_unlock
+0x10b90	79	ok	<EXTERNAL>::memcpy
+0x10b9c	88	ok	<EXTERNAL>::__libc_scratch_buffer_grow
+0x10ba8	95	ok	<EXTERNAL>::_nss_files_parse_pwent
+0x10bb4	102	ok	<EXTERNAL>::getdomainname
+0x10bc0	111	ok	<EXTERNAL>::strdup
+0x10bcc	120	ok	<EXTERNAL>::rewind
+0x10bd8	127	ok	<EXTERNAL>::realloc
+0x10be8	136	ok	<EXTERNAL>::strcpy
+0x10bf4	145	ok	<EXTERNAL>::__pthread_mutex_lock
+0x10c00	152	ok	<EXTERNAL>::malloc
+0x10c18	161	ok	<EXTERNAL>::__ctype_b_loc
+0x10c24	170	ok	<EXTERNAL>::strlen
+0x10c30	179	ok	<EXTERNAL>::__internal_endnetgrent
+0x10c3c	186	ok	<EXTERNAL>::__internal_setnetgrent
+0x10c48	193	ok	<EXTERNAL>::__nss_lookup_function
+0x10c54	200	ok	<EXTERNAL>::innetgr
+0x10c60	209	ok	<EXTERNAL>::memset
+0x10c6c	218	ok	<EXTERNAL>::fclose
+0x10c78	227	ok	<EXTERNAL>::fsetpos
+0x10c84	236	ok	<EXTERNAL>::fgets_unlocked
+0x10c90	245	ok	<EXTERNAL>::__stpcpy
+0x10c9c	254	ok	<EXTERNAL>::_nss_files_parse_spent
+0x10ca8	261	ok	<EXTERNAL>::_nss_files_parse_grent
+0x10cb4	268	ok	entry
+0x10cd8	275	ok	FUN_00010cd8
+0x10d04	281	ok	FUN_00010d04
+0x10d38	287	ok	_FINI_0
+0x10d78	298	ok	_INIT_0
+0x10d7c	304	ok	FUN_00010d7c
+0x10da8	321	ok	FUN_00010da8
+0x10e2c	338	ok	FUN_00010e2c
+0x10eb4	383	ok	FUN_00010eb4
+0x10ef4	404	ok	FUN_00010ef4
+0x10f88	465	ok	FUN_00010f88
+0x10fd4	488	ok	FUN_00010fd4
+0x11028	509	ok	_nss_compat_setgrent
+0x1108c	528	ok	_nss_compat_endgrent
+0x110e8	542	ok	_nss_compat_getgrent_r
+0x11358	664	ok	_nss_compat_getgrnam_r
+0x114e0	759	ok	_nss_compat_getgrgid_r
+0x116e0	883	ok	FUN_000116e0
+0x11714	902	ok	FUN_00011714
+0x117b0	953	ok	FUN_000117b0
+0x11804	994	ok	FUN_00011804
+0x1183c	1020	ok	FUN_0001183c
+0x118c0	1037	ok	FUN_000118c0
+0x11900	1058	ok	FUN_00011900
+0x11a74	1177	ok	FUN_00011a74
+0x11b24	1230	ok	FUN_00011b24
+0x11bb4	1278	ok	FUN_00011bb4
+0x11c50	1308	ok	FUN_00011c50
+0x11cf4	1365	ok	FUN_00011cf4
+0x11e74	1440	ok	FUN_00011e74
+0x12124	1610	ok	_nss_compat_setpwent
+0x12188	1629	ok	_nss_compat_endpwent
+0x121e4	1643	ok	_nss_compat_getpwent_r
+0x122c0	1679	ok	_nss_compat_getpwnam_r
+0x124d4	1792	ok	_nss_compat_getpwuid_r
+0x1279c	1950	ok	FUN_0001279c
+0x127c8	1968	ok	FUN_000127c8
+0x12864	2018	ok	FUN_00012864
+0x128b8	2052	ok	FUN_000128b8
+0x12930	2068	ok	FUN_00012930
+0x12970	2089	ok	FUN_00012970
+0x129f8	2142	ok	FUN_000129f8
+0x12ab8	2199	ok	FUN_00012ab8
+0x12b60	2234	ok	FUN_00012b60
+0x12c04	2291	ok	FUN_00012c04
+0x12d94	2369	ok	FUN_00012d94
+0x13020	2532	ok	_nss_compat_setspent
+0x13084	2551	ok	_nss_compat_endspent
+0x130e0	2565	ok	_nss_compat_getspent_r
+0x131a4	2593	ok	_nss_compat_getspnam_r
+0x133bc	2706	ok	FUN_000133bc
+0x13408	2741	ok	FUN_00013408
+0x13448	2762	ok	FUN_00013448
+0x134dc	2823	ok	FUN_000134dc
+0x13534	2849	ok	FUN_00013534
+0x13748	2967	ok	_nss_compat_initgroups_dyn
+0x13b34	3157	ok	FUN_00013b34
+0x13bd4	3188	ok	_DT_FINI
+0x26000		external	<EXTERNAL>::strstr
+0x26004		external	<EXTERNAL>::__nss_database_lookup2
+0x26008		external	<EXTERNAL>::strcmp
+0x2600c		external	<EXTERNAL>::__cxa_finalize
+0x26010		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x26014		external	<EXTERNAL>::fgetpos
+0x26018		external	<EXTERNAL>::fopen
+0x2601c		external	<EXTERNAL>::free
+0x26020		external	<EXTERNAL>::__internal_getnetgrent_r
+0x26024		external	<EXTERNAL>::__pthread_mutex_unlock
+0x26028		external	<EXTERNAL>::memcpy
+0x2602c		external	<EXTERNAL>::__libc_scratch_buffer_grow
+0x26030		external	<EXTERNAL>::_nss_files_parse_pwent
+0x26034		external	<EXTERNAL>::getdomainname
+0x26038		external	<EXTERNAL>::strdup
+0x2603c		external	<EXTERNAL>::rewind
+0x26040		external	<EXTERNAL>::realloc
+0x26044		external	<EXTERNAL>::strcpy
+0x26048		external	<EXTERNAL>::__pthread_mutex_lock
+0x2604c		external	<EXTERNAL>::malloc
+0x26050		external	<EXTERNAL>::__gmon_start__
+0x26054		external	<EXTERNAL>::__ctype_b_loc
+0x26058		external	<EXTERNAL>::strlen
+0x2605c		external	<EXTERNAL>::__internal_endnetgrent
+0x26060		external	<EXTERNAL>::__internal_setnetgrent
+0x26064		external	<EXTERNAL>::__nss_lookup_function
+0x26068		external	<EXTERNAL>::innetgr
+0x2606c		external	<EXTERNAL>::memset
+0x26070		external	<EXTERNAL>::fclose
+0x26074		external	<EXTERNAL>::fsetpos
+0x26078		external	<EXTERNAL>::fgets_unlocked
+0x2607c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x26080		external	<EXTERNAL>::__stpcpy
+0x26084		external	<EXTERNAL>::_nss_files_parse_spent
+0x26088		external	<EXTERNAL>::_nss_files_parse_grent

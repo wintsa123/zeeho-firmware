@@ -1,0 +1,76 @@
+address	line	status	symbol
+0x105b0	1	ok	_DT_INIT
+0x105d0	8	ok	<EXTERNAL>::raise
+0x105e0	17	ok	<EXTERNAL>::free
+0x105f0	24	ok	<EXTERNAL>::memcpy
+0x105fc	33	ok	<EXTERNAL>::mmap64
+0x10608	42	ok	<EXTERNAL>::memcmp
+0x10618	51	ok	<EXTERNAL>::ioctl
+0x10624	60	ok	<EXTERNAL>::open64
+0x10630	69	ok	<EXTERNAL>::malloc
+0x1063c	78	ok	<EXTERNAL>::__libc_start_main
+0x10648	85	ok	<EXTERNAL>::strerror
+0x10660	94	ok	<EXTERNAL>::strlen
+0x1066c	103	ok	<EXTERNAL>::fprintf
+0x10678	112	ok	<EXTERNAL>::__errno_location
+0x10684	121	ok	<EXTERNAL>::munmap
+0x10690	130	ok	<EXTERNAL>::fputs
+0x1069c	139	ok	<EXTERNAL>::abort
+0x106a8	146	ok	<EXTERNAL>::close
+0x10700	155	ok	entry
+0x10730	167	ok	FUN_00010730
+0x10754	174	ok	FUN_00010754
+0x10778	180	ok	FUN_00010778
+0x107a4	186	ok	_FINI_0
+0x107bc	196	ok	_INIT_0
+0x107c0	202	ok	FUN_000107c0
+0x107e8	221	ok	FUN_000107e8
+0x10816	241	ok	FUN_00010816
+0x10840	258	ok	FUN_00010840
+0x10920	307	ok	FUN_00010920
+0x1093c	316	ok	FUN_0001093c
+0x1094c	323	ok	FUN_0001094c
+0x109a4	353	ok	FUN_000109a4
+0x109f8	394	ok	FUN_000109f8
+0x10a14	408	ok	FUN_00010a14
+0x10a30	422	ok	FUN_00010a30
+0x10a4c	436	ok	FUN_00010a4c
+0x10a68	453	ok	FUN_00010a68
+0x10a98	476	ok	FUN_00010a98
+0x10ba0	554	ok	FUN_00010ba0
+0x10c78	625	ok	FUN_00010c78
+0x10cfc	655	ok	FUN_00010cfc
+0x10d0c	667	ok	FUN_00010d0c
+0x10d2c	682	ok	FUN_00010d2c
+0x10d58	702	ok	FUN_00010d58
+0x10da6	727	ok	FUN_00010da6
+0x10df0	753	ok	FUN_00010df0
+0x10dfe	767	ok	FUN_00010dfe
+0x10e1c	781	ok	FUN_00010e1c
+0x10e64	807	ok	FUN_00010e64
+0x10ed8	817	ok	FUN_00010ed8
+0x10f14	832	ok	FUN_00010f14
+0x10f4c	853	ok	FUN_00010f4c
+0x10ff4	897	ok	FUN_00010ff4
+0x11120	958	ok	FUN_00011120
+0x1137c	984	ok	FUN_0001137c
+0x113a4	995	ok	FUN_000113a4
+0x113e8	1012	ok	_DT_FINI
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x23008		external	<EXTERNAL>::mmap64
+0x2300c		external	<EXTERNAL>::free
+0x23010		external	<EXTERNAL>::abort
+0x23014		external	<EXTERNAL>::__libc_start_main
+0x23018		external	<EXTERNAL>::fprintf
+0x2301c		external	<EXTERNAL>::memcmp
+0x23020		external	<EXTERNAL>::__errno_location
+0x23024		external	<EXTERNAL>::strlen
+0x23028		external	<EXTERNAL>::ioctl
+0x2302c		external	<EXTERNAL>::munmap
+0x23030		external	<EXTERNAL>::strerror
+0x23034		external	<EXTERNAL>::memcpy
+0x23038		external	<EXTERNAL>::open64
+0x2303c		external	<EXTERNAL>::close
+0x23040		external	<EXTERNAL>::fputs
+0x23044		external	<EXTERNAL>::malloc
+0x23048		external	<EXTERNAL>::raise

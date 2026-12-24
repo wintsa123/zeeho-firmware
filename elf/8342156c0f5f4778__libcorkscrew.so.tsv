@@ -1,0 +1,156 @@
+address	line	status	symbol
+0x111ac	1	ok	_DT_INIT
+0x111d0	8	ok	<EXTERNAL>::pthread_mutex_unlock
+0x111dc	17	ok	find_symbol_ptrace
+0x111e8	24	ok	<EXTERNAL>::calloc
+0x111f4	33	ok	<EXTERNAL>::raise
+0x11200	42	ok	<EXTERNAL>::android_atomic_acquire_cas
+0x1120c	49	ok	<EXTERNAL>::__cxa_finalize
+0x11218	56	ok	<EXTERNAL>::gettid
+0x11224	63	ok	load_symbol_table
+0x11234	70	ok	<EXTERNAL>::free
+0x11240	77	ok	<EXTERNAL>::fgets
+0x1124c	86	ok	<EXTERNAL>::pthread_mutex_lock
+0x11258	95	ok	<EXTERNAL>::clock_gettime
+0x11264	104	ok	<EXTERNAL>::_Unwind_Backtrace
+0x11270	111	ok	<EXTERNAL>::memcpy
+0x1127c	120	ok	is_readable_map
+0x11288	127	ok	<EXTERNAL>::mmap64
+0x11294	136	ok	find_symbol
+0x112a0	143	ok	<EXTERNAL>::strdup
+0x112ac	152	ok	unwind_backtrace_ptrace_arch
+0x112b0	159	ok	unwind_backtrace_ptrace_arch
+0x112bc	166	ok	unwind_backtrace_signal_arch
+0x112c8	173	ok	try_get_word_ptrace
+0x112d4	180	ok	free_ptrace_map_info_data_arch
+0x112f0	187	ok	<EXTERNAL>::sigaction
+0x112fc	196	ok	<EXTERNAL>::tgkill
+0x11308	203	ok	<EXTERNAL>::usleep
+0x11314	212	ok	<EXTERNAL>::android_atomic_acquire_load
+0x11320	219	ok	add_backtrace_entry
+0x1132c	226	ok	<EXTERNAL>::open64
+0x11338	235	ok	<EXTERNAL>::_Unwind_VRS_Get
+0x11344	242	ok	<EXTERNAL>::__gnu_Unwind_Find_exidx
+0x11350	249	ok	<EXTERNAL>::malloc
+0x1135c	258	ok	acquire_my_map_info_list
+0x11374	265	ok	<EXTERNAL>::__ctype_b_loc
+0x11380	274	ok	<EXTERNAL>::getpid
+0x11390	283	ok	free_map_info_list
+0x1139c	290	ok	init_memory
+0x113a8	297	ok	<EXTERNAL>::strlen
+0x113b4	306	ok	<EXTERNAL>::__errno_location
+0x113c0	315	ok	<EXTERNAL>::snprintf
+0x113cc	324	ok	<EXTERNAL>::__isoc99_sscanf
+0x113d8	331	ok	<EXTERNAL>::memset
+0x113e4	340	ok	<EXTERNAL>::bsearch
+0x113f0	349	ok	load_map_info_list
+0x113fc	356	ok	unwind_backtrace
+0x11408	363	ok	release_my_map_info_list
+0x11414	370	ok	<EXTERNAL>::fclose
+0x11420	379	ok	demangle_symbol_name
+0x1142c	386	ok	<EXTERNAL>::munmap
+0x11438	395	ok	<EXTERNAL>::sigemptyset
+0x11444	404	ok	<EXTERNAL>::dladdr
+0x11450	411	ok	rewind_pc_arch
+0x1145c	418	ok	<EXTERNAL>::fopen64
+0x11468	427	ok	<EXTERNAL>::qsort
+0x11474	434	ok	try_get_word
+0x11480	441	ok	load_ptrace_map_info_data_arch
+0x1148c	448	ok	free_symbol_table
+0x11498	455	ok	init_memory_ptrace
+0x114a4	462	ok	find_map_info
+0x114b0	469	ok	<EXTERNAL>::close
+0x114bc	478	ok	<EXTERNAL>::ptrace
+0x114cc	487	ok	<EXTERNAL>::android_atomic_release_store
+0x114d8	494	ok	is_executable_map
+0x114e8	501	ok	entry
+0x1150c	508	ok	FUN_0001150c
+0x11538	514	ok	FUN_00011538
+0x1156c	520	ok	_FINI_0
+0x115ac	531	ok	_INIT_0
+0x115b0	537	ok	FUN_000115b0
+0x11640	554	ok	unwind_backtrace
+0x1168c	581	ok	unwind_backtrace_thread
+0x117bc	650	ok	unwind_backtrace_ptrace
+0x117c0	657	ok	get_backtrace_symbols
+0x11842	706	ok	get_backtrace_symbols_ptrace
+0x118ae	744	ok	free_backtrace_symbols
+0x118e4	763	ok	format_backtrace_line
+0x11960	796	ok	add_backtrace_entry
+0x11992	818	ok	demangle_symbol_name
+0x11998	824	ok	load_map_info_list
+0x11afc	894	ok	free_map_info_list
+0x11b0c	907	ok	FUN_00011b0c
+0x11b2a	919	ok	find_map_info
+0x11b3e	928	ok	is_readable_map
+0x11b4e	942	ok	is_writable_map
+0x11b5e	956	ok	is_executable_map
+0x11b70	970	ok	acquire_my_map_info_list
+0x11c30	1018	ok	release_my_map_info_list
+0x11c58	1030	ok	flush_my_map_info_list
+0x11c8c	1042	ok	init_memory
+0x11c96	1050	ok	init_memory_ptrace
+0x11c9e	1058	ok	try_get_word
+0x11cf8	1086	ok	try_get_word_ptrace
+0x11d18	1099	ok	load_ptrace_context
+0x11d90	1135	ok	free_ptrace_context
+0x11dca	1157	ok	find_symbol_ptrace
+0x11e24	1175	ok	load_symbol_table
+0x120a4	1340	ok	free_symbol_table
+0x120d4	1356	ok	find_symbol
+0x120f8	1368	ok	FUN_000120f8
+0x1211a	1391	ok	FUN_0001211a
+0x12158	1421	ok	FUN_00012158
+0x121ae	1461	ok	rewind_pc_arch
+0x121f6	1483	ok	FUN_000121f6
+0x12638	1749	ok	unwind_backtrace_signal_arch
+0x126a2	1793	ok	unwind_backtrace_ptrace_arch
+0x126fc	1828	ok	load_ptrace_map_info_data_arch
+0x127a8	1872	ok	free_ptrace_map_info_data_arch
+0x127b0	1878	ok	FUN_000127b0
+0x12a34	1904	ok	FUN_00012a34
+0x12a5c	1914	ok	FUN_00012a5c
+0x12a68	1921	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::pthread_mutex_unlock
+0x24004		external	<EXTERNAL>::calloc
+0x24008		external	<EXTERNAL>::raise
+0x2400c		external	<EXTERNAL>::android_atomic_acquire_cas
+0x24010		external	<EXTERNAL>::__cxa_finalize
+0x24014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24018		external	<EXTERNAL>::gettid
+0x2401c		external	<EXTERNAL>::free
+0x24020		external	<EXTERNAL>::fgets
+0x24024		external	<EXTERNAL>::pthread_mutex_lock
+0x24028		external	<EXTERNAL>::clock_gettime
+0x2402c		external	<EXTERNAL>::_Unwind_Backtrace
+0x24030		external	<EXTERNAL>::memcpy
+0x24034		external	<EXTERNAL>::mmap64
+0x24038		external	<EXTERNAL>::strdup
+0x2403c		external	<EXTERNAL>::__fxstat64
+0x24040		external	<EXTERNAL>::sigaction
+0x24044		external	<EXTERNAL>::tgkill
+0x24048		external	<EXTERNAL>::usleep
+0x2404c		external	<EXTERNAL>::android_atomic_acquire_load
+0x24050		external	<EXTERNAL>::open64
+0x24054		external	<EXTERNAL>::_Unwind_VRS_Get
+0x24058		external	<EXTERNAL>::__gnu_Unwind_Find_exidx
+0x2405c		external	<EXTERNAL>::malloc
+0x24060		external	<EXTERNAL>::__gmon_start__
+0x24064		external	<EXTERNAL>::__ctype_b_loc
+0x24068		external	<EXTERNAL>::getpid
+0x2406c		external	<EXTERNAL>::strlen
+0x24070		external	<EXTERNAL>::__errno_location
+0x24074		external	<EXTERNAL>::snprintf
+0x24078		external	<EXTERNAL>::__isoc99_sscanf
+0x2407c		external	<EXTERNAL>::memset
+0x24080		external	<EXTERNAL>::bsearch
+0x24084		external	<EXTERNAL>::fclose
+0x24088		external	<EXTERNAL>::munmap
+0x2408c		external	<EXTERNAL>::sigemptyset
+0x24090		external	<EXTERNAL>::dladdr
+0x24094		external	<EXTERNAL>::fopen64
+0x24098		external	<EXTERNAL>::qsort
+0x2409c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x240a0		external	<EXTERNAL>::close
+0x240a4		external	<EXTERNAL>::ptrace
+0x240a8		external	<EXTERNAL>::android_atomic_release_store

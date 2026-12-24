@@ -1,0 +1,494 @@
+address	line	status	symbol
+0x1637c	1	ok	_DT_INIT
+0x1639c	8	ok	<EXTERNAL>::BT936Plugin::getBT936Module
+0x163a8	15	ok	<EXTERNAL>::OTAControl::stopDownloadUpdateFile
+0x163b8	22	ok	OTAModule::errorUnZIP
+0x163c4	29	ok	<EXTERNAL>::OTAControl::stopOTA
+0x163d0	36	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x163d4	43	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x163e0	50	ok	<EXTERNAL>::WifiControl::getInstance
+0x163ec	57	ok	OTAModule::signal_showScreen
+0x163f8	64	ok	<EXTERNAL>::apis::socket_l::LinkPhoneManager::disConnectPhone
+0x16404	71	ok	OTAModule::initConnectSlotEcModule
+0x16410	78	ok	OTAModule::signal_startVerifyDownloadMd5File
+0x1641c	85	ok	<EXTERNAL>::QString::toUtf8_helper
+0x1642c	92	ok	<EXTERNAL>::QMetaObject::activate
+0x16438	99	ok	QSharedPointer<spappframework::ModuleManager>::~QSharedPointer
+0x16444	108	ok	OTAModule::signal_otaCancelOtaReq
+0x16450	115	ok	<EXTERNAL>::QTimer::start
+0x1645c	122	ok	<EXTERNAL>::OTAControl::registerDev
+0x16468	129	ok	<EXTERNAL>::QTimer::setInterval
+0x16474	136	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x16480	143	ok	OTAModule::ecModuleInit
+0x1648c	150	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared
+0x16498	157	ok	OTAModule::signal_startPhoneAppOta
+0x164a4	164	ok	OTAModule::slots_otaWifiDisconnectedState
+0x164b0	171	ok	OTAModule::final
+0x164bc	178	ok	<EXTERNAL>::QTextStream::operator<<
+0x164c8	185	ok	OTAModule::registerFailed
+0x164d4	192	ok	<EXTERNAL>::InfoModulePlugin::getInfoModule
+0x164e0	199	ok	<EXTERNAL>::QObject::qt_metacall
+0x164e4	206	ok	<EXTERNAL>::QObject::qt_metacall
+0x164f0	213	ok	OTAModule::upgradeSystem
+0x164fc	220	ok	<EXTERNAL>::IpcModule::getInstance
+0x16508	227	ok	<EXTERNAL>::OTAControl::startOTA
+0x16514	234	ok	QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(OTAModule::*)()>
+0x16524	241	ok	QDebug::maybeSpace
+0x16530	248	ok	QDebug::~QDebug
+0x1653c	255	ok	std::__cxx11::string::_M_construct<char_const*>
+0x16548	262	ok	<EXTERNAL>::OTAControl::getInstance
+0x16554	269	ok	<EXTERNAL>::__gxx_personality_v0
+0x16560	276	ok	OTAModule::slots_startWallpaper
+0x1656c	283	ok	OTAModule::bt960UpgradeProgress
+0x16578	290	ok	<EXTERNAL>::QMessageLogger::debug
+0x16584	297	ok	<EXTERNAL>::IpcModule::get_ipc_cfgwordfun
+0x16590	304	ok	OTAModule::signal_finishedVerifyDownloadMd5File
+0x1659c	311	ok	<EXTERNAL>::std::ios_base::Init::Init
+0x165b8	318	ok	OTAModule::connect_to_checkVersion_timeout
+0x165c4	325	ok	<EXTERNAL>::OTAControl::checkDeviceRegister
+0x165d0	332	ok	OTAModule::shouldRegisterDevice
+0x165dc	339	ok	<EXTERNAL>::apis::socket_l::LinkPhoneManager::stopPhoneVerifyAckTimer
+0x165ec	346	ok	OTAModule::signal_startVerifyDownloadMd5FileProgress
+0x165f8	353	ok	OTAModule::slot_MoudleEConnect
+0x16604	360	ok	<EXTERNAL>::BleControl::getInstance
+0x16610	367	ok	<EXTERNAL>::QTextStream::operator<<
+0x1661c	374	ok	<EXTERNAL>::MCUCOMModule::getInstance
+0x16628	381	ok	<EXTERNAL>::OTAControl::deleteUpgradeFiles
+0x16634	388	ok	<EXTERNAL>::InfoModule::isModuleReady
+0x16640	395	ok	QString::QString
+0x1664c	402	ok	OTAModule::signal_usedWallpaper
+0x16658	409	ok	<EXTERNAL>::QString::fromAscii_helper
+0x16664	416	ok	<EXTERNAL>::QMessageLogger::debug
+0x16674	423	ok	<EXTERNAL>::operator.delete
+0x16680	430	ok	OTAModule::slots_startUpgrade
+0x1668c	437	ok	<EXTERNAL>::memset
+0x1669c	446	ok	<EXTERNAL>::__aeabi_atexit
+0x166a8	453	ok	QSharedPointer<InfoModulePlugin>::~QSharedPointer
+0x166b4	461	ok	OTAModule::OTAModule
+0x166c0	468	ok	OTAModule::checkIfRegister
+0x166cc	475	ok	<EXTERNAL>::OTAControl::downloadUpdateFile
+0x166d8	482	ok	<EXTERNAL>::std::__cxx11::string::string
+0x166e4	489	ok	QWeakPointer<QObject>::assign<QObject>
+0x166f0	499	ok	QSharedPointer<spappframework::ModuleProperty>::deref
+0x166fc	506	ok	OTAModule::sendDownloadProgress
+0x16708	513	ok	OTAModule::slots_startVerifyPackBinFile
+0x16714	520	ok	<EXTERNAL>::QArrayData::deallocate
+0x16720	527	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x1672c	534	ok	OTAModule::slots_startOta
+0x16738	541	ok	OTAModule::reportCheckingUpdate
+0x16744	548	ok	<EXTERNAL>::apis::socket_l::LinkPhoneManager::getConnectedClientIP[abi:cxx11]
+0x16750	555	ok	OTAModule::registerDeviceSuccess
+0x16760	562	ok	OTAModule::downloadState
+0x1676c	569	ok	OTAModule::slots_finishedUnzip
+0x16778	576	ok	OTAModule::slot_ecPhoneControlMirrorSigal
+0x16784	583	ok	<EXTERNAL>::QTimer::QTimer
+0x16790	590	ok	<EXTERNAL>::std::terminate
+0x1679c	597	ok	OTAModule::sendDownloadState
+0x167a8	604	ok	<EXTERNAL>::spplfctrl::SPPlatformControl::GetInstance
+0x167b4	611	ok	<EXTERNAL>::QTextStream::operator<<
+0x167c0	618	ok	OTAModule::emit_registerDeviceSuccess
+0x167cc	625	ok	qSharedPointerDynamicCast<BT936Plugin,spappframework::Module>
+0x167d8	632	ok	<EXTERNAL>::QString::chop
+0x167e4	639	ok	QtPrivate::RefCount::ref
+0x167f0	646	ok	<EXTERNAL>::QThread::currentThreadId
+0x167fc	653	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x16808	660	ok	<EXTERNAL>::qt_message_output
+0x16814	667	ok	QSharedPointer<spappframework::Module>::~QSharedPointer
+0x16820	676	ok	QSharedPointer<MCUCOMModule>::~QSharedPointer
+0x1682c	683	ok	OTAModule::upgradeBT960Finished
+0x16838	690	ok	QSharedPointer<QStringList>::QSharedPointer
+0x16844	699	ok	<EXTERNAL>::QTextStream::operator<<
+0x16850	706	ok	QSharedPointer<BT936Plugin>::~QSharedPointer
+0x1685c	713	ok	<EXTERNAL>::MCUCOMPlugin::getMCUCOMModule
+0x16868	720	ok	<EXTERNAL>::QObject::connectImpl
+0x16874	727	ok	OTAModule::slots_startUnzip
+0x16880	734	ok	OTAModule::noRegisterDevice
+0x1688c	741	ok	OTAModulePlugin::OTAModulePlugin
+0x16898	748	ok	QDebug::operator<<
+0x168a4	755	ok	OTAModule::slots_preprareTransfer
+0x168b0	762	ok	OTAModule::slots_errorUnZIP
+0x168bc	769	ok	<EXTERNAL>::access
+0x168c8	778	ok	QBasicAtomicInteger<int>::ref
+0x168d4	785	ok	<EXTERNAL>::__cxa_guard_acquire
+0x168e0	792	ok	OTAModule::slots_useWallpaper
+0x168ec	799	ok	OTAModule::slots_startVerifyDownloadMd5File
+0x168f8	806	ok	OTAModule::slots_verifyPackBinFileTimeout
+0x16904	813	ok	OTAModule::slots_downloadProgress
+0x16910	820	ok	OTAModule::bt960DFUProgress
+0x1691c	827	ok	<EXTERNAL>::OTAControl::getThreadRun
+0x16928	834	ok	<EXTERNAL>::apis::socket_l::LinkPhoneManager::LinkPhoneManager
+0x16934	841	ok	OTAModule::signal_stopMirror
+0x16940	848	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared
+0x1694c	855	ok	OTAModule::signal_finishedVerifyPackBinFile
+0x1695c	862	ok	<EXTERNAL>::QTimer::stop
+0x16968	869	ok	OTAModule::~OTAModule
+0x16974	876	ok	<EXTERNAL>::operator.new
+0x16980	885	ok	<EXTERNAL>::QListData::dispose
+0x1698c	892	ok	QSharedPointer<OTAModule>::deref
+0x16998	899	ok	<EXTERNAL>::property_set
+0x169a4	906	ok	OTAModule::downloadProgress
+0x169b0	913	ok	QSharedPointer<MCUCOMPlugin>::~QSharedPointer
+0x169bc	920	ok	OTAModule::slots_finishedUnZIP
+0x169c8	927	ok	OTAModule::updateInfo
+0x169d4	934	ok	<EXTERNAL>::QString::endsWith
+0x169e0	941	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x169ec	948	ok	<EXTERNAL>::__cxa_begin_catch
+0x169f8	955	ok	OTAModule::startUnZIP
+0x16a04	962	ok	QDebug::operator<<
+0x16a10	969	ok	<EXTERNAL>::MCUCOMModule::mcucom_set_system_send
+0x16a1c	976	ok	QBasicAtomicOps<4>::ref<int>
+0x16a2c	985	ok	QBasicAtomicOps<4>::deref<int>
+0x16a38	994	ok	<EXTERNAL>::property_get
+0x16a44	1001	ok	OTAModule::upgradingSystem
+0x16a50	1008	ok	<EXTERNAL>::QObject::QObject
+0x16a5c	1015	ok	qSharedPointerDynamicCast<MCUCOMPlugin,spappframework::Module>
+0x16a68	1022	ok	<EXTERNAL>::std::__cxx11::string::find_last_not_of
+0x16a74	1029	ok	QDebug::operator<<
+0x16a80	1036	ok	OTAModule::downloadFailed
+0x16a8c	1043	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x16a98	1050	ok	QBasicAtomicOps<4>::testAndSetRelaxed<int>
+0x16aa4	1059	ok	OTAModule::emit_deviceRegSuccess
+0x16ab0	1066	ok	QByteArray::~QByteArray
+0x16abc	1073	ok	<EXTERNAL>::QTimer::start
+0x16ac8	1080	ok	<EXTERNAL>::QObject::connect
+0x16ad4	1087	ok	<EXTERNAL>::BleControl::stopScan
+0x16ae0	1094	ok	OTAModule::sendUpdateInfo
+0x16aec	1101	ok	OTAModule::registerSuccess
+0x16af8	1108	ok	<EXTERNAL>::BT936Module::DFU
+0x16b04	1115	ok	<EXTERNAL>::__cxa_end_catch
+0x16b10	1122	ok	QSharedPointer<QStringList>::~QSharedPointer
+0x16b1c	1129	ok	OTAModule::slots_finishedVerifyDownloadMd5File
+0x16b28	1136	ok	<EXTERNAL>::__cxa_guard_release
+0x16b44	1143	ok	OTAModule::slots_transferDataProgress
+0x16b50	1150	ok	OTAModule::noRegister
+0x16b5c	1157	ok	<EXTERNAL>::strlen
+0x16b68	1166	ok	OTAModule::updateVersion
+0x16b74	1173	ok	<EXTERNAL>::apis::socket_l::LinkPhoneManager::initPhoneService
+0x16b80	1180	ok	OTAModule::signal_transferDataProgress
+0x16b8c	1187	ok	<EXTERNAL>::OTAControl::verifyUpdateFile
+0x16b9c	1194	ok	OTAModule::progressUnZIP
+0x16ba8	1201	ok	OTAModule::emit_deviceRegFailed
+0x16bb4	1208	ok	<EXTERNAL>::QString::compare_helper
+0x16bc0	1215	ok	OTAModule::slots_apP2pNetlinkEventHandle
+0x16bcc	1222	ok	QSharedPointer<QStringList>::QSharedPointer
+0x16bd8	1230	ok	OTAModule::upgradeBT960Start
+0x16be4	1237	ok	<EXTERNAL>::__dynamic_cast
+0x16bf0	1244	ok	<EXTERNAL>::QMetaObject::normalizedType
+0x16bfc	1251	ok	OTAModule::signal_otaWifiDisconnectedState
+0x16c08	1258	ok	<EXTERNAL>::QMetaType::registerNormalizedType
+0x16c14	1265	ok	<EXTERNAL>::QTextStream::operator<<
+0x16c20	1272	ok	OTAModule::signal_startVerifyPackBinFile
+0x16c2c	1279	ok	<EXTERNAL>::OTAControl::isTrueVin
+0x16c38	1286	ok	QWeakPointer<QObject>::~QWeakPointer
+0x16c48	1293	ok	OTAModule::finishedUnZIP
+0x16c54	1300	ok	<EXTERNAL>::strcmp
+0x16c60	1309	ok	<EXTERNAL>::OTAControl::upgradeSystem
+0x16c6c	1316	ok	OTAModule::signal_appPhoneDownloadProgress
+0x16c78	1323	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x16c84	1330	ok	<EXTERNAL>::spplfctrl::SPPlatformControl::ReleaseInstance
+0x16c90	1337	ok	<EXTERNAL>::QObject::~QObject
+0x16c9c	1344	ok	<EXTERNAL>::memcmp
+0x16ca8	1353	ok	OTAModule::slots_startUnZIP
+0x16cb4	1360	ok	OTAModule::checkingUpdate
+0x16cb8	1367	ok	OTAModule::checkingUpdate
+0x16cc4	1374	ok	OTAModule::slots_zipPro
+0x16cd0	1381	ok	<EXTERNAL>::__cxa_end_cleanup
+0x16cdc	1388	ok	<EXTERNAL>::spappframework::ModuleProperty::ModuleProperty
+0x16ce8	1395	ok	OTAModule::signal_appPrepareTransfer
+0x16cf8	1402	ok	QString::~QString
+0x16d04	1409	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x16d10	1416	ok	<EXTERNAL>::std::__cxx11::string::erase
+0x16d1c	1423	ok	<EXTERNAL>::std::__throw_logic_error
+0x16d28	1430	ok	OTAModulePlugin::~OTAModulePlugin
+0x16d38	1437	ok	<EXTERNAL>::MCUCOMModule::mcucom_set_Tbox_update_complate
+0x16d54	1444	ok	OTAModule::slots_otaCancelOtaReq
+0x16d70	1451	ok	OTAModule::downloadFinished
+0x16d7c	1458	ok	OTAModule::signal_exitEcActivity
+0x16d88	1465	ok	<EXTERNAL>::__cxa_finalize
+0x16d94	1472	ok	OTAModule::signal_setOtaState
+0x16da0	1479	ok	QtPrivate::RefCount::deref
+0x16dac	1486	ok	QDebug::operator<<
+0x16dbc	1493	ok	OTAModule::signal_startVerifyPackBinFileProgress
+0x16dc8	1500	ok	OTAModule::slots_verifyDownloadMd5FileTimeout
+0x16dd4	1507	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x16de0	1514	ok	<EXTERNAL>::spappframework::ModuleManager::self
+0x16dec	1521	ok	OTAModule::slots_finishedVerifyPackBinFile
+0x16df8	1528	ok	entry
+0x16e30	1536	ok	_INIT_2
+0x16e68	1544	ok	FUN_00016e68
+0x16e8c	1551	ok	FUN_00016e8c
+0x16eb8	1557	ok	FUN_00016eb8
+0x16eec	1563	ok	_FINI_0
+0x16f2c	1574	ok	_INIT_0
+0x16f30	1580	ok	spappframework::Module::getModuleObj
+0x16f34	1586	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Destruct
+0x16f38	1593	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Construct
+0x16f52	1608	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Delete
+0x16f68	1619	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::__cxx11::string,true>::Create
+0x16f9c	1638	ok	OTAModule::slots_verifyDownloadMd5FileTimeout
+0x16fb4	1654	ok	OTAModule::slots_verifyPackBinFileTimeout
+0x16fcc	1670	ok	OTAModule::slots_zipPro
+0x16fe4	1686	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<OTAModule,QtSharedPointer::NormalDeleter>::deleter
+0x16ff0	1699	ok	QtPrivate::QSlotObject<void(OTAModule::*)(),QtPrivate::List<>,void>::impl
+0x1704c	1744	ok	QString::QString
+0x1706e	1761	ok	QDebug::maybeSpace
+0x17084	1770	ok	QDebug::operator<<
+0x170ac	1786	ok	QDebug::operator<<
+0x170c0	1794	ok	QDebug::operator<<
+0x170e4	1806	ok	OTAModule::OTAModule
+0x17124	1826	ok	OTAModule::reportCheckingUpdate
+0x17128	1833	ok	OTAModule::sendUpdateInfo
+0x17154	1844	ok	OTAModule::sendDownloadState
+0x17168	1855	ok	OTAModule::slots_errorUnZIP
+0x17184	1865	ok	OTAModule::slots_finishedUnZIP
+0x171a8	1876	ok	OTAModule::slots_startUpgrade
+0x171b8	1886	ok	OTAModulePlugin::getModuleObj
+0x171bc	1892	ok	QBasicAtomicInteger<int>::ref
+0x171d6	1907	ok	QtPrivate::RefCount::ref
+0x171ec	1924	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiApP2pInfo,true>::Create
+0x17230	1950	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiApP2pInfo,true>::Construct
+0x17268	1972	ok	OTAModulePlugin::getProperty
+0x1727e	1988	ok	OTAModulePlugin::getOTAModule
+0x1729c	2005	ok	QObject::connect<void(QTimer::*)(QTimer::QPrivateSignal),void(OTAModule::*)()>
+0x172f8	2027	ok	OTAModule::slots_startUnZIP
+0x17384	2056	ok	QSharedPointer<QStringList>::QSharedPointer
+0x173b8	2079	ok	QSharedPointer<QStringList>::QSharedPointer
+0x173d6	2096	ok	QBasicAtomicOps<4>::deref<int>
+0x173f0	2111	ok	QtPrivate::RefCount::deref
+0x17404	2126	ok	QString::~QString
+0x1741e	2138	ok	QDebug::operator<<
+0x17464	2156	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiApP2pInfo,true>::Delete
+0x17482	2169	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<WifiControl::WifiApP2pInfo,true>::Destruct
+0x17496	2178	ok	QByteArray::~QByteArray
+0x174b0	2190	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter
+0x174f0	2218	ok	FUN_000174f0
+0x17516	2235	ok	QSharedPointer<spappframework::ModuleManager>::~QSharedPointer
+0x17526	2246	ok	QSharedPointer<spappframework::Module>::~QSharedPointer
+0x17536	2257	ok	QSharedPointer<InfoModulePlugin>::~QSharedPointer
+0x17546	2267	ok	QSharedPointer<MCUCOMPlugin>::~QSharedPointer
+0x17556	2277	ok	QSharedPointer<MCUCOMModule>::~QSharedPointer
+0x17566	2287	ok	QSharedPointer<BT936Plugin>::~QSharedPointer
+0x17576	2297	ok	QSharedPointer<QStringList>::~QSharedPointer
+0x17586	2307	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter
+0x175ac	2325	ok	QBasicAtomicOps<4>::testAndSetRelaxed<int>
+0x175c8	2348	ok	qSharedPointerDynamicCast<MCUCOMPlugin,spappframework::Module>
+0x17664	2395	ok	qSharedPointerDynamicCast<BT936Plugin,spappframework::Module>
+0x17700	2442	ok	QSharedPointer<spappframework::ModuleProperty>::deref
+0x17708	2452	ok	OTAModule::~OTAModule
+0x17730	2461	ok	OTAModule::~OTAModule
+0x17742	2469	ok	QSharedPointer<OTAModule>::deref
+0x1774c	2479	ok	OTAModulePlugin::initial
+0x177a0	2505	ok	OTAModulePlugin::~OTAModulePlugin
+0x177e8	2522	ok	OTAModulePlugin::~OTAModulePlugin
+0x177fc	2530	ok	std::__cxx11::string::_M_construct<char_const*>
+0x17844	2552	ok	FUN_00017844
+0x17868	2563	ok	QDebug::~QDebug
+0x178d4	2592	ok	OTAModule::ecModuleInit
+0x17a80	2647	ok	OTAModule::slot_ecPhoneControlMirrorSigal
+0x17afc	2673	ok	OTAModule::slot_MoudleEConnect
+0x17ba4	2708	ok	OTAModule::initConnectSlotEcModule
+0x17ddc	2812	ok	OTAModule::initial
+0x18438	2978	ok	OTAModulePlugin::startup
+0x18448	3149	ok	OTAModule::slots_useWallpaper
+0x184e0	3177	ok	OTAModule::slots_startWallpaper
+0x18558	3202	ok	OTAModule::slots_startOta
+0x185f4	3233	ok	OTAModule::slots_downloadProgress
+0x18674	3259	ok	OTAModule::slots_preprareTransfer
+0x18710	3288	ok	OTAModule::slots_transferDataProgress
+0x18794	3314	ok	OTAModule::slots_startVerifyDownloadMd5File
+0x18890	3357	ok	OTAModule::slots_finishedVerifyDownloadMd5File
+0x18944	3395	ok	OTAModule::slots_startUnzip
+0x189bc	3420	ok	OTAModule::slots_finishedUnzip
+0x18a3c	3446	ok	OTAModule::slots_startVerifyPackBinFile
+0x18b38	3489	ok	OTAModule::slots_finishedVerifyPackBinFile
+0x18bec	3527	ok	OTAModule::slots_otaWifiDisconnectedState
+0x18c78	3556	ok	OTAModule::slots_otaCancelOtaReq
+0x18d04	3585	ok	OTAModule::slots_apP2pNetlinkEventHandle
+0x18e70	3648	ok	OTAModule::final
+0x18f14	3679	ok	OTAModulePlugin::final
+0x18f24	3688	ok	OTAModule::checkRegister
+0x194cc	3856	ok	OTAModule::checkIfRegister
+0x1978c	3963	ok	OTAModule::emit_registerDeviceSuccess
+0x19804	3988	ok	OTAModule::sendDownloadProgress
+0x19888	4014	ok	OTAModule::bt960DFUProgress
+0x199d4	4067	ok	OTAModule::upgradeSystem
+0x19b64	4128	ok	OTAModule::registerDev
+0x19c14	4169	ok	OTAModule::connect_to_checkVersion_timeout
+0x19e10	4240	ok	OTAModule::startOTA
+0x1a098	4328	ok	OTAModule::stopOTA
+0x1a2c4	4406	ok	OTAModule::startUpdate
+0x1a650	4526	ok	OTAModule::stopUpdate
+0x1a8dc	4617	ok	OTAModule::verify
+0x1abe0	4727	ok	OTAModule::unlockShutDownState
+0x1add4	4797	ok	OTAModule::doUpgrade
+0x1b114	4914	ok	OTAModule::emit_deviceRegSuccess
+0x1b1ac	4942	ok	OTAModule::emit_deviceRegFailed
+0x1b244	4970	ok	OTAModulePlugin::OTAModulePlugin
+0x1b3f0	5040	ok	OTAModulePlugin::metaObject
+0x1b418	5052	ok	OTAModule::metaObject
+0x1b440	5064	ok	OTAModule::shouldRegisterDevice
+0x1b460	5071	ok	OTAModule::noRegisterDevice
+0x1b494	5081	ok	OTAModule::registerDeviceSuccess
+0x1b4b4	5088	ok	OTAModule::checkingUpdate
+0x1b4d4	5095	ok	OTAModule::updateInfo
+0x1b500	5107	ok	OTAModule::updateVersion
+0x1b52c	5119	ok	OTAModule::downloadProgress
+0x1b55c	5133	ok	OTAModule::downloadState
+0x1b58c	5147	ok	OTAModule::downloadFinished
+0x1b5ac	5154	ok	OTAModule::downloadFailed
+0x1b5cc	5161	ok	OTAModule::startUnZIP
+0x1b5ec	5168	ok	OTAModule::errorUnZIP
+0x1b60c	5175	ok	OTAModule::finishedUnZIP
+0x1b62c	5182	ok	OTAModule::progressUnZIP
+0x1b65c	5196	ok	OTAModule::bt960UpgradeProgress
+0x1b68c	5210	ok	OTAModule::upgradeBT960Start
+0x1b6ac	5217	ok	OTAModule::upgradeBT960Finished
+0x1b6cc	5224	ok	OTAModule::upgradingSystem
+0x1b6ec	5231	ok	OTAModule::noRegister
+0x1b720	5241	ok	OTAModule::registerSuccess
+0x1b740	5248	ok	OTAModule::registerFailed
+0x1b760	5255	ok	OTAModule::signal_startPhoneAppOta
+0x1b790	5269	ok	OTAModule::signal_appPhoneDownloadProgress
+0x1b7c0	5283	ok	OTAModule::signal_appPrepareTransfer
+0x1b7f0	5297	ok	OTAModule::signal_transferDataProgress
+0x1b820	5311	ok	OTAModule::signal_startVerifyDownloadMd5File
+0x1b840	5318	ok	OTAModule::signal_startVerifyDownloadMd5FileProgress
+0x1b870	5332	ok	OTAModule::signal_finishedVerifyDownloadMd5File
+0x1b8a0	5346	ok	OTAModule::signal_startVerifyPackBinFile
+0x1b8c0	5353	ok	OTAModule::signal_startVerifyPackBinFileProgress
+0x1b8f0	5367	ok	OTAModule::signal_finishedVerifyPackBinFile
+0x1b920	5381	ok	OTAModule::signal_otaWifiDisconnectedState
+0x1b940	5388	ok	OTAModule::signal_otaCancelOtaReq
+0x1b960	5395	ok	OTAModule::signal_stopMirror
+0x1b980	5402	ok	OTAModule::signal_exitEcActivity
+0x1b9b0	5416	ok	OTAModule::signal_showScreen
+0x1b9d0	5423	ok	OTAModule::signal_setOtaState
+0x1ba00	5437	ok	OTAModule::signal_usedWallpaper
+0x1ba2c	5449	ok	qt_plugin_query_metadata
+0x1ba38	5455	ok	QBasicAtomicOps<4>::ref<int>
+0x1ba54	5470	ok	FUN_0001ba54
+0x1c1d8	5854	ok	QWeakPointer<QObject>::~QWeakPointer
+0x1c1f2	5867	ok	QPointer<QObject>::~QPointer
+0x1c1fe	5874	ok	QWeakPointer<QObject>::assign<QObject>
+0x1c248	5909	ok	qt_plugin_instance
+0x1c2e8	5937	ok	OTAModulePlugin::qt_metacast
+0x1c324	5956	ok	OTAModule::qt_metacast
+0x1c354	5974	ok	OTAModulePlugin::qt_metacall
+0x1c358	5981	ok	OTAModule::qt_metacall
+0x1c394	6009	ok	_DT_FINI
+0x31000		external	<EXTERNAL>::BT936Plugin::getBT936Module
+0x31004		external	<EXTERNAL>::OTAControl::stopDownloadUpdateFile
+0x31008		external	<EXTERNAL>::OTAControl::stopOTA
+0x3100c		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x31010		external	<EXTERNAL>::WifiControl::getInstance
+0x31018		external	<EXTERNAL>::apis::socket_l::LinkPhoneManager::disConnectPhone
+0x3101c		external	<EXTERNAL>::QString::toUtf8_helper
+0x31020		external	<EXTERNAL>::QMetaObject::activate
+0x31024		external	<EXTERNAL>::__cxa_pure_virtual
+0x31028		external	<EXTERNAL>::QObject::eventFilter
+0x3102c		external	<EXTERNAL>::QTimer::start
+0x31030		external	<EXTERNAL>::OTAControl::registerDev
+0x31034		external	<EXTERNAL>::QObject::childEvent
+0x31038		external	<EXTERNAL>::QTimer::setInterval
+0x3103c		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x31040		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared
+0x31044		external	<EXTERNAL>::QTextStream::operator<<
+0x31048		external	<EXTERNAL>::InfoModulePlugin::getInfoModule
+0x3104c		external	<EXTERNAL>::QObject::qt_metacall
+0x31050		external	<EXTERNAL>::IpcModule::getInstance
+0x31054		external	<EXTERNAL>::OTAControl::startOTA
+0x31058		external	<EXTERNAL>::OTAControl::getInstance
+0x3105c		external	<EXTERNAL>::__gxx_personality_v0
+0x31060		external	<EXTERNAL>::QMessageLogger::debug
+0x31064		external	<EXTERNAL>::IpcModule::get_ipc_cfgwordfun
+0x31068		external	<EXTERNAL>::std::ios_base::Init::Init
+0x3106c		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x31070		external	<EXTERNAL>::OTAControl::checkDeviceRegister
+0x31074		external	<EXTERNAL>::QObject::disconnectNotify
+0x31078		external	<EXTERNAL>::apis::socket_l::LinkPhoneManager::stopPhoneVerifyAckTimer
+0x31080		external	<EXTERNAL>::BleControl::getInstance
+0x31084		external	<EXTERNAL>::QTextStream::operator<<
+0x31088		external	<EXTERNAL>::MCUCOMModule::getInstance
+0x3108c		external	<EXTERNAL>::OTAControl::deleteUpgradeFiles
+0x31090		external	<EXTERNAL>::InfoModule::isModuleReady
+0x31094		external	<EXTERNAL>::QString::fromAscii_helper
+0x31098		external	<EXTERNAL>::QMessageLogger::debug
+0x3109c		external	<EXTERNAL>::QObject::customEvent
+0x310a0		external	<EXTERNAL>::operator.delete
+0x310a4		external	<EXTERNAL>::memset
+0x310a8		external	<EXTERNAL>::__aeabi_atexit
+0x310ac		external	<EXTERNAL>::OTAControl::downloadUpdateFile
+0x310b0		external	<EXTERNAL>::std::__cxx11::string::string
+0x310b4		external	<EXTERNAL>::QObject::timerEvent
+0x310b8		external	<EXTERNAL>::QArrayData::deallocate
+0x310bc		external	<EXTERNAL>::QTextStream::~QTextStream
+0x310c4		external	<EXTERNAL>::apis::socket_l::LinkPhoneManager::getConnectedClientIP[abi:cxx11]
+0x310cc		external	<EXTERNAL>::QTimer::QTimer
+0x310d0		external	<EXTERNAL>::std::terminate
+0x310d4		external	<EXTERNAL>::spplfctrl::SPPlatformControl::GetInstance
+0x310d8		external	<EXTERNAL>::QTextStream::operator<<
+0x310e0		external	<EXTERNAL>::QString::chop
+0x310e4		external	<EXTERNAL>::QThread::currentThreadId
+0x310e8		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x310ec		external	<EXTERNAL>::qt_message_output
+0x310f0		external	<EXTERNAL>::QObject::metaObject
+0x310f4		external	<EXTERNAL>::QTextStream::operator<<
+0x310f8		external	<EXTERNAL>::MCUCOMPlugin::getMCUCOMModule
+0x310fc		external	<EXTERNAL>::QObject::connectImpl
+0x31100		external	<EXTERNAL>::access
+0x31108		external	<EXTERNAL>::__cxa_guard_acquire
+0x3110c		external	<EXTERNAL>::OTAControl::getThreadRun
+0x31110		external	<EXTERNAL>::apis::socket_l::LinkPhoneManager::LinkPhoneManager
+0x31114		external	<EXTERNAL>::std::ios_base::Init::~Init
+0x31118		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared
+0x3111c		external	<EXTERNAL>::QTimer::stop
+0x31120		external	<EXTERNAL>::operator.new
+0x31124		external	<EXTERNAL>::QListData::dispose
+0x31128		external	<EXTERNAL>::property_set
+0x3112c		external	<EXTERNAL>::QString::endsWith
+0x31130		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x31134		external	<EXTERNAL>::__cxa_begin_catch
+0x31138		external	<EXTERNAL>::MCUCOMModule::mcucom_set_system_send
+0x3113c		external	<EXTERNAL>::property_get
+0x31144		external	<EXTERNAL>::QObject::QObject
+0x31148		external	<EXTERNAL>::std::__cxx11::string::find_last_not_of
+0x3114c		external	<EXTERNAL>::QString::fromUtf8_helper
+0x31150		external	<EXTERNAL>::QTimer::start
+0x31154		external	<EXTERNAL>::QObject::connect
+0x31158		external	<EXTERNAL>::BleControl::stopScan
+0x3115c		external	<EXTERNAL>::BT936Module::DFU
+0x31160		external	<EXTERNAL>::__cxa_end_catch
+0x31164		external	<EXTERNAL>::__cxa_guard_release
+0x31168		external	<EXTERNAL>::QObject::qt_metacast
+0x3116c		external	<EXTERNAL>::strlen
+0x31170		external	<EXTERNAL>::apis::socket_l::LinkPhoneManager::initPhoneService
+0x31174		external	<EXTERNAL>::OTAControl::verifyUpdateFile
+0x31178		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x3117c		external	<EXTERNAL>::QString::compare_helper
+0x31180		external	<EXTERNAL>::__dynamic_cast
+0x31188		external	<EXTERNAL>::QMetaObject::normalizedType
+0x3118c		external	<EXTERNAL>::QMetaType::registerNormalizedType
+0x31190		external	<EXTERNAL>::QTextStream::operator<<
+0x31194		external	<EXTERNAL>::OTAControl::isTrueVin
+0x31198		external	<EXTERNAL>::strcmp
+0x311a0		external	<EXTERNAL>::OTAControl::upgradeSystem
+0x311a4		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x311a8		external	<EXTERNAL>::spplfctrl::SPPlatformControl::ReleaseInstance
+0x311ac		external	<EXTERNAL>::QObject::~QObject
+0x311b0		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x311b4		external	<EXTERNAL>::memcmp
+0x311b8		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x311bc		external	<EXTERNAL>::QObject::connectNotify
+0x311c0		external	<EXTERNAL>::__cxa_end_cleanup
+0x311c4		external	<EXTERNAL>::spappframework::ModuleProperty::ModuleProperty
+0x311c8		external	<EXTERNAL>::QTimer::timeout
+0x311d0		external	<EXTERNAL>::QObject::event
+0x311d4		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x311d8		external	<EXTERNAL>::std::__cxx11::string::erase
+0x311dc		external	<EXTERNAL>::std::__throw_logic_error
+0x311e0		external	<EXTERNAL>::MCUCOMModule::mcucom_set_Tbox_update_complate
+0x311e8		external	<EXTERNAL>::__gmon_start__
+0x311ec		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x311f0		external	<EXTERNAL>::__cxa_finalize
+0x311f4		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x311f8		external	<EXTERNAL>::spappframework::ModuleManager::self

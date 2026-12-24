@@ -1,0 +1,207 @@
+address	line	status	symbol
+0x12d80	1	ok	_DT_INIT
+0x12da0	8	ok	<EXTERNAL>::XOSAL::Listener::notify
+0x12dac	15	ok	<EXTERNAL>::XOSAL::Semaphore::Semaphore
+0x12dc8	22	ok	Parameter::Parameter
+0x12dd4	30	ok	Parameter::memory
+0x12de0	37	ok	Parameter::data
+0x12dec	44	ok	<EXTERNAL>::XOSAL::Listener::notify
+0x12df8	51	ok	TransCaller::response
+0x12e04	59	ok	XOSAL::RemoteCall::rcalloc
+0x12e10	68	ok	<EXTERNAL>::XOSAL::Listener::setMsgCbk
+0x12e28	76	ok	Parameter::Parameter
+0x12e34	83	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x12e40	90	ok	XOSAL::RemoteCall::~RemoteCall
+0x12e5c	97	ok	<EXTERNAL>::XOSAL::Mutex::~Mutex
+0x12e68	104	ok	<EXTERNAL>::calloc
+0x12e84	113	ok	<EXTERNAL>::XOSAL::Connection::send
+0x12e90	120	ok	TransNotifier::setClientDisconnected
+0x12e9c	127	ok	TransCaller::~TransCaller
+0x12eac	134	ok	<EXTERNAL>::operator.delete
+0x12eb8	141	ok	<EXTERNAL>::memset
+0x12ec4	150	ok	<EXTERNAL>::XOSAL::Thread::requestExitAndWait
+0x12ed0	157	ok	TransCaller::setClientDisconnected
+0x12edc	164	ok	<EXTERNAL>::XOSAL::Thread::run
+0x12ee8	171	ok	TransNotifier::~TransNotifier
+0x12ef4	178	ok	Parameter::writeUint
+0x12f00	185	ok	<EXTERNAL>::XOSAL::Connection::~Connection
+0x12f0c	192	ok	<EXTERNAL>::XOSAL::Thread::~Thread
+0x12f18	199	ok	<EXTERNAL>::XOSAL::Semaphore::wait
+0x12f24	206	ok	<EXTERNAL>::XOSAL::Mutex::lock
+0x12f30	213	ok	ASyncTransformor::dequeue
+0x12f40	220	ok	<EXTERNAL>::free
+0x12f4c	227	ok	Parameter::Parameter
+0x12f58	234	ok	Parameter::write
+0x12f64	241	ok	<EXTERNAL>::__gxx_personality_v0
+0x12f70	248	ok	ASyncTransformor::ASyncTransformor
+0x12f80	257	ok	ASyncTransformor::queue
+0x12f8c	265	ok	Parameter::~Parameter
+0x12f98	272	ok	<EXTERNAL>::strlen
+0x12fa4	281	ok	<EXTERNAL>::memcpy
+0x12fb0	290	ok	<EXTERNAL>::XOSAL::Connection::recv
+0x12fbc	297	ok	TransCaller::processRecv
+0x12fc8	305	ok	<EXTERNAL>::strcpy
+0x12fd4	314	ok	<EXTERNAL>::XOSAL::Thread::requestExit
+0x12fe0	321	ok	<EXTERNAL>::__cxa_end_cleanup
+0x12fec	328	ok	Parameter::writeInt
+0x12ff8	335	ok	std::__cxx11::list<TransCaller::CalleeInfo_t*,std::allocator<TransCaller::CalleeInfo_t*>>::remove
+0x13004	345	ok	<EXTERNAL>::XOSAL::Mutex::Mutex
+0x13010	352	ok	<EXTERNAL>::XOSAL::Thread::exitPending
+0x1302c	359	ok	<EXTERNAL>::XOSAL::Connection::Connection
+0x13038	369	ok	<EXTERNAL>::malloc
+0x13044	378	ok	<EXTERNAL>::XOSAL::Mutex::unlock
+0x13050	385	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x1305c	392	ok	TransNotifier::TransNotifier
+0x13078	399	ok	<EXTERNAL>::XOSAL::Semaphore::~Semaphore
+0x13084	406	ok	XOSAL::RemoteCall::rcfree
+0x13090	413	ok	<EXTERNAL>::XOSAL::Listener::response
+0x1309c	420	ok	<EXTERNAL>::XOSAL::Listener::~Listener
+0x130a8	427	ok	XOSAL::RemoteCall::call
+0x130b8	436	ok	<EXTERNAL>::XOSAL::Semaphore::signal
+0x130c4	443	ok	<EXTERNAL>::LogPrint
+0x130d4	450	ok	<EXTERNAL>::XOSAL::Listener::closeClient
+0x130e0	457	ok	<EXTERNAL>::XOSAL::Listener::Listener
+0x130ec	464	ok	<EXTERNAL>::operator.delete
+0x130f8	471	ok	<EXTERNAL>::operator.new
+0x13104	480	ok	ASyncTransformor::~ASyncTransformor
+0x13110	487	ok	<EXTERNAL>::exit
+0x1311c	494	ok	<EXTERNAL>::std::terminate
+0x13128	501	ok	<EXTERNAL>::XOSAL::Thread::Thread
+0x13134	508	ok	<EXTERNAL>::__cxa_finalize
+0x13140	515	ok	entry
+0x13164	522	ok	FUN_00013164
+0x13190	528	ok	FUN_00013190
+0x131c4	534	ok	_FINI_0
+0x13204	545	ok	_INIT_0
+0x13208	551	ok	ASyncTransformor::~ASyncTransformor
+0x132ac	608	ok	ASyncTransformor::~ASyncTransformor
+0x132c0	616	ok	ASyncTransformor::ASyncTransformor
+0x13370	653	ok	ASyncTransformor::queue
+0x13498	705	ok	ASyncTransformor::dequeue
+0x134f0	739	ok	ASyncTransformor::threadLoop
+0x13540	763	ok	Callee::~Callee
+0x13544	769	ok	Callee::transform
+0x13554	778	ok	Callee::transform
+0x135a0	796	ok	Callee::~Callee
+0x135b0	803	ok	Callee::transform
+0x13640	824	ok	Parameter::~Parameter
+0x13658	834	ok	Parameter::~Parameter
+0x1366c	842	ok	Parameter::Parameter
+0x13704	873	ok	Parameter::Parameter
+0x137b4	900	ok	Parameter::Parameter
+0x13834	928	ok	Parameter::Parameter
+0x138b4	956	ok	Parameter::data
+0x138c8	965	ok	Parameter::size
+0x138d0	971	ok	Parameter::memory
+0x138d4	977	ok	Parameter::clear
+0x138dc	985	ok	Parameter::writeBool
+0x13934	1002	ok	Parameter::writeChar
+0x13990	1016	ok	Parameter::writeString
+0x13a10	1040	ok	Parameter::writeByte
+0x13a6c	1054	ok	Parameter::writeInt
+0x13ac8	1068	ok	Parameter::writeUint
+0x13b24	1082	ok	Parameter::writeLong
+0x13b7c	1099	ok	Parameter::writeLongLong
+0x13bd8	1123	ok	Parameter::writeFloat
+0x13c34	1140	ok	Parameter::writeDouble
+0x13c90	1158	ok	Parameter::write
+0x13cf0	1172	ok	Parameter::readBool
+0x13d48	1189	ok	Parameter::readChar
+0x13da4	1203	ok	Parameter::readString
+0x13e04	1223	ok	Parameter::readByte
+0x13e60	1237	ok	Parameter::readInt
+0x13ebc	1251	ok	Parameter::readUint
+0x13ed8	1259	ok	Parameter::readLong
+0x13f34	1276	ok	Parameter::readLongLong
+0x13f98	1298	ok	Parameter::readFloat
+0x13ff4	1315	ok	Parameter::readDouble
+0x14014	1331	ok	Parameter::read
+0x1407c	1345	ok	XOSAL::RemoteCall::remote_notify_cbk_func
+0x140e8	1371	ok	XrpcRemoteCallNotifierWorker::threadLoop
+0x14234	1434	ok	XrpcRemoteCallNotifierWorker::~XrpcRemoteCallNotifierWorker
+0x14298	1458	ok	XOSAL::RemoteCall::~RemoteCall
+0x143d0	1516	ok	XOSAL::RemoteCall::~RemoteCall
+0x143e4	1524	ok	XrpcRemoteCallNotifierWorker::~XrpcRemoteCallNotifierWorker
+0x14450	1549	ok	XOSAL::RemoteCall::RemoteCall
+0x14858	1684	ok	XOSAL::RemoteCall::initCheck
+0x148a4	1695	ok	XOSAL::RemoteCall::call
+0x14a10	1743	ok	XOSAL::RemoteCall::rcalloc
+0x14a9c	1771	ok	XOSAL::RemoteCall::rcfree
+0x14b5c	1796	ok	XOSAL::RemoteCall::callFuncId
+0x14c04	1827	ok	XOSAL::RemoteCall::callFuncId
+0x14cb0	1863	ok	XOSAL::RemoteCall::callFuncId
+0x14d60	1897	ok	XOSAL::RemoteCall::callFuncId
+0x14e04	1927	ok	XOSAL::RemoteCall::callFuncId
+0x14e98	1955	ok	XOSAL::RemoteCall::allocParameter
+0x14f1c	1978	ok	XOSAL::RemoteCall::trigger
+0x1511c	2068	ok	XOSAL::RemoteCall::freeParameter
+0x15170	2094	ok	TransCaller::TransCaller
+0x15298	2147	ok	TransCaller::run
+0x152a0	2154	ok	TransCaller::stall
+0x152a8	2161	ok	TransCaller::response
+0x153fc	2205	ok	TransCaller::setClientDisconnected
+0x154e4	2241	ok	TransCaller::createCallee
+0x15744	2351	ok	TransCaller::transformCall
+0x15800	2380	ok	std::__cxx11::list<TransCaller::CalleeInfo_t*,std::allocator<TransCaller::CalleeInfo_t*>>::remove
+0x15864	2421	ok	TransCaller::~TransCaller
+0x15934	2491	ok	TransCaller::~TransCaller
+0x15948	2499	ok	TransCaller::destroyCallee
+0x159e8	2531	ok	TransCaller::processRecv
+0x15b20	2718	ok	TransCaller::listenerCbkFuc
+0x15c68	2770	ok	TransNotifier::~TransNotifier
+0x15c98	2784	ok	TransNotifier::~TransNotifier
+0x15cac	2792	ok	TransNotifier::notify
+0x15d64	2820	ok	TransNotifier::notify
+0x15e28	2850	ok	TransNotifier::TransNotifier
+0x15ee0	2877	ok	TransNotifier::setClientDisconnected
+0x15ef8	2886	ok	_DT_FINI
+0x29000		external	<EXTERNAL>::XOSAL::Listener::notify
+0x29004		external	<EXTERNAL>::XOSAL::Semaphore::Semaphore
+0x29008		external	<EXTERNAL>::XOSAL::Listener::notify
+0x2900c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x29010		external	<EXTERNAL>::XOSAL::Listener::setMsgCbk
+0x29014		external	<EXTERNAL>::__gmon_start__
+0x29018		external	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x2901c		external	<EXTERNAL>::XOSAL::Mutex::~Mutex
+0x29020		external	<EXTERNAL>::calloc
+0x29024		external	<EXTERNAL>::XOSAL::Listener::stall
+0x29028		external	<EXTERNAL>::XOSAL::Connection::send
+0x2902c		external	<EXTERNAL>::operator.delete
+0x29030		external	<EXTERNAL>::memset
+0x29034		external	<EXTERNAL>::XOSAL::Thread::requestExitAndWait
+0x29038		external	<EXTERNAL>::XOSAL::Thread::run
+0x2903c		external	<EXTERNAL>::XOSAL::Connection::~Connection
+0x29040		external	<EXTERNAL>::XOSAL::Thread::~Thread
+0x29044		external	<EXTERNAL>::XOSAL::Semaphore::wait
+0x29048		external	<EXTERNAL>::XOSAL::Mutex::lock
+0x2904c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x29050		external	<EXTERNAL>::XOSAL::Thread::readyToRun
+0x29054		external	<EXTERNAL>::free
+0x29058		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2905c		external	<EXTERNAL>::__gxx_personality_v0
+0x29060		external	<EXTERNAL>::strlen
+0x29064		external	<EXTERNAL>::memcpy
+0x29068		external	<EXTERNAL>::XOSAL::Connection::recv
+0x2906c		external	<EXTERNAL>::strcpy
+0x29070		external	<EXTERNAL>::XOSAL::Thread::requestExit
+0x29074		external	<EXTERNAL>::__cxa_end_cleanup
+0x29078		external	<EXTERNAL>::XOSAL::Mutex::Mutex
+0x2907c		external	<EXTERNAL>::XOSAL::Thread::exitPending
+0x29084		external	<EXTERNAL>::XOSAL::Connection::Connection
+0x29088		external	<EXTERNAL>::malloc
+0x2908c		external	<EXTERNAL>::XOSAL::Mutex::unlock
+0x29090		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x29094		external	<EXTERNAL>::XOSAL::Listener::run
+0x29098		external	<EXTERNAL>::XOSAL::Semaphore::~Semaphore
+0x2909c		external	<EXTERNAL>::XOSAL::Listener::response
+0x290a0		external	<EXTERNAL>::XOSAL::Listener::~Listener
+0x290a4		external	<EXTERNAL>::XOSAL::Semaphore::signal
+0x290ac		external	<EXTERNAL>::LogPrint
+0x290b0		external	<EXTERNAL>::XOSAL::Listener::closeClient
+0x290b4		external	<EXTERNAL>::XOSAL::Listener::Listener
+0x290b8		external	<EXTERNAL>::operator.delete
+0x290bc		external	<EXTERNAL>::operator.new
+0x290c0		external	<EXTERNAL>::exit
+0x290c8		external	<EXTERNAL>::std::terminate
+0x290cc		external	<EXTERNAL>::XOSAL::Thread::Thread
+0x290d0		external	<EXTERNAL>::__cxa_finalize

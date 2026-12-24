@@ -1,0 +1,45 @@
+address	line	status	symbol
+0x884c	1	ok	_init
+0x886c	10	ok	<EXTERNAL>::g_free
+0x8878	17	ok	<EXTERNAL>::abort
+0x8884	24	ok	<EXTERNAL>::__libc_start_main
+0x8890	31	ok	<EXTERNAL>::g_type_children
+0x889c	38	ok	<EXTERNAL>::g_type_from_name
+0x88b4	45	ok	<EXTERNAL>::g_strconcat
+0x88c0	52	ok	<EXTERNAL>::g_log_set_always_fatal
+0x88cc	59	ok	<EXTERNAL>::g_fprintf
+0x88d8	66	ok	<EXTERNAL>::strlen
+0x88e4	75	ok	<EXTERNAL>::memcpy
+0x88f0	84	ok	<EXTERNAL>::atoi
+0x88fc	93	ok	<EXTERNAL>::g_type_name
+0x8908	100	ok	<EXTERNAL>::fputc
+0x8914	109	ok	<EXTERNAL>::g_malloc_n
+0x8920	116	ok	<EXTERNAL>::strcmp
+0x892c	125	ok	entry
+0x8968	133	ok	FUN_00008968
+0x898c	140	ok	FUN_0000898c
+0x8a04	146	ok	_FINI_0
+0x8a2c	157	ok	_INIT_0
+0x8a60	163	ok	FUN_00008a60
+0x8cd8	220	ok	FUN_00008cd8
+0x8dfc	237	ok	FUN_00008dfc
+0x93c8	362	ok	FUN_000093c8
+0x9430	379	ok	_fini
+0x12000		external	<EXTERNAL>::g_free
+0x12004		external	<EXTERNAL>::abort
+0x12008		external	<EXTERNAL>::__libc_start_main
+0x1200c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x12010		external	<EXTERNAL>::g_type_children
+0x12014		external	<EXTERNAL>::g_type_from_name
+0x12018		external	<EXTERNAL>::__gmon_start__
+0x12020		external	<EXTERNAL>::g_strconcat
+0x12024		external	<EXTERNAL>::g_log_set_always_fatal
+0x12030		external	<EXTERNAL>::g_fprintf
+0x12034		external	<EXTERNAL>::strlen
+0x12038		external	<EXTERNAL>::memcpy
+0x1203c		external	<EXTERNAL>::atoi
+0x12040		external	<EXTERNAL>::g_type_name
+0x12044		external	<EXTERNAL>::fputc
+0x12048		external	<EXTERNAL>::g_malloc_n
+0x1204c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x12050		external	<EXTERNAL>::strcmp

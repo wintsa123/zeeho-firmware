@@ -1,0 +1,46 @@
+address	line	status	symbol
+0x10688	1	ok	_DT_INIT
+0x106a8	8	ok	<EXTERNAL>::strcmp
+0x106b4	17	ok	<EXTERNAL>::dbus_free
+0x106c0	24	ok	<EXTERNAL>::printf
+0x106cc	33	ok	<EXTERNAL>::dbus_error_init
+0x106d8	40	ok	<EXTERNAL>::fwrite
+0x106e4	49	ok	<EXTERNAL>::dbus_error_free
+0x106f0	56	ok	<EXTERNAL>::puts
+0x106fc	65	ok	<EXTERNAL>::__libc_start_main
+0x10708	72	ok	<EXTERNAL>::dbus_internal_do_not_use_get_uuid
+0x10720	79	ok	<EXTERNAL>::exit
+0x1072c	86	ok	<EXTERNAL>::strlen
+0x10738	95	ok	<EXTERNAL>::fprintf
+0x10744	104	ok	<EXTERNAL>::dbus_set_error
+0x10750	111	ok	<EXTERNAL>::dbus_error_is_set
+0x1075c	118	ok	<EXTERNAL>::dbus_internal_do_not_use_create_uuid
+0x10768	125	ok	<EXTERNAL>::strncmp
+0x10774	134	ok	<EXTERNAL>::abort
+0x108f8	141	ok	entry
+0x10928	153	ok	FUN_00010928
+0x1094c	160	ok	FUN_0001094c
+0x10970	166	ok	FUN_00010970
+0x1099c	172	ok	_FINI_0
+0x109b4	182	ok	_INIT_0
+0x109b8	188	ok	FUN_000109b8
+0x109e8	202	ok	FUN_000109e8
+0x10a7c	256	ok	_DT_FINI
+0x22004		external	<EXTERNAL>::__gmon_start__
+0x2200c		external	<EXTERNAL>::dbus_error_is_set
+0x22010		external	<EXTERNAL>::dbus_error_init
+0x22014		external	<EXTERNAL>::abort
+0x22018		external	<EXTERNAL>::exit
+0x2201c		external	<EXTERNAL>::__libc_start_main
+0x22020		external	<EXTERNAL>::fprintf
+0x22024		external	<EXTERNAL>::strlen
+0x22028		external	<EXTERNAL>::dbus_internal_do_not_use_get_uuid
+0x2202c		external	<EXTERNAL>::dbus_internal_do_not_use_create_uuid
+0x22030		external	<EXTERNAL>::strcmp
+0x22034		external	<EXTERNAL>::dbus_free
+0x22038		external	<EXTERNAL>::puts
+0x2203c		external	<EXTERNAL>::strncmp
+0x22040		external	<EXTERNAL>::dbus_error_free
+0x22044		external	<EXTERNAL>::dbus_set_error
+0x22048		external	<EXTERNAL>::printf
+0x2204c		external	<EXTERNAL>::fwrite

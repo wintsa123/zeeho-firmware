@@ -1,0 +1,249 @@
+address	line	status	symbol
+0x9ef8	1	ok	_init
+0x9f18	10	ok	<EXTERNAL>::g_free
+0x9f24	17	ok	<EXTERNAL>::gst_sample_get_caps
+0x9f30	24	ok	<EXTERNAL>::g_value_unset
+0x9f3c	31	ok	<EXTERNAL>::g_path_is_absolute
+0x9f48	38	ok	<EXTERNAL>::gst_discoverer_discover_uri
+0x9f54	45	ok	<EXTERNAL>::gst_value_serialize
+0x9f60	52	ok	<EXTERNAL>::g_value_get_boxed
+0x9f6c	59	ok	<EXTERNAL>::abort
+0x9f78	66	ok	<EXTERNAL>::g_dir_close
+0x9f84	73	ok	<EXTERNAL>::gst_discoverer_video_info_get_framerate_denom
+0x9f90	80	ok	<EXTERNAL>::g_value_dup_string
+0x9f9c	87	ok	<EXTERNAL>::__libc_start_main
+0x9fa8	94	ok	<EXTERNAL>::g_dir_read_name
+0x9fb4	101	ok	<EXTERNAL>::g_main_loop_quit
+0x9fc0	108	ok	<EXTERNAL>::gst_tag_get_nick
+0x9fcc	115	ok	<EXTERNAL>::gst_discoverer_video_info_get_type
+0x9fd8	122	ok	<EXTERNAL>::g_print
+0x9fe4	129	ok	<EXTERNAL>::gst_discoverer_audio_info_get_channels
+0x9ff0	136	ok	<EXTERNAL>::g_option_context_free
+0x9ffc	143	ok	<EXTERNAL>::gst_toc_entry_get_entry_type
+0xa008	150	ok	<EXTERNAL>::gst_discoverer_subtitle_info_get_language
+0xa020	157	ok	<EXTERNAL>::g_object_unref
+0xa02c	164	ok	<EXTERNAL>::gst_discoverer_stream_info_get_tags
+0xa038	171	ok	<EXTERNAL>::g_strdup
+0xa044	178	ok	<EXTERNAL>::g_clear_error
+0xa050	185	ok	<EXTERNAL>::gst_discoverer_container_info_get_streams
+0xa05c	192	ok	<EXTERNAL>::g_list_foreach
+0xa068	199	ok	<EXTERNAL>::gst_discoverer_info_get_seekable
+0xa074	206	ok	<EXTERNAL>::g_strconcat
+0xa080	213	ok	<EXTERNAL>::gst_discoverer_start
+0xa08c	220	ok	<EXTERNAL>::g_filename_to_uri
+0xa098	227	ok	<EXTERNAL>::gst_discoverer_stream_info_get_stream_id
+0xa0a4	234	ok	<EXTERNAL>::memset
+0xa0b0	243	ok	<EXTERNAL>::gst_discoverer_video_info_get_height
+0xa0bc	250	ok	<EXTERNAL>::gst_discoverer_stop
+0xa0c8	257	ok	<EXTERNAL>::g_option_context_add_main_entries
+0xa0d4	264	ok	<EXTERNAL>::gst_init_get_option_group
+0xa0e0	271	ok	<EXTERNAL>::gst_discoverer_audio_info_get_sample_rate
+0xa0ec	278	ok	<EXTERNAL>::gst_toc_entry_type_get_nick
+0xa0f8	285	ok	<EXTERNAL>::gst_discoverer_video_info_get_max_bitrate
+0xa104	292	ok	<EXTERNAL>::g_string_sized_new
+0xa110	299	ok	<EXTERNAL>::g_main_loop_new
+0xa11c	306	ok	<EXTERNAL>::gst_buffer_get_size
+0xa128	313	ok	<EXTERNAL>::gst_discoverer_info_get_missing_elements_installer_details
+0xa134	320	ok	<EXTERNAL>::g_malloc0_n
+0xa140	327	ok	<EXTERNAL>::g_strdup_printf
+0xa14c	334	ok	<EXTERNAL>::g_string_free
+0xa158	341	ok	<EXTERNAL>::gst_discoverer_video_info_is_interlaced
+0xa164	348	ok	<EXTERNAL>::gst_caps_to_string
+0xa170	355	ok	<EXTERNAL>::gst_discoverer_stream_info_get_next
+0xa17c	362	ok	<EXTERNAL>::gst_toc_get_entries
+0xa188	369	ok	<EXTERNAL>::gst_discoverer_video_info_get_bitrate
+0xa194	376	ok	<EXTERNAL>::gst_mini_object_unref
+0xa1a0	383	ok	<EXTERNAL>::g_option_context_parse
+0xa1ac	390	ok	<EXTERNAL>::setlocale
+0xa1b8	399	ok	<EXTERNAL>::gst_discoverer_stream_info_get_caps
+0xa1c4	406	ok	<EXTERNAL>::g_return_if_fail_warning
+0xa1d0	413	ok	<EXTERNAL>::gst_discoverer_video_info_get_par_denom
+0xa1dc	420	ok	<EXTERNAL>::gst_discoverer_info_get_uri
+0xa1e8	427	ok	<EXTERNAL>::gst_discoverer_info_get_stream_info
+0xa1f4	434	ok	<EXTERNAL>::g_option_context_add_group
+0xa200	441	ok	<EXTERNAL>::raise
+0xa20c	450	ok	<EXTERNAL>::gst_sample_get_buffer
+0xa218	457	ok	<EXTERNAL>::gst_toc_entry_get_start_stop_times
+0xa224	464	ok	<EXTERNAL>::gst_discoverer_audio_info_get_language
+0xa230	471	ok	<EXTERNAL>::g_type_check_instance_is_a
+0xa23c	478	ok	<EXTERNAL>::gst_structure_to_string
+0xa248	485	ok	<EXTERNAL>::gst_caps_is_fixed
+0xa254	492	ok	<EXTERNAL>::g_string_append_vprintf
+0xa260	499	ok	<EXTERNAL>::gst_discoverer_stream_info_get_misc
+0xa26c	506	ok	<EXTERNAL>::g_signal_connect_data
+0xa278	513	ok	<EXTERNAL>::gst_discoverer_stream_info_list_free
+0xa284	520	ok	<EXTERNAL>::gst_tag_list_copy_value
+0xa290	527	ok	<EXTERNAL>::gst_discoverer_video_info_get_width
+0xa29c	534	ok	<EXTERNAL>::gst_discoverer_info_get_toc
+0xa2a8	541	ok	<EXTERNAL>::gst_discoverer_video_info_get_depth
+0xa2b4	548	ok	<EXTERNAL>::g_build_filename
+0xa2c0	555	ok	<EXTERNAL>::g_main_loop_unref
+0xa2cc	562	ok	<EXTERNAL>::gst_discoverer_video_info_get_par_num
+0xa2d8	569	ok	<EXTERNAL>::gst_discoverer_audio_info_get_bitrate
+0xa2e4	576	ok	<EXTERNAL>::g_idle_add
+0xa2f0	583	ok	<EXTERNAL>::gst_discoverer_stream_info_get_stream_type_nick
+0xa2fc	590	ok	<EXTERNAL>::g_option_context_new
+0xa308	597	ok	<EXTERNAL>::gst_uri_is_valid
+0xa314	604	ok	<EXTERNAL>::gst_discoverer_audio_info_get_depth
+0xa320	611	ok	<EXTERNAL>::gst_discoverer_info_get_result
+0xa32c	618	ok	<EXTERNAL>::gst_discoverer_new
+0xa338	625	ok	<EXTERNAL>::gst_discoverer_container_info_get_type
+0xa344	632	ok	<EXTERNAL>::g_type_check_value_holds
+0xa350	639	ok	<EXTERNAL>::gst_pb_utils_get_codec_description
+0xa35c	646	ok	<EXTERNAL>::gst_toc_entry_get_sub_entries
+0xa368	653	ok	<EXTERNAL>::gst_discoverer_video_info_get_framerate_num
+0xa374	660	ok	<EXTERNAL>::gst_toc_entry_get_tags
+0xa380	667	ok	<EXTERNAL>::gst_discoverer_discover_uri_async
+0xa38c	674	ok	<EXTERNAL>::g_main_loop_run
+0xa398	681	ok	<EXTERNAL>::gst_discoverer_info_get_duration
+0xa3a4	688	ok	<EXTERNAL>::g_string_append
+0xa3b0	695	ok	<EXTERNAL>::g_log
+0xa3bc	702	ok	<EXTERNAL>::exit
+0xa3c8	709	ok	<EXTERNAL>::g_dir_open
+0xa3d4	716	ok	<EXTERNAL>::gst_tag_list_foreach
+0xa3e0	723	ok	<EXTERNAL>::gst_discoverer_info_get_tags
+0xa3ec	730	ok	<EXTERNAL>::gst_discoverer_subtitle_info_get_type
+0xa3f8	737	ok	<EXTERNAL>::gst_discoverer_audio_info_get_type
+0xa404	744	ok	<EXTERNAL>::g_get_current_dir
+0xa410	751	ok	<EXTERNAL>::gst_discoverer_audio_info_get_max_bitrate
+0xa41c	758	ok	entry
+0xa458	766	ok	FUN_0000a458
+0xa47c	773	ok	FUN_0000a47c
+0xa4f4	779	ok	_FINI_0
+0xa51c	790	ok	_INIT_0
+0xa550	796	ok	FUN_0000a550
+0xa570	803	ok	FUN_0000a570
+0xa5d8	820	ok	FUN_0000a5d8
+0xa6f8	848	ok	FUN_0000a6f8
+0xa93c	919	ok	FUN_0000a93c
+0xa9f4	935	ok	FUN_0000a9f4
+0xab8c	971	ok	FUN_0000ab8c
+0xad94	1018	ok	FUN_0000ad94
+0xae78	1044	ok	FUN_0000ae78
+0xb140	1125	ok	FUN_0000b140
+0xb284	1164	ok	FUN_0000b284
+0xb628	1276	ok	FUN_0000b628
+0xb91c	1355	ok	FUN_0000b91c
+0xbaf4	1408	ok	FUN_0000baf4
+0xbcf0	1471	ok	FUN_0000bcf0
+0xbd1c	1478	ok	FUN_0000bd1c
+0xbd94	1489	ok	FUN_0000bd94
+0xbdb8	1496	ok	FUN_0000bdb8
+0xc150	1604	ok	FUN_0000c150
+0xc19c	1615	ok	FUN_0000c19c
+0xc1dc	1629	ok	FUN_0000c1dc
+0xc218	1643	ok	FUN_0000c218
+0xc6c4	1878	ok	FUN_0000c6c4
+0xcb14	2089	ok	FUN_0000cb14
+0xcd00	2286	ok	FUN_0000cd00
+0xcd20	2297	ok	FUN_0000cd20
+0xcd88	2314	ok	_fini
+0x16000		external	<EXTERNAL>::g_free
+0x16004		external	<EXTERNAL>::gst_sample_get_caps
+0x16008		external	<EXTERNAL>::g_value_unset
+0x1600c		external	<EXTERNAL>::g_path_is_absolute
+0x16010		external	<EXTERNAL>::gst_discoverer_discover_uri
+0x16014		external	<EXTERNAL>::gst_value_serialize
+0x16018		external	<EXTERNAL>::g_value_get_boxed
+0x1601c		external	<EXTERNAL>::abort
+0x16020		external	<EXTERNAL>::g_dir_close
+0x16024		external	<EXTERNAL>::gst_discoverer_video_info_get_framerate_denom
+0x16028		external	<EXTERNAL>::g_value_dup_string
+0x1602c		external	<EXTERNAL>::__libc_start_main
+0x16030		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x16034		external	<EXTERNAL>::g_dir_read_name
+0x16038		external	<EXTERNAL>::g_main_loop_quit
+0x1603c		external	<EXTERNAL>::gst_tag_get_nick
+0x16040		external	<EXTERNAL>::gst_discoverer_video_info_get_type
+0x16044		external	<EXTERNAL>::g_print
+0x16048		external	<EXTERNAL>::gst_discoverer_audio_info_get_channels
+0x1604c		external	<EXTERNAL>::g_option_context_free
+0x16050		external	<EXTERNAL>::gst_toc_entry_get_entry_type
+0x16054		external	<EXTERNAL>::gst_discoverer_subtitle_info_get_language
+0x16058		external	<EXTERNAL>::__gmon_start__
+0x16060		external	<EXTERNAL>::g_object_unref
+0x16064		external	<EXTERNAL>::gst_discoverer_stream_info_get_tags
+0x16068		external	<EXTERNAL>::g_strdup
+0x1606c		external	<EXTERNAL>::g_clear_error
+0x16070		external	<EXTERNAL>::gst_discoverer_container_info_get_streams
+0x16074		external	<EXTERNAL>::g_list_foreach
+0x16078		external	<EXTERNAL>::gst_discoverer_info_get_seekable
+0x1607c		external	<EXTERNAL>::g_strconcat
+0x16080		external	<EXTERNAL>::gst_discoverer_start
+0x16084		external	<EXTERNAL>::g_filename_to_uri
+0x16088		external	<EXTERNAL>::gst_discoverer_stream_info_get_stream_id
+0x1608c		external	<EXTERNAL>::memset
+0x16090		external	<EXTERNAL>::gst_discoverer_video_info_get_height
+0x16094		external	<EXTERNAL>::gst_discoverer_stop
+0x16098		external	<EXTERNAL>::g_option_context_add_main_entries
+0x1609c		external	<EXTERNAL>::gst_init_get_option_group
+0x160a0		external	<EXTERNAL>::gst_discoverer_audio_info_get_sample_rate
+0x160a4		external	<EXTERNAL>::gst_toc_entry_type_get_nick
+0x160a8		external	<EXTERNAL>::gst_discoverer_video_info_get_max_bitrate
+0x160ac		external	<EXTERNAL>::g_string_sized_new
+0x160b0		external	<EXTERNAL>::g_main_loop_new
+0x160b8		external	<EXTERNAL>::gst_buffer_get_size
+0x160bc		external	<EXTERNAL>::gst_discoverer_info_get_missing_elements_installer_details
+0x160c0		external	<EXTERNAL>::g_malloc0_n
+0x160c8		external	<EXTERNAL>::g_strdup_printf
+0x160cc		external	<EXTERNAL>::g_string_free
+0x160d0		external	<EXTERNAL>::gst_discoverer_video_info_is_interlaced
+0x160d4		external	<EXTERNAL>::gst_caps_to_string
+0x160d8		external	<EXTERNAL>::gst_discoverer_stream_info_get_next
+0x160dc		external	<EXTERNAL>::gst_toc_get_entries
+0x160e0		external	<EXTERNAL>::gst_discoverer_video_info_get_bitrate
+0x160e4		external	<EXTERNAL>::gst_mini_object_unref
+0x160e8		external	<EXTERNAL>::g_option_context_parse
+0x160ec		external	<EXTERNAL>::setlocale
+0x160f0		external	<EXTERNAL>::gst_discoverer_stream_info_get_caps
+0x160f4		external	<EXTERNAL>::g_return_if_fail_warning
+0x160f8		external	<EXTERNAL>::gst_discoverer_video_info_get_par_denom
+0x160fc		external	<EXTERNAL>::gst_discoverer_info_get_uri
+0x16100		external	<EXTERNAL>::gst_discoverer_info_get_stream_info
+0x16104		external	<EXTERNAL>::g_option_context_add_group
+0x16108		external	<EXTERNAL>::raise
+0x1610c		external	<EXTERNAL>::gst_sample_get_buffer
+0x16110		external	<EXTERNAL>::gst_toc_entry_get_start_stop_times
+0x16114		external	<EXTERNAL>::gst_discoverer_audio_info_get_language
+0x16118		external	<EXTERNAL>::g_type_check_instance_is_a
+0x1611c		external	<EXTERNAL>::gst_structure_to_string
+0x16120		external	<EXTERNAL>::gst_caps_is_fixed
+0x16124		external	<EXTERNAL>::g_string_append_vprintf
+0x16128		external	<EXTERNAL>::gst_discoverer_stream_info_get_misc
+0x1612c		external	<EXTERNAL>::g_signal_connect_data
+0x16130		external	<EXTERNAL>::gst_discoverer_stream_info_list_free
+0x16134		external	<EXTERNAL>::gst_tag_list_copy_value
+0x16138		external	<EXTERNAL>::gst_discoverer_video_info_get_width
+0x1613c		external	<EXTERNAL>::gst_discoverer_info_get_toc
+0x16140		external	<EXTERNAL>::gst_discoverer_video_info_get_depth
+0x16144		external	<EXTERNAL>::g_build_filename
+0x16148		external	<EXTERNAL>::g_main_loop_unref
+0x1614c		external	<EXTERNAL>::gst_discoverer_video_info_get_par_num
+0x16150		external	<EXTERNAL>::gst_discoverer_audio_info_get_bitrate
+0x16154		external	<EXTERNAL>::g_idle_add
+0x16158		external	<EXTERNAL>::gst_discoverer_stream_info_get_stream_type_nick
+0x1615c		external	<EXTERNAL>::g_option_context_new
+0x16160		external	<EXTERNAL>::gst_uri_is_valid
+0x16164		external	<EXTERNAL>::gst_discoverer_audio_info_get_depth
+0x16168		external	<EXTERNAL>::gst_discoverer_info_get_result
+0x1616c		external	<EXTERNAL>::gst_discoverer_new
+0x16170		external	<EXTERNAL>::gst_discoverer_container_info_get_type
+0x16174		external	<EXTERNAL>::g_type_check_value_holds
+0x16178		external	<EXTERNAL>::gst_pb_utils_get_codec_description
+0x1617c		external	<EXTERNAL>::gst_toc_entry_get_sub_entries
+0x16180		external	<EXTERNAL>::gst_discoverer_video_info_get_framerate_num
+0x16184		external	<EXTERNAL>::gst_toc_entry_get_tags
+0x16188		external	<EXTERNAL>::gst_discoverer_discover_uri_async
+0x1618c		external	<EXTERNAL>::g_main_loop_run
+0x16190		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x16194		external	<EXTERNAL>::gst_discoverer_info_get_duration
+0x16198		external	<EXTERNAL>::g_string_append
+0x1619c		external	<EXTERNAL>::g_log
+0x161a0		external	<EXTERNAL>::exit
+0x161a4		external	<EXTERNAL>::g_dir_open
+0x161a8		external	<EXTERNAL>::gst_tag_list_foreach
+0x161ac		external	<EXTERNAL>::gst_discoverer_info_get_tags
+0x161b0		external	<EXTERNAL>::gst_discoverer_subtitle_info_get_type
+0x161b4		external	<EXTERNAL>::gst_discoverer_audio_info_get_type
+0x161b8		external	<EXTERNAL>::g_get_current_dir
+0x161bc		external	<EXTERNAL>::gst_discoverer_audio_info_get_max_bitrate

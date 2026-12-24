@@ -1,0 +1,116 @@
+address	line	status	symbol
+0x110b0	1	ok	_DT_INIT
+0x110d0	8	ok	<EXTERNAL>::abort
+0x110dc	15	ok	<EXTERNAL>::__libc_start_main
+0x110e8	22	ok	<EXTERNAL>::__aeabi_ldivmod
+0x11100	29	ok	<EXTERNAL>::audio::SPAudioSetting::createMixer
+0x1110c	36	ok	<EXTERNAL>::strncpy
+0x11118	45	ok	<EXTERNAL>::AudioCreator::ctreateAudioCtrl
+0x11124	52	ok	<EXTERNAL>::strtod
+0x11130	61	ok	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x1113c	68	ok	<EXTERNAL>::strcasecmp
+0x11148	77	ok	<EXTERNAL>::operator.delete
+0x11154	84	ok	<EXTERNAL>::memset
+0x11160	93	ok	<EXTERNAL>::perror
+0x1116c	100	ok	<EXTERNAL>::strtoll
+0x11178	109	ok	<EXTERNAL>::backtrace_symbols
+0x11184	116	ok	<EXTERNAL>::usleep
+0x11190	125	ok	<EXTERNAL>::free
+0x1119c	132	ok	<EXTERNAL>::gettimeofday
+0x111a8	141	ok	<EXTERNAL>::__gxx_personality_v0
+0x111b4	148	ok	<EXTERNAL>::strlen
+0x111c0	157	ok	<EXTERNAL>::audio::SPAudioSetting::createVolume
+0x111cc	164	ok	<EXTERNAL>::audio::SPAudioSetting::createApp
+0x111d8	171	ok	<EXTERNAL>::ClientVersionSetting::ClientVersionSetting
+0x111e4	178	ok	<EXTERNAL>::strtol
+0x111f0	187	ok	<EXTERNAL>::__cxa_end_cleanup
+0x111fc	194	ok	<EXTERNAL>::backtrace
+0x11208	201	ok	<EXTERNAL>::AudioAutoDump::removeDumpInfo
+0x11214	208	ok	<EXTERNAL>::settimeofday
+0x11220	217	ok	<EXTERNAL>::__aeabi_uidiv
+0x1122c	224	ok	<EXTERNAL>::strtof
+0x11238	233	ok	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x11248	240	ok	<EXTERNAL>::fwrite
+0x11254	249	ok	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x11260	256	ok	<EXTERNAL>::fprintf
+0x1126c	265	ok	<EXTERNAL>::AudioAutoDump::clearDumpInfo
+0x11278	272	ok	<EXTERNAL>::malloc
+0x11284	281	ok	<EXTERNAL>::sigaction
+0x11290	290	ok	<EXTERNAL>::ClientVersionSetting::initCheck
+0x112a0	297	ok	<EXTERNAL>::fputc
+0x112ac	306	ok	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x112b8	313	ok	<EXTERNAL>::strncmp
+0x112c4	322	ok	<EXTERNAL>::operator.delete
+0x112d0	329	ok	<EXTERNAL>::operator.new
+0x112dc	338	ok	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x112e8	345	ok	<EXTERNAL>::AudioAutoDump::addDumpInfo
+0x112f4	352	ok	<EXTERNAL>::strcmp
+0x11300	361	ok	<EXTERNAL>::exit
+0x115b0	368	ok	entry
+0x115e0	380	ok	FUN_000115e0
+0x11604	387	ok	FUN_00011604
+0x11628	393	ok	FUN_00011628
+0x11654	399	ok	_FINI_0
+0x1166c	409	ok	_INIT_0
+0x11770	415	ok	FUN_00011770
+0x11870	480	ok	FUN_00011870
+0x11bd8	543	ok	FUN_00011bd8
+0x11d1c	570	ok	FUN_00011d1c
+0x120b0	635	ok	FUN_000120b0
+0x15e14	670	ok	FUN_00015e14
+0x17ce8	835	ok	AudioAppSetting::setLoudness
+0x17cf0	844	ok	AudioAppSetting::getLoudness
+0x17d28	853	ok	AudioSourceSetting::setInputMuxPin
+0x17d30	862	ok	AudioSourceSetting::getInputMuxPin
+0x17d3c	871	ok	FUN_00017d3c
+0x17d70	901	ok	FUN_00017d70
+0x17db4	918	ok	_DT_FINI
+0x2f000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2f004		external	<EXTERNAL>::__gmon_start__
+0x2f018		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x2f01c		external	<EXTERNAL>::malloc
+0x2f020		external	<EXTERNAL>::__cxa_end_cleanup
+0x2f024		external	<EXTERNAL>::gettimeofday
+0x2f028		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x2f02c		external	<EXTERNAL>::ClientVersionSetting::initCheck
+0x2f030		external	<EXTERNAL>::operator.new
+0x2f034		external	<EXTERNAL>::free
+0x2f038		external	<EXTERNAL>::backtrace
+0x2f03c		external	<EXTERNAL>::sigaction
+0x2f040		external	<EXTERNAL>::__libc_start_main
+0x2f044		external	<EXTERNAL>::strcasecmp
+0x2f048		external	<EXTERNAL>::backtrace_symbols
+0x2f04c		external	<EXTERNAL>::perror
+0x2f050		external	<EXTERNAL>::audio::SPAudioSetting::createVolume
+0x2f054		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x2f058		external	<EXTERNAL>::fprintf
+0x2f05c		external	<EXTERNAL>::abort
+0x2f060		external	<EXTERNAL>::audio::SPAudioSetting::createMixer
+0x2f064		external	<EXTERNAL>::strlen
+0x2f068		external	<EXTERNAL>::AudioAutoDump::addDumpInfo
+0x2f06c		external	<EXTERNAL>::strtoll
+0x2f070		external	<EXTERNAL>::settimeofday
+0x2f074		external	<EXTERNAL>::exit
+0x2f078		external	<EXTERNAL>::strtod
+0x2f07c		external	<EXTERNAL>::memset
+0x2f080		external	<EXTERNAL>::AudioAutoDump::clearDumpInfo
+0x2f084		external	<EXTERNAL>::operator.delete
+0x2f088		external	<EXTERNAL>::strncpy
+0x2f08c		external	<EXTERNAL>::usleep
+0x2f090		external	<EXTERNAL>::__gxx_personality_v0
+0x2f094		external	<EXTERNAL>::__aeabi_uidiv
+0x2f098		external	<EXTERNAL>::strtof
+0x2f09c		external	<EXTERNAL>::audio::SPAudioSetting::createApp
+0x2f0a0		external	<EXTERNAL>::strncmp
+0x2f0a4		external	<EXTERNAL>::fputc
+0x2f0a8		external	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x2f0ac		external	<EXTERNAL>::strcmp
+0x2f0b0		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x2f0b4		external	<EXTERNAL>::strtol
+0x2f0b8		external	<EXTERNAL>::AudioAutoDump::removeDumpInfo
+0x2f0bc		external	<EXTERNAL>::__aeabi_ldivmod
+0x2f0c0		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x2f0c4		external	<EXTERNAL>::operator.delete
+0x2f0c8		external	<EXTERNAL>::AudioCreator::ctreateAudioCtrl
+0x2f0cc		external	<EXTERNAL>::ClientVersionSetting::ClientVersionSetting
+0x2f0d0		external	<EXTERNAL>::fwrite

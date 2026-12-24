@@ -1,0 +1,75 @@
+address	line	status	symbol
+0x10910	1	ok	_DT_INIT
+0x10930	8	ok	<EXTERNAL>::__ns_get32
+0x1093c	15	ok	<EXTERNAL>::__cxa_finalize
+0x10948	22	ok	<EXTERNAL>::__ns_name_unpack
+0x10954	29	ok	<EXTERNAL>::free
+0x10960	36	ok	<EXTERNAL>::memcpy
+0x1096c	45	ok	<EXTERNAL>::__mempcpy
+0x10978	54	ok	<EXTERNAL>::__res_context_query
+0x10984	61	ok	<EXTERNAL>::memcmp
+0x10990	70	ok	<EXTERNAL>::strcasecmp
+0x1099c	79	ok	<EXTERNAL>::__res_context_hostalias
+0x109a8	86	ok	<EXTERNAL>::__ctype_tolower_loc
+0x109c0	95	ok	<EXTERNAL>::__ctype_b_loc
+0x109cc	104	ok	<EXTERNAL>::strlen
+0x109d8	113	ok	_nss_dns_gethostbyname3_r
+0x109e4	120	ok	<EXTERNAL>::strchr
+0x109f0	129	ok	<EXTERNAL>::__resolv_context_get
+0x109fc	136	ok	<EXTERNAL>::__dn_expand
+0x10a08	143	ok	<EXTERNAL>::__ns_get16
+0x10a14	150	ok	<EXTERNAL>::__res_dnok
+0x10a20	157	ok	<EXTERNAL>::__resolv_context_put
+0x10a2c	164	ok	<EXTERNAL>::sprintf
+0x10a38	173	ok	<EXTERNAL>::__dn_skipname
+0x10a44	180	ok	<EXTERNAL>::__res_hnok
+0x10a50	187	ok	<EXTERNAL>::__res_context_search
+0x10a5c	194	ok	<EXTERNAL>::abort
+0x10a68	201	ok	<EXTERNAL>::__ns_name_ntop
+0x10a74	208	ok	entry
+0x10a98	215	ok	FUN_00010a98
+0x10ac4	221	ok	FUN_00010ac4
+0x10af8	227	ok	_FINI_0
+0x10b38	238	ok	_INIT_0
+0x10b3c	244	ok	FUN_00010b3c
+0x10f04	469	ok	FUN_00010f04
+0x1160c	852	ok	FUN_0001160c
+0x117d0	939	ok	_nss_dns_gethostbyname3_r
+0x11838	967	ok	_nss_dns_gethostbyname2_r
+0x1187c	983	ok	_nss_dns_gethostbyname_r
+0x118f8	1015	ok	_nss_dns_gethostbyname4_r
+0x11b50	1171	ok	_nss_dns_gethostbyaddr2_r
+0x11e9c	1307	ok	_nss_dns_gethostbyaddr_r
+0x11ebc	1314	ok	FUN_00011ebc
+0x12238	1534	ok	_nss_dns_getnetbyname_r
+0x12324	1593	ok	_nss_dns_getnetbyaddr_r
+0x124f8	1698	ok	_nss_dns_getcanonname_r
+0x12724	1825	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::__ns_get32
+0x24004		external	<EXTERNAL>::__cxa_finalize
+0x24008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2400c		external	<EXTERNAL>::__ns_name_unpack
+0x24010		external	<EXTERNAL>::free
+0x24014		external	<EXTERNAL>::memcpy
+0x24018		external	<EXTERNAL>::__mempcpy
+0x2401c		external	<EXTERNAL>::__res_context_query
+0x24020		external	<EXTERNAL>::memcmp
+0x24024		external	<EXTERNAL>::strcasecmp
+0x24028		external	<EXTERNAL>::__res_context_hostalias
+0x2402c		external	<EXTERNAL>::__ctype_tolower_loc
+0x24030		external	<EXTERNAL>::__gmon_start__
+0x24034		external	<EXTERNAL>::__ctype_b_loc
+0x24038		external	<EXTERNAL>::strlen
+0x2403c		external	<EXTERNAL>::strchr
+0x24040		external	<EXTERNAL>::__resolv_context_get
+0x24044		external	<EXTERNAL>::__dn_expand
+0x24048		external	<EXTERNAL>::__ns_get16
+0x2404c		external	<EXTERNAL>::__res_dnok
+0x24050		external	<EXTERNAL>::__resolv_context_put
+0x24054		external	<EXTERNAL>::sprintf
+0x24058		external	<EXTERNAL>::__dn_skipname
+0x2405c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x24060		external	<EXTERNAL>::__res_hnok
+0x24064		external	<EXTERNAL>::__res_context_search
+0x24068		external	<EXTERNAL>::abort
+0x2406c		external	<EXTERNAL>::__ns_name_ntop

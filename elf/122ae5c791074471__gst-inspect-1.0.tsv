@@ -1,0 +1,350 @@
+address	line	status	symbol
+0xa718	1	ok	_init
+0xa738	10	ok	<EXTERNAL>::g_value_get_float
+0xa744	17	ok	<EXTERNAL>::g_free
+0xa750	24	ok	<EXTERNAL>::gst_registry_find_feature
+0xa75c	31	ok	<EXTERNAL>::gst_value_serialize
+0xa768	38	ok	<EXTERNAL>::abort
+0xa774	45	ok	<EXTERNAL>::gst_plugin_feature_load
+0xa780	52	ok	<EXTERNAL>::gst_static_caps_get
+0xa78c	59	ok	<EXTERNAL>::gst_tracer_factory_get_type
+0xa798	66	ok	<EXTERNAL>::gst_object_unref
+0xa7a4	73	ok	<EXTERNAL>::gst_device_provider_factory_get_metadata
+0xa7b0	80	ok	<EXTERNAL>::g_slist_free
+0xa7bc	87	ok	<EXTERNAL>::gst_plugin_get_source
+0xa7c8	94	ok	<EXTERNAL>::gst_caps_features_is_any
+0xa7d4	101	ok	<EXTERNAL>::g_type_parent
+0xa7e0	108	ok	<EXTERNAL>::__libc_start_main
+0xa7ec	115	ok	<EXTERNAL>::gst_structure_remove_field
+0xa7f8	122	ok	<EXTERNAL>::gst_structure_get_name
+0xa804	129	ok	<EXTERNAL>::g_value_get_string
+0xa810	136	ok	<EXTERNAL>::gst_object_get_name
+0xa81c	143	ok	<EXTERNAL>::g_print
+0xa828	150	ok	<EXTERNAL>::g_option_context_free
+0xa834	157	ok	<EXTERNAL>::gst_plugin_get_version
+0xa840	164	ok	<EXTERNAL>::gst_device_provider_factory_get_type
+0xa858	171	ok	<EXTERNAL>::gst_value_get_fraction_numerator
+0xa864	178	ok	<EXTERNAL>::__isoc99_sscanf
+0xa870	185	ok	<EXTERNAL>::gst_plugin_load_file
+0xa87c	192	ok	<EXTERNAL>::g_strdup
+0xa888	199	ok	<EXTERNAL>::g_clear_error
+0xa894	206	ok	<EXTERNAL>::g_value_get_double
+0xa8a0	213	ok	<EXTERNAL>::g_value_get_enum
+0xa8ac	220	ok	<EXTERNAL>::g_object_get_property
+0xa8b8	227	ok	<EXTERNAL>::strchr
+0xa8c4	236	ok	<EXTERNAL>::g_list_foreach
+0xa8d0	243	ok	<EXTERNAL>::g_list_free
+0xa8dc	250	ok	<EXTERNAL>::g_printerr
+0xa8e8	257	ok	<EXTERNAL>::gst_caps_features_is_equal
+0xa8f4	264	ok	<EXTERNAL>::gst_static_pad_template_get_caps
+0xa900	271	ok	<EXTERNAL>::g_value_get_uint
+0xa90c	278	ok	<EXTERNAL>::memset
+0xa918	287	ok	<EXTERNAL>::gst_caps_get_structure
+0xa924	294	ok	<EXTERNAL>::g_vprintf
+0xa930	301	ok	<EXTERNAL>::gst_registry_get_plugin_list
+0xa93c	308	ok	<EXTERNAL>::_gst_debug_nameof_funcptr
+0xa948	315	ok	<EXTERNAL>::g_param_spec_get_blurb
+0xa954	322	ok	<EXTERNAL>::gst_element_factory_get_uri_protocols
+0xa960	329	ok	<EXTERNAL>::g_option_context_add_main_entries
+0xa96c	336	ok	<EXTERNAL>::g_string_new
+0xa978	343	ok	<EXTERNAL>::bindtextdomain
+0xa984	350	ok	<EXTERNAL>::gst_init_get_option_group
+0xa990	357	ok	<EXTERNAL>::gst_version_string
+0xa99c	364	ok	<EXTERNAL>::gst_plugin_feature_get_plugin
+0xa9a8	371	ok	<EXTERNAL>::g_value_get_long
+0xa9b4	378	ok	<EXTERNAL>::g_value_get_boolean
+0xa9c0	385	ok	<EXTERNAL>::gettext
+0xa9cc	392	ok	<EXTERNAL>::g_malloc0_n
+0xa9d8	399	ok	<EXTERNAL>::bind_textdomain_codeset
+0xa9e4	406	ok	<EXTERNAL>::g_slist_append
+0xa9f0	413	ok	<EXTERNAL>::gst_registry_get_feature_list
+0xa9fc	420	ok	<EXTERNAL>::gst_registry_get
+0xaa08	427	ok	<EXTERNAL>::g_strdup_printf
+0xaa14	434	ok	<EXTERNAL>::g_string_free
+0xaa20	441	ok	<EXTERNAL>::g_object_class_list_properties
+0xaa2c	448	ok	<EXTERNAL>::g_type_fundamental
+0xaa38	455	ok	<EXTERNAL>::gst_debug_log
+0xaa44	462	ok	<EXTERNAL>::gst_caps_get_size
+0xaa50	469	ok	<EXTERNAL>::strlen
+0xaa5c	478	ok	<EXTERNAL>::gst_mini_object_unref
+0xaa68	485	ok	<EXTERNAL>::g_option_context_parse
+0xaa74	492	ok	<EXTERNAL>::setlocale
+0xaa80	501	ok	<EXTERNAL>::gst_element_get_clock
+0xaa8c	508	ok	<EXTERNAL>::gst_pad_get_current_caps
+0xaa98	515	ok	<EXTERNAL>::gst_element_factory_create
+0xaaa4	522	ok	<EXTERNAL>::g_return_if_fail_warning
+0xaab0	529	ok	<EXTERNAL>::gst_value_get_fraction_denominator
+0xaabc	536	ok	<EXTERNAL>::gst_plugin_get_name
+0xaac8	543	ok	<EXTERNAL>::g_ascii_toupper
+0xaad4	550	ok	<EXTERNAL>::gst_caps_features_to_string
+0xaae0	557	ok	<EXTERNAL>::g_option_context_add_group
+0xaaec	564	ok	<EXTERNAL>::g_value_get_uint64
+0xaaf8	571	ok	<EXTERNAL>::gst_uri_handler_get_type
+0xab04	578	ok	<EXTERNAL>::gst_plugin_get_origin
+0xab10	585	ok	<EXTERNAL>::g_string_assign
+0xab1c	592	ok	<EXTERNAL>::g_signal_list_ids
+0xab28	599	ok	<EXTERNAL>::g_param_value_set_default
+0xab34	606	ok	<EXTERNAL>::g_type_check_instance_is_a
+0xab40	613	ok	<EXTERNAL>::strstr
+0xab4c	622	ok	<EXTERNAL>::gst_uri_handler_get_protocols
+0xab58	629	ok	<EXTERNAL>::g_slist_foreach
+0xab64	636	ok	<EXTERNAL>::gst_structure_to_string
+0xab70	643	ok	<EXTERNAL>::g_get_prgname
+0xab7c	650	ok	<EXTERNAL>::gst_element_factory_get_uri_type
+0xab88	657	ok	<EXTERNAL>::gst_element_factory_get_num_pad_templates
+0xab94	664	ok	<EXTERNAL>::g_value_get_flags
+0xaba0	671	ok	<EXTERNAL>::gst_uri_handler_get_uri_type
+0xabac	678	ok	<EXTERNAL>::g_value_array_get_type
+0xabb8	685	ok	<EXTERNAL>::gst_value_get_structure
+0xabc4	692	ok	<EXTERNAL>::g_value_reset
+0xabd0	699	ok	<EXTERNAL>::gst_type_find_factory_get_extensions
+0xabdc	706	ok	<EXTERNAL>::ngettext
+0xabe8	713	ok	<EXTERNAL>::g_type_name
+0xabf4	720	ok	<EXTERNAL>::g_param_spec_get_name
+0xac00	727	ok	<EXTERNAL>::gst_plugin_get_package
+0xac0c	734	ok	<EXTERNAL>::g_strjoinv
+0xac18	741	ok	<EXTERNAL>::gst_caps_get_features
+0xac24	748	ok	<EXTERNAL>::g_setenv
+0xac30	755	ok	<EXTERNAL>::gst_element_get_type
+0xac3c	762	ok	<EXTERNAL>::gst_plugin_get_license
+0xac48	769	ok	<EXTERNAL>::gst_registry_find_plugin
+0xac54	776	ok	<EXTERNAL>::gst_registry_lookup_feature
+0xac60	783	ok	<EXTERNAL>::gst_type_find_factory_get_type
+0xac6c	790	ok	<EXTERNAL>::gst_mini_object_make_writable
+0xac78	797	ok	<EXTERNAL>::g_value_init
+0xac84	804	ok	<EXTERNAL>::g_string_insert_c
+0xac90	811	ok	<EXTERNAL>::gst_param_spec_fraction_get_type
+0xac9c	818	ok	<EXTERNAL>::gst_plugin_list_free
+0xaca8	825	ok	<EXTERNAL>::gst_element_factory_get_static_pad_templates
+0xacb4	832	ok	<EXTERNAL>::gst_plugin_feature_check_version
+0xacc0	839	ok	<EXTERNAL>::textdomain
+0xaccc	846	ok	<EXTERNAL>::gst_bin_get_type
+0xacd8	853	ok	<EXTERNAL>::g_signal_lookup
+0xace4	860	ok	<EXTERNAL>::g_value_get_ulong
+0xacf0	867	ok	<EXTERNAL>::gst_plugin_get_release_date_string
+0xacfc	874	ok	<EXTERNAL>::gst_pad_get_direction
+0xad08	881	ok	<EXTERNAL>::gst_element_factory_get_metadata
+0xad14	888	ok	<EXTERNAL>::gst_value_get_caps
+0xad20	895	ok	<EXTERNAL>::g_option_context_new
+0xad2c	902	ok	<EXTERNAL>::gst_plugin_get_filename
+0xad38	909	ok	<EXTERNAL>::g_type_class_ref
+0xad44	916	ok	<EXTERNAL>::g_strfreev
+0xad50	923	ok	<EXTERNAL>::g_type_interfaces
+0xad5c	930	ok	<EXTERNAL>::gst_element_factory_get_metadata_keys
+0xad68	937	ok	<EXTERNAL>::gst_plugin_get_description
+0xad74	944	ok	<EXTERNAL>::g_value_get_int
+0xad80	951	ok	<EXTERNAL>::g_value_get_int64
+0xad8c	958	ok	<EXTERNAL>::gst_structure_foreach
+0xad98	965	ok	<EXTERNAL>::g_signal_query
+0xada4	972	ok	<EXTERNAL>::gst_preset_get_type
+0xadb0	979	ok	<EXTERNAL>::gst_caps_is_empty
+0xadbc	986	ok	<EXTERNAL>::g_quark_to_string
+0xadc8	993	ok	<EXTERNAL>::gst_object_get_type
+0xadd4	1000	ok	<EXTERNAL>::gst_element_factory_get_type
+0xade0	1007	ok	<EXTERNAL>::gst_element_factory_find
+0xadec	1014	ok	<EXTERNAL>::g_string_append
+0xadf8	1021	ok	<EXTERNAL>::gst_plugin_feature_get_rank
+0xae04	1028	ok	<EXTERNAL>::g_set_prgname
+0xae10	1035	ok	<EXTERNAL>::exit
+0xae1c	1042	ok	<EXTERNAL>::g_file_test
+0xae28	1049	ok	<EXTERNAL>::gst_preset_get_preset_names
+0xae34	1056	ok	<EXTERNAL>::gst_plugin_feature_list_free
+0xae40	1063	ok	<EXTERNAL>::gst_caps_is_any
+0xae4c	1070	ok	<EXTERNAL>::gst_registry_get_feature_list_by_plugin
+0xae58	1077	ok	<EXTERNAL>::sprintf
+0xae64	1086	ok	entry
+0xaea0	1094	ok	FUN_0000aea0
+0xaec4	1101	ok	FUN_0000aec4
+0xaf3c	1107	ok	_FINI_0
+0xaf64	1118	ok	_INIT_0
+0xaf98	1124	ok	FUN_0000af98
+0xb038	1141	ok	FUN_0000b038
+0xb058	1148	ok	FUN_0000b058
+0xb0e0	1167	ok	FUN_0000b0e0
+0xb140	1184	ok	FUN_0000b140
+0xb1a4	1197	ok	FUN_0000b1a4
+0xb33c	1250	ok	FUN_0000b33c
+0xb468	1290	ok	FUN_0000b468
+0xb570	1321	ok	FUN_0000b570
+0xb698	1354	ok	FUN_0000b698
+0xb7c8	1387	ok	FUN_0000b7c8
+0xb9e8	1426	ok	FUN_0000b9e8
+0xcbdc	1907	ok	FUN_0000cbdc
+0xcdc8	1965	ok	FUN_0000cdc8
+0xceb8	1992	ok	FUN_0000ceb8
+0xcf18	2006	ok	FUN_0000cf18
+0xd024	2039	ok	FUN_0000d024
+0xd1c0	2092	ok	FUN_0000d1c0
+0xd334	2144	ok	FUN_0000d334
+0xd3a8	2160	ok	FUN_0000d3a8
+0xd9c8	2299	ok	FUN_0000d9c8
+0xdadc	2335	ok	FUN_0000dadc
+0xdbfc	2366	ok	FUN_0000dbfc
+0xdd2c	2403	ok	FUN_0000dd2c
+0xe20c	2547	ok	FUN_0000e20c
+0xe4ec	2638	ok	FUN_0000e4ec
+0xe6fc	2689	ok	FUN_0000e6fc
+0xec70	2848	ok	FUN_0000ec70
+0xed20	2877	ok	FUN_0000ed20
+0xeed4	2933	ok	FUN_0000eed4
+0xf1c0	3003	ok	FUN_0000f1c0
+0xf2a0	3027	ok	FUN_0000f2a0
+0xf384	3057	ok	FUN_0000f384
+0xf400	3081	ok	FUN_0000f400
+0xfa2c	3319	ok	FUN_0000fa2c
+0xfa94	3336	ok	_fini
+0x1a000		external	<EXTERNAL>::g_value_get_float
+0x1a004		external	<EXTERNAL>::g_free
+0x1a008		external	<EXTERNAL>::gst_registry_find_feature
+0x1a00c		external	<EXTERNAL>::gst_value_serialize
+0x1a010		external	<EXTERNAL>::abort
+0x1a014		external	<EXTERNAL>::gst_plugin_feature_load
+0x1a018		external	<EXTERNAL>::gst_static_caps_get
+0x1a01c		external	<EXTERNAL>::gst_tracer_factory_get_type
+0x1a020		external	<EXTERNAL>::gst_object_unref
+0x1a024		external	<EXTERNAL>::gst_device_provider_factory_get_metadata
+0x1a028		external	<EXTERNAL>::g_slist_free
+0x1a02c		external	<EXTERNAL>::gst_plugin_get_source
+0x1a030		external	<EXTERNAL>::gst_caps_features_is_any
+0x1a034		external	<EXTERNAL>::g_type_parent
+0x1a038		external	<EXTERNAL>::__libc_start_main
+0x1a03c		external	<EXTERNAL>::gst_structure_remove_field
+0x1a040		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x1a044		external	<EXTERNAL>::gst_structure_get_name
+0x1a048		external	<EXTERNAL>::g_value_get_string
+0x1a04c		external	<EXTERNAL>::gst_object_get_name
+0x1a050		external	<EXTERNAL>::g_print
+0x1a054		external	<EXTERNAL>::g_option_context_free
+0x1a058		external	<EXTERNAL>::gst_plugin_get_version
+0x1a05c		external	<EXTERNAL>::gst_device_provider_factory_get_type
+0x1a060		external	<EXTERNAL>::__gmon_start__
+0x1a068		external	<EXTERNAL>::gst_value_get_fraction_numerator
+0x1a06c		external	<EXTERNAL>::__isoc99_sscanf
+0x1a070		external	<EXTERNAL>::gst_plugin_load_file
+0x1a074		external	<EXTERNAL>::g_strdup
+0x1a078		external	<EXTERNAL>::g_clear_error
+0x1a07c		external	<EXTERNAL>::g_value_get_double
+0x1a080		external	<EXTERNAL>::g_value_get_enum
+0x1a084		external	<EXTERNAL>::g_object_get_property
+0x1a088		external	<EXTERNAL>::strchr
+0x1a08c		external	<EXTERNAL>::g_list_foreach
+0x1a090		external	<EXTERNAL>::g_list_free
+0x1a094		external	<EXTERNAL>::g_printerr
+0x1a098		external	<EXTERNAL>::gst_caps_features_is_equal
+0x1a09c		external	<EXTERNAL>::gst_static_pad_template_get_caps
+0x1a0a0		external	<EXTERNAL>::g_value_get_uint
+0x1a0a4		external	<EXTERNAL>::memset
+0x1a0a8		external	<EXTERNAL>::gst_caps_get_structure
+0x1a0ac		external	<EXTERNAL>::g_vprintf
+0x1a0b0		external	<EXTERNAL>::gst_registry_get_plugin_list
+0x1a0b4		external	<EXTERNAL>::_gst_debug_nameof_funcptr
+0x1a0b8		external	<EXTERNAL>::g_param_spec_get_blurb
+0x1a0bc		external	<EXTERNAL>::gst_element_factory_get_uri_protocols
+0x1a0c0		external	<EXTERNAL>::g_option_context_add_main_entries
+0x1a0c4		external	<EXTERNAL>::g_string_new
+0x1a0c8		external	<EXTERNAL>::bindtextdomain
+0x1a0cc		external	<EXTERNAL>::gst_init_get_option_group
+0x1a0d0		external	<EXTERNAL>::gst_version_string
+0x1a0d4		external	<EXTERNAL>::gst_plugin_feature_get_plugin
+0x1a0dc		external	<EXTERNAL>::g_value_get_long
+0x1a0e0		external	<EXTERNAL>::g_value_get_boolean
+0x1a0e4		external	<EXTERNAL>::gettext
+0x1a0e8		external	<EXTERNAL>::g_malloc0_n
+0x1a0ec		external	<EXTERNAL>::bind_textdomain_codeset
+0x1a0f0		external	<EXTERNAL>::g_slist_append
+0x1a0f4		external	<EXTERNAL>::gst_registry_get_feature_list
+0x1a0f8		external	<EXTERNAL>::gst_registry_get
+0x1a100		external	<EXTERNAL>::g_strdup_printf
+0x1a104		external	<EXTERNAL>::g_string_free
+0x1a108		external	<EXTERNAL>::g_object_class_list_properties
+0x1a10c		external	<EXTERNAL>::g_type_fundamental
+0x1a110		external	<EXTERNAL>::gst_debug_log
+0x1a114		external	<EXTERNAL>::gst_caps_get_size
+0x1a118		external	<EXTERNAL>::strlen
+0x1a11c		external	<EXTERNAL>::gst_mini_object_unref
+0x1a120		external	<EXTERNAL>::g_option_context_parse
+0x1a124		external	<EXTERNAL>::setlocale
+0x1a128		external	<EXTERNAL>::gst_element_get_clock
+0x1a12c		external	<EXTERNAL>::gst_pad_get_current_caps
+0x1a130		external	<EXTERNAL>::gst_element_factory_create
+0x1a134		external	<EXTERNAL>::g_return_if_fail_warning
+0x1a138		external	<EXTERNAL>::gst_value_get_fraction_denominator
+0x1a13c		external	<EXTERNAL>::gst_plugin_get_name
+0x1a140		external	<EXTERNAL>::g_ascii_toupper
+0x1a144		external	<EXTERNAL>::gst_caps_features_to_string
+0x1a148		external	<EXTERNAL>::g_option_context_add_group
+0x1a14c		external	<EXTERNAL>::g_value_get_uint64
+0x1a150		external	<EXTERNAL>::gst_uri_handler_get_type
+0x1a154		external	<EXTERNAL>::gst_plugin_get_origin
+0x1a158		external	<EXTERNAL>::g_string_assign
+0x1a15c		external	<EXTERNAL>::g_signal_list_ids
+0x1a160		external	<EXTERNAL>::g_param_value_set_default
+0x1a164		external	<EXTERNAL>::g_type_check_instance_is_a
+0x1a168		external	<EXTERNAL>::strstr
+0x1a16c		external	<EXTERNAL>::gst_uri_handler_get_protocols
+0x1a170		external	<EXTERNAL>::g_slist_foreach
+0x1a174		external	<EXTERNAL>::gst_structure_to_string
+0x1a178		external	<EXTERNAL>::g_get_prgname
+0x1a17c		external	<EXTERNAL>::gst_element_factory_get_uri_type
+0x1a180		external	<EXTERNAL>::gst_element_factory_get_num_pad_templates
+0x1a184		external	<EXTERNAL>::g_value_get_flags
+0x1a188		external	<EXTERNAL>::gst_uri_handler_get_uri_type
+0x1a18c		external	<EXTERNAL>::g_value_array_get_type
+0x1a190		external	<EXTERNAL>::gst_value_get_structure
+0x1a194		external	<EXTERNAL>::g_value_reset
+0x1a198		external	<EXTERNAL>::gst_type_find_factory_get_extensions
+0x1a19c		external	<EXTERNAL>::ngettext
+0x1a1a0		external	<EXTERNAL>::g_type_name
+0x1a1a4		external	<EXTERNAL>::g_param_spec_get_name
+0x1a1a8		external	<EXTERNAL>::gst_plugin_get_package
+0x1a1ac		external	<EXTERNAL>::g_strjoinv
+0x1a1b0		external	<EXTERNAL>::gst_caps_get_features
+0x1a1b4		external	<EXTERNAL>::g_setenv
+0x1a1b8		external	<EXTERNAL>::gst_element_get_type
+0x1a1bc		external	<EXTERNAL>::gst_plugin_get_license
+0x1a1c0		external	<EXTERNAL>::gst_registry_find_plugin
+0x1a1c4		external	<EXTERNAL>::gst_registry_lookup_feature
+0x1a1c8		external	<EXTERNAL>::gst_type_find_factory_get_type
+0x1a1cc		external	<EXTERNAL>::gst_mini_object_make_writable
+0x1a1d0		external	<EXTERNAL>::g_value_init
+0x1a1d4		external	<EXTERNAL>::g_string_insert_c
+0x1a1d8		external	<EXTERNAL>::gst_param_spec_fraction_get_type
+0x1a1dc		external	<EXTERNAL>::gst_plugin_list_free
+0x1a1e0		external	<EXTERNAL>::gst_element_factory_get_static_pad_templates
+0x1a1e4		external	<EXTERNAL>::gst_plugin_feature_check_version
+0x1a1e8		external	<EXTERNAL>::textdomain
+0x1a1ec		external	<EXTERNAL>::gst_bin_get_type
+0x1a1f0		external	<EXTERNAL>::g_signal_lookup
+0x1a1f4		external	<EXTERNAL>::g_value_get_ulong
+0x1a1f8		external	<EXTERNAL>::gst_plugin_get_release_date_string
+0x1a1fc		external	<EXTERNAL>::gst_pad_get_direction
+0x1a200		external	<EXTERNAL>::gst_element_factory_get_metadata
+0x1a204		external	<EXTERNAL>::gst_value_get_caps
+0x1a208		external	<EXTERNAL>::g_option_context_new
+0x1a20c		external	<EXTERNAL>::gst_plugin_get_filename
+0x1a210		external	<EXTERNAL>::g_type_class_ref
+0x1a214		external	<EXTERNAL>::g_strfreev
+0x1a218		external	<EXTERNAL>::g_type_interfaces
+0x1a21c		external	<EXTERNAL>::gst_element_factory_get_metadata_keys
+0x1a220		external	<EXTERNAL>::gst_plugin_get_description
+0x1a224		external	<EXTERNAL>::g_value_get_int
+0x1a228		external	<EXTERNAL>::g_value_get_int64
+0x1a22c		external	<EXTERNAL>::gst_structure_foreach
+0x1a230		external	<EXTERNAL>::g_signal_query
+0x1a234		external	<EXTERNAL>::gst_preset_get_type
+0x1a238		external	<EXTERNAL>::gst_caps_is_empty
+0x1a23c		external	<EXTERNAL>::g_quark_to_string
+0x1a240		external	<EXTERNAL>::gst_object_get_type
+0x1a244		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x1a248		external	<EXTERNAL>::gst_element_factory_get_type
+0x1a24c		external	<EXTERNAL>::gst_element_factory_find
+0x1a250		external	<EXTERNAL>::g_string_append
+0x1a254		external	<EXTERNAL>::gst_plugin_feature_get_rank
+0x1a258		external	<EXTERNAL>::g_set_prgname
+0x1a25c		external	<EXTERNAL>::exit
+0x1a260		external	<EXTERNAL>::g_file_test
+0x1a264		external	<EXTERNAL>::gst_preset_get_preset_names
+0x1a268		external	<EXTERNAL>::gst_plugin_feature_list_free
+0x1a26c		external	<EXTERNAL>::gst_caps_is_any
+0x1a270		external	<EXTERNAL>::gst_registry_get_feature_list_by_plugin
+0x1a274		external	<EXTERNAL>::sprintf

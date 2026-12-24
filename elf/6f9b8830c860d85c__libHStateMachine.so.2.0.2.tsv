@@ -1,0 +1,454 @@
+address	line	status	symbol
+0x180ec	1	ok	_DT_INIT
+0x1810c	8	ok	<EXTERNAL>::sem_init
+0x18118	17	ok	std::__uninitialized_copy<false>::__uninit_copy<HierarchicalStateMachine::LogRec_const*,HierarchicalStateMachine::LogRec*>
+0x18124	29	ok	std::vector<HierarchicalStateMachine::LogRec,std::allocator<HierarchicalStateMachine::LogRec>>::_M_realloc_insert<HierarchicalStateMachine::LogRec_const&>
+0x18130	38	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::~vector
+0x1813c	47	ok	HierarchicalStateMachine::SmHandler::addState
+0x18148	56	ok	HierarchicalStateMachine::Looper::Looper
+0x18154	63	ok	<EXTERNAL>::std::__cxx11::string::string
+0x18160	70	ok	HierarchicalStateMachine::SmHandler::SmHandler
+0x1816c	79	ok	HierarchicalStateMachine::Looper::setName
+0x18178	86	ok	HierarchicalStateMachine::SmHandler::performTransitions
+0x18184	95	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>::putRef
+0x18190	103	ok	<EXTERNAL>::operator.new[]
+0x1819c	112	ok	HierarchicalStateMachine::LogRec::update
+0x181b8	122	ok	<EXTERNAL>::__cxa_begin_catch
+0x181c4	129	ok	HierarchicalStateMachine::Looper::requestStop
+0x181d0	136	ok	HierarchicalStateMachine::Message::setTarget
+0x181dc	143	ok	<EXTERNAL>::std::__throw_out_of_range_fmt
+0x181e8	150	ok	libgcc_s.so.1::__aeabi_ldivmod
+0x181f4	157	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x18200	164	ok	HierarchicalStateMachine::Looper::stop
+0x1820c	171	ok	HierarchicalStateMachine::SmHandler::moveTempStateStackToStateStack
+0x18218	178	ok	std::__cxx11::list<HierarchicalStateMachine::Looper::Event,std::allocator<HierarchicalStateMachine::Looper::Event>>::insert
+0x18224	188	ok	HierarchicalStateMachine::Handler::sendMessageDelayed
+0x18230	195	ok	HierarchicalStateMachine::Handler::~Handler
+0x1823c	202	ok	std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::Message*>
+0x18248	210	ok	<EXTERNAL>::clock_gettime
+0x18254	219	ok	Semaphore::~Semaphore
+0x18260	226	ok	HierarchicalStateMachine::Handler::sendMessage
+0x18278	233	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>::putRef
+0x18284	240	ok	<EXTERNAL>::sched_yield
+0x18288	249	ok	<EXTERNAL>::sched_yield
+0x18294	258	ok	HierarchicalStateMachine::Looper::post
+0x182a0	265	ok	HierarchicalStateMachine::Mutex::Mutex
+0x182ac	272	ok	HierarchicalStateMachine::Autolock::~Autolock
+0x182b8	279	ok	HierarchicalStateMachine::Thread::setName
+0x182c4	286	ok	std::vector<HierarchicalStateMachine::Message,std::allocator<HierarchicalStateMachine::Message>>::_M_realloc_insert<HierarchicalStateMachine::Message_const&>
+0x182d0	295	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x182dc	302	ok	std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*>
+0x182e8	314	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::base>::putRef
+0x182f4	321	ok	<EXTERNAL>::std::__cxx11::string::string
+0x18300	328	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>::shared_ptr
+0x1830c	337	ok	HierarchicalStateMachine::Looper::~Looper
+0x18318	344	ok	HierarchicalStateMachine::Handler::sendMessageAtFrontOfQueue
+0x18324	352	ok	std::vector<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>::push_back
+0x18330	363	ok	HierarchicalStateMachine::WorkQueueImpl::WorkQueueThread::~WorkQueueThread
+0x1833c	371	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>::operator=
+0x18348	380	ok	HierarchicalStateMachine::Message::~Message
+0x18354	387	ok	HierarchicalStateMachine::Thread::join
+0x18360	394	ok	<EXTERNAL>::pthread_cond_wait
+0x1836c	403	ok	<EXTERNAL>::std::__throw_length_error
+0x18378	410	ok	HierarchicalStateMachine::weak_ptr<HierarchicalStateMachine::base>::operator=
+0x18388	419	ok	<EXTERNAL>::operator.delete
+0x18394	426	ok	HierarchicalStateMachine::Message::Message
+0x183a0	433	ok	<EXTERNAL>::pthread_cond_timedwait
+0x183ac	442	ok	HierarchicalStateMachine::Mutex::lock
+0x183b8	449	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkQueueImpl>::putRef
+0x183c4	458	ok	HierarchicalStateMachine::SmHandler::cleanupAfterQuitting
+0x183d0	465	ok	HierarchicalStateMachine::AutoTrace::~AutoTrace
+0x183dc	472	ok	std::vector<HierarchicalStateMachine::LogRec,std::allocator<HierarchicalStateMachine::LogRec>>::vector
+0x183e8	482	ok	<EXTERNAL>::__assert_fail
+0x183f4	489	ok	std::_Rb_tree<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>,std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>,std::_Select1st<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>,std::less<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>>,std::allocator<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>>::_M_insert_unique<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>
+0x18400	501	ok	HierarchicalStateMachine::SmHandler::~SmHandler
+0x1840c	508	ok	HierarchicalStateMachine::LogRec::LogRec
+0x1841c	515	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>::operator=
+0x18428	524	ok	HierarchicalStateMachine::Thread::start
+0x18434	531	ok	std::__cxx11::_List_base<HierarchicalStateMachine::Looper::Event,std::allocator<HierarchicalStateMachine::Looper::Event>>::_M_clear
+0x18440	542	ok	HierarchicalStateMachine::LogRec::~LogRec
+0x1844c	549	ok	std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>*>
+0x18458	559	ok	HierarchicalStateMachine::Looper::LooperThread::~LooperThread
+0x18464	566	ok	HierarchicalStateMachine::Autolock::Autolock
+0x18470	573	ok	<EXTERNAL>::sem_destroy
+0x1847c	582	ok	HierarchicalStateMachine::Looper::start
+0x18488	589	ok	std::_Deque_base<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>::_Deque_base
+0x18494	600	ok	<EXTERNAL>::gettimeofday
+0x184a0	609	ok	HierarchicalStateMachine::SmHandler::setupInitialStateStack
+0x184ac	616	ok	std::vector<HierarchicalStateMachine::Message,std::allocator<HierarchicalStateMachine::Message>>::clear
+0x184b8	626	ok	HierarchicalStateMachine::SmHandler::getCurrentState
+0x184c4	633	ok	<EXTERNAL>::__android_log_print
+0x184d0	640	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>::shared_ptr
+0x184dc	649	ok	<EXTERNAL>::__gxx_personality_v0
+0x184e8	656	ok	<EXTERNAL>::pthread_mutex_unlock
+0x184ec	665	ok	<EXTERNAL>::pthread_mutex_unlock
+0x184f8	674	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::Looper>::putRef
+0x18504	681	ok	HierarchicalStateMachine::AutoTrace::AutoTrace
+0x18510	690	ok	HierarchicalStateMachine::Message::operator=
+0x1851c	697	ok	HierarchicalStateMachine::Handler::Handler
+0x18528	704	ok	<EXTERNAL>::pthread_setschedparam
+0x18534	713	ok	HierarchicalStateMachine::Looper::postAtFrontOfQueue
+0x18540	720	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x1854c	729	ok	HierarchicalStateMachine::SmHandler::completeConstruction
+0x18558	736	ok	HierarchicalStateMachine::SmHandler::quit
+0x18564	743	ok	<EXTERNAL>::pthread_mutex_lock
+0x18568	752	ok	<EXTERNAL>::pthread_mutex_lock
+0x18574	761	ok	<EXTERNAL>::strlen
+0x18580	770	ok	std::deque<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>::_M_push_back_aux<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>const&>
+0x1858c	783	ok	std::__uninitialized_copy<false>::__uninit_copy<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>const*,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*>
+0x18598	796	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>::shared_ptr
+0x185a4	805	ok	std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*>
+0x185b0	815	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::Looper::LooperThread>::putRef
+0x185bc	823	ok	HierarchicalStateMachine::LogRec::LogRec
+0x185c8	833	ok	<EXTERNAL>::pthread_create
+0x185d4	843	ok	<EXTERNAL>::pthread_cond_signal
+0x185e0	852	ok	HierarchicalStateMachine::LogRec::LogRec
+0x185ec	859	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x185f8	866	ok	HierarchicalStateMachine::SmHandler::createSmHandler
+0x18604	875	ok	<EXTERNAL>::__cxa_end_cleanup
+0x18610	882	ok	<EXTERNAL>::pthread_cond_destroy
+0x1861c	891	ok	HierarchicalStateMachine::SmHandler::setupTempStateStackWithStatesToEnter
+0x18628	898	ok	<EXTERNAL>::pthread_mutex_destroy
+0x18644	907	ok	HierarchicalStateMachine::Handler::checkParams
+0x18650	914	ok	HierarchicalStateMachine::Message::Message
+0x1865c	922	ok	HierarchicalStateMachine::Thread::yield
+0x18668	929	ok	std::vector<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>::clear
+0x18678	940	ok	HierarchicalStateMachine::atomic::add
+0x18684	947	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler>::putRef
+0x18690	954	ok	std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>&,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>&,true>
+0x1869c	968	ok	std::_Rb_tree<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>,std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>,std::_Select1st<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>,std::less<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>>,std::allocator<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>>::_M_erase
+0x186a8	979	ok	<EXTERNAL>::pthread_mutex_init
+0x186b4	988	ok	<EXTERNAL>::__cxa_end_catch
+0x186c0	995	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkQueueImpl>::operator=
+0x186cc	1004	ok	HierarchicalStateMachine::Handler::obtainMessage
+0x186d8	1011	ok	Semaphore::up
+0x186e4	1018	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x186f0	1025	ok	HierarchicalStateMachine::SmHandler::quitNow
+0x186fc	1032	ok	HierarchicalStateMachine::Handler::obtainMessage
+0x18708	1039	ok	HierarchicalStateMachine::Looper::loop
+0x18714	1046	ok	std::vector<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>::~vector
+0x18720	1057	ok	std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>::~pair
+0x1872c	1068	ok	std::operator-
+0x18738	1075	ok	<EXTERNAL>::pthread_condattr_destroy
+0x18744	1084	ok	HierarchicalStateMachine::SmHandler::processMsg
+0x18750	1091	ok	HierarchicalStateMachine::reference_count::dec
+0x1875c	1098	ok	HierarchicalStateMachine::SmHandler::invokeEnterMethods
+0x18768	1105	ok	std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::LogRec*>
+0x18774	1113	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x18780	1120	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::operator=
+0x1878c	1129	ok	HierarchicalStateMachine::Handler::~Handler
+0x18798	1136	ok	HierarchicalStateMachine::Message::Message
+0x187a4	1143	ok	<EXTERNAL>::__dynamic_cast
+0x187b0	1150	ok	std::_Deque_base<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>::~_Deque_base
+0x187bc	1161	ok	HierarchicalStateMachine::weak_ptr<HierarchicalStateMachine::Looper>::promote
+0x187c8	1168	ok	std::_Destroy_aux<false>::__destroy<std::__cxx11::string*>
+0x187d4	1175	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x187e0	1182	ok	<EXTERNAL>::memmove
+0x187ec	1191	ok	Semaphore::down
+0x187f8	1198	ok	HierarchicalStateMachine::SmHandler::transitionTo
+0x18804	1206	ok	Semaphore::Semaphore
+0x18810	1213	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x1881c	1220	ok	std::vector<HierarchicalStateMachine::LogRec,std::allocator<HierarchicalStateMachine::LogRec>>::~vector
+0x18828	1230	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x18834	1237	ok	HierarchicalStateMachine::atomic::add
+0x18840	1246	ok	HierarchicalStateMachine::Looper::GetNowUs
+0x1884c	1253	ok	HierarchicalStateMachine::Handler::setObj
+0x18858	1260	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>::shared_ptr
+0x18864	1269	ok	HierarchicalStateMachine::Thread::~Thread
+0x18870	1276	ok	<EXTERNAL>::sem_post
+0x1887c	1285	ok	<EXTERNAL>::pthread_condattr_init
+0x18888	1294	ok	std::_Rb_tree<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>,std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>,std::_Select1st<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>,std::less<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>>,std::allocator<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>>::find
+0x18894	1305	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>::operator=
+0x188a0	1314	ok	<EXTERNAL>::snprintf
+0x188ac	1323	ok	<EXTERNAL>::pthread_cond_init
+0x188b8	1332	ok	std::deque<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>::~deque
+0x188c4	1343	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x188d0	1350	ok	<EXTERNAL>::operator.delete
+0x188dc	1357	ok	<EXTERNAL>::__cxa_rethrow
+0x188e8	1364	ok	std::__uninitialized_copy<false>::__uninit_copy<HierarchicalStateMachine::Message_const*,HierarchicalStateMachine::Message*>
+0x188f4	1376	ok	std::vector<HierarchicalStateMachine::Message,std::allocator<HierarchicalStateMachine::Message>>::~vector
+0x18900	1386	ok	<EXTERNAL>::pthread_condattr_setclock
+0x1890c	1395	ok	<EXTERNAL>::operator.new
+0x18918	1404	ok	<EXTERNAL>::operator.delete[]
+0x18924	1411	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x18930	1418	ok	HierarchicalStateMachine::Mutex::unlock
+0x1893c	1425	ok	HierarchicalStateMachine::weak_ptr<HierarchicalStateMachine::base>::promote
+0x18948	1432	ok	HierarchicalStateMachine::SmHandler::invokeExitMethods
+0x18954	1440	ok	<EXTERNAL>::__cxa_finalize
+0x18960	1447	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>::putRef
+0x1896c	1454	ok	HierarchicalStateMachine::Thread::~Thread
+0x18978	1461	ok	HierarchicalStateMachine::Mutex::~Mutex
+0x18984	1468	ok	HierarchicalStateMachine::StateMachine::~StateMachine
+0x18990	1475	ok	HierarchicalStateMachine::LogRec::LogRec
+0x1899c	1482	ok	<EXTERNAL>::sem_wait
+0x189a8	1491	ok	<EXTERNAL>::pthread_join
+0x189b4	1500	ok	HierarchicalStateMachine::SmHandler::LogRecords::add
+0x189c0	1510	ok	entry
+0x189e4	1517	ok	FUN_000189e4
+0x18a10	1523	ok	FUN_00018a10
+0x18a44	1529	ok	_FINI_0
+0x18a84	1540	ok	_INIT_0
+0x18a88	1546	ok	HierarchicalStateMachine::base::~base
+0x18a8a	1552	ok	HierarchicalStateMachine::State::enter
+0x18a8c	1558	ok	HierarchicalStateMachine::State::exit
+0x18a8e	1564	ok	HierarchicalStateMachine::SmHandler::HaltingState::processMessage
+0x18a9c	1571	ok	HierarchicalStateMachine::SmHandler::QuittingState::processMessage
+0x18aa0	1577	ok	HierarchicalStateMachine::StateMachine::recordLogRec
+0x18aa4	1583	ok	HierarchicalStateMachine::SmHandler::QuittingState::~QuittingState
+0x18aa6	1590	ok	HierarchicalStateMachine::SmHandler::HaltingState::~HaltingState
+0x18aa8	1597	ok	HierarchicalStateMachine::SmHandler::QuittingState::~QuittingState
+0x18ab6	1605	ok	HierarchicalStateMachine::SmHandler::HaltingState::~HaltingState
+0x18ac4	1613	ok	HierarchicalStateMachine::base::~base
+0x18ad2	1620	ok	FUN_00018ad2
+0x18adc	1630	ok	FUN_00018adc
+0x18b0e	1652	ok	FUN_00018b0e
+0x18b1a	1662	ok	FUN_00018b1a
+0x18b22	1672	ok	FUN_00018b22
+0x18b2a	1682	ok	FUN_00018b2a
+0x18b70	1704	ok	HierarchicalStateMachine::SmHandler::QuittingState::getName[abi:cxx11]
+0x18b84	1712	ok	HierarchicalStateMachine::SmHandler::HaltingState::getName[abi:cxx11]
+0x18b98	1720	ok	HierarchicalStateMachine::reference_count::dec
+0x18bb0	1730	ok	HierarchicalStateMachine::Handler::~Handler
+0x18bd8	1739	ok	HierarchicalStateMachine::Handler::~Handler
+0x18bec	1747	ok	HierarchicalStateMachine::AutoTrace::AutoTrace
+0x18c3a	1764	ok	HierarchicalStateMachine::AutoTrace::~AutoTrace
+0x18c50	1772	ok	HierarchicalStateMachine::StateMachine::onQuitting
+0x18c78	1782	ok	HierarchicalStateMachine::StateMachine::onHalting
+0x18ca0	1792	ok	HierarchicalStateMachine::StateMachine::unhandledMessage
+0x18cc8	1802	ok	HierarchicalStateMachine::StateMachine::haltedProcessMessage
+0x18cf0	1812	ok	HierarchicalStateMachine::LogRec::LogRec
+0x18d10	1830	ok	HierarchicalStateMachine::SmHandler::invokeEnterMethods
+0x18d78	1844	ok	HierarchicalStateMachine::StateMachine::obtainMessage
+0x18ddc	1863	ok	HierarchicalStateMachine::StateMachine::sendMessage
+0x18e48	1882	ok	HierarchicalStateMachine::StateMachine::sendMessageAtFrontOfQueue
+0x18eb4	1902	ok	HierarchicalStateMachine::StateMachine::sendMessageDelayed
+0x18f34	1920	ok	HierarchicalStateMachine::StateMachine::setLogOnlyTransitions
+0x18f90	1938	ok	HierarchicalStateMachine::StateMachine::getLogRecSize
+0x18ffc	1958	ok	HierarchicalStateMachine::StateMachine::getLogRecCount
+0x1905c	1980	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>::shared_ptr
+0x19070	1991	ok	HierarchicalStateMachine::SmHandler::getCurrentState
+0x190c0	2005	ok	HierarchicalStateMachine::StateMachine::getCurrentState
+0x19134	2028	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>::shared_ptr
+0x19148	2039	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>::shared_ptr
+0x19168	2059	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::base>::putRef
+0x1919e	2080	ok	HierarchicalStateMachine::weak_ptr<HierarchicalStateMachine::base>::promote
+0x191d0	2098	ok	HierarchicalStateMachine::StateMachine::~StateMachine
+0x191f8	2107	ok	HierarchicalStateMachine::StateMachine::~StateMachine
+0x1920c	2115	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>::putRef
+0x19242	2136	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>::operator=
+0x1925c	2151	ok	HierarchicalStateMachine::LogRec::update
+0x192a0	2170	ok	HierarchicalStateMachine::SmHandler::transitionTo
+0x192e0	2183	ok	HierarchicalStateMachine::StateMachine::transitionTo
+0x1934c	2202	ok	HierarchicalStateMachine::StateMachine::setInitialState
+0x193e4	2224	ok	HierarchicalStateMachine::StateMachine::transitionToHaltingState
+0x19478	2246	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>::operator=
+0x1949c	2267	ok	std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>&,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>&,true>
+0x194c0	2284	ok	HierarchicalStateMachine::LogRec::LogRec
+0x1951a	2303	ok	HierarchicalStateMachine::LogRec::~LogRec
+0x19540	2313	ok	HierarchicalStateMachine::SmHandler::invokeExitMethods
+0x19604	2344	ok	HierarchicalStateMachine::LogRec::LogRec
+0x19670	2363	ok	HierarchicalStateMachine::LogRec::LogRec
+0x196dc	2382	ok	HierarchicalStateMachine::StateMachine::getLogRec
+0x197cc	2433	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler>::putRef
+0x19802	2454	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>::putRef
+0x19848	2480	ok	std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>::~pair
+0x1985c	2493	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>::operator=
+0x19878	2508	ok	HierarchicalStateMachine::SmHandler::moveTempStateStackToStateStack
+0x198e8	2532	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::Looper>::putRef
+0x1991e	2553	ok	std::_Rb_tree<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>,std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>,std::_Select1st<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>,std::less<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>>,std::allocator<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>>::find
+0x19948	2590	ok	HierarchicalStateMachine::SmHandler::processMsg
+0x19a60	2650	ok	HierarchicalStateMachine::SmHandler::setupTempStateStackWithStatesToEnter
+0x19b54	2712	ok	HierarchicalStateMachine::SmHandler::setupInitialStateStack
+0x19c08	2747	ok	std::_Rb_tree<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>,std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>,std::_Select1st<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>,std::less<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>>,std::allocator<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>>::_M_insert_unique<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>
+0x19cd4	2819	ok	HierarchicalStateMachine::SmHandler::addState
+0x19e74	2934	ok	HierarchicalStateMachine::StateMachine::addState
+0x19ef4	2958	ok	HierarchicalStateMachine::StateMachine::addState
+0x19f6c	2978	ok	std::_Rb_tree<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>,std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>,std::_Select1st<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>,std::less<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>>,std::allocator<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>>::_M_erase
+0x19f92	2999	ok	std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::LogRec*>
+0x19fa8	3009	ok	std::vector<HierarchicalStateMachine::LogRec,std::allocator<HierarchicalStateMachine::LogRec>>::~vector
+0x19fc0	3022	ok	HierarchicalStateMachine::StateMachine::setLogRecSize
+0x1a030	3048	ok	std::vector<HierarchicalStateMachine::LogRec,std::allocator<HierarchicalStateMachine::LogRec>>::vector
+0x1a0b0	3086	ok	HierarchicalStateMachine::StateMachine::copyLogRecs
+0x1a13c	3120	ok	std::_Destroy_aux<false>::__destroy<std::__cxx11::string*>
+0x1a152	3129	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::~vector
+0x1a168	3139	ok	HierarchicalStateMachine::Message::~Message
+0x1a18c	3150	ok	HierarchicalStateMachine::StateMachine::sendMessage
+0x1a214	3171	ok	HierarchicalStateMachine::StateMachine::sendMessage
+0x1a2b4	3200	ok	HierarchicalStateMachine::StateMachine::sendMessageAtFrontOfQueue
+0x1a33c	3221	ok	HierarchicalStateMachine::StateMachine::sendMessageAtFrontOfQueue
+0x1a3dc	3250	ok	HierarchicalStateMachine::StateMachine::sendMessageDelayed
+0x1a470	3271	ok	HierarchicalStateMachine::SmHandler::quit
+0x1a4e8	3291	ok	HierarchicalStateMachine::StateMachine::quit
+0x1a550	3309	ok	HierarchicalStateMachine::SmHandler::quitNow
+0x1a5c8	3329	ok	HierarchicalStateMachine::StateMachine::quitNow
+0x1a630	3347	ok	std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*>
+0x1a668	3359	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::operator=
+0x1a788	3441	ok	HierarchicalStateMachine::Message::Message
+0x1a838	3499	ok	std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*>
+0x1a84e	3510	ok	std::vector<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>::clear
+0x1a864	3529	ok	std::vector<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>::~vector
+0x1a87c	3546	ok	std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::Message*>
+0x1a892	3556	ok	std::vector<HierarchicalStateMachine::Message,std::allocator<HierarchicalStateMachine::Message>>::clear
+0x1a8a8	3573	ok	HierarchicalStateMachine::SmHandler::cleanupAfterQuitting
+0x1a974	3622	ok	std::vector<HierarchicalStateMachine::Message,std::allocator<HierarchicalStateMachine::Message>>::~vector
+0x1a98c	3637	ok	HierarchicalStateMachine::SmHandler::~SmHandler
+0x1aa38	3674	ok	HierarchicalStateMachine::SmHandler::~SmHandler
+0x1aa4c	3682	ok	HierarchicalStateMachine::SmHandler::SmHandler
+0x1ac24	3764	ok	HierarchicalStateMachine::SmHandler::createSmHandler
+0x1aca8	3793	ok	HierarchicalStateMachine::StateMachine::StateMachine
+0x1ada0	3835	ok	std::__uninitialized_copy<false>::__uninit_copy<HierarchicalStateMachine::LogRec_const*,HierarchicalStateMachine::LogRec*>
+0x1add8	3847	ok	std::vector<HierarchicalStateMachine::LogRec,std::allocator<HierarchicalStateMachine::LogRec>>::_M_realloc_insert<HierarchicalStateMachine::LogRec_const&>
+0x1aeb0	3909	ok	HierarchicalStateMachine::SmHandler::LogRecords::add
+0x1af88	3961	ok	HierarchicalStateMachine::StateMachine::addLogRec
+0x1b074	3990	ok	HierarchicalStateMachine::SmHandler::performTransitions
+0x1b264	4069	ok	HierarchicalStateMachine::SmHandler::onMessageReceived
+0x1b3a0	4142	ok	std::__uninitialized_copy<false>::__uninit_copy<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>const*,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*>
+0x1b3d8	4156	ok	std::vector<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>::_M_realloc_insert<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>const&>
+0x1b4ac	4226	ok	std::vector<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>::push_back
+0x1b4d4	4303	ok	HierarchicalStateMachine::SmHandler::completeConstruction
+0x1b654	4395	ok	HierarchicalStateMachine::StateMachine::start
+0x1b6bc	4413	ok	std::__uninitialized_copy<false>::__uninit_copy<HierarchicalStateMachine::Message_const*,HierarchicalStateMachine::Message*>
+0x1b6f4	4425	ok	std::vector<HierarchicalStateMachine::Message,std::allocator<HierarchicalStateMachine::Message>>::_M_realloc_insert<HierarchicalStateMachine::Message_const&>
+0x1b7d4	4489	ok	HierarchicalStateMachine::StateMachine::deferMessage
+0x1b888	4522	ok	HierarchicalStateMachine::atomic::add
+0x1b89e	4535	ok	HierarchicalStateMachine::atomic::add
+0x1b8c8	4560	ok	FUN_0001b8c8
+0x1b8fa	4582	ok	FUN_0001b8fa
+0x1b908	4592	ok	HierarchicalStateMachine::Handler::Handler
+0x1b958	4610	ok	HierarchicalStateMachine::Handler::obtainMessage
+0x1b99a	4628	ok	HierarchicalStateMachine::Handler::obtainMessage
+0x1b9dc	4647	ok	HierarchicalStateMachine::Handler::setObj
+0x1b9f8	4660	ok	HierarchicalStateMachine::Handler::checkParams
+0x1ba20	4673	ok	HierarchicalStateMachine::weak_ptr<HierarchicalStateMachine::Looper>::promote
+0x1ba50	4691	ok	HierarchicalStateMachine::Handler::sendMessage
+0x1bac0	4722	ok	HierarchicalStateMachine::Handler::sendMessageDelayed
+0x1bb38	4754	ok	HierarchicalStateMachine::Handler::sendMessageAtFrontOfQueue
+0x1bba8	4786	ok	HierarchicalStateMachine::Looper::LooperThread::~LooperThread
+0x1bbc8	4795	ok	HierarchicalStateMachine::Looper::LooperThread::~LooperThread
+0x1bbdc	4804	ok	FUN_0001bbdc
+0x1bc18	4826	ok	FUN_0001bc18
+0x1bc48	4837	ok	HierarchicalStateMachine::Looper::GetNowUs
+0x1bc6c	4848	ok	HierarchicalStateMachine::Looper::setName
+0x1bcac	4859	ok	HierarchicalStateMachine::Looper::start
+0x1bd04	4877	ok	HierarchicalStateMachine::Looper::stop
+0x1bd84	4902	ok	HierarchicalStateMachine::Looper::requestStop
+0x1bdc4	4915	ok	HierarchicalStateMachine::weak_ptr<HierarchicalStateMachine::base>::operator=
+0x1bde6	4935	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::Looper::LooperThread>::putRef
+0x1be26	4967	ok	std::__cxx11::_List_base<HierarchicalStateMachine::Looper::Event,std::allocator<HierarchicalStateMachine::Looper::Event>>::_M_clear
+0x1be48	4991	ok	HierarchicalStateMachine::Looper::Looper
+0x1bf70	5031	ok	HierarchicalStateMachine::Looper::~Looper
+0x1bfec	5062	ok	HierarchicalStateMachine::Looper::~Looper
+0x1c000	5070	ok	HierarchicalStateMachine::Message::operator=
+0x1c060	5106	ok	HierarchicalStateMachine::Looper::loop
+0x1c294	5223	ok	HierarchicalStateMachine::Looper::LooperThread::run
+0x1c2dc	5239	ok	std::__cxx11::list<HierarchicalStateMachine::Looper::Event,std::allocator<HierarchicalStateMachine::Looper::Event>>::insert
+0x1c3d4	5325	ok	HierarchicalStateMachine::Looper::post
+0x1c4a4	5380	ok	HierarchicalStateMachine::Looper::postAtFrontOfQueue
+0x1c55c	5417	ok	FUN_0001c55c
+0x1c58e	5439	ok	HierarchicalStateMachine::Message::setTarget
+0x1c5b2	5457	ok	HierarchicalStateMachine::Message::Message
+0x1c636	5483	ok	HierarchicalStateMachine::Message::Message
+0x1c6a8	5517	ok	HierarchicalStateMachine::Mutex::Mutex
+0x1c6b6	5524	ok	HierarchicalStateMachine::Mutex::~Mutex
+0x1c6c2	5531	ok	HierarchicalStateMachine::Mutex::lock
+0x1c6c6	5538	ok	HierarchicalStateMachine::Mutex::unlock
+0x1c6ca	5545	ok	HierarchicalStateMachine::Autolock::Autolock
+0x1c6da	5553	ok	HierarchicalStateMachine::Autolock::~Autolock
+0x1c6e8	5560	ok	Semaphore::Semaphore
+0x1c6f8	5567	ok	Semaphore::Semaphore
+0x1c708	5574	ok	Semaphore::~Semaphore
+0x1c714	5581	ok	Semaphore::down
+0x1c722	5590	ok	Semaphore::up
+0x1c730	5599	ok	HierarchicalStateMachine::Thread::callback
+0x1c73c	5606	ok	HierarchicalStateMachine::Thread::~Thread
+0x1c774	5616	ok	HierarchicalStateMachine::Thread::~Thread
+0x1c788	5624	ok	HierarchicalStateMachine::Thread::start
+0x1c7b8	5634	ok	HierarchicalStateMachine::Thread::join
+0x1c7d6	5651	ok	HierarchicalStateMachine::Thread::id
+0x1c7da	5657	ok	HierarchicalStateMachine::Thread::yield
+0x1c7de	5664	ok	HierarchicalStateMachine::Thread::setPriority
+0x1c7f8	5674	ok	HierarchicalStateMachine::Thread::setName
+0x1c7fc	5680	ok	HierarchicalStateMachine::WorkQueueImpl::WorkQueueThread::~WorkQueueThread
+0x1c81c	5689	ok	HierarchicalStateMachine::WorkQueueImpl::WorkQueueThread::~WorkQueueThread
+0x1c830	5698	ok	HierarchicalStateMachine::WorkQueueImpl::shutdown
+0x1c89c	5725	ok	HierarchicalStateMachine::WorkQueue::start
+0x1c914	5768	ok	HierarchicalStateMachine::WorkQueue::shutdown
+0x1c91c	5775	ok	HierarchicalStateMachine::WorkQueue::setName
+0x1c960	5790	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>::shared_ptr
+0x1c978	5806	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>::putRef
+0x1c9b8	5837	ok	std::_Deque_base<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>::_Deque_base
+0x1ca3a	5877	ok	std::_Deque_base<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>::~_Deque_base
+0x1ca60	5899	ok	std::operator-
+0x1ca84	5907	ok	std::deque<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>::_M_push_back_aux<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>const&>
+0x1cb98	5993	ok	HierarchicalStateMachine::WorkQueue::queueWork
+0x1cbf2	6028	ok	HierarchicalStateMachine::WorkQueueImpl::WorkQueueThread::run
+0x1ccc6	6082	ok	std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>*>
+0x1ccdc	6093	ok	std::deque<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>::~deque
+0x1cd5c	6136	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkQueueImpl>::putRef
+0x1cdd0	6178	ok	HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkQueueImpl>::operator=
+0x1cdf4	6199	ok	HierarchicalStateMachine::WorkQueue::WorkQueue
+0x1ce5e	6226	ok	HierarchicalStateMachine::WorkQueue::~WorkQueue
+0x1ce6a	6234	ok	HierarchicalStateMachine::WorkQueue::WorkQueue
+0x1cedc	6262	ok	_DT_FINI
+0x30000		external	<EXTERNAL>::sem_init
+0x30004		external	<EXTERNAL>::std::__cxx11::string::string
+0x30008		external	<EXTERNAL>::operator.new[]
+0x3000c		external	<EXTERNAL>::__cxa_begin_catch
+0x30010		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x30014		external	<EXTERNAL>::std::__throw_out_of_range_fmt
+0x30018		external	libgcc_s.so.1::__aeabi_ldivmod
+0x3001c		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x30020		external	<EXTERNAL>::clock_gettime
+0x30024		external	<EXTERNAL>::__gmon_start__
+0x30028		external	<EXTERNAL>::sched_yield
+0x3002c		external	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x30030		external	<EXTERNAL>::std::__cxx11::string::string
+0x30034		external	<EXTERNAL>::pthread_cond_wait
+0x30038		external	<EXTERNAL>::std::__throw_length_error
+0x3003c		external	<EXTERNAL>::operator.delete
+0x30040		external	<EXTERNAL>::pthread_cond_timedwait
+0x30044		external	<EXTERNAL>::__assert_fail
+0x30048		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x3004c		external	<EXTERNAL>::__cxa_pure_virtual
+0x30050		external	<EXTERNAL>::sem_destroy
+0x30054		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x30058		external	<EXTERNAL>::gettimeofday
+0x3005c		external	<EXTERNAL>::__android_log_print
+0x30060		external	<EXTERNAL>::__gxx_personality_v0
+0x30064		external	<EXTERNAL>::pthread_mutex_unlock
+0x30068		external	<EXTERNAL>::pthread_setschedparam
+0x3006c		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x30070		external	<EXTERNAL>::pthread_mutex_lock
+0x30074		external	<EXTERNAL>::strlen
+0x30078		external	<EXTERNAL>::pthread_create
+0x3007c		external	<EXTERNAL>::pthread_cond_signal
+0x30080		external	<EXTERNAL>::std::__throw_bad_alloc
+0x30084		external	<EXTERNAL>::__cxa_end_cleanup
+0x30088		external	<EXTERNAL>::pthread_cond_destroy
+0x3008c		external	<EXTERNAL>::pthread_mutex_destroy
+0x30090		external	<EXTERNAL>::pthread_mutex_init
+0x30094		external	<EXTERNAL>::__cxa_end_catch
+0x30098		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x300a0		external	<EXTERNAL>::pthread_condattr_destroy
+0x300a4		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x300a8		external	libgcc_s.so.1::__aeabi_uldivmod
+0x300ac		external	<EXTERNAL>::__dynamic_cast
+0x300b0		external	<EXTERNAL>::std::_Rb_tree_increment
+0x300b4		external	<EXTERNAL>::memmove
+0x300b8		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x300bc		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x300c0		external	<EXTERNAL>::sem_post
+0x300c4		external	<EXTERNAL>::pthread_condattr_init
+0x300c8		external	<EXTERNAL>::snprintf
+0x300cc		external	<EXTERNAL>::pthread_cond_init
+0x300d0		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x300d4		external	<EXTERNAL>::operator.delete
+0x300d8		external	<EXTERNAL>::__cxa_rethrow
+0x300dc		external	<EXTERNAL>::pthread_condattr_setclock
+0x300e0		external	<EXTERNAL>::operator.new
+0x300e4		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x300e8		external	<EXTERNAL>::operator.delete[]
+0x300ec		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x300f4		external	<EXTERNAL>::__cxa_finalize
+0x300f8		external	<EXTERNAL>::sem_wait
+0x300fc		external	<EXTERNAL>::pthread_join

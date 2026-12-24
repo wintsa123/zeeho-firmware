@@ -1,0 +1,976 @@
+address	line	status	symbol
+0x28a10	1	ok	_DT_INIT
+0x28a40	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x28a6c	15	ok	spdiscplayer::IDiscPlayer::IDiscPlayer
+0x28ac8	22	ok	spdiscplayer::IDiscPlayer::~IDiscPlayer
+0x28ad4	29	ok	<EXTERNAL>::DVDVR_IF_DiscEject
+0x28ad8	36	ok	<EXTERNAL>::DVDVR_IF_DiscEject
+0x28b04	43	ok	android::sp<android::IBinder>::~sp
+0x28b10	50	ok	<EXTERNAL>::DVD_IF_DiscEject
+0x28b14	57	ok	<EXTERNAL>::DVD_IF_DiscEject
+0x28b20	64	ok	<EXTERNAL>::strzcmp16
+0x28b4c	71	ok	BpDiscPlayer::~BpDiscPlayer
+0x28b98	78	ok	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x28bc4	85	ok	spdiscplayer::IDiscPlayerCallback::~IDiscPlayerCallback
+0x28bd0	92	ok	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x28bdc	99	ok	<EXTERNAL>::CDDA_IF_IsRipActive
+0x28be0	106	ok	<EXTERNAL>::CDDA_IF_IsRipActive
+0x28c0c	113	ok	<EXTERNAL>::CDDA_GetVersion
+0x28c58	120	ok	<EXTERNAL>::android::Parcel::writeInt32
+0x28ca4	127	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x28cb0	134	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::~BpInterface
+0x28cbc	143	ok	<EXTERNAL>::DVD_IF_ResolutionNeedRsume
+0x28cc0	150	ok	<EXTERNAL>::DVD_IF_ResolutionNeedRsume
+0x28cdc	157	ok	<EXTERNAL>::android::Parcel::~Parcel
+0x28cfc	164	ok	<EXTERNAL>::VCD_IF_CMD
+0x28d24	171	ok	spdiscplayer::DiscPlayer::DICbkHander
+0x28d40	178	ok	<EXTERNAL>::DVD_IF_LoadVMGStruct
+0x28d44	185	ok	<EXTERNAL>::DVD_IF_LoadVMGStruct
+0x28d50	192	ok	<EXTERNAL>::DVDVR_IF_Finalize
+0x28d54	199	ok	<EXTERNAL>::DVDVR_IF_Finalize
+0x28d60	206	ok	<EXTERNAL>::CDDA_IF_CDG_Drv_Init
+0x28d64	213	ok	<EXTERNAL>::CDDA_IF_CDG_Drv_Init
+0x28de0	220	ok	<EXTERNAL>::fclose
+0x28dec	229	ok	<EXTERNAL>::CDDA_IF_RipCancel_DevRemove
+0x28df0	236	ok	<EXTERNAL>::CDDA_IF_RipCancel_DevRemove
+0x28dfc	243	ok	<EXTERNAL>::system
+0x28e18	252	ok	<EXTERNAL>::DVD_IF_RegisterCCCallback
+0x28e24	259	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::~BpInterface
+0x28e60	268	ok	<EXTERNAL>::DI_IF_GetDiscType
+0x28e6c	275	ok	<EXTERNAL>::operator.delete
+0x28e78	282	ok	<EXTERNAL>::memset
+0x28ef4	291	ok	<EXTERNAL>::android::IInterface::~IInterface
+0x28f00	298	ok	BpDiscPlayerCallback::~BpDiscPlayerCallback
+0x28f3c	305	ok	spdiscplayer::DiscPlayer::GetDiStructure
+0x28f48	312	ok	<EXTERNAL>::DVD_IF_IsDiscEjectActive
+0x28f4c	319	ok	<EXTERNAL>::DVD_IF_IsDiscEjectActive
+0x28f58	326	ok	std::_Rb_tree<spdiscplayer::DPCallbackType,std::pair<spdiscplayer::DPCallbackType_const,int>,std::_Select1st<std::pair<spdiscplayer::DPCallbackType_const,int>>,std::less<spdiscplayer::DPCallbackType>,std::allocator<std::pair<spdiscplayer::DPCallbackType_const,int>>>::find
+0x28f84	337	ok	<EXTERNAL>::usleep
+0x28f94	346	ok	<EXTERNAL>::__aeabi_atexit
+0x28fc0	353	ok	spdiscplayer::DiscPlayer::~DiscPlayer
+0x28fec	360	ok	<EXTERNAL>::CDDA_IF_RipCancel
+0x28ff0	367	ok	<EXTERNAL>::CDDA_IF_RipCancel
+0x28ffc	374	ok	<EXTERNAL>::android::Parcel::writeStrongBinder
+0x29008	381	ok	<EXTERNAL>::android::Parcel::read
+0x29018	388	ok	<EXTERNAL>::DVD_IF_CMD
+0x29034	395	ok	<EXTERNAL>::free
+0x29080	402	ok	<EXTERNAL>::CDDA_IF_Finalize
+0x290cc	409	ok	<EXTERNAL>::VCD_IF_DiscEject
+0x290d0	416	ok	<EXTERNAL>::VCD_IF_DiscEject
+0x290dc	423	ok	<EXTERNAL>::VCD_GetSerial
+0x290ec	430	ok	<EXTERNAL>::__android_log_print
+0x29108	437	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x29124	444	ok	<EXTERNAL>::android::Parcel::readInt32
+0x29130	451	ok	<EXTERNAL>::__gxx_personality_v0
+0x2916c	458	ok	spdiscplayer::IDiscPlayer::~IDiscPlayer
+0x29188	465	ok	BpDiscPlayerCallback::BpDiscPlayerCallback
+0x29194	472	ok	spdiscplayer::DiscPlayer::findCallbackObjId
+0x291e0	479	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x2921c	488	ok	<EXTERNAL>::DI_IF_TrayOut
+0x29228	495	ok	std::_Rb_tree<spdiscplayer::DPCallbackType,std::pair<spdiscplayer::DPCallbackType_const,int>,std::_Select1st<std::pair<spdiscplayer::DPCallbackType_const,int>>,std::less<spdiscplayer::DPCallbackType>,std::allocator<std::pair<spdiscplayer::DPCallbackType_const,int>>>::_M_erase
+0x29264	506	ok	android::sp<android::IInterface>::~sp
+0x29270	513	ok	std::_Rb_tree<spdiscplayer::DPCallbackType,std::pair<spdiscplayer::DPCallbackType_const,int>,std::_Select1st<std::pair<spdiscplayer::DPCallbackType_const,int>>,std::less<spdiscplayer::DPCallbackType>,std::allocator<std::pair<spdiscplayer::DPCallbackType_const,int>>>::erase
+0x2927c	524	ok	<EXTERNAL>::strlen
+0x29288	533	ok	std::_Rb_tree<spdiscplayer::DPCallbackType,std::pair<spdiscplayer::DPCallbackType_const,int>,std::_Select1st<std::pair<spdiscplayer::DPCallbackType_const,int>>,std::less<spdiscplayer::DPCallbackType>,std::allocator<std::pair<spdiscplayer::DPCallbackType_const,int>>>::_M_emplace_unique<std::pair<spdiscplayer::DPCallbackType,int>>
+0x292a4	542	ok	<EXTERNAL>::DI_IF_GetDiDataStructure
+0x292b0	549	ok	<EXTERNAL>::android::Parcel::write
+0x292bc	556	ok	spdiscplayer::IDiscPlayerCallback::IDiscPlayerCallback
+0x292c8	563	ok	<EXTERNAL>::android::IInterface::IInterface
+0x292e4	570	ok	<EXTERNAL>::fopen64
+0x29300	579	ok	<EXTERNAL>::android::RefBase::decStrong
+0x2932c	586	ok	<EXTERNAL>::DI_IF_Close
+0x29338	593	ok	<EXTERNAL>::android::String16::String16
+0x29344	600	ok	<EXTERNAL>::CDDA_GetSerial
+0x29350	607	ok	<EXTERNAL>::VCD_IF_Get_PowerOffResumeInfo
+0x2937c	614	ok	<EXTERNAL>::fgetc
+0x29388	623	ok	<EXTERNAL>::__cxa_end_cleanup
+0x293a4	630	ok	<EXTERNAL>::DVD_IF_DiscInsert
+0x293a8	637	ok	<EXTERNAL>::DVD_IF_DiscInsert
+0x293d4	644	ok	BpDiscPlayer::BpDiscPlayer
+0x293f0	651	ok	<EXTERNAL>::DVD_IF_Finalize
+0x2941c	658	ok	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x29448	665	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::BpInterface
+0x29458	674	ok	<EXTERNAL>::DVD_IF_Set_UOPForcePermittedFlag
+0x29464	681	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x29480	688	ok	<EXTERNAL>::DI_IF_Initialize
+0x29484	695	ok	<EXTERNAL>::DI_IF_Initialize
+0x294a0	702	ok	<EXTERNAL>::android::IInterface::asBinder
+0x294ac	709	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x294c8	716	ok	<EXTERNAL>::android::Parcel::Parcel
+0x294d4	723	ok	spdiscplayer::IDiscPlayerCallback::getInterfaceDescriptor
+0x294d8	730	ok	spdiscplayer::IDiscPlayerCallback::getInterfaceDescriptor
+0x294f4	737	ok	<EXTERNAL>::VCD_IF_IsDiscEjectActive
+0x294f8	744	ok	<EXTERNAL>::VCD_IF_IsDiscEjectActive
+0x29534	751	ok	<EXTERNAL>::remove
+0x29540	760	ok	spdiscplayer::DiscPlayer::checkFuse
+0x2954c	767	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x29588	776	ok	<EXTERNAL>::malloc
+0x295c4	785	ok	<EXTERNAL>::DI_IF_RegisterCallback
+0x295d0	792	ok	<EXTERNAL>::android::RefBase::RefBase
+0x295ec	799	ok	<EXTERNAL>::android::Parcel::readStrongBinder
+0x295f8	806	ok	<EXTERNAL>::CDDA_IF_IsMarkPlayState
+0x295fc	813	ok	<EXTERNAL>::CDDA_IF_IsMarkPlayState
+0x29608	820	ok	spdiscplayer::DiscPlayer::PrepareDI
+0x29694	827	ok	<EXTERNAL>::android::BBinder::~BBinder
+0x296e0	834	ok	android::sp<spdiscplayer::IDiscPlayerCallback>::~sp
+0x2972c	842	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x29758	849	ok	<EXTERNAL>::DVD_GetVersion
+0x29768	856	ok	<EXTERNAL>::CDDA_IF_CMD
+0x29784	863	ok	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x29790	870	ok	spdiscplayer::IDiscPlayerCallback::~IDiscPlayerCallback
+0x297ac	877	ok	spdiscplayer::IDiscPlayerCallback::asInterface
+0x297b8	885	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x297d4	894	ok	<EXTERNAL>::CDDA_IF_MarkPlay
+0x297d8	901	ok	<EXTERNAL>::CDDA_IF_MarkPlay
+0x29834	908	ok	<EXTERNAL>::CDDA_IF_IsChkBxListEmpty
+0x29838	915	ok	<EXTERNAL>::CDDA_IF_IsChkBxListEmpty
+0x29854	922	ok	<EXTERNAL>::android::Parcel::checkInterface
+0x29860	929	ok	spdiscplayer::DiscPlayer::DataDiscUmount
+0x2986c	936	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::~BpInterface
+0x29878	945	ok	<EXTERNAL>::VCD_IF_Finalize
+0x29884	952	ok	<EXTERNAL>::CDDA_IF_Get_PowerOffResumeInfo
+0x298a0	959	ok	<EXTERNAL>::DVD_GetSerial
+0x298c0	966	ok	spdiscplayer::DiscPlayer::DataDiscMount
+0x298cc	973	ok	<EXTERNAL>::DI_IF_DisableServoFillBuffer
+0x29938	980	ok	<EXTERNAL>::CDDA_IF_ResetChkBxList
+0x2993c	987	ok	<EXTERNAL>::CDDA_IF_ResetChkBxList
+0x29948	994	ok	<EXTERNAL>::DVDVR_IF_DiscInsert
+0x2994c	1001	ok	<EXTERNAL>::DVDVR_IF_DiscInsert
+0x2995c	1008	ok	<EXTERNAL>::android::BBinder::onTransact
+0x29988	1015	ok	spdiscplayer::IDiscPlayer::getInterfaceDescriptor
+0x2998c	1022	ok	spdiscplayer::IDiscPlayer::getInterfaceDescriptor
+0x29998	1029	ok	<EXTERNAL>::VCD_GetVersion
+0x299c4	1036	ok	<EXTERNAL>::android::Parcel::freeData
+0x29a00	1043	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::BpInterface
+0x29a0c	1052	ok	<EXTERNAL>::operator.delete
+0x29a28	1059	ok	<EXTERNAL>::operator.new
+0x29a34	1068	ok	<EXTERNAL>::CDDA_IF_DiscEject
+0x29a38	1075	ok	<EXTERNAL>::CDDA_IF_DiscEject
+0x29a44	1082	ok	<EXTERNAL>::DI_IF_Servo_GetVersion
+0x29a70	1089	ok	<EXTERNAL>::DI_IF_DiscStartUp
+0x29a74	1096	ok	<EXTERNAL>::DI_IF_DiscStartUp
+0x29a80	1103	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::~BpInterface
+0x29a9c	1112	ok	<EXTERNAL>::DVD_IF_Get_PowerOffResumeInfo
+0x29ab8	1119	ok	<EXTERNAL>::__cxa_finalize
+0x29ac4	1126	ok	spdiscplayer::DiscPlayer::CleanUpDiStructure
+0x29ae0	1133	ok	entry
+0x29b20	1144	ok	_INIT_2
+0x29b60	1153	ok	_INIT_3
+0x29bb4	1165	ok	FUN_00029bb4
+0x29bd8	1172	ok	FUN_00029bd8
+0x29c04	1178	ok	FUN_00029c04
+0x29c38	1184	ok	_FINI_0
+0x29c78	1195	ok	_INIT_0
+0x29c7c	1201	ok	spdiscplayer::IDiscPlayerCallback::getInterfaceDescriptor
+0x29c98	1207	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::onAsBinder
+0x29c9c	1215	ok	android::BnInterface<spdiscplayer::IDiscPlayerCallback>::onAsBinder
+0x29ca0	1223	ok	android::BnInterface<spdiscplayer::IDiscPlayerCallback>::getInterfaceDescriptor
+0x29ca4	1230	ok	android::BnInterface<spdiscplayer::IDiscPlayerCallback>::getInterfaceDescriptor
+0x29cac	1239	ok	BpDiscPlayerCallback::DVDCCBufCtrlCallbackFunc
+0x29d44	1267	ok	BpDiscPlayerCallback::DVDVRCallbackFunc
+0x29df4	1297	ok	BpDiscPlayerCallback::VCDCallbackFunc
+0x29ea4	1327	ok	BpDiscPlayerCallback::CDDACallbackFunc
+0x29f54	1357	ok	BpDiscPlayerCallback::DVDCallbackFunc
+0x2a004	1387	ok	BpDiscPlayerCallback::DICallbackFunc
+0x2a0ac	1416	ok	BpDiscPlayerCallback::DVDCCCallbackFunc
+0x2a160	1448	ok	spdiscplayer::BnDiscPlayerCallback::onTransact
+0x2a388	1570	ok	spdiscplayer::BnDiscPlayerCallback::onTransact
+0x2a390	1579	ok	android::BnInterface<spdiscplayer::IDiscPlayerCallback>::queryLocalInterface
+0x2a3e8	1615	ok	android::BnInterface<spdiscplayer::IDiscPlayerCallback>::queryLocalInterface
+0x2a3f0	1624	ok	spdiscplayer::IDiscPlayerCallback::IDiscPlayerCallback
+0x2a40c	1640	ok	spdiscplayer::IDiscPlayerCallback::IDiscPlayerCallback
+0x2a488	1650	ok	spdiscplayer::IDiscPlayerCallback::~IDiscPlayerCallback
+0x2a504	1664	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::~BpInterface
+0x2a50c	1681	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::~BpInterface
+0x2a514	1694	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::~BpInterface
+0x2a524	1703	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::~BpInterface
+0x2a52a	1712	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::~BpInterface
+0x2a53e	1722	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::~BpInterface
+0x2a54e	1731	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::~BpInterface
+0x2a554	1740	ok	spdiscplayer::IDiscPlayerCallback::~IDiscPlayerCallback
+0x2a55c	1750	ok	spdiscplayer::IDiscPlayerCallback::~IDiscPlayerCallback
+0x2a56e	1757	ok	spdiscplayer::IDiscPlayerCallback::~IDiscPlayerCallback
+0x2a582	1766	ok	spdiscplayer::IDiscPlayerCallback::~IDiscPlayerCallback
+0x2a594	1773	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::BpInterface
+0x2a5d4	1791	ok	BpDiscPlayerCallback::BpDiscPlayerCallback
+0x2a628	1804	ok	BpDiscPlayerCallback::BpDiscPlayerCallback
+0x2a648	1821	ok	android::BpInterface<spdiscplayer::IDiscPlayerCallback>::BpInterface
+0x2a69c	1832	ok	android::sp<android::IInterface>::~sp
+0x2a6b8	1845	ok	spdiscplayer::IDiscPlayerCallback::asInterface
+0x2a7e8	1881	ok	BpDiscPlayerCallback::~BpDiscPlayerCallback
+0x2a7f0	1894	ok	BpDiscPlayerCallback::~BpDiscPlayerCallback
+0x2a7f6	1901	ok	BpDiscPlayerCallback::~BpDiscPlayerCallback
+0x2a806	1908	ok	BpDiscPlayerCallback::~BpDiscPlayerCallback
+0x2a81a	1917	ok	BpDiscPlayerCallback::~BpDiscPlayerCallback
+0x2a820	1924	ok	BpDiscPlayerCallback::~BpDiscPlayerCallback
+0x2a830	1931	ok	BpDiscPlayerCallback::~BpDiscPlayerCallback
+0x2a838	1947	ok	spdiscplayer::IDiscPlayer::getInterfaceDescriptor
+0x2a854	1953	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::onAsBinder
+0x2a858	1961	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::onAsBinder
+0x2a85c	1969	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::getInterfaceDescriptor
+0x2a860	1976	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::getInterfaceDescriptor
+0x2a868	1985	ok	BpDiscPlayer::DVDVR_IsDiscEjectActive
+0x2a930	2022	ok	BpDiscPlayer::DVDVR_GetCurPlayBackBitRateKbps
+0x2a9f8	2060	ok	BpDiscPlayer::DVDVR_Get_PGCMode
+0x2aac0	2097	ok	BpDiscPlayer::DVDVR_Get_Bitrate
+0x2ab88	2134	ok	BpDiscPlayer::DVDVR_Get_PlaybackStatus
+0x2ac50	2171	ok	BpDiscPlayer::DVDVR_Get_PlaybackSpeed
+0x2ad18	2208	ok	BpDiscPlayer::DVDVR_Get_RepeatABMode
+0x2ade0	2245	ok	BpDiscPlayer::DVDVR_Get_RepeatMode
+0x2aea8	2282	ok	BpDiscPlayer::DVDVR_Get_CurrentAudioStreamNum
+0x2af70	2320	ok	BpDiscPlayer::DVDVR_Get_AudioStreamTotalNum
+0x2b038	2357	ok	BpDiscPlayer::DVDVR_Get_CurrentChapterElapsedTime
+0x2b100	2395	ok	BpDiscPlayer::DVDVR_Get_CurrentChapterTotalTimeInCurrentTitle
+0x2b1c8	2433	ok	BpDiscPlayer::DVDVR_Get_CurrentTitleElapsedTime
+0x2b290	2471	ok	BpDiscPlayer::DVDVR_Get_CurrentTitleTotalTime
+0x2b358	2509	ok	BpDiscPlayer::DVDVR_Get_CurrentChapterNum
+0x2b420	2546	ok	BpDiscPlayer::DVDVR_Get_CurrentTitleNum
+0x2b4e8	2583	ok	BpDiscPlayer::DVDVR_DiscEject
+0x2b578	2610	ok	BpDiscPlayer::DVDVR_DiscInsert
+0x2b608	2637	ok	BpDiscPlayer::DVDVR_Finalize
+0x2b698	2664	ok	BpDiscPlayer::VCD_IsDiscEjectActive
+0x2b728	2691	ok	BpDiscPlayer::VCD_Get_Menu_Status
+0x2b7f0	2728	ok	BpDiscPlayer::VCD_Get_ListHeader
+0x2b8b8	2765	ok	BpDiscPlayer::VCD_IS_PBCMode
+0x2b980	2802	ok	BpDiscPlayer::VCD_Get_OgtTotalNum
+0x2ba48	2839	ok	BpDiscPlayer::VCD_Get_OgtCurrentNum
+0x2bb10	2876	ok	BpDiscPlayer::VCD_Get_AudioTotalChannel
+0x2bbd8	2913	ok	BpDiscPlayer::VCD_Get_AudioTotalLanguage
+0x2bca0	2950	ok	BpDiscPlayer::VCD_Get_AudioLanguage
+0x2bd68	2987	ok	BpDiscPlayer::VCD_Get_RandMode
+0x2be30	3024	ok	BpDiscPlayer::VCD_GetCurPlayBackBitRateKbps
+0x2bef8	3061	ok	BpDiscPlayer::VCD_GetCurPlayBackVideoCodec
+0x2bfc0	3098	ok	BpDiscPlayer::VCD_Get_DiscType
+0x2c088	3134	ok	BpDiscPlayer::VCD_Get_Serial
+0x2c150	3171	ok	BpDiscPlayer::VCD_Get_Version
+0x2c218	3208	ok	BpDiscPlayer::VCD_Get_PlaybackStatus
+0x2c2e0	3245	ok	BpDiscPlayer::VCD_Get_PlaybackSpeed
+0x2c3a8	3282	ok	BpDiscPlayer::VCD_Get_AudioChannel
+0x2c470	3319	ok	BpDiscPlayer::VCD_Get_RepeatABMode
+0x2c538	3356	ok	BpDiscPlayer::VCD_Get_RepeatMode
+0x2c600	3393	ok	BpDiscPlayer::VCD_Get_DiscElapsedTime
+0x2c6c8	3430	ok	BpDiscPlayer::VCD_Get_DiscTotalTime
+0x2c790	3467	ok	BpDiscPlayer::VCD_Get_CurrentTrkTotalTime
+0x2c858	3504	ok	BpDiscPlayer::VCD_Get_CurrentTrkElapsedTime
+0x2c920	3541	ok	BpDiscPlayer::VCD_Get_CurrentTrklNum
+0x2c9e8	3578	ok	BpDiscPlayer::VCD_Get_TotalTrkNum
+0x2cab0	3615	ok	BpDiscPlayer::VCD_DiscEject
+0x2cb40	3642	ok	BpDiscPlayer::VCD_DiscInsert
+0x2cbd0	3669	ok	BpDiscPlayer::VCD_Finalize
+0x2cc60	3696	ok	BpDiscPlayer::CDDA_Get_AudioCodec
+0x2cd28	3732	ok	BpDiscPlayer::CDDA_RipCancel_DevRemove
+0x2cdb8	3759	ok	BpDiscPlayer::CDDA_Rip_GetRipSpeed
+0x2ce54	3788	ok	BpDiscPlayer::CDDA_GetRipProgress
+0x2cf00	3820	ok	BpDiscPlayer::CDDA_IsRipActive
+0x2cf90	3847	ok	BpDiscPlayer::CDDA_RipCancel
+0x2d020	3874	ok	BpDiscPlayer::CDDA_IsMarkPlayState
+0x2d0b0	3901	ok	BpDiscPlayer::CDDA_MarkPlay
+0x2d140	3928	ok	BpDiscPlayer::CDDA_ResetChkBxList
+0x2d1d0	3955	ok	BpDiscPlayer::CDDA_IsChkBxListEmpty
+0x2d260	3982	ok	BpDiscPlayer::CDDA_IsTextInfoExist
+0x2d328	4019	ok	BpDiscPlayer::CDDA_Get_Serial
+0x2d3f0	4056	ok	BpDiscPlayer::CDDA_Get_Version
+0x2d4b8	4093	ok	BpDiscPlayer::CDDA_Get_PlaybackMode
+0x2d580	4130	ok	BpDiscPlayer::CDDA_Get_PlaybackStatus
+0x2d648	4167	ok	BpDiscPlayer::CDDA_Get_PlaybackSpeed
+0x2d710	4203	ok	BpDiscPlayer::CDDA_Get_RepeatABMode
+0x2d7d8	4240	ok	BpDiscPlayer::CDDA_Get_RepeatMode
+0x2d8a0	4277	ok	BpDiscPlayer::CDDA_Get_DiscElapsedTime
+0x2d968	4314	ok	BpDiscPlayer::CDDA_Get_DiscTotalTime
+0x2da30	4351	ok	BpDiscPlayer::CDDA_Get_CurrentTrkElapsedTime
+0x2daf8	4388	ok	BpDiscPlayer::CDDA_Get_CurrentTrklNum
+0x2dbc0	4425	ok	BpDiscPlayer::CDDA_Get_LastTrklNum
+0x2dc88	4462	ok	BpDiscPlayer::CDDA_Get_TotalTrkNum
+0x2dd50	4499	ok	BpDiscPlayer::CDDA_CDG_Drv_Init
+0x2dde0	4526	ok	BpDiscPlayer::CDDA_DiscEject
+0x2de70	4553	ok	BpDiscPlayer::CDDA_DiscInsert
+0x2df00	4580	ok	BpDiscPlayer::CDDA_Finalize
+0x2df90	4607	ok	BpDiscPlayer::DVD_GetTVFormat
+0x2e05c	4644	ok	BpDiscPlayer::DVD_GetShuffleOnOff
+0x2e124	4681	ok	BpDiscPlayer::DVD_ResolutionNeedRsume
+0x2e1b4	4708	ok	BpDiscPlayer::DVD_IsDiscEjectActive
+0x2e244	4735	ok	BpDiscPlayer::DVD_GetCurPlayBackBitRateKbps
+0x2e30c	4772	ok	BpDiscPlayer::DVD_Get_CurAudioChannel
+0x2e3d4	4809	ok	BpDiscPlayer::DVD_Get_TotalAudioChannel
+0x2e49c	4847	ok	BpDiscPlayer::DVD_Get_Serial
+0x2e564	4884	ok	BpDiscPlayer::DVD_Get_Version
+0x2e62c	4921	ok	BpDiscPlayer::DVD_Get_MenuStatus
+0x2e6f4	4958	ok	BpDiscPlayer::DVD_Get_HighLightStatus
+0x2e7bc	4995	ok	BpDiscPlayer::DVD_Get_PlayerParentalLevel
+0x2e884	5032	ok	BpDiscPlayer::DVD_Get_CurrentTitlePlaybackType
+0x2e94c	5070	ok	BpDiscPlayer::DVD_Get_Bitrate
+0x2ea14	5107	ok	BpDiscPlayer::DVD_Get_PlaybackStatus
+0x2eadc	5144	ok	BpDiscPlayer::DVD_Get_PlaybackSpeed
+0x2eba4	5181	ok	BpDiscPlayer::DVD_Get_RepeatABMode
+0x2ec6c	5218	ok	BpDiscPlayer::DVD_Get_RepeatMode
+0x2ed34	5255	ok	BpDiscPlayer::DVD_Get_CurrentMenuDescriptionLanguageNum
+0x2edfc	5293	ok	BpDiscPlayer::DVD_Get_MenuLanguageTotalNum
+0x2eec4	5331	ok	BpDiscPlayer::DVD_Get_SubpictureOnOffFlag
+0x2ef8c	5368	ok	BpDiscPlayer::DVD_Get_CurrentSubpictureStreamNum
+0x2f054	5406	ok	BpDiscPlayer::DVD_Get_SubpictureStreamTotalNum
+0x2f11c	5445	ok	BpDiscPlayer::DVD_Get_CurrentAudioStreamNum
+0x2f1f8	5485	ok	BpDiscPlayer::DVD_Get_AudioStreamTotalNum
+0x2f2c0	5523	ok	BpDiscPlayer::DVD_Get_CurrentAngleNum
+0x2f388	5560	ok	BpDiscPlayer::DVD_Get_AngleTotalNum
+0x2f450	5597	ok	BpDiscPlayer::DVD_Get_CurrentChapterElapsedTime
+0x2f518	5636	ok	BpDiscPlayer::DVD_Get_CurrentTitleElapsedTime
+0x2f5e0	5674	ok	BpDiscPlayer::DVD_Get_CurrentTitleTotalTime
+0x2f6a8	5711	ok	BpDiscPlayer::DVD_Get_CurrentChapterNum
+0x2f770	5748	ok	BpDiscPlayer::DVD_Get_CurrentTitleNum
+0x2f838	5785	ok	BpDiscPlayer::DVD_Get_TitleTotalNum
+0x2f900	5822	ok	BpDiscPlayer::DVD_DiscEject
+0x2f990	5849	ok	BpDiscPlayer::DVD_DiscInsert
+0x2fa20	5876	ok	BpDiscPlayer::DVD_Finalize
+0x2fab0	5903	ok	BpDiscPlayer::DVD_LoadVMGStruct
+0x2fb40	5930	ok	BpDiscPlayer::DI_GetDiscInsideFlg
+0x2fc08	5967	ok	BpDiscPlayer::DI_GetDiscState
+0x2fcd0	6004	ok	BpDiscPlayer::DI_GetDiHandle
+0x2fd98	6041	ok	BpDiscPlayer::DI_GetDiscType
+0x2fe60	6078	ok	BpDiscPlayer::DI_DiscStartUp
+0x2fef0	6105	ok	BpDiscPlayer::DI_GetCurSupportDiscType
+0x2ffb8	6142	ok	BpDiscPlayer::DI_DiscStop
+0x30048	6169	ok	BpDiscPlayer::DI_ReSetCPSInfo
+0x300d8	6196	ok	BpDiscPlayer::DI_SetCPSInfo
+0x30168	6222	ok	BpDiscPlayer::DI_Finalize
+0x301f8	6248	ok	BpDiscPlayer::DI_Close
+0x30288	6274	ok	BpDiscPlayer::DI_DiscResume
+0x30318	6300	ok	BpDiscPlayer::DI_DiscStandBy
+0x303a8	6326	ok	BpDiscPlayer::DI_TrayIn
+0x30438	6352	ok	BpDiscPlayer::DI_TrayOut
+0x304c8	6378	ok	BpDiscPlayer::DI_Initialize
+0x30558	6404	ok	BpDiscPlayer::DVDVR_Set_VideoDisplayMode
+0x305f4	6432	ok	BpDiscPlayer::DVDVR_Set_VideoAspectRatio
+0x30690	6460	ok	BpDiscPlayer::DVDVR_Get_TitleTXTInfo
+0x3077c	6501	ok	BpDiscPlayer::DVDVR_Get_TitleDuration
+0x3085c	6539	ok	BpDiscPlayer::DVDVR_Get_ChapterTotalNum
+0x3093c	6577	ok	BpDiscPlayer::DVDVR_Get_TitleTotalNum
+0x30a14	6615	ok	BpDiscPlayer::DVDVR_CMD
+0x30ac8	6645	ok	BpDiscPlayer::VCD_Set_RandMode
+0x30b64	6673	ok	BpDiscPlayer::VCD_CMD
+0x30c0c	6702	ok	BpDiscPlayer::CDDA_Rip_SetRipSpeed
+0x30ca8	6730	ok	BpDiscPlayer::CDDA_IsTrackIsInChkBxList
+0x30d44	6758	ok	BpDiscPlayer::CDDA_RemoveTrackFromChkBxList
+0x30de0	6786	ok	BpDiscPlayer::CDDA_AddTrack2ChkBxList
+0x30e7c	6814	ok	BpDiscPlayer::CDDA_Set_PlaybackMode
+0x30f18	6842	ok	BpDiscPlayer::CDDA_Get_TrkTotalTime
+0x30ff0	6881	ok	BpDiscPlayer::CDDA_CMD
+0x31098	6910	ok	BpDiscPlayer::DVD_SetShuffleOnOff
+0x31134	6938	ok	BpDiscPlayer::DVD_ForceCMD
+0x311d0	6966	ok	BpDiscPlayer::DVD_Set_UOPForcePermittedFlag
+0x3126c	6994	ok	BpDiscPlayer::DVD_SetValue_InChangePML
+0x31308	7022	ok	BpDiscPlayer::DVD_Set_PlayerRegionCode
+0x313a4	7050	ok	BpDiscPlayer::DVD_Set_InitialLanguageCodeExtForSubPicture
+0x31440	7078	ok	BpDiscPlayer::DVD_Set_InitialLanguageCodeForSubPicture
+0x314dc	7106	ok	BpDiscPlayer::DVD_Set_InitialLanguageCodeExtForAudio
+0x31578	7134	ok	BpDiscPlayer::DVD_Set_InitialLanguageCodeForAudio
+0x31614	7162	ok	BpDiscPlayer::DVD_Set_PlayerConfigForAudio
+0x316b0	7190	ok	BpDiscPlayer::DVD_Set_VideoDisplayMode
+0x3174c	7218	ok	BpDiscPlayer::DVD_Set_VideoAspectRatio
+0x317e8	7246	ok	BpDiscPlayer::DVD_Set_ParentalLevel
+0x31884	7274	ok	BpDiscPlayer::DVD_Set_CountryCode
+0x31920	7302	ok	BpDiscPlayer::DVD_Set_PlayAudioMixingModeForKaraoke
+0x319bc	7330	ok	BpDiscPlayer::DVD_Set_MenuDescriptionLanguageCode
+0x31a58	7358	ok	BpDiscPlayer::DVD_Set_SubpictureOnOffFlag
+0x31af4	7386	ok	BpDiscPlayer::DVD_Get_ChapterTotalTimeInCurrentTitle
+0x31bcc	7425	ok	BpDiscPlayer::DVD_Get_ChapterTotalNum
+0x31ca4	7464	ok	BpDiscPlayer::DVD_GetCmdPermission
+0x31d7c	7503	ok	BpDiscPlayer::DVD_Cmd
+0x31e30	7533	ok	BpDiscPlayer::DI_SetCurSupportDiscType
+0x31ecc	7561	ok	BpDiscPlayer::DI_ChangeServoSpeed
+0x31f68	7589	ok	BpDiscPlayer::DI_Open
+0x32044	7629	ok	BpDiscPlayer::unregisterDPCallback
+0x320ec	7658	ok	BpDiscPlayer::registerDPCallback
+0x32194	7687	ok	BpDiscPlayer::DVDVR_ResetRootDirectory
+0x32294	7733	ok	BpDiscPlayer::DVDVR_Resume
+0x32360	7769	ok	BpDiscPlayer::DVDVR_Initialize
+0x3242c	7805	ok	BpDiscPlayer::VCD_PowerOffResume
+0x324f8	7841	ok	BpDiscPlayer::VCD_ResetRootDirectory
+0x325f8	7887	ok	BpDiscPlayer::VCD_Initialize
+0x326c4	7923	ok	BpDiscPlayer::CDDA_ResetRootDirectory
+0x327c4	7969	ok	BpDiscPlayer::CDDA_StartRipping
+0x32890	8004	ok	BpDiscPlayer::CDDA_PowerOffResume
+0x3295c	8040	ok	BpDiscPlayer::CDDA_Initialize
+0x32a28	8076	ok	BpDiscPlayer::DVD_SetTouchCoordinate
+0x32ac8	8108	ok	BpDiscPlayer::DVD_ResetRootDirectory
+0x32bc8	8154	ok	BpDiscPlayer::DVD_PowerOffResume
+0x32c94	8190	ok	BpDiscPlayer::DVD_Initialize
+0x32d74	8228	ok	BpDiscPlayer::DVDVR_GetCurPlayBackDiscType
+0x32e40	8264	ok	BpDiscPlayer::DVDVR_GetCurPlayBackVideoCodec
+0x32f0c	8300	ok	BpDiscPlayer::DVDVR_GetCurPlayBackVideoAttribute
+0x32ffc	8343	ok	BpDiscPlayer::DVDVR_GetResumeInfo
+0x330c8	8379	ok	BpDiscPlayer::DVDVR_Get_AudioStreamAttribute
+0x331a0	8417	ok	BpDiscPlayer::DVDVR_Get_VideoStreamAttribute
+0x3326c	8453	ok	BpDiscPlayer::DVDVR_Get_TitleRecordDate
+0x33350	8491	ok	BpDiscPlayer::VCD_GetCurPlayBackVideoAttribute
+0x33440	8534	ok	BpDiscPlayer::VCD_Get_PowerOffResumeInfo
+0x3350c	8570	ok	BpDiscPlayer::CDDA_GetTrkTextInfo
+0x3361c	8616	ok	BpDiscPlayer::CDDA_Get_PowerOffResumeInfo
+0x336e8	8652	ok	BpDiscPlayer::DVD_GetCurPlayBackDiscType
+0x337b4	8688	ok	BpDiscPlayer::DVD_GetCurPlayBackVideoCodec
+0x33880	8724	ok	BpDiscPlayer::DVD_GetCurPlayBackVideoAttribute
+0x33970	8767	ok	BpDiscPlayer::DVD_Get_PowerOffResumeInfo
+0x33a3c	8803	ok	BpDiscPlayer::DVD_Get_MenuLanguageAttribute
+0x33b14	8842	ok	BpDiscPlayer::DVD_Get_SubpictureStreamAttribute
+0x33bec	8881	ok	BpDiscPlayer::DVD_Get_AudioStreamAttribute
+0x33cc4	8920	ok	BpDiscPlayer::DVD_Get_VideoStreamAttribute
+0x33d90	8958	ok	BpDiscPlayer::DI_Servo_GetVersion
+0x33e58	8993	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::queryLocalInterface
+0x33eb0	9027	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::queryLocalInterface
+0x33eb8	9036	ok	spdiscplayer::IDiscPlayer::IDiscPlayer
+0x33ed4	9051	ok	spdiscplayer::IDiscPlayer::IDiscPlayer
+0x33f54	9060	ok	spdiscplayer::IDiscPlayer::~IDiscPlayer
+0x33fd4	9073	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::~BpInterface
+0x33fdc	9090	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::~BpInterface
+0x33fe4	9103	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::~BpInterface
+0x33ff4	9112	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::~BpInterface
+0x33ffa	9121	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::~BpInterface
+0x3400e	9131	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::~BpInterface
+0x3401e	9140	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::~BpInterface
+0x34024	9149	ok	spdiscplayer::IDiscPlayer::~IDiscPlayer
+0x3402c	9158	ok	spdiscplayer::IDiscPlayer::~IDiscPlayer
+0x3403e	9165	ok	spdiscplayer::IDiscPlayer::~IDiscPlayer
+0x34052	9173	ok	spdiscplayer::IDiscPlayer::~IDiscPlayer
+0x34064	9180	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::BpInterface
+0x340a4	9198	ok	BpDiscPlayer::BpDiscPlayer
+0x340f8	9210	ok	BpDiscPlayer::BpDiscPlayer
+0x34118	9226	ok	android::BpInterface<spdiscplayer::IDiscPlayer>::BpInterface
+0x3416c	9237	ok	android::sp<android::IBinder>::~sp
+0x34188	9249	ok	BpDiscPlayer::establishCallback
+0x34240	9280	ok	spdiscplayer::IDiscPlayer::asInterface
+0x34308	9315	ok	android::sp<spdiscplayer::IDiscPlayerCallback>::~sp
+0x34324	9328	ok	spdiscplayer::BnDiscPlayer::onTransact
+0x3718c	11681	ok	spdiscplayer::BnDiscPlayer::onTransact
+0x37200	11690	ok	BpDiscPlayer::~BpDiscPlayer
+0x37208	11702	ok	BpDiscPlayer::~BpDiscPlayer
+0x3720e	11709	ok	BpDiscPlayer::~BpDiscPlayer
+0x3721e	11716	ok	BpDiscPlayer::~BpDiscPlayer
+0x37232	11724	ok	BpDiscPlayer::~BpDiscPlayer
+0x37238	11731	ok	BpDiscPlayer::~BpDiscPlayer
+0x37248	11738	ok	BpDiscPlayer::~BpDiscPlayer
+0x37250	11753	ok	spdiscplayer::DiscPlayer::DI_GetDiscType
+0x3725a	11760	ok	android::sp<spdiscplayer::DiscPlayer>::~sp
+0x37274	11773	ok	spdiscplayer::DiscPlayer::DI_Initialize
+0x37278	11780	ok	spdiscplayer::DiscPlayer::DI_Open
+0x37282	11788	ok	spdiscplayer::DiscPlayer::CDDA_CMD
+0x3728a	11795	ok	spdiscplayer::DiscPlayer::VCD_CMD
+0x37292	11802	ok	spdiscplayer::DiscPlayer::DVD_Cmd
+0x3729c	11810	ok	spdiscplayer::DiscPlayer::DI_Finalize
+0x372a4	11818	ok	spdiscplayer::DiscPlayer::DI_Servo_GetVersion
+0x372b0	11825	ok	spdiscplayer::DiscPlayer::DI_GetCurSupportDiscType
+0x372b6	11832	ok	spdiscplayer::DiscPlayer::DI_SetCurSupportDiscType
+0x372bc	11839	ok	spdiscplayer::DiscPlayer::DI_DiscStartUp
+0x372c0	11846	ok	spdiscplayer::DiscPlayer::DI_GetDiHandle
+0x372c6	11853	ok	spdiscplayer::DiscPlayer::DI_GetDiscState
+0x372cc	11860	ok	spdiscplayer::DiscPlayer::DI_GetDiscInsideFlg
+0x372d2	11867	ok	spdiscplayer::DiscPlayer::DVD_LoadVMGStruct
+0x372d6	11874	ok	spdiscplayer::DiscPlayer::DVD_DiscInsert
+0x372da	11881	ok	spdiscplayer::DiscPlayer::DVD_DiscEject
+0x372de	11888	ok	spdiscplayer::DiscPlayer::DVD_GetCmdPermission
+0x372e6	11896	ok	spdiscplayer::DiscPlayer::DVD_Get_TitleTotalNum
+0x372ec	11903	ok	spdiscplayer::DiscPlayer::DVD_Get_CurrentTitleNum
+0x372f2	11910	ok	spdiscplayer::DiscPlayer::DVD_Get_ChapterTotalNum
+0x372fa	11918	ok	spdiscplayer::DiscPlayer::DVD_Get_CurrentChapterNum
+0x37300	11925	ok	spdiscplayer::DiscPlayer::DVD_Get_CurrentTitleTotalTime
+0x37306	11933	ok	spdiscplayer::DiscPlayer::DVD_Get_CurrentTitleElapsedTime
+0x3730c	11941	ok	spdiscplayer::DiscPlayer::DVD_Get_ChapterTotalTimeInCurrentTitle
+0x37314	11950	ok	spdiscplayer::DiscPlayer::DVD_Get_CurrentChapterElapsedTime
+0x3731a	11958	ok	spdiscplayer::DiscPlayer::DVD_Get_AngleTotalNum
+0x37320	11965	ok	spdiscplayer::DiscPlayer::DVD_Get_CurrentAngleNum
+0x37326	11972	ok	spdiscplayer::DiscPlayer::DVD_Get_VideoStreamAttribute
+0x3732c	11981	ok	spdiscplayer::DiscPlayer::DVD_Get_AudioStreamTotalNum
+0x37332	11989	ok	spdiscplayer::DiscPlayer::DVD_Get_CurrentAudioStreamNum
+0x3733a	11998	ok	spdiscplayer::DiscPlayer::DVD_Get_AudioStreamAttribute
+0x37342	12007	ok	spdiscplayer::DiscPlayer::DVD_Get_SubpictureStreamTotalNum
+0x37348	12015	ok	spdiscplayer::DiscPlayer::DVD_Get_CurrentSubpictureStreamNum
+0x3734e	12023	ok	spdiscplayer::DiscPlayer::DVD_Get_SubpictureStreamAttribute
+0x37356	12032	ok	spdiscplayer::DiscPlayer::DVD_Get_SubpictureOnOffFlag
+0x3735c	12040	ok	spdiscplayer::DiscPlayer::DVD_Set_SubpictureOnOffFlag
+0x37362	12048	ok	spdiscplayer::DiscPlayer::DVD_Get_MenuLanguageTotalNum
+0x37368	12056	ok	spdiscplayer::DiscPlayer::DVD_Get_CurrentMenuDescriptionLanguageNum
+0x3736e	12064	ok	spdiscplayer::DiscPlayer::DVD_Get_MenuLanguageAttribute
+0x37376	12073	ok	spdiscplayer::DiscPlayer::DVD_Get_RepeatMode
+0x3737c	12080	ok	spdiscplayer::DiscPlayer::DVD_Get_RepeatABMode
+0x37382	12087	ok	spdiscplayer::DiscPlayer::DVD_Get_PlaybackSpeed
+0x37388	12094	ok	spdiscplayer::DiscPlayer::DVD_Get_PlaybackStatus
+0x3738e	12101	ok	spdiscplayer::DiscPlayer::DVD_Get_Bitrate
+0x37394	12108	ok	spdiscplayer::DiscPlayer::DVD_Get_CurrentTitlePlaybackType
+0x3739a	12116	ok	spdiscplayer::DiscPlayer::DVD_Get_PlayerParentalLevel
+0x373a0	12124	ok	spdiscplayer::DiscPlayer::DVD_Get_HighLightStatus
+0x373a6	12131	ok	spdiscplayer::DiscPlayer::DVD_Get_MenuStatus
+0x373ac	12138	ok	spdiscplayer::DiscPlayer::DVD_Get_Version
+0x373b8	12145	ok	spdiscplayer::DiscPlayer::DVD_Get_Serial
+0x373c4	12152	ok	spdiscplayer::DiscPlayer::DVD_Get_TotalAudioChannel
+0x373ca	12159	ok	spdiscplayer::DiscPlayer::DVD_Get_CurAudioChannel
+0x373d0	12166	ok	spdiscplayer::DiscPlayer::DVD_GetCurPlayBackVideoAttribute
+0x373da	12175	ok	spdiscplayer::DiscPlayer::DVD_GetCurPlayBackBitRateKbps
+0x373e0	12183	ok	spdiscplayer::DiscPlayer::DVD_GetCurPlayBackVideoCodec
+0x373e6	12191	ok	spdiscplayer::DiscPlayer::DVD_GetCurPlayBackDiscType
+0x373ec	12199	ok	spdiscplayer::DiscPlayer::DVD_Set_MenuDescriptionLanguageCode
+0x373f2	12207	ok	spdiscplayer::DiscPlayer::DVD_Set_PlayAudioMixingModeForKaraoke
+0x373f8	12215	ok	spdiscplayer::DiscPlayer::DVD_Set_CountryCode
+0x373fe	12222	ok	spdiscplayer::DiscPlayer::DVD_Set_ParentalLevel
+0x37404	12229	ok	spdiscplayer::DiscPlayer::DVD_Set_VideoAspectRatio
+0x3740a	12236	ok	spdiscplayer::DiscPlayer::DVD_Set_VideoDisplayMode
+0x37410	12243	ok	spdiscplayer::DiscPlayer::DVD_Set_PlayerConfigForAudio
+0x37416	12251	ok	spdiscplayer::DiscPlayer::DVD_Set_InitialLanguageCodeForAudio
+0x3741c	12259	ok	spdiscplayer::DiscPlayer::DVD_Set_InitialLanguageCodeExtForAudio
+0x37422	12267	ok	spdiscplayer::DiscPlayer::DVD_Set_InitialLanguageCodeForSubPicture
+0x37428	12275	ok	spdiscplayer::DiscPlayer::DVD_Set_InitialLanguageCodeExtForSubPicture
+0x3742e	12284	ok	spdiscplayer::DiscPlayer::DVD_Set_PlayerRegionCode
+0x37434	12291	ok	spdiscplayer::DiscPlayer::DVD_SetValue_InChangePML
+0x3743a	12298	ok	spdiscplayer::DiscPlayer::DVD_ResetRootDirectory
+0x37440	12305	ok	spdiscplayer::DiscPlayer::DVD_IsDiscEjectActive
+0x37444	12312	ok	spdiscplayer::DiscPlayer::DVD_ResolutionNeedRsume
+0x37448	12319	ok	spdiscplayer::DiscPlayer::DVD_SetTouchCoordinate
+0x3745a	12327	ok	spdiscplayer::DiscPlayer::DVD_Set_UOPForcePermittedFlag
+0x37460	12335	ok	spdiscplayer::DiscPlayer::DVD_SetShuffleOnOff
+0x37466	12342	ok	spdiscplayer::DiscPlayer::DVD_GetShuffleOnOff
+0x3746c	12349	ok	spdiscplayer::DiscPlayer::DVD_GetTVFormat
+0x37472	12356	ok	spdiscplayer::DiscPlayer::CDDA_DiscEject
+0x37476	12363	ok	spdiscplayer::DiscPlayer::CDDA_CDG_Drv_Init
+0x3747a	12370	ok	spdiscplayer::DiscPlayer::CDDA_Get_TotalTrkNum
+0x37480	12377	ok	spdiscplayer::DiscPlayer::CDDA_Get_LastTrklNum
+0x37486	12384	ok	spdiscplayer::DiscPlayer::CDDA_Get_CurrentTrklNum
+0x3748c	12391	ok	spdiscplayer::DiscPlayer::CDDA_Get_CurrentTrkElapsedTime
+0x37492	12399	ok	spdiscplayer::DiscPlayer::CDDA_Get_TrkTotalTime
+0x3749a	12407	ok	spdiscplayer::DiscPlayer::CDDA_Get_DiscTotalTime
+0x374a0	12414	ok	spdiscplayer::DiscPlayer::CDDA_Get_DiscElapsedTime
+0x374a6	12421	ok	spdiscplayer::DiscPlayer::CDDA_Get_RepeatMode
+0x374ac	12428	ok	spdiscplayer::DiscPlayer::CDDA_Get_RepeatABMode
+0x374b2	12435	ok	spdiscplayer::DiscPlayer::CDDA_Get_PlaybackSpeed
+0x374b8	12442	ok	spdiscplayer::DiscPlayer::CDDA_Get_PlaybackStatus
+0x374be	12449	ok	spdiscplayer::DiscPlayer::CDDA_Set_PlaybackMode
+0x374c4	12456	ok	spdiscplayer::DiscPlayer::CDDA_Get_PlaybackMode
+0x374ca	12463	ok	spdiscplayer::DiscPlayer::CDDA_Get_Version
+0x374d6	12470	ok	spdiscplayer::DiscPlayer::CDDA_Get_Serial
+0x374e2	12477	ok	spdiscplayer::DiscPlayer::CDDA_GetTrkTextInfo
+0x374fa	12486	ok	spdiscplayer::DiscPlayer::CDDA_IsTextInfoExist
+0x37500	12493	ok	spdiscplayer::DiscPlayer::CDDA_AddTrack2ChkBxList
+0x37506	12500	ok	spdiscplayer::DiscPlayer::CDDA_RemoveTrackFromChkBxList
+0x3750c	12508	ok	spdiscplayer::DiscPlayer::CDDA_IsTrackIsInChkBxList
+0x37512	12515	ok	spdiscplayer::DiscPlayer::CDDA_IsChkBxListEmpty
+0x37516	12522	ok	spdiscplayer::DiscPlayer::CDDA_ResetChkBxList
+0x3751a	12529	ok	spdiscplayer::DiscPlayer::CDDA_MarkPlay
+0x3751e	12536	ok	spdiscplayer::DiscPlayer::CDDA_IsMarkPlayState
+0x37522	12543	ok	spdiscplayer::DiscPlayer::CDDA_StartRipping
+0x37528	12551	ok	spdiscplayer::DiscPlayer::CDDA_RipCancel
+0x3752c	12558	ok	spdiscplayer::DiscPlayer::CDDA_IsRipActive
+0x37530	12565	ok	spdiscplayer::DiscPlayer::CDDA_GetRipProgress
+0x37538	12573	ok	spdiscplayer::DiscPlayer::CDDA_Rip_GetRipSpeed
+0x3753e	12581	ok	spdiscplayer::DiscPlayer::CDDA_Rip_SetRipSpeed
+0x37544	12589	ok	spdiscplayer::DiscPlayer::CDDA_RipCancel_DevRemove
+0x37548	12596	ok	spdiscplayer::DiscPlayer::CDDA_ResetRootDirectory
+0x3754e	12603	ok	spdiscplayer::DiscPlayer::CDDA_Get_AudioCodec
+0x37554	12610	ok	spdiscplayer::DiscPlayer::VCD_DiscEject
+0x37558	12617	ok	spdiscplayer::DiscPlayer::VCD_ResetRootDirectory
+0x3755e	12624	ok	spdiscplayer::DiscPlayer::VCD_Get_TotalTrkNum
+0x37564	12631	ok	spdiscplayer::DiscPlayer::VCD_Get_CurrentTrklNum
+0x3756a	12638	ok	spdiscplayer::DiscPlayer::VCD_Get_CurrentTrkElapsedTime
+0x37570	12646	ok	spdiscplayer::DiscPlayer::VCD_Get_CurrentTrkTotalTime
+0x37576	12654	ok	spdiscplayer::DiscPlayer::VCD_Get_DiscTotalTime
+0x3757c	12661	ok	spdiscplayer::DiscPlayer::VCD_Get_DiscElapsedTime
+0x37582	12668	ok	spdiscplayer::DiscPlayer::VCD_Get_RepeatMode
+0x37588	12675	ok	spdiscplayer::DiscPlayer::VCD_Get_RepeatABMode
+0x3758e	12682	ok	spdiscplayer::DiscPlayer::VCD_Get_AudioChannel
+0x37594	12689	ok	spdiscplayer::DiscPlayer::VCD_Get_PlaybackSpeed
+0x3759a	12696	ok	spdiscplayer::DiscPlayer::VCD_Get_PlaybackStatus
+0x375a0	12703	ok	spdiscplayer::DiscPlayer::VCD_Get_Version
+0x375ac	12710	ok	spdiscplayer::DiscPlayer::VCD_Get_Serial
+0x375b8	12717	ok	spdiscplayer::DiscPlayer::VCD_Get_DiscType
+0x375be	12724	ok	spdiscplayer::DiscPlayer::VCD_GetCurPlayBackVideoAttribute
+0x375c8	12733	ok	spdiscplayer::DiscPlayer::VCD_GetCurPlayBackVideoCodec
+0x375ce	12741	ok	spdiscplayer::DiscPlayer::VCD_GetCurPlayBackBitRateKbps
+0x375d4	12749	ok	spdiscplayer::DiscPlayer::VCD_Get_RandMode
+0x375da	12756	ok	spdiscplayer::DiscPlayer::VCD_Set_RandMode
+0x375e0	12763	ok	spdiscplayer::DiscPlayer::VCD_Get_AudioLanguage
+0x375e6	12770	ok	spdiscplayer::DiscPlayer::VCD_Get_AudioTotalLanguage
+0x375ec	12777	ok	spdiscplayer::DiscPlayer::VCD_Get_AudioTotalChannel
+0x375f2	12784	ok	spdiscplayer::DiscPlayer::VCD_Get_OgtCurrentNum
+0x375f8	12791	ok	spdiscplayer::DiscPlayer::VCD_Get_OgtTotalNum
+0x375fe	12798	ok	spdiscplayer::DiscPlayer::VCD_IS_PBCMode
+0x37604	12805	ok	spdiscplayer::DiscPlayer::VCD_Get_ListHeader
+0x3760a	12812	ok	spdiscplayer::DiscPlayer::VCD_Get_Menu_Status
+0x37610	12819	ok	spdiscplayer::DiscPlayer::VCD_IsDiscEjectActive
+0x37614	12826	ok	spdiscplayer::DiscPlayer::DVDVR_Finalize
+0x37618	12833	ok	spdiscplayer::DiscPlayer::DVDVR_DiscInsert
+0x3761c	12840	ok	spdiscplayer::DiscPlayer::DVDVR_DiscEject
+0x37620	12847	ok	spdiscplayer::DiscPlayer::DVDVR_CMD
+0x3762a	12855	ok	spdiscplayer::DiscPlayer::DVDVR_Get_TitleTotalNum
+0x37632	12863	ok	spdiscplayer::DiscPlayer::DVDVR_Get_CurrentTitleNum
+0x37638	12870	ok	spdiscplayer::DiscPlayer::DVDVR_Get_ChapterTotalNum
+0x37642	12879	ok	spdiscplayer::DiscPlayer::DVDVR_Get_CurrentChapterNum
+0x37648	12887	ok	spdiscplayer::DiscPlayer::DVDVR_Get_CurrentTitleTotalTime
+0x3764e	12895	ok	spdiscplayer::DiscPlayer::DVDVR_Get_CurrentTitleElapsedTime
+0x37654	12903	ok	spdiscplayer::DiscPlayer::DVDVR_Get_CurrentChapterTotalTimeInCurrentTitle
+0x3765a	12912	ok	spdiscplayer::DiscPlayer::DVDVR_Get_CurrentChapterElapsedTime
+0x37660	12920	ok	spdiscplayer::DiscPlayer::DVDVR_Get_TitleDuration
+0x3766a	12929	ok	spdiscplayer::DiscPlayer::DVDVR_Get_TitleTXTInfo
+0x37678	12938	ok	spdiscplayer::DiscPlayer::DVDVR_Get_TitleRecordDate
+0x37682	12947	ok	spdiscplayer::DiscPlayer::DVDVR_Get_VideoStreamAttribute
+0x37688	12956	ok	spdiscplayer::DiscPlayer::DVDVR_Get_AudioStreamTotalNum
+0x3768e	12964	ok	spdiscplayer::DiscPlayer::DVDVR_Get_CurrentAudioStreamNum
+0x37694	12972	ok	spdiscplayer::DiscPlayer::DVDVR_Get_AudioStreamAttribute
+0x3769c	12981	ok	spdiscplayer::DiscPlayer::DVDVR_Get_RepeatMode
+0x376a2	12988	ok	spdiscplayer::DiscPlayer::DVDVR_Get_RepeatABMode
+0x376a8	12995	ok	spdiscplayer::DiscPlayer::DVDVR_Get_PlaybackSpeed
+0x376ae	13002	ok	spdiscplayer::DiscPlayer::DVDVR_Get_PlaybackStatus
+0x376b4	13009	ok	spdiscplayer::DiscPlayer::DVDVR_Get_Bitrate
+0x376ba	13016	ok	spdiscplayer::DiscPlayer::DVDVR_Get_PGCMode
+0x376c0	13023	ok	spdiscplayer::DiscPlayer::DVDVR_Set_VideoAspectRatio
+0x376c6	13031	ok	spdiscplayer::DiscPlayer::DVDVR_Set_VideoDisplayMode
+0x376cc	13039	ok	spdiscplayer::DiscPlayer::DVDVR_GetResumeInfo
+0x376d2	13047	ok	spdiscplayer::DiscPlayer::DVDVR_GetCurPlayBackVideoAttribute
+0x376dc	13056	ok	spdiscplayer::DiscPlayer::DVDVR_GetCurPlayBackVideoCodec
+0x376e2	13064	ok	spdiscplayer::DiscPlayer::DVDVR_GetCurPlayBackBitRateKbps
+0x376e8	13072	ok	spdiscplayer::DiscPlayer::DVDVR_GetCurPlayBackDiscType
+0x376ee	13080	ok	spdiscplayer::DiscPlayer::DVDVR_Resume
+0x376f4	13088	ok	spdiscplayer::DiscPlayer::DVDVR_ResetRootDirectory
+0x376fa	13095	ok	spdiscplayer::DiscPlayer::DVDVR_IsDiscEjectActive
+0x37700	13102	ok	spdiscplayer::DiscPlayer::DI_TrayIn
+0x37740	13117	ok	spdiscplayer::DiscPlayer::DI_DiscStandBy
+0x37780	13132	ok	spdiscplayer::DiscPlayer::DI_DiscResume
+0x377c0	13147	ok	spdiscplayer::DiscPlayer::DI_Close
+0x37800	13165	ok	spdiscplayer::DiscPlayer::DI_SetCPSInfo
+0x37840	13180	ok	spdiscplayer::DiscPlayer::DI_ReSetCPSInfo
+0x37880	13195	ok	spdiscplayer::DiscPlayer::DI_DiscStop
+0x378c0	13210	ok	spdiscplayer::DiscPlayer::DI_ChangeServoSpeed
+0x37900	13225	ok	spdiscplayer::DiscPlayer::DVD_Initialize
+0x37918	13240	ok	FUN_00037918
+0x37930	13248	ok	spdiscplayer::DiscPlayer::DVD_Finalize
+0x37948	13262	ok	spdiscplayer::DiscPlayer::DVD_ForceCMD
+0x379d4	13299	ok	spdiscplayer::DiscPlayer::CDDA_Initialize
+0x379ec	13313	ok	spdiscplayer::DiscPlayer::CDDA_Finalize
+0x37a04	13327	ok	spdiscplayer::DiscPlayer::VCD_Initialize
+0x37a1c	13341	ok	spdiscplayer::DiscPlayer::VCD_Finalize
+0x37a34	13355	ok	spdiscplayer::DiscPlayer::DVDVR_Initialize
+0x37a4c	13370	ok	spdiscplayer::DiscPlayer::establishCallback
+0x37b3c	13392	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x37b44	13409	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x37b4c	13422	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x37b5c	13431	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x37b62	13440	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x37b76	13450	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x37b86	13459	ok	android::BnInterface<spdiscplayer::IDiscPlayer>::~BnInterface
+0x37be8	13468	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x37bf0	13483	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x37bf8	13494	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x37c08	13501	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x37c0e	13508	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x37c22	13516	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x37c32	13523	ok	spdiscplayer::BnDiscPlayer::~BnDiscPlayer
+0x37c38	13530	ok	spdiscplayer::DiscPlayer::PrepareDI
+0x37ca8	13555	ok	spdiscplayer::DiscPlayer::checkFuse
+0x37ce8	13577	ok	spdiscplayer::DiscPlayer::DataDiscMount
+0x37e8c	13639	ok	spdiscplayer::DiscPlayer::DataDiscUmount
+0x37eb8	13648	ok	spdiscplayer::DiscPlayer::DI_TrayOut
+0x37f38	13680	ok	spdiscplayer::DiscPlayer::DICbkHander
+0x380bc	13763	ok	spdiscplayer::DiscPlayer::CleanUpDiStructure
+0x380ee	13777	ok	spdiscplayer::DiscPlayer::GetDiStructure
+0x38110	13792	ok	spdiscplayer::DiscPlayer::DVD_PowerOffResume
+0x38168	13815	ok	spdiscplayer::DiscPlayer::DVD_Get_PowerOffResumeInfo
+0x381a0	13835	ok	spdiscplayer::DiscPlayer::CDDA_DiscInsert
+0x381d0	13850	ok	spdiscplayer::DiscPlayer::CDDA_Get_PowerOffResumeInfo
+0x38208	13870	ok	spdiscplayer::DiscPlayer::CDDA_PowerOffResume
+0x38264	13893	ok	spdiscplayer::DiscPlayer::VCD_DiscInsert
+0x38294	13908	ok	spdiscplayer::DiscPlayer::VCD_Get_PowerOffResumeInfo
+0x382cc	13928	ok	spdiscplayer::DiscPlayer::VCD_PowerOffResume
+0x38328	13951	ok	std::_Rb_tree<spdiscplayer::DPCallbackType,std::pair<spdiscplayer::DPCallbackType_const,int>,std::_Select1st<std::pair<spdiscplayer::DPCallbackType_const,int>>,std::less<spdiscplayer::DPCallbackType>,std::allocator<std::pair<spdiscplayer::DPCallbackType_const,int>>>::_M_erase
+0x383c8	13969	ok	spdiscplayer::DiscPlayer::~DiscPlayer
+0x383d0	13989	ok	spdiscplayer::DiscPlayer::~DiscPlayer
+0x383d8	14006	ok	spdiscplayer::DiscPlayer::~DiscPlayer
+0x383e8	14013	ok	spdiscplayer::DiscPlayer::~DiscPlayer
+0x383ee	14020	ok	spdiscplayer::DiscPlayer::~DiscPlayer
+0x38404	14028	ok	spdiscplayer::DiscPlayer::~DiscPlayer
+0x38414	14035	ok	spdiscplayer::DiscPlayer::~DiscPlayer
+0x3841a	14042	ok	std::_Rb_tree<spdiscplayer::DPCallbackType,std::pair<spdiscplayer::DPCallbackType_const,int>,std::_Select1st<std::pair<spdiscplayer::DPCallbackType_const,int>>,std::less<spdiscplayer::DPCallbackType>,std::allocator<std::pair<spdiscplayer::DPCallbackType_const,int>>>::find
+0x38444	14079	ok	spdiscplayer::DiscPlayer::findCallbackObjId
+0x3850c	14104	ok	FUN_0003850c
+0x387a0	14127	ok	std::_Rb_tree<spdiscplayer::DPCallbackType,std::pair<spdiscplayer::DPCallbackType_const,int>,std::_Select1st<std::pair<spdiscplayer::DPCallbackType_const,int>>,std::less<spdiscplayer::DPCallbackType>,std::allocator<std::pair<spdiscplayer::DPCallbackType_const,int>>>::_M_emplace_unique<std::pair<spdiscplayer::DPCallbackType,int>>
+0x38838	14197	ok	spdiscplayer::DiscPlayer::registerDPCallback
+0x388e8	14236	ok	std::_Rb_tree<spdiscplayer::DPCallbackType,std::pair<spdiscplayer::DPCallbackType_const,int>,std::_Select1st<std::pair<spdiscplayer::DPCallbackType_const,int>>,std::less<spdiscplayer::DPCallbackType>,std::allocator<std::pair<spdiscplayer::DPCallbackType_const,int>>>::erase
+0x3898c	14313	ok	spdiscplayer::DiscPlayer::unregisterDPCallback
+0x38a50	14363	ok	_DT_FINI
+0x53000		external	<EXTERNAL>::DVD_IF_GetCmdPermission
+0x53004		external	<EXTERNAL>::android::RefBase::incStrong
+0x53008		external	<EXTERNAL>::DVDVR_IF_Set_VideoAspectRatio
+0x5300c		external	<EXTERNAL>::DVDVR_IF_Get_CurrentTitleElapsedTime
+0x53010		external	<EXTERNAL>::VCD_IF_Get_AudioTotalLanguage
+0x53014		external	<EXTERNAL>::DVDVR_IF_GetResumeInfo
+0x53018		external	<EXTERNAL>::DVD_IF_Get_VideoStreamAttribute
+0x5301c		external	<EXTERNAL>::DVD_IF_Get_PlayerParentalLevel
+0x53020		external	<EXTERNAL>::DVDVR_IF_Get_RepeatMode
+0x53024		external	<EXTERNAL>::DVDVR_IF_DiscEject
+0x53028		external	<EXTERNAL>::DI_IF_TrayIn
+0x5302c		external	<EXTERNAL>::VCD_IF_GetCurPlayBackVideoAttribute
+0x53030		external	<EXTERNAL>::DVD_IF_DiscEject
+0x53034		external	<EXTERNAL>::strzcmp16
+0x53038		external	<EXTERNAL>::DVD_IF_Get_AudioStreamTotalNum
+0x5303c		external	<EXTERNAL>::DVD_IF_PowerOffResume
+0x53040		external	<EXTERNAL>::DVDVR_IF_GetCurPlayBackDiscType
+0x53044		external	<EXTERNAL>::DI_IF_SetCPSInfo
+0x53048		external	<EXTERNAL>::VCD_IF_Get_PlaybackSpeed
+0x5304c		external	<EXTERNAL>::DVD_IF_Set_PlayerConfigForAudio
+0x53050		external	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x53054		external	<EXTERNAL>::CDDA_IF_PowerOffResume
+0x53058		external	<EXTERNAL>::DVD_IF_GetCurPlayBackDiscType
+0x5305c		external	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x53060		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x53064		external	<EXTERNAL>::CDDA_IF_IsRipActive
+0x53068		external	<EXTERNAL>::DVDVR_IF_Get_CurrentAudioStreamNum
+0x5306c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x53070		external	<EXTERNAL>::DVD_IF_Get_PlaybackStatus
+0x53074		external	<EXTERNAL>::CDDA_GetVersion
+0x53078		external	<EXTERNAL>::CDDA_IF_IsTrackIsInChkBxList
+0x5307c		external	<EXTERNAL>::DVD_IF_Get_MenuLanguageAttribute
+0x53080		external	<EXTERNAL>::CDDA_IF_Get_DiscElapsedTime
+0x53084		external	<EXTERNAL>::android::IBinder::queryLocalInterface
+0x53088		external	<EXTERNAL>::DVD_IF_Set_PlayAudioMixingModeForKaraoke
+0x5308c		external	<EXTERNAL>::android::Parcel::writeInt32
+0x53090		external	<EXTERNAL>::DVD_IF_Get_TotalAudioChannel
+0x53094		external	<EXTERNAL>::DVD_IF_Get_TitleTotalNum
+0x53098		external	<EXTERNAL>::VCD_IF_DiscInsert
+0x530a0		external	<EXTERNAL>::CDDA_IF_Get_AudioCodec
+0x530a4		external	<EXTERNAL>::DVD_IF_ResolutionNeedRsume
+0x530a8		external	<EXTERNAL>::DVD_IF_Get_CurrentAudioStreamNum
+0x530ac		external	<EXTERNAL>::android::Parcel::~Parcel
+0x530b0		external	<EXTERNAL>::DVDVR_IF_Get_VideoStreamAttribute
+0x530b4		external	<EXTERNAL>::VCD_IF_CMD
+0x530b8		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x530bc		external	<EXTERNAL>::VCD_IF_Get_AudioLanguage
+0x530c0		external	<EXTERNAL>::__gmon_start__
+0x530c4		external	<EXTERNAL>::VCD_IF_Get_DiscElapsedTime
+0x530c8		external	<EXTERNAL>::DVD_IF_LoadVMGStruct
+0x530cc		external	<EXTERNAL>::DVDVR_IF_Finalize
+0x530d0		external	<EXTERNAL>::CDDA_IF_CDG_Drv_Init
+0x530d4		external	<EXTERNAL>::DI_IF_GetDiscInsideFlg
+0x530d8		external	<EXTERNAL>::DVD_IF_Get_ChapterTotalTimeInCurrentTitle
+0x530dc		external	<EXTERNAL>::VCD_IF_Get_CurrentTrkTotalTime
+0x530e0		external	<EXTERNAL>::DVDVR_IF_Get_Bitrate
+0x530e4		external	<EXTERNAL>::VCD_IF_Get_AudioChannel
+0x530e8		external	<EXTERNAL>::DVD_IF_Get_CurrentMenuDescriptionLanguageNum
+0x530ec		external	<EXTERNAL>::VCD_IF_Get_RepeatABMode
+0x530f0		external	<EXTERNAL>::fclose
+0x530f4		external	<EXTERNAL>::CDDA_IF_RipCancel_DevRemove
+0x530f8		external	<EXTERNAL>::system
+0x530fc		external	<EXTERNAL>::DVD_IF_Set_ParentalLevel
+0x53100		external	<EXTERNAL>::DVD_IF_RegisterCCCallback
+0x53104		external	<EXTERNAL>::android::BBinder::localBinder
+0x53108		external	<EXTERNAL>::CDDA_IF_GetTrkTextInfo
+0x5310c		external	<EXTERNAL>::DVDVR_IF_Get_CurrentTitleNum
+0x53110		external	<EXTERNAL>::DVDVR_IF_Get_AudioStreamTotalNum
+0x53114		external	<EXTERNAL>::DI_IF_GetDiscType
+0x53118		external	<EXTERNAL>::operator.delete
+0x5311c		external	<EXTERNAL>::memset
+0x53124		external	<EXTERNAL>::DVD_IF_Get_SubpictureOnOffFlag
+0x53128		external	<EXTERNAL>::VCD_IF_Get_CurrentTrkElapsedTime
+0x5312c		external	<EXTERNAL>::DVDVR_IF_Get_TitleDuration
+0x53130		external	<EXTERNAL>::DI_IF_GetCurSupportDiscType
+0x53134		external	<EXTERNAL>::VCD_IF_Get_RandMode
+0x53138		external	<EXTERNAL>::VCD_IF_IS_PBCMode
+0x5313c		external	<EXTERNAL>::android::BBinder::findObject
+0x53140		external	<EXTERNAL>::DVD_IF_Set_MenuDescriptionLanguageCode
+0x53144		external	<EXTERNAL>::android::IInterface::~IInterface
+0x53148		external	<EXTERNAL>::android::BBinder::detachObject
+0x5314c		external	<EXTERNAL>::android::IBinder::remoteBinder
+0x53150		external	<EXTERNAL>::android::BBinder::unlinkToDeath
+0x53154		external	<EXTERNAL>::VCD_IF_GetCurPlayBackVideoCodec
+0x53158		external	<EXTERNAL>::VCD_IF_Get_AudioTotalChannel
+0x5315c		external	<EXTERNAL>::DVD_IF_Get_CurrentTitleElapsedTime
+0x53160		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x53164		external	<EXTERNAL>::android::BBinder::pingBinder
+0x53168		external	<EXTERNAL>::DVD_IF_IsDiscEjectActive
+0x5316c		external	<EXTERNAL>::DVD_IF_Get_MenuLanguageTotalNum
+0x53170		external	<EXTERNAL>::VCD_IF_Get_TotalTrkNum
+0x53174		external	<EXTERNAL>::__cxa_pure_virtual
+0x53178		external	<EXTERNAL>::usleep
+0x5317c		external	<EXTERNAL>::__aeabi_atexit
+0x53180		external	<EXTERNAL>::DVDVR_IF_Get_CurrentChapterTotalTimeInCurrentTitle
+0x53184		external	<EXTERNAL>::DVD_IF_GetCurPlayBackVideoCodec
+0x53188		external	<EXTERNAL>::CDDA_IF_Get_PlaybackSpeed
+0x5318c		external	<EXTERNAL>::DVDVR_IF_Get_TitleRecordDate
+0x53190		external	<EXTERNAL>::CDDA_IF_RipCancel
+0x53194		external	<EXTERNAL>::android::Parcel::writeStrongBinder
+0x53198		external	<EXTERNAL>::android::Parcel::read
+0x5319c		external	<EXTERNAL>::DVD_IF_CMD
+0x531a0		external	<EXTERNAL>::DVDVR_IF_Get_PlaybackSpeed
+0x531a4		external	<EXTERNAL>::free
+0x531a8		external	<EXTERNAL>::DVD_IF_GetShuffleOnOff
+0x531ac		external	<EXTERNAL>::VCD_IF_Initialize
+0x531b0		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x531b4		external	<EXTERNAL>::CDDA_IF_GetRipProgress
+0x531b8		external	<EXTERNAL>::CDDA_IF_AddTrack2ChkBxList
+0x531bc		external	<EXTERNAL>::CDDA_IF_Finalize
+0x531c0		external	<EXTERNAL>::DVD_IF_Set_PlayerRegionCode
+0x531c4		external	<EXTERNAL>::DVD_IF_Get_ChapterTotalNum
+0x531c8		external	<EXTERNAL>::DVD_IF_Set_CountryCode
+0x531cc		external	<EXTERNAL>::DI_IF_SetCurSupportDiscType
+0x531d0		external	<EXTERNAL>::VCD_IF_DiscEject
+0x531d4		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x531d8		external	<EXTERNAL>::VCD_GetSerial
+0x531e0		external	<EXTERNAL>::__android_log_print
+0x531e4		external	<EXTERNAL>::VCD_IF_Get_OgtCurrentNum
+0x531e8		external	<EXTERNAL>::CDDA_IF_Get_PlaybackStatus
+0x531ec		external	<EXTERNAL>::android::Parcel::readInt32
+0x531f0		external	<EXTERNAL>::__gxx_personality_v0
+0x531f4		external	<EXTERNAL>::android::String16::~String16
+0x531f8		external	<EXTERNAL>::VCD_IF_Set_RandMode
+0x531fc		external	<EXTERNAL>::DI_IF_DiscResume
+0x53200		external	<EXTERNAL>::DI_IF_DiscStandBy
+0x53204		external	<EXTERNAL>::DVD_IF_Set_SubpictureOnOffFlag
+0x53208		external	<EXTERNAL>::CDDA_IF_Get_RepeatABMode
+0x5320c		external	<EXTERNAL>::CDDA_IF_Rip_GetRipSpeed
+0x53210		external	<EXTERNAL>::CDDA_IF_Get_RepeatMode
+0x53214		external	<EXTERNAL>::VCD_IF_Get_PlaybackStatus
+0x53218		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x5321c		external	<EXTERNAL>::android::BBinder::transact
+0x53220		external	<EXTERNAL>::DVD_IF_Set_InitialLanguageCodeExtForAudio
+0x53224		external	<EXTERNAL>::DVD_IF_Get_SubpictureStreamTotalNum
+0x53228		external	<EXTERNAL>::CDDA_IF_Get_CurrentTrkElapsedTime
+0x5322c		external	<EXTERNAL>::DI_IF_TrayOut
+0x53230		external	<EXTERNAL>::VCD_IF_Get_OgtTotalNum
+0x53234		external	<EXTERNAL>::DVD_IF_GetCurPlayBackBitRateKbps
+0x53238		external	<EXTERNAL>::VCD_IF_PowerOffResume
+0x5323c		external	<EXTERNAL>::strlen
+0x53240		external	<EXTERNAL>::DVD_IF_Get_AngleTotalNum
+0x53244		external	<EXTERNAL>::DI_IF_GetDiDataStructure
+0x53248		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x5324c		external	<EXTERNAL>::android::Parcel::write
+0x53250		external	<EXTERNAL>::android::IInterface::IInterface
+0x53254		external	<EXTERNAL>::android::BBinder::linkToDeath
+0x53258		external	<EXTERNAL>::DVD_IF_Get_Bitrate
+0x5325c		external	<EXTERNAL>::fopen64
+0x53260		external	<EXTERNAL>::DVD_IF_Get_CurrentChapterNum
+0x53264		external	<EXTERNAL>::android::RefBase::decStrong
+0x53268		external	<EXTERNAL>::CDDA_IF_Rip_SetRipSpeed
+0x5326c		external	<EXTERNAL>::CDDA_IF_StartRipping
+0x53270		external	<EXTERNAL>::DI_IF_Close
+0x53274		external	<EXTERNAL>::android::String16::String16
+0x53278		external	<EXTERNAL>::CDDA_GetSerial
+0x5327c		external	<EXTERNAL>::VCD_IF_Get_PowerOffResumeInfo
+0x53280		external	<EXTERNAL>::CDDA_IF_DiscInsert
+0x53284		external	<EXTERNAL>::DVDVR_IF_Get_PGCMode
+0x53288		external	<EXTERNAL>::fgetc
+0x5328c		external	<EXTERNAL>::android::BBinder::attachObject
+0x53290		external	<EXTERNAL>::__cxa_end_cleanup
+0x53294		external	<EXTERNAL>::DVDVR_IF_Get_ChapterTotalNum
+0x53298		external	<EXTERNAL>::DVD_IF_DiscInsert
+0x5329c		external	<EXTERNAL>::DVDVR_IF_CMD
+0x532a0		external	<EXTERNAL>::VCD_IF_Get_Menu_Status
+0x532a4		external	<EXTERNAL>::DVD_IF_GetTVFormat
+0x532a8		external	<EXTERNAL>::DVD_IF_Finalize
+0x532ac		external	<EXTERNAL>::DVDVR_IF_Get_RepeatABMode
+0x532b0		external	<EXTERNAL>::DVD_IF_Get_CurrentTitlePlaybackType
+0x532b4		external	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x532b8		external	<EXTERNAL>::DVD_IF_SetTouchCoordinate
+0x532bc		external	<EXTERNAL>::CDDA_IF_Initialize
+0x532c0		external	<EXTERNAL>::DVD_IF_Set_UOPForcePermittedFlag
+0x532c4		external	<EXTERNAL>::std::_Rb_tree_increment
+0x532c8		external	<EXTERNAL>::DVD_IF_Get_MenuStatus
+0x532cc		external	<EXTERNAL>::DI_IF_Initialize
+0x532d0		external	<EXTERNAL>::CDDA_IF_IsTextInfoExist
+0x532d4		external	<EXTERNAL>::android::IInterface::asBinder
+0x532d8		external	<EXTERNAL>::android::RefBase::~RefBase
+0x532dc		external	<EXTERNAL>::android::BBinder::getInterfaceDescriptor
+0x532e0		external	<EXTERNAL>::DI_IF_ReSetCPSInfo
+0x532e4		external	<EXTERNAL>::android::Parcel::Parcel
+0x532e8		external	<EXTERNAL>::DVD_IF_SetShuffleOnOff
+0x532ec		external	<EXTERNAL>::VCD_IF_IsDiscEjectActive
+0x532f0		external	<EXTERNAL>::DVD_IF_Get_AudioStreamAttribute
+0x532f4		external	<EXTERNAL>::VCD_IF_Get_DiscTotalTime
+0x532f8		external	<EXTERNAL>::VCD_IF_Get_CurrentTrklNum
+0x532fc		external	<EXTERNAL>::remove
+0x53304		external	<EXTERNAL>::DVD_IF_Get_CurrentTitleTotalTime
+0x53308		external	<EXTERNAL>::DI_IF_GetDiscState
+0x5330c		external	<EXTERNAL>::DVDVR_IF_Resume
+0x53310		external	<EXTERNAL>::android::IBinder::localBinder
+0x53314		external	<EXTERNAL>::malloc
+0x53318		external	<EXTERNAL>::DVD_IF_ResetRootDirectory
+0x5331c		external	<EXTERNAL>::DVD_IF_Get_CurAudioChannel
+0x53320		external	<EXTERNAL>::DVDVR_IF_Get_CurrentChapterNum
+0x53324		external	<EXTERNAL>::DI_IF_RegisterCallback
+0x53328		external	<EXTERNAL>::android::RefBase::RefBase
+0x5332c		external	<EXTERNAL>::DVD_IF_Get_PlaybackSpeed
+0x53330		external	<EXTERNAL>::android::Parcel::readStrongBinder
+0x53334		external	<EXTERNAL>::CDDA_IF_IsMarkPlayState
+0x53338		external	<EXTERNAL>::DVD_IF_Get_HighLightStatus
+0x5333c		external	<EXTERNAL>::DVD_IF_Set_InitialLanguageCodeExtForSubPicture
+0x53340		external	<EXTERNAL>::CDDA_IF_Get_PlaybackMode
+0x53344		external	<EXTERNAL>::DVD_IF_Initialize
+0x53348		external	<EXTERNAL>::DVD_IF_Get_RepeatMode
+0x5334c		external	<EXTERNAL>::DVD_IF_Get_CurrentTitleNum
+0x53350		external	<EXTERNAL>::DI_IF_GetDiHandle
+0x53354		external	<EXTERNAL>::DVDVR_IF_Initialize
+0x53358		external	<EXTERNAL>::android::BBinder::~BBinder
+0x5335c		external	<EXTERNAL>::VCD_IF_GetCurPlayBackBitRateKbps
+0x53360		external	<EXTERNAL>::VCD_IF_Get_ListHeader
+0x53364		external	<EXTERNAL>::DVDVR_IF_GetCurPlayBackVideoCodec
+0x53368		external	<EXTERNAL>::VCD_IF_ResetRootDirectory
+0x5336c		external	<EXTERNAL>::DVDVR_IF_IsDiscEjectActive
+0x53370		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x53374		external	<EXTERNAL>::VCD_IF_Get_DiscType
+0x53378		external	<EXTERNAL>::DVD_IF_Get_CurrentSubpictureStreamNum
+0x5337c		external	<EXTERNAL>::CDDA_IF_RemoveTrackFromChkBxList
+0x53380		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x53384		external	<EXTERNAL>::CDDA_IF_Get_LastTrklNum
+0x53388		external	<EXTERNAL>::DVD_IF_Set_InitialLanguageCodeForAudio
+0x5338c		external	<EXTERNAL>::DVD_GetVersion
+0x53390		external	<EXTERNAL>::CDDA_IF_CMD
+0x53394		external	<EXTERNAL>::android::BBinder::isBinderAlive
+0x53398		external	<EXTERNAL>::DVDVR_IF_Get_TitleTotalNum
+0x5339c		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x533a0		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x533a4		external	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x533a8		external	<EXTERNAL>::CDDA_IF_ResetRootDirectory
+0x533ac		external	<EXTERNAL>::DVD_IF_Get_CurrentChapterElapsedTime
+0x533b0		external	<EXTERNAL>::CDDA_IF_MarkPlay
+0x533b4		external	<EXTERNAL>::DVD_IF_Get_RepeatABMode
+0x533b8		external	<EXTERNAL>::CDDA_IF_Set_PlaybackMode
+0x533bc		external	<EXTERNAL>::DI_IF_ChangeServoSpeed
+0x533c0		external	<EXTERNAL>::DVD_IF_Set_VideoAspectRatio
+0x533c4		external	<EXTERNAL>::DVDVR_IF_ResetRootDirectory
+0x533c8		external	<EXTERNAL>::CDDA_IF_IsChkBxListEmpty
+0x533cc		external	<EXTERNAL>::DVD_IF_Get_CurrentAngleNum
+0x533d0		external	<EXTERNAL>::android::Parcel::checkInterface
+0x533d4		external	<EXTERNAL>::VCD_IF_Finalize
+0x533d8		external	<EXTERNAL>::CDDA_IF_Get_PowerOffResumeInfo
+0x533dc		external	<EXTERNAL>::DVDVR_IF_Set_VideoDisplayMode
+0x533e0		external	<EXTERNAL>::DVD_GetSerial
+0x533e4		external	<EXTERNAL>::DVDVR_IF_Get_TitleTXTInfo
+0x533e8		external	<EXTERNAL>::DI_IF_DisableServoFillBuffer
+0x533ec		external	<EXTERNAL>::android::BBinder::dump
+0x533f0		external	<EXTERNAL>::DVDVR_IF_Get_PlaybackStatus
+0x533f4		external	<EXTERNAL>::DVD_IF_Get_SubpictureStreamAttribute
+0x533f8		external	<EXTERNAL>::CDDA_IF_Get_CurrentTrklNum
+0x533fc		external	<EXTERNAL>::DVDVR_IF_GetCurPlayBackVideoAttribute
+0x53400		external	<EXTERNAL>::DVDVR_IF_Get_CurrentTitleTotalTime
+0x53404		external	<EXTERNAL>::android::IBinder::checkSubclass
+0x53408		external	<EXTERNAL>::DVD_IF_SetValue_InChangePML
+0x5340c		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x53410		external	<EXTERNAL>::CDDA_IF_ResetChkBxList
+0x53414		external	<EXTERNAL>::DVDVR_IF_DiscInsert
+0x53418		external	<EXTERNAL>::android::BBinder::onTransact
+0x5341c		external	<EXTERNAL>::VCD_IF_Get_RepeatMode
+0x53420		external	<EXTERNAL>::DVDVR_IF_GetCurPlayBackBitRateKbps
+0x53424		external	<EXTERNAL>::VCD_GetVersion
+0x53428		external	<EXTERNAL>::DVDVR_IF_Get_CurrentChapterElapsedTime
+0x5342c		external	<EXTERNAL>::DVDVR_IF_Get_AudioStreamAttribute
+0x53430		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x53434		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x53438		external	<EXTERNAL>::android::Parcel::freeData
+0x5343c		external	<EXTERNAL>::DVD_IF_Set_InitialLanguageCodeForSubPicture
+0x53440		external	<EXTERNAL>::DI_IF_DiscStop
+0x53444		external	<EXTERNAL>::DI_IF_Finalize
+0x53448		external	<EXTERNAL>::operator.delete
+0x5344c		external	<EXTERNAL>::DI_IF_Open
+0x53450		external	<EXTERNAL>::operator.new
+0x53454		external	<EXTERNAL>::CDDA_IF_DiscEject
+0x53458		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x5345c		external	<EXTERNAL>::DI_IF_Servo_GetVersion
+0x53460		external	<EXTERNAL>::CDDA_IF_Get_TrkTotalTime
+0x53464		external	<EXTERNAL>::DVD_IF_GetCurPlayBackVideoAttribute
+0x53468		external	<EXTERNAL>::DI_IF_DiscStartUp
+0x53474		external	<EXTERNAL>::DVD_IF_Set_VideoDisplayMode
+0x53478		external	<EXTERNAL>::DVD_IF_Get_PowerOffResumeInfo
+0x5347c		external	<EXTERNAL>::CDDA_IF_Get_DiscTotalTime
+0x53480		external	<EXTERNAL>::__cxa_finalize
+0x53484		external	<EXTERNAL>::CDDA_IF_Get_TotalTrkNum

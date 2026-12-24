@@ -1,0 +1,150 @@
+address	line	status	symbol
+0x10de4	1	ok	_DT_INIT
+0x10e04	8	ok	<EXTERNAL>::strerror
+0x10e10	17	ok	<EXTERNAL>::abort
+0x10e1c	24	ok	<EXTERNAL>::operator.new[]
+0x10e28	33	ok	<EXTERNAL>::__libc_start_main
+0x10e34	40	ok	<EXTERNAL>::operator.delete[]
+0x10e4c	47	ok	<EXTERNAL>::strncpy
+0x10e58	56	ok	<EXTERNAL>::fclose
+0x10e64	65	ok	<EXTERNAL>::strcasecmp
+0x10e70	74	ok	<EXTERNAL>::sem_init
+0x10e7c	83	ok	<EXTERNAL>::fopen
+0x10e88	92	ok	<EXTERNAL>::memset
+0x10e94	101	ok	<EXTERNAL>::audio::SPAudioTrack::create
+0x10ea0	109	ok	<EXTERNAL>::sem_destroy
+0x10eac	118	ok	<EXTERNAL>::strrchr
+0x10eb8	127	ok	<EXTERNAL>::perror
+0x10ec4	134	ok	<EXTERNAL>::backtrace_symbols
+0x10ed0	141	ok	<EXTERNAL>::__cxa_pure_virtual
+0x10edc	148	ok	<EXTERNAL>::usleep
+0x10ee8	157	ok	<EXTERNAL>::free
+0x10ef4	164	ok	<EXTERNAL>::fseek
+0x10f00	173	ok	<EXTERNAL>::__gxx_personality_v0
+0x10f0c	180	ok	<EXTERNAL>::memcpy
+0x10f18	189	ok	<EXTERNAL>::feof
+0x10f34	198	ok	<EXTERNAL>::strtol
+0x10f40	207	ok	<EXTERNAL>::sem_post
+0x10f58	216	ok	<EXTERNAL>::backtrace
+0x10f64	223	ok	<EXTERNAL>::audio::SPAudioTrack::create
+0x10f74	231	ok	<EXTERNAL>::fwrite
+0x10f80	240	ok	<EXTERNAL>::audio::SPAudioTrack::destroy
+0x10f90	247	ok	<EXTERNAL>::fprintf
+0x10f9c	256	ok	<EXTERNAL>::malloc
+0x10fa8	265	ok	<EXTERNAL>::sigaction
+0x10fb8	274	ok	<EXTERNAL>::fputc
+0x10fc4	283	ok	<EXTERNAL>::sleep
+0x10fd0	292	ok	<EXTERNAL>::prctl
+0x10fdc	301	ok	<EXTERNAL>::__aeabi_idiv
+0x10ff8	308	ok	<EXTERNAL>::strncmp
+0x11004	317	ok	<EXTERNAL>::operator.delete
+0x11010	324	ok	<EXTERNAL>::operator.new
+0x1101c	333	ok	<EXTERNAL>::sem_wait
+0x11028	342	ok	<EXTERNAL>::strcmp
+0x11034	351	ok	<EXTERNAL>::exit
+0x11040	358	ok	<EXTERNAL>::__errno_location
+0x11eac	367	ok	entry
+0x11edc	379	ok	FUN_00011edc
+0x11f00	386	ok	FUN_00011f00
+0x11f24	392	ok	FUN_00011f24
+0x11f50	398	ok	_FINI_0
+0x11f68	408	ok	_INIT_0
+0x11fac	414	ok	FUN_00011fac
+0x11fcc	422	ok	FUN_00011fcc
+0x11fe0	430	ok	FUN_00011fe0
+0x12224	491	ok	FUN_00012224
+0x122b0	512	ok	FUN_000122b0
+0x12488	603	ok	FUN_00012488
+0x12734	689	ok	FUN_00012734
+0x1293c	791	ok	FUN_0001293c
+0x12940	797	ok	FUN_00012940
+0x12998	828	ok	FUN_00012998
+0x12a04	865	ok	FUN_00012a04
+0x12a64	888	ok	FUN_00012a64
+0x12a68	894	ok	FUN_00012a68
+0x12ad8	901	ok	FUN_00012ad8
+0x12e44	1061	ok	FUN_00012e44
+0x12e64	1069	ok	FUN_00012e64
+0x12e7c	1077	ok	FUN_00012e7c
+0x12ee0	1110	ok	FUN_00012ee0
+0x12f00	1125	ok	FUN_00012f00
+0x12ff0	1149	ok	FUN_00012ff0
+0x13130	1203	ok	FUN_00013130
+0x131cc	1228	ok	FUN_000131cc
+0x13428	1298	ok	FUN_00013428
+0x1350c	1339	ok	FUN_0001350c
+0x13638	1401	ok	FUN_00013638
+0x1368c	1416	ok	FUN_0001368c
+0x1391c	1500	ok	FUN_0001391c
+0x1393c	1508	ok	FUN_0001393c
+0x13950	1516	ok	FUN_00013950
+0x13960	1524	ok	FUN_00013960
+0x13b6c	1607	ok	FUN_00013b6c
+0x13c40	1643	ok	FUN_00013c40
+0x13d54	1687	ok	FUN_00013d54
+0x13d74	1695	ok	FUN_00013d74
+0x13e24	1703	ok	FUN_00013e24
+0x13e44	1718	ok	FUN_00013e44
+0x141a0	1833	ok	FUN_000141a0
+0x142e8	1912	ok	FUN_000142e8
+0x143d4	1950	ok	FUN_000143d4
+0x144c0	1984	ok	FUN_000144c0
+0x14580	2019	ok	FUN_00014580
+0x14724	2035	ok	FUN_00014724
+0x1487c	2066	ok	FUN_0001487c
+0x1497c	2131	ok	FUN_0001497c
+0x14990	2140	ok	FUN_00014990
+0x149a4	2157	ok	FUN_000149a4
+0x149b4	2174	ok	FUN_000149b4
+0x149d0	2183	ok	FUN_000149d0
+0x14a78	2209	ok	FUN_00014a78
+0x14b24	2218	ok	_DT_FINI
+0x29000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x29004		external	<EXTERNAL>::__gmon_start__
+0x29014		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x29018		external	<EXTERNAL>::malloc
+0x2901c		external	<EXTERNAL>::__cxa_end_cleanup
+0x29020		external	<EXTERNAL>::__errno_location
+0x29024		external	<EXTERNAL>::sem_init
+0x29028		external	<EXTERNAL>::operator.new
+0x2902c		external	<EXTERNAL>::fopen
+0x29030		external	<EXTERNAL>::operator.delete[]
+0x29034		external	<EXTERNAL>::free
+0x29038		external	<EXTERNAL>::backtrace
+0x2903c		external	<EXTERNAL>::sigaction
+0x29040		external	<EXTERNAL>::__libc_start_main
+0x29044		external	<EXTERNAL>::strcasecmp
+0x29048		external	<EXTERNAL>::backtrace_symbols
+0x2904c		external	<EXTERNAL>::perror
+0x29050		external	<EXTERNAL>::sem_wait
+0x29054		external	<EXTERNAL>::strrchr
+0x29058		external	<EXTERNAL>::audio::SPAudioTrack::destroy
+0x2905c		external	<EXTERNAL>::fprintf
+0x29060		external	<EXTERNAL>::abort
+0x29064		external	<EXTERNAL>::sem_post
+0x29068		external	<EXTERNAL>::__aeabi_idiv
+0x2906c		external	<EXTERNAL>::fread
+0x29070		external	<EXTERNAL>::fseek
+0x29074		external	<EXTERNAL>::strerror
+0x29078		external	<EXTERNAL>::operator.new[]
+0x2907c		external	<EXTERNAL>::exit
+0x29080		external	<EXTERNAL>::memset
+0x29084		external	<EXTERNAL>::feof
+0x29088		external	<EXTERNAL>::audio::SPAudioTrack::create
+0x2908c		external	<EXTERNAL>::operator.delete
+0x29090		external	<EXTERNAL>::strncpy
+0x29094		external	<EXTERNAL>::usleep
+0x29098		external	<EXTERNAL>::__gxx_personality_v0
+0x2909c		external	<EXTERNAL>::memcpy
+0x290a0		external	<EXTERNAL>::sleep
+0x290a4		external	<EXTERNAL>::audio::SPAudioTrack::create
+0x290a8		external	<EXTERNAL>::strncmp
+0x290ac		external	<EXTERNAL>::__cxa_pure_virtual
+0x290b0		external	<EXTERNAL>::fputc
+0x290b4		external	<EXTERNAL>::fclose
+0x290b8		external	<EXTERNAL>::strcmp
+0x290bc		external	<EXTERNAL>::strtol
+0x290c0		external	<EXTERNAL>::sem_destroy
+0x290c4		external	<EXTERNAL>::prctl
+0x290c8		external	<EXTERNAL>::ftell
+0x290cc		external	<EXTERNAL>::fwrite

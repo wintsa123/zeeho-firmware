@@ -1,0 +1,235 @@
+address	line	status	symbol
+0x9a74	1	ok	_init
+0x9a94	10	ok	<EXTERNAL>::g_free
+0x9aa0	17	ok	<EXTERNAL>::abort
+0x9aac	24	ok	<EXTERNAL>::g_variant_is_of_type
+0x9ab8	31	ok	<EXTERNAL>::g_shell_parse_argv
+0x9ac4	38	ok	<EXTERNAL>::g_option_context_set_ignore_unknown_options
+0x9ad0	45	ok	<EXTERNAL>::g_dbus_connection_flush_sync
+0x9adc	52	ok	<EXTERNAL>::g_variant_ref_sink
+0x9ae8	59	ok	<EXTERNAL>::__libc_start_main
+0x9af4	66	ok	<EXTERNAL>::g_str_hash
+0x9b00	73	ok	<EXTERNAL>::g_path_get_basename
+0x9b0c	80	ok	<EXTERNAL>::g_variant_type_dup_string
+0x9b18	87	ok	<EXTERNAL>::g_ptr_array_new_with_free_func
+0x9b24	94	ok	<EXTERNAL>::g_print
+0x9b30	101	ok	<EXTERNAL>::g_option_context_free
+0x9b3c	108	ok	<EXTERNAL>::g_variant_builder_init
+0x9b48	115	ok	<EXTERNAL>::g_variant_builder_add_value
+0x9b60	122	ok	<EXTERNAL>::g_object_unref
+0x9b6c	129	ok	<EXTERNAL>::g_strcmp0
+0x9b78	136	ok	<EXTERNAL>::g_strdup
+0x9b84	143	ok	<EXTERNAL>::g_dbus_node_info_new_for_xml
+0x9b90	150	ok	<EXTERNAL>::g_hash_table_get_keys
+0x9b9c	157	ok	<EXTERNAL>::g_hash_table_insert
+0x9ba8	164	ok	<EXTERNAL>::g_list_free
+0x9bb4	171	ok	<EXTERNAL>::g_printerr
+0x9bc0	178	ok	<EXTERNAL>::g_variant_print
+0x9bcc	185	ok	<EXTERNAL>::strrchr
+0x9bd8	194	ok	<EXTERNAL>::g_dbus_connection_call_sync
+0x9be4	201	ok	<EXTERNAL>::g_option_context_add_main_entries
+0x9bf0	208	ok	<EXTERNAL>::g_string_new
+0x9bfc	215	ok	<EXTERNAL>::bindtextdomain
+0x9c08	222	ok	<EXTERNAL>::g_main_loop_new
+0x9c14	229	ok	<EXTERNAL>::g_strndup
+0x9c20	236	ok	<EXTERNAL>::g_dbus_connection_emit_signal
+0x9c2c	243	ok	<EXTERNAL>::g_dbus_is_unique_name
+0x9c38	250	ok	<EXTERNAL>::g_ptr_array_add
+0x9c44	257	ok	<EXTERNAL>::gettext
+0x9c50	264	ok	<EXTERNAL>::g_assertion_message_expr
+0x9c5c	271	ok	<EXTERNAL>::g_dbus_connection_get_unique_name
+0x9c68	278	ok	<EXTERNAL>::bind_textdomain_codeset
+0x9c74	285	ok	<EXTERNAL>::g_string_append_len
+0x9c80	292	ok	<EXTERNAL>::g_variant_parse_error_print_context
+0x9c8c	299	ok	<EXTERNAL>::g_strdup_printf
+0x9c98	306	ok	<EXTERNAL>::g_string_free
+0x9ca4	313	ok	<EXTERNAL>::g_variant_type_checked_
+0x9cb0	320	ok	<EXTERNAL>::g_option_context_set_summary
+0x9cbc	327	ok	<EXTERNAL>::g_hash_table_new_full
+0x9cc8	334	ok	<EXTERNAL>::g_dbus_connection_signal_unsubscribe
+0x9cd4	341	ok	<EXTERNAL>::strlen
+0x9ce0	350	ok	<EXTERNAL>::g_variant_iter_loop
+0x9cec	357	ok	<EXTERNAL>::g_variant_iter_free
+0x9cf8	364	ok	<EXTERNAL>::g_option_context_parse
+0x9d04	371	ok	<EXTERNAL>::g_variant_ref
+0x9d10	378	ok	<EXTERNAL>::setlocale
+0x9d1c	387	ok	<EXTERNAL>::g_dbus_connection_new_for_address_sync
+0x9d28	394	ok	<EXTERNAL>::g_variant_builder_end
+0x9d34	401	ok	<EXTERNAL>::g_dbus_node_info_lookup_interface
+0x9d40	408	ok	<EXTERNAL>::g_variant_get
+0x9d4c	415	ok	<EXTERNAL>::g_variant_is_object_path
+0x9d58	422	ok	<EXTERNAL>::strtol
+0x9d64	431	ok	<EXTERNAL>::g_set_error
+0x9d70	438	ok	<EXTERNAL>::g_variant_type_free
+0x9d7c	445	ok	<EXTERNAL>::g_option_context_add_group
+0x9d88	452	ok	<EXTERNAL>::g_variant_parse
+0x9d94	459	ok	<EXTERNAL>::g_variant_builder_clear
+0x9da0	466	ok	<EXTERNAL>::g_list_sort
+0x9dac	473	ok	<EXTERNAL>::g_str_has_prefix
+0x9db8	480	ok	<EXTERNAL>::g_io_error_quark
+0x9dc4	487	ok	<EXTERNAL>::g_dbus_interface_info_lookup_method
+0x9dd0	494	ok	<EXTERNAL>::g_variant_type_peek_string
+0x9ddc	501	ok	<EXTERNAL>::g_variant_unref
+0x9de8	508	ok	<EXTERNAL>::g_hash_table_lookup
+0x9df4	515	ok	<EXTERNAL>::g_bus_watch_name_on_connection
+0x9e00	522	ok	<EXTERNAL>::g_dbus_is_interface_name
+0x9e0c	529	ok	<EXTERNAL>::g_dbus_is_member_name
+0x9e18	536	ok	<EXTERNAL>::g_option_group_new
+0x9e24	543	ok	<EXTERNAL>::g_string_insert_c
+0x9e30	550	ok	<EXTERNAL>::g_variant_type_get_string_length
+0x9e3c	557	ok	<EXTERNAL>::g_main_loop_unref
+0x9e48	564	ok	<EXTERNAL>::g_bus_get_sync
+0x9e54	571	ok	<EXTERNAL>::textdomain
+0x9e60	578	ok	<EXTERNAL>::g_option_group_set_translation_domain
+0x9e6c	585	ok	<EXTERNAL>::g_option_context_new
+0x9e78	592	ok	<EXTERNAL>::g_hash_table_unref
+0x9e84	599	ok	<EXTERNAL>::g_error_free
+0x9e90	606	ok	<EXTERNAL>::g_ptr_array_unref
+0x9e9c	613	ok	<EXTERNAL>::g_option_context_set_description
+0x9ea8	620	ok	<EXTERNAL>::g_variant_type_new
+0x9eb4	627	ok	<EXTERNAL>::g_variant_iter_next_value
+0x9ec0	634	ok	<EXTERNAL>::g_option_context_get_help
+0x9ecc	641	ok	<EXTERNAL>::g_option_group_add_entries
+0x9ed8	648	ok	<EXTERNAL>::g_main_loop_run
+0x9ee4	655	ok	<EXTERNAL>::g_dbus_connection_signal_subscribe
+0x9ef0	662	ok	<EXTERNAL>::g_string_append
+0x9efc	669	ok	<EXTERNAL>::g_str_equal
+0x9f08	676	ok	<EXTERNAL>::g_variant_new
+0x9f14	683	ok	<EXTERNAL>::g_dbus_node_info_unref
+0x9f20	690	ok	<EXTERNAL>::g_option_context_set_help_enabled
+0x9f2c	697	ok	entry
+0x9f68	705	ok	FUN_00009f68
+0x9f8c	712	ok	FUN_00009f8c
+0xa004	718	ok	_FINI_0
+0xa02c	729	ok	_INIT_0
+0xa060	735	ok	FUN_0000a060
+0xa11c	752	ok	FUN_0000a11c
+0xa218	768	ok	FUN_0000a218
+0xa320	799	ok	FUN_0000a320
+0xa400	820	ok	FUN_0000a400
+0xa644	871	ok	FUN_0000a644
+0xa8a8	931	ok	FUN_0000a8a8
+0xabbc	997	ok	FUN_0000abbc
+0xac44	1007	ok	FUN_0000ac44
+0xae18	1045	ok	FUN_0000ae18
+0xb06c	1110	ok	FUN_0000b06c
+0xb160	1136	ok	FUN_0000b160
+0xb7c4	1300	ok	FUN_0000b7c4
+0xc394	1582	ok	FUN_0000c394
+0xc474	1604	ok	FUN_0000c474
+0xc57c	1632	ok	FUN_0000c57c
+0xc5e4	1645	ok	FUN_0000c5e4
+0xc890	1682	ok	FUN_0000c890
+0xca34	1707	ok	FUN_0000ca34
+0xcbe4	1744	ok	FUN_0000cbe4
+0xd174	1839	ok	FUN_0000d174
+0xd5ac	1920	ok	FUN_0000d5ac
+0xd7b0	1973	ok	FUN_0000d7b0
+0xdd88	2115	ok	FUN_0000dd88
+0xdde4	2127	ok	FUN_0000dde4
+0xdebc	2140	ok	FUN_0000debc
+0xdf20	2151	ok	FUN_0000df20
+0xe530	2301	ok	FUN_0000e530
+0xe728	2342	ok	FUN_0000e728
+0xeb7c	2459	ok	FUN_0000eb7c
+0xebe4	2476	ok	_fini
+0x11000		external	<EXTERNAL>::g_free
+0x11004		external	<EXTERNAL>::abort
+0x11008		external	<EXTERNAL>::g_variant_is_of_type
+0x1100c		external	<EXTERNAL>::g_shell_parse_argv
+0x11010		external	<EXTERNAL>::g_option_context_set_ignore_unknown_options
+0x11014		external	<EXTERNAL>::g_dbus_connection_flush_sync
+0x11018		external	<EXTERNAL>::g_variant_ref_sink
+0x1101c		external	<EXTERNAL>::__libc_start_main
+0x11020		external	<EXTERNAL>::g_str_hash
+0x11024		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x11028		external	<EXTERNAL>::g_path_get_basename
+0x1102c		external	<EXTERNAL>::g_variant_type_dup_string
+0x11030		external	<EXTERNAL>::g_ptr_array_new_with_free_func
+0x11034		external	<EXTERNAL>::g_print
+0x11038		external	<EXTERNAL>::g_option_context_free
+0x1103c		external	<EXTERNAL>::g_variant_builder_init
+0x11040		external	<EXTERNAL>::g_variant_builder_add_value
+0x11044		external	<EXTERNAL>::__gmon_start__
+0x1104c		external	<EXTERNAL>::g_object_unref
+0x11050		external	<EXTERNAL>::g_strcmp0
+0x11054		external	<EXTERNAL>::g_strdup
+0x11058		external	<EXTERNAL>::g_dbus_node_info_new_for_xml
+0x1105c		external	<EXTERNAL>::g_hash_table_get_keys
+0x11060		external	<EXTERNAL>::g_hash_table_insert
+0x11064		external	<EXTERNAL>::g_list_free
+0x11068		external	<EXTERNAL>::g_printerr
+0x1106c		external	<EXTERNAL>::g_variant_print
+0x11070		external	<EXTERNAL>::strrchr
+0x11074		external	<EXTERNAL>::g_dbus_connection_call_sync
+0x11078		external	<EXTERNAL>::g_option_context_add_main_entries
+0x1107c		external	<EXTERNAL>::g_string_new
+0x11080		external	<EXTERNAL>::bindtextdomain
+0x11084		external	<EXTERNAL>::g_main_loop_new
+0x11088		external	<EXTERNAL>::g_strndup
+0x1108c		external	<EXTERNAL>::g_dbus_connection_emit_signal
+0x11094		external	<EXTERNAL>::g_dbus_is_unique_name
+0x11098		external	<EXTERNAL>::g_ptr_array_add
+0x1109c		external	<EXTERNAL>::gettext
+0x110a0		external	<EXTERNAL>::g_assertion_message_expr
+0x110a4		external	<EXTERNAL>::g_dbus_connection_get_unique_name
+0x110a8		external	<EXTERNAL>::bind_textdomain_codeset
+0x110ac		external	<EXTERNAL>::g_string_append_len
+0x110b4		external	<EXTERNAL>::g_variant_parse_error_print_context
+0x110b8		external	<EXTERNAL>::g_strdup_printf
+0x110bc		external	<EXTERNAL>::g_string_free
+0x110c0		external	<EXTERNAL>::g_variant_type_checked_
+0x110c4		external	<EXTERNAL>::g_option_context_set_summary
+0x110c8		external	<EXTERNAL>::g_hash_table_new_full
+0x110cc		external	<EXTERNAL>::g_dbus_connection_signal_unsubscribe
+0x110d0		external	<EXTERNAL>::strlen
+0x110d4		external	<EXTERNAL>::g_variant_iter_loop
+0x110d8		external	<EXTERNAL>::g_variant_iter_free
+0x110dc		external	<EXTERNAL>::g_option_context_parse
+0x110e0		external	<EXTERNAL>::g_variant_ref
+0x110e4		external	<EXTERNAL>::setlocale
+0x110e8		external	<EXTERNAL>::g_dbus_connection_new_for_address_sync
+0x110ec		external	<EXTERNAL>::g_variant_builder_end
+0x110f0		external	<EXTERNAL>::g_dbus_node_info_lookup_interface
+0x110f4		external	<EXTERNAL>::g_variant_get
+0x110f8		external	<EXTERNAL>::g_variant_is_object_path
+0x110fc		external	<EXTERNAL>::strtol
+0x11100		external	<EXTERNAL>::g_set_error
+0x11104		external	<EXTERNAL>::g_variant_type_free
+0x11108		external	<EXTERNAL>::g_option_context_add_group
+0x1110c		external	<EXTERNAL>::g_variant_parse
+0x11110		external	<EXTERNAL>::g_variant_builder_clear
+0x11114		external	<EXTERNAL>::g_list_sort
+0x11118		external	<EXTERNAL>::g_str_has_prefix
+0x1111c		external	<EXTERNAL>::g_io_error_quark
+0x11120		external	<EXTERNAL>::g_dbus_interface_info_lookup_method
+0x11124		external	<EXTERNAL>::g_variant_type_peek_string
+0x11128		external	<EXTERNAL>::g_variant_unref
+0x1112c		external	<EXTERNAL>::g_hash_table_lookup
+0x11130		external	<EXTERNAL>::g_bus_watch_name_on_connection
+0x11134		external	<EXTERNAL>::g_dbus_is_interface_name
+0x11138		external	<EXTERNAL>::g_dbus_is_member_name
+0x1113c		external	<EXTERNAL>::g_option_group_new
+0x11140		external	<EXTERNAL>::g_string_insert_c
+0x11144		external	<EXTERNAL>::g_variant_type_get_string_length
+0x11148		external	<EXTERNAL>::g_main_loop_unref
+0x1114c		external	<EXTERNAL>::g_bus_get_sync
+0x11150		external	<EXTERNAL>::textdomain
+0x11154		external	<EXTERNAL>::g_option_group_set_translation_domain
+0x11158		external	<EXTERNAL>::g_option_context_new
+0x1115c		external	<EXTERNAL>::g_hash_table_unref
+0x11160		external	<EXTERNAL>::g_error_free
+0x11164		external	<EXTERNAL>::g_ptr_array_unref
+0x11168		external	<EXTERNAL>::g_option_context_set_description
+0x1116c		external	<EXTERNAL>::g_variant_type_new
+0x11170		external	<EXTERNAL>::g_variant_iter_next_value
+0x11174		external	<EXTERNAL>::g_option_context_get_help
+0x11178		external	<EXTERNAL>::g_option_group_add_entries
+0x1117c		external	<EXTERNAL>::g_main_loop_run
+0x11180		external	<EXTERNAL>::g_dbus_connection_signal_subscribe
+0x11184		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x11188		external	<EXTERNAL>::g_string_append
+0x1118c		external	<EXTERNAL>::g_str_equal
+0x11190		external	<EXTERNAL>::g_variant_new
+0x11194		external	<EXTERNAL>::g_dbus_node_info_unref
+0x11198		external	<EXTERNAL>::g_option_context_set_help_enabled

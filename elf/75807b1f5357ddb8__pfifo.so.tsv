@@ -1,0 +1,26 @@
+address	line	status	symbol
+0x103f4	1	ok	_DT_INIT
+0x10424	8	ok	<EXTERNAL>::__cxa_finalize
+0x10430	15	ok	<EXTERNAL>::nl_cli_parse_u32
+0x1043c	22	ok	<EXTERNAL>::rtnl_qdisc_fifo_set_limit
+0x10448	29	ok	<EXTERNAL>::puts
+0x10460	38	ok	<EXTERNAL>::getopt_long
+0x1047c	45	ok	entry
+0x1048c	52	ok	_INIT_1
+0x1049c	59	ok	FUN_0001049c
+0x104c0	66	ok	FUN_000104c0
+0x104ec	72	ok	FUN_000104ec
+0x10520	78	ok	_FINI_0
+0x10560	89	ok	_INIT_0
+0x10564	95	ok	FUN_00010564
+0x105e4	120	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::nl_cli_tc_register
+0x22004		external	<EXTERNAL>::__cxa_finalize
+0x22008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2200c		external	<EXTERNAL>::nl_cli_parse_u32
+0x22010		external	<EXTERNAL>::rtnl_qdisc_fifo_set_limit
+0x22014		external	<EXTERNAL>::puts
+0x22018		external	<EXTERNAL>::__gmon_start__
+0x2201c		external	<EXTERNAL>::getopt_long
+0x22020		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x22024		external	<EXTERNAL>::nl_cli_tc_unregister

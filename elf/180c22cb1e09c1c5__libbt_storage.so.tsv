@@ -1,0 +1,60 @@
+address	line	status	symbol
+0x10764	1	ok	_DT_INIT
+0x10784	8	ok	<EXTERNAL>::BT_GL_SemaphoreTake
+0x1079c	15	ok	BT_NVM_crc32
+0x107a8	22	ok	<EXTERNAL>::fsync
+0x107b4	31	ok	<EXTERNAL>::chmod
+0x107c0	40	ok	<EXTERNAL>::read
+0x107cc	49	ok	<EXTERNAL>::write
+0x107d8	58	ok	BT_NVM_FS_Write
+0x107e4	65	ok	<EXTERNAL>::unlink
+0x107f0	74	ok	BT_NVM_FS_Init
+0x107fc	81	ok	<EXTERNAL>::BT_GL_SemaphoreGive
+0x10808	88	ok	<EXTERNAL>::printf
+0x10814	97	ok	<EXTERNAL>::open64
+0x10820	106	ok	<EXTERNAL>::close
+0x1082c	115	ok	<EXTERNAL>::logsystem_get_level
+0x10848	122	ok	<EXTERNAL>::lseek64
+0x10854	131	ok	<EXTERNAL>::puts
+0x10860	140	ok	<EXTERNAL>::BT_GL_SemaphoreDelete
+0x1086c	147	ok	<EXTERNAL>::ftruncate64
+0x10878	156	ok	<EXTERNAL>::BT_GL_SemaphoreCreate
+0x10884	163	ok	<EXTERNAL>::__cxa_finalize
+0x10890	170	ok	BT_NVM_FS_Read
+0x1089c	177	ok	entry
+0x108c0	184	ok	FUN_000108c0
+0x108ec	190	ok	FUN_000108ec
+0x10920	196	ok	_FINI_0
+0x10960	207	ok	_INIT_0
+0x10964	213	ok	BT_NVM_crc32
+0x10990	222	ok	BT_NVM_FS_Init
+0x10ab4	293	ok	BT_NVM_FS_Deinit
+0x10ad0	303	ok	BT_NVM_FS_Write
+0x10c00	387	ok	BT_NVM_FS_Read
+0x10d0c	462	ok	partition_init
+0x10e40	527	ok	partition_deinit
+0x10ea0	551	ok	partition_read
+0x1101c	637	ok	partition_write
+0x11140	702	ok	FUN_00011140
+0x1114c	709	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::BT_GL_SemaphoreTake
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x23008		external	<EXTERNAL>::fsync
+0x2300c		external	<EXTERNAL>::chmod
+0x23010		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23014		external	<EXTERNAL>::read
+0x23018		external	<EXTERNAL>::write
+0x2301c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23020		external	<EXTERNAL>::unlink
+0x23024		external	<EXTERNAL>::BT_GL_SemaphoreGive
+0x23028		external	<EXTERNAL>::printf
+0x2302c		external	<EXTERNAL>::open64
+0x23030		external	<EXTERNAL>::close
+0x23034		external	<EXTERNAL>::logsystem_get_level
+0x23038		external	<EXTERNAL>::__xstat64
+0x2303c		external	<EXTERNAL>::lseek64
+0x23040		external	<EXTERNAL>::puts
+0x23044		external	<EXTERNAL>::BT_GL_SemaphoreDelete
+0x23048		external	<EXTERNAL>::ftruncate64
+0x2304c		external	<EXTERNAL>::BT_GL_SemaphoreCreate
+0x23050		external	<EXTERNAL>::__cxa_finalize

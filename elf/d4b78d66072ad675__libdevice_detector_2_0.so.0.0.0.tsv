@@ -1,0 +1,129 @@
+address	line	status	symbol
+0x12390	1	ok	_DT_INIT
+0x123b0	8	ok	<EXTERNAL>::std::__cxx11::string::string
+0x123bc	15	ok	splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>::putRef
+0x123c8	22	ok	<EXTERNAL>::std::__cxx11::string::append
+0x123d4	29	ok	<EXTERNAL>::__cxa_begin_catch
+0x123e0	36	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_erase
+0x123ec	47	ok	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x123f8	54	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_copy<std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_Alloc_node>
+0x12404	70	ok	std::_Rb_tree<splus_detector::DeviceDetector::Notifier*,std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>,std::_Select1st<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>,std::less<splus_detector::DeviceDetector::Notifier*>,std::allocator<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>>::_M_erase
+0x1241c	81	ok	splus_detector::DeviceDetectorImpl::SubscriberNotifier::getBusNum
+0x12428	88	ok	<EXTERNAL>::std::__cxx11::string::string
+0x12434	95	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x12440	102	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::find
+0x1244c	113	ok	splus_detector::DeviceDetectorImpl::SubscriberNotifier::getItfNum
+0x12458	120	ok	<EXTERNAL>::__cxa_guard_release
+0x12464	127	ok	<EXTERNAL>::operator.delete
+0x12470	134	ok	<EXTERNAL>::splus_pps::Subscriber::self
+0x1247c	141	ok	<EXTERNAL>::std::__cxx11::string::find
+0x12488	148	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbInterface>>
+0x12494	158	ok	<EXTERNAL>::__aeabi_atexit
+0x124a0	165	ok	splus_shared_ptr::reference_count::dec
+0x124ac	172	ok	splus_detector::DeviceDetector::UsbDevice::UsbDevice
+0x124b8	180	ok	<EXTERNAL>::__gxx_personality_v0
+0x124c4	187	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x124d0	196	ok	<EXTERNAL>::strlen
+0x124dc	205	ok	<EXTERNAL>::__cxa_guard_abort
+0x124e8	212	ok	<EXTERNAL>::__cxa_end_cleanup
+0x124f4	219	ok	splus_detector::DeviceDetectorImpl::detach
+0x12500	226	ok	<EXTERNAL>::atoi
+0x1250c	235	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x12518	242	ok	<EXTERNAL>::__cxa_end_catch
+0x12524	249	ok	<EXTERNAL>::__cxa_guard_acquire
+0x12530	256	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::_M_erase
+0x1253c	267	ok	splus_detector::DeviceDetectorImpl::detach
+0x12548	275	ok	splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::putRef
+0x12554	282	ok	splus_detector::DeviceDetectorImpl::attach
+0x12560	291	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::erase
+0x1256c	302	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x12578	309	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x12584	316	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x12590	323	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbDevice>>
+0x1259c	333	ok	splus_detector::DeviceDetector::UsbDevice::~UsbDevice
+0x125a8	340	ok	splus_detector::DeviceDetector::UsbInterface::UsbInterface
+0x125b4	348	ok	<EXTERNAL>::operator.delete
+0x125c0	355	ok	<EXTERNAL>::__cxa_rethrow
+0x125cc	362	ok	<EXTERNAL>::operator.new
+0x125d8	371	ok	splus_detector::DeviceDetectorImpl::DeviceDetectorImpl
+0x125e4	378	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x125f0	385	ok	<EXTERNAL>::std::__cxx11::string::append
+0x125fc	392	ok	splus_detector::DeviceDetectorImpl::attach
+0x12608	400	ok	std::_Rb_tree<splus_detector::DeviceDetector::Notifier*,std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>,std::_Select1st<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>,std::less<splus_detector::DeviceDetector::Notifier*>,std::allocator<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>>::_M_emplace_unique<std::pair<splus_detector::DeviceDetector::Notifier*,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>
+0x12614	412	ok	<EXTERNAL>::__cxa_finalize
+0x12620	419	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::erase
+0x1262c	430	ok	splus_detector::DeviceDetector::UsbInterface::~UsbInterface
+0x12638	437	ok	entry
+0x1265c	444	ok	FUN_0001265c
+0x12688	450	ok	FUN_00012688
+0x126bc	456	ok	_FINI_0
+0x126fc	467	ok	_INIT_0
+0x12700	473	ok	splus_detector::DeviceDetectorImpl::SubscriberNotifier::~SubscriberNotifier
+0x12702	481	ok	splus_detector::DeviceDetectorImpl::stop
+0x12712	493	ok	splus_detector::DeviceDetectorImpl::start
+0x12722	505	ok	splus_detector::DeviceDetectorImpl::SubscriberNotifier::~SubscriberNotifier
+0x12730	514	ok	FUN_00012730
+0x12744	529	ok	splus_shared_ptr::reference_count::dec
+0x1276e	556	ok	splus_detector::DeviceDetector::UsbInterface::~UsbInterface
+0x12782	565	ok	splus_detector::DeviceDetectorImpl::SubscriberNotifier::getBusNum
+0x127f2	612	ok	splus_detector::DeviceDetectorImpl::SubscriberNotifier::getItfNum
+0x1284c	649	ok	splus_detector::DeviceDetector::UsbInterface::UsbInterface
+0x12876	659	ok	FUN_00012876
+0x128b6	674	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_erase
+0x128dc	693	ok	splus_detector::DeviceDetector::UsbDevice::~UsbDevice
+0x12902	706	ok	splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>::putRef
+0x12938	727	ok	std::_Rb_tree<splus_detector::DeviceDetector::Notifier*,std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>,std::_Select1st<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>,std::less<splus_detector::DeviceDetector::Notifier*>,std::allocator<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>>::_M_emplace_unique<std::pair<splus_detector::DeviceDetector::Notifier*,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>
+0x129e0	801	ok	splus_detector::DeviceDetectorImpl::registerNotifier
+0x12a16	823	ok	splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::putRef
+0x12a4c	844	ok	std::_Rb_tree<splus_detector::DeviceDetector::Notifier*,std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>,std::_Select1st<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>,std::less<splus_detector::DeviceDetector::Notifier*>,std::allocator<std::pair<splus_detector::DeviceDetector::Notifier*const,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>>::_M_erase
+0x12a72	863	ok	splus_detector::DeviceDetectorImpl::unregisterNotifier
+0x12b16	940	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::_M_erase
+0x12b3c	959	ok	splus_detector::DeviceDetectorImpl::DeviceDetectorImpl
+0x12c08	1003	ok	splus_detector::DeviceDetector::self
+0x12c80	1019	ok	splus_detector::DeviceDetectorImpl::~DeviceDetectorImpl
+0x12cd0	1043	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::find
+0x12cfa	1080	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbDevice>>
+0x12df4	1175	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbInterface>>
+0x12eac	1248	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbDevice>>>::erase
+0x12f58	1327	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::erase
+0x13004	1406	ok	std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_M_copy<std::_Rb_tree<int,std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>,std::_Select1st<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>,std::less<int>,std::allocator<std::pair<int_const,splus_detector::DeviceDetector::UsbInterface>>>::_Alloc_node>
+0x13074	1443	ok	splus_detector::DeviceDetector::UsbDevice::UsbDevice
+0x130fc	1494	ok	splus_detector::DeviceDetectorImpl::attach
+0x13212	1576	ok	splus_detector::DeviceDetectorImpl::detach
+0x132d2	1631	ok	splus_detector::DeviceDetectorImpl::attach
+0x133c2	1686	ok	splus_detector::DeviceDetectorImpl::detach
+0x13478	1730	ok	splus_detector::DeviceDetectorImpl::SubscriberNotifier::notify
+0x136a4	1861	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::std::__cxx11::string::string
+0x25004		external	<EXTERNAL>::std::__cxx11::string::append
+0x25008		external	<EXTERNAL>::__cxa_begin_catch
+0x2500c		external	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x25010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x25014		external	<EXTERNAL>::__gmon_start__
+0x25018		external	<EXTERNAL>::std::__cxx11::string::string
+0x2501c		external	<EXTERNAL>::std::__cxx11::string::compare
+0x25020		external	<EXTERNAL>::__cxa_guard_release
+0x25024		external	<EXTERNAL>::operator.delete
+0x25028		external	<EXTERNAL>::splus_pps::Subscriber::self
+0x2502c		external	<EXTERNAL>::std::__cxx11::string::find
+0x25030		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x25034		external	<EXTERNAL>::__aeabi_atexit
+0x25038		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2503c		external	<EXTERNAL>::__gxx_personality_v0
+0x25040		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x25044		external	<EXTERNAL>::strlen
+0x25048		external	<EXTERNAL>::__cxa_guard_abort
+0x2504c		external	<EXTERNAL>::__cxa_end_cleanup
+0x25050		external	<EXTERNAL>::atoi
+0x25054		external	<EXTERNAL>::std::_Rb_tree_increment
+0x25058		external	<EXTERNAL>::__cxa_end_catch
+0x2505c		external	<EXTERNAL>::__cxa_guard_acquire
+0x25064		external	<EXTERNAL>::std::_Rb_tree_increment
+0x25068		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x2506c		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x25070		external	<EXTERNAL>::operator.delete
+0x25074		external	<EXTERNAL>::__cxa_rethrow
+0x25078		external	<EXTERNAL>::operator.new
+0x2507c		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x25080		external	<EXTERNAL>::std::__cxx11::string::append
+0x25088		external	<EXTERNAL>::__cxa_finalize

@@ -1,0 +1,115 @@
+address	line	status	symbol
+0x10988	1	ok	_DT_INIT
+0x109a8	8	ok	<EXTERNAL>::pthread_mutex_unlock
+0x109b4	17	ok	<EXTERNAL>::calloc
+0x109c0	26	ok	<EXTERNAL>::__cxa_finalize
+0x109cc	33	ok	<EXTERNAL>::pthread_attr_destroy
+0x109d8	42	ok	<EXTERNAL>::__libc_fatal
+0x109e8	49	ok	<EXTERNAL>::free
+0x109f4	56	ok	<EXTERNAL>::pthread_mutex_lock
+0x10a00	65	ok	<EXTERNAL>::memcpy
+0x10a0c	74	ok	<EXTERNAL>::__assert_perror_fail
+0x10a18	81	ok	<EXTERNAL>::pthread_attr_setstacksize
+0x10a24	90	ok	<EXTERNAL>::pthread_setcancelstate
+0x10a30	99	ok	<EXTERNAL>::realloc
+0x10a3c	108	ok	<EXTERNAL>::gettimeofday
+0x10a48	117	ok	<EXTERNAL>::pthread_sigmask
+0x10a54	126	ok	<EXTERNAL>::pthread_create
+0x10a60	136	ok	<EXTERNAL>::__pthread_get_minstack
+0x10a6c	143	ok	<EXTERNAL>::__gnu_Unwind_Find_exidx
+0x10a78	150	ok	<EXTERNAL>::malloc
+0x10a84	159	ok	<EXTERNAL>::__cxa_begin_cleanup
+0x10a9c	166	ok	<EXTERNAL>::getpid
+0x10aa8	175	ok	<EXTERNAL>::__cxa_type_match
+0x10ab4	182	ok	<EXTERNAL>::pthread_attr_init
+0x10ac0	191	ok	<EXTERNAL>::sigfillset
+0x10acc	200	ok	<EXTERNAL>::pthread_exit
+0x10ad8	207	ok	<EXTERNAL>::pthread_cond_timedwait
+0x10ae4	216	ok	<EXTERNAL>::sigemptyset
+0x10af0	225	ok	<EXTERNAL>::__gai_sigqueue
+0x10afc	232	ok	<EXTERNAL>::getaddrinfo
+0x10b08	241	ok	<EXTERNAL>::pthread_attr_setdetachstate
+0x10b14	250	ok	<EXTERNAL>::pthread_cond_signal
+0x10b20	259	ok	<EXTERNAL>::abort
+0x10b2c	266	ok	<EXTERNAL>::__assert_fail
+0x10b40	273	partial	entry
+0x10b4c	280	ok	FUN_00010b4c
+0x10b70	287	ok	FUN_00010b70
+0x10b9c	293	ok	FUN_00010b9c
+0x10bd0	299	ok	_FINI_0
+0x10c10	310	ok	_INIT_0
+0x10c14	316	ok	gai_cancel
+0x10c54	336	ok	gai_error
+0x10e30	342	ok	FUN_00010e30
+0x10e4c	353	ok	FUN_00010e4c
+0x10ea4	387	ok	FUN_00010ea4
+0x110ec	516	ok	FUN_000110ec
+0x11134	575	ok	FUN_00011134
+0x111ac	612	ok	FUN_000111ac
+0x11210	983	recovered	gai_suspend
+0x113bc	1320	ok	getaddrinfo_a
+0x115e0	1507	ok	FUN_000115e0
+0x115e8	1514	ok	FUN_000115e8
+0x115fc	1529	ok	FUN_000115fc
+0x1165c	1568	ok	FUN_0001165c
+0x11690	1583	ok	FUN_00011690
+0x11794	1636	ok	FUN_00011794
+0x117a4	1648	ok	FUN_000117a4
+0x117a8	1654	ok	FUN_000117a8
+0x119a8	1674	ok	FUN_000119a8
+0x119e0	1698	ok	FUN_000119e0
+0x119f8	1707	ok	FUN_000119f8
+0x11a30	1731	ok	FUN_00011a30
+0x11acc	1741	ok	FUN_00011acc
+0x11db8	1941	ok	FUN_00011db8
+0x12078	2175	ok	FUN_00012078
+0x12090	2182	ok	FUN_00012090
+0x12098	2188	ok	FUN_00012098
+0x120a0	2227	ok	FUN_000120a0
+0x120a8	2233	ok	FUN_000120a8
+0x120b0	2272	ok	FUN_000120b0
+0x120b8	2278	ok	FUN_000120b8
+0x120c0	2317	ok	FUN_000120c0
+0x12104	2356	ok	FUN_00012104
+0x12148	2395	ok	FUN_00012148
+0x1215c	2410	ok	FUN_0001215c
+0x12224	2425	ok	FUN_00012224
+0x1225c	2449	ok	FUN_0001225c
+0x1227c	2458	ok	FUN_0001227c
+0x125b8	2610	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::pthread_mutex_unlock
+0x24004		external	<EXTERNAL>::calloc
+0x24008		external	<EXTERNAL>::__cxa_finalize
+0x2400c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24010		external	<EXTERNAL>::pthread_attr_destroy
+0x24014		external	<EXTERNAL>::__libc_fatal
+0x24018		external	<EXTERNAL>::free
+0x2401c		external	<EXTERNAL>::pthread_mutex_lock
+0x24020		external	<EXTERNAL>::memcpy
+0x24024		external	<EXTERNAL>::__assert_perror_fail
+0x24028		external	<EXTERNAL>::pthread_attr_setstacksize
+0x2402c		external	<EXTERNAL>::pthread_setcancelstate
+0x24030		external	<EXTERNAL>::realloc
+0x24034		external	<EXTERNAL>::gettimeofday
+0x24038		external	<EXTERNAL>::pthread_sigmask
+0x2403c		external	<EXTERNAL>::pthread_create
+0x24040		external	<EXTERNAL>::__pthread_get_minstack
+0x24044		external	<EXTERNAL>::__gnu_Unwind_Find_exidx
+0x24048		external	<EXTERNAL>::malloc
+0x2404c		external	<EXTERNAL>::__cxa_begin_cleanup
+0x24050		external	<EXTERNAL>::__gmon_start__
+0x24054		external	<EXTERNAL>::getpid
+0x24058		external	<EXTERNAL>::__cxa_type_match
+0x2405c		external	<EXTERNAL>::pthread_attr_init
+0x24060		external	<EXTERNAL>::sigfillset
+0x24064		external	<EXTERNAL>::pthread_exit
+0x24068		external	<EXTERNAL>::pthread_cond_timedwait
+0x2406c		external	<EXTERNAL>::sigemptyset
+0x24070		external	<EXTERNAL>::__gai_sigqueue
+0x24074		external	<EXTERNAL>::getaddrinfo
+0x24078		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2407c		external	<EXTERNAL>::pthread_attr_setdetachstate
+0x24080		external	<EXTERNAL>::pthread_cond_signal
+0x24084		external	<EXTERNAL>::abort
+0x24088		external	<EXTERNAL>::__cxa_call_unexpected
+0x2408c		external	<EXTERNAL>::__assert_fail

@@ -1,0 +1,181 @@
+address	line	status	symbol
+0x12e20	1	ok	_DT_INIT
+0x12e40	8	ok	android::Mutex::Autolock::~Autolock
+0x12e4c	15	ok	<EXTERNAL>::android::RefBase::incStrong
+0x12e58	22	ok	service_utils::EventLooper::~EventLooper
+0x12e64	29	ok	<EXTERNAL>::strerror
+0x12e70	38	ok	<EXTERNAL>::memcmp
+0x12e7c	47	ok	<EXTERNAL>::android::Looper::removeFd
+0x12e88	54	ok	<EXTERNAL>::android::Thread::Thread
+0x12ea0	61	ok	<EXTERNAL>::android::Looper::setForThread
+0x12eac	68	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x12eb8	75	ok	<EXTERNAL>::memset
+0x12ec4	84	ok	android::sp<service_utils::Uevent>::~sp
+0x12ed0	91	ok	<EXTERNAL>::__assert_fail
+0x12edc	98	ok	<EXTERNAL>::android::Looper::Looper
+0x12ee8	105	ok	<EXTERNAL>::free
+0x12ef4	112	ok	<EXTERNAL>::uevent_open_socket
+0x12f00	119	ok	android::sp<service_utils::EventLooper>::operator=
+0x12f0c	128	ok	<EXTERNAL>::__android_log_print
+0x12f18	135	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::~SortedVector
+0x12f24	146	ok	<EXTERNAL>::__gxx_personality_v0
+0x12f30	153	ok	<EXTERNAL>::pthread_mutex_unlock
+0x12f3c	162	ok	<EXTERNAL>::pthread_mutex_lock
+0x12f48	171	ok	<EXTERNAL>::strlen
+0x12f54	180	ok	<EXTERNAL>::android::RefBase::decStrong
+0x12f60	187	ok	<EXTERNAL>::android::Looper::wake
+0x12f6c	194	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x12f78	201	ok	<EXTERNAL>::__cxa_end_cleanup
+0x12f84	208	ok	<EXTERNAL>::android::Thread::~Thread
+0x12f90	215	ok	<EXTERNAL>::pthread_mutex_destroy
+0x12f9c	224	ok	<EXTERNAL>::atoi
+0x12fa8	233	ok	<EXTERNAL>::android::Looper::getForThread
+0x12fb4	240	ok	<EXTERNAL>::android::VectorImpl::clear
+0x12fc0	247	ok	<EXTERNAL>::pthread_mutex_init
+0x12fcc	256	ok	<EXTERNAL>::android::Looper::pollOnce
+0x12fd8	263	ok	android::sp<service_utils::UeventObserverNotifier>::~sp
+0x12fe4	272	ok	service_utils::Uevent::~Uevent
+0x12ff0	279	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x12ffc	286	ok	<EXTERNAL>::close
+0x13008	295	ok	android::sp<android::Looper>::~sp
+0x13014	302	ok	service_utils::Uevent::decode
+0x13020	309	ok	service_utils::UeventObserver::notify
+0x1302c	316	ok	<EXTERNAL>::strdup
+0x13038	325	ok	<EXTERNAL>::android::RefBase::RefBase
+0x13044	332	ok	<EXTERNAL>::uevent_kernel_multicast_recv
+0x13050	339	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x1305c	346	ok	android::sp<service_utils::EventLooper>::~sp
+0x13078	353	ok	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x13084	361	ok	android::sp<service_utils::UeventObserverNotifier>::sp
+0x13090	370	ok	service_utils::UeventObserver::~UeventObserver
+0x130ac	377	ok	<EXTERNAL>::strncmp
+0x130b8	386	ok	<EXTERNAL>::android::Looper::addFd
+0x130c4	395	ok	<EXTERNAL>::operator.delete
+0x130d0	402	ok	<EXTERNAL>::android::SortedVectorImpl::remove
+0x130dc	409	ok	<EXTERNAL>::operator.new
+0x130e8	418	ok	service_utils::Uevent::Uevent
+0x130f4	425	ok	service_utils::EventLooper::EventLooper
+0x13100	432	ok	<EXTERNAL>::strcmp
+0x1310c	441	ok	<EXTERNAL>::__errno_location
+0x13128	450	ok	<EXTERNAL>::__cxa_finalize
+0x13134	457	ok	entry
+0x13158	464	ok	FUN_00013158
+0x13184	470	ok	FUN_00013184
+0x131b8	476	ok	_FINI_0
+0x131f8	487	ok	_INIT_0
+0x131fc	493	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_construct
+0x1320c	510	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::~SortedVector
+0x13234	524	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::~SortedVector
+0x13248	537	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_compare
+0x13260	557	ok	android::Mutex::Autolock::~Autolock
+0x1326e	564	ok	service_utils::UeventObserver::start
+0x13274	571	ok	service_utils::UeventObserver::stop
+0x1327a	578	ok	android::sp<service_utils::Uevent>::~sp
+0x13294	591	ok	android::sp<service_utils::EventLooper>::~sp
+0x132ae	604	ok	android::sp<android::Looper>::~sp
+0x132c0	613	ok	android::sp<service_utils::EventLooper>::operator=
+0x13454	631	ok	service_utils::UeventObserver::UeventObserver
+0x1345c	675	ok	service_utils::UeventObserver::UeventObserver
+0x134fc	718	ok	service_utils::UeventObserver::~UeventObserver
+0x13504	746	ok	service_utils::UeventObserver::~UeventObserver
+0x1350c	771	ok	service_utils::UeventObserver::~UeventObserver
+0x1351e	778	ok	service_utils::UeventObserver::~UeventObserver
+0x13532	786	ok	service_utils::UeventObserver::~UeventObserver
+0x13544	793	ok	android::sp<service_utils::UeventObserverNotifier>::sp
+0x13560	808	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_splat
+0x13588	827	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_copy
+0x135b2	849	ok	android::sp<service_utils::UeventObserverNotifier>::~sp
+0x135cc	863	ok	service_utils::UeventObserver::add
+0x13618	880	ok	service_utils::UeventObserver::remove
+0x1365c	899	ok	service_utils::UeventObserver::notify
+0x136d0	924	ok	service_utils::LooperListenser
+0x137d0	968	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_destroy
+0x137e6	988	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_move_backward
+0x1381a	1010	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_move_forward
+0x1384a	1037	ok	service_utils::EventLooper::threadLoop
+0x13862	1044	ok	service_utils::EventLooper::threadLoop
+0x13874	1051	ok	service_utils::EventLooper::EventLooper
+0x138a4	1074	ok	service_utils::EventLooper::EventLooper
+0x13924	1094	ok	service_utils::EventLooper::start
+0x13944	1104	ok	service_utils::EventLooper::stop
+0x139f0	1114	ok	service_utils::EventLooper::~EventLooper
+0x139f8	1134	ok	service_utils::EventLooper::~EventLooper
+0x13a00	1150	ok	service_utils::EventLooper::~EventLooper
+0x13a12	1157	ok	service_utils::EventLooper::~EventLooper
+0x13a24	1164	ok	service_utils::EventLooper::~EventLooper
+0x13a38	1172	ok	service_utils::EventLooper::~EventLooper
+0x13a4a	1179	ok	service_utils::EventLooper::~EventLooper
+0x13a5c	1186	ok	service_utils::EventLooper::readyToRun
+0x13aa8	1205	ok	service_utils::EventLooper::readyToRun
+0x13aba	1212	ok	FUN_00013aba
+0x13ada	1227	ok	service_utils::Uevent::Uevent
+0x13b14	1248	ok	service_utils::Uevent::Uevent
+0x13be8	1264	ok	service_utils::Uevent::~Uevent
+0x13bf0	1296	ok	service_utils::Uevent::~Uevent
+0x13c02	1303	ok	service_utils::Uevent::~Uevent
+0x13c18	1311	ok	service_utils::Uevent::~Uevent
+0x13c2a	1318	ok	service_utils::Uevent::~Uevent
+0x13c34	1356	ok	service_utils::Uevent::paramName
+0x13c64	1367	ok	service_utils::Uevent::paramValue
+0x13c98	1378	ok	service_utils::Uevent::findParam
+0x13cd4	1404	ok	service_utils::Uevent::dump
+0x13d7c	1427	ok	service_utils::Uevent::decode
+0x13ed4	1543	ok	service_utils::Uevent::Uevent
+0x13f60	1565	ok	service_utils::Uevent::Uevent
+0x13fc0	1589	ok	_DT_FINI
+0x26004		external	<EXTERNAL>::android::RefBase::incStrong
+0x26008		external	<EXTERNAL>::strerror
+0x2600c		external	<EXTERNAL>::memcmp
+0x26010		external	<EXTERNAL>::android::Looper::removeFd
+0x26014		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x26018		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2601c		external	<EXTERNAL>::android::Thread::Thread
+0x26020		external	<EXTERNAL>::__gmon_start__
+0x26024		external	<EXTERNAL>::android::Looper::setForThread
+0x26028		external	<EXTERNAL>::android::Thread::requestExit
+0x2602c		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x26030		external	<EXTERNAL>::memset
+0x26034		external	<EXTERNAL>::__assert_fail
+0x26038		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2603c		external	<EXTERNAL>::__cxa_pure_virtual
+0x26040		external	<EXTERNAL>::android::Looper::Looper
+0x26044		external	<EXTERNAL>::free
+0x26048		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x2604c		external	<EXTERNAL>::uevent_open_socket
+0x26050		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x26054		external	<EXTERNAL>::__android_log_print
+0x26058		external	<EXTERNAL>::__gxx_personality_v0
+0x2605c		external	<EXTERNAL>::pthread_mutex_unlock
+0x26060		external	<EXTERNAL>::android::Thread::run
+0x26064		external	<EXTERNAL>::pthread_mutex_lock
+0x26068		external	<EXTERNAL>::strlen
+0x2606c		external	<EXTERNAL>::android::RefBase::decStrong
+0x26070		external	<EXTERNAL>::android::Looper::wake
+0x26074		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x26078		external	<EXTERNAL>::__cxa_end_cleanup
+0x2607c		external	<EXTERNAL>::android::Thread::~Thread
+0x26080		external	<EXTERNAL>::pthread_mutex_destroy
+0x26084		external	<EXTERNAL>::atoi
+0x26088		external	<EXTERNAL>::android::Looper::getForThread
+0x2608c		external	<EXTERNAL>::android::VectorImpl::clear
+0x26090		external	<EXTERNAL>::pthread_mutex_init
+0x26094		external	<EXTERNAL>::android::Looper::pollOnce
+0x26098		external	<EXTERNAL>::android::RefBase::~RefBase
+0x2609c		external	<EXTERNAL>::close
+0x260a4		external	<EXTERNAL>::strdup
+0x260a8		external	<EXTERNAL>::android::RefBase::RefBase
+0x260ac		external	<EXTERNAL>::uevent_kernel_multicast_recv
+0x260b0		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x260b8		external	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x260bc		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x260c0		external	<EXTERNAL>::android::Thread::join
+0x260c4		external	<EXTERNAL>::strncmp
+0x260c8		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x260cc		external	<EXTERNAL>::android::Looper::addFd
+0x260d0		external	<EXTERNAL>::operator.delete
+0x260d4		external	<EXTERNAL>::android::SortedVectorImpl::remove
+0x260d8		external	<EXTERNAL>::operator.new
+0x260dc		external	<EXTERNAL>::strcmp
+0x260e0		external	<EXTERNAL>::android::Thread::readyToRun
+0x260e4		external	<EXTERNAL>::__errno_location
+0x260e8		external	<EXTERNAL>::__cxa_finalize

@@ -1,0 +1,44 @@
+address	line	status	symbol
+0x106a0	1	ok	_DT_INIT
+0x106c0	8	ok	<EXTERNAL>::sigemptyset
+0x106cc	17	ok	<EXTERNAL>::abort
+0x106d8	24	ok	<EXTERNAL>::__libc_start_main
+0x106f0	31	ok	<EXTERNAL>::ioctl
+0x106fc	40	ok	<EXTERNAL>::getopt
+0x10708	49	ok	<EXTERNAL>::memcpy
+0x10714	58	ok	<EXTERNAL>::printf
+0x10720	67	ok	<EXTERNAL>::open64
+0x1072c	76	ok	<EXTERNAL>::atoi
+0x10738	85	ok	<EXTERNAL>::close
+0x10744	94	ok	<EXTERNAL>::__ctype_b_loc
+0x10750	103	ok	<EXTERNAL>::fprintf
+0x1075c	112	ok	<EXTERNAL>::sigaction
+0x10768	121	ok	<EXTERNAL>::sleep
+0x10778	130	ok	<EXTERNAL>::puts
+0x10784	139	ok	FUN_00010784
+0x10a4c	298	ok	entry
+0x10a7c	309	ok	FUN_00010a7c
+0x10aa0	316	ok	FUN_00010aa0
+0x10ac4	322	ok	FUN_00010ac4
+0x10af0	328	ok	_FINI_0
+0x10b08	338	ok	_INIT_0
+0x10b0c	344	ok	FUN_00010b0c
+0x10b64	367	ok	FUN_00010b64
+0x10ba8	378	ok	FUN_00010ba8
+0x10bec	395	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x2301c		external	<EXTERNAL>::sigemptyset
+0x23020		external	<EXTERNAL>::__ctype_b_loc
+0x23024		external	<EXTERNAL>::sigaction
+0x23028		external	<EXTERNAL>::sleep
+0x2302c		external	<EXTERNAL>::puts
+0x23030		external	<EXTERNAL>::abort
+0x23034		external	<EXTERNAL>::getopt
+0x23038		external	<EXTERNAL>::printf
+0x2303c		external	<EXTERNAL>::close
+0x23040		external	<EXTERNAL>::fprintf
+0x23044		external	<EXTERNAL>::__libc_start_main
+0x23048		external	<EXTERNAL>::ioctl
+0x2304c		external	<EXTERNAL>::memcpy
+0x23050		external	<EXTERNAL>::open64
+0x23054		external	<EXTERNAL>::atoi

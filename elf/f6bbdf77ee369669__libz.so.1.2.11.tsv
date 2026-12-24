@@ -1,0 +1,189 @@
+address	line	status	symbol
+0x42151a44	1	ok	_DT_INIT
+0x42151a64	8	ok	crc32_z
+0x42151a68	15	ok	crc32_z
+0x42151a74	22	ok	gzvprintf
+0x42151a80	29	ok	<EXTERNAL>::raise
+0x42151a8c	38	ok	gzseek64
+0x42151a98	45	ok	<EXTERNAL>::__cxa_finalize
+0x42151aa4	52	ok	inflate
+0x42151ab0	59	ok	<EXTERNAL>::read
+0x42151ad0	68	ok	<EXTERNAL>::free
+0x42151adc	75	ok	gzgetc
+0x42151ae0	82	ok	gzgetc
+0x42151aec	89	ok	crc32
+0x42151af8	96	ok	<EXTERNAL>::memcpy
+0x42151b18	105	ok	deflateReset
+0x42151b24	112	ok	deflate
+0x42151b30	119	ok	<EXTERNAL>::lseek64
+0x42151b3c	128	ok	gztell64
+0x42151b48	135	ok	deflateInit2_
+0x42151b54	142	ok	deflateParams
+0x42151b64	149	ok	<EXTERNAL>::malloc
+0x42151b70	158	ok	deflateInit_
+0x42151b7c	165	ok	<EXTERNAL>::strerror
+0x42151b94	174	ok	<EXTERNAL>::open
+0x42151ba0	183	ok	uncompress2
+0x42151bac	190	ok	inflateEnd
+0x42151bb8	197	ok	<EXTERNAL>::strlen
+0x42151bc4	206	ok	adler32
+0x42151bd0	213	ok	<EXTERNAL>::__errno_location
+0x42151bdc	222	ok	<EXTERNAL>::snprintf
+0x42151be8	231	ok	<EXTERNAL>::memset
+0x42151c04	240	ok	<EXTERNAL>::write
+0x42151c10	249	ok	deflateEnd
+0x42151c1c	256	ok	gzrewind
+0x42151c28	263	ok	<EXTERNAL>::memchr
+0x42151c34	272	ok	gzoffset64
+0x42151c40	279	ok	inflateInit_
+0x42151c4c	286	ok	compress2
+0x42151c5c	293	ok	inflateInit2_
+0x42151c68	300	ok	<EXTERNAL>::vsnprintf
+0x42151c78	309	ok	inflateReset
+0x42151c84	316	ok	deflateResetKeep
+0x42151c90	323	ok	inflateReset2
+0x42151c9c	330	ok	adler32_z
+0x42151ca0	337	ok	adler32_z
+0x42151cac	344	ok	<EXTERNAL>::close
+0x42151cb8	353	ok	entry
+0x42151cdc	360	ok	FUN_42151cdc
+0x42151d08	366	ok	FUN_42151d08
+0x42151d3c	372	ok	_FINI_0
+0x42151d7c	383	ok	_INIT_0
+0x42151d80	389	ok	adler32_z
+0x421520f4	642	ok	adler32
+0x421520f8	649	ok	adler32_combine
+0x42152180	682	ok	adler32_combine64
+0x421523b0	715	ok	get_crc_table
+0x421523bc	721	ok	crc32_z
+0x4215284c	852	ok	crc32
+0x42152850	859	ok	crc32_combine
+0x42152854	1015	ok	crc32_combine64
+0x42152858	1169	ok	FUN_42152858
+0x42152a0c	1281	ok	FUN_42152a0c
+0x42152c50	1431	ok	FUN_42152c50
+0x4215314c	1761	ok	FUN_4215314c
+0x42153508	2014	ok	FUN_42153508
+0x42153990	2329	ok	deflateSetDictionary
+0x42153b60	2457	ok	deflateGetDictionary
+0x42153c14	2499	ok	deflateResetKeep
+0x42153cec	2568	ok	deflateReset
+0x42153d60	2609	ok	deflateSetHeader
+0x42153dec	2648	ok	deflatePending
+0x42153e80	2686	ok	deflatePrime
+0x42153f70	2732	ok	deflateTune
+0x4215400c	2772	ok	deflateBound
+0x42154130	2857	ok	deflate
+0x42155194	3898	ok	deflateParams
+0x42155354	4030	ok	deflateEnd
+0x42155420	4092	ok	deflateInit2_
+0x42155618	4222	ok	deflateInit_
+0x42155634	4229	ok	deflateCopy
+0x42155808	4329	ok	inflateBackInit_
+0x421558ac	4376	ok	inflateBack
+0x42156684	5278	ok	inflateBackEnd
+0x421566ac	5292	ok	FUN_421566ac
+0x42156f18	5786	ok	inflateResetKeep
+0x42156fa8	5821	ok	inflateReset
+0x42156fe4	5865	ok	inflateReset2
+0x4215706c	5902	ok	inflateInit2_
+0x421570fc	5953	ok	inflateInit_
+0x42157108	5960	ok	inflatePrime
+0x42157174	5990	ok	inflate
+0x42158c28	7753	ok	inflateEnd
+0x42158c74	7778	ok	inflateGetDictionary
+0x42158ce0	7807	ok	inflateSetDictionary
+0x42158e04	7900	ok	inflateGetHeader
+0x42158e3c	7915	ok	inflateSync
+0x42159010	8097	ok	inflateSyncPoint
+0x4215904c	8113	ok	inflateCopy
+0x421591e0	8217	ok	inflateUndermine
+0x42159214	8231	ok	inflateValidate
+0x42159254	8249	ok	inflateMark
+0x421592ac	8273	ok	inflateCodesUsed
+0x421592e0	8286	ok	FUN_421592e0
+0x42159b98	8816	ok	FUN_42159b98
+0x42159c6c	8908	ok	FUN_42159c6c
+0x4215a1ec	9209	ok	FUN_4215a1ec
+0x4215a564	9409	ok	FUN_4215a564
+0x4215a61c	9468	ok	FUN_4215a61c
+0x4215ada8	9959	ok	FUN_4215ada8
+0x4215ae44	9994	ok	FUN_4215ae44
+0x4215af40	10062	ok	FUN_4215af40
+0x4215af98	10089	ok	FUN_4215af98
+0x4215b080	10161	ok	FUN_4215b080
+0x4215b6bc	10499	ok	zlibVersion
+0x4215b6c8	10505	ok	zlibCompileFlags
+0x4215b6cc	10511	ok	zError
+0x4215b6e8	10517	ok	FUN_4215b6e8
+0x4215b6f8	10524	ok	compress2
+0x4215b78c	10583	ok	compress
+0x4215b7a0	10590	ok	compressBound
+0x4215b7b4	10596	ok	uncompress2
+0x4215b8a0	10677	ok	uncompress
+0x4215b8b4	10684	ok	gzclose
+0x4215b8d0	10789	ok	FUN_4215b8d0
+0x4215bc3c	10951	ok	gzopen
+0x4215bc44	10958	ok	gzopen64
+0x4215bc4c	10965	ok	gzdopen
+0x4215bc8c	10980	ok	gzbuffer
+0x4215bcc8	11002	ok	gzrewind
+0x4215bd4c	11036	ok	gzseek64
+0x4215bec8	11153	ok	gzseek
+0x4215bef0	11167	ok	gztell64
+0x4215bf24	11190	ok	gztell
+0x4215bf40	11204	ok	gzoffset64
+0x4215bf98	11226	ok	gzoffset
+0x4215bfb4	11240	ok	gzeof
+0x4215bfcc	11249	ok	gzerror
+0x4215c01c	11275	ok	gzclearerr
+0x4215c068	11307	ok	FUN_4215c068
+0x4215c0f8	11343	ok	FUN_4215c0f8
+0x4215c2bc	11461	ok	FUN_4215c2bc
+0x4215c410	11549	ok	FUN_4215c410
+0x4215c4b8	11615	ok	FUN_4215c4b8
+0x4215c5a8	11702	ok	gzread
+0x4215c68c	11773	ok	gzfread
+0x4215c794	11845	ok	gzgetc
+0x4215c870	11915	ok	gzgetc_
+0x4215c874	11922	ok	gzungetc
+0x4215c9b4	12022	ok	gzgets
+0x4215cb18	12127	ok	gzdirect
+0x4215cb40	12142	ok	gzclose_r
+0x4215cba4	12173	ok	FUN_4215cba4
+0x4215cc7c	12228	ok	FUN_4215cc7c
+0x4215cda0	12325	ok	FUN_4215cda0
+0x4215ce74	12402	ok	FUN_4215ce74
+0x4215cfb4	12512	ok	gzwrite
+0x4215cfe8	12530	ok	gzfwrite
+0x4215d054	12561	ok	gzputc
+0x4215d154	12639	ok	gzputs
+0x4215d198	12658	ok	gzvprintf
+0x4215d2e4	12751	ok	gzprintf
+0x4215d300	12758	ok	gzflush
+0x4215d3c0	12809	ok	gzsetparams
+0x4215d4b4	12878	ok	gzclose_w
+0x4215d5b0	12953	ok	FUN_4215d5b0
+0x4215d828	12979	ok	FUN_4215d828
+0x4215d8d4	13014	ok	FUN_4215d8d4
+0x4215d9e8	13110	ok	_DT_FINI
+0x42173000		external	<EXTERNAL>::raise
+0x42173004		external	<EXTERNAL>::__cxa_finalize
+0x42173008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x4217300c		external	<EXTERNAL>::read
+0x42173010		external	<EXTERNAL>::free
+0x42173014		external	<EXTERNAL>::memcpy
+0x42173018		external	<EXTERNAL>::lseek64
+0x4217301c		external	<EXTERNAL>::malloc
+0x42173020		external	<EXTERNAL>::strerror
+0x42173024		external	<EXTERNAL>::__gmon_start__
+0x42173028		external	<EXTERNAL>::open
+0x4217302c		external	<EXTERNAL>::strlen
+0x42173030		external	<EXTERNAL>::__errno_location
+0x42173034		external	<EXTERNAL>::snprintf
+0x42173038		external	<EXTERNAL>::memset
+0x4217303c		external	<EXTERNAL>::write
+0x42173040		external	<EXTERNAL>::memchr
+0x42173044		external	<EXTERNAL>::vsnprintf
+0x42173048		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x4217304c		external	<EXTERNAL>::close

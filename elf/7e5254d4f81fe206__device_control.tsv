@@ -1,0 +1,105 @@
+address	line	status	symbol
+0x11894	1	ok	_DT_INIT
+0x118b4	8	ok	libutils.so::android::RefBase::incStrong
+0x118c0	15	ok	<EXTERNAL>::strerror
+0x118cc	24	ok	libutils.so::android::String8::~String8
+0x118d8	31	ok	<EXTERNAL>::abort
+0x118e4	38	ok	libutils.so::android::String8::setTo
+0x118f0	45	ok	libutils.so::android::RefBase::onFirstRef
+0x118fc	52	ok	<EXTERNAL>::__libc_start_main
+0x11908	59	ok	libutils.so::android::String8::String8
+0x11920	66	ok	<EXTERNAL>::memset
+0x1192c	75	ok	<EXTERNAL>::__cxa_pure_virtual
+0x11938	82	ok	libutils.so::android::RefBase::onLastStrongRef
+0x11944	89	ok	<EXTERNAL>::getopt_long
+0x11950	96	ok	<EXTERNAL>::__gxx_personality_v0
+0x1195c	103	ok	libutils.so::android::RefBase::decStrong
+0x11968	110	ok	<EXTERNAL>::__cxa_end_cleanup
+0x11974	117	ok	<EXTERNAL>::atoi
+0x11980	126	ok	libutils.so::android::RefBase::~RefBase
+0x1198c	133	ok	<EXTERNAL>::fprintf
+0x11998	142	ok	libutils.so::android::RefBase::RefBase
+0x119a8	149	ok	<EXTERNAL>::sigaction
+0x119b4	158	ok	libutils.so::android::VectorImpl::~VectorImpl
+0x119c0	165	ok	libutils.so::android::VectorImpl::finish_vector
+0x119cc	172	ok	<EXTERNAL>::sleep
+0x119d8	181	ok	<EXTERNAL>::memmove
+0x119f4	190	ok	<EXTERNAL>::device::DeviceManager::DeviceManager
+0x11a00	197	ok	libutils.so::android::String8::String8
+0x11a0c	204	ok	libutils.so::android::RefBase::onLastWeakRef
+0x11a18	211	ok	libutils.so::android::RefBase::onIncStrongAttempted
+0x11a24	218	ok	<EXTERNAL>::operator.delete
+0x11a30	225	ok	<EXTERNAL>::operator.new
+0x11a3c	234	ok	<EXTERNAL>::exit
+0x11a48	241	ok	<EXTERNAL>::__errno_location
+0x11a54	250	ok	libutils.so::android::RefBase::renameRefs
+0x11a64	257	ok	<EXTERNAL>::fputs
+0x11a70	266	ok	FUN_00011a70
+0x11ef8	457	ok	entry
+0x11f28	468	ok	FUN_00011f28
+0x11f4c	475	ok	FUN_00011f4c
+0x11f70	481	ok	FUN_00011f70
+0x11f9c	487	ok	_FINI_0
+0x11fb4	497	ok	_INIT_0
+0x11fb8	503	ok	android::Vector<android::sp<device::DeviceItf>>::do_construct
+0x11ff0	517	ok	FUN_00011ff0
+0x1215c	542	ok	FUN_0001215c
+0x121d4	550	ok	android::Vector<android::sp<device::DeviceItf>>::~Vector
+0x121fc	561	ok	android::Vector<android::sp<device::DeviceItf>>::~Vector
+0x12210	571	ok	android::ReferenceMover::move_references<device::DeviceItf>(android::sp<device::DeviceItf>*,android::sp<device::DeviceItf>const*,unsigned_int)::Renamer::operator()
+0x12236	589	ok	FUN_00012236
+0x12254	605	ok	FUN_00012254
+0x1227c	614	ok	FUN_0001227c
+0x12298	624	ok	FUN_00012298
+0x122b2	636	ok	android::sp<device::DeviceManagerNotifierItf>::~sp
+0x122cc	649	ok	android::sp<device::DeviceItf>::~sp
+0x122e6	661	ok	android::Vector<android::sp<device::DeviceItf>>::do_destroy
+0x122fc	675	ok	android::sp<device::DeviceItf>::sp
+0x12318	689	ok	android::Vector<android::sp<device::DeviceItf>>::do_copy
+0x12334	704	ok	android::Vector<android::sp<device::DeviceItf>>::do_splat
+0x1234e	718	ok	FUN_0001234e
+0x1237c	734	ok	FUN_0001237c
+0x12548	788	ok	FUN_00012548
+0x1258c	799	ok	android::ReferenceMover::move_references<device::DeviceItf>
+0x125c0	815	ok	android::Vector<android::sp<device::DeviceItf>>::do_move_backward
+0x125ca	824	ok	android::Vector<android::sp<device::DeviceItf>>::do_move_forward
+0x125d4	833	ok	FUN_000125d4
+0x12618	850	ok	_DT_FINI
+0x25000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x25004		external	<EXTERNAL>::__gmon_start__
+0x2501c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x25020		external	libutils.so::android::String8::~String8
+0x25024		external	libutils.so::android::RefBase::~RefBase
+0x25028		external	libutils.so::android::VectorImpl::finish_vector
+0x2502c		external	libutils.so::android::String8::String8
+0x25030		external	<EXTERNAL>::abort
+0x25034		external	libutils.so::android::VectorImpl::~VectorImpl
+0x25038		external	libutils.so::android::RefBase::onFirstRef
+0x2503c		external	<EXTERNAL>::__errno_location
+0x25040		external	<EXTERNAL>::__libc_start_main
+0x25044		external	libutils.so::android::RefBase::incStrong
+0x25048		external	<EXTERNAL>::strerror
+0x2504c		external	<EXTERNAL>::memmove
+0x25050		external	<EXTERNAL>::fputs
+0x25054		external	libutils.so::android::RefBase::onIncStrongAttempted
+0x25058		external	<EXTERNAL>::sleep
+0x2505c		external	libutils.so::android::RefBase::renameRefId
+0x25060		external	<EXTERNAL>::operator.new
+0x25064		external	<EXTERNAL>::sigaction
+0x25068		external	libutils.so::android::String8::String8
+0x2506c		external	libutils.so::android::RefBase::onLastStrongRef
+0x25070		external	<EXTERNAL>::fprintf
+0x25074		external	<EXTERNAL>::exit
+0x25078		external	libutils.so::android::RefBase::RefBase
+0x2507c		external	<EXTERNAL>::__gxx_personality_v0
+0x25080		external	<EXTERNAL>::__cxa_end_cleanup
+0x25084		external	<EXTERNAL>::__cxa_pure_virtual
+0x25088		external	<EXTERNAL>::device::DeviceManager::DeviceManager
+0x2508c		external	libutils.so::android::RefBase::onLastWeakRef
+0x25090		external	libutils.so::android::String8::setTo
+0x25094		external	<EXTERNAL>::memset
+0x25098		external	<EXTERNAL>::getopt_long
+0x2509c		external	libutils.so::android::RefBase::renameRefs
+0x250a0		external	libutils.so::android::RefBase::decStrong
+0x250a4		external	<EXTERNAL>::atoi
+0x250a8		external	<EXTERNAL>::operator.delete

@@ -1,0 +1,67 @@
+address	line	status	symbol
+0x10c38	1	ok	_DT_INIT
+0x10c58	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x10c64	15	ok	<EXTERNAL>::android::IPCThreadState::self
+0x10c70	22	ok	<EXTERNAL>::abort
+0x10c7c	29	ok	<EXTERNAL>::android::IPCThreadState::joinThreadPool
+0x10c88	36	ok	<EXTERNAL>::__libc_start_main
+0x10c94	43	ok	<EXTERNAL>::IPC_ServerIsReady
+0x10cac	50	ok	<EXTERNAL>::IPC_RegFunc
+0x10cb8	57	ok	<EXTERNAL>::perror
+0x10cc4	64	ok	<EXTERNAL>::android::defaultServiceManager
+0x10cd0	71	ok	<EXTERNAL>::usleep
+0x10cdc	80	ok	<EXTERNAL>::__android_log_print
+0x10ce8	87	ok	<EXTERNAL>::android::ProcessState::startThreadPool
+0x10cf4	94	ok	<EXTERNAL>::__gxx_personality_v0
+0x10d00	101	ok	<EXTERNAL>::android::String16::~String16
+0x10d0c	108	ok	<EXTERNAL>::IPC_Init
+0x10d18	115	ok	<EXTERNAL>::pthread_create
+0x10d24	125	ok	<EXTERNAL>::android::RefBase::decStrong
+0x10d30	132	ok	<EXTERNAL>::android::String16::String16
+0x10d3c	139	ok	<EXTERNAL>::__cxa_end_cleanup
+0x10d48	146	ok	<EXTERNAL>::spplfctrl::PlatformControl::PlatformControl
+0x10d54	153	ok	<EXTERNAL>::dispctrl::DispControl::DispControl
+0x10d60	160	ok	<EXTERNAL>::IPC_CMA_Initialize
+0x10d6c	167	ok	<EXTERNAL>::android::ProcessState::self
+0x10d78	174	ok	<EXTERNAL>::operator.delete
+0x10d84	181	ok	<EXTERNAL>::operator.new
+0x10d90	190	ok	FUN_00010d90
+0x1108c	282	ok	entry
+0x110bc	293	ok	FUN_000110bc
+0x110e0	300	ok	FUN_000110e0
+0x11104	306	ok	FUN_00011104
+0x11130	312	ok	_FINI_0
+0x11148	322	ok	_INIT_0
+0x11156	328	ok	android::sp<android::IServiceManager>::~sp
+0x11170	341	ok	android::sp<android::IBinder>::~sp
+0x1118a	353	ok	android::sp<android::ProcessState>::~sp
+0x111a4	366	ok	FUN_000111a4
+0x111e8	383	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x23004		external	<EXTERNAL>::IPC_REQ_CMA_Handler
+0x23010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x23014		external	<EXTERNAL>::dispctrl::DispControl::DispControl
+0x23018		external	<EXTERNAL>::abort
+0x2301c		external	<EXTERNAL>::android::String16::~String16
+0x23020		external	<EXTERNAL>::IPC_Init
+0x23024		external	<EXTERNAL>::android::ProcessState::startThreadPool
+0x23028		external	<EXTERNAL>::android::RefBase::decStrong
+0x2302c		external	<EXTERNAL>::android::ProcessState::self
+0x23030		external	<EXTERNAL>::__libc_start_main
+0x23034		external	<EXTERNAL>::__android_log_print
+0x23038		external	<EXTERNAL>::__gxx_personality_v0
+0x2303c		external	<EXTERNAL>::android::String16::String16
+0x23040		external	<EXTERNAL>::__cxa_end_cleanup
+0x23044		external	<EXTERNAL>::IPC_CMA_Initialize
+0x23048		external	<EXTERNAL>::usleep
+0x2304c		external	<EXTERNAL>::pthread_create
+0x23050		external	<EXTERNAL>::android::RefBase::incStrong
+0x23054		external	<EXTERNAL>::android::defaultServiceManager
+0x23058		external	<EXTERNAL>::operator.new
+0x2305c		external	<EXTERNAL>::android::IPCThreadState::self
+0x23060		external	<EXTERNAL>::operator.delete
+0x23064		external	<EXTERNAL>::spplfctrl::PlatformControl::PlatformControl
+0x23068		external	<EXTERNAL>::IPC_ServerIsReady
+0x2306c		external	<EXTERNAL>::IPC_RegFunc
+0x23070		external	<EXTERNAL>::perror
+0x23074		external	<EXTERNAL>::android::IPCThreadState::joinThreadPool

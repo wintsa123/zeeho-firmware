@@ -1,0 +1,930 @@
+address	line	status	symbol
+0x131f8	1	ok	_DT_INIT
+0x13218	8	ok	<EXTERNAL>::open
+0x13224	17	ok	<EXTERNAL>::strerror
+0x13230	26	ok	<EXTERNAL>::mkdir
+0x1323c	35	ok	<EXTERNAL>::mmap
+0x13248	44	ok	<EXTERNAL>::audio_converter::AudioStreamResampler::~AudioStreamResampler
+0x13254	52	ok	<EXTERNAL>::abort
+0x13260	59	ok	<EXTERNAL>::operator.new[]
+0x1326c	68	ok	<EXTERNAL>::PropertyOpen
+0x13278	75	ok	<EXTERNAL>::__cxa_begin_catch
+0x13284	82	ok	<EXTERNAL>::opendir
+0x13290	91	ok	<EXTERNAL>::memcmp
+0x1329c	100	ok	<EXTERNAL>::pthread_exit
+0x132a8	107	ok	<EXTERNAL>::__xstat
+0x132b4	116	ok	<EXTERNAL>::__libc_start_main
+0x132c0	123	ok	<EXTERNAL>::PropertyGet
+0x132cc	130	ok	<EXTERNAL>::mxmlSaveFile
+0x132d8	137	ok	<EXTERNAL>::__aeabi_ldivmod
+0x132e4	144	ok	<EXTERNAL>::operator.delete[]
+0x132f0	151	ok	<EXTERNAL>::clock_gettime
+0x132fc	160	ok	<EXTERNAL>::signal
+0x13308	169	ok	<EXTERNAL>::epoll_create
+0x13314	178	ok	<EXTERNAL>::pthread_attr_setschedpolicy
+0x1332c	187	ok	<EXTERNAL>::__isoc99_sscanf
+0x13338	194	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x13344	201	ok	<EXTERNAL>::vsnprintf
+0x13350	210	ok	<EXTERNAL>::rename
+0x1335c	219	ok	<EXTERNAL>::strncpy
+0x1336c	228	ok	<EXTERNAL>::fclose
+0x13378	237	ok	<EXTERNAL>::fgets
+0x13384	246	ok	<EXTERNAL>::pthread_condattr_setpshared
+0x13390	255	ok	<EXTERNAL>::recv
+0x1339c	264	ok	<EXTERNAL>::getenv
+0x133a8	273	ok	<EXTERNAL>::strtod
+0x133b4	282	ok	<EXTERNAL>::strchr
+0x133c0	291	ok	<EXTERNAL>::mxmlNewElement
+0x133cc	298	ok	<EXTERNAL>::sem_getvalue
+0x133d8	307	ok	<EXTERNAL>::listen
+0x133e4	316	ok	<EXTERNAL>::calloc
+0x133f0	325	ok	<EXTERNAL>::pthread_cond_wait
+0x133fc	334	ok	<EXTERNAL>::std::__throw_length_error
+0x13408	341	ok	<EXTERNAL>::sem_init
+0x13414	350	ok	<EXTERNAL>::dlclose
+0x13418	357	ok	<EXTERNAL>::dlclose
+0x13424	364	ok	<EXTERNAL>::std::ios_base::ios_base
+0x13430	371	ok	<EXTERNAL>::fopen
+0x1343c	380	ok	<EXTERNAL>::shmat
+0x13448	389	ok	<EXTERNAL>::sched_get_priority_max
+0x13458	398	ok	<EXTERNAL>::operator.delete
+0x13464	405	ok	<EXTERNAL>::memset
+0x13470	414	ok	<EXTERNAL>::logf
+0x1347c	423	ok	<EXTERNAL>::sem_destroy
+0x13488	432	ok	<EXTERNAL>::pthread_cond_timedwait
+0x13494	441	ok	<EXTERNAL>::mxmlFindElement
+0x134a0	448	ok	<EXTERNAL>::__aeabi_f2lz
+0x134ac	455	ok	<EXTERNAL>::std::__cxx11::string::_M_append
+0x134b8	462	ok	<EXTERNAL>::pthread_attr_setschedparam
+0x134c4	471	ok	<EXTERNAL>::perror
+0x134e0	478	ok	<EXTERNAL>::std::__basic_file<char>::~__basic_file
+0x134fc	485	ok	<EXTERNAL>::mxmlElementSetAttr
+0x13508	492	ok	<EXTERNAL>::backtrace_symbols
+0x13514	499	ok	<EXTERNAL>::shmdt
+0x13520	508	ok	<EXTERNAL>::__cxa_pure_virtual
+0x13530	515	ok	<EXTERNAL>::usleep
+0x13540	524	ok	<EXTERNAL>::__aeabi_atexit
+0x1354c	531	ok	<EXTERNAL>::std::ifstream::~ifstream
+0x1355c	538	ok	<EXTERNAL>::free
+0x13568	545	ok	<EXTERNAL>::read
+0x13578	554	ok	<EXTERNAL>::write
+0x13584	563	ok	<EXTERNAL>::__android_log_print
+0x13590	570	ok	<EXTERNAL>::mxmlLoadFile
+0x1359c	577	ok	<EXTERNAL>::accept
+0x135b8	586	ok	<EXTERNAL>::__gxx_personality_v0
+0x135c8	593	ok	<EXTERNAL>::pthread_mutex_unlock
+0x135d4	602	ok	<EXTERNAL>::socket
+0x135e0	611	ok	<EXTERNAL>::fflush
+0x135ec	620	ok	<EXTERNAL>::mxmlElementGetAttr
+0x135f8	627	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x13604	636	ok	<EXTERNAL>::std::ofstream::~ofstream
+0x13610	643	ok	<EXTERNAL>::ioctl
+0x1361c	652	ok	<EXTERNAL>::epoll_wait
+0x13628	661	ok	<EXTERNAL>::pthread_mutex_lock
+0x13634	670	ok	<EXTERNAL>::strlen
+0x13640	679	ok	<EXTERNAL>::std::filebuf::~filebuf
+0x1364c	686	ok	<EXTERNAL>::unlink
+0x13658	695	ok	<EXTERNAL>::PropertyClose
+0x13664	702	ok	<EXTERNAL>::pthread_create
+0x13670	712	ok	<EXTERNAL>::memcpy
+0x1367c	721	ok	<EXTERNAL>::pthread_cond_signal
+0x13688	730	ok	<EXTERNAL>::sem_clockwait
+0x13694	737	ok	<EXTERNAL>::feof
+0x136a0	746	ok	<EXTERNAL>::pthread_attr_setinheritsched
+0x136ac	755	ok	<EXTERNAL>::strtol
+0x136b8	764	ok	<EXTERNAL>::strcpy
+0x136c4	773	ok	<EXTERNAL>::sem_post
+0x136d0	782	ok	<EXTERNAL>::__cxa_end_cleanup
+0x136dc	789	ok	<EXTERNAL>::backtrace
+0x136e8	796	ok	<EXTERNAL>::pthread_cond_destroy
+0x136f4	805	ok	<EXTERNAL>::pthread_mutex_destroy
+0x13700	814	ok	<EXTERNAL>::__aeabi_uidiv
+0x1370c	821	ok	<EXTERNAL>::pthread_mutex_init
+0x13718	830	ok	<EXTERNAL>::std::__cxx11::string::_M_replace
+0x13724	837	ok	<EXTERNAL>::shutdown
+0x13730	846	ok	<EXTERNAL>::bind
+0x1373c	855	ok	<EXTERNAL>::__cxa_end_catch
+0x13748	862	ok	<EXTERNAL>::std::filebuf::open
+0x13754	869	ok	<EXTERNAL>::close
+0x13760	878	ok	<EXTERNAL>::fwrite
+0x1377c	887	ok	<EXTERNAL>::__aeabi_uidivmod
+0x13788	894	ok	<EXTERNAL>::remove
+0x13794	903	ok	<EXTERNAL>::std::ostream::operator<<
+0x137a0	910	ok	<EXTERNAL>::PropertySet
+0x137ac	917	ok	<EXTERNAL>::std::locale::~locale
+0x137b8	924	ok	<EXTERNAL>::fprintf
+0x137c4	933	ok	<EXTERNAL>::strdup
+0x137d0	942	ok	<EXTERNAL>::malloc
+0x137dc	951	ok	<EXTERNAL>::std::ios_base::Init::Init
+0x137e8	958	ok	<EXTERNAL>::sched_get_priority_min
+0x137f4	967	ok	<EXTERNAL>::sigaction
+0x13800	976	ok	<EXTERNAL>::mxmlGetNextSibling
+0x1380c	983	ok	<EXTERNAL>::sem_timedwait
+0x13818	992	ok	<EXTERNAL>::pthread_condattr_destroy
+0x13824	1001	ok	<EXTERNAL>::std::ios_base::~ios_base
+0x13830	1008	ok	<EXTERNAL>::pthread_attr_init
+0x1383c	1017	ok	<EXTERNAL>::poll
+0x13848	1026	ok	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x13854	1033	ok	<EXTERNAL>::__aeabi_uldivmod
+0x13860	1040	ok	<EXTERNAL>::mxmlGetFirstChild
+0x1386c	1047	ok	<EXTERNAL>::std::__throw_logic_error
+0x13878	1054	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x13884	1061	ok	<EXTERNAL>::sleep
+0x13890	1070	ok	<EXTERNAL>::send
+0x1389c	1079	ok	<EXTERNAL>::memmove
+0x138a8	1088	ok	<EXTERNAL>::std::__basic_file<char>::is_open
+0x138b4	1095	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x138c0	1102	ok	<EXTERNAL>::audio_converter::AudioStreamResampler::resample
+0x138cc	1110	ok	<EXTERNAL>::audio_converter::AudioStreamResampler::AudioStreamResampler
+0x138d8	1117	ok	<EXTERNAL>::puts
+0x138e4	1126	ok	<EXTERNAL>::std::ios::init
+0x138f0	1133	ok	<EXTERNAL>::prctl
+0x138fc	1142	ok	<EXTERNAL>::mxmlDelete
+0x13908	1149	ok	<EXTERNAL>::__aeabi_idiv
+0x13914	1156	ok	<EXTERNAL>::shmctl
+0x13920	1165	ok	<EXTERNAL>::pthread_attr_destroy
+0x1392c	1174	ok	<EXTERNAL>::std::filebuf::close
+0x13938	1181	ok	<EXTERNAL>::pthread_condattr_init
+0x13944	1190	ok	<EXTERNAL>::munmap
+0x13950	1199	ok	<EXTERNAL>::PropertySync
+0x1395c	1206	ok	<EXTERNAL>::snprintf
+0x13968	1215	ok	<EXTERNAL>::std::ios::clear
+0x13974	1222	ok	<EXTERNAL>::std::filebuf::filebuf
+0x13980	1229	ok	<EXTERNAL>::fcntl
+0x1398c	1238	ok	<EXTERNAL>::pthread_cond_init
+0x13998	1247	ok	<EXTERNAL>::strncmp
+0x139b4	1256	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x139c0	1263	ok	<EXTERNAL>::pthread_condattr_setclock
+0x139cc	1272	ok	<EXTERNAL>::epoll_ctl
+0x139d8	1281	ok	<EXTERNAL>::operator.delete
+0x139e4	1288	ok	<EXTERNAL>::__cxa_rethrow
+0x139f0	1295	ok	<EXTERNAL>::pipe
+0x139fc	1304	ok	<EXTERNAL>::operator.new
+0x13a08	1313	ok	<EXTERNAL>::__aeabi_ul2d
+0x13a14	1320	ok	<EXTERNAL>::gnu_get_libc_version
+0x13a20	1327	ok	<EXTERNAL>::setsockopt
+0x13a2c	1336	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x13a38	1343	ok	<EXTERNAL>::sem_wait
+0x13a44	1352	ok	<EXTERNAL>::strcmp
+0x13a50	1361	ok	<EXTERNAL>::exit
+0x13a5c	1368	ok	<EXTERNAL>::__aeabi_l2d
+0x13a68	1375	ok	<EXTERNAL>::__errno_location
+0x13a74	1384	ok	<EXTERNAL>::pthread_self
+0x13a80	1393	ok	<EXTERNAL>::dlsym
+0x13a84	1400	ok	<EXTERNAL>::dlsym
+0x13a90	1407	ok	<EXTERNAL>::sprintf
+0x13a9c	1416	ok	<EXTERNAL>::pthread_join
+0x13aa8	1425	ok	<EXTERNAL>::getpagesize
+0x13ab4	1434	ok	<EXTERNAL>::shmget
+0x13ac0	1443	ok	_INIT_1
+0x13af4	1453	ok	FUN_00013af4
+0x13c24	1514	ok	_INIT_2
+0x13c58	1524	ok	_INIT_3
+0x13c94	1538	ok	_INIT_4
+0x13ce8	1550	ok	entry
+0x13d18	1561	ok	FUN_00013d18
+0x13d3c	1568	ok	FUN_00013d3c
+0x13d60	1574	ok	FUN_00013d60
+0x13d8c	1580	ok	_FINI_0
+0x13da4	1590	ok	_INIT_0
+0x13da8	1596	ok	FUN_00013da8
+0x13dc4	1616	ok	switchD_00013dac::caseD_3
+0x13e04	1624	ok	FUN_00013e04
+0x13e4c	1635	ok	FUN_00013e4c
+0x13ef4	1669	ok	FUN_00013ef4
+0x13f44	1684	ok	FUN_00013f44
+0x14244	1784	ok	FUN_00014244
+0x14430	1884	ok	FUN_00014430
+0x145a0	1947	ok	FUN_000145a0
+0x145b4	1955	ok	FUN_000145b4
+0x14618	1972	ok	FUN_00014618
+0x14b5c	2144	ok	FUN_00014b5c
+0x14c80	2206	ok	FUN_00014c80
+0x15524	2509	ok	FUN_00015524
+0x156fc	2546	ok	std::operator+
+0x157d0	2591	ok	FUN_000157d0
+0x1586c	2599	ok	FUN_0001586c
+0x15b40	2624	ok	FUN_00015b40
+0x15cc4	2673	ok	FUN_00015cc4
+0x15d44	2701	ok	FUN_00015d44
+0x15dd8	2729	ok	FUN_00015dd8
+0x16080	2812	ok	FUN_00016080
+0x161c4	2907	ok	FUN_000161c4
+0x161f8	2913	ok	FUN_000161f8
+0x16220	2928	ok	FUN_00016220
+0x162b0	2961	ok	FUN_000162b0
+0x1640c	3017	ok	FUN_0001640c
+0x16440	3039	ok	FUN_00016440
+0x16480	3055	ok	FUN_00016480
+0x165d4	3130	ok	FUN_000165d4
+0x1671c	3228	ok	FUN_0001671c
+0x16b44	3370	ok	FUN_00016b44
+0x16d20	3448	ok	FUN_00016d20
+0x16d40	3456	ok	FUN_00016d40
+0x16d80	3479	ok	FUN_00016d80
+0x16db0	3499	ok	FUN_00016db0
+0x16ec8	3611	ok	FUN_00016ec8
+0x170c0	3763	ok	FUN_000170c0
+0x17110	3771	ok	FUN_00017110
+0x171ec	3796	ok	FUN_000171ec
+0x1726c	3824	ok	FUN_0001726c
+0x1736c	3852	ok	FUN_0001736c
+0x173d8	3867	ok	FUN_000173d8
+0x1751c	3962	ok	FUN_0001751c
+0x17550	3968	ok	FUN_00017550
+0x17578	3983	ok	FUN_00017578
+0x175a0	3998	ok	FUN_000175a0
+0x175c8	4013	ok	FUN_000175c8
+0x1768c	4048	ok	FUN_0001768c
+0x17814	4119	ok	FUN_00017814
+0x17848	4141	ok	FUN_00017848
+0x179e8	4196	ok	FUN_000179e8
+0x17a14	4212	ok	FUN_00017a14
+0x17a4c	4238	ok	FUN_00017a4c
+0x17ac0	4258	ok	FUN_00017ac0
+0x17b0c	4276	ok	FUN_00017b0c
+0x17bb0	4290	ok	FUN_00017bb0
+0x17c34	4309	ok	FUN_00017c34
+0x17d4c	4367	ok	FUN_00017d4c
+0x17e64	4381	ok	FUN_00017e64
+0x17ed8	4406	ok	FUN_00017ed8
+0x17fb8	4445	ok	FUN_00017fb8
+0x18038	4472	ok	FUN_00018038
+0x180ac	4497	ok	FUN_000180ac
+0x1810c	4531	ok	FUN_0001810c
+0x18260	4544	ok	FUN_00018260
+0x18474	4576	ok	FUN_00018474
+0x186f8	4651	ok	FUN_000186f8
+0x18854	4716	ok	FUN_00018854
+0x188f8	4767	ok	FUN_000188f8
+0x1899c	4818	ok	FUN_0001899c
+0x18c24	4854	ok	FUN_00018c24
+0x19364	5049	ok	FUN_00019364
+0x198c0	5225	ok	FUN_000198c0
+0x19b64	5336	ok	FUN_00019b64
+0x19ba0	5344	ok	FUN_00019ba0
+0x19bd0	5364	ok	FUN_00019bd0
+0x19c3c	5419	ok	FUN_00019c3c
+0x19cac	5474	ok	FUN_00019cac
+0x19cec	5482	ok	FUN_00019cec
+0x19d2c	5490	ok	FUN_00019d2c
+0x19d70	5498	ok	FUN_00019d70
+0x19db8	5506	ok	FUN_00019db8
+0x19e3c	5514	ok	FUN_00019e3c
+0x19e80	5522	ok	FUN_00019e80
+0x19ec0	5530	ok	FUN_00019ec0
+0x19f00	5538	ok	FUN_00019f00
+0x19f40	5546	ok	FUN_00019f40
+0x19fc0	5554	ok	FUN_00019fc0
+0x1a000	5562	ok	FUN_0001a000
+0x1a040	5570	ok	FUN_0001a040
+0x1a084	5578	ok	FUN_0001a084
+0x1a0c8	5586	ok	FUN_0001a0c8
+0x1a10c	5594	ok	FUN_0001a10c
+0x1a14c	5602	ok	FUN_0001a14c
+0x1a18c	5610	ok	FUN_0001a18c
+0x1a1cc	5618	ok	FUN_0001a1cc
+0x1a20c	5626	ok	FUN_0001a20c
+0x1a24c	5634	ok	FUN_0001a24c
+0x1a28c	5642	ok	FUN_0001a28c
+0x1a2cc	5650	ok	FUN_0001a2cc
+0x1a3d4	5684	ok	FUN_0001a3d4
+0x1a554	5748	ok	FUN_0001a554
+0x1a570	5756	ok	FUN_0001a570
+0x1a908	5878	ok	FUN_0001a908
+0x1ac78	5987	ok	FUN_0001ac78
+0x1ac90	5995	ok	FUN_0001ac90
+0x1ad10	6020	ok	FUN_0001ad10
+0x1af30	6046	ok	FUN_0001af30
+0x1b198	6121	ok	FUN_0001b198
+0x1b568	6197	ok	FUN_0001b568
+0x1b5e8	6225	ok	FUN_0001b5e8
+0x1b6e8	6253	ok	FUN_0001b6e8
+0x1b754	6269	ok	FUN_0001b754
+0x1b9cc	6346	ok	FUN_0001b9cc
+0x1bb08	6441	ok	FUN_0001bb08
+0x1bb4c	6464	ok	FUN_0001bb4c
+0x1bf78	6625	ok	FUN_0001bf78
+0x1c0b0	6639	ok	FUN_0001c0b0
+0x1c184	6674	ok	FUN_0001c184
+0x1c1f8	6697	ok	FUN_0001c1f8
+0x1c26c	6719	ok	FUN_0001c26c
+0x1c2cc	6753	ok	FUN_0001c2cc
+0x1c338	6766	ok	FUN_0001c338
+0x1c420	6798	ok	FUN_0001c420
+0x1c480	6826	ok	FUN_0001c480
+0x1c5b4	6877	ok	FUN_0001c5b4
+0x1c62c	6894	ok	FUN_0001c62c
+0x1c664	6920	ok	FUN_0001c664
+0x1c784	6958	ok	FUN_0001c784
+0x1c8c8	7000	ok	FUN_0001c8c8
+0x1c928	7021	ok	FUN_0001c928
+0x1c9fc	7046	ok	FUN_0001c9fc
+0x1ca9c	7060	ok	FUN_0001ca9c
+0x1cb40	7088	ok	FUN_0001cb40
+0x1cd30	7145	ok	FUN_0001cd30
+0x1cd74	7173	ok	FUN_0001cd74
+0x1ce1c	7200	ok	FUN_0001ce1c
+0x1cebc	7214	ok	FUN_0001cebc
+0x1cf40	7233	ok	FUN_0001cf40
+0x1d048	7291	ok	FUN_0001d048
+0x1d8dc	7499	ok	FUN_0001d8dc
+0x1d9e4	7562	ok	FUN_0001d9e4
+0x1db5c	7666	ok	FUN_0001db5c
+0x1dfe0	7807	ok	FUN_0001dfe0
+0x1e1b8	7898	ok	FUN_0001e1b8
+0x1e1f8	7906	ok	FUN_0001e1f8
+0x1e258	7945	ok	FUN_0001e258
+0x1e2d4	7955	ok	FUN_0001e2d4
+0x1e3d0	7991	ok	FUN_0001e3d0
+0x1e550	8053	ok	FUN_0001e550
+0x1e6f8	8129	ok	FUN_0001e6f8
+0x1e718	8137	ok	FUN_0001e718
+0x1e8ac	8212	ok	FUN_0001e8ac
+0x1ea44	8266	ok	FUN_0001ea44
+0x1eb3c	8316	ok	FUN_0001eb3c
+0x1ee80	8438	ok	FUN_0001ee80
+0x1efec	8506	ok	FUN_0001efec
+0x1f6ec	8656	ok	FUN_0001f6ec
+0x1f8fc	8689	ok	FUN_0001f8fc
+0x1fc98	8719	ok	FUN_0001fc98
+0x1ff14	8810	ok	FUN_0001ff14
+0x1ff18	8816	ok	FUN_0001ff18
+0x1ffc4	8845	ok	FUN_0001ffc4
+0x1fffc	8863	ok	FUN_0001fffc
+0x20000	8869	ok	FUN_00020000
+0x20028	8881	ok	FUN_00020028
+0x20148	8951	ok	FUN_00020148
+0x20224	8995	ok	FUN_00020224
+0x20344	9016	ok	FUN_00020344
+0x20358	9028	ok	FUN_00020358
+0x2035c	9034	ok	FUN_0002035c
+0x206c0	9249	ok	FUN_000206c0
+0x2081c	9342	ok	FUN_0002081c
+0x20834	9348	ok	FUN_00020834
+0x209d0	9405	ok	FUN_000209d0
+0x20a0c	9426	ok	FUN_00020a0c
+0x20a28	9444	ok	FUN_00020a28
+0x20a50	9456	ok	FUN_00020a50
+0x20af8	9483	ok	FUN_00020af8
+0x20bf8	9530	ok	FUN_00020bf8
+0x20c34	9548	ok	FUN_00020c34
+0x20c70	9569	ok	FUN_00020c70
+0x20c8c	9587	ok	FUN_00020c8c
+0x20f00	9668	ok	FUN_00020f00
+0x21164	9748	ok	FUN_00021164
+0x211b0	9782	ok	switchD_00021170::caseD_3
+0x21240	9790	ok	FUN_00021240
+0x2128c	9824	ok	switchD_0002124c::caseD_3
+0x2131c	9832	ok	FUN_0002131c
+0x21328	9839	ok	FUN_00021328
+0x21334	9846	ok	FUN_00021334
+0x214a8	9893	ok	FUN_000214a8
+0x215b0	9930	ok	FUN_000215b0
+0x217bc	10019	ok	FUN_000217bc
+0x2195c	10107	ok	FUN_0002195c
+0x22014	10113	ok	FUN_00022014
+0x2207c	10132	ok	FUN_0002207c
+0x22098	10140	ok	FUN_00022098
+0x220d8	10156	ok	FUN_000220d8
+0x23640	10176	ok	FUN_00023640
+0x236b0	10208	ok	FUN_000236b0
+0x237d0	10248	ok	FUN_000237d0
+0x23928	10290	ok	FUN_00023928
+0x23954	10304	ok	FUN_00023954
+0x239f0	10314	ok	FUN_000239f0
+0x23af0	10320	ok	FUN_00023af0
+0x23b0c	10328	ok	FUN_00023b0c
+0x23e60	10437	ok	FUN_00023e60
+0x23ec4	10453	ok	FUN_00023ec4
+0x23f8c	10480	ok	FUN_00023f8c
+0x23f9c	10489	ok	FUN_00023f9c
+0x24020	10511	ok	FUN_00024020
+0x240a4	10534	ok	FUN_000240a4
+0x240f8	10550	ok	FUN_000240f8
+0x24154	10566	ok	FUN_00024154
+0x241f0	10596	ok	FUN_000241f0
+0x24268	10613	ok	FUN_00024268
+0x24284	10621	ok	FUN_00024284
+0x2441c	10676	ok	FUN_0002441c
+0x24564	10712	ok	FUN_00024564
+0x24594	10718	ok	FUN_00024594
+0x245b0	10726	ok	FUN_000245b0
+0x246e0	10764	ok	FUN_000246e0
+0x24744	10780	ok	FUN_00024744
+0x24830	10786	ok	FUN_00024830
+0x24890	10802	ok	FUN_00024890
+0x248ac	10810	ok	FUN_000248ac
+0x24904	10835	ok	FUN_00024904
+0x2495c	10860	ok	FUN_0002495c
+0x249b4	10885	ok	FUN_000249b4
+0x24e98	11042	ok	FUN_00024e98
+0x24f60	11058	ok	FUN_00024f60
+0x24fbc	11116	ok	FUN_00024fbc
+0x2502c	11175	ok	FUN_0002502c
+0x25090	11235	ok	FUN_00025090
+0x250f8	11286	ok	FUN_000250f8
+0x25160	11346	ok	FUN_00025160
+0x251bc	11363	ok	FUN_000251bc
+0x255b4	11519	ok	FUN_000255b4
+0x25698	11553	ok	FUN_00025698
+0x256f8	11564	ok	FUN_000256f8
+0x25714	11572	ok	FUN_00025714
+0x257c4	11614	ok	FUN_000257c4
+0x25838	11622	ok	FUN_00025838
+0x2587c	11630	ok	FUN_0002587c
+0x25a02	11638	ok	FUN_00025a02
+0x25a5a	11646	ok	FUN_00025a5a
+0x25de4	11654	ok	FUN_00025de4
+0x26200	11731	ok	FUN_00026200
+0x262fc	11813	ok	FUN_000262fc
+0x2631c	11824	ok	FUN_0002631c
+0x26340	11835	ok	FUN_00026340
+0x2636c	11849	ok	FUN_0002636c
+0x26378	11859	ok	FUN_00026378
+0x269bc	11902	ok	FUN_000269bc
+0x269c0	11908	ok	FUN_000269c0
+0x26c30	12006	ok	FUN_00026c30
+0x274ac	12103	ok	FUN_000274ac
+0x275b8	12132	ok	FUN_000275b8
+0x27674	12144	ok	FUN_00027674
+0x2793c	12150	ok	FUN_0002793c
+0x279d0	12171	ok	FUN_000279d0
+0x279ec	12179	ok	FUN_000279ec
+0x27ad4	12209	ok	FUN_00027ad4
+0x28338	12429	ok	FUN_00028338
+0x283e4	12453	ok	FUN_000283e4
+0x284cc	12505	ok	FUN_000284cc
+0x28540	12534	ok	FUN_00028540
+0x285b8	12551	ok	FUN_000285b8
+0x28628	12579	ok	FUN_00028628
+0x286c8	12605	ok	FUN_000286c8
+0x28754	12634	ok	FUN_00028754
+0x287b4	12652	ok	FUN_000287b4
+0x28830	12678	ok	FUN_00028830
+0x288a0	12703	ok	FUN_000288a0
+0x28908	12721	ok	FUN_00028908
+0x29a64	12758	ok	FUN_00029a64
+0x29ad0	12773	ok	FUN_00029ad0
+0x29b08	12784	ok	FUN_00029b08
+0x29b68	12792	ok	FUN_00029b68
+0x29bc0	12818	ok	FUN_00029bc0
+0x29c30	12839	ok	FUN_00029c30
+0x29f64	12863	ok	FUN_00029f64
+0x29f70	12870	ok	FUN_00029f70
+0x2a8d8	12877	ok	FUN_0002a8d8
+0x2aa94	13013	ok	FUN_0002aa94
+0x2ab58	13085	ok	FUN_0002ab58
+0x2abac	13120	ok	FUN_0002abac
+0x2ac98	13180	ok	FUN_0002ac98
+0x2ad84	13240	ok	FUN_0002ad84
+0x2adac	13246	ok	FUN_0002adac
+0x2adc8	13254	ok	FUN_0002adc8
+0x2ae78	13278	ok	FUN_0002ae78
+0x2aee0	13294	ok	FUN_0002aee0
+0x2af28	13320	ok	FUN_0002af28
+0x2af80	13352	ok	FUN_0002af80
+0x2afc4	13363	ok	FUN_0002afc4
+0x2afd0	13370	ok	FUN_0002afd0
+0x2b1a0	13431	ok	FUN_0002b1a0
+0x2b314	13477	ok	FUN_0002b314
+0x2b4e4	13538	ok	FUN_0002b4e4
+0x2b658	13584	ok	FUN_0002b658
+0x2b990	13670	ok	FUN_0002b990
+0x2bbf4	13734	ok	FUN_0002bbf4
+0x2bef8	13821	ok	FUN_0002bef8
+0x2c21c	13904	ok	FUN_0002c21c
+0x2c4ac	13976	ok	FUN_0002c4ac
+0x2c720	14044	ok	FUN_0002c720
+0x2c97c	14110	ok	FUN_0002c97c
+0x2cbac	14171	ok	FUN_0002cbac
+0x2cda8	14266	ok	FUN_0002cda8
+0x2d004	14272	ok	FUN_0002d004
+0x2d068	14293	ok	FUN_0002d068
+0x2d180	14314	ok	FUN_0002d180
+0x2d1a0	14323	ok	FUN_0002d1a0
+0x2d204	14334	ok	FUN_0002d204
+0x2d220	14342	ok	FUN_0002d220
+0x2d32c	14361	ok	FUN_0002d32c
+0x2d3e0	14385	ok	FUN_0002d3e0
+0x2d59c	14425	ok	FUN_0002d59c
+0x2d644	14442	ok	FUN_0002d644
+0x2d68c	14457	ok	FUN_0002d68c
+0x2d730	14488	ok	FUN_0002d730
+0x2d7d4	14519	ok	FUN_0002d7d4
+0x2da0c	14541	ok	FUN_0002da0c
+0x2da74	14570	ok	FUN_0002da74
+0x2eeb0	14599	ok	FUN_0002eeb0
+0x2f2b4	14715	ok	FUN_0002f2b4
+0x2f308	14738	ok	FUN_0002f308
+0x2f3dc	14758	ok	FUN_0002f3dc
+0x2f4c8	14792	ok	FUN_0002f4c8
+0x2f4cc	14798	ok	FUN_0002f4cc
+0x2f4f0	14806	ok	FUN_0002f4f0
+0x2f530	14814	ok	FUN_0002f530
+0x2f704	14822	ok	FUN_0002f704
+0x2f730	14834	ok	FUN_0002f730
+0x2f734	14840	ok	FUN_0002f734
+0x2f9cc	14928	ok	FUN_0002f9cc
+0x2fc1c	15025	ok	FUN_0002fc1c
+0x2fd9e	15033	ok	FUN_0002fd9e
+0x2fdec	15041	ok	FUN_0002fdec
+0x2fe92	15049	ok	FUN_0002fe92
+0x2ffac	15057	ok	FUN_0002ffac
+0x2fff4	15065	ok	FUN_0002fff4
+0x30138	15132	ok	FUN_00030138
+0x301bc	15163	ok	FUN_000301bc
+0x30218	15182	ok	FUN_00030218
+0x30278	15200	ok	FUN_00030278
+0x30354	15228	ok	FUN_00030354
+0x305ac	15306	ok	FUN_000305ac
+0x31050	15543	ok	FUN_00031050
+0x311bc	15582	ok	FUN_000311bc
+0x311c8	15592	ok	FUN_000311c8
+0x31428	15689	ok	FUN_00031428
+0x31702	15702	ok	FUN_00031702
+0x319fc	15710	ok	FUN_000319fc
+0x31a68	15729	ok	FUN_00031a68
+0x31b8c	15784	ok	FUN_00031b8c
+0x31bac	15792	ok	FUN_00031bac
+0x31d8c	15889	ok	FUN_00031d8c
+0x31e8c	15931	ok	FUN_00031e8c
+0x31ee0	15956	ok	FUN_00031ee0
+0x31f44	15973	ok	FUN_00031f44
+0x31f54	15980	ok	FUN_00031f54
+0x320f4	16041	ok	FUN_000320f4
+0x32144	16069	ok	FUN_00032144
+0x32168	16082	ok	FUN_00032168
+0x32188	16091	ok	FUN_00032188
+0x32194	16101	ok	FUN_00032194
+0x321f8	16117	ok	FUN_000321f8
+0x32208	16123	ok	FUN_00032208
+0x32218	16129	ok	FUN_00032218
+0x3233c	16149	ok	FUN_0003233c
+0x32394	16169	ok	FUN_00032394
+0x3283c	16347	ok	FUN_0003283c
+0x328ec	16374	ok	FUN_000328ec
+0x32968	16409	ok	FUN_00032968
+0x329a8	16417	ok	FUN_000329a8
+0x32b78	16489	ok	FUN_00032b78
+0x3302c	16497	ok	FUN_0003302c
+0x331be	16548	ok	FUN_000331be
+0x3338e	16556	ok	FUN_0003338e
+0x33564	16564	ok	FUN_00033564
+0x33724	16675	ok	FUN_00033724
+0x337b4	16704	ok	FUN_000337b4
+0x337bc	16710	ok	FUN_000337bc
+0x3398c	16769	ok	FUN_0003398c
+0x339e8	16788	ok	FUN_000339e8
+0x33c08	16855	ok	FUN_00033c08
+0x33c90	16883	ok	FUN_00033c90
+0x33cf0	16899	ok	FUN_00033cf0
+0x33cfc	16909	ok	FUN_00033cfc
+0x33f30	17011	ok	FUN_00033f30
+0x33ffc	17041	ok	FUN_00033ffc
+0x341ec	17062	ok	FUN_000341ec
+0x34284	17074	ok	FUN_00034284
+0x342e4	17092	ok	FUN_000342e4
+0x35014	17256	ok	FUN_00035014
+0x35638	17472	ok	FUN_00035638
+0x35678	17483	ok	FUN_00035678
+0x356a8	17496	ok	FUN_000356a8
+0x357e8	17551	ok	FUN_000357e8
+0x357fc	17559	ok	FUN_000357fc
+0x35910	17585	ok	FUN_00035910
+0x35a80	17645	ok	FUN_00035a80
+0x35ae0	17679	ok	FUN_00035ae0
+0x35b94	17703	ok	FUN_00035b94
+0x35c5c	17736	ok	FUN_00035c5c
+0x35c78	17752	ok	FUN_00035c78
+0x35c94	17768	ok	FUN_00035c94
+0x35d4c	17792	ok	FUN_00035d4c
+0x35e90	17845	ok	FUN_00035e90
+0x36154	17879	ok	FUN_00036154
+0x36268	17926	ok	FUN_00036268
+0x362f8	17970	ok	FUN_000362f8
+0x365c0	18002	ok	FUN_000365c0
+0x3665c	18037	ok	FUN_0003665c
+0x3670c	18059	ok	FUN_0003670c
+0x36784	18081	ok	FUN_00036784
+0x367a0	18090	ok	FUN_000367a0
+0x367a4	18096	ok	FUN_000367a4
+0x3680c	18116	ok	FUN_0003680c
+0x36874	18136	ok	FUN_00036874
+0x36890	18142	ok	FUN_00036890
+0x36898	18148	ok	FUN_00036898
+0x368a0	18154	ok	FUN_000368a0
+0x368a8	18160	ok	FUN_000368a8
+0x368b0	18166	ok	FUN_000368b0
+0x368bc	18173	ok	FUN_000368bc
+0x368cc	18180	ok	FUN_000368cc
+0x368d0	18186	ok	FUN_000368d0
+0x3693c	18198	ok	FUN_0003693c
+0x36b68	18253	ok	FUN_00036b68
+0x36d80	18308	ok	FUN_00036d80
+0x36dec	18315	ok	FUN_00036dec
+0x36e40	18335	ok	FUN_00036e40
+0x36e8c	18355	ok	FUN_00036e8c
+0x36f18	18379	ok	FUN_00036f18
+0x36f78	18411	ok	FUN_00036f78
+0x36f7c	18417	ok	FUN_00036f7c
+0x37070	18441	ok	FUN_00037070
+0x37078	18448	ok	FUN_00037078
+0x37080	18454	ok	FUN_00037080
+0x37098	18460	ok	FUN_00037098
+0x370a0	18466	ok	FUN_000370a0
+0x370a8	18473	ok	FUN_000370a8
+0x3710c	18490	ok	FUN_0003710c
+0x372b8	18570	ok	FUN_000372b8
+0x37454	18647	ok	FUN_00037454
+0x37560	18700	ok	FUN_00037560
+0x375f4	18729	ok	FUN_000375f4
+0x37708	18775	ok	FUN_00037708
+0x377b8	18788	ok	FUN_000377b8
+0x37904	18845	ok	FUN_00037904
+0x37954	18859	ok	FUN_00037954
+0x3796c	18868	ok	FUN_0003796c
+0x37984	18877	ok	FUN_00037984
+0x37a60	18918	ok	FUN_00037a60
+0x37a74	18927	ok	FUN_00037a74
+0x37aec	18945	ok	FUN_00037aec
+0x37b64	18963	ok	FUN_00037b64
+0x37be8	18988	ok	FUN_00037be8
+0x37c6c	19013	ok	FUN_00037c6c
+0x37d10	19057	ok	FUN_00037d10
+0x37d80	19074	ok	FUN_00037d80
+0x37e18	19113	ok	FUN_00037e18
+0x37eb0	19143	ok	FUN_00037eb0
+0x37f48	19173	ok	FUN_00037f48
+0x37ff4	19222	ok	FUN_00037ff4
+0x38100	19286	ok	FUN_00038100
+0x38144	19306	ok	FUN_00038144
+0x38158	19315	ok	FUN_00038158
+0x3815c	19321	ok	FUN_0003815c
+0x381f8	19363	ok	FUN_000381f8
+0x38224	19390	ok	FUN_00038224
+0x38438	19408	ok	FUN_00038438
+0x38540	19435	ok	FUN_00038540
+0x3854c	19442	ok	FUN_0003854c
+0x385a0	19476	ok	FUN_000385a0
+0x385d0	19496	ok	FUN_000385d0
+0x386c4	19510	ok	FUN_000386c4
+0x386cc	19516	ok	FUN_000386cc
+0x386ec	19533	ok	FUN_000386ec
+0x38768	19557	ok	FUN_00038768
+0x387f4	19600	ok	FUN_000387f4
+0x38808	19608	ok	FUN_00038808
+0x38858	19634	ok	FUN_00038858
+0x388bc	19662	ok	FUN_000388bc
+0x38918	19687	ok	FUN_00038918
+0x3895c	19709	ok	FUN_0003895c
+0x389b8	19734	ok	FUN_000389b8
+0x38a1c	19749	ok	FUN_00038a1c
+0x38aa8	19789	ok	FUN_00038aa8
+0x38b54	19830	ok	FUN_00038b54
+0x38c80	19875	ok	FUN_00038c80
+0x38c9c	19884	ok	FUN_00038c9c
+0x38e14	19925	ok	FUN_00038e14
+0x38f60	19963	ok	FUN_00038f60
+0x38f64	19969	ok	FUN_00038f64
+0x38fac	19987	ok	FUN_00038fac
+0x38fba	19998	ok	FUN_00038fba
+0x39000	20006	ok	FUN_00039000
+0x3904c	20028	ok	FUN_0003904c
+0x391d0	20097	ok	FUN_000391d0
+0x39210	20122	ok	FUN_00039210
+0x392d8	20156	ok	FUN_000392d8
+0x393c4	20198	ok	FUN_000393c4
+0x396b8	20245	ok	FUN_000396b8
+0x396c0	20252	ok	<EXTERNAL>::dlsym
+0x396c4	20259	ok	<EXTERNAL>::dlclose
+0x396c8	20266	ok	FUN_000396c8
+0x396d8	20277	ok	FUN_000396d8
+0x396de	20289	ok	FUN_000396de
+0x39720	20298	ok	FUN_00039720
+0x39770	20311	ok	FUN_00039770
+0x39b9c	20448	ok	FUN_00039b9c
+0x39cf0	20499	ok	FUN_00039cf0
+0x39eb0	20562	ok	FUN_00039eb0
+0x39fd4	20614	ok	FUN_00039fd4
+0x3a750	20679	ok	FUN_0003a750
+0x3a778	20693	ok	FUN_0003a778
+0x3a77c	20699	ok	FUN_0003a77c
+0x3a7c0	20723	ok	FUN_0003a7c0
+0x3a8bc	20753	ok	FUN_0003a8bc
+0x3a904	20766	ok	FUN_0003a904
+0x3a918	20776	ok	FUN_0003a918
+0x3a91c	20782	ok	FUN_0003a91c
+0x3a990	20807	ok	FUN_0003a990
+0x3aa2c	20833	ok	FUN_0003aa2c
+0x3ab1c	20851	ok	FUN_0003ab1c
+0x3ac44	20870	ok	FUN_0003ac44
+0x3ac84	20886	ok	FUN_0003ac84
+0x3aca8	20900	ok	FUN_0003aca8
+0x3add0	20947	ok	FUN_0003add0
+0x3ae38	20969	ok	FUN_0003ae38
+0x3ae74	20977	ok	FUN_0003ae74
+0x3af00	21007	ok	FUN_0003af00
+0x3af20	21018	ok	FUN_0003af20
+0x3b03c	21097	ok	FUN_0003b03c
+0x3b0c8	21124	ok	FUN_0003b0c8
+0x3b104	21138	ok	FUN_0003b104
+0x3b118	21146	ok	FUN_0003b118
+0x3b190	21166	ok	FUN_0003b190
+0x3b3f4	21186	ok	FUN_0003b3f4
+0x3b480	21215	ok	FUN_0003b480
+0x3b528	21243	ok	FUN_0003b528
+0x3b548	21257	ok	FUN_0003b548
+0x3b568	21267	ok	FUN_0003b568
+0x3b6f8	21334	ok	FUN_0003b6f8
+0x3baec	21402	ok	FUN_0003baec
+0x3bccc	21475	ok	FUN_0003bccc
+0x3bcd0	21481	ok	FUN_0003bcd0
+0x3bcd4	21487	ok	FUN_0003bcd4
+0x3bd78	21516	ok	FUN_0003bd78
+0x3be20	21545	ok	FUN_0003be20
+0x3be24	21551	ok	FUN_0003be24
+0x3be68	21568	ok	_DT_FINI
+0x59000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x59004		external	<EXTERNAL>::__gmon_start__
+0x5901c		external	<EXTERNAL>::std::ios_base::Init::~Init
+0x59034		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x59038		external	<EXTERNAL>::mxmlNewElement
+0x5903c		external	<EXTERNAL>::std::ios::clear
+0x59040		external	<EXTERNAL>::memcpy
+0x59044		external	<EXTERNAL>::sem_timedwait
+0x59048		external	<EXTERNAL>::abort
+0x5904c		external	<EXTERNAL>::std::ios_base::Init::Init
+0x59050		external	<EXTERNAL>::pipe
+0x59054		external	<EXTERNAL>::accept
+0x59058		external	<EXTERNAL>::std::filebuf::open
+0x5905c		external	<EXTERNAL>::fwrite
+0x59060		external	<EXTERNAL>::operator.new[]
+0x59064		external	<EXTERNAL>::shmat
+0x59068		external	<EXTERNAL>::audio_converter::AudioStreamResampler::resample
+0x5906c		external	<EXTERNAL>::strcmp
+0x59070		external	<EXTERNAL>::sprintf
+0x59074		external	<EXTERNAL>::fclose
+0x59078		external	<EXTERNAL>::calloc
+0x5907c		external	<EXTERNAL>::__android_log_print
+0x59080		external	<EXTERNAL>::memmove
+0x59084		external	<EXTERNAL>::write
+0x59088		external	<EXTERNAL>::rename
+0x5908c		external	<EXTERNAL>::__aeabi_atexit
+0x59090		external	<EXTERNAL>::unlink
+0x59094		external	<EXTERNAL>::close
+0x59098		external	<EXTERNAL>::expf
+0x5909c		external	<EXTERNAL>::operator.delete
+0x590a0		external	<EXTERNAL>::__aeabi_ul2d
+0x590a4		external	<EXTERNAL>::pthread_join
+0x590a8		external	<EXTERNAL>::mxmlElementGetAttr
+0x590ac		external	<EXTERNAL>::fprintf
+0x590b0		external	<EXTERNAL>::pthread_cond_wait
+0x590b4		external	<EXTERNAL>::mxmlLoadFile
+0x590b8		external	<EXTERNAL>::shmctl
+0x590bc		external	<EXTERNAL>::std::__cxx11::string::_M_replace
+0x590c0		external	<EXTERNAL>::std::__basic_file<char>::is_open
+0x590c4		external	<EXTERNAL>::open
+0x590c8		external	<EXTERNAL>::PropertyOpen
+0x590cc		external	<EXTERNAL>::PropertySet
+0x590d0		external	<EXTERNAL>::memcmp
+0x590d4		external	<EXTERNAL>::fgets
+0x590d8		external	<EXTERNAL>::epoll_ctl
+0x590dc		external	<EXTERNAL>::sem_wait
+0x590e0		external	<EXTERNAL>::memset
+0x590e4		external	<EXTERNAL>::mxmlDelete
+0x590e8		external	<EXTERNAL>::strncpy
+0x590ec		external	<EXTERNAL>::std::ifstream::~ifstream
+0x590f0		external	<EXTERNAL>::mkdir
+0x590f4		external	<EXTERNAL>::pthread_mutex_lock
+0x590f8		external	<EXTERNAL>::__cxa_rethrow
+0x590fc		external	<EXTERNAL>::feof
+0x59100		external	<EXTERNAL>::backtrace
+0x59104		external	<EXTERNAL>::send
+0x59108		external	<EXTERNAL>::audio_converter::AudioStreamResampler::~AudioStreamResampler
+0x5910c		external	<EXTERNAL>::recv
+0x59110		external	<EXTERNAL>::epoll_wait
+0x59114		external	<EXTERNAL>::pthread_mutex_destroy
+0x59118		external	<EXTERNAL>::std::__detail::_List_node_base::_M_hook
+0x5911c		external	<EXTERNAL>::std::ios::init
+0x59120		external	<EXTERNAL>::shutdown
+0x59124		external	<EXTERNAL>::listen
+0x59128		external	<EXTERNAL>::std::__detail::_List_node_base::_M_unhook
+0x5912c		external	<EXTERNAL>::sem_getvalue
+0x59130		external	<EXTERNAL>::logf
+0x59134		external	<EXTERNAL>::std::locale::~locale
+0x59138		external	<EXTERNAL>::sched_get_priority_min
+0x5913c		external	<EXTERNAL>::closedir
+0x59140		external	<EXTERNAL>::audio_converter::AudioStreamResampler::AudioStreamResampler
+0x59144		external	<EXTERNAL>::std::filebuf::filebuf
+0x59148		external	<EXTERNAL>::gnu_get_libc_version
+0x5914c		external	<EXTERNAL>::pthread_exit
+0x59150		external	<EXTERNAL>::getpagesize
+0x59154		external	<EXTERNAL>::strdup
+0x59158		external	<EXTERNAL>::sched_get_priority_max
+0x5915c		external	<EXTERNAL>::pthread_cond_signal
+0x59160		external	<EXTERNAL>::strncmp
+0x59164		external	<EXTERNAL>::__errno_location
+0x59168		external	<EXTERNAL>::perror
+0x5916c		external	<EXTERNAL>::remove
+0x59170		external	<EXTERNAL>::PropertyGet
+0x59174		external	<EXTERNAL>::fopen
+0x59178		external	<EXTERNAL>::prctl
+0x5917c		external	<EXTERNAL>::std::__throw_length_error
+0x59180		external	<EXTERNAL>::exit
+0x59184		external	<EXTERNAL>::fflush
+0x59188		external	<EXTERNAL>::PropertyClose
+0x5918c		external	<EXTERNAL>::clock_gettime
+0x59190		external	<EXTERNAL>::pthread_mutex_unlock
+0x59194		external	<EXTERNAL>::dlopen
+0x59198		external	<EXTERNAL>::epoll_create
+0x5919c		external	<EXTERNAL>::pthread_cond_timedwait
+0x591a0		external	<EXTERNAL>::socket
+0x591a4		external	<EXTERNAL>::std::_Rb_tree_increment
+0x591a8		external	<EXTERNAL>::PropertySync
+0x591ac		external	<EXTERNAL>::mxmlSaveFile
+0x591b0		external	<EXTERNAL>::__aeabi_uidivmod
+0x591b4		external	<EXTERNAL>::opendir
+0x591b8		external	<EXTERNAL>::pthread_mutex_init
+0x591bc		external	<EXTERNAL>::operator.delete
+0x591c0		external	<EXTERNAL>::setsockopt
+0x591c4		external	<EXTERNAL>::getenv
+0x591c8		external	<EXTERNAL>::std::ios_base::ios_base
+0x591cc		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x591d0		external	<EXTERNAL>::mmap
+0x591d4		external	<EXTERNAL>::mxmlFindElement
+0x591d8		external	<EXTERNAL>::pthread_condattr_destroy
+0x591dc		external	<EXTERNAL>::operator.new
+0x591e0		external	<EXTERNAL>::pthread_cond_init
+0x591e4		external	<EXTERNAL>::ioctl
+0x591e8		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x591ec		external	<EXTERNAL>::dlclose
+0x591f0		external	<EXTERNAL>::read
+0x591f4		external	<EXTERNAL>::fcntl
+0x591f8		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x591fc		external	<EXTERNAL>::pthread_attr_setschedparam
+0x59200		external	<EXTERNAL>::std::__throw_logic_error
+0x59204		external	<EXTERNAL>::pthread_self
+0x59208		external	<EXTERNAL>::pthread_cond_destroy
+0x5920c		external	<EXTERNAL>::std::filebuf::~filebuf
+0x59210		external	<EXTERNAL>::__aeabi_idiv
+0x59214		external	<EXTERNAL>::operator.delete[]
+0x59218		external	<EXTERNAL>::sem_init
+0x5921c		external	<EXTERNAL>::signal
+0x59220		external	<EXTERNAL>::pthread_condattr_init
+0x59224		external	<EXTERNAL>::__cxa_end_cleanup
+0x59228		external	<EXTERNAL>::shmget
+0x5922c		external	<EXTERNAL>::pthread_create
+0x59230		external	<EXTERNAL>::backtrace_symbols
+0x59234		external	<EXTERNAL>::std::ostream::operator<<
+0x59238		external	<EXTERNAL>::__aeabi_l2d
+0x5923c		external	<EXTERNAL>::malloc
+0x59240		external	<EXTERNAL>::mxmlGetFirstChild
+0x59244		external	<EXTERNAL>::std::filebuf::close
+0x59248		external	<EXTERNAL>::dlsym
+0x5924c		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x59250		external	<EXTERNAL>::snprintf
+0x59254		external	<EXTERNAL>::vsnprintf
+0x59258		external	<EXTERNAL>::usleep
+0x5925c		external	<EXTERNAL>::free
+0x59260		external	<EXTERNAL>::pthread_attr_init
+0x59264		external	<EXTERNAL>::strtod
+0x59268		external	<EXTERNAL>::__isoc99_sscanf
+0x5926c		external	<EXTERNAL>::pthread_attr_destroy
+0x59270		external	<EXTERNAL>::strerror
+0x59274		external	<EXTERNAL>::sem_post
+0x59278		external	<EXTERNAL>::__xstat
+0x5927c		external	<EXTERNAL>::strchr
+0x59280		external	<EXTERNAL>::shmdt
+0x59284		external	<EXTERNAL>::__aeabi_f2lz
+0x59288		external	<EXTERNAL>::mxmlGetNextSibling
+0x5928c		external	<EXTERNAL>::std::__basic_file<char>::~__basic_file
+0x59290		external	<EXTERNAL>::mxmlElementSetAttr
+0x59294		external	<EXTERNAL>::realloc
+0x59298		external	<EXTERNAL>::strlen
+0x5929c		external	<EXTERNAL>::__cxa_end_catch
+0x592a0		external	<EXTERNAL>::sleep
+0x592a4		external	<EXTERNAL>::strtol
+0x592a8		external	<EXTERNAL>::__gxx_personality_v0
+0x592ac		external	<EXTERNAL>::sigaction
+0x592b0		external	<EXTERNAL>::pthread_condattr_setpshared
+0x592b4		external	<EXTERNAL>::__cxa_pure_virtual
+0x592b8		external	<EXTERNAL>::strcpy
+0x592bc		external	<EXTERNAL>::__cxa_begin_catch
+0x592c0		external	<EXTERNAL>::sem_destroy
+0x592c4		external	<EXTERNAL>::puts
+0x592c8		external	<EXTERNAL>::std::__cxx11::string::_M_append
+0x592cc		external	<EXTERNAL>::std::ios_base::~ios_base
+0x592d0		external	<EXTERNAL>::__libc_start_main
+0x592d4		external	<EXTERNAL>::pthread_attr_setschedpolicy
+0x592d8		external	<EXTERNAL>::pthread_attr_setinheritsched
+0x592dc		external	<EXTERNAL>::std::ofstream::~ofstream
+0x592e0		external	<EXTERNAL>::bind
+0x592e4		external	<EXTERNAL>::sem_clockwait
+0x592e8		external	<EXTERNAL>::munmap
+0x592ec		external	<EXTERNAL>::__aeabi_uidiv
+0x592f0		external	<EXTERNAL>::poll
+0x592f4		external	<EXTERNAL>::__aeabi_uldivmod
+0x592f8		external	<EXTERNAL>::pthread_condattr_setclock
+0x592fc		external	<EXTERNAL>::pthread_cond_broadcast
+0x59300		external	<EXTERNAL>::__aeabi_ldivmod

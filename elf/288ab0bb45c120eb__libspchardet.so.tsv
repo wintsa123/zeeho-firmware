@@ -1,0 +1,77 @@
+address	line	status	symbol
+0x11290	1	ok	_DT_INIT
+0x112b0	8	ok	filter_without_english_letters
+0x112c8	15	ok	<EXTERNAL>::strcasecmp
+0x112d4	24	ok	<EXTERNAL>::diag_printf
+0x112e0	31	ok	<EXTERNAL>::free
+0x112e4	38	ok	<EXTERNAL>::free
+0x112f0	45	ok	cs_free
+0x112fc	52	ok	<EXTERNAL>::strlen
+0x11308	61	ok	<EXTERNAL>::memcpy
+0x11314	70	ok	<EXTERNAL>::printf
+0x11320	79	ok	<EXTERNAL>::malloc
+0x11324	88	ok	<EXTERNAL>::malloc
+0x11330	97	ok	filter_with_english_letters
+0x1133c	104	ok	CS_GuessCodePage
+0x11348	111	ok	findPossibleEncodings
+0x11354	118	ok	<EXTERNAL>::puts
+0x11360	127	ok	cs_malloc
+0x1136c	136	ok	<EXTERNAL>::strcmp
+0x11378	145	ok	<EXTERNAL>::__cxa_finalize
+0x11388	152	ok	entry
+0x113ac	159	ok	FUN_000113ac
+0x113d8	165	ok	FUN_000113d8
+0x1140c	171	ok	_FINI_0
+0x1144c	182	ok	_INIT_0
+0x11450	188	ok	FUN_00011450
+0x11484	216	ok	findPossibleEncodings
+0x114f0	244	ok	CS_GuessCodePage
+0x11618	317	ok	cs_malloc
+0x1161c	326	ok	cs_free
+0x11620	333	ok	filter_with_english_letters
+0x116d8	405	ok	filter_without_english_letters
+0x11780	475	ok	FUN_00011780
+0x1183c	487	ok	FUN_0001183c
+0x118a4	509	ok	FUN_000118a4
+0x11afc	613	ok	FUN_00011afc
+0x11b08	619	ok	FUN_00011b08
+0x11b70	641	ok	FUN_00011b70
+0x11dc8	737	ok	FUN_00011dc8
+0x11e30	759	ok	FUN_00011e30
+0x12088	855	ok	FUN_00012088
+0x120f0	877	ok	FUN_000120f0
+0x12344	973	ok	FUN_00012344
+0x123b0	995	ok	FUN_000123b0
+0x126bc	1092	ok	FUN_000126bc
+0x12798	1107	ok	FUN_00012798
+0x129ac	1130	ok	FUN_000129ac
+0x12bc0	1153	ok	FUN_00012bc0
+0x12de4	1176	ok	FUN_00012de4
+0x12ff8	1199	ok	FUN_00012ff8
+0x1320c	1222	ok	FUN_0001320c
+0x13420	1245	ok	FUN_00013420
+0x13644	1268	ok	FUN_00013644
+0x136ac	1290	ok	FUN_000136ac
+0x13938	1405	ok	FUN_00013938
+0x13b4c	1428	ok	FUN_00013b4c
+0x13b84	1444	ok	FUN_00013b84
+0x13d10	1517	ok	FUN_00013d10
+0x13f24	1540	ok	FUN_00013f24
+0x14294	1563	ok	FUN_00014294
+0x144a8	1586	ok	FUN_000144a8
+0x146d0	1609	ok	FUN_000146d0
+0x148f8	1632	ok	SpGuessCodePage
+0x14c9c	1824	ok	_DT_FINI
+0x3a000		external	<EXTERNAL>::__gmon_start__
+0x3a004		external	<EXTERNAL>::strcasecmp
+0x3a008		external	<EXTERNAL>::diag_printf
+0x3a00c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x3a010		external	<EXTERNAL>::free
+0x3a014		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x3a018		external	<EXTERNAL>::strlen
+0x3a01c		external	<EXTERNAL>::memcpy
+0x3a020		external	<EXTERNAL>::printf
+0x3a024		external	<EXTERNAL>::malloc
+0x3a028		external	<EXTERNAL>::puts
+0x3a02c		external	<EXTERNAL>::strcmp
+0x3a030		external	<EXTERNAL>::__cxa_finalize

@@ -1,0 +1,96 @@
+address	line	status	symbol
+0x10024	1	ok	spsdc_enable_sdio_irq
+0x1005c	18	ok	spsdc_drv_resume
+0x10060	24	ok	spsdc_irq
+0x100e0	63	ok	FUN_000100e0
+0x10248	147	ok	FUN_00010248
+0x10320	204	ok	FUN_00010320
+0x103a8	235	ok	FUN_000103a8
+0x10650	378	ok	spsdc_drv_suspend
+0x10668	389	ok	spsdc_drv_remove
+0x106e4	410	ok	config_bus_clock_store
+0x10720	436	ok	config_dma_int_threshold_store
+0x10740	454	ok	config_timeout_factor_store
+0x10764	472	ok	loglevel_store
+0x1079c	490	ok	loglevel_show
+0x107b8	497	ok	config_timeout_factor_show
+0x107d0	504	ok	config_timeout_counter_show
+0x107ec	511	ok	config_dma_int_threshold_show
+0x10800	518	ok	config_dmapio_mode_show
+0x1083c	535	ok	config_bus_width_show
+0x10868	555	ok	config_mode_show
+0x10890	565	ok	config_bus_clock_show
+0x108cc	582	ok	config_controller_clock_show
+0x108e8	592	ok	FUN_000108e8
+0x10a20	637	ok	config_show
+0x10b24	722	ok	config_store
+0x10c9c	800	ok	FUN_00010c9c
+0x10d74	858	ok	tsklet_func_finish_req
+0x10d80	865	ok	spsdc_get_cd
+0x10d94	874	ok	spsdc_request
+0x1131c	1150	ok	config_bus_width_store
+0x11398	1180	ok	timeout_timer_func
+0x11514	1250	ok	config_dmapio_mode_store
+0x11548	1268	ok	config_mode_store
+0x115a8	1291	ok	spsdc_pm_runtime_resume
+0x115ac	1297	ok	spsdc_pm_runtime_suspend
+0x115b0	1303	ok	FUN_000115b0
+0x1163c	1326	ok	spsdc_set_ios
+0x118b4	1459	ok	spsdc_drv_probe
+0x11b00	1563	ok	init_module
+0x11bd0	1603	ok	cleanup_module
+0x14000		external	<EXTERNAL>::platform_device_put
+0x14004		external	<EXTERNAL>::free_irq
+0x14008		external	<EXTERNAL>::mmc_request_done
+0x1400c		external	<EXTERNAL>::platform_driver_unregister
+0x14010		external	<EXTERNAL>::gpio_in_val
+0x14018		external	<EXTERNAL>::iounmap
+0x1401c		external	<EXTERNAL>::memcpy
+0x14020		external	<EXTERNAL>::kfree
+0x14024		external	<EXTERNAL>::mmc_remove_host
+0x14028		external	<EXTERNAL>::gpio_set_first
+0x1402c		external	<EXTERNAL>::wake_up_process
+0x14030		external	<EXTERNAL>::mmc_alloc_host
+0x14034		external	<EXTERNAL>::mmc_add_host
+0x14038		external	<EXTERNAL>::_kstrtoul
+0x1403c		external	<EXTERNAL>::__mmc_claim_host
+0x14040		external	<EXTERNAL>::pm_runtime_enable
+0x14044		external	<EXTERNAL>::device_create_file
+0x14048		external	<EXTERNAL>::sg_miter_next
+0x1404c		external	<EXTERNAL>::request_threaded_irq
+0x14050		external	<EXTERNAL>::add_timer
+0x14054		external	<EXTERNAL>::platform_device_unregister
+0x14058		external	<EXTERNAL>::tasklet_init
+0x1405c		external	<EXTERNAL>::__usecs_to_jiffies
+0x14060		external	<EXTERNAL>::mutex_lock
+0x14064		external	<EXTERNAL>::platform_device_add
+0x14068		external	<EXTERNAL>::sg_miter_stop
+0x1406c		external	<EXTERNAL>::gpio_set_oe
+0x14070		external	<EXTERNAL>::__tasklet_schedule
+0x14074		external	<EXTERNAL>::strcasecmp
+0x14078		external	<EXTERNAL>::platform_device_alloc
+0x1407c		external	<EXTERNAL>::ioremap
+0x14080		external	<EXTERNAL>::printk
+0x14084		external	<EXTERNAL>::__mutex_init
+0x14088		external	<EXTERNAL>::mutex_lock_interruptible
+0x1408c		external	<EXTERNAL>::sg_miter_start
+0x14090		external	<EXTERNAL>::memset
+0x14094		external	<EXTERNAL>::__aeabi_uidiv
+0x14098		external	<EXTERNAL>::gpio_set_master
+0x1409c		external	<EXTERNAL>::mmc_release_host
+0x140a4		external	<EXTERNAL>::__platform_driver_register
+0x140a8		external	<EXTERNAL>::sprintf
+0x140ac		external	<EXTERNAL>::pm_runtime_forbid
+0x140b0		external	<EXTERNAL>::pm_runtime_allow
+0x140b4		external	<EXTERNAL>::strsep
+0x140b8		external	<EXTERNAL>::mutex_unlock
+0x140bc		external	<EXTERNAL>::init_timer_key
+0x140c0		external	<EXTERNAL>::pm_runtime_force_resume
+0x140c4		external	<EXTERNAL>::sg_next
+0x140cc		external	<EXTERNAL>::mmc_free_host
+0x140d0		external	<EXTERNAL>::del_timer
+0x140dc		external	<EXTERNAL>::__pm_runtime_disable
+0x140e0		external	<EXTERNAL>::pm_runtime_force_suspend
+0x140e4		external	<EXTERNAL>::__kmalloc
+0x140e8		external	<EXTERNAL>::device_remove_file
+0x140ec		external	<EXTERNAL>::sp_clk_get

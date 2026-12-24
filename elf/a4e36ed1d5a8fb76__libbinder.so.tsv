@@ -1,0 +1,1191 @@
+address	line	status	symbol
+0x277a8	1	ok	_DT_INIT
+0x277c8	8	ok	android::Parcel::errorCheck
+0x277d4	15	ok	android::BpBinder::~BpBinder
+0x277e0	22	ok	android::Parcel::ipcDataSize
+0x277ec	29	ok	android::BufferedTextOutput::~BufferedTextOutput
+0x277f8	36	ok	android::Mutex::Autolock::~Autolock
+0x27804	43	ok	<EXTERNAL>::android::RefBase::incStrong
+0x27810	50	ok	android::ProcessState::setContextObject
+0x2781c	57	ok	android::BpRefBase::~BpRefBase
+0x27838	64	ok	android::MemoryDealer::allocator
+0x27844	71	ok	android::IServiceManager::~IServiceManager
+0x27850	78	ok	android::wp<android::IBinder::DeathRecipient>::~wp
+0x2785c	86	ok	android::TextOutput::~TextOutput
+0x27868	93	ok	<EXTERNAL>::strerror
+0x27874	102	ok	android::SortedVector<android::key_value_pair_t<android::String16,android::sp<android::IBinder>>>::~SortedVector
+0x27880	112	ok	android::Parcel::setDataPosition
+0x2788c	119	ok	<EXTERNAL>::android::String8::~String8
+0x27898	126	ok	android::IPCThreadState::self
+0x278a4	133	ok	android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>::~key_value_pair_t
+0x278b0	143	ok	android::Vector<int>::~Vector
+0x278bc	150	ok	<EXTERNAL>::abort
+0x278c8	157	ok	android::IMemory::IMemory
+0x278d4	164	ok	android::sp<android::IBinder>::~sp
+0x278e4	171	ok	<EXTERNAL>::strzcmp16
+0x278f0	178	ok	<EXTERNAL>::operator.new[]
+0x278fc	187	ok	android::Vector<android::BpBinder::Obituary>::~Vector
+0x27908	195	ok	android::BpBinder::ObjectManager::attach
+0x27914	204	ok	<EXTERNAL>::madvise
+0x27920	213	ok	android::ProcessState::spawnPooledThread
+0x2792c	220	ok	android::Parcel::ipcObjects
+0x27938	227	ok	<EXTERNAL>::android::String8::appendFormat
+0x27944	234	ok	android::TextOutput::~TextOutput
+0x27950	241	ok	android::LogTextOutput::~LogTextOutput
+0x2795c	248	ok	android::ProcessState::makeBinderThreadName
+0x27968	255	ok	android::IPCThreadState::flushCommands
+0x27974	262	ok	<EXTERNAL>::android::String8::clear
+0x27980	269	ok	android::IServiceManager::getInterfaceDescriptor
+0x27984	276	ok	android::IServiceManager::getInterfaceDescriptor
+0x27990	283	ok	android::SimpleBestFitAllocator::alloc
+0x2799c	291	ok	android::HeapCache::free_heap
+0x279a0	298	ok	android::HeapCache::free_heap
+0x279ac	305	ok	android::Parcel::writeInterfaceToken
+0x279b8	312	ok	android::IPCThreadState::joinThreadPool
+0x279c4	319	ok	android::Parcel::restartWrite
+0x279d0	326	ok	<EXTERNAL>::operator.delete[]
+0x279dc	333	ok	<EXTERNAL>::thread_store_set
+0x279ec	340	ok	android::Parcel::writeInt32
+0x279f8	347	ok	android::SortedVector<android::key_value_pair_t<void_const*,android::BpBinder::ObjectManager::entry_t>>::~SortedVector
+0x27a04	358	ok	<EXTERNAL>::android::RefBase::createWeak
+0x27a10	365	ok	android::SimpleBestFitAllocator::dealloc
+0x27a1c	372	ok	android::Parcel::~Parcel
+0x27a28	379	ok	android::IServiceManager::asInterface
+0x27a34	386	ok	<EXTERNAL>::android::Thread::Thread
+0x27a40	393	ok	android::IMemoryHeap::getInterfaceDescriptor
+0x27a44	400	ok	android::IMemoryHeap::getInterfaceDescriptor
+0x27a50	407	ok	<EXTERNAL>::android::String8::String8
+0x27a60	414	ok	<EXTERNAL>::android::RefBase::weakref_type::attemptIncStrong
+0x27a78	421	ok	android::IBinder::~IBinder
+0x27a84	428	ok	android::Parcel::writeAligned<int>
+0x27a88	437	ok	android::Parcel::writeAligned<int>
+0x27a94	446	ok	android::IBinder::IBinder
+0x27aa4	453	ok	<EXTERNAL>::android_atomic_or
+0x27ab0	460	ok	android::BnMemory::BnMemory
+0x27abc	467	ok	android::BnMemory::~BnMemory
+0x27ac8	474	ok	<EXTERNAL>::android_atomic_dec
+0x27ad4	481	ok	android::sp<android::BufferedTextOutput::BufferState>::~sp
+0x27ae0	490	ok	android::Parcel::dataSize
+0x27aec	497	ok	android::String8::isEmpty
+0x27af8	504	ok	android::Vector<android::BBinder*>::~Vector
+0x27b04	511	ok	android::MemoryDealer::~MemoryDealer
+0x27b10	518	ok	android::sp<android::IMemoryHeap>::sp<android::MemoryHeapBase>
+0x27b1c	527	ok	android::operator<<
+0x27b28	534	ok	<EXTERNAL>::strchr
+0x27b34	543	ok	android::FdTextOutput::~FdTextOutput
+0x27b40	550	ok	android::operator<<
+0x27b4c	557	ok	<EXTERNAL>::android::VectorImpl::insertAt
+0x27b58	564	ok	android::Vector<android::sp<android::BufferedTextOutput::BufferState>>::~Vector
+0x27b64	573	ok	android::Parcel::data
+0x27b70	580	ok	android::Parcel::dataAvail
+0x27b8c	587	ok	android::MemoryBase::~MemoryBase
+0x27b98	594	ok	<EXTERNAL>::android::VectorImpl::editItemLocation
+0x27ba4	601	ok	android::BnMemoryHeap::~BnMemoryHeap
+0x27bb0	608	ok	android::Mutex::lock
+0x27bc0	615	ok	<EXTERNAL>::android::String8::append
+0x27bd0	622	ok	android::Parcel::initState
+0x27bdc	629	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x27be8	636	ok	android::IPCThreadState::freeBuffer
+0x27bf4	645	ok	android::Parcel::readFileDescriptor
+0x27c00	652	ok	android::unflatten_binder
+0x27c0c	659	ok	android::IPCThreadState::clearDeathNotification
+0x27c18	666	ok	<EXTERNAL>::__cxa_guard_release
+0x27c24	673	ok	android::sp<android::MemoryDealer>::~sp
+0x27c30	680	ok	android::SortedVector<android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>>::~SortedVector
+0x27c3c	691	ok	android::flatten_binder
+0x27c48	698	ok	android::Parcel::readString16
+0x27c54	705	ok	<EXTERNAL>::androidSetThreadName
+0x27c60	712	ok	android::BnMemory::~BnMemory
+0x27c7c	719	ok	android::IPCThreadState::transact
+0x27c88	729	ok	android::operator<<
+0x27c94	736	ok	android::Vector<android::String16>::~Vector
+0x27ca0	743	ok	android::Parcel::acquireObjects
+0x27cac	750	ok	stringForIndent
+0x27cb8	757	ok	android::Vector<android::RefBase::weakref_type*>::~Vector
+0x27cc4	766	ok	android::IPCThreadState::getAndExecuteCommand
+0x27cd0	773	ok	<EXTERNAL>::android::VectorImpl::removeItemsAt
+0x27cdc	780	ok	<EXTERNAL>::android::String16::String16
+0x27ce8	787	ok	android::IInterface::~IInterface
+0x27cf4	794	ok	android::HeapCache::free_heap
+0x27d00	801	ok	android::unflatten_binder
+0x27d0c	808	ok	android::BpBinder::isDescriptorCached
+0x27d18	815	ok	android::BnInterface<android::IMemoryHeap>::~BnInterface
+0x27d24	823	ok	android::BnInterface<android::IMemoryHeap>::BnInterface
+0x27d30	830	ok	android::BpMemoryHeap::BpMemoryHeap
+0x27d3c	837	ok	android::ProcessState::getWeakProxyForHandle
+0x27d48	844	ok	android::wp<android::IBinder>::~wp
+0x27d64	851	ok	<EXTERNAL>::writev
+0x27d70	860	ok	android::BnInterface<android::IMemory>::BnInterface
+0x27d7c	867	ok	android::IBinder::~IBinder
+0x27d88	874	ok	android::BnInterface<android::IMemory>::~BnInterface
+0x27d94	882	ok	<EXTERNAL>::android::VectorImpl::VectorImpl
+0x27da0	889	ok	android::BpBinder::sendObituary
+0x27dac	896	ok	<EXTERNAL>::usleep
+0x27dbc	905	ok	<EXTERNAL>::__aeabi_atexit
+0x27dc8	912	ok	<EXTERNAL>::android_atomic_inc
+0x27dd4	919	ok	android::Parcel::closeFileDescriptors
+0x27de0	926	ok	<EXTERNAL>::android_atomic_release_cas
+0x27dec	933	ok	android::Parcel::writeStrongBinder
+0x27df8	940	ok	<EXTERNAL>::getuid
+0x27e04	949	ok	android::Parcel::read
+0x27e10	956	ok	android::MemoryBase::MemoryBase
+0x27e20	964	ok	<EXTERNAL>::free
+0x27e2c	971	ok	android::wp<android::IBinder>::wp
+0x27e38	978	ok	android::BBinder::BBinder
+0x27e44	985	ok	android::Parcel::growData
+0x27e54	992	ok	<EXTERNAL>::pthread_getspecific
+0x27e60	1001	ok	android::HeapCache::~HeapCache
+0x27e70	1008	ok	android::Parcel::finishWrite
+0x27e7c	1015	ok	android::MemoryBase::~MemoryBase
+0x27e88	1022	ok	<EXTERNAL>::android::String16::setTo
+0x27e94	1029	ok	<EXTERNAL>::setpriority
+0x27ea0	1038	ok	<EXTERNAL>::__android_log_print
+0x27eac	1045	ok	android::Parcel::readInt32
+0x27eb8	1052	ok	android::BufferedTextOutput::getBuffer
+0x27ec4	1059	ok	<EXTERNAL>::thread_store_get
+0x27ed0	1066	ok	<EXTERNAL>::__gxx_personality_v0
+0x27edc	1073	ok	<EXTERNAL>::pthread_mutex_unlock
+0x27ee8	1082	ok	<EXTERNAL>::android::String16::~String16
+0x27ef4	1089	ok	android::BnInterface<android::IMemoryHeap>::~BnInterface
+0x27f00	1097	ok	android::operator<<
+0x27f0c	1104	ok	android::IMemoryHeap::~IMemoryHeap
+0x27f18	1111	ok	android::Parcel::writeInplace
+0x27f24	1118	ok	android::BpInterface<android::IMemory>::BpInterface
+0x27f30	1126	ok	android::IServiceManager::IServiceManager
+0x27f3c	1133	ok	<EXTERNAL>::ioctl
+0x27f48	1142	ok	android::wp<android::IBinder>::wp
+0x27f54	1149	ok	android::ProcessState::~ProcessState
+0x27f60	1156	ok	android::IMemoryHeap::~IMemoryHeap
+0x27f6c	1163	ok	<EXTERNAL>::getpriority
+0x27f78	1172	ok	android::SimpleBestFitAllocator::dump_l
+0x27f84	1179	ok	android::MemoryHeapBase::~MemoryHeapBase
+0x27f90	1186	ok	<EXTERNAL>::pthread_mutex_lock
+0x27f9c	1195	ok	android::IPCThreadState::setStrictModePolicy
+0x27fa8	1202	ok	android::sp<android::IInterface>::~sp
+0x27fb4	1209	ok	<EXTERNAL>::strlen
+0x27fc0	1218	ok	<EXTERNAL>::__android_log_assert
+0x27fcc	1225	ok	android::BpInterface<android::IMemoryHeap>::~BpInterface
+0x27fd8	1233	ok	android::IPCThreadState::getStrictModePolicy
+0x27fe8	1240	ok	android::Parcel::writeString16
+0x27ff4	1247	ok	android::BpInterface<android::IMemory>::~BpInterface
+0x28004	1255	ok	android::Parcel::write
+0x28010	1262	ok	android::KeyedVector<android::wp<android::IBinder>,android::HeapCache::heap_info_t>::indexOfKey
+0x2801c	1272	ok	printTypeCode
+0x28028	1279	ok	android::IInterface::~IInterface
+0x28034	1286	ok	android::IInterface::IInterface
+0x28044	1293	ok	<EXTERNAL>::memcpy
+0x28050	1302	ok	<EXTERNAL>::android::RefBase::getWeakRefs
+0x2805c	1309	ok	android::Parcel::writeFileDescriptor
+0x28068	1316	ok	<EXTERNAL>::__cxa_guard_abort
+0x28074	1323	ok	android::sp<android::BpMemoryHeap>::~sp
+0x28084	1330	ok	<EXTERNAL>::android::RefBase::decStrong
+0x28090	1337	ok	android::BpMemoryHeap::~BpMemoryHeap
+0x2809c	1344	ok	android::Vector<android::ProcessState::handle_entry>::~Vector
+0x280a8	1353	ok	android::BpBinder::BpBinder
+0x280c4	1360	ok	<EXTERNAL>::android::String16::String16
+0x280d0	1367	ok	android::SimpleBestFitAllocator::allocate
+0x280dc	1375	ok	android::IMemoryHeap::IMemoryHeap
+0x280e8	1382	ok	android::Parcel::readObject
+0x280f4	1389	ok	android::sp<android::IServiceManager>::sp
+0x28100	1397	ok	android::BufferedTextOutput::BufferedTextOutput
+0x2810c	1405	ok	android::sp<android::IMemoryHeap>::~sp
+0x28118	1412	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x28124	1419	ok	android::IPCThreadState::waitForResponse
+0x28130	1427	ok	android::SimpleBestFitAllocator::SimpleBestFitAllocator
+0x2813c	1435	ok	<EXTERNAL>::__cxa_end_cleanup
+0x28148	1442	ok	android::IPCThreadState::executeCommand
+0x28154	1449	ok	<EXTERNAL>::android::Thread::~Thread
+0x28160	1456	ok	android::Parcel::ipcSetDataReference
+0x2816c	1466	ok	<EXTERNAL>::pthread_mutex_destroy
+0x2817c	1475	ok	<EXTERNAL>::printf
+0x28188	1484	ok	android::sp<android::IBinder>::sp
+0x28194	1491	ok	<EXTERNAL>::native_handle_close
+0x281a0	1498	ok	android::BnMemoryHeap::~BnMemoryHeap
+0x281ac	1505	ok	<EXTERNAL>::android::VectorImpl::add
+0x281b8	1512	ok	<EXTERNAL>::open64
+0x281c4	1521	ok	android::Parcel::dataPosition
+0x281d0	1528	ok	android::BpServiceManager::BpServiceManager
+0x281dc	1535	ok	<EXTERNAL>::android_atomic_add
+0x281e8	1542	ok	android::Parcel::readInt32
+0x281f4	1549	ok	android::BpBinder::ObjectManager::kill
+0x28200	1556	ok	android::BpBinder::ObjectManager::ObjectManager
+0x2820c	1563	ok	android::Parcel::freeDataNoInit
+0x28218	1570	ok	android::IPCThreadState::writeTransactionData
+0x28224	1580	ok	android::BBinder::~BBinder
+0x28230	1587	ok	android::Parcel::Blob::release
+0x2823c	1594	ok	android::IPCThreadState::~IPCThreadState
+0x28248	1601	ok	android::BpRefBase::BpRefBase
+0x28254	1608	ok	<EXTERNAL>::android_atomic_release_store
+0x28260	1615	ok	<EXTERNAL>::fcntl64
+0x2826c	1622	ok	android::BpMemory::BpMemory
+0x28278	1629	ok	android::KeyedVector<android::String16,android::sp<android::IBinder>>::indexOfKey
+0x28288	1637	ok	<EXTERNAL>::android::VectorImpl::clear
+0x282a4	1644	ok	android::wp<android::IBinder::DeathRecipient>::wp
+0x282b0	1653	ok	<EXTERNAL>::pthread_mutex_init
+0x282bc	1662	ok	android::BufferedTextOutput::BufferState::append
+0x282c8	1670	ok	android::MemoryDealer::heap
+0x282d4	1677	ok	android::Parcel::readExceptionCode
+0x282e0	1684	ok	android::Parcel::objects
+0x282ec	1691	ok	<EXTERNAL>::__cxa_guard_acquire
+0x282f8	1698	ok	android::TextOutput::TextOutput
+0x28304	1705	ok	android::IInterface::asBinder
+0x28310	1712	ok	android::Parcel::readString16Inplace
+0x2831c	1719	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x28328	1726	ok	android::SimpleBestFitAllocator::dump_l
+0x28334	1734	ok	android::HeapCache::get_heap
+0x28340	1741	ok	<EXTERNAL>::pthread_setspecific
+0x2834c	1750	ok	android::BufferedTextOutput::~BufferedTextOutput
+0x28358	1757	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x28368	1765	ok	<EXTERNAL>::close
+0x28374	1774	ok	android::BpInterface<android::IServiceManager>::~BpInterface
+0x28384	1783	ok	android::IPCThreadState::talkWithDriver
+0x28390	1790	ok	android::BufferedTextOutput::getThreadState
+0x2839c	1797	ok	android::SimpleBestFitAllocator::~SimpleBestFitAllocator
+0x283a8	1805	ok	android::Parcel::Parcel
+0x283b4	1812	ok	android::PoolThread::~PoolThread
+0x283c0	1819	ok	<EXTERNAL>::android::String8::String8
+0x283cc	1826	ok	android::IMemory::getInterfaceDescriptor
+0x283d0	1833	ok	android::IMemory::getInterfaceDescriptor
+0x283dc	1840	ok	android::BpInterface<android::IMemory>::~BpInterface
+0x283e8	1848	ok	android::Parcel::writeObject
+0x283f4	1855	ok	android::BpInterface<android::IServiceManager>::BpInterface
+0x28400	1864	ok	android::BpBinder::reportOneDeath
+0x2841c	1871	ok	android::Allocation::Allocation
+0x28428	1879	ok	android::key_value_pair_t<android::String16,android::sp<android::IBinder>>::~key_value_pair_t
+0x28434	1888	ok	<EXTERNAL>::malloc
+0x28440	1897	ok	android::Parcel::releaseObjects
+0x2844c	1904	ok	<EXTERNAL>::mmap64
+0x28458	1913	ok	android::BpMemoryHeap::assertReallyMapped
+0x28464	1920	ok	<EXTERNAL>::android::RefBase::RefBase
+0x28470	1927	ok	android::IPCThreadState::IPCThreadState
+0x2847c	1934	ok	<EXTERNAL>::android::String16::String16
+0x28488	1941	ok	android::Parcel::readStrongBinder
+0x28494	1948	ok	<EXTERNAL>::android::VectorImpl::~VectorImpl
+0x284a0	1955	ok	android::BpServiceManager::~BpServiceManager
+0x284ac	1962	ok	android::IInterface::asBinder
+0x284b8	1969	ok	android::ProcessState::ProcessState
+0x284c4	1976	ok	printHexData
+0x284d0	1983	ok	android::sp<android::IBinder_const>::~sp
+0x284dc	1990	ok	android::PoolThread::PoolThread
+0x284e8	1997	ok	android::BnMemoryHeap::BnMemoryHeap
+0x284f4	2004	ok	android::IPCThreadState::attemptIncStrongHandle
+0x28500	2011	ok	android::Parcel::ipcData
+0x2850c	2018	ok	android::Parcel::Blob::init
+0x28518	2025	ok	android::sp<android::ProcessState>::sp
+0x28524	2032	ok	android::Allocation::~Allocation
+0x28530	2039	ok	android::Parcel::dataCapacity
+0x2853c	2046	ok	<EXTERNAL>::ashmem_create_region
+0x28548	2053	ok	<EXTERNAL>::native_handle_delete
+0x28554	2060	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x28560	2067	ok	android::key_value_pair_t<android::String16,android::sp<android::IBinder>>::key_value_pair_t
+0x2857c	2077	ok	android::IPCThreadState::clearCaller
+0x28588	2084	ok	<EXTERNAL>::android::String16::String16
+0x28594	2091	ok	android::HexDump::HexDump
+0x285a0	2098	ok	android::IPCThreadState::getLastTransactionBinderFlags
+0x285ac	2105	ok	android::MemoryHeapBase::mapfd
+0x285b8	2113	ok	android::BBinder::~BBinder
+0x285c4	2120	ok	android::wp<android::IBinder>::wp<android::BpBinder>
+0x285d0	2128	ok	android::ProcessState::getStrongProxyForHandle
+0x285dc	2135	ok	android::IPCThreadState::decWeakHandle
+0x285e8	2142	ok	android::IPCThreadState::incWeakHandle
+0x285f4	2149	ok	<EXTERNAL>::strcat
+0x28604	2158	ok	<EXTERNAL>::memmove
+0x28614	2167	ok	android::Parcel::continueWrite
+0x28624	2174	ok	android::Parcel::writeDupFileDescriptor
+0x28630	2181	ok	android::BpRefBase::~BpRefBase
+0x2863c	2188	ok	android::Parcel::setError
+0x28648	2195	ok	android::BpInterface<android::IMemoryHeap>::~BpInterface
+0x28664	2203	ok	<EXTERNAL>::native_handle_create
+0x28670	2210	ok	android::BpInterface<android::IMemoryHeap>::BpInterface
+0x2867c	2219	ok	<EXTERNAL>::getpid
+0x28688	2228	ok	android::sp<android::ProcessState>::~sp
+0x28698	2235	ok	android::Parcel::scanForFds
+0x286a4	2242	ok	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x286b0	2250	ok	<EXTERNAL>::android::RefBase::weakref_type::incWeak
+0x286bc	2257	ok	android::Parcel::setDataSize
+0x286c8	2264	ok	<EXTERNAL>::set_sched_policy
+0x286d4	2271	ok	android::acquire_object
+0x286e0	2278	ok	<EXTERNAL>::__cxa_throw_bad_array_new_length
+0x286ec	2285	ok	android::Parcel::readPointer
+0x286f8	2292	ok	android::IPCThreadState::requestDeathNotification
+0x28704	2299	ok	<EXTERNAL>::androidGetTid
+0x28710	2306	ok	<EXTERNAL>::dup
+0x2871c	2315	ok	<EXTERNAL>::android::VectorImpl::push
+0x28728	2322	ok	android::Parcel::checkInterface
+0x28734	2329	ok	android::operator<<
+0x28740	2336	ok	android::release_object
+0x2875c	2343	ok	<EXTERNAL>::munmap
+0x28768	2352	ok	android::flatten_binder
+0x28774	2359	ok	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x28780	2366	ok	android::BpBinder::ObjectManager::find
+0x2878c	2373	ok	android::wp<android::IBinder>::operator=
+0x28798	2381	ok	android::IMemoryHeap::asInterface
+0x287a4	2388	ok	android::Parcel::ipcObjectsCount
+0x287b0	2395	ok	android::IPCThreadState::shutdown
+0x287bc	2402	ok	<EXTERNAL>::ashmem_set_prot_region
+0x287c8	2409	ok	android::ProcessState::self
+0x287d8	2416	ok	android::BBinder::onTransact
+0x287e4	2423	ok	<EXTERNAL>::snprintf
+0x287f0	2432	ok	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x287fc	2439	ok	android::Parcel::readAligned<int>
+0x28800	2448	ok	android::Parcel::readAligned<int>
+0x2880c	2457	ok	android::Parcel::remove
+0x28818	2464	ok	android::BpBinder::ObjectManager::detach
+0x28824	2471	ok	android::Parcel::freeData
+0x28830	2478	ok	<EXTERNAL>::realloc
+0x2883c	2487	ok	android::sp<android::IMemoryHeap>::sp
+0x28848	2494	ok	android::IPCThreadState::expungeHandle
+0x28854	2501	ok	android::sp<android::IServiceManager>::~sp
+0x28864	2508	ok	<EXTERNAL>::operator.delete
+0x28870	2515	ok	android::ProcessState::lookupHandleLocked
+0x2887c	2522	ok	android::Parcel::writeAligned<unsigned_int>
+0x28880	2531	ok	android::Parcel::writeAligned<unsigned_int>
+0x2888c	2540	ok	<EXTERNAL>::android::SortedVectorImpl::remove
+0x28898	2547	ok	<EXTERNAL>::android::RefBase::extendObjectLifetime
+0x288a4	2554	ok	android::IPCThreadState::sendReply
+0x288b0	2562	ok	<EXTERNAL>::operator.new
+0x288bc	2571	ok	android::IServiceManager::~IServiceManager
+0x288c8	2578	ok	android::HeapCache::find_heap
+0x288d4	2585	ok	<EXTERNAL>::android::RefBase::forceIncStrong
+0x288e0	2592	ok	android::BpMemory::~BpMemory
+0x288ec	2599	ok	<EXTERNAL>::android::report_sysprop_change
+0x288f8	2606	ok	android::IMemory::~IMemory
+0x28904	2613	ok	android::Parcel::objectsCount
+0x28910	2620	ok	<EXTERNAL>::memchr
+0x2891c	2629	ok	android::BufferedTextOutput::BufferState::~BufferState
+0x28928	2636	ok	android::BpBinder::ObjectManager::~ObjectManager
+0x28934	2643	ok	android::BpInterface<android::IServiceManager>::~BpInterface
+0x28940	2652	ok	android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>::key_value_pair_t
+0x28950	2662	ok	android::Parcel::writePointer
+0x2895c	2669	ok	<EXTERNAL>::__errno_location
+0x28968	2678	ok	android::Parcel::readInplace
+0x28984	2685	ok	<EXTERNAL>::android::RefBase::renameRefs
+0x28990	2692	ok	android::ProcessState::getContextObject
+0x2899c	2699	ok	android::MemoryHeapBase::dispose
+0x289a8	2706	ok	android::Parcel::readAligned<int>
+0x289ac	2715	ok	android::Parcel::readAligned<int>
+0x289b8	2724	ok	android::IMemory::~IMemory
+0x289c4	2731	ok	android::MemoryHeapBase::MemoryHeapBase
+0x289d0	2740	ok	android::HeapCache::HeapCache
+0x289dc	2747	ok	<EXTERNAL>::__cxa_finalize
+0x289e8	2754	ok	<EXTERNAL>::android::RefBase::weakref_type::attemptIncWeak
+0x289f4	2761	ok	<EXTERNAL>::sprintf
+0x28a00	2770	ok	android::sp<android::Thread>::~sp
+0x28a0c	2777	ok	<EXTERNAL>::pthread_key_create
+0x28a18	2786	ok	android::Parcel::setDataCapacity
+0x28a24	2793	ok	<EXTERNAL>::android::String8::String8
+0x28a30	2800	ok	<EXTERNAL>::getpagesize
+0x28a3c	2809	ok	android::BpMemoryHeap::assertMapped
+0x28a48	2816	ok	android::IPCThreadState::processPendingDerefs
+0x28a54	2823	ok	android::BnInterface<android::IMemory>::~BnInterface
+0x28a60	2831	ok	entry
+0x28bc8	2869	ok	_INIT_2
+0x28bf8	2877	ok	_INIT_3
+0x28c38	2886	ok	_INIT_4
+0x28cdc	2906	ok	FUN_00028cdc
+0x28d00	2913	ok	FUN_00028d00
+0x28d2c	2919	ok	FUN_00028d2c
+0x28d60	2925	ok	_FINI_0
+0x28da0	2936	ok	_INIT_0
+0x28da4	2942	ok	android::IInterface::IInterface
+0x28db4	2956	ok	android::IInterface::IInterface
+0x28dd0	2964	ok	android::IInterface::~IInterface
+0x28de0	2976	ok	android::IInterface::~IInterface
+0x28dfc	2984	ok	android::IInterface::~IInterface
+0x28e24	2995	ok	android::IInterface::~IInterface
+0x28e38	3003	ok	android::IInterface::~IInterface
+0x28e4a	3010	ok	android::IInterface::asBinder
+0x28e6c	3025	ok	android::IInterface::asBinder
+0x28e8e	3040	ok	android::IBinder::queryLocalInterface
+0x28e94	3047	ok	android::IBinder::localBinder
+0x28e98	3053	ok	android::IBinder::remoteBinder
+0x28e9c	3059	ok	android::IBinder::checkSubclass
+0x28ea0	3065	ok	android::BBinder::isBinderAlive
+0x28ea4	3071	ok	android::BBinder::pingBinder
+0x28ea8	3077	ok	android::BBinder::linkToDeath
+0x28eae	3083	ok	android::BBinder::unlinkToDeath
+0x28eb4	3089	ok	android::BBinder::dump
+0x28eb8	3095	ok	android::BBinder::localBinder
+0x28eba	3101	ok	android::Vector<android::String16>::do_construct
+0x28ed0	3115	ok	android::Vector<android::String16>::do_destroy
+0x28ee8	3129	ok	android::BBinder::getInterfaceDescriptor
+0x28f74	3144	ok	android::BBinder::transact
+0x28fcc	3167	ok	android::Vector<android::String16>::do_move_forward
+0x28fd6	3176	ok	android::Vector<android::String16>::do_move_backward
+0x28fe0	3185	ok	android::Vector<android::String16>::do_copy
+0x28ffc	3200	ok	android::Vector<android::String16>::do_splat
+0x29018	3214	ok	android::Vector<android::String16>::~Vector
+0x29040	3224	ok	android::Vector<android::String16>::~Vector
+0x29054	3233	ok	android::BBinder::onTransact
+0x29130	3273	ok	android::BpRefBase::onLastStrongRef
+0x29144	3286	ok	android::BpRefBase::onLastStrongRef
+0x29156	3293	ok	android::BpRefBase::onFirstRef
+0x29160	3300	ok	android::BpRefBase::onFirstRef
+0x29172	3307	ok	android::BpRefBase::onIncStrongAttempted
+0x29180	3317	ok	android::BpRefBase::onIncStrongAttempted
+0x29192	3324	ok	android::Mutex::Autolock::~Autolock
+0x291a0	3331	ok	android::BBinder::findObject
+0x291d4	3349	ok	android::BBinder::detachObject
+0x29204	3365	ok	android::BBinder::attachObject
+0x29296	3397	ok	android::IBinder::IBinder
+0x292a4	3411	ok	android::IBinder::IBinder
+0x292c0	3419	ok	android::IBinder::~IBinder
+0x292d0	3431	ok	android::IBinder::~IBinder
+0x292ec	3439	ok	android::IBinder::~IBinder
+0x29314	3450	ok	android::IBinder::~IBinder
+0x29328	3458	ok	android::IBinder::~IBinder
+0x2933a	3465	ok	android::BBinder::BBinder
+0x2935c	3481	ok	android::BBinder::BBinder
+0x29428	3492	ok	android::BBinder::~BBinder
+0x29430	3510	ok	android::BBinder::~BBinder
+0x29442	3517	ok	android::BBinder::~BBinder
+0x29456	3525	ok	android::BBinder::~BBinder
+0x29468	3532	ok	android::BBinder::~BBinder
+0x29470	3552	ok	android::BpRefBase::BpRefBase
+0x294c0	3579	ok	android::BpRefBase::BpRefBase
+0x29594	3603	ok	android::BpRefBase::~BpRefBase
+0x2959c	3621	ok	android::BpRefBase::~BpRefBase
+0x295ae	3628	ok	android::BpRefBase::~BpRefBase
+0x295c2	3636	ok	android::BpRefBase::~BpRefBase
+0x295d4	3643	ok	android::BpRefBase::~BpRefBase
+0x295dc	3663	ok	android::BpBinder::isBinderAlive
+0x295e6	3669	ok	android::BpBinder::remoteBinder
+0x295e8	3675	ok	android::SortedVector<android::key_value_pair_t<void_const*,android::BpBinder::ObjectManager::entry_t>>::do_construct
+0x295ea	3683	ok	android::SortedVector<android::key_value_pair_t<void_const*,android::BpBinder::ObjectManager::entry_t>>::do_destroy
+0x295ec	3691	ok	android::Vector<android::BpBinder::Obituary>::do_construct
+0x295fe	3706	ok	android::SortedVector<android::key_value_pair_t<void_const*,android::BpBinder::ObjectManager::entry_t>>::do_move_forward
+0x29628	3737	ok	android::SortedVector<android::key_value_pair_t<void_const*,android::BpBinder::ObjectManager::entry_t>>::~SortedVector
+0x29650	3751	ok	android::SortedVector<android::key_value_pair_t<void_const*,android::BpBinder::ObjectManager::entry_t>>::~SortedVector
+0x29664	3764	ok	android::BpBinder::pingBinder
+0x296d0	3789	ok	android::BpBinder::dump
+0x2975c	3812	ok	android::BpBinder::transact
+0x29794	3833	ok	android::Vector<android::BpBinder::Obituary>::~Vector
+0x297bc	3843	ok	android::Vector<android::BpBinder::Obituary>::~Vector
+0x297d0	3852	ok	android::BpBinder::onFirstRef
+0x297e6	3866	ok	android::BpBinder::onFirstRef
+0x297f8	3873	ok	android::BpBinder::onLastStrongRef
+0x2980e	3887	ok	android::BpBinder::onLastStrongRef
+0x29820	3894	ok	android::BpBinder::onIncStrongAttempted
+0x29838	3910	ok	android::BpBinder::onIncStrongAttempted
+0x2984a	3917	ok	android::SortedVector<android::key_value_pair_t<void_const*,android::BpBinder::ObjectManager::entry_t>>::do_splat
+0x2986c	3943	ok	android::SortedVector<android::key_value_pair_t<void_const*,android::BpBinder::ObjectManager::entry_t>>::do_move_backward
+0x29892	3970	ok	android::SortedVector<android::key_value_pair_t<void_const*,android::BpBinder::ObjectManager::entry_t>>::do_copy
+0x298b8	3997	ok	android::SortedVector<android::key_value_pair_t<void_const*,android::BpBinder::ObjectManager::entry_t>>::do_compare
+0x298d0	4017	ok	android::Mutex::lock
+0x298da	4026	ok	android::BpBinder::unlinkToDeath
+0x299bc	4088	ok	android::BpBinder::ObjectManager::ObjectManager
+0x299e0	4096	ok	android::BpBinder::ObjectManager::attach
+0x29a34	4117	ok	android::BpBinder::attachObject
+0x29a74	4131	ok	android::BpBinder::ObjectManager::find
+0x29a92	4147	ok	android::BpBinder::findObject
+0x29ac6	4160	ok	android::BpBinder::ObjectManager::detach
+0x29ad6	4167	ok	android::BpBinder::detachObject
+0x29b04	4179	ok	android::BpBinder::ObjectManager::kill
+0x29b36	4200	ok	android::BpBinder::ObjectManager::~ObjectManager
+0x29c30	4210	ok	android::BpBinder::BpBinder
+0x29c3a	4233	ok	android::BpBinder::BpBinder
+0x29c44	4255	ok	android::BpBinder::isDescriptorCached
+0x29c6c	4271	ok	android::BpBinder::getInterfaceDescriptor
+0x29de8	4301	ok	android::BpBinder::~BpBinder
+0x29df0	4336	ok	android::BpBinder::~BpBinder
+0x29e02	4343	ok	android::BpBinder::~BpBinder
+0x29e16	4351	ok	android::BpBinder::~BpBinder
+0x29e28	4358	ok	android::BpBinder::~BpBinder
+0x29e30	4394	ok	android::wp<android::IBinder::DeathRecipient>::~wp
+0x29e44	4404	ok	android::BpBinder::linkToDeath
+0x29f58	4471	ok	android::Vector<android::BpBinder::Obituary>::do_destroy
+0x29f6e	4486	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x29f88	4499	ok	android::wp<android::IBinder>::wp<android::BpBinder>
+0x29faa	4514	ok	android::BpBinder::reportOneDeath
+0x2a01c	4548	ok	android::BpBinder::sendObituary
+0x2a08a	4582	ok	android::wp<android::IBinder::DeathRecipient>::wp
+0x2a0a2	4600	ok	android::Vector<android::BpBinder::Obituary>::do_move_forward
+0x2a0d0	4626	ok	android::Vector<android::BpBinder::Obituary>::do_splat
+0x2a0f6	4643	ok	android::Vector<android::BpBinder::Obituary>::do_copy
+0x2a120	4661	ok	android::Vector<android::BpBinder::Obituary>::do_move_backward
+0x2a150	4680	ok	FUN_0002a150
+0x2a15c	4687	ok	FUN_0002a15c
+0x2a19c	4711	ok	stringForIndent
+0x2a1b4	4728	ok	printTypeCode
+0x2a290	4796	ok	printHexData
+0x2a544	4987	ok	android::operator<<
+0x2a560	4997	ok	android::Parcel::data
+0x2a564	5003	ok	android::Parcel::dataSize
+0x2a572	5015	ok	android::Parcel::dataPosition
+0x2a576	5021	ok	android::Parcel::dataAvail
+0x2a58a	5032	ok	android::Parcel::dataCapacity
+0x2a58e	5038	ok	android::Parcel::setDataPosition
+0x2a596	5046	ok	android::Parcel::pushAllowFds
+0x2a5a4	5058	ok	android::Parcel::restoreAllowFds
+0x2a5aa	5065	ok	android::Parcel::objects
+0x2a5ae	5071	ok	android::Parcel::objectsCount
+0x2a5b2	5077	ok	android::Parcel::errorCheck
+0x2a5b6	5083	ok	android::Parcel::setError
+0x2a5ba	5090	ok	android::Parcel::finishWrite
+0x2a5cc	5103	ok	android::Parcel::remove
+0x2a5e4	5129	ok	android::Parcel::read
+0x2a618	5149	ok	android::Parcel::readInplace
+0x2a63e	5168	ok	android::Parcel::readInt64
+0x2a664	5193	ok	android::Parcel::readInt64
+0x2a682	5217	ok	android::Parcel::readPointer
+0x2a6a0	5237	ok	android::Parcel::readPointer
+0x2a6b4	5256	ok	android::Parcel::readFloat
+0x2a6d4	5276	ok	android::Parcel::readFloat
+0x2a6f4	5285	ok	android::Parcel::readDouble
+0x2a71a	5310	ok	android::Parcel::readDouble
+0x2a738	5325	ok	android::Parcel::readCString
+0x2a768	5349	ok	android::Parcel::readObject
+0x2a7ec	5392	ok	android::Parcel::readFileDescriptor
+0x2a810	5408	ok	android::Parcel::closeFileDescriptors
+0x2a83c	5425	ok	android::Parcel::ipcData
+0x2a840	5431	ok	android::Parcel::ipcDataSize
+0x2a84e	5443	ok	android::Parcel::ipcObjects
+0x2a852	5449	ok	android::Parcel::ipcObjectsCount
+0x2a858	5455	ok	android::Parcel::print
+0x2a9c0	5514	ok	android::Parcel::initState
+0x2a9e0	5532	ok	android::Parcel::Parcel
+0x2a9ec	5539	ok	android::Parcel::scanForFds
+0x2aa20	5562	ok	android::Parcel::hasFileDescriptors
+0x2aa34	5571	ok	android::Parcel::Blob::Blob
+0x2aa3e	5580	ok	android::Parcel::Blob::init
+0x2aa46	5589	ok	android::Parcel::Blob::clear
+0x2aa50	5598	ok	android::Parcel::Blob::release
+0x2aa6c	5610	ok	android::Parcel::Blob::~Blob
+0x2aa78	5617	ok	android::sp<android::IBinder>::~sp
+0x2aa94	5629	ok	android::unflatten_binder
+0x2ab34	5675	ok	android::wp<android::IBinder>::~wp
+0x2ab48	5684	ok	android::acquire_object
+0x2ac20	5739	ok	android::release_object
+0x2ad04	5798	ok	android::unflatten_binder
+0x2ade8	5885	ok	android::sp<android::ProcessState>::~sp
+0x2ae02	5898	ok	android::Parcel::releaseObjects
+0x2ae46	5921	ok	android::Parcel::freeDataNoInit
+0x2ae7e	5942	ok	android::Parcel::~Parcel
+0x2ae8c	5949	ok	android::Parcel::ipcSetDataReference
+0x2af08	5991	ok	android::Parcel::freeData
+0x2af1a	5999	ok	android::Parcel::acquireObjects
+0x2af60	6022	ok	android::Parcel::continueWrite
+0x2b11c	6156	ok	android::Parcel::setDataSize
+0x2b12c	6168	ok	android::Parcel::setDataCapacity
+0x2b13a	6180	ok	android::Parcel::growData
+0x2b156	6194	ok	android::Parcel::writeUnpadded
+0x2b198	6211	ok	android::Parcel::writeInplace
+0x2b1e8	6234	ok	android::Parcel::write
+0x2b208	6251	ok	android::Parcel::writeCString
+0x2b222	6261	ok	android::Parcel::writeInt64
+0x2b256	6283	ok	android::Parcel::writeFloat
+0x2b288	6297	ok	android::Parcel::writeDouble
+0x2b2c8	6312	ok	android::Parcel::restartWrite
+0x2b326	6348	ok	android::Parcel::setData
+0x2b350	6364	ok	android::Parcel::appendFrom
+0x2b4c0	6446	ok	android::Parcel::writeObject
+0x2b580	6500	ok	android::Parcel::writeFileDescriptor
+0x2b5a4	6516	ok	android::Parcel::writeDupFileDescriptor
+0x2b5d8	6537	ok	android::flatten_binder
+0x2b658	6579	ok	android::flatten_binder
+0x2b75c	6644	ok	android::Parcel::writeStrongBinder
+0x2b78e	6658	ok	android::Parcel::readStrongBinder
+0x2b7ca	6672	ok	android::Parcel::readWeakBinder
+0x2b808	6687	ok	android::Parcel::writeWeakBinder
+0x2b83a	6700	ok	android::Parcel::writeAligned<int>
+0x2b868	6714	ok	android::Parcel::writeInt32
+0x2b86c	6723	ok	android::Parcel::writeString8
+0x2b8a0	6748	ok	android::Parcel::writeString16
+0x2b8ea	6772	ok	android::Parcel::writeString16
+0x2b8fe	6809	ok	android::Parcel::writeInterfaceToken
+0x2b924	6821	ok	android::Parcel::writeNativeHandle
+0x2b9a0	6851	ok	android::Parcel::writeParcelFileDescriptor
+0x2b9e8	6873	ok	android::Parcel::writeBlob
+0x2bab4	6922	ok	android::Parcel::write
+0x2bb62	6968	ok	android::Parcel::writeNoException
+0x2bb68	6975	ok	android::Parcel::writeAligned<unsigned_int>
+0x2bb96	6989	ok	android::Parcel::writeInt32Array
+0x2bbc2	7006	ok	android::Parcel::writeByteArray
+0x2bbee	7023	ok	android::Parcel::writePointer
+0x2bbf2	7032	ok	android::Parcel::readAligned<int>
+0x2bc10	7052	ok	android::Parcel::readInt32
+0x2bc14	7061	ok	android::Parcel::readNativeHandle
+0x2bca0	7111	ok	android::Parcel::readBlob
+0x2bd14	7146	ok	android::Parcel::readIntPtr
+0x2bd18	7155	ok	android::Parcel::readAligned<int>
+0x2bd2e	7171	ok	android::Parcel::readInt32
+0x2bd34	7178	ok	android::Parcel::readString8
+0x2bd70	7197	ok	android::Parcel::readString16Inplace
+0x2bd9c	7215	ok	android::Parcel::readString16
+0x2bdd8	7235	ok	android::Parcel::enforceInterface
+0x2bea0	7283	ok	android::Parcel::checkInterface
+0x2beba	7331	ok	android::Parcel::readParcelFileDescriptor
+0x2beec	7348	ok	android::Parcel::read
+0x2bfc4	7403	ok	android::Parcel::readExceptionCode
+0x2bfec	7419	ok	android::Parcel::readIntPtr
+0x2bff0	7426	ok	android::Vector<android::ProcessState::handle_entry>::do_construct
+0x2bff2	7433	ok	android::Vector<android::ProcessState::handle_entry>::do_destroy
+0x2bff4	7439	ok	android::Vector<android::ProcessState::handle_entry>::do_copy
+0x2c012	7461	ok	android::Vector<android::ProcessState::handle_entry>::do_splat
+0x2c02e	7481	ok	android::Vector<android::ProcessState::handle_entry>::do_move_forward
+0x2c054	7504	ok	android::Vector<android::ProcessState::handle_entry>::do_move_backward
+0x2c072	7526	ok	android::PoolThread::threadLoop
+0x2c088	7536	ok	android::Vector<android::ProcessState::handle_entry>::~Vector
+0x2c0b0	7547	ok	android::Vector<android::ProcessState::handle_entry>::~Vector
+0x2c0c4	7557	ok	android::SortedVector<android::key_value_pair_t<android::String16,android::sp<android::IBinder>>>::do_construct
+0x2c0e0	7575	ok	android::SortedVector<android::key_value_pair_t<android::String16,android::sp<android::IBinder>>>::~SortedVector
+0x2c108	7588	ok	android::SortedVector<android::key_value_pair_t<android::String16,android::sp<android::IBinder>>>::~SortedVector
+0x2c35c	7600	ok	FUN_0002c35c
+0x2c37e	7622	ok	android::SortedVector<android::key_value_pair_t<android::String16,android::sp<android::IBinder>>>::do_compare
+0x2c39e	7636	ok	android::String8::isEmpty
+0x2c3ae	7648	ok	android::PoolThread::PoolThread
+0x2c3d4	7664	ok	android::PoolThread::PoolThread
+0x2c424	7675	ok	android::ProcessState::isContextManager
+0x2c42c	7681	ok	android::ProcessState::becomeContextManager
+0x2c4a4	7721	ok	android::ProcessState::lookupHandleLocked
+0x2c4d8	7743	ok	android::ProcessState::expungeHandle
+0x2c514	7762	ok	android::ProcessState::makeBinderThreadName
+0x2c578	7787	ok	android::ProcessState::setProcessName
+0x2c59c	7800	ok	android::ProcessState::setThreadPoolMaxThreadCount
+0x2c5e0	7822	ok	android::ProcessState::giveThreadPoolName
+0x2c606	7835	ok	android::ProcessState::ProcessState
+0x2c60e	7925	ok	android::ProcessState::ProcessState
+0x2c684	8015	ok	android::ProcessState::~ProcessState
+0x2c68c	8032	ok	android::ProcessState::~ProcessState
+0x2c69e	8039	ok	android::ProcessState::~ProcessState
+0x2c6b2	8047	ok	android::ProcessState::~ProcessState
+0x2c6c4	8054	ok	android::ProcessState::~ProcessState
+0x2c6cc	8074	ok	android::sp<android::ProcessState>::sp
+0x2c6e8	8088	ok	android::ProcessState::self
+0x2c770	8115	ok	android::sp<android::IBinder>::sp
+0x2c78c	8129	ok	android::ProcessState::getStrongProxyForHandle
+0x2c8b0	8187	ok	android::ProcessState::getContextObject
+0x2c8be	8194	ok	android::key_value_pair_t<android::String16,android::sp<android::IBinder>>::~key_value_pair_t
+0x2c8d2	8204	ok	android::ProcessState::setContextObject
+0x2c934	8223	ok	android::ProcessState::setContextObject
+0x2c968	8235	ok	android::SortedVector<android::key_value_pair_t<android::String16,android::sp<android::IBinder>>>::do_destroy
+0x2c97e	8254	ok	android::KeyedVector<android::String16,android::sp<android::IBinder>>::indexOfKey
+0x2c9b0	8272	ok	android::ProcessState::getContextObject
+0x2cb44	8342	ok	android::wp<android::IBinder>::operator=
+0x2cb74	8362	ok	android::ProcessState::getWeakProxyForHandle
+0x2cc1e	8399	ok	android::sp<android::Thread>::~sp
+0x2cc38	8411	ok	android::ProcessState::spawnPooledThread
+0x2cca6	8433	ok	android::ProcessState::startThreadPool
+0x2cd34	8449	ok	android::PoolThread::~PoolThread
+0x2cd3c	8459	ok	android::PoolThread::~PoolThread
+0x2cd4c	8466	ok	android::PoolThread::~PoolThread
+0x2cd60	8474	ok	android::PoolThread::~PoolThread
+0x2cd70	8481	ok	android::PoolThread::~PoolThread
+0x2cd78	8494	ok	android::key_value_pair_t<android::String16,android::sp<android::IBinder>>::key_value_pair_t
+0x2cd9a	8505	ok	android::SortedVector<android::key_value_pair_t<android::String16,android::sp<android::IBinder>>>::do_move_backward
+0x2cdbc	8526	ok	android::SortedVector<android::key_value_pair_t<android::String16,android::sp<android::IBinder>>>::do_move_forward
+0x2cde2	8553	ok	android::SortedVector<android::key_value_pair_t<android::String16,android::sp<android::IBinder>>>::do_splat
+0x2cdfc	8571	ok	android::SortedVector<android::key_value_pair_t<android::String16,android::sp<android::IBinder>>>::do_copy
+0x2ce18	8590	ok	android::Vector<int>::do_construct
+0x2ce1a	8596	ok	android::Vector<int>::do_destroy
+0x2ce1c	8602	ok	android::Vector<int>::do_splat
+0x2ce2a	8616	ok	android::sp<android::IServiceManager>::~sp
+0x2ce44	8629	ok	android::LibBinderIPCtStatics::~LibBinderIPCtStatics
+0x2ce50	8637	ok	android::Mutex::~Mutex
+0x2ce5c	8644	ok	android::FdTextOutput::~FdTextOutput
+0x2ce7c	8652	ok	android::FdTextOutput::~FdTextOutput
+0x2ce90	8660	ok	android::LogTextOutput::~LogTextOutput
+0x2ceb0	8668	ok	android::LogTextOutput::~LogTextOutput
+0x2cec4	8676	ok	android::FdTextOutput::writeLines
+0x2ced0	8684	ok	android::LogTextOutput::writeLines
+0x2cf08	8698	ok	android::Vector<int>::~Vector
+0x2cf30	8707	ok	android::Vector<int>::~Vector
+0x2cf44	8715	ok	android::Vector<int>::do_move_forward
+0x2cf4e	8723	ok	android::Vector<int>::do_move_backward
+0x2cf58	8731	ok	android::Vector<int>::do_copy
+0x2cf62	8739	ok	android::Vector<android::RefBase::weakref_type*>::do_construct
+0x2cf64	8745	ok	android::Vector<android::RefBase::weakref_type*>::do_destroy
+0x2cf66	8751	ok	android::Vector<android::BBinder*>::do_construct
+0x2cf68	8757	ok	android::Vector<android::BBinder*>::do_destroy
+0x2cf6a	8763	ok	android::Vector<android::RefBase::weakref_type*>::do_splat
+0x2cf78	8778	ok	android::Vector<android::BBinder*>::do_splat
+0x2cf86	8793	ok	android::sp<android::BBinder>::~sp
+0x2cfa0	8805	ok	android::Vector<android::RefBase::weakref_type*>::do_move_forward
+0x2cfaa	8814	ok	android::Vector<android::RefBase::weakref_type*>::do_move_backward
+0x2cfb4	8823	ok	android::Vector<android::BBinder*>::do_move_forward
+0x2cfbe	8832	ok	android::Vector<android::BBinder*>::do_move_backward
+0x2cfc8	8841	ok	android::Vector<android::RefBase::weakref_type*>::do_copy
+0x2cfd2	8850	ok	android::Vector<android::BBinder*>::do_copy
+0x2cfdc	8859	ok	android::Vector<android::BBinder*>::~Vector
+0x2d004	8869	ok	android::Vector<android::BBinder*>::~Vector
+0x2d018	8878	ok	android::Vector<android::RefBase::weakref_type*>::~Vector
+0x2d040	8889	ok	android::Vector<android::RefBase::weakref_type*>::~Vector
+0x2d054	8899	ok	android::IPCThreadState::selfOrNull
+0x2d070	8909	ok	android::IPCThreadState::disableBackgroundScheduling
+0x2d07c	8916	ok	android::IPCThreadState::process
+0x2d098	8931	ok	android::IPCThreadState::clearLastError
+0x2d0a6	8941	ok	android::IPCThreadState::getCallingPid
+0x2d0ac	8947	ok	android::IPCThreadState::getCallingUid
+0x2d0b2	8953	ok	android::IPCThreadState::setStrictModePolicy
+0x2d0b8	8960	ok	android::IPCThreadState::getStrictModePolicy
+0x2d0be	8966	ok	android::IPCThreadState::setLastTransactionBinderFlags
+0x2d0c4	8974	ok	android::IPCThreadState::getLastTransactionBinderFlags
+0x2d0ca	8980	ok	android::IPCThreadState::restoreCallingIdentity
+0x2d0d0	8991	ok	android::IPCThreadState::clearCaller
+0x2d0e6	9004	ok	android::IPCThreadState::clearCallingIdentity
+0x2d0fe	9016	ok	android::IPCThreadState::processPendingDerefs
+0x2d166	9054	ok	android::IPCThreadState::setupPolling
+0x2d190	9070	ok	android::IPCThreadState::incStrongHandle
+0x2d1b0	9078	ok	android::IPCThreadState::decStrongHandle
+0x2d1d0	9086	ok	android::IPCThreadState::incWeakHandle
+0x2d1f0	9094	ok	android::IPCThreadState::decWeakHandle
+0x2d210	9102	ok	android::IPCThreadState::requestDeathNotification
+0x2d23c	9114	ok	android::IPCThreadState::clearDeathNotification
+0x2d268	9126	ok	android::IPCThreadState::talkWithDriver
+0x2d35c	9203	ok	android::IPCThreadState::flushCommands
+0x2d36c	9213	ok	android::IPCThreadState::stopProcess
+0x2d386	9227	ok	android::IPCThreadState::writeTransactionData
+0x2d410	9274	ok	android::setTheContextObject
+0x2d44c	9291	ok	android::IPCThreadState::~IPCThreadState
+0x2d478	9303	ok	android::IPCThreadState::shutdown
+0x2d4c8	9321	ok	android::IPCThreadState::threadDestructor
+0x2d4fc	9336	ok	android::IPCThreadState::IPCThreadState
+0x2d5c0	9359	ok	android::IPCThreadState::self
+0x2d658	9388	ok	android::IPCThreadState::expungeHandle
+0x2d670	9409	ok	android::IPCThreadState::freeBuffer
+0x2d69c	9425	ok	android::IPCThreadState::waitForResponse
+0x2d7ec	9528	ok	android::IPCThreadState::transact
+0x2d880	9563	ok	android::IPCThreadState::attemptIncStrongHandle
+0x2d8bc	9579	ok	android::IPCThreadState::sendReply
+0x2d8ec	9593	ok	android::IPCThreadState::executeCommand
+0x2dbe0	9760	ok	android::IPCThreadState::getAndExecuteCommand
+0x2dc18	9775	ok	android::IPCThreadState::joinThreadPool
+0x2dc9c	9805	ok	android::IPCThreadState::handlePolledCommands
+0x2dcd0	9822	ok	android::IServiceManager::getInterfaceDescriptor
+0x2dcec	9828	ok	android::BpInterface<android::IServiceManager>::onAsBinder
+0x2dcf0	9836	ok	android::BnInterface<android::IServiceManager>::onAsBinder
+0x2dcf4	9844	ok	android::BnInterface<android::IServiceManager>::getInterfaceDescriptor
+0x2dcf8	9851	ok	android::BnInterface<android::IServiceManager>::getInterfaceDescriptor
+0x2dd00	9860	ok	android::BpServiceManager::listServices
+0x2ddc8	9893	ok	android::BpServiceManager::addService
+0x2de50	9918	ok	android::BpServiceManager::checkService
+0x2dec4	9939	ok	android::BnInterface<android::IServiceManager>::queryLocalInterface
+0x2df1c	9973	ok	android::BnInterface<android::IServiceManager>::queryLocalInterface
+0x2df24	9982	ok	android::IServiceManager::IServiceManager
+0x2df40	9997	ok	android::IServiceManager::IServiceManager
+0x2dfbc	10006	ok	android::IServiceManager::~IServiceManager
+0x2e038	10019	ok	android::BpInterface<android::IServiceManager>::~BpInterface
+0x2e040	10036	ok	android::BpInterface<android::IServiceManager>::~BpInterface
+0x2e048	10049	ok	android::BpInterface<android::IServiceManager>::~BpInterface
+0x2e058	10058	ok	android::BpInterface<android::IServiceManager>::~BpInterface
+0x2e05e	10067	ok	android::BpInterface<android::IServiceManager>::~BpInterface
+0x2e072	10077	ok	android::BpInterface<android::IServiceManager>::~BpInterface
+0x2e082	10086	ok	android::BpInterface<android::IServiceManager>::~BpInterface
+0x2e088	10095	ok	android::IServiceManager::~IServiceManager
+0x2e090	10104	ok	android::IServiceManager::~IServiceManager
+0x2e0a2	10111	ok	android::IServiceManager::~IServiceManager
+0x2e0b6	10119	ok	android::IServiceManager::~IServiceManager
+0x2e0c8	10126	ok	android::sp<android::IServiceManager>::sp
+0x2e0e4	10140	ok	android::BpServiceManager::getService
+0x2e17c	10172	ok	android::BnServiceManager::onTransact
+0x2e2b8	10235	ok	android::BnServiceManager::onTransact
+0x2e2c0	10244	ok	android::BpInterface<android::IServiceManager>::BpInterface
+0x2e300	10262	ok	android::BpServiceManager::BpServiceManager
+0x2e354	10275	ok	android::BpServiceManager::BpServiceManager
+0x2e374	10292	ok	android::BpInterface<android::IServiceManager>::BpInterface
+0x2e3c8	10303	ok	android::sp<android::IInterface>::~sp
+0x2e3e4	10316	ok	android::IServiceManager::asInterface
+0x2e4a0	10352	ok	android::defaultServiceManager
+0x2e610	10394	ok	android::BpServiceManager::~BpServiceManager
+0x2e618	10406	ok	android::BpServiceManager::~BpServiceManager
+0x2e61e	10413	ok	android::BpServiceManager::~BpServiceManager
+0x2e62e	10420	ok	android::BpServiceManager::~BpServiceManager
+0x2e642	10428	ok	android::BpServiceManager::~BpServiceManager
+0x2e648	10435	ok	android::BpServiceManager::~BpServiceManager
+0x2e658	10442	ok	android::BpServiceManager::~BpServiceManager
+0x2e660	10457	ok	FUN_0002e660
+0x2e67c	10469	ok	FUN_0002e67c
+0x2e6dc	10487	ok	android::TextOutput::TextOutput
+0x2e6f4	10494	ok	android::TextOutput::~TextOutput
+0x2e6f6	10500	ok	android::TextOutput::~TextOutput
+0x2e70c	10508	ok	android::operator<<
+0x2e734	10526	ok	android::operator<<
+0x2e764	10538	ok	android::operator<<
+0x2e794	10550	ok	android::operator<<
+0x2e7c4	10562	ok	android::operator<<
+0x2e7f4	10574	ok	android::operator<<
+0x2e824	10586	ok	android::operator<<
+0x2e854	10598	ok	android::operator<<
+0x2e85c	10605	ok	android::operator<<
+0x2e860	10623	ok	android::operator<<
+0x2e894	10635	ok	android::operator<<
+0x2e8a2	10642	ok	android::operator<<
+0x2e8d0	10656	ok	android::operator<<
+0x2e8ec	10663	ok	android::HexDump::HexDump
+0x2e914	10686	ok	android::operator<<
+0x2e944	10695	ok	android::Vector<android::sp<android::BufferedTextOutput::BufferState>>::do_construct
+0x2e952	10710	ok	android::ReferenceMover::move_references<android::BufferedTextOutput::BufferState>(android::sp<android::BufferedTextOutput::BufferState>*,android::sp<android::BufferedTextOutput::BufferState>const*,unsigned_int)::Renamer::operator()
+0x2e96e	10722	ok	android::Vector<android::sp<android::BufferedTextOutput::BufferState>>::do_copy
+0x2e990	10749	ok	android::Vector<android::sp<android::BufferedTextOutput::BufferState>>::~Vector
+0x2e9b8	10760	ok	android::Vector<android::sp<android::BufferedTextOutput::BufferState>>::~Vector
+0x2e9cc	10770	ok	android::BufferedTextOutput::BufferState::~BufferState
+0x2e9f4	10779	ok	android::BufferedTextOutput::BufferState::~BufferState
+0x2ea08	10787	ok	android::BufferedTextOutput::threadDestructor
+0x2ea20	10798	ok	android::Vector<android::sp<android::BufferedTextOutput::BufferState>>::do_splat
+0x2ea40	10822	ok	android::BufferedTextOutput::BufferState::append
+0x2ea80	10840	ok	android::BufferedTextOutput::getThreadState
+0x2eae4	10855	ok	android::BufferedTextOutput::BufferedTextOutput
+0x2ebd8	10901	ok	android::BufferedTextOutput::~BufferedTextOutput
+0x2ec44	10923	ok	android::BufferedTextOutput::~BufferedTextOutput
+0x2ec58	10932	ok	android::sp<android::BufferedTextOutput::BufferState>::~sp
+0x2ec6c	10943	ok	android::BufferedTextOutput::getBuffer
+0x2ed34	10992	ok	android::BufferedTextOutput::print
+0x2ee62	11080	ok	android::BufferedTextOutput::moveIndent
+0x2ee98	11101	ok	android::BufferedTextOutput::pushBundle
+0x2eec6	11116	ok	android::BufferedTextOutput::popBundle
+0x2ef44	11157	ok	android::Vector<android::sp<android::BufferedTextOutput::BufferState>>::do_destroy
+0x2ef5c	11173	ok	android::ReferenceMover::move_references<android::BufferedTextOutput::BufferState>
+0x2ef90	11189	ok	android::Vector<android::sp<android::BufferedTextOutput::BufferState>>::do_move_backward
+0x2ef9a	11199	ok	android::Vector<android::sp<android::BufferedTextOutput::BufferState>>::do_move_forward
+0x2efa4	11209	ok	android::BnInterface<android::IMemory>::onAsBinder
+0x2efa8	11216	ok	android::BnInterface<android::IMemory>::getInterfaceDescriptor
+0x2efac	11223	ok	android::BnInterface<android::IMemory>::getInterfaceDescriptor
+0x2efb4	11231	ok	android::BnInterface<android::IMemory>::queryLocalInterface
+0x2f00c	11265	ok	android::BnInterface<android::IMemory>::queryLocalInterface
+0x2f014	11274	ok	android::Allocation::Allocation
+0x2f060	11297	ok	android::Allocation::Allocation
+0x2f0e0	11316	ok	android::MemoryDealer::heap
+0x2f0e4	11322	ok	android::MemoryDealer::allocator
+0x2f0e8	11328	ok	android::SimpleBestFitAllocator::SimpleBestFitAllocator
+0x2f13a	11359	ok	android::SimpleBestFitAllocator::~SimpleBestFitAllocator
+0x2f16a	11386	ok	android::SimpleBestFitAllocator::size
+0x2f170	11392	ok	android::SimpleBestFitAllocator::alloc
+0x2f290	11487	ok	android::SimpleBestFitAllocator::allocate
+0x2f2c4	11503	ok	android::SimpleBestFitAllocator::dealloc
+0x2f332	11545	ok	android::SimpleBestFitAllocator::deallocate
+0x2f36a	11566	ok	android::MemoryDealer::deallocate
+0x2f37c	11588	ok	android::SimpleBestFitAllocator::dump_l
+0x2f47c	11650	ok	android::SimpleBestFitAllocator::dump_l
+0x2f4c0	11665	ok	android::SimpleBestFitAllocator::dump
+0x2f4ea	11677	ok	android::MemoryDealer::dump
+0x2f4fc	11692	ok	android::SimpleBestFitAllocator::dump
+0x2f52a	11707	ok	android::sp<android::IMemoryHeap>::~sp
+0x2f544	11720	ok	android::MemoryDealer::~MemoryDealer
+0x2f580	11736	ok	android::MemoryDealer::~MemoryDealer
+0x2f594	11744	ok	android::sp<android::MemoryDealer>::~sp
+0x2f6c8	11754	ok	android::Allocation::~Allocation
+0x2f6d0	11812	ok	android::Allocation::~Allocation
+0x2f6d8	11869	ok	android::Allocation::~Allocation
+0x2f6ea	11876	ok	android::Allocation::~Allocation
+0x2f6f2	11883	ok	android::Allocation::~Allocation
+0x2f706	11891	ok	android::Allocation::~Allocation
+0x2f718	11898	ok	android::Allocation::~Allocation
+0x2f720	11905	ok	android::MemoryDealer::allocate
+0x2f7c8	11936	ok	android::sp<android::IMemoryHeap>::sp<android::MemoryHeapBase>
+0x2f7fc	11958	ok	android::MemoryDealer::MemoryDealer
+0x2f8f8	11977	ok	android::MemoryBase::~MemoryBase
+0x2f900	11994	ok	android::MemoryBase::~MemoryBase
+0x2f912	12001	ok	android::MemoryBase::~MemoryBase
+0x2f91a	12008	ok	android::MemoryBase::~MemoryBase
+0x2f92e	12016	ok	android::MemoryBase::~MemoryBase
+0x2f940	12023	ok	android::MemoryBase::~MemoryBase
+0x2f948	12030	ok	android::MemoryBase::~MemoryBase
+0x2f950	12049	ok	android::sp<android::IMemoryHeap>::sp
+0x2f96c	12063	ok	android::MemoryBase::MemoryBase
+0x2f9e8	12078	ok	android::MemoryBase::getMemory
+0x2fa04	12094	ok	android::MemoryBase::MemoryBase
+0x2fa4e	12114	ok	android::MemoryHeapBase::getHeapID
+0x2fa52	12120	ok	android::MemoryHeapBase::getBase
+0x2fa56	12126	ok	android::MemoryHeapBase::getSize
+0x2fa5a	12132	ok	android::MemoryHeapBase::getFlags
+0x2fa5e	12138	ok	android::MemoryHeapBase::getOffset
+0x2fa62	12144	ok	android::BnInterface<android::IMemoryHeap>::onAsBinder
+0x2fa66	12151	ok	android::BnInterface<android::IMemoryHeap>::getInterfaceDescriptor
+0x2fa6a	12158	ok	android::BnInterface<android::IMemoryHeap>::getInterfaceDescriptor
+0x2fa70	12167	ok	android::MemoryHeapBase::getOffset
+0x2fa7c	12173	ok	android::MemoryHeapBase::getHeapID
+0x2fa88	12179	ok	android::MemoryHeapBase::getBase
+0x2fa94	12185	ok	android::MemoryHeapBase::getSize
+0x2faa0	12191	ok	android::MemoryHeapBase::getFlags
+0x2faac	12197	ok	android::BnInterface<android::IMemoryHeap>::queryLocalInterface
+0x2fb04	12231	ok	android::BnInterface<android::IMemoryHeap>::queryLocalInterface
+0x2fb0c	12240	ok	android::MemoryHeapBase::MemoryHeapBase
+0x2fb3c	12267	ok	android::MemoryHeapBase::MemoryHeapBase
+0x2fba4	12285	ok	android::MemoryHeapBase::init
+0x2fbc4	12310	ok	android::MemoryHeapBase::mapfd
+0x2fc48	12350	ok	FUN_0002fc48
+0x2fd78	12425	ok	android::MemoryHeapBase::MemoryHeapBase
+0x2fd8e	12434	ok	android::MemoryHeapBase::MemoryHeapBase
+0x2fda4	12443	ok	FUN_0002fda4
+0x2fec8	12522	ok	android::MemoryHeapBase::MemoryHeapBase
+0x2fede	12531	ok	android::MemoryHeapBase::MemoryHeapBase
+0x2fef4	12540	ok	android::MemoryHeapBase::MemoryHeapBase
+0x2ff9c	12567	ok	android::MemoryHeapBase::MemoryHeapBase
+0x2fff6	12596	ok	android::MemoryHeapBase::dispose
+0x300b0	12614	ok	android::MemoryHeapBase::~MemoryHeapBase
+0x300b8	12629	ok	android::MemoryHeapBase::~MemoryHeapBase
+0x300c0	12642	ok	android::MemoryHeapBase::~MemoryHeapBase
+0x300d2	12649	ok	android::MemoryHeapBase::~MemoryHeapBase
+0x300e8	12656	ok	android::MemoryHeapBase::~MemoryHeapBase
+0x300fa	12663	ok	android::MemoryHeapBase::~MemoryHeapBase
+0x3010e	12671	ok	android::MemoryHeapBase::~MemoryHeapBase
+0x30120	12678	ok	android::MemoryHeapBase::~MemoryHeapBase
+0x30136	12685	ok	android::MemoryHeapBase::~MemoryHeapBase
+0x30148	12692	ok	android::MemoryHeapBase::getDevice
+0x3014c	12698	ok	android::IMemory::getInterfaceDescriptor
+0x30168	12704	ok	android::IMemoryHeap::getInterfaceDescriptor
+0x30184	12710	ok	android::BpInterface<android::IMemory>::onAsBinder
+0x30188	12717	ok	android::BpInterface<android::IMemoryHeap>::onAsBinder
+0x3018c	12724	ok	android::SortedVector<android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>>::do_construct
+0x3019e	12743	ok	android::sp<android::HeapCache>::~sp
+0x301b8	12756	ok	android::SortedVector<android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>>::~SortedVector
+0x301e0	12770	ok	android::SortedVector<android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>>::~SortedVector
+0x301f4	12783	ok	android::BnMemoryHeap::onTransact
+0x30262	12812	ok	android::BnMemoryHeap::onTransact
+0x3026a	12821	ok	FUN_0003026a
+0x302c4	12837	ok	android::SortedVector<android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>>::do_compare
+0x30398	12867	ok	android::IMemory::IMemory
+0x303b4	12882	ok	android::IMemory::IMemory
+0x30430	12891	ok	android::IMemory::~IMemory
+0x304ac	12904	ok	android::BpInterface<android::IMemory>::~BpInterface
+0x304b4	12920	ok	android::BpInterface<android::IMemory>::~BpInterface
+0x304bc	12932	ok	android::BpInterface<android::IMemory>::~BpInterface
+0x304cc	12940	ok	android::BpInterface<android::IMemory>::~BpInterface
+0x304d2	12948	ok	android::BpInterface<android::IMemory>::~BpInterface
+0x304e6	12957	ok	android::BpInterface<android::IMemory>::~BpInterface
+0x304f6	12965	ok	android::BpInterface<android::IMemory>::~BpInterface
+0x304fc	12973	ok	android::IMemory::~IMemory
+0x30504	12982	ok	android::IMemory::~IMemory
+0x30516	12989	ok	android::IMemory::~IMemory
+0x3052a	12997	ok	android::IMemory::~IMemory
+0x3053c	13004	ok	android::BnInterface<android::IMemory>::BnInterface
+0x30578	13022	ok	android::BnInterface<android::IMemory>::BnInterface
+0x3063c	13034	ok	android::BnInterface<android::IMemory>::~BnInterface
+0x30644	13050	ok	android::BnInterface<android::IMemory>::~BnInterface
+0x3064c	13062	ok	android::BnInterface<android::IMemory>::~BnInterface
+0x3065c	13070	ok	android::BnInterface<android::IMemory>::~BnInterface
+0x30662	13078	ok	android::BnInterface<android::IMemory>::~BnInterface
+0x30676	13087	ok	android::BnInterface<android::IMemory>::~BnInterface
+0x30686	13095	ok	android::BnInterface<android::IMemory>::~BnInterface
+0x3068c	13103	ok	android::BnMemory::BnMemory
+0x306ac	13119	ok	android::BnMemory::BnMemory
+0x3073c	13129	ok	android::BnMemory::~BnMemory
+0x30744	13143	ok	android::BnMemory::~BnMemory
+0x3074c	13153	ok	android::BnMemory::~BnMemory
+0x3075e	13160	ok	android::BnMemory::~BnMemory
+0x30766	13167	ok	android::BnMemory::~BnMemory
+0x3077a	13175	ok	android::BnMemory::~BnMemory
+0x3078c	13182	ok	android::BnMemory::~BnMemory
+0x30794	13189	ok	android::IMemoryHeap::IMemoryHeap
+0x307b0	13204	ok	android::IMemoryHeap::IMemoryHeap
+0x3082c	13213	ok	android::IMemoryHeap::~IMemoryHeap
+0x308a8	13226	ok	android::BpInterface<android::IMemoryHeap>::~BpInterface
+0x308b0	13242	ok	android::BpInterface<android::IMemoryHeap>::~BpInterface
+0x308b8	13254	ok	android::BpInterface<android::IMemoryHeap>::~BpInterface
+0x308c8	13262	ok	android::BpInterface<android::IMemoryHeap>::~BpInterface
+0x308ce	13270	ok	android::BpInterface<android::IMemoryHeap>::~BpInterface
+0x308e2	13279	ok	android::BpInterface<android::IMemoryHeap>::~BpInterface
+0x308f2	13287	ok	android::BpInterface<android::IMemoryHeap>::~BpInterface
+0x308f8	13295	ok	android::IMemoryHeap::~IMemoryHeap
+0x30900	13304	ok	android::IMemoryHeap::~IMemoryHeap
+0x30912	13311	ok	android::IMemoryHeap::~IMemoryHeap
+0x30926	13319	ok	android::IMemoryHeap::~IMemoryHeap
+0x30938	13326	ok	android::BnInterface<android::IMemoryHeap>::BnInterface
+0x30974	13344	ok	android::BnInterface<android::IMemoryHeap>::BnInterface
+0x30a38	13356	ok	android::BnInterface<android::IMemoryHeap>::~BnInterface
+0x30a40	13372	ok	android::BnInterface<android::IMemoryHeap>::~BnInterface
+0x30a48	13384	ok	android::BnInterface<android::IMemoryHeap>::~BnInterface
+0x30a58	13392	ok	android::BnInterface<android::IMemoryHeap>::~BnInterface
+0x30a5e	13400	ok	android::BnInterface<android::IMemoryHeap>::~BnInterface
+0x30a72	13409	ok	android::BnInterface<android::IMemoryHeap>::~BnInterface
+0x30a82	13417	ok	android::BnInterface<android::IMemoryHeap>::~BnInterface
+0x30a88	13425	ok	android::BnMemoryHeap::BnMemoryHeap
+0x30aa8	13441	ok	android::BnMemoryHeap::BnMemoryHeap
+0x30b38	13451	ok	android::BnMemoryHeap::~BnMemoryHeap
+0x30b40	13465	ok	android::BnMemoryHeap::~BnMemoryHeap
+0x30b48	13475	ok	android::BnMemoryHeap::~BnMemoryHeap
+0x30b5a	13482	ok	android::BnMemoryHeap::~BnMemoryHeap
+0x30b62	13489	ok	android::BnMemoryHeap::~BnMemoryHeap
+0x30b76	13497	ok	android::BnMemoryHeap::~BnMemoryHeap
+0x30b88	13504	ok	android::BnMemoryHeap::~BnMemoryHeap
+0x30b90	13511	ok	android::HeapCache::HeapCache
+0x30b98	13532	ok	android::HeapCache::HeapCache
+0x30c10	13547	ok	android::HeapCache::~HeapCache
+0x30c18	13562	ok	android::HeapCache::~HeapCache
+0x30c2a	13569	ok	android::HeapCache::~HeapCache
+0x30c3e	13577	ok	android::HeapCache::~HeapCache
+0x30c50	13584	ok	android::HeapCache::~HeapCache
+0x30c58	13603	ok	android::HeapCache::dump_heaps
+0x30ccc	13627	ok	android::IMemory::size
+0x30cea	13638	ok	android::IMemory::offset
+0x30d78	13649	ok	android::BpMemory::~BpMemory
+0x30d80	13664	ok	android::BpMemory::~BpMemory
+0x30d88	13676	ok	android::BpMemory::~BpMemory
+0x30d9a	13683	ok	android::BpMemory::~BpMemory
+0x30da2	13690	ok	android::BpMemory::~BpMemory
+0x30db6	13698	ok	android::BpMemory::~BpMemory
+0x30dc8	13705	ok	android::BpMemory::~BpMemory
+0x30dd0	13712	ok	android::IMemory::pointer
+0x30e0e	13732	ok	android::BpInterface<android::IMemory>::BpInterface
+0x30e4c	13749	ok	android::BpMemory::BpMemory
+0x30ea8	13764	ok	android::BpMemory::BpMemory
+0x30ed0	13782	ok	android::BpInterface<android::IMemory>::BpInterface
+0x30f24	13793	ok	android::BnMemory::onTransact
+0x30fa6	13825	ok	android::BnMemory::onTransact
+0x30fb0	13834	ok	android::IMemory::asInterface
+0x31078	13869	ok	android::BpInterface<android::IMemoryHeap>::BpInterface
+0x310b8	13887	ok	android::BpMemoryHeap::BpMemoryHeap
+0x31128	13906	ok	android::IMemoryHeap::asInterface
+0x311e4	13941	ok	android::BpMemory::getMemory
+0x312d0	13991	ok	android::BpMemoryHeap::BpMemoryHeap
+0x3130c	14015	ok	android::BpInterface<android::IMemoryHeap>::BpInterface
+0x31360	14026	ok	android::sp<android::BpMemoryHeap>::~sp
+0x3137a	14039	ok	android::sp<android::IBinder_const>::~sp
+0x31394	14052	ok	android::BpMemoryHeap::assertReallyMapped
+0x3154c	14132	ok	android::wp<android::IBinder>::wp
+0x3156e	14149	ok	android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>::~key_value_pair_t
+0x31582	14160	ok	android::SortedVector<android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>>::do_destroy
+0x31598	14180	ok	android::wp<android::IBinder>::wp
+0x315b0	14197	ok	android::KeyedVector<android::wp<android::IBinder>,android::HeapCache::heap_info_t>::indexOfKey
+0x315e4	14216	ok	android::HeapCache::free_heap
+0x31678	14249	ok	android::HeapCache::binderDied
+0x3167c	14256	ok	android::HeapCache::free_heap
+0x31770	14269	ok	android::BpMemoryHeap::~BpMemoryHeap
+0x31778	14300	ok	android::BpMemoryHeap::~BpMemoryHeap
+0x31780	14329	ok	android::BpMemoryHeap::~BpMemoryHeap
+0x31792	14336	ok	android::BpMemoryHeap::~BpMemoryHeap
+0x3179a	14343	ok	android::BpMemoryHeap::~BpMemoryHeap
+0x317ae	14351	ok	android::BpMemoryHeap::~BpMemoryHeap
+0x317c0	14358	ok	android::BpMemoryHeap::~BpMemoryHeap
+0x317c8	14365	ok	android::HeapCache::get_heap
+0x31860	14394	ok	android::IMemory::fastPointer
+0x318a0	14415	ok	android::HeapCache::find_heap
+0x319a4	14465	ok	android::BpMemoryHeap::assertMapped
+0x31a74	14503	ok	android::BpMemoryHeap::getHeapID
+0x31a80	14510	ok	android::BpMemoryHeap::getBase
+0x31a8c	14517	ok	android::BpMemoryHeap::getSize
+0x31a98	14524	ok	android::BpMemoryHeap::getFlags
+0x31aa4	14531	ok	android::BpMemoryHeap::getOffset
+0x31ab0	14538	ok	android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>::key_value_pair_t
+0x31ada	14550	ok	android::SortedVector<android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>>::do_move_backward
+0x31afc	14572	ok	android::SortedVector<android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>>::do_move_forward
+0x31b22	14600	ok	android::SortedVector<android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>>::do_splat
+0x31b3c	14619	ok	android::SortedVector<android::key_value_pair_t<android::wp<android::IBinder>,android::HeapCache::heap_info_t>>::do_copy
+0x31b58	14639	ok	FUN_00031b58
+0x31b64	14646	ok	_DT_FINI
+0x49004		external	<EXTERNAL>::android::RefBase::incStrong
+0x49008		external	<EXTERNAL>::strerror
+0x4900c		external	<EXTERNAL>::android::String8::~String8
+0x49010		external	<EXTERNAL>::abort
+0x49014		external	<EXTERNAL>::strzcmp16
+0x49018		external	<EXTERNAL>::operator.new[]
+0x4901c		external	<EXTERNAL>::madvise
+0x49020		external	<EXTERNAL>::android::String8::appendFormat
+0x49024		external	<EXTERNAL>::android::String8::clear
+0x49028		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x4902c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x49030		external	<EXTERNAL>::operator.delete[]
+0x49034		external	<EXTERNAL>::thread_store_set
+0x49038		external	<EXTERNAL>::android::RefBase::createWeak
+0x4903c		external	<EXTERNAL>::android::Thread::Thread
+0x49040		external	<EXTERNAL>::android::String8::String8
+0x49044		external	<EXTERNAL>::android::RefBase::weakref_type::attemptIncStrong
+0x49048		external	<EXTERNAL>::__gmon_start__
+0x4904c		external	<EXTERNAL>::android_atomic_or
+0x49050		external	<EXTERNAL>::android_atomic_dec
+0x49054		external	<EXTERNAL>::android::Thread::requestExit
+0x49058		external	<EXTERNAL>::strchr
+0x4905c		external	<EXTERNAL>::android::VectorImpl::insertAt
+0x49060		external	<EXTERNAL>::android::VectorImpl::editItemLocation
+0x49064		external	<EXTERNAL>::android::String8::append
+0x49068		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x4906c		external	<EXTERNAL>::__cxa_guard_release
+0x49070		external	<EXTERNAL>::androidSetThreadName
+0x49074		external	<EXTERNAL>::android::VectorImpl::removeItemsAt
+0x49078		external	<EXTERNAL>::android::String16::String16
+0x4907c		external	<EXTERNAL>::__fxstat64
+0x49080		external	<EXTERNAL>::writev
+0x49084		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x49088		external	<EXTERNAL>::android::VectorImpl::VectorImpl
+0x4908c		external	<EXTERNAL>::__cxa_pure_virtual
+0x49090		external	<EXTERNAL>::usleep
+0x49094		external	<EXTERNAL>::__aeabi_atexit
+0x49098		external	<EXTERNAL>::android_atomic_inc
+0x4909c		external	<EXTERNAL>::android_atomic_release_cas
+0x490a0		external	<EXTERNAL>::getuid
+0x490a4		external	<EXTERNAL>::free
+0x490a8		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x490ac		external	<EXTERNAL>::pthread_getspecific
+0x490b0		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x490b4		external	<EXTERNAL>::android::String16::setTo
+0x490b8		external	<EXTERNAL>::setpriority
+0x490bc		external	<EXTERNAL>::__android_log_print
+0x490c0		external	<EXTERNAL>::thread_store_get
+0x490c4		external	<EXTERNAL>::__gxx_personality_v0
+0x490c8		external	<EXTERNAL>::pthread_mutex_unlock
+0x490cc		external	<EXTERNAL>::android::String16::~String16
+0x490d0		external	<EXTERNAL>::android::Thread::run
+0x490d4		external	<EXTERNAL>::ioctl
+0x490d8		external	<EXTERNAL>::getpriority
+0x490dc		external	<EXTERNAL>::pthread_mutex_lock
+0x490e0		external	<EXTERNAL>::strlen
+0x490e4		external	<EXTERNAL>::__android_log_assert
+0x490e8		external	<EXTERNAL>::memcpy
+0x490ec		external	<EXTERNAL>::android::RefBase::getWeakRefs
+0x490f4		external	<EXTERNAL>::__cxa_guard_abort
+0x490f8		external	<EXTERNAL>::android::RefBase::decStrong
+0x490fc		external	<EXTERNAL>::android::String16::String16
+0x49100		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x49104		external	<EXTERNAL>::__cxa_end_cleanup
+0x49108		external	<EXTERNAL>::android::Thread::~Thread
+0x4910c		external	<EXTERNAL>::pthread_mutex_destroy
+0x49110		external	<EXTERNAL>::printf
+0x49114		external	<EXTERNAL>::native_handle_close
+0x49118		external	<EXTERNAL>::android::VectorImpl::add
+0x4911c		external	<EXTERNAL>::open64
+0x49120		external	<EXTERNAL>::android_atomic_add
+0x49124		external	<EXTERNAL>::android_atomic_release_store
+0x49128		external	<EXTERNAL>::fcntl64
+0x4912c		external	<EXTERNAL>::android::VectorImpl::clear
+0x49130		external	<EXTERNAL>::pthread_mutex_init
+0x49134		external	<EXTERNAL>::__cxa_guard_acquire
+0x49138		external	<EXTERNAL>::android::RefBase::~RefBase
+0x4913c		external	<EXTERNAL>::pthread_setspecific
+0x49140		external	<EXTERNAL>::close
+0x49144		external	<EXTERNAL>::android::String8::String8
+0x49150		external	<EXTERNAL>::malloc
+0x49154		external	<EXTERNAL>::mmap64
+0x49158		external	<EXTERNAL>::android::RefBase::RefBase
+0x4915c		external	<EXTERNAL>::android::String16::String16
+0x49160		external	<EXTERNAL>::android::VectorImpl::~VectorImpl
+0x49164		external	<EXTERNAL>::ashmem_create_region
+0x49168		external	<EXTERNAL>::native_handle_delete
+0x4916c		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x49170		external	<EXTERNAL>::android::String16::String16
+0x49174		external	<EXTERNAL>::strcat
+0x49178		external	<EXTERNAL>::memmove
+0x49180		external	<EXTERNAL>::android::RefBase::renameRefId
+0x49184		external	<EXTERNAL>::native_handle_create
+0x49188		external	<EXTERNAL>::getpid
+0x4918c		external	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x49190		external	<EXTERNAL>::android::RefBase::weakref_type::incWeak
+0x49194		external	<EXTERNAL>::set_sched_policy
+0x49198		external	<EXTERNAL>::__cxa_throw_bad_array_new_length
+0x4919c		external	<EXTERNAL>::androidGetTid
+0x491a0		external	<EXTERNAL>::dup
+0x491a4		external	<EXTERNAL>::android::VectorImpl::push
+0x491a8		external	<EXTERNAL>::munmap
+0x491ac		external	<EXTERNAL>::android::RefBase::weakref_type::decWeak
+0x491b0		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x491b4		external	<EXTERNAL>::ashmem_set_prot_region
+0x491b8		external	<EXTERNAL>::snprintf
+0x491bc		external	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x491c0		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x491c4		external	<EXTERNAL>::realloc
+0x491c8		external	<EXTERNAL>::operator.delete
+0x491cc		external	<EXTERNAL>::android::SortedVectorImpl::remove
+0x491d0		external	<EXTERNAL>::android::RefBase::extendObjectLifetime
+0x491d4		external	<EXTERNAL>::operator.new
+0x491d8		external	<EXTERNAL>::android::RefBase::forceIncStrong
+0x491dc		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x491e0		external	<EXTERNAL>::android::report_sysprop_change
+0x491e4		external	<EXTERNAL>::memchr
+0x491e8		external	<EXTERNAL>::android::Thread::readyToRun
+0x491f0		external	<EXTERNAL>::__errno_location
+0x491f4		external	<EXTERNAL>::android::RefBase::renameRefs
+0x491f8		external	<EXTERNAL>::__cxa_finalize
+0x491fc		external	<EXTERNAL>::android::RefBase::weakref_type::attemptIncWeak
+0x49200		external	<EXTERNAL>::sprintf
+0x49204		external	<EXTERNAL>::pthread_key_create
+0x4920c		external	<EXTERNAL>::android::String8::String8
+0x49210		external	<EXTERNAL>::getpagesize

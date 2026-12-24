@@ -1,0 +1,94 @@
+address	line	status	symbol
+0x1103c	1	ok	_DT_INIT
+0x1105c	8	ok	<EXTERNAL>::open
+0x11068	17	ok	<EXTERNAL>::abort
+0x11074	24	ok	<EXTERNAL>::__cxa_begin_catch
+0x11080	31	ok	<EXTERNAL>::__libc_start_main
+0x1108c	38	ok	<EXTERNAL>::msgget
+0x110a4	47	ok	<EXTERNAL>::rewind
+0x110b0	54	ok	<EXTERNAL>::fclose
+0x110bc	63	ok	<EXTERNAL>::dispctrl::SPDispControl::ReleaseInstance
+0x110c8	70	ok	<EXTERNAL>::fopen
+0x110d4	79	ok	<EXTERNAL>::operator.delete
+0x110e0	86	ok	<EXTERNAL>::memset
+0x110ec	95	ok	<EXTERNAL>::usleep
+0x110f8	104	ok	<EXTERNAL>::msgsnd
+0x11104	113	ok	<EXTERNAL>::dispctrl::SPDispControl::GetInstance
+0x11110	120	ok	<EXTERNAL>::fseek
+0x1111c	129	ok	<EXTERNAL>::__gxx_personality_v0
+0x1112c	136	ok	<EXTERNAL>::pthread_mutex_unlock
+0x11138	145	ok	<EXTERNAL>::video::SPVideoUiRender::destroy
+0x11144	152	ok	<EXTERNAL>::pthread_mutex_lock
+0x11150	161	ok	<EXTERNAL>::memcpy
+0x1115c	170	ok	<EXTERNAL>::ftell
+0x11168	179	ok	<EXTERNAL>::__cxa_end_cleanup
+0x11174	186	ok	<EXTERNAL>::printf
+0x11180	195	ok	<EXTERNAL>::pthread_mutex_init
+0x1118c	204	ok	<EXTERNAL>::__cxa_end_catch
+0x111a8	211	ok	<EXTERNAL>::setvbuf
+0x111b4	220	ok	<EXTERNAL>::sleep
+0x111c0	229	ok	<EXTERNAL>::dup2
+0x111d0	238	ok	<EXTERNAL>::puts
+0x111dc	247	ok	<EXTERNAL>::fread
+0x111e8	256	ok	<EXTERNAL>::resourcemanager::ResourceManager::self
+0x111f4	263	ok	<EXTERNAL>::msgrcv
+0x11204	272	ok	<EXTERNAL>::operator.delete
+0x11210	279	ok	<EXTERNAL>::__cxa_rethrow
+0x1121c	286	ok	<EXTERNAL>::operator.new
+0x11228	295	ok	<EXTERNAL>::video::SPVideoUiRender::create
+0x11234	302	ok	_INIT_1
+0x11278	317	ok	FUN_00011278
+0x117ac	588	ok	entry
+0x117dc	599	ok	FUN_000117dc
+0x11800	606	ok	FUN_00011800
+0x11824	612	ok	FUN_00011824
+0x11850	618	ok	_FINI_0
+0x11868	628	ok	_INIT_0
+0x1186c	634	ok	FUN_0001186c
+0x118c4	653	ok	FUN_000118c4
+0x11904	669	ok	FUN_00011904
+0x1198c	690	ok	FUN_0001198c
+0x119f0	707	ok	FUN_000119f0
+0x11d9c	869	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release
+0x11e14	908	ok	FUN_00011e14
+0x11e58	925	ok	_DT_FINI
+0x324000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x324004		external	<EXTERNAL>::__gmon_start__
+0x324014		external	<EXTERNAL>::__pthread_key_create
+0x324018		external	<EXTERNAL>::open
+0x32401c		external	<EXTERNAL>::resourcemanager::ResourceManager::self
+0x324020		external	<EXTERNAL>::__cxa_end_cleanup
+0x324024		external	<EXTERNAL>::rewind
+0x324028		external	<EXTERNAL>::pthread_mutex_init
+0x32402c		external	<EXTERNAL>::operator.new
+0x324030		external	<EXTERNAL>::fopen
+0x324034		external	<EXTERNAL>::printf
+0x324038		external	<EXTERNAL>::setvbuf
+0x32403c		external	<EXTERNAL>::__libc_start_main
+0x324040		external	<EXTERNAL>::video::SPVideoUiRender::create
+0x324044		external	<EXTERNAL>::abort
+0x324048		external	<EXTERNAL>::msgsnd
+0x32404c		external	<EXTERNAL>::fread
+0x324050		external	<EXTERNAL>::fseek
+0x324054		external	<EXTERNAL>::close
+0x324058		external	<EXTERNAL>::dup2
+0x32405c		external	<EXTERNAL>::__cxa_begin_catch
+0x324060		external	<EXTERNAL>::memset
+0x324064		external	<EXTERNAL>::operator.delete
+0x324068		external	<EXTERNAL>::usleep
+0x32406c		external	<EXTERNAL>::__gxx_personality_v0
+0x324070		external	<EXTERNAL>::memcpy
+0x324074		external	<EXTERNAL>::__cxa_end_catch
+0x324078		external	<EXTERNAL>::msgget
+0x32407c		external	<EXTERNAL>::sleep
+0x324080		external	<EXTERNAL>::__cxa_rethrow
+0x324084		external	<EXTERNAL>::msgrcv
+0x324088		external	<EXTERNAL>::fclose
+0x32408c		external	<EXTERNAL>::dispctrl::SPDispControl::ReleaseInstance
+0x324090		external	<EXTERNAL>::pthread_mutex_lock
+0x324094		external	<EXTERNAL>::dispctrl::SPDispControl::GetInstance
+0x324098		external	<EXTERNAL>::pthread_mutex_unlock
+0x32409c		external	<EXTERNAL>::operator.delete
+0x3240a0		external	<EXTERNAL>::ftell
+0x3240a4		external	<EXTERNAL>::puts
+0x3240a8		external	<EXTERNAL>::video::SPVideoUiRender::destroy

@@ -1,0 +1,301 @@
+address	line	status	symbol
+0x12704	1	ok	_DT_INIT
+0x12724	8	ok	<EXTERNAL>::QString::simplified
+0x12730	15	ok	<EXTERNAL>::QVariant::QVariant
+0x1273c	22	ok	<EXTERNAL>::QImage::setDotsPerMeterX
+0x12748	29	ok	<EXTERNAL>::QIODevice::read
+0x12754	36	ok	<EXTERNAL>::QImage::copy
+0x12760	43	ok	<EXTERNAL>::QImageIOPlugin::QImageIOPlugin
+0x1276c	50	ok	<EXTERNAL>::QImage::dotsPerMeterX
+0x12778	57	ok	<EXTERNAL>::QString::split
+0x12794	64	ok	<EXTERNAL>::QRect::operator&
+0x127a0	71	ok	<EXTERNAL>::QIODevice::write
+0x127ac	78	ok	<EXTERNAL>::QVariant::toString
+0x127b8	85	ok	<EXTERNAL>::QImageIOHandler::~QImageIOHandler
+0x127c4	92	ok	<EXTERNAL>::QVariant::toInt
+0x127d0	99	ok	<EXTERNAL>::QImageIOPlugin::~QImageIOPlugin
+0x127dc	106	ok	<EXTERNAL>::jpeg_finish_decompress
+0x127e8	113	ok	<EXTERNAL>::__aeabi_uidivmod
+0x127f4	120	ok	<EXTERNAL>::operator.delete[]
+0x12800	127	ok	<EXTERNAL>::operator.new[]
+0x1280c	136	ok	<EXTERNAL>::QImageIOHandler::setFormat
+0x12818	143	ok	<EXTERNAL>::QImage::isNull
+0x12824	150	ok	<EXTERNAL>::ceilf
+0x12830	159	ok	<EXTERNAL>::jpeg_save_markers
+0x1283c	166	ok	<EXTERNAL>::jpeg_std_error
+0x12848	173	ok	<EXTERNAL>::operator<
+0x12864	180	ok	<EXTERNAL>::QImage::~QImage
+0x12870	187	ok	<EXTERNAL>::QVariant::QVariant
+0x1287c	194	ok	<EXTERNAL>::QImage::setColorCount
+0x12888	201	ok	<EXTERNAL>::qstrcmp
+0x12894	208	ok	<EXTERNAL>::QString::left
+0x128a0	215	ok	<EXTERNAL>::QMessageLogger::warning
+0x128ac	222	ok	<EXTERNAL>::QListData::detach
+0x128b8	229	ok	<EXTERNAL>::QIODevice::isOpen
+0x128c4	236	ok	<EXTERNAL>::jpeg_set_quality
+0x128d0	243	ok	<EXTERNAL>::QIODevice::isReadable
+0x128dc	250	ok	<EXTERNAL>::QVariant::~QVariant
+0x128e8	257	ok	<EXTERNAL>::QString::indexOf
+0x128f4	264	ok	<EXTERNAL>::QImageIOHandler::setFormat
+0x12900	271	ok	<EXTERNAL>::QImage::text
+0x1290c	278	ok	<EXTERNAL>::operator.delete
+0x12918	285	ok	<EXTERNAL>::__aeabi_atexit
+0x12924	292	ok	<EXTERNAL>::QImage::colorCount
+0x12930	299	ok	<EXTERNAL>::jpeg_start_decompress
+0x1293c	306	ok	<EXTERNAL>::QArrayData::deallocate
+0x12948	313	ok	<EXTERNAL>::QImage::textKeys
+0x12954	320	ok	<EXTERNAL>::jpeg_write_marker
+0x12960	327	ok	<EXTERNAL>::QImageIOHandler::device
+0x1296c	334	ok	<EXTERNAL>::QString::toLatin1_helper
+0x12978	341	ok	<EXTERNAL>::QImage::height
+0x12984	348	ok	<EXTERNAL>::QVariant::toSize
+0x12990	355	ok	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x1299c	362	ok	<EXTERNAL>::QImageIOHandler::setDevice
+0x129a8	369	ok	<EXTERNAL>::jpeg_read_scanlines
+0x129b4	376	ok	<EXTERNAL>::QString::mid
+0x129c0	383	ok	<EXTERNAL>::QString::append
+0x129cc	390	ok	<EXTERNAL>::QImage::width
+0x129d8	397	ok	<EXTERNAL>::QBuffer::data
+0x129e4	404	ok	<EXTERNAL>::QImage::size
+0x129f0	411	ok	<EXTERNAL>::QImage::scanLine
+0x129fc	418	ok	<EXTERNAL>::QString::fromLatin1_helper
+0x12a08	425	ok	<EXTERNAL>::QImageIOHandler::QImageIOHandler
+0x12a14	432	ok	<EXTERNAL>::QVariant::QVariant
+0x12a20	439	ok	<EXTERNAL>::QIODevice::peek
+0x12a2c	446	ok	<EXTERNAL>::jpeg_read_header
+0x12a38	453	ok	<EXTERNAL>::QByteArray::append
+0x12a44	460	ok	<EXTERNAL>::__cxa_guard_acquire
+0x12a50	467	ok	<EXTERNAL>::QPaintDevice::QPaintDevice
+0x12a5c	474	ok	<EXTERNAL>::QString::append
+0x12a68	481	ok	<EXTERNAL>::QString::operator=
+0x12a74	488	ok	<EXTERNAL>::operator.new
+0x12a80	497	ok	<EXTERNAL>::QImage::setDotsPerMeterY
+0x12a9c	504	ok	<EXTERNAL>::QImage::constScanLine
+0x12aa8	511	ok	<EXTERNAL>::jpeg_destroy_decompress
+0x12ab4	518	ok	<EXTERNAL>::QByteArray::truncate
+0x12ac0	525	ok	<EXTERNAL>::QIODevice::isWritable
+0x12acc	532	ok	<EXTERNAL>::QMapDataBase::freeTree
+0x12ae8	539	ok	<EXTERNAL>::jpeg_CreateDecompress
+0x12af4	546	ok	<EXTERNAL>::__aeabi_uidiv
+0x12b00	553	ok	<EXTERNAL>::QImage::format
+0x12b0c	560	ok	<EXTERNAL>::__aeabi_idiv
+0x12b18	567	ok	<EXTERNAL>::longjmp
+0x12b24	574	ok	<EXTERNAL>::memcpy
+0x12b30	583	ok	<EXTERNAL>::QImage::colorTable
+0x12b3c	590	ok	<EXTERNAL>::QImage::convertToFormat_helper
+0x12b48	597	ok	<EXTERNAL>::__cxa_guard_release
+0x12b54	604	ok	<EXTERNAL>::jpeg_write_scanlines
+0x12b60	611	ok	<EXTERNAL>::strlen
+0x12b6c	620	ok	<EXTERNAL>::jpeg_destroy_compress
+0x12b78	627	ok	<EXTERNAL>::QImage::QImage
+0x12b84	634	ok	<EXTERNAL>::QMapDataBase::createNode
+0x12b90	641	ok	<EXTERNAL>::QVariant::QVariant
+0x12b9c	648	ok	<EXTERNAL>::strcmp
+0x12ba8	657	ok	<EXTERNAL>::QMapNodeBase::nextNode
+0x12bb4	664	ok	<EXTERNAL>::QImage::setText
+0x12bc0	671	ok	<EXTERNAL>::QImage::setColor
+0x12bcc	678	ok	<EXTERNAL>::QImage::dotsPerMeterY
+0x12bd8	685	ok	<EXTERNAL>::_setjmp
+0x12be4	694	ok	<EXTERNAL>::jpeg_start_compress
+0x12bf0	701	ok	<EXTERNAL>::jpeg_finish_compress
+0x12bfc	708	ok	<EXTERNAL>::QByteArray::append
+0x12c18	715	ok	<EXTERNAL>::QVariant::toRect
+0x12c24	722	ok	<EXTERNAL>::QByteArray::QByteArray
+0x12c30	729	ok	<EXTERNAL>::QListData::detach_grow
+0x12c3c	736	ok	<EXTERNAL>::QListData::append
+0x12c48	743	ok	<EXTERNAL>::QVariant::QVariant
+0x12c54	750	ok	<EXTERNAL>::QString::indexOf
+0x12c60	757	ok	<EXTERNAL>::jpeg_CreateCompress
+0x12c6c	764	ok	<EXTERNAL>::QMetaObject::cast
+0x12c84	771	ok	<EXTERNAL>::QImage::scaled
+0x12c90	778	ok	<EXTERNAL>::__cxa_finalize
+0x12c9c	785	ok	<EXTERNAL>::jpeg_calc_output_dimensions
+0x12ca8	792	ok	<EXTERNAL>::QMapDataBase::createData
+0x12cb4	799	ok	<EXTERNAL>::jpeg_set_defaults
+0x12cc0	806	ok	<EXTERNAL>::QImage::convertToFormat_inplace
+0x12ccc	813	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x12cd8	820	ok	entry
+0x12cfc	827	ok	FUN_00012cfc
+0x12d28	833	ok	FUN_00012d28
+0x12d5c	839	ok	_FINI_0
+0x12d9c	850	ok	_INIT_0
+0x12dd0	856	ok	FUN_00012dd0
+0x12e18	881	ok	FUN_00012e18
+0x12e68	909	ok	FUN_00012e68
+0x12f8e	957	ok	FUN_00012f8e
+0x12fc0	973	ok	FUN_00012fc0
+0x12fee	986	ok	FUN_00012fee
+0x13090	1000	ok	FUN_00013090
+0x130bc	1016	ok	FUN_000130bc
+0x13748	1366	ok	FUN_00013748
+0x137cc	1397	ok	FUN_000137cc
+0x13888	1429	ok	FUN_00013888
+0x138e4	1453	ok	FUN_000138e4
+0x138f6	1461	ok	FUN_000138f6
+0x13cba	1604	ok	FUN_00013cba
+0x145fc	1654	ok	FUN_000145fc
+0x1461c	2083	ok	FUN_0001461c
+0x14660	2101	ok	FUN_00014660
+0x14682	2119	ok	FUN_00014682
+0x146ac	2140	ok	FUN_000146ac
+0x146c6	2152	ok	FUN_000146c6
+0x146e8	2165	ok	FUN_000146e8
+0x14702	2177	ok	FUN_00014702
+0x1471c	2186	ok	FUN_0001471c
+0x14732	2198	ok	FUN_00014732
+0x14772	2214	ok	FUN_00014772
+0x147ea	2243	ok	FUN_000147ea
+0x14822	2263	ok	FUN_00014822
+0x14848	2278	ok	FUN_00014848
+0x1486c	2292	ok	FUN_0001486c
+0x1488c	2303	ok	FUN_0001488c
+0x148a2	2315	ok	FUN_000148a2
+0x14916	2357	ok	FUN_00014916
+0x149d8	2409	ok	FUN_000149d8
+0x14a78	2436	ok	qt_plugin_query_metadata
+0x14a84	2442	ok	qt_plugin_instance
+0x14b54	2471	ok	FUN_00014b54
+0x14b6c	2479	ok	FUN_00014b6c
+0x14b7e	2487	ok	FUN_00014b7e
+0x14b98	2502	ok	FUN_00014b98
+0x14bb2	2514	ok	FUN_00014bb2
+0x14bbe	2521	ok	FUN_00014bbe
+0x14c14	2559	ok	_DT_FINI
+0x27000		external	<EXTERNAL>::QString::simplified
+0x27004		external	<EXTERNAL>::QImageIOHandler::imageCount
+0x27008		external	<EXTERNAL>::QVariant::QVariant
+0x2700c		external	<EXTERNAL>::QImage::setDotsPerMeterX
+0x27010		external	<EXTERNAL>::QIODevice::read
+0x27014		external	<EXTERNAL>::QImage::copy
+0x27018		external	<EXTERNAL>::QImageIOPlugin::QImageIOPlugin
+0x2701c		external	<EXTERNAL>::QImage::dotsPerMeterX
+0x27020		external	<EXTERNAL>::QString::split
+0x27024		external	<EXTERNAL>::QObject::eventFilter
+0x27028		external	<EXTERNAL>::QObject::childEvent
+0x2702c		external	<EXTERNAL>::QMapDataBase::freeData
+0x27034		external	<EXTERNAL>::QRect::operator&
+0x27038		external	<EXTERNAL>::QIODevice::write
+0x2703c		external	<EXTERNAL>::QVariant::toString
+0x27040		external	<EXTERNAL>::QImageIOHandler::~QImageIOHandler
+0x27044		external	<EXTERNAL>::QVariant::toInt
+0x27048		external	<EXTERNAL>::QImageIOPlugin::~QImageIOPlugin
+0x2704c		external	<EXTERNAL>::jpeg_finish_decompress
+0x27050		external	<EXTERNAL>::__aeabi_uidivmod
+0x27054		external	<EXTERNAL>::operator.delete[]
+0x27058		external	<EXTERNAL>::operator.new[]
+0x2705c		external	<EXTERNAL>::QImageIOHandler::setFormat
+0x27060		external	<EXTERNAL>::QImage::isNull
+0x27064		external	<EXTERNAL>::ceilf
+0x27068		external	<EXTERNAL>::jpeg_save_markers
+0x2706c		external	<EXTERNAL>::jpeg_std_error
+0x27070		external	<EXTERNAL>::operator<
+0x27074		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x27078		external	<EXTERNAL>::QImage::~QImage
+0x2707c		external	<EXTERNAL>::QObject::disconnectNotify
+0x27080		external	<EXTERNAL>::QVariant::QVariant
+0x27084		external	<EXTERNAL>::jpeg_resync_to_restart
+0x27088		external	<EXTERNAL>::QImage::setColorCount
+0x2708c		external	<EXTERNAL>::qstrcmp
+0x27090		external	<EXTERNAL>::QString::left
+0x27094		external	<EXTERNAL>::QMessageLogger::warning
+0x27098		external	<EXTERNAL>::QListData::detach
+0x2709c		external	<EXTERNAL>::QIODevice::isOpen
+0x270a0		external	<EXTERNAL>::jpeg_set_quality
+0x270a4		external	<EXTERNAL>::QIODevice::isReadable
+0x270a8		external	<EXTERNAL>::QVariant::~QVariant
+0x270ac		external	<EXTERNAL>::QImageIOHandler::currentImageNumber
+0x270b0		external	<EXTERNAL>::QString::indexOf
+0x270b4		external	<EXTERNAL>::QImageIOHandler::setFormat
+0x270b8		external	<EXTERNAL>::QImage::text
+0x270bc		external	<EXTERNAL>::qt_convert_rgb888_to_rgb32_neon
+0x270c0		external	<EXTERNAL>::QObject::customEvent
+0x270c4		external	<EXTERNAL>::operator.delete
+0x270c8		external	<EXTERNAL>::__aeabi_atexit
+0x270cc		external	<EXTERNAL>::QImage::colorCount
+0x270d0		external	<EXTERNAL>::jpeg_start_decompress
+0x270d4		external	<EXTERNAL>::QObject::timerEvent
+0x270d8		external	<EXTERNAL>::QArrayData::deallocate
+0x270dc		external	<EXTERNAL>::QImage::textKeys
+0x270e0		external	<EXTERNAL>::jpeg_write_marker
+0x270e8		external	<EXTERNAL>::QImageIOHandler::device
+0x270ec		external	<EXTERNAL>::QString::toLatin1_helper
+0x270f0		external	<EXTERNAL>::QImage::height
+0x270f8		external	<EXTERNAL>::QVariant::toSize
+0x270fc		external	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x27100		external	<EXTERNAL>::QImageIOHandler::setDevice
+0x27104		external	<EXTERNAL>::jpeg_read_scanlines
+0x27108		external	<EXTERNAL>::QString::mid
+0x2710c		external	<EXTERNAL>::QString::append
+0x27110		external	<EXTERNAL>::QImage::width
+0x27114		external	<EXTERNAL>::QBuffer::data
+0x27118		external	<EXTERNAL>::QImage::size
+0x2711c		external	<EXTERNAL>::QImage::scanLine
+0x27120		external	<EXTERNAL>::QImageIOHandler::currentImageRect
+0x27124		external	<EXTERNAL>::QString::fromLatin1_helper
+0x27128		external	<EXTERNAL>::QImageIOHandler::QImageIOHandler
+0x27130		external	<EXTERNAL>::QVariant::QVariant
+0x27134		external	<EXTERNAL>::QIODevice::peek
+0x27138		external	<EXTERNAL>::jpeg_read_header
+0x2713c		external	<EXTERNAL>::QByteArray::append
+0x27140		external	<EXTERNAL>::__cxa_guard_acquire
+0x27144		external	<EXTERNAL>::QPaintDevice::QPaintDevice
+0x27148		external	<EXTERNAL>::QString::append
+0x2714c		external	<EXTERNAL>::QString::operator=
+0x27150		external	<EXTERNAL>::operator.new
+0x27154		external	<EXTERNAL>::QImage::setDotsPerMeterY
+0x27158		external	<EXTERNAL>::QListData::dispose
+0x2715c		external	<EXTERNAL>::QImage::constScanLine
+0x27160		external	<EXTERNAL>::jpeg_destroy_decompress
+0x27168		external	<EXTERNAL>::QByteArray::truncate
+0x2716c		external	<EXTERNAL>::QIODevice::isWritable
+0x27174		external	<EXTERNAL>::QMapDataBase::freeTree
+0x27178		external	<EXTERNAL>::QImageIOHandler::loopCount
+0x2717c		external	<EXTERNAL>::QImageIOPlugin::qt_metacall
+0x27180		external	<EXTERNAL>::QImageIOHandler::jumpToNextImage
+0x27184		external	<EXTERNAL>::jpeg_CreateDecompress
+0x27188		external	<EXTERNAL>::__aeabi_uidiv
+0x2718c		external	<EXTERNAL>::QImage::format
+0x27190		external	<EXTERNAL>::__aeabi_idiv
+0x27194		external	<EXTERNAL>::longjmp
+0x27198		external	<EXTERNAL>::memcpy
+0x2719c		external	<EXTERNAL>::QImage::colorTable
+0x271a0		external	<EXTERNAL>::QImage::convertToFormat_helper
+0x271a4		external	<EXTERNAL>::__cxa_guard_release
+0x271a8		external	<EXTERNAL>::jpeg_write_scanlines
+0x271ac		external	<EXTERNAL>::strlen
+0x271b4		external	<EXTERNAL>::QImageIOHandler::jumpToImage
+0x271b8		external	<EXTERNAL>::jpeg_destroy_compress
+0x271bc		external	<EXTERNAL>::QImage::QImage
+0x271c0		external	<EXTERNAL>::QMapDataBase::createNode
+0x271c4		external	<EXTERNAL>::QVariant::QVariant
+0x271c8		external	<EXTERNAL>::strcmp
+0x271cc		external	<EXTERNAL>::QMapNodeBase::nextNode
+0x271d0		external	<EXTERNAL>::QImage::setText
+0x271d4		external	<EXTERNAL>::QImage::setColor
+0x271d8		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x271dc		external	<EXTERNAL>::QImage::dotsPerMeterY
+0x271e0		external	<EXTERNAL>::_setjmp
+0x271e4		external	<EXTERNAL>::jpeg_start_compress
+0x271e8		external	<EXTERNAL>::QObject::connectNotify
+0x271ec		external	<EXTERNAL>::jpeg_finish_compress
+0x271f0		external	<EXTERNAL>::QByteArray::append
+0x271f4		external	<EXTERNAL>::QImageIOHandler::nextImageDelay
+0x271f8		external	<EXTERNAL>::QImageIOPlugin::qt_metacast
+0x271fc		external	<EXTERNAL>::QVariant::toRect
+0x27200		external	<EXTERNAL>::QObject::event
+0x27204		external	<EXTERNAL>::QByteArray::QByteArray
+0x27208		external	<EXTERNAL>::QListData::detach_grow
+0x2720c		external	<EXTERNAL>::QListData::append
+0x27210		external	<EXTERNAL>::QVariant::QVariant
+0x27214		external	<EXTERNAL>::QString::indexOf
+0x27218		external	<EXTERNAL>::jpeg_CreateCompress
+0x2721c		external	<EXTERNAL>::QMetaObject::cast
+0x27220		external	<EXTERNAL>::__gmon_start__
+0x27224		external	<EXTERNAL>::QImage::scaled
+0x27228		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2722c		external	<EXTERNAL>::__cxa_finalize
+0x27234		external	<EXTERNAL>::jpeg_calc_output_dimensions
+0x27238		external	<EXTERNAL>::QMapDataBase::createData
+0x2723c		external	<EXTERNAL>::jpeg_set_defaults
+0x27244		external	<EXTERNAL>::QImage::convertToFormat_inplace
+0x27248		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef

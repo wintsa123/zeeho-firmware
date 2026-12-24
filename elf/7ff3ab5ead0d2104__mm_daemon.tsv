@@ -1,0 +1,288 @@
+address	line	status	symbol
+0x11418	1	ok	_DT_INIT
+0x11438	8	ok	<EXTERNAL>::strerror
+0x11444	17	ok	<EXTERNAL>::abort
+0x11450	24	ok	<EXTERNAL>::__cxa_begin_catch
+0x1145c	31	ok	<EXTERNAL>::android::RefBase::onFirstRef
+0x11468	38	ok	<EXTERNAL>::__libc_start_main
+0x11474	45	ok	<EXTERNAL>::clock_gettime
+0x11480	54	ok	<EXTERNAL>::signal
+0x1148c	63	ok	<EXTERNAL>::android::Thread::Thread
+0x114a4	70	ok	<EXTERNAL>::android::Thread::requestExit
+0x114b0	77	ok	<EXTERNAL>::fclose
+0x114bc	86	ok	<EXTERNAL>::system
+0x114c8	95	ok	<EXTERNAL>::operator.delete
+0x114d4	102	ok	<EXTERNAL>::memset
+0x114e0	111	ok	<EXTERNAL>::__cxa_pure_virtual
+0x114ec	118	ok	<EXTERNAL>::usleep
+0x114f8	127	ok	<EXTERNAL>::free
+0x11504	134	ok	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x11510	141	ok	<EXTERNAL>::write
+0x1151c	150	ok	<EXTERNAL>::getopt_long
+0x11528	157	ok	<EXTERNAL>::access
+0x11534	166	ok	<EXTERNAL>::__gxx_personality_v0
+0x11540	173	ok	<EXTERNAL>::pthread_mutex_unlock
+0x1154c	182	ok	<EXTERNAL>::android::Thread::run
+0x11558	189	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x11564	198	ok	<EXTERNAL>::ioctl
+0x11570	207	ok	<EXTERNAL>::pthread_mutex_lock
+0x1157c	216	ok	<EXTERNAL>::strlen
+0x11588	225	ok	<EXTERNAL>::memcpy
+0x11594	234	ok	<EXTERNAL>::fopen64
+0x115a0	243	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x115ac	250	ok	<EXTERNAL>::strcpy
+0x115b8	259	ok	<EXTERNAL>::__cxa_end_cleanup
+0x115c4	266	ok	<EXTERNAL>::android::Thread::~Thread
+0x115d0	273	ok	<EXTERNAL>::pthread_mutex_destroy
+0x115dc	282	ok	<EXTERNAL>::printf
+0x115e8	291	ok	<EXTERNAL>::open64
+0x115f4	300	ok	<EXTERNAL>::atoi
+0x11600	309	ok	<EXTERNAL>::pthread_mutex_init
+0x1160c	318	ok	<EXTERNAL>::__cxa_end_catch
+0x11618	325	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x11624	332	ok	<EXTERNAL>::strstr
+0x11630	341	ok	<EXTERNAL>::close
+0x1163c	350	ok	<EXTERNAL>::fwrite
+0x11648	359	ok	<EXTERNAL>::remove
+0x11654	368	ok	<EXTERNAL>::lseek64
+0x11660	377	ok	<EXTERNAL>::malloc
+0x1166c	386	ok	<EXTERNAL>::mmap64
+0x11678	395	ok	<EXTERNAL>::android::RefBase::RefBase
+0x11684	402	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x11690	409	ok	<EXTERNAL>::strcat
+0x1169c	418	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x116a8	425	ok	<EXTERNAL>::puts
+0x116b4	434	ok	<EXTERNAL>::__aeabi_idiv
+0x116c0	441	ok	<EXTERNAL>::munmap
+0x116cc	450	ok	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x116d8	457	ok	<EXTERNAL>::android::Thread::join
+0x116e4	464	ok	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x116f0	471	ok	<EXTERNAL>::operator.delete
+0x116fc	478	ok	<EXTERNAL>::__cxa_rethrow
+0x11708	485	ok	<EXTERNAL>::operator.new
+0x11714	494	ok	<EXTERNAL>::strcmp
+0x11720	503	ok	<EXTERNAL>::exit
+0x1172c	510	ok	<EXTERNAL>::android::Thread::readyToRun
+0x11738	517	ok	<EXTERNAL>::__errno_location
+0x11744	526	ok	<EXTERNAL>::sprintf
+0x11750	535	ok	entry
+0x11780	546	ok	FUN_00011780
+0x117a4	553	ok	FUN_000117a4
+0x117c8	559	ok	FUN_000117c8
+0x117f4	565	ok	_FINI_0
+0x1180c	575	ok	_INIT_0
+0x11810	581	ok	FUN_00011810
+0x11826	591	ok	FUN_00011826
+0x11b7c	666	ok	FUN_00011b7c
+0x11c14	688	ok	FUN_00011c14
+0x11e3c	742	ok	FUN_00011e3c
+0x11f5e	780	ok	FUN_00011f5e
+0x12014	807	ok	FUN_00012014
+0x1206c	830	ok	FUN_0001206c
+0x12088	837	ok	FUN_00012088
+0x120a4	844	ok	FUN_000120a4
+0x12160	872	ok	FUN_00012160
+0x1217e	880	ok	FUN_0001217e
+0x121aa	890	ok	FUN_000121aa
+0x121c4	897	ok	FUN_000121c4
+0x121de	904	ok	FUN_000121de
+0x121f8	911	ok	FUN_000121f8
+0x12222	920	ok	FUN_00012222
+0x1223a	927	ok	FUN_0001223a
+0x12250	933	ok	FUN_00012250
+0x12266	939	ok	FUN_00012266
+0x12474	1006	ok	FUN_00012474
+0x12568	1039	ok	FUN_00012568
+0x12696	1072	ok	FUN_00012696
+0x126d0	1080	ok	FUN_000126d0
+0x12750	1088	ok	FUN_00012750
+0x127ce	1105	ok	FUN_000127ce
+0x1284c	1123	ok	FUN_0001284c
+0x12aa6	1201	ok	FUN_00012aa6
+0x12b7c	1228	ok	FUN_00012b7c
+0x12c5e	1259	ok	FUN_00012c5e
+0x12d40	1290	ok	FUN_00012d40
+0x12e4a	1316	ok	FUN_00012e4a
+0x12fcc	1361	ok	FUN_00012fcc
+0x132fc	1428	ok	FUN_000132fc
+0x13400	1457	ok	FUN_00013400
+0x134d0	1482	ok	FUN_000134d0
+0x135a0	1512	ok	FUN_000135a0
+0x1369e	1543	ok	FUN_0001369e
+0x138ca	1593	ok	FUN_000138ca
+0x13a28	1638	ok	FUN_00013a28
+0x13a40	1644	ok	FUN_00013a40
+0x13a58	1650	ok	FUN_00013a58
+0x13a70	1656	ok	FUN_00013a70
+0x13b08	1679	ok	FUN_00013b08
+0x13bb0	1703	ok	FUN_00013bb0
+0x13d48	1759	ok	FUN_00013d48
+0x13e00	1789	ok	FUN_00013e00
+0x13f26	1829	ok	FUN_00013f26
+0x13f58	1838	ok	FUN_00013f58
+0x1407a	1866	ok	FUN_0001407a
+0x14128	1886	ok	FUN_00014128
+0x141b0	1904	ok	FUN_000141b0
+0x142d4	1914	ok	FUN_000142d4
+0x1437a	1935	ok	FUN_0001437a
+0x143c2	1946	ok	FUN_000143c2
+0x1442e	1965	ok	FUN_0001442e
+0x144ae	1985	ok	FUN_000144ae
+0x144f2	1993	ok	FUN_000144f2
+0x145b8	2023	ok	FUN_000145b8
+0x145d4	2030	ok	FUN_000145d4
+0x1460e	2038	ok	FUN_0001460e
+0x14632	2046	ok	android::Mutex::Autolock::~Autolock
+0x1464e	2053	ok	FUN_0001464e
+0x1466a	2060	ok	FUN_0001466a
+0x14684	2067	ok	android::Mutex::lock
+0x146a0	2076	ok	FUN_000146a0
+0x146b8	2083	ok	FUN_000146b8
+0x146d8	2091	ok	FUN_000146d8
+0x14738	2117	ok	FUN_00014738
+0x147b0	2138	ok	FUN_000147b0
+0x14828	2159	ok	FUN_00014828
+0x148aa	2185	ok	FUN_000148aa
+0x1492c	2207	ok	FUN_0001492c
+0x14944	2213	ok	FUN_00014944
+0x1495e	2220	ok	FUN_0001495e
+0x14976	2227	ok	FUN_00014976
+0x149a0	2238	ok	FUN_000149a0
+0x149bc	2245	ok	FUN_000149bc
+0x149da	2254	ok	FUN_000149da
+0x149f4	2263	ok	FUN_000149f4
+0x14a1c	2269	ok	FUN_00014a1c
+0x14a38	2278	ok	FUN_00014a38
+0x14a52	2287	ok	FUN_00014a52
+0x14a7c	2299	ok	FUN_00014a7c
+0x14a94	2306	ok	FUN_00014a94
+0x14ac6	2318	ok	FUN_00014ac6
+0x14b08	2328	ok	FUN_00014b08
+0x14b20	2335	ok	FUN_00014b20
+0x14b5e	2353	ok	FUN_00014b5e
+0x14b76	2359	ok	FUN_00014b76
+0x14bee	2384	ok	FUN_00014bee
+0x14c10	2393	ok	FUN_00014c10
+0x14c2c	2402	ok	FUN_00014c2c
+0x14c4e	2411	ok	FUN_00014c4e
+0x14c78	2422	ok	FUN_00014c78
+0x14c8e	2428	ok	FUN_00014c8e
+0x14ca4	2434	ok	FUN_00014ca4
+0x14cba	2440	ok	FUN_00014cba
+0x14d86	2470	ok	FUN_00014d86
+0x14d9c	2476	ok	FUN_00014d9c
+0x14db4	2482	ok	FUN_00014db4
+0x14dcc	2488	ok	FUN_00014dcc
+0x14dee	2496	ok	FUN_00014dee
+0x14e06	2502	ok	FUN_00014e06
+0x14e68	2528	ok	FUN_00014e68
+0x14e90	2534	ok	FUN_00014e90
+0x14ea8	2543	ok	FUN_00014ea8
+0x14ed2	2549	ok	FUN_00014ed2
+0x14ef0	2556	ok	FUN_00014ef0
+0x14f08	2565	ok	FUN_00014f08
+0x14f38	2577	ok	FUN_00014f38
+0x15042	2625	ok	FUN_00015042
+0x15068	2636	ok	FUN_00015068
+0x150e2	2668	ok	FUN_000150e2
+0x15114	2681	ok	FUN_00015114
+0x1513e	2693	ok	FUN_0001513e
+0x15162	2703	ok	FUN_00015162
+0x15178	2709	ok	FUN_00015178
+0x1519a	2719	ok	FUN_0001519a
+0x151f6	2734	ok	FUN_000151f6
+0x15228	2746	ok	FUN_00015228
+0x1524a	2756	ok	FUN_0001524a
+0x15276	2767	ok	FUN_00015276
+0x15292	2776	ok	FUN_00015292
+0x152aa	2782	ok	FUN_000152aa
+0x152c0	2788	ok	FUN_000152c0
+0x152d6	2794	ok	FUN_000152d6
+0x152ec	2800	ok	FUN_000152ec
+0x15306	2807	ok	FUN_00015306
+0x15324	2814	ok	FUN_00015324
+0x15342	2823	ok	FUN_00015342
+0x15368	2833	ok	FUN_00015368
+0x1537e	2839	ok	FUN_0001537e
+0x15394	2845	ok	FUN_00015394
+0x153ac	2854	ok	FUN_000153ac
+0x153c2	2860	ok	FUN_000153c2
+0x153dc	2867	ok	FUN_000153dc
+0x1541c	2881	ok	FUN_0001541c
+0x1544c	2893	ok	FUN_0001544c
+0x15462	2899	ok	FUN_00015462
+0x1547e	2905	ok	FUN_0001547e
+0x154b4	2917	ok	FUN_000154b4
+0x154ca	2923	ok	FUN_000154ca
+0x154e0	2929	ok	FUN_000154e0
+0x15538	2943	ok	FUN_00015538
+0x1568c	2998	ok	FUN_0001568c
+0x156d0	3015	ok	_DT_FINI
+0x29000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x29004		external	<EXTERNAL>::__gmon_start__
+0x29010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x29014		external	<EXTERNAL>::usleep
+0x29018		external	<EXTERNAL>::mmap64
+0x2901c		external	<EXTERNAL>::android::RefBase::~RefBase
+0x29020		external	<EXTERNAL>::lseek64
+0x29024		external	<EXTERNAL>::abort
+0x29028		external	<EXTERNAL>::android::Thread::readyToRun
+0x2902c		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x29030		external	<EXTERNAL>::__cxa_end_catch
+0x29034		external	<EXTERNAL>::fwrite
+0x29038		external	<EXTERNAL>::__cxa_begin_catch
+0x2903c		external	<EXTERNAL>::pthread_mutex_lock
+0x29040		external	<EXTERNAL>::malloc
+0x29044		external	<EXTERNAL>::android::Thread::Thread
+0x29048		external	<EXTERNAL>::__errno_location
+0x2904c		external	<EXTERNAL>::write
+0x29050		external	<EXTERNAL>::__libc_start_main
+0x29054		external	<EXTERNAL>::access
+0x29058		external	<EXTERNAL>::std::__throw_bad_alloc
+0x2905c		external	<EXTERNAL>::clock_gettime
+0x29060		external	<EXTERNAL>::ioctl
+0x29064		external	<EXTERNAL>::pthread_mutex_unlock
+0x29068		external	<EXTERNAL>::android::Thread::join
+0x2906c		external	<EXTERNAL>::memcpy
+0x29070		external	<EXTERNAL>::free
+0x29074		external	<EXTERNAL>::strcmp
+0x29078		external	<EXTERNAL>::strerror
+0x2907c		external	<EXTERNAL>::pthread_mutex_destroy
+0x29080		external	<EXTERNAL>::printf
+0x29084		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x29088		external	<EXTERNAL>::puts
+0x2908c		external	<EXTERNAL>::android::Thread::requestExit
+0x29090		external	<EXTERNAL>::strcat
+0x29094		external	<EXTERNAL>::android::Thread::run
+0x29098		external	<EXTERNAL>::operator.new
+0x2909c		external	<EXTERNAL>::std::_Rb_tree_increment
+0x290a0		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x290a4		external	<EXTERNAL>::signal
+0x290a8		external	<EXTERNAL>::system
+0x290ac		external	<EXTERNAL>::fclose
+0x290b0		external	<EXTERNAL>::strlen
+0x290b4		external	<EXTERNAL>::open64
+0x290b8		external	<EXTERNAL>::operator.delete
+0x290bc		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x290c0		external	<EXTERNAL>::exit
+0x290c4		external	<EXTERNAL>::android::RefBase::RefBase
+0x290c8		external	<EXTERNAL>::__aeabi_idiv
+0x290cc		external	<EXTERNAL>::__gxx_personality_v0
+0x290d0		external	<EXTERNAL>::close
+0x290d4		external	<EXTERNAL>::munmap
+0x290d8		external	<EXTERNAL>::remove
+0x290dc		external	<EXTERNAL>::__cxa_end_cleanup
+0x290e0		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x290e4		external	<EXTERNAL>::__cxa_pure_virtual
+0x290e8		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x290ec		external	<EXTERNAL>::android::Thread::~Thread
+0x290f0		external	<EXTERNAL>::pthread_mutex_init
+0x290f4		external	<EXTERNAL>::strstr
+0x290f8		external	<EXTERNAL>::memset
+0x290fc		external	<EXTERNAL>::getopt_long
+0x29100		external	<EXTERNAL>::fopen64
+0x29104		external	<EXTERNAL>::strcpy
+0x29108		external	<EXTERNAL>::__cxa_rethrow
+0x2910c		external	<EXTERNAL>::atoi
+0x29110		external	<EXTERNAL>::operator.delete
+0x29114		external	<EXTERNAL>::sprintf

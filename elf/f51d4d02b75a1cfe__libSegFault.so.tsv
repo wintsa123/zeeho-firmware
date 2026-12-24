@@ -1,0 +1,54 @@
+address	line	status	symbol
+0x105d0	1	ok	_DT_INIT
+0x105f0	8	ok	<EXTERNAL>::raise
+0x105fc	17	ok	<EXTERNAL>::__cxa_finalize
+0x10608	24	ok	<EXTERNAL>::read
+0x10614	33	ok	<EXTERNAL>::sigaction
+0x10620	42	ok	<EXTERNAL>::__strcasestr
+0x1062c	49	ok	<EXTERNAL>::getenv
+0x10638	58	ok	<EXTERNAL>::malloc
+0x10644	67	ok	<EXTERNAL>::backtrace
+0x1065c	74	ok	<EXTERNAL>::open
+0x10668	83	ok	<EXTERNAL>::__ctype_b_loc
+0x10674	92	ok	<EXTERNAL>::strlen
+0x10680	101	ok	<EXTERNAL>::__strcasecmp
+0x1068c	108	ok	<EXTERNAL>::__errno_location
+0x10698	117	ok	<EXTERNAL>::__strdup
+0x106a4	124	ok	<EXTERNAL>::write
+0x106b0	133	ok	<EXTERNAL>::access
+0x106bc	142	ok	<EXTERNAL>::writev
+0x106c8	151	ok	<EXTERNAL>::sigemptyset
+0x106d4	160	ok	<EXTERNAL>::__backtrace_symbols_fd
+0x106e0	167	ok	<EXTERNAL>::close
+0x106ec	176	ok	<EXTERNAL>::sigaltstack
+0x106f8	185	ok	entry
+0x10a84	319	ok	FUN_00010a84
+0x10aa8	326	ok	FUN_00010aa8
+0x10ad4	332	ok	FUN_00010ad4
+0x10b08	338	ok	_FINI_0
+0x10b48	349	ok	_INIT_0
+0x11348	355	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::raise
+0x23004		external	<EXTERNAL>::__cxa_finalize
+0x23008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2300c		external	<EXTERNAL>::read
+0x23010		external	<EXTERNAL>::sigaction
+0x23014		external	<EXTERNAL>::__strcasestr
+0x23018		external	<EXTERNAL>::getenv
+0x2301c		external	<EXTERNAL>::malloc
+0x23020		external	<EXTERNAL>::backtrace
+0x23024		external	<EXTERNAL>::__gmon_start__
+0x23028		external	<EXTERNAL>::open
+0x2302c		external	<EXTERNAL>::__ctype_b_loc
+0x23034		external	<EXTERNAL>::strlen
+0x23038		external	<EXTERNAL>::__strcasecmp
+0x2303c		external	<EXTERNAL>::__errno_location
+0x23040		external	<EXTERNAL>::__strdup
+0x23048		external	<EXTERNAL>::write
+0x2304c		external	<EXTERNAL>::access
+0x23050		external	<EXTERNAL>::writev
+0x23054		external	<EXTERNAL>::sigemptyset
+0x23058		external	<EXTERNAL>::__backtrace_symbols_fd
+0x2305c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23060		external	<EXTERNAL>::close
+0x23064		external	<EXTERNAL>::sigaltstack

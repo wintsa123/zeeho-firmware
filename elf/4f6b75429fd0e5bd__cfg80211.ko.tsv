@@ -1,0 +1,632 @@
+address	line	status	symbol
+0x10024	1	ok	cfg80211_rfkill_poll
+0x10034	8	ok	cfg80211_rfkill_sync_work
+0x10038	14	ok	FUN_00010038
+0x10110	73	ok	cfg80211_event_work
+0x10128	82	ok	cfg80211_sched_scan_stop_wk
+0x10140	91	ok	wiphy_new_nm
+0x1060c	268	ok	wiphy_unregister
+0x10780	355	ok	wiphy_register
+0x10dec	681	ok	wiphy_free
+0x10dfc	688	ok	wiphy_rfkill_start_polling
+0x10e1c	701	ok	wiphy_rfkill_stop_polling
+0x10e28	711	ok	wiphy_rfkill_set_hw_state
+0x10e4c	725	ok	cfg80211_stop_iface
+0x10eb0	754	ok	cfg80211_rdev_by_wiphy_idx
+0x10f00	777	ok	get_wiphy_idx
+0x10f10	789	ok	wiphy_idx_to_wiphy
+0x10f44	806	ok	cfg80211_dev_rename
+0x10fd0	838	ok	cfg80211_switch_netns
+0x110d0	888	ok	cfg80211_stop_p2p_device
+0x11168	919	ok	cfg80211_stop_nan
+0x111c8	941	ok	cfg80211_shutdown_all_interfaces
+0x11244	980	ok	cfg80211_rfkill_set_block
+0x11264	992	ok	cfg80211_unregister_wdev
+0x11314	1041	ok	cfg80211_destroy_ifaces
+0x113c4	1084	ok	cfg80211_destroy_iface_wk
+0x113dc	1093	ok	cfg80211_dev_free
+0x1143c	1131	ok	cfg80211_update_iface_num
+0x1147c	1156	ok	__cfg80211_leave
+0x11528	1197	ok	cfg80211_leave
+0x11548	1206	ok	cfg80211_netdev_notifier_call
+0x11894	1365	ok	wiphy_uevent
+0x11898	1371	ok	wiphy_namespace
+0x118a4	1377	ok	wiphy_dev_release
+0x118b0	1384	ok	name_show
+0x118cc	1397	ok	address_mask_show
+0x118e4	1404	ok	macaddress_show
+0x118fc	1411	ok	index_show
+0x11914	1418	ok	addresses_show
+0x11970	1452	ok	wiphy_sysfs_init
+0x11988	1459	ok	wiphy_sysfs_exit
+0x11998	1466	ok	ieee80211_radiotap_iterator_init
+0x11a04	1508	ok	ieee80211_radiotap_iterator_next
+0x11bf0	1675	ok	ieee80211_get_response_rate
+0x11c20	1699	ok	__ieee80211_get_channel
+0x11c5c	1727	ok	ieee80211_get_mesh_hdrlen
+0x11c74	1744	ok	ieee80211_ie_split_ric
+0x11cf8	1789	ok	ieee80211_operating_class_to_band
+0x11d2c	1813	ok	ieee80211_chandef_to_operating_class
+0x11edc	1952	ok	cfg80211_iter_sum_ifcombs
+0x11ee4	1959	ok	ieee80211_get_num_supported_channels
+0x11f00	1978	ok	ieee80211_mandatory_rates
+0x11f50	2021	ok	cfg80211_get_p2p_attr
+0x120d8	2140	ok	ieee80211_data_from_8023
+0x12310	2282	ok	FUN_00012310
+0x12374	2310	ok	ieee80211_amsdu_to_8023s
+0x12698	2489	ok	ieee80211_bss_get_ie
+0x126bc	2503	ok	cfg80211_iter_combinations
+0x12814	2601	ok	cfg80211_check_combinations
+0x12840	2613	ok	cfg80211_is_gratuitous_arp_unsolicited_na
+0x128f4	2653	ok	cfg80211_send_layer2_update
+0x12960	2685	ok	ieee80211_channel_to_frequency
+0x129b4	2717	ok	ieee80211_frequency_to_channel
+0x12a48	2738	ok	ieee80211_hdrlen
+0x12a98	2786	ok	ieee80211_get_hdrlen_from_skb
+0x12ab8	2803	ok	ieee80211_data_to_8023_exthdr
+0x12d44	3001	ok	cfg80211_get_station
+0x12d70	3025	ok	cfg80211_calculate_bitrate
+0x12ef8	3121	ok	cfg80211_classify8021d
+0x12ffc	3195	ok	cfg80211_free_nan_func
+0x13064	3229	ok	ieee80211_set_bitrate_flags
+0x13200	3325	ok	cfg80211_supported_cipher_suite
+0x1322c	3345	ok	cfg80211_validate_key_settings
+0x13398	3496	ok	cfg80211_upload_connect_keys
+0x13444	3546	ok	cfg80211_process_wdev_events
+0x13530	3631	ok	cfg80211_process_rdev_events
+0x1357c	3649	ok	cfg80211_change_iface
+0x1376c	3734	ok	cfg80211_validate_beacon_int
+0x137a8	3752	ok	ieee80211_get_ratemask
+0x13808	3789	ok	FUN_00013808
+0x13854	3825	ok	FUN_00013854
+0x138c0	3851	ok	FUN_000138c0
+0x1392c	3903	ok	FUN_0001392c
+0x13958	3915	ok	FUN_00013958
+0x139e8	3951	ok	FUN_000139e8
+0x13a8c	3998	ok	reg_check_chans_work
+0x13c0c	4108	ok	FUN_00013c0c
+0x13c64	4138	ok	regulatory_hint_core
+0x13ca0	4159	ok	regulatory_hint_user
+0x13d08	4186	ok	regulatory_hint
+0x13d84	4218	ok	FUN_00013d84
+0x14060	4380	ok	crda_timeout_work
+0x14080	4390	ok	FUN_00014080
+0x1414c	4467	ok	FUN_0001414c
+0x14228	4544	ok	FUN_00014228
+0x1426c	4559	ok	reg_initiator_name
+0x142a0	4570	ok	FUN_000142a0
+0x142fc	4597	ok	FUN_000142fc
+0x1433c	4617	ok	freq_reg_info
+0x14344	4624	ok	FUN_00014344
+0x14480	4690	ok	FUN_00014480
+0x144bc	4700	ok	get_wiphy_regdom
+0x144c4	4706	ok	reg_get_dfs_region
+0x144d4	4712	ok	is_world_regdom
+0x144f0	4721	ok	reg_is_valid_request
+0x14538	4739	ok	reg_get_max_bandwidth
+0x1464c	4819	ok	FUN_0001464c
+0x146f4	4865	ok	FUN_000146f4
+0x149f4	5030	ok	FUN_000149f4
+0x14ab0	5081	ok	wiphy_apply_custom_regulatory
+0x14b38	5122	ok	FUN_00014b38
+0x14c04	5181	ok	reg_todo
+0x15014	5424	ok	FUN_00015014
+0x150bc	5464	ok	FUN_000150bc
+0x1515c	5496	ok	regulatory_set_wiphy_regd
+0x15180	5508	ok	regulatory_set_wiphy_regd_sync_rtnl
+0x151c0	5525	ok	FUN_000151c0
+0x152b0	5602	ok	FUN_000152b0
+0x1548c	5732	ok	reg_last_request_cell_base
+0x154ac	5746	ok	regulatory_hint_indoor
+0x154ec	5765	ok	regulatory_netlink_notify
+0x15520	5777	ok	regulatory_hint_country_ie
+0x155c4	5825	ok	regulatory_hint_disconnect
+0x15668	5879	ok	regulatory_hint_found_beacon
+0x157ac	5964	ok	reg_supported_dfs_region
+0x157b8	5970	ok	set_regdom
+0x15b4c	6144	ok	reg_regdb_apply
+0x15bb0	6171	ok	wiphy_regulatory_register
+0x15bd0	6184	ok	wiphy_regulatory_deregister
+0x15c18	6205	ok	cfg80211_get_unii
+0x15c64	6231	ok	regulatory_indoor_allowed
+0x15c70	6237	ok	regulatory_exit
+0x15d5c	6301	ok	FUN_00015d5c
+0x15db8	6329	ok	FUN_00015db8
+0x15e7c	6377	ok	FUN_00015e7c
+0x15ed0	6408	ok	cfg80211_sched_scan_results
+0x15ef8	6423	ok	cfg80211_ref_bss
+0x15f3c	6447	ok	cfg80211_put_bss
+0x15fb0	6483	ok	cfg80211_scan_done
+0x16028	6533	ok	cfg80211_unlink_bss
+0x16084	6557	ok	cfg80211_find_ie_match
+0x16124	6592	ok	cfg80211_find_vendor_ie
+0x16188	6623	ok	cfg80211_get_bss
+0x162e8	6707	ok	FUN_000162e8
+0x16354	6736	ok	FUN_00016354
+0x164dc	6836	ok	FUN_000164dc
+0x1652c	6871	ok	FUN_0001652c
+0x16a14	7156	ok	cfg80211_inform_bss_data
+0x16b64	7235	ok	cfg80211_inform_bss_frame_data
+0x16d10	7329	ok	FUN_00016d10
+0x16d80	7360	ok	___cfg80211_scan_done
+0x16e84	7428	ok	__cfg80211_scan_done
+0x16e9c	7437	ok	__cfg80211_sched_scan_results
+0x16ef8	7461	ok	__cfg80211_stop_sched_scan
+0x16f60	7488	ok	cfg80211_sched_scan_stopped_rtnl
+0x16f9c	7506	ok	cfg80211_sched_scan_stopped
+0x16fb0	7515	ok	cfg80211_bss_age
+0x16ff8	7533	ok	cfg80211_bss_expire
+0x17010	7541	ok	cfg80211_wext_siwscan
+0x17224	7693	ok	cfg80211_wext_giwscan
+0x17ba4	8243	ok	nl80211_set_wds_peer
+0x17be8	8267	ok	nl80211_del_interface
+0x17c18	8286	ok	nl80211_set_noack_map
+0x17c44	8306	ok	cfg80211_check_station_change
+0x17d5c	8421	ok	FUN_00017d5c
+0x17db0	8454	ok	nl80211_set_mpath
+0x17de8	8475	ok	nl80211_new_mpath
+0x17e20	8496	ok	nl80211_del_mpath
+0x17e54	8518	ok	FUN_00017e54
+0x17eec	8579	ok	nl80211_abort_scan
+0x17f20	8598	ok	FUN_00017f20
+0x17f5c	8636	ok	nl80211_flush_pmksa
+0x17f88	8652	ok	nl80211_tdls_mgmt
+0x18028	8691	ok	nl80211_tdls_oper
+0x18064	8713	ok	nl80211_set_power_save
+0x180bc	8748	ok	nl80211_register_unexpected_frame
+0x180e8	8764	ok	nl80211_start_p2p_device
+0x18124	8787	ok	nl80211_start_nan
+0x18190	8826	ok	nl80211_nan_change_config
+0x18210	8879	ok	nl80211_crit_protocol_stop
+0x18240	8898	ok	nl80211_set_multicast_to_unicast
+0x18284	8923	ok	nl80211_crit_protocol_start
+0x182fc	8957	ok	nl80211_update_ft_ies
+0x18384	9002	ok	nl80211_set_mcast_rate
+0x183f4	9034	ok	nl80211_setdel_pmksa
+0x18484	9078	ok	nl80211_del_station
+0x18514	9128	ok	nl80211_cancel_remain_on_channel
+0x18558	9153	ok	nl80211_tx_mgmt_cancel_wait
+0x185ac	9189	ok	nl80211_nan_del_func
+0x18608	9217	ok	nl80211_update_owe_info
+0x18678	9251	ok	FUN_00018678
+0x186c8	9281	ok	FUN_000186c8
+0x187d0	9345	ok	__cfg80211_alloc_event_skb
+0x1885c	9382	ok	FUN_0001885c
+0x18918	9430	ok	get_key_callback
+0x189d8	9467	ok	__cfg80211_send_event_skb
+0x18a60	9499	ok	FUN_00018a60
+0x18adc	9525	ok	cfg80211_cqm_rssi_notify
+0x18b2c	9549	ok	cfg80211_cqm_txe_notify
+0x18b88	9575	ok	cfg80211_cqm_pktloss_notify
+0x18bc0	9596	ok	cfg80211_cqm_beacon_loss_notify
+0x18bf0	9615	ok	cfg80211_ft_event
+0x18d10	9665	ok	nl80211_dump_wiphy_done
+0x18d1c	9672	ok	nl80211_get_power_save
+0x18dc0	9708	ok	nl80211_probe_client
+0x18eb4	9757	ok	cfg80211_nan_func_terminated
+0x19054	9850	ok	nl80211_get_protocol_features
+0x190e0	9880	ok	cfg80211_vendor_cmd_reply
+0x1914c	9904	ok	cfg80211_nan_match
+0x19390	10018	ok	cfg80211_external_auth_request
+0x194a4	10074	ok	nl80211_get_coalesce
+0x196c8	10176	ok	nl80211_get_wowlan
+0x19ccc	10446	ok	nl80211_get_key
+0x19e50	10539	ok	FUN_00019e50
+0x1a040	10637	ok	FUN_0001a040
+0x1a1d0	10720	ok	cfg80211_crit_proto_stopped
+0x1a2bc	10777	ok	FUN_0001a2bc
+0x1bb84	11805	ok	nl80211_get_wiphy
+0x1bbfc	11834	ok	FUN_0001bbfc
+0x1bd4c	11906	ok	FUN_0001bd4c
+0x1be64	11959	ok	cfg80211_notify_new_peer_candidate
+0x1bfb8	12026	ok	cfg80211_conn_failed
+0x1c0cc	12081	ok	FUN_0001c0cc
+0x1c1cc	12134	ok	cfg80211_rx_spurious_frame
+0x1c1fc	12149	ok	cfg80211_rx_unexpected_4addr_frame
+0x1c230	12169	ok	cfg80211_mgmt_tx_status
+0x1c3b8	12245	ok	cfg80211_probe_status
+0x1c50c	12310	ok	cfg80211_report_wowlan_wakeup
+0x1c944	12490	ok	cfg80211_tdls_oper_request
+0x1ca90	12561	ok	cfg80211_update_owe_info_event
+0x1cbbc	12623	ok	FUN_0001cbbc
+0x1cd98	12716	ok	nl80211_get_mpp
+0x1ce60	12762	ok	nl80211_get_mpath
+0x1cf28	12808	ok	FUN_0001cf28
+0x1cfe4	12859	ok	FUN_0001cfe4
+0x1d1c4	12965	ok	nl80211_get_interface
+0x1d22c	12994	ok	FUN_0001d22c
+0x1d360	13083	ok	cfg80211_report_obss_beacon
+0x1d4d0	13163	ok	nl80211_register_beacons
+0x1d568	13206	ok	nl80211_external_auth
+0x1d614	13258	ok	FUN_0001d614
+0x1d6ec	13329	ok	nl80211_set_mac_acl
+0x1d740	13366	ok	FUN_0001d740
+0x1d7b8	13403	ok	nl80211_get_mesh_config
+0x1dbcc	13624	ok	nl80211_update_connect_params
+0x1dc7c	13683	ok	nl80211_add_tx_ts
+0x1dd34	13739	ok	nl80211_del_tx_ts
+0x1dd88	13773	ok	nl80211_tdls_cancel_channel_switch
+0x1dde8	13801	ok	nl80211_set_bss
+0x1deec	13885	ok	nl80211_set_qos_map
+0x1e018	13975	ok	FUN_0001e018
+0x1e034	13990	ok	FUN_0001e034
+0x1e0e4	14038	ok	nl80211_tdls_channel_switch
+0x1e1a8	14087	ok	nl80211_remain_on_channel
+0x1e2bc	14142	ok	FUN_0001e2bc
+0x1e374	14198	ok	FUN_0001e374
+0x1e3c8	14233	ok	FUN_0001e3c8
+0x1e478	14291	ok	nl80211_set_cqm
+0x1e534	14363	ok	nl80211_set_rekey_data
+0x1e5d8	14414	ok	FUN_0001e5d8
+0x1e824	14651	ok	nl80211_update_mesh_config
+0x1e890	14682	partial	FUN_0001e890
+0x1eb9c	14905	ok	nl80211_set_tx_bitrate_mask
+0x1ebd4	14927	ok	FUN_0001ebd4
+0x1ed58	15048	ok	nl80211_channel_switch
+0x1ef50	15221	ok	nl80211_set_beacon
+0x1efb4	15253	ok	FUN_0001efb4
+0x1f0a8	15325	ok	nl80211_start_radar_detection
+0x1f190	15390	ok	nl80211_nan_add_func
+0x1f564	15613	ok	nl80211_stop_nan
+0x1f580	15623	ok	nl80211_stop_p2p_device
+0x1f5a4	15634	ok	FUN_0001f5a4
+0x1fc54	16082	ok	nl80211_set_wowlan
+0x20318	16495	ok	nl80211_leave_ocb
+0x20324	16503	ok	nl80211_join_ocb
+0x20350	16527	ok	nl80211_leave_mesh
+0x2035c	16535	ok	FUN_0002035c
+0x2041c	16608	ok	nl80211_join_mesh
+0x20648	16821	ok	FUN_00020648
+0x20740	16882	ok	nl80211_set_channel
+0x20750	16890	ok	nl80211_tx_mgmt
+0x20950	17031	ok	nl80211_register_mgmt
+0x209a4	17071	ok	nl80211_wiphy_netns
+0x209d4	17094	ok	nl80211_disconnect
+0x20a28	17126	ok	FUN_00020a28
+0x20b50	17208	ok	nl80211_start_ap
+0x20e60	17435	ok	nl80211_leave_ibss
+0x20e88	17448	ok	nl80211_disassociate
+0x20f4c	17503	ok	nl80211_deauthenticate
+0x21010	17558	ok	nl80211_associate
+0x21248	17721	ok	nl80211_stop_sched_scan
+0x2126c	17736	ok	nl80211_req_set_reg
+0x212c4	17773	ok	nl80211_set_reg
+0x21444	17878	ok	FUN_00021444
+0x215a0	17972	ok	FUN_000215a0
+0x21608	18011	ok	nl80211_stop_ap
+0x21618	18019	ok	nl80211_set_interface
+0x217e0	18169	ok	FUN_000217e0
+0x21850	18202	ok	FUN_00021850
+0x220cc	18524	ok	cfg80211_new_sta
+0x2217c	18560	ok	cfg80211_del_sta_sinfo
+0x22244	18601	ok	nl80211_get_station
+0x222fc	18644	ok	FUN_000222fc
+0x22364	18685	ok	nl80211_set_station
+0x224e8	18816	ok	nl80211_new_station
+0x22720	19018	ok	cfg80211_ready_on_channel
+0x22750	19031	ok	cfg80211_remain_on_channel_expired
+0x22780	19044	ok	__cfg80211_alloc_reply_skb
+0x227d0	19066	ok	nl80211_post_doit
+0x22824	19111	ok	FUN_00022824
+0x22950	19213	ok	nl80211_del_key
+0x22aa4	19321	ok	nl80211_set_key
+0x22be4	19412	ok	nl80211_new_key
+0x22cc4	19488	ok	nl80211_authenticate
+0x22e98	19631	ok	cfg80211_rx_unprot_mlme_mgmt
+0x22ef4	19656	ok	cfg80211_gtk_rekey_notify
+0x23040	19723	ok	cfg80211_pmksa_candidate_notify
+0x231b0	19794	ok	nl80211_netlink_notify
+0x23338	19887	ok	FUN_00023338
+0x23458	19960	ok	nl80211_join_ibss
+0x236e0	20169	ok	FUN_000236e0
+0x237f8	20219	ok	cfg80211_ch_switch_started_notify
+0x23810	20230	ok	cfg80211_ch_switch_notify
+0x2386c	20271	ok	FUN_0002386c
+0x23a74	20384	ok	FUN_00023a74
+0x23b10	20423	ok	FUN_00023b10
+0x23d20	20533	ok	FUN_00023d20
+0x23e24	20593	ok	nl80211_get_reg_dump
+0x23ecc	20636	ok	FUN_00023ecc
+0x23f7c	20685	ok	nl80211_dump_interface
+0x24094	20780	ok	nl80211_dump_wiphy
+0x241b0	20846	ok	FUN_000241b0
+0x242a4	20926	partial	nl80211_set_wiphy
+0x2461c	21199	ok	nl80211_get_reg_do
+0x24788	21280	ok	nl80211_testmode_dump
+0x24968	21379	ok	FUN_00024968
+0x24a30	21434	ok	nl80211_vendor_cmd_dump
+0x24d78	21634	ok	FUN_00024d78
+0x24e60	21695	ok	nl80211_dump_scan
+0x2529c	21912	ok	nl80211_dump_station
+0x25350	21955	ok	nl80211_dump_mpath
+0x253ec	21997	ok	nl80211_dump_mpp
+0x25488	22039	ok	nl80211_dump_survey
+0x25538	22085	ok	nl80211_pre_doit
+0x2563c	22176	ok	nl80211_testmode_do
+0x256a4	22210	ok	nl80211_vendor_cmd
+0x25778	22297	ok	nl80211_connect
+0x25bcc	22599	ok	cfg80211_rdev_free_coalesce
+0x25c24	22633	ok	nl80211_set_coalesce
+0x25f88	22845	ok	nl80211_notify_wiphy
+0x26048	22881	ok	nl80211_notify_iface
+0x26104	22915	ok	nl80211_new_interface
+0x2639c	23056	ok	nl80211_send_scan_start
+0x26428	23086	ok	nl80211_trigger_scan
+0x2688c	23360	ok	nl80211_build_scan_msg
+0x268d0	23386	ok	nl80211_send_scan_result
+0x26930	23410	ok	nl80211_send_sched_scan_results
+0x269bc	23440	ok	nl80211_send_sched_scan
+0x26a54	23470	ok	nl80211_start_sched_scan
+0x26ae4	23512	ok	nl80211_common_reg_change_event
+0x26c5c	23583	ok	nl80211_send_rx_auth
+0x26c78	23590	ok	nl80211_send_rx_assoc
+0x26c90	23597	ok	nl80211_send_deauth
+0x26cac	23604	ok	nl80211_send_disassoc
+0x26cc8	23611	ok	nl80211_send_auth_timeout
+0x26cdc	23619	ok	nl80211_send_assoc_timeout
+0x26cf0	23627	ok	nl80211_send_connect_result
+0x26e84	23697	ok	nl80211_send_roamed
+0x26fc8	23752	ok	nl80211_send_disconnected
+0x27128	23828	ok	nl80211_send_ibss_bssid
+0x27230	23880	ok	nl80211_michael_mic_failure
+0x27384	23945	ok	nl80211_send_beacon_hint_event
+0x2749c	23997	ok	nl80211_send_mgmt
+0x27608	24070	ok	nl80211_radar_notify
+0x27750	24146	ok	nl80211_send_ap_stopped
+0x27854	24202	ok	nl80211_init
+0x278a4	24219	ok	nl80211_exit
+0x278c0	24227	ok	cfg80211_rx_assoc_resp
+0x27970	24266	ok	FUN_00027970
+0x279f8	24301	ok	FUN_000279f8
+0x27a88	24338	ok	cfg80211_rx_mlme_mgmt
+0x27b00	24372	ok	cfg80211_tx_mlme_mgmt
+0x27b30	24387	ok	cfg80211_abandon_assoc
+0x27b80	24414	ok	cfg80211_michael_mic_failure
+0x27c38	24455	ok	FUN_00027c38
+0x27cf0	24493	ok	cfg80211_rx_mgmt
+0x27dbc	24560	ok	cfg80211_cac_event
+0x27e84	24601	ok	cfg80211_auth_timeout
+0x27eac	24645	ok	cfg80211_assoc_timeout
+0x27f10	24679	ok	cfg80211_radar_event
+0x27f58	24739	ok	cfg80211_mlme_auth
+0x2800c	24789	ok	cfg80211_oper_and_ht_capa
+0x28034	24809	ok	cfg80211_oper_and_vht_capa
+0x2805c	24829	ok	cfg80211_mlme_assoc
+0x2811c	24871	ok	cfg80211_mlme_deauth
+0x281a0	24911	ok	cfg80211_mlme_disassoc
+0x28218	24942	ok	cfg80211_mlme_down
+0x28254	24959	ok	cfg80211_mlme_unreg_wk
+0x2826c	24968	ok	cfg80211_mlme_register_mgmt
+0x28398	25044	ok	cfg80211_mlme_unregister_socket
+0x2845c	25101	ok	cfg80211_mlme_purge_registrations
+0x284b4	25139	ok	cfg80211_mlme_mgmt_tx
+0x2862c	25215	ok	cfg80211_dfs_channels_update_work
+0x28710	25280	ok	cfg80211_ibss_joined
+0x28798	25326	ok	FUN_00028798
+0x288b4	25409	ok	FUN_000288b4
+0x28978	25470	ok	__cfg80211_ibss_joined
+0x28a80	25535	ok	cfg80211_join_ibss
+0x28ad4	25555	ok	cfg80211_clear_ibss
+0x28af8	25567	ok	__cfg80211_leave_ibss
+0x28b2c	25584	ok	cfg80211_leave_ibss
+0x28b58	25597	ok	cfg80211_ibss_wext_join
+0x28c58	25676	ok	cfg80211_ibss_wext_siwfreq
+0x28d38	25746	ok	cfg80211_ibss_wext_giwfreq
+0x28d94	25775	ok	cfg80211_ibss_wext_siwessid
+0x28e60	25839	ok	cfg80211_ibss_wext_giwessid
+0x28ee0	25870	ok	cfg80211_ibss_wext_siwap
+0x28ff8	25959	ok	cfg80211_ibss_wext_giwap
+0x29060	25992	ok	FUN_00029060
+0x29080	26004	ok	FUN_00029080
+0x29254	26119	ok	FUN_00029254
+0x29464	26274	ok	cfg80211_disconnected
+0x294e0	26311	ok	cfg80211_roamed_bss
+0x29598	26359	ok	cfg80211_roamed
+0x295f0	26377	ok	FUN_000295f0
+0x29668	26409	ok	cfg80211_connect_bss
+0x29770	26482	ok	disconnect_work
+0x297ec	26519	ok	cfg80211_sme_scan_done
+0x29848	26549	ok	cfg80211_sme_rx_assoc_resp
+0x298ac	26584	ok	cfg80211_sme_deauth
+0x298b4	26591	ok	cfg80211_sme_auth_timeout
+0x298dc	26613	ok	cfg80211_sme_disassoc
+0x29904	26634	ok	cfg80211_sme_assoc_timeout
+0x2992c	26656	ok	cfg80211_sme_abandon_assoc
+0x29954	26678	ok	__cfg80211_connect_result
+0x29c2c	26822	ok	cfg80211_conn_work
+0x29ccc	26863	ok	cfg80211_sme_rx_auth
+0x29d70	26920	ok	__cfg80211_roamed
+0x29ed4	26993	ok	__cfg80211_disconnected
+0x2a00c	27071	ok	cfg80211_connect
+0x2a3b8	27286	ok	cfg80211_disconnect
+0x2a46c	27342	ok	cfg80211_autodisconnect_wk
+0x2a4c8	27369	ok	cfg80211_chandef_valid
+0x2a5a0	27415	ok	FUN_0002a5a0
+0x2a5e4	27437	ok	FUN_0002a5e4
+0x2a630	27470	ok	FUN_0002a630
+0x2a684	27519	ok	FUN_0002a684
+0x2a6dc	27556	ok	FUN_0002a6dc
+0x2a728	27600	ok	FUN_0002a728
+0x2a784	27642	ok	cfg80211_chandef_usable
+0x2a8c4	27739	ok	cfg80211_chandef_create
+0x2a928	27771	ok	FUN_0002a928
+0x2a9c4	27806	ok	cfg80211_chandef_compatible
+0x2aa5c	27857	ok	FUN_0002aa5c
+0x2aa80	27867	ok	cfg80211_chandef_dfs_required
+0x2ab48	27924	ok	FUN_0002ab48
+0x2ac08	27977	ok	cfg80211_reg_can_beacon
+0x2ac14	27984	ok	cfg80211_reg_can_beacon_relax
+0x2ac78	28009	ok	cfg80211_set_dfs_state
+0x2ace4	28038	ok	cfg80211_chandef_dfs_usable
+0x2ad98	28087	ok	cfg80211_chandef_dfs_cac_time
+0x2ae10	28123	ok	cfg80211_set_monitor_channel
+0x2ae74	28147	ok	cfg80211_get_chan_state
+0x2afc8	28228	ok	cfg80211_get_drvinfo
+0x2b048	28260	ok	__cfg80211_join_mesh
+0x2b170	28365	ok	cfg80211_join_mesh
+0x2b1a4	28378	ok	cfg80211_set_mesh_channel
+0x2b1fc	28422	ok	__cfg80211_leave_mesh
+0x2b260	28451	ok	cfg80211_leave_mesh
+0x2b288	28464	ok	__cfg80211_stop_ap
+0x2b300	28498	ok	cfg80211_stop_ap
+0x2b32c	28511	ok	__cfg80211_join_ocb
+0x2b378	28545	ok	cfg80211_join_ocb
+0x2b3a4	28558	ok	__cfg80211_leave_ocb
+0x2b3d8	28578	ok	cfg80211_leave_ocb
+0x2b400	28591	ok	cfg80211_wext_giwmode
+0x2b454	28622	ok	cfg80211_wext_giwrts
+0x2b474	28634	ok	cfg80211_wext_giwfrag
+0x2b494	28646	ok	cfg80211_wext_giwretry
+0x2b4e8	28672	ok	cfg80211_wext_siwauth
+0x2b6d4	28821	ok	cfg80211_wext_giwauth
+0x2b6dc	28827	ok	cfg80211_wext_giwpower
+0x2b6f0	28834	ok	cfg80211_wext_giwname
+0x2b70c	28843	ok	cfg80211_wext_siwretry
+0x2b78c	28899	ok	cfg80211_wext_siwpower
+0x2b814	28953	ok	cfg80211_wext_siwpmksa
+0x2b89c	29002	ok	cfg80211_wext_siwrate
+0x2b9a4	29083	ok	cfg80211_wext_giwrange
+0x2bbac	29202	ok	cfg80211_wireless_stats
+0x2bce4	29274	ok	cfg80211_wext_giwencode
+0x2bd58	29315	ok	FUN_0002bd58
+0x2c130	29525	ok	cfg80211_wext_siwencodeext
+0x2c30c	29666	ok	cfg80211_wext_siwtxpower
+0x2c37c	29716	ok	cfg80211_wext_giwrate
+0x2c42c	29758	ok	cfg80211_wext_giwessid
+0x2c454	29776	ok	cfg80211_wext_siwessid
+0x2c478	29792	ok	cfg80211_wext_giwfreq
+0x2c4e4	29838	ok	cfg80211_wext_siwrts
+0x2c534	29877	ok	cfg80211_wext_siwfrag
+0x2c588	29916	ok	cfg80211_wext_giwtxpower
+0x2c5d0	29943	ok	cfg80211_wext_siwmode
+0x2c628	29995	ok	cfg80211_wext_giwap
+0x2c66c	30021	ok	cfg80211_wext_siwap
+0x2c6dc	30065	ok	cfg80211_wext_siwencode
+0x2c814	30137	ok	cfg80211_wext_freq
+0x2c878	30173	ok	cfg80211_wext_siwfreq
+0x2c924	30224	ok	cfg80211_mgd_wext_connect
+0x2ca10	30285	ok	cfg80211_mgd_wext_siwfreq
+0x2cb08	30363	ok	cfg80211_mgd_wext_giwfreq
+0x2cb64	30392	ok	cfg80211_mgd_wext_siwessid
+0x2cc50	30452	ok	cfg80211_mgd_wext_giwessid
+0x2ccf4	30500	ok	cfg80211_mgd_wext_siwap
+0x2cdf4	30561	ok	cfg80211_mgd_wext_giwap
+0x2ce4c	30586	ok	cfg80211_wext_siwgenie
+0x2cef4	30637	ok	cfg80211_wext_siwmlme
+0x2cf58	30673	ok	cfg80211_pernet_exit
+0x2cfa4	30702	ok	init_module
+0x2d038	30737	ok	regulatory_init
+0x2d0fe	30777	ok	cleanup_module
+0x3a000		external	<EXTERNAL>::__sock_create
+0x3a004		external	<EXTERNAL>::rtnl_unlock
+0x3a008		external	<EXTERNAL>::skb_copy_bits
+0x3a00c		external	<EXTERNAL>::skb_put
+0x3a010		external	<EXTERNAL>::__msecs_to_jiffies
+0x3a014		external	<EXTERNAL>::__sw_hweight16
+0x3a018		external	<EXTERNAL>::rtnl_is_locked
+0x3a01c		external	<EXTERNAL>::dev_set_name
+0x3a020		external	<EXTERNAL>::consume_skb
+0x3a024		external	<EXTERNAL>::snprintf
+0x3a028		external	<EXTERNAL>::queue_work_on
+0x3a030		external	<EXTERNAL>::nla_put_64bit
+0x3a034		external	<EXTERNAL>::finish_wait
+0x3a038		external	<EXTERNAL>::kzfree
+0x3a03c		external	<EXTERNAL>::__sw_hweight32
+0x3a040		external	<EXTERNAL>::scnprintf
+0x3a044		external	<EXTERNAL>::device_initialize
+0x3a048		external	<EXTERNAL>::skb_add_rx_frag
+0x3a04c		external	<EXTERNAL>::genlmsg_put
+0x3a050		external	<EXTERNAL>::call_rcu_sched
+0x3a054		external	<EXTERNAL>::memcpy
+0x3a058		external	<EXTERNAL>::kfree
+0x3a05c		external	<EXTERNAL>::warn_slowpath_fmt
+0x3a060		external	<EXTERNAL>::prepare_to_wait_event
+0x3a064		external	<EXTERNAL>::genlmsg_multicast_allns
+0x3a068		external	<EXTERNAL>::__wake_up
+0x3a06c		external	<EXTERNAL>::rb_insert_color
+0x3a070		external	<EXTERNAL>::netdev_err
+0x3a074		external	<EXTERNAL>::device_rename
+0x3a078		external	<EXTERNAL>::pskb_expand_head
+0x3a07c		external	<EXTERNAL>::eth_type_trans
+0x3a080		external	<EXTERNAL>::wireless_nlevent_flush
+0x3a084		external	<EXTERNAL>::dump_stack
+0x3a088		external	<EXTERNAL>::kfree_skb
+0x3a08c		external	<EXTERNAL>::schedule
+0x3a090		external	<EXTERNAL>::nla_parse
+0x3a094		external	<EXTERNAL>::queue_delayed_work_on
+0x3a098		external	<EXTERNAL>::put_device
+0x3a09c		external	<EXTERNAL>::netlink_broadcast
+0x3a0a4		external	<EXTERNAL>::__alloc_skb
+0x3a0a8		external	<EXTERNAL>::kmem_cache_alloc
+0x3a0ac		external	<EXTERNAL>::sysfs_create_link
+0x3a0b0		external	<EXTERNAL>::inet_csk_get_port
+0x3a0b4		external	<EXTERNAL>::kobject_uevent_env
+0x3a0b8		external	<EXTERNAL>::init_wait_entry
+0x3a0bc		external	<EXTERNAL>::__aeabi_idiv
+0x3a0c0		external	<EXTERNAL>::__dev_get_by_index
+0x3a0c4		external	<EXTERNAL>::__class_register
+0x3a0cc		external	<EXTERNAL>::skb_pull
+0x3a0d0		external	<EXTERNAL>::device_add
+0x3a0d4		external	<EXTERNAL>::sysfs_remove_link
+0x3a0d8		external	<EXTERNAL>::__sw_hweight8
+0x3a0e0		external	<EXTERNAL>::platform_device_unregister
+0x3a0e4		external	<EXTERNAL>::netlink_unicast
+0x3a0e8		external	<EXTERNAL>::synchronize_sched
+0x3a0ec		external	<EXTERNAL>::dev_get_by_index
+0x3a0f0		external	<EXTERNAL>::dev_close
+0x3a0f4		external	<EXTERNAL>::destroy_workqueue
+0x3a0f8		external	<EXTERNAL>::mutex_lock
+0x3a0fc		external	<EXTERNAL>::skb_push
+0x3a100		external	<EXTERNAL>::warn_slowpath_null
+0x3a104		external	<EXTERNAL>::strlcpy
+0x3a108		external	<EXTERNAL>::debugfs_remove
+0x3a10c		external	<EXTERNAL>::wireless_send_event
+0x3a110		external	<EXTERNAL>::nla_put
+0x3a114		external	<EXTERNAL>::rb_erase
+0x3a118		external	<EXTERNAL>::mod_delayed_work_on
+0x3a11c		external	<EXTERNAL>::class_unregister
+0x3a120		external	<EXTERNAL>::unregister_pernet_device
+0x3a124		external	<EXTERNAL>::memcmp
+0x3a128		external	<EXTERNAL>::__local_bh_enable_ip
+0x3a12c		external	<EXTERNAL>::sscanf
+0x3a130		external	<EXTERNAL>::printk
+0x3a134		external	<EXTERNAL>::__mutex_init
+0x3a138		external	<EXTERNAL>::jiffies_to_msecs
+0x3a140		external	<EXTERNAL>::device_del
+0x3a144		external	<EXTERNAL>::cancel_delayed_work
+0x3a148		external	<EXTERNAL>::netif_rx_ni
+0x3a14c		external	<EXTERNAL>::memset
+0x3a150		external	<EXTERNAL>::__memzero
+0x3a158		external	<EXTERNAL>::nla_memcpy
+0x3a15c		external	<EXTERNAL>::__init_waitqueue_head
+0x3a160		external	<EXTERNAL>::__pskb_pull_tail
+0x3a164		external	<EXTERNAL>::__netdev_alloc_skb
+0x3a168		external	<EXTERNAL>::strcmp
+0x3a16c		external	<EXTERNAL>::skb_trim
+0x3a170		external	<EXTERNAL>::unregister_netdevice_notifier
+0x3a178		external	<EXTERNAL>::debugfs_remove_recursive
+0x3a17c		external	<EXTERNAL>::sprintf
+0x3a180		external	<EXTERNAL>::get_net_ns_by_pid
+0x3a184		external	<EXTERNAL>::debugfs_rename
+0x3a188		external	<EXTERNAL>::platform_device_register_full
+0x3a18c		external	<EXTERNAL>::__genl_register_family
+0x3a190		external	<EXTERNAL>::mutex_unlock
+0x3a194		external	<EXTERNAL>::cancel_delayed_work_sync
+0x3a198		external	<EXTERNAL>::init_timer_key
+0x3a1a0		external	<EXTERNAL>::netlink_unregister_notifier
+0x3a1a8		external	<EXTERNAL>::kmemdup
+0x3a1ac		external	<EXTERNAL>::cancel_work_sync
+0x3a1b0		external	<EXTERNAL>::register_netdevice_notifier
+0x3a1b8		external	<EXTERNAL>::__aeabi_uidivmod
+0x3a1bc		external	<EXTERNAL>::sock_release
+0x3a1c0		external	<EXTERNAL>::dev_change_net_namespace
+0x3a1c4		external	<EXTERNAL>::rtnl_lock
+0x3a1c8		external	<EXTERNAL>::netlink_register_notifier
+0x3a1cc		external	<EXTERNAL>::genl_unregister_family
+0x3a1d0		external	<EXTERNAL>::__alloc_workqueue_key
+0x3a1d4		external	<EXTERNAL>::strlen
+0x3a1e4		external	<EXTERNAL>::debugfs_create_dir
+0x3a1ec		external	<EXTERNAL>::register_pernet_device
+0x3a1f0		external	<EXTERNAL>::get_net_ns_by_fd
+0x3a1f4		external	<EXTERNAL>::__kmalloc
+0x3a200		external	<EXTERNAL>::flush_work

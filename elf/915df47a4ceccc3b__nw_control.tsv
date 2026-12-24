@@ -1,0 +1,116 @@
+address	line	status	symbol
+0x11004	1	ok	_DT_INIT
+0x11024	8	ok	<EXTERNAL>::strerror
+0x11030	17	ok	<EXTERNAL>::android::String8::~String8
+0x1103c	24	ok	<EXTERNAL>::spnetwork::SPNetworkManager::create
+0x11048	31	ok	<EXTERNAL>::abort
+0x11054	38	ok	<EXTERNAL>::std::__cxx11::string::assign
+0x11060	45	ok	<EXTERNAL>::__libc_start_main
+0x1106c	52	ok	<EXTERNAL>::getline
+0x11084	61	ok	<EXTERNAL>::fclose
+0x11090	70	ok	<EXTERNAL>::strchr
+0x1109c	79	ok	<EXTERNAL>::memset
+0x110a8	88	ok	<EXTERNAL>::strrchr
+0x110b4	97	ok	<EXTERNAL>::__assert_fail
+0x110c0	104	ok	<EXTERNAL>::free
+0x110cc	111	ok	<EXTERNAL>::getopt_long
+0x110d8	118	ok	<EXTERNAL>::gettimeofday
+0x110e4	127	ok	<EXTERNAL>::__android_log_print
+0x110f0	134	ok	<EXTERNAL>::__gxx_personality_v0
+0x110fc	141	ok	<EXTERNAL>::strlen
+0x11108	150	ok	<EXTERNAL>::fopen64
+0x11114	159	ok	<EXTERNAL>::spnetwork::SPWifiManager::ReleaseInstance
+0x11120	166	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1112c	173	ok	<EXTERNAL>::spnetwork::SPWifiManager::create
+0x11138	180	ok	<EXTERNAL>::atoi
+0x11144	189	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x11150	196	ok	<EXTERNAL>::strstr
+0x11160	205	ok	<EXTERNAL>::fprintf
+0x1116c	214	ok	<EXTERNAL>::malloc
+0x11178	223	ok	<EXTERNAL>::sigaction
+0x11184	232	ok	<EXTERNAL>::fputc
+0x11190	241	ok	<EXTERNAL>::std::__throw_logic_error
+0x1119c	248	ok	<EXTERNAL>::spnetwork::SPNetworkManager::ReleaseInstance
+0x111a8	255	ok	<EXTERNAL>::sleep
+0x111b4	264	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x111c0	271	ok	<EXTERNAL>::android::String8::String8
+0x111cc	278	ok	<EXTERNAL>::network_pps::NetEventSubscriber::self
+0x111d8	285	ok	<EXTERNAL>::snprintf
+0x111e4	294	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x111f0	301	ok	<EXTERNAL>::operator.delete
+0x111fc	308	ok	<EXTERNAL>::operator.new
+0x11208	317	ok	<EXTERNAL>::strcmp
+0x11214	326	ok	<EXTERNAL>::exit
+0x11220	333	ok	<EXTERNAL>::__errno_location
+0x1122c	342	ok	<EXTERNAL>::fputs
+0x11238	351	ok	FUN_00011238
+0x12420	924	ok	entry
+0x12450	935	ok	FUN_00012450
+0x12474	942	ok	FUN_00012474
+0x12498	948	ok	FUN_00012498
+0x124c4	954	ok	_FINI_0
+0x124dc	964	ok	_INIT_0
+0x12558	970	ok	FUN_00012558
+0x12566	977	ok	FUN_00012566
+0x12574	984	ok	FUN_00012574
+0x12582	991	ok	FUN_00012582
+0x1261c	998	ok	FUN_0001261c
+0x12670	1067	ok	FUN_00012670
+0x12754	1106	ok	FUN_00012754
+0x127b0	1127	ok	FUN_000127b0
+0x12800	1139	ok	FUN_00012800
+0x12850	1150	ok	FUN_00012850
+0x128ac	1163	ok	FUN_000128ac
+0x12afc	1290	ok	FUN_00012afc
+0x12b68	1306	ok	FUN_00012b68
+0x12b9c	1318	ok	FUN_00012b9c
+0x12bd0	1330	ok	FUN_00012bd0
+0x12c6c	1351	ok	FUN_00012c6c
+0x12d1c	1377	ok	FUN_00012d1c
+0x12dcc	1403	ok	FUN_00012dcc
+0x12e10	1420	ok	_DT_FINI
+0x26000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x26004		external	<EXTERNAL>::__gmon_start__
+0x26018		external	<EXTERNAL>::malloc
+0x2601c		external	<EXTERNAL>::__cxa_end_cleanup
+0x26020		external	<EXTERNAL>::gettimeofday
+0x26024		external	<EXTERNAL>::__errno_location
+0x26028		external	<EXTERNAL>::fputs
+0x2602c		external	<EXTERNAL>::operator.new
+0x26030		external	<EXTERNAL>::free
+0x26034		external	<EXTERNAL>::sigaction
+0x26038		external	<EXTERNAL>::__libc_start_main
+0x2603c		external	<EXTERNAL>::spnetwork::SPWifiManager::create
+0x26040		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x26044		external	<EXTERNAL>::std::__throw_logic_error
+0x26048		external	<EXTERNAL>::strchr
+0x2604c		external	<EXTERNAL>::strrchr
+0x26050		external	<EXTERNAL>::fprintf
+0x26054		external	<EXTERNAL>::android::String8::~String8
+0x26058		external	<EXTERNAL>::abort
+0x2605c		external	<EXTERNAL>::spnetwork::SPNetworkManager::ReleaseInstance
+0x26060		external	<EXTERNAL>::strlen
+0x26064		external	<EXTERNAL>::spnetwork::SPNetworkManager::create
+0x26068		external	<EXTERNAL>::getopt_long
+0x2606c		external	<EXTERNAL>::fopen64
+0x26070		external	<EXTERNAL>::strerror
+0x26074		external	<EXTERNAL>::exit
+0x26078		external	<EXTERNAL>::memset
+0x2607c		external	<EXTERNAL>::operator.delete
+0x26080		external	<EXTERNAL>::std::__cxx11::string::assign
+0x26084		external	<EXTERNAL>::__android_log_print
+0x26088		external	<EXTERNAL>::__gxx_personality_v0
+0x2608c		external	<EXTERNAL>::getline
+0x26090		external	<EXTERNAL>::sleep
+0x26094		external	<EXTERNAL>::network_pps::NetEventSubscriber::self
+0x26098		external	<EXTERNAL>::fputc
+0x2609c		external	<EXTERNAL>::fclose
+0x260a0		external	<EXTERNAL>::strcmp
+0x260a4		external	<EXTERNAL>::atoi
+0x260a8		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x260ac		external	<EXTERNAL>::__assert_fail
+0x260b0		external	<EXTERNAL>::android::String8::String8
+0x260b4		external	<EXTERNAL>::spnetwork::SPWifiManager::ReleaseInstance
+0x260b8		external	<EXTERNAL>::strstr
+0x260bc		external	<EXTERNAL>::snprintf
+0x260c0		external	<EXTERNAL>::std::__cxx11::string::_M_create

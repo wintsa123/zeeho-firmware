@@ -1,0 +1,78 @@
+address	line	status	symbol
+0x10870	1	ok	_DT_INIT
+0x10890	8	ok	<EXTERNAL>::memcmp
+0x1089c	17	ok	get_user_mtd_info
+0x108b4	24	ok	<EXTERNAL>::fclose
+0x108c0	33	ok	<EXTERNAL>::fgets
+0x108cc	42	ok	<EXTERNAL>::memset
+0x108d8	51	ok	<EXTERNAL>::BT_GL_Free
+0x108e4	58	ok	mtd_data_read_and_compare
+0x108f0	65	ok	<EXTERNAL>::read
+0x108fc	74	ok	<EXTERNAL>::write
+0x10908	83	ok	<EXTERNAL>::access
+0x10914	92	ok	<EXTERNAL>::BT_GL_Malloc
+0x10920	99	ok	<EXTERNAL>::fseek
+0x1092c	108	ok	<EXTERNAL>::ioctl
+0x10938	117	ok	<EXTERNAL>::strlen
+0x10944	126	ok	<EXTERNAL>::fopen64
+0x10950	135	ok	<EXTERNAL>::printf
+0x1095c	144	ok	<EXTERNAL>::open64
+0x10968	153	ok	<EXTERNAL>::raise
+0x10974	162	ok	<EXTERNAL>::strstr
+0x10980	171	ok	<EXTERNAL>::close
+0x1098c	180	ok	<EXTERNAL>::fwrite
+0x10998	189	ok	<EXTERNAL>::logsystem_get_level
+0x109a4	196	ok	<EXTERNAL>::lseek64
+0x109b0	205	ok	<EXTERNAL>::strtok
+0x109bc	214	ok	<EXTERNAL>::getBTMAC
+0x109c8	221	ok	<EXTERNAL>::puts
+0x109d4	230	ok	<EXTERNAL>::fread
+0x109e0	239	ok	<EXTERNAL>::__errno_location
+0x109ec	248	ok	erase_block
+0x109f8	255	ok	<EXTERNAL>::__cxa_finalize
+0x10a04	262	ok	<EXTERNAL>::sprintf
+0x10a10	271	ok	entry
+0x10a34	278	ok	FUN_00010a34
+0x10a60	284	ok	FUN_00010a60
+0x10a94	290	ok	_FINI_0
+0x10ad4	301	ok	_INIT_0
+0x10ad8	307	ok	FUN_00010ad8
+0x10b78	348	ok	FUN_00010b78
+0x10d20	420	ok	mtd_data_read_and_compare
+0x10e0c	476	ok	erase_block
+0x10e60	496	ok	get_user_mtd_info
+0x10f14	533	ok	bt_pfc_getBtMac
+0x1168c	894	ok	bt_gpio_ctl
+0x117b8	949	ok	FUN_000117b8
+0x11a3c	975	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::memcmp
+0x24004		external	<EXTERNAL>::__gmon_start__
+0x24008		external	<EXTERNAL>::fclose
+0x2400c		external	<EXTERNAL>::fgets
+0x24010		external	<EXTERNAL>::memset
+0x24014		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24018		external	<EXTERNAL>::BT_GL_Free
+0x2401c		external	<EXTERNAL>::read
+0x24020		external	<EXTERNAL>::write
+0x24024		external	<EXTERNAL>::access
+0x24028		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2402c		external	<EXTERNAL>::BT_GL_Malloc
+0x24030		external	<EXTERNAL>::fseek
+0x24034		external	<EXTERNAL>::ioctl
+0x24038		external	<EXTERNAL>::strlen
+0x2403c		external	<EXTERNAL>::fopen64
+0x24040		external	<EXTERNAL>::printf
+0x24044		external	<EXTERNAL>::open64
+0x24048		external	<EXTERNAL>::raise
+0x2404c		external	<EXTERNAL>::strstr
+0x24050		external	<EXTERNAL>::close
+0x24054		external	<EXTERNAL>::fwrite
+0x24058		external	<EXTERNAL>::logsystem_get_level
+0x2405c		external	<EXTERNAL>::lseek64
+0x24060		external	<EXTERNAL>::strtok
+0x24064		external	<EXTERNAL>::getBTMAC
+0x24068		external	<EXTERNAL>::puts
+0x2406c		external	<EXTERNAL>::fread
+0x24070		external	<EXTERNAL>::__errno_location
+0x24074		external	<EXTERNAL>::__cxa_finalize
+0x24078		external	<EXTERNAL>::sprintf

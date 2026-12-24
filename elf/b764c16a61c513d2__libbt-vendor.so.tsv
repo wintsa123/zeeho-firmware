@@ -1,0 +1,576 @@
+address	line	status	symbol
+0x14c64	1	ok	_DT_INIT
+0x14c88	8	ok	<EXTERNAL>::pthread_mutex_unlock
+0x14c94	17	ok	<EXTERNAL>::eventfd_read
+0x14ca0	26	ok	get_heartbeat_from_hardware
+0x14cac	33	ok	flush_profile_hash
+0x14cb8	40	ok	<EXTERNAL>::calloc
+0x14cc4	49	ok	poll_enable
+0x14cd0	56	ok	<EXTERNAL>::strstr
+0x14cdc	65	ok	<EXTERNAL>::timer_create
+0x14ce8	74	ok	<EXTERNAL>::raise
+0x14cf4	83	ok	<EXTERNAL>::epoll_create
+0x14d00	92	ok	RTK_btservice_thread_stop
+0x14d0c	99	ok	rtk_check_del_timer
+0x14d18	106	ok	rtk_get_fw_project_id
+0x14d24	113	ok	<EXTERNAL>::cfmakeraw
+0x14d30	120	ok	find_connection_by_handle
+0x14d3c	127	ok	h5_process_ctl_pkts
+0x14d48	134	ok	<EXTERNAL>::sem_wait
+0x14d54	143	ok	skb_put
+0x14d60	150	ok	free_polling_timer
+0x14d6c	157	ok	<EXTERNAL>::strcmp
+0x14d78	166	ok	<EXTERNAL>::__cxa_finalize
+0x14d84	173	ok	rtk_btsnoop_net_close
+0x14d90	180	ok	<EXTERNAL>::strtol
+0x14da0	189	ok	<EXTERNAL>::sem_post
+0x14dbc	198	ok	ms_delay
+0x14dc8	205	ok	<EXTERNAL>::setsockopt
+0x14dd4	214	ok	<EXTERNAL>::fopen
+0x14de0	223	ok	h5_free_conf_retrans_timer
+0x14dec	230	ok	<EXTERNAL>::pthread_attr_destroy
+0x14dfc	239	ok	ListAddToTail
+0x14e08	246	ok	<EXTERNAL>::read
+0x14e14	255	ok	rtk_btsnoop_net_open
+0x14e24	262	ok	Heartbeat_cleanup
+0x14e30	269	ok	<EXTERNAL>::tcflush
+0x14e3c	278	ok	<EXTERNAL>::pthread_mutex_destroy
+0x14e48	287	ok	upio_init
+0x14e58	294	ok	ListAdd
+0x14e64	301	ok	RtbDequeueHead
+0x14e70	308	ok	h5_stop_sync_retrans_timer
+0x14e7c	315	ok	RtbQueueInit
+0x14e88	322	ok	h5_free_wait_controller_baudrate_ready_timer
+0x14e98	329	ok	<EXTERNAL>::free
+0x14ea4	336	ok	udpsocket_send
+0x14eb0	343	ok	init_coex_hash
+0x14ecc	350	ok	<EXTERNAL>::fgets
+0x14ed8	359	ok	h5_start_data_retrans_timer
+0x14ee4	366	ok	<EXTERNAL>::pthread_mutex_lock
+0x14ef4	375	ok	ListDeleteNode
+0x14f00	382	ok	<EXTERNAL>::nanosleep
+0x14f0c	391	ok	userial_set_bt_interface_state
+0x14f18	398	ok	userial_vendor_usb_ioctl
+0x14f34	405	ok	<EXTERNAL>::memcpy
+0x14f40	414	ok	RtbGetQueueLen
+0x14f4c	421	ok	find_profile_by_handle_dcid_scid
+0x14f58	428	ok	rtk_notify_btcoex_to_wifi
+0x14f64	435	ok	flush_connection_hash
+0x14f70	442	ok	<EXTERNAL>::pthread_mutex_init
+0x14f7c	451	ok	<EXTERNAL>::time
+0x14f88	460	ok	free_hogp_packet_count_timer
+0x14f94	467	ok	ListGetTop
+0x14fa0	474	ok	handle_l2cap_con_rsp
+0x14fac	481	ok	<EXTERNAL>::memcmp
+0x14fb8	490	ok	<EXTERNAL>::stpcpy
+0x14fc4	499	ok	h5_free_hw_init_ready_timer
+0x14fd0	506	ok	h5_free_data_retrans_timer
+0x14fdc	513	ok	h5_alloc_wait_controller_baudrate_ready_timer
+0x14fe8	520	ok	h5_start_hw_init_ready_timer
+0x14ff4	527	ok	<EXTERNAL>::recvfrom
+0x15000	536	ok	poll_init
+0x1500c	543	ok	<EXTERNAL>::pthread_cond_init
+0x15018	552	ok	RtbQueueIsEmpty
+0x15024	559	ok	RTK_btservice_destroyed
+0x15030	566	ok	find_profile_by_handle_scid
+0x1503c	573	ok	<EXTERNAL>::socketpair
+0x15048	582	ok	skb_get_data_length
+0x15064	589	ok	RtbRemoveHead
+0x15068	596	ok	RtbRemoveHead
+0x15074	603	ok	<EXTERNAL>::pthread_cond_destroy
+0x15080	612	ok	userial_send_close_signal
+0x1508c	619	ok	rtk_notify_info_to_wifi
+0x15098	626	ok	<EXTERNAL>::__xstat
+0x150a4	635	ok	<EXTERNAL>::poll
+0x150b4	644	ok	RtbQueueFree
+0x150c0	651	ok	<EXTERNAL>::accept
+0x150cc	660	ok	alloc_a2dp_packet_count_timer
+0x150d8	667	ok	rtk_check_setup_timer
+0x150e4	674	ok	<EXTERNAL>::cfsetospeed
+0x150f0	683	ok	<EXTERNAL>::sigaction
+0x150fc	692	ok	h5_start_conf_retrans_timer
+0x1512c	699	ok	ListInitializeHeader
+0x15138	706	ok	<EXTERNAL>::usleep
+0x15144	715	ok	<EXTERNAL>::tcsetattr
+0x15150	724	ok	bt_wake_up_host_mode_set
+0x1515c	731	ok	<EXTERNAL>::strcpy
+0x15168	740	ok	<EXTERNAL>::gettimeofday
+0x15174	749	ok	<EXTERNAL>::pthread_create
+0x15180	759	ok	RTK_btservice_thread_start
+0x1518c	766	ok	stop_btwifi_coex_receive_thread
+0x15198	773	ok	<EXTERNAL>::opendir
+0x151a8	782	ok	<EXTERNAL>::timer_delete
+0x151b4	791	ok	add_connection_to_hash
+0x151c4	798	ok	RtbAllocate
+0x151d0	805	ok	userial_socket_open
+0x151dc	812	ok	userial_vendor_set_baud
+0x151e8	819	ok	alloc_pan_packet_count_timer
+0x151f4	826	ok	<EXTERNAL>::malloc
+0x15200	835	ok	RtbAddTail
+0x15204	842	ok	RtbAddTail
+0x15210	849	ok	<EXTERNAL>::strftime
+0x1521c	858	ok	<EXTERNAL>::epoll_ctl
+0x15228	867	ok	<EXTERNAL>::localtime
+0x15234	876	ok	<EXTERNAL>::strsep
+0x15240	885	ok	delete_coex_from_hash
+0x1524c	892	ok	delete_connection_from_hash
+0x15264	899	ok	<EXTERNAL>::open
+0x15270	908	ok	skb_set_pkt_type
+0x15280	915	ok	update_profile_connection
+0x1528c	922	ok	<EXTERNAL>::rename
+0x152a8	931	ok	alloc_polling_timer
+0x152b4	938	ok	<EXTERNAL>::__ctype_b_loc
+0x152c0	947	ok	<EXTERNAL>::getpid
+0x152cc	956	ok	RtbQueueHead
+0x152e8	963	ok	skb_alloc_and_init
+0x15304	970	ok	rtk_btsnoop_close
+0x15310	977	ok	udpsocket_recv
+0x1531c	984	ok	<EXTERNAL>::strtoul
+0x15328	993	ok	<EXTERNAL>::strlen
+0x15334	1002	ok	rtk_get_bt_firmware
+0x15340	1009	ok	rtk_get_patch_entry
+0x1534c	1016	ok	skb_alloc
+0x15358	1023	ok	<EXTERNAL>::__libc_current_sigrtmax
+0x15364	1032	ok	<EXTERNAL>::strchr
+0x15370	1041	ok	start_polling_timer
+0x1537c	1048	ok	RTK_btservice_init
+0x1538c	1055	ok	<EXTERNAL>::eventfd_write
+0x15398	1064	ok	<EXTERNAL>::fprintf
+0x153a4	1073	ok	getmacaddr
+0x153b0	1080	ok	<EXTERNAL>::cfsetispeed
+0x153bc	1089	ok	skb_pull
+0x153c8	1096	ok	<EXTERNAL>::pthread_attr_init
+0x153e4	1105	ok	<EXTERNAL>::__errno_location
+0x153f4	1114	ok	update_hid_active_state
+0x15404	1121	ok	rtk_notify_btoperation_to_wifi
+0x15410	1128	ok	h5_stop_hw_init_ready_timer
+0x1541c	1135	ok	<EXTERNAL>::snprintf
+0x15428	1144	ok	Rtk_Service_Vendorcmd_Hook
+0x15434	1151	ok	<EXTERNAL>::bind
+0x15440	1160	ok	flush_coex_hash
+0x1544c	1167	ok	<EXTERNAL>::sem_init
+0x1545c	1176	ok	<EXTERNAL>::memset
+0x15468	1185	ok	h5_free_sync_retrans_timer
+0x15474	1192	ok	ListAddToHead
+0x15480	1199	ok	rtk_notify_afhmap_to_wifi
+0x1548c	1206	ok	<EXTERNAL>::prctl
+0x15498	1215	ok	h5_alloc_conf_retrans_timer
+0x154a4	1222	ok	RtbEmptyQueue
+0x154b0	1229	ok	<EXTERNAL>::write
+0x154bc	1238	ok	userial_vendor_init
+0x154c8	1245	ok	hw_usb_config_start
+0x154d4	1252	ok	h5_alloc_data_retrans_timer
+0x154e0	1259	ok	<EXTERNAL>::asprintf
+0x154ec	1268	ok	h5_enqueue
+0x154f8	1275	ok	delete_profile_from_hash
+0x15504	1282	ok	init_profile_hash
+0x15510	1289	ok	<EXTERNAL>::pthread_kill
+0x15520	1298	ok	h5_retransfer_signal_event
+0x1552c	1305	ok	<EXTERNAL>::fclose
+0x15538	1314	ok	rtk_vendor_cmd_to_fw
+0x15544	1321	ok	<EXTERNAL>::pthread_exit
+0x15550	1328	ok	stop_polling_timer
+0x1555c	1335	ok	free_pan_packet_count_timer
+0x15568	1342	ok	RTK_btservice_send_close_signal
+0x15584	1349	ok	h5_stop_data_retrans_timer
+0x155a0	1356	ok	init_connection_hash
+0x155ac	1363	ok	ListIsEmpty
+0x155b8	1370	ok	userial_vendor_set_hw_fctrl
+0x155c4	1377	ok	skb_get_data
+0x155d0	1384	ok	rtk_btsnoop_open
+0x155dc	1391	ok	<EXTERNAL>::sendto
+0x155e8	1400	ok	<EXTERNAL>::timer_settime
+0x155f4	1409	ok	<EXTERNAL>::shutdown
+0x15600	1418	ok	<EXTERNAL>::epoll_wait
+0x1560c	1427	ok	<EXTERNAL>::sigemptyset
+0x15618	1436	ok	allocate_connection_by_handle
+0x15624	1443	ok	rtk_notify_extension_version_to_wifi
+0x15630	1450	ok	userial_recv_rawdata_hook
+0x1563c	1457	ok	hw_config_start
+0x15648	1464	ok	<EXTERNAL>::readdir
+0x15654	1473	ok	RtbFree
+0x15660	1480	ok	skb_get_pkt_type
+0x1566c	1487	ok	<EXTERNAL>::listen
+0x15678	1496	ok	upio_cleanup
+0x15684	1503	ok	h5_stop_conf_retrans_timer
+0x15690	1510	ok	<EXTERNAL>::pthread_join
+0x1569c	1519	ok	userial_vendor_usb_open
+0x156a8	1526	ok	list_allocate_add
+0x156b4	1533	ok	h5_start_wait_controller_baudrate_ready_timer
+0x156c0	1540	ok	free_a2dp_packet_count_timer
+0x156cc	1547	ok	<EXTERNAL>::sprintf
+0x156d8	1556	ok	find_profile_by_handle_dcid
+0x156e4	1563	ok	rtk_notify_btpatch_version_to_wifi
+0x156f0	1570	ok	<EXTERNAL>::vsnprintf
+0x156fc	1579	ok	upio_set_bluetooth_power
+0x15708	1586	ok	packets_count
+0x15714	1593	ok	h5_alloc_hw_init_ready_timer
+0x15720	1600	ok	create_udpsocket_socket
+0x1572c	1607	ok	userial_vendor_open
+0x15738	1614	ok	<EXTERNAL>::pthread_cond_wait
+0x15744	1623	ok	<EXTERNAL>::socket
+0x15750	1632	ok	<EXTERNAL>::eventfd
+0x1575c	1641	ok	rtk_handle_event_from_wifi
+0x1576c	1648	ok	skb_free
+0x15778	1655	ok	userial_quene_close
+0x15794	1662	ok	rtk_parse_manager_get_interface
+0x157a0	1669	ok	RtbRemoveNode
+0x157ac	1676	ok	skb_trim
+0x157b8	1683	ok	btcoex_chr_send
+0x157c4	1690	ok	userial_vendor_close
+0x157d4	1697	ok	poll_timer_flush
+0x157f0	1704	ok	hci_get_h5_int_interface
+0x157fc	1711	ok	<EXTERNAL>::sem_destroy
+0x15808	1720	ok	<EXTERNAL>::pthread_attr_setdetachstate
+0x15814	1729	ok	<EXTERNAL>::strncmp
+0x15820	1738	ok	<EXTERNAL>::pthread_cond_signal
+0x1582c	1747	ok	h5_start_sync_retrans_timer
+0x15838	1754	ok	RtbQueueTail
+0x15844	1761	ok	<EXTERNAL>::recv
+0x15850	1770	ok	h5_alloc_sync_retrans_timer
+0x1585c	1777	ok	<EXTERNAL>::close
+0x15868	1786	ok	Heartbeat_init
+0x15874	1793	ok	<EXTERNAL>::send
+0x15880	1802	ok	print_sbc_header
+0x1588c	1809	ok	<EXTERNAL>::closedir
+0x15898	1818	ok	RtbDequeueTail
+0x158a4	1825	ok	userial_to_tcio_baud
+0x158b0	1832	ok	btcoex_chr_recv
+0x158bc	1839	ok	rtk_notify_regester_to_wifi
+0x158c8	1846	ok	rtk_btsnoop_capture
+0x158d4	1853	ok	<EXTERNAL>::tcgetattr
+0x158e4	1862	ok	update_profile_state
+0x158f0	1869	ok	alloc_hogp_packet_count_timer
+0x15910	1876	ok	entry
+0x15934	1883	ok	FUN_00015934
+0x15960	1889	ok	FUN_00015960
+0x15994	1895	ok	_FINI_0
+0x159d4	1906	ok	_INIT_0
+0x159d8	1912	ok	Skt_Read
+0x15a70	1957	ok	Skt_Read_noblock
+0x15abc	1977	ok	Skt_Send
+0x15ae4	1993	ok	Skt_Send_noblock
+0x16d18	2010	ok	getmacaddr
+0x16d20	2016	ok	rtk_get_bt_firmware
+0x16dcc	2054	ok	rtk_get_fw_project_id
+0x16e04	2070	ok	get_heartbeat_from_hardware
+0x16e1c	2076	ok	rtk_get_patch_entry
+0x16ec0	2125	ok	hw_lpm_ctrl_cback
+0x16f84	2138	ok	FUN_00016f84
+0x17454	2179	ok	FUN_00017454
+0x17724	2307	ok	FUN_00017724
+0x1784c	2382	ok	userial_to_tcio_baud
+0x1790c	2449	ok	userial_vendor_init
+0x179d0	2477	ok	userial_vendor_open
+0x17af4	2545	ok	userial_send_close_signal
+0x17b28	2563	ok	userial_quene_close
+0x17b50	2572	ok	userial_vendor_close
+0x17d08	2641	ok	userial_vendor_set_baud
+0x17d44	2654	ok	userial_vendor_ioctl
+0x17d48	2660	ok	userial_set_port
+0x17d5c	2667	ok	userial_vendor_set_hw_fctrl
+0x17dac	2688	ok	userial_recv_rawdata_hook
+0x17e74	2746	ok	FUN_00017e74
+0x180cc	2864	ok	userial_socket_open
+0x18290	2932	ok	userial_vendor_usb_ioctl
+0x18ad8	2939	ok	userial_vendor_usb_open
+0x18afc	2949	ok	userial_set_bt_interface_state
+0x18b14	2961	ok	bt_wake_up_host_mode_set
+0x18b74	2990	ok	upio_init
+0x18b84	2998	ok	upio_cleanup
+0x18b88	3004	ok	upio_set_bluetooth_power
+0x18c6c	3056	ok	upio_set
+0x18c98	3071	ok	ListInitializeHeader
+0x18ca4	3078	ok	ListIsEmpty
+0x18cb0	3084	ok	ListAdd
+0x18cbc	3094	ok	ListAddToHead
+0x18cc4	3101	ok	ListAddToTail
+0x18ccc	3108	ok	ListGetTop
+0x18ce0	3120	ok	ListGetTail
+0x18cf4	3132	ok	ListDeleteNode
+0x18d08	3146	ok	RtbQueueIsEmpty
+0x18d14	3152	ok	RtbAllocate
+0x18d74	3189	ok	RtbFree
+0x18d8c	3200	ok	RtbAddHead
+0x18db4	3215	ok	RtbRemoveHead
+0x18dd8	3227	ok	RtbAddTail
+0x18dfc	3241	ok	RtbRemoveTail
+0x18e20	3252	ok	RtbQueueInit
+0x18e50	3271	ok	RtbQueueTail
+0x18e78	3281	ok	RtbQueueHead
+0x18ea0	3291	ok	RtbInsertBefore
+0x18ecc	3301	ok	RtbNodeIsLast
+0x18ef4	3316	ok	RtbQueueNextNode
+0x18f18	3332	ok	RtbRemoveNode
+0x18f28	3340	ok	RtbTopQueue
+0x18f58	3359	ok	RtbDequeueTail
+0x18f90	3379	ok	RtbDequeueHead
+0x18fc8	3399	ok	RtbGetQueueLen
+0x18fcc	3405	ok	RtbEmptyQueue
+0x19004	3421	ok	RtbQueueFree
+0x19024	3433	ok	RtbCheckQueueLen
+0x19030	3439	ok	RtbCloneBuffer
+0x19070	3458	ok	FUN_00019070
+0x190e4	3475	ok	ms_delay
+0x19130	3497	ok	skb_get_data
+0x19134	3503	ok	skb_get_data_length
+0x19138	3509	ok	skb_alloc
+0x19140	3516	ok	skb_free
+0x19150	3524	ok	FUN_00019150
+0x191b4	3543	ok	skb_put
+0x191b8	3550	ok	FUN_000191b8
+0x19234	3585	ok	FUN_00019234
+0x19498	3701	ok	skb_trim
+0x194b0	3717	ok	skb_get_pkt_type
+0x19584	3723	ok	skb_set_pkt_type
+0x1958c	3730	ok	skb_pull
+0x19590	3737	ok	hci_h5_int_read_data
+0x19618	3763	ok	skb_alloc_and_init
+0x19644	3778	ok	h5_enqueue
+0x196b4	3806	ok	isRtkInternalCommand
+0x196e4	3823	ok	h5_retransfer_signal_event
+0x19740	3833	ok	OsFreeTimer
+0x19744	3840	ok	h5_alloc_data_retrans_timer
+0x197a0	3886	ok	h5_free_data_retrans_timer
+0x197b0	3893	ok	h5_start_data_retrans_timer
+0x19830	3913	ok	FUN_00019830
+0x19a70	4020	ok	FUN_00019a70
+0x19bdc	4079	ok	hci_h5_send_acl_data
+0x19bfc	4093	ok	hci_h5_send_sco_data
+0x19c1c	4107	ok	h5_stop_data_retrans_timer
+0x19c4c	4121	ok	h5_alloc_sync_retrans_timer
+0x19ca8	4167	ok	h5_free_sync_retrans_timer
+0x19cb8	4174	ok	h5_start_sync_retrans_timer
+0x19cfc	4188	ok	h5_stop_sync_retrans_timer
+0x19d2c	4202	ok	FUN_00019d2c
+0x19df8	4239	ok	h5_alloc_conf_retrans_timer
+0x19e54	4285	ok	h5_free_conf_retrans_timer
+0x19e64	4292	ok	h5_start_conf_retrans_timer
+0x19eac	4306	ok	h5_stop_conf_retrans_timer
+0x19edc	4320	ok	h5_process_ctl_pkts
+0x1a310	4474	ok	FUN_0001a310
+0x1a404	4515	ok	h5_alloc_wait_controller_baudrate_ready_timer
+0x1a460	4561	ok	h5_free_wait_controller_baudrate_ready_timer
+0x1a470	4568	ok	h5_start_wait_controller_baudrate_ready_timer
+0x1a4b4	4582	ok	FUN_0001a4b4
+0x1a860	4763	ok	hci_h5_receive_msg
+0x1ace0	4936	ok	h5_stop_wait_controller_baudrate_ready_timer
+0x1ad10	4950	ok	h5_alloc_hw_init_ready_timer
+0x1ad6c	4996	ok	hci_h5_int_init
+0x1aea0	5038	ok	h5_free_hw_init_ready_timer
+0x1aeb0	5045	ok	hci_h5_cleanup
+0x1af84	5079	ok	h5_start_hw_init_ready_timer
+0x1afcc	5093	ok	hci_h5_send_sync_cmd
+0x1b050	5124	ok	h5_stop_hw_init_ready_timer
+0x1b080	5138	ok	hci_h5_send_cmd
+0x1b0ec	5159	ok	hci_get_h5_int_interface
+0x1b100	5165	ok	FUN_0001b100
+0x1b13c	5181	ok	FUN_0001b13c
+0x1b200	5215	ok	print_sbc_header
+0x1b298	5228	ok	alloc_polling_timer
+0x1b310	5277	ok	free_polling_timer
+0x1b328	5284	ok	stop_polling_timer
+0x1b368	5299	ok	start_polling_timer
+0x1b3d0	5314	ok	alloc_hogp_packet_count_timer
+0x1b448	5363	ok	free_hogp_packet_count_timer
+0x1b460	5370	ok	stop_hogp_packet_count_timer
+0x1b4a0	5385	ok	start_hogp_packet_count_timer
+0x1b4f4	5400	ok	alloc_a2dp_packet_count_timer
+0x1b56c	5449	ok	free_a2dp_packet_count_timer
+0x1b584	5456	ok	stop_a2dp_packet_count_timer
+0x1b5c4	5471	ok	start_a2dp_packet_count_timer
+0x1b61c	5486	ok	alloc_pan_packet_count_timer
+0x1b694	5535	ok	free_pan_packet_count_timer
+0x1b6ac	5542	ok	stop_pan_packet_count_timer
+0x1b6ec	5557	ok	start_pan_packet_count_timer
+0x1b744	5572	ok	find_connection_by_handle
+0x1b778	5594	ok	allocate_connection_by_handle
+0x1b788	5606	ok	init_connection_hash
+0x1b78c	5613	ok	add_connection_to_hash
+0x1b798	5620	ok	delete_connection_from_hash
+0x1b7b0	5631	ok	flush_connection_hash
+0x1b7d4	5648	ok	init_profile_hash
+0x1b7dc	5655	ok	list_allocate_add
+0x1b838	5671	ok	delete_profile_from_hash
+0x1b850	5682	ok	flush_profile_hash
+0x1b890	5701	ok	find_profile_by_handle_scid
+0x1b8c4	5724	ok	find_profile_by_handle_dcid
+0x1b8f8	5746	ok	find_profile_by_handle_dcid_scid
+0x1b934	5769	ok	init_coex_hash
+0x1b93c	5776	ok	delete_coex_from_hash
+0x1b954	5787	ok	flush_coex_hash
+0x1b994	5806	ok	rtk_vendor_cmd_to_fw
+0x1bae0	5867	ok	rtk_set_bt_on
+0x1bb30	5883	ok	rtk_notify_profileinfo_to_fw
+0x1bc4c	5947	ok	update_profile_state
+0x1bcbc	6028	ok	FUN_0001bcbc
+0x1be60	6095	ok	rtk_add_le_data_count
+0x1bee8	6120	ok	rtk_check_setup_timer
+0x1bf40	6161	ok	rtk_check_del_timer
+0x1bfa4	6211	ok	update_profile_connection
+0x1c0f8	6361	ok	rtk_add_le_profile
+0x1c14c	6380	ok	rtk_delete_le_profile
+0x1c1b8	6400	ok	update_hid_active_state
+0x1c25c	6500	ok	handle_l2cap_con_req
+0x1c328	6545	ok	handle_l2cap_con_rsp
+0x1c3b8	6585	ok	handle_l2cap_discon_req
+0x1c474	6614	ok	packets_count
+0x1c590	6658	ok	rtk_parse_l2cap_data
+0x1c6bc	6760	ok	udpsocket_send
+0x1c704	6770	ok	udpsocket_recv
+0x1c7b0	6805	ok	btcoex_chr_send
+0x1c7fc	6822	ok	btcoex_chr_recv
+0x1c8b4	6858	ok	rtk_notify_extension_version_to_wifi
+0x1c924	6881	ok	rtk_notify_btpatch_version_to_wifi
+0x1c9a0	6912	ok	rtk_notify_afhmap_to_wifi
+0x1ca60	6955	ok	rtk_notify_btcoex_to_wifi
+0x1cad4	6981	ok	rtk_notify_btoperation_to_wifi
+0x1cbbc	7026	ok	FUN_0001cbbc
+0x1ccb0	7077	ok	rtk_parse_command
+0x1cd64	7114	ok	rtk_notify_info_to_wifi
+0x1ce88	7178	ok	rtk_notify_regester_to_wifi
+0x1cf28	7209	ok	rtk_parse_internal_event_intercept
+0x1d6a4	7537	ok	rtk_handle_event_from_wifi
+0x1da08	7703	ok	FUN_0001da08
+0x1dac8	7741	ok	create_udpsocket_socket
+0x1dc0c	7793	ok	stop_btwifi_coex_receive_thread
+0x1dce4	7831	ok	rtk_parse_cleanup
+0x1dd50	7850	ok	open_btcoex_chrdev
+0x1de08	7893	ok	rtk_parse_init
+0x1de8c	7951	ok	rtk_parse_manager_get_interface
+0x1e016	7957	ok	FUN_0001e016
+0x1e0b0	7971	ok	Rtk_Service_Vendorcmd_Hook
+0x1e124	8006	ok	FUN_0001e124
+0x1e42c	8177	ok	rtk_btservice_internal_event_intercept
+0x1e498	8201	ok	RTK_btservice_send_close_signal
+0x1e4d0	8219	ok	RTK_btservice_thread_start
+0x1e524	8238	ok	RTK_btservice_thread_stop
+0x1e5c8	8280	ok	RTK_btservice_init
+0x1e89c	8438	ok	RTK_btservice_destroyed
+0x1e940	8478	ok	FUN_0001e940
+0x1eac8	8568	ok	FUN_0001eac8
+0x1ef18	8842	ok	hw_config_cback
+0x1f8b0	9389	ok	hw_config_start
+0x1f960	9438	ok	FUN_0001f960
+0x1fafc	9523	ok	FUN_0001fafc
+0x1ff40	9794	ok	hw_usb_config_cback
+0x206a4	10182	ok	hw_usb_config_start
+0x20730	10220	ok	FUN_00020730
+0x208dc	10267	ok	FUN_000208dc
+0x20b38	10415	ok	Heartbeat_cleanup
+0x20b68	10433	ok	Heartbeat_init
+0x20c20	10472	ok	poll_init
+0x20c50	10481	ok	poll_cleanup
+0x20c68	10491	ok	poll_enable
+0x20ccc	10519	ok	poll_timer_flush
+0x20ecc	10587	ok	FUN_00020ecc
+0x20f50	10629	ok	rtk_btsnoop_open
+0x21050	10663	ok	rtk_btsnoop_close
+0x21080	10674	ok	rtk_btsnoop_capture
+0x21128	10791	ok	rtk_btsnoop_net_open
+0x21150	10801	ok	rtk_btsnoop_net_close
+0x21180	10813	ok	rtk_btsnoop_net_write
+0x213a8	10926	ok	FUN_000213a8
+0x21620	10952	ok	FUN_00021620
+0x218d0	11001	ok	FUN_000218d0
+0x2190c	11012	ok	FUN_0002190c
+0x21a20	11108	ok	_DT_FINI
+0x3e000		external	<EXTERNAL>::pthread_mutex_unlock
+0x3e004		external	<EXTERNAL>::eventfd_read
+0x3e008		external	<EXTERNAL>::calloc
+0x3e00c		external	<EXTERNAL>::strstr
+0x3e010		external	<EXTERNAL>::timer_create
+0x3e014		external	<EXTERNAL>::raise
+0x3e018		external	<EXTERNAL>::epoll_create
+0x3e01c		external	<EXTERNAL>::cfmakeraw
+0x3e020		external	<EXTERNAL>::sem_wait
+0x3e024		external	<EXTERNAL>::strcmp
+0x3e028		external	<EXTERNAL>::__cxa_finalize
+0x3e02c		external	<EXTERNAL>::strtol
+0x3e030		external	<EXTERNAL>::sem_post
+0x3e034		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x3e038		external	<EXTERNAL>::setsockopt
+0x3e03c		external	<EXTERNAL>::fopen
+0x3e040		external	<EXTERNAL>::pthread_attr_destroy
+0x3e044		external	<EXTERNAL>::read
+0x3e048		external	<EXTERNAL>::tcflush
+0x3e04c		external	<EXTERNAL>::pthread_mutex_destroy
+0x3e050		external	<EXTERNAL>::free
+0x3e054		external	<EXTERNAL>::fgets
+0x3e058		external	<EXTERNAL>::pthread_mutex_lock
+0x3e05c		external	<EXTERNAL>::nanosleep
+0x3e060		external	<EXTERNAL>::memcpy
+0x3e064		external	<EXTERNAL>::pthread_mutex_init
+0x3e068		external	<EXTERNAL>::time
+0x3e06c		external	<EXTERNAL>::memcmp
+0x3e070		external	<EXTERNAL>::stpcpy
+0x3e074		external	<EXTERNAL>::recvfrom
+0x3e078		external	<EXTERNAL>::pthread_cond_init
+0x3e07c		external	<EXTERNAL>::socketpair
+0x3e080		external	<EXTERNAL>::pthread_cond_destroy
+0x3e084		external	<EXTERNAL>::__xstat
+0x3e088		external	<EXTERNAL>::poll
+0x3e08c		external	<EXTERNAL>::accept
+0x3e090		external	<EXTERNAL>::cfsetospeed
+0x3e094		external	<EXTERNAL>::sigaction
+0x3e098		external	<EXTERNAL>::ioctl
+0x3e09c		external	<EXTERNAL>::usleep
+0x3e0a0		external	<EXTERNAL>::tcsetattr
+0x3e0a4		external	<EXTERNAL>::strcpy
+0x3e0a8		external	<EXTERNAL>::gettimeofday
+0x3e0ac		external	<EXTERNAL>::pthread_create
+0x3e0b0		external	<EXTERNAL>::opendir
+0x3e0b4		external	<EXTERNAL>::timer_delete
+0x3e0b8		external	<EXTERNAL>::malloc
+0x3e0bc		external	<EXTERNAL>::strftime
+0x3e0c0		external	<EXTERNAL>::epoll_ctl
+0x3e0c4		external	<EXTERNAL>::localtime
+0x3e0c8		external	<EXTERNAL>::strsep
+0x3e0cc		external	<EXTERNAL>::__gmon_start__
+0x3e0d0		external	<EXTERNAL>::open
+0x3e0d4		external	<EXTERNAL>::rename
+0x3e0d8		external	<EXTERNAL>::kill
+0x3e0dc		external	<EXTERNAL>::__ctype_b_loc
+0x3e0e0		external	<EXTERNAL>::getpid
+0x3e0e4		external	<EXTERNAL>::strtoul
+0x3e0e8		external	<EXTERNAL>::strlen
+0x3e0ec		external	<EXTERNAL>::__libc_current_sigrtmax
+0x3e0f0		external	<EXTERNAL>::strchr
+0x3e0f4		external	<EXTERNAL>::eventfd_write
+0x3e0f8		external	<EXTERNAL>::fprintf
+0x3e0fc		external	<EXTERNAL>::cfsetispeed
+0x3e100		external	<EXTERNAL>::pthread_attr_init
+0x3e104		external	<EXTERNAL>::__errno_location
+0x3e108		external	<EXTERNAL>::snprintf
+0x3e10c		external	<EXTERNAL>::bind
+0x3e110		external	<EXTERNAL>::sem_init
+0x3e114		external	<EXTERNAL>::memset
+0x3e118		external	<EXTERNAL>::prctl
+0x3e11c		external	<EXTERNAL>::write
+0x3e120		external	<EXTERNAL>::asprintf
+0x3e124		external	<EXTERNAL>::pthread_kill
+0x3e12c		external	<EXTERNAL>::fclose
+0x3e130		external	<EXTERNAL>::pthread_exit
+0x3e134		external	<EXTERNAL>::sendto
+0x3e138		external	<EXTERNAL>::timer_settime
+0x3e13c		external	<EXTERNAL>::shutdown
+0x3e140		external	<EXTERNAL>::epoll_wait
+0x3e144		external	<EXTERNAL>::sigemptyset
+0x3e148		external	<EXTERNAL>::readdir
+0x3e14c		external	<EXTERNAL>::listen
+0x3e150		external	<EXTERNAL>::pthread_join
+0x3e154		external	<EXTERNAL>::sprintf
+0x3e158		external	<EXTERNAL>::vsnprintf
+0x3e15c		external	<EXTERNAL>::pthread_cond_wait
+0x3e160		external	<EXTERNAL>::socket
+0x3e164		external	<EXTERNAL>::eventfd
+0x3e168		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x3e16c		external	<EXTERNAL>::sem_destroy
+0x3e170		external	<EXTERNAL>::pthread_attr_setdetachstate
+0x3e174		external	<EXTERNAL>::strncmp
+0x3e178		external	<EXTERNAL>::pthread_cond_signal
+0x3e17c		external	<EXTERNAL>::recv
+0x3e180		external	<EXTERNAL>::close
+0x3e184		external	<EXTERNAL>::send
+0x3e188		external	<EXTERNAL>::closedir
+0x3e18c		external	<EXTERNAL>::tcgetattr

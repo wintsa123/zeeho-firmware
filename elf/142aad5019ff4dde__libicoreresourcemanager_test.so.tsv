@@ -1,0 +1,36 @@
+address	line	status	symbol
+0x10744	1	ok	_DT_INIT
+0x10770	8	ok	<EXTERNAL>::fusion_get_fusionee_path
+0x1077c	15	ok	<EXTERNAL>::memset
+0x10798	24	ok	<EXTERNAL>::dfb_pixelformat_name
+0x107a4	31	ok	ICoreResourceClient_test_Construct
+0x107b0	38	ok	<EXTERNAL>::direct_calloc
+0x107bc	45	ok	<EXTERNAL>::direct_messages_warn
+0x107d8	52	ok	<EXTERNAL>::direct_messages_info
+0x107e4	59	ok	<EXTERNAL>::__cxa_finalize
+0x107f0	66	ok	<EXTERNAL>::direct_free
+0x107fc	73	ok	ICoreResourceManager_test_dtor
+0x10808	80	ok	ICoreResourceManager_test_ctor
+0x10814	87	ok	FUN_00010814
+0x10838	94	ok	FUN_00010838
+0x10864	100	ok	FUN_00010864
+0x10898	106	ok	_FINI_0
+0x108d8	117	ok	_INIT_0
+0x109ac	123	ok	FUN_000109ac
+0x10d40	134	ok	ICoreResourceClient_test_Construct
+0x10e20	167	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x23008		external	<EXTERNAL>::fusion_get_fusionee_path
+0x2300c		external	<EXTERNAL>::memset
+0x23010		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x23014		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x23018		external	<EXTERNAL>::DirectUnregisterInterface
+0x2301c		external	<EXTERNAL>::dfb_pixelformat_name
+0x23020		external	<EXTERNAL>::direct_calloc
+0x23024		external	<EXTERNAL>::direct_messages_warn
+0x2302c		external	<EXTERNAL>::DirectRegisterInterface
+0x23034		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x23038		external	<EXTERNAL>::direct_messages_info
+0x2303c		external	<EXTERNAL>::__cxa_finalize
+0x23040		external	<EXTERNAL>::direct_free

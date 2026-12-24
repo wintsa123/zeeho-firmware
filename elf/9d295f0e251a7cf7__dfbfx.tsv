@@ -1,0 +1,53 @@
+address	line	status	symbol
+0x10794	1	ok	_DT_INIT
+0x107b4	8	ok	<EXTERNAL>::raise
+0x107c0	17	ok	<EXTERNAL>::strcasestr
+0x107cc	26	ok	<EXTERNAL>::strcmp
+0x107d8	35	ok	<EXTERNAL>::printf
+0x107e4	44	ok	<EXTERNAL>::__monstartup
+0x107f0	51	ok	<EXTERNAL>::strcasecmp
+0x107fc	60	ok	<EXTERNAL>::direct_messages_bug
+0x10808	67	ok	<EXTERNAL>::puts
+0x10814	76	ok	<EXTERNAL>::__libc_start_main
+0x10820	83	ok	<EXTERNAL>::strtoul
+0x1082c	92	ok	<EXTERNAL>::fprintf
+0x10848	101	ok	<EXTERNAL>::memset
+0x10854	110	ok	<EXTERNAL>::putchar
+0x10864	119	ok	<EXTERNAL>::fputc
+0x10870	128	ok	<EXTERNAL>::__gnu_mcount_nc
+0x1087c	135	ok	<EXTERNAL>::fputs
+0x10888	144	ok	<EXTERNAL>::abort
+0x10898	151	ok	FUN_00010898
+0x11100	576	ok	_INIT_1
+0x11110	582	ok	entry
+0x11158	594	ok	__gmon_start__
+0x11198	606	ok	FUN_00011198
+0x111bc	618	ok	FUN_000111bc
+0x111e0	624	ok	FUN_000111e0
+0x1120c	630	ok	_FINI_0
+0x11224	640	ok	_INIT_0
+0x11228	646	ok	FUN_00011228
+0x11278	678	ok	FUN_00011278
+0x11310	711	ok	FUN_00011310
+0x11368	732	ok	FUN_00011368
+0x11624	781	ok	FUN_00011624
+0x11680	798	ok	_DT_FINI
+0x23004		external	<EXTERNAL>::_mcleanup
+0x2300c		external	<EXTERNAL>::memset
+0x23010		external	<EXTERNAL>::direct_messages_bug
+0x23014		external	<EXTERNAL>::__cxa_atexit
+0x23018		external	<EXTERNAL>::strcasestr
+0x2301c		external	<EXTERNAL>::__monstartup
+0x23020		external	<EXTERNAL>::abort
+0x23024		external	<EXTERNAL>::__libc_start_main
+0x23028		external	<EXTERNAL>::strtoul
+0x2302c		external	<EXTERNAL>::fprintf
+0x23030		external	<EXTERNAL>::putchar
+0x23034		external	<EXTERNAL>::strcasecmp
+0x23038		external	<EXTERNAL>::strcmp
+0x2303c		external	<EXTERNAL>::puts
+0x23040		external	<EXTERNAL>::fputs
+0x23044		external	<EXTERNAL>::printf
+0x23048		external	<EXTERNAL>::fputc
+0x2304c		external	<EXTERNAL>::raise
+0x23050		external	<EXTERNAL>::__gnu_mcount_nc

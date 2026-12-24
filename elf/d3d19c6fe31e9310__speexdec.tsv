@@ -1,0 +1,144 @@
+address	line	status	symbol
+0x9080	1	ok	_init
+0x90a0	10	ok	<EXTERNAL>::fdopen
+0x90ac	19	ok	<EXTERNAL>::ogg_sync_clear
+0x90b8	26	ok	<EXTERNAL>::raise
+0x90c4	35	ok	<EXTERNAL>::speex_bits_destroy
+0x90d0	42	ok	<EXTERNAL>::strcmp
+0x90dc	51	ok	<EXTERNAL>::ogg_stream_clear
+0x90e8	58	ok	<EXTERNAL>::printf
+0x90f4	67	ok	<EXTERNAL>::fopen
+0x9100	76	ok	<EXTERNAL>::free
+0x910c	83	ok	<EXTERNAL>::speex_decoder_ctl
+0x9118	90	ok	<EXTERNAL>::speex_decode_int
+0x9124	97	ok	<EXTERNAL>::memcpy
+0x9130	106	ok	<EXTERNAL>::speex_std_stereo_request_handler
+0x913c	113	ok	<EXTERNAL>::memcmp
+0x9148	122	ok	<EXTERNAL>::speex_lib_get_mode
+0x9154	129	ok	<EXTERNAL>::speex_packet_to_header
+0x9160	136	ok	<EXTERNAL>::ogg_stream_packetout
+0x916c	143	ok	<EXTERNAL>::ogg_stream_pagein
+0x9178	150	ok	<EXTERNAL>::perror
+0x9184	157	ok	<EXTERNAL>::fwrite
+0x9190	166	ok	<EXTERNAL>::ioctl
+0x919c	175	ok	<EXTERNAL>::ogg_sync_buffer
+0x91a8	182	ok	<EXTERNAL>::fread
+0x91b4	191	ok	<EXTERNAL>::ogg_sync_wrote
+0x91c0	198	ok	<EXTERNAL>::puts
+0x91cc	207	ok	<EXTERNAL>::__libc_start_main
+0x91e4	214	ok	<EXTERNAL>::open
+0x91f0	223	ok	<EXTERNAL>::getopt_long
+0x91fc	230	ok	<EXTERNAL>::speex_decoder_destroy
+0x9208	237	ok	<EXTERNAL>::exit
+0x9214	244	ok	<EXTERNAL>::feof
+0x9220	253	ok	<EXTERNAL>::ogg_page_granulepos
+0x922c	260	ok	<EXTERNAL>::ogg_sync_pageout
+0x9238	267	ok	<EXTERNAL>::strlen
+0x9244	276	ok	<EXTERNAL>::speex_decode_stereo_int
+0x9250	283	ok	<EXTERNAL>::fprintf
+0x925c	292	ok	<EXTERNAL>::ogg_page_packets
+0x9268	299	ok	<EXTERNAL>::putchar
+0x9274	308	ok	<EXTERNAL>::speex_bits_remaining
+0x9280	315	ok	<EXTERNAL>::fgetc
+0x928c	324	ok	<EXTERNAL>::rand
+0x9298	333	ok	<EXTERNAL>::speex_lib_ctl
+0x92a4	340	ok	<EXTERNAL>::fclose
+0x92b0	349	ok	<EXTERNAL>::speex_bits_init
+0x92bc	356	ok	<EXTERNAL>::ogg_stream_init
+0x92c8	363	ok	<EXTERNAL>::ogg_stream_reset_serialno
+0x92d4	370	ok	<EXTERNAL>::fputc
+0x92e0	379	ok	<EXTERNAL>::ogg_page_serialno
+0x92ec	386	ok	<EXTERNAL>::atoi
+0x92f8	395	ok	<EXTERNAL>::speex_decoder_init
+0x9304	402	ok	<EXTERNAL>::atof
+0x9310	411	ok	<EXTERNAL>::ogg_sync_init
+0x931c	418	ok	<EXTERNAL>::fseek
+0x9328	427	ok	<EXTERNAL>::ogg_page_eos
+0x9334	434	ok	<EXTERNAL>::speex_bits_read_from
+0x9340	441	ok	<EXTERNAL>::abort
+0x934c	448	ok	<EXTERNAL>::close
+0x9358	457	ok	entry
+0x9394	465	ok	FUN_00009394
+0x93b8	472	ok	FUN_000093b8
+0x9430	478	ok	_FINI_0
+0x9458	489	ok	_INIT_0
+0x948c	495	ok	FUN_0000948c
+0x94b0	501	ok	FUN_000094b0
+0x97c0	562	ok	FUN_000097c0
+0x9a6c	640	ok	FUN_00009a6c
+0x9bec	679	ok	FUN_00009bec
+0x9c30	690	ok	FUN_00009c30
+0x9c74	701	ok	FUN_00009c74
+0xa128	820	ok	FUN_0000a128
+0xb624	1272	ok	FUN_0000b624
+0xb648	1278	ok	FUN_0000b648
+0xbc34	1383	ok	FUN_0000bc34
+0xbe14	1413	ok	FUN_0000be14
+0xbe68	1424	ok	FUN_0000be68
+0xbea8	1438	ok	FUN_0000bea8
+0xbee4	1452	ok	FUN_0000bee4
+0xc390	1687	ok	FUN_0000c390
+0xc7e0	1898	ok	FUN_0000c7e0
+0xc9cc	2095	ok	FUN_0000c9cc
+0xc9ec	2106	ok	FUN_0000c9ec
+0xca64	2123	ok	_fini
+0x16000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x16004		external	<EXTERNAL>::fdopen
+0x16008		external	<EXTERNAL>::ogg_sync_clear
+0x1600c		external	<EXTERNAL>::raise
+0x16010		external	<EXTERNAL>::speex_bits_destroy
+0x16014		external	<EXTERNAL>::strcmp
+0x16018		external	<EXTERNAL>::ogg_stream_clear
+0x16020		external	<EXTERNAL>::printf
+0x16024		external	<EXTERNAL>::fopen
+0x16028		external	<EXTERNAL>::free
+0x1602c		external	<EXTERNAL>::speex_decoder_ctl
+0x16030		external	<EXTERNAL>::speex_decode_int
+0x16034		external	<EXTERNAL>::memcpy
+0x16038		external	<EXTERNAL>::speex_std_stereo_request_handler
+0x1603c		external	<EXTERNAL>::memcmp
+0x16040		external	<EXTERNAL>::speex_lib_get_mode
+0x16044		external	<EXTERNAL>::speex_packet_to_header
+0x16048		external	<EXTERNAL>::ogg_stream_packetout
+0x1604c		external	<EXTERNAL>::ogg_stream_pagein
+0x16050		external	<EXTERNAL>::perror
+0x16054		external	<EXTERNAL>::fwrite
+0x16058		external	<EXTERNAL>::ioctl
+0x1605c		external	<EXTERNAL>::ogg_sync_buffer
+0x16060		external	<EXTERNAL>::fread
+0x16064		external	<EXTERNAL>::ogg_sync_wrote
+0x16068		external	<EXTERNAL>::puts
+0x1606c		external	<EXTERNAL>::__libc_start_main
+0x16070		external	<EXTERNAL>::__gmon_start__
+0x16074		external	<EXTERNAL>::open
+0x16078		external	<EXTERNAL>::getopt_long
+0x1607c		external	<EXTERNAL>::speex_decoder_destroy
+0x16080		external	<EXTERNAL>::exit
+0x16084		external	<EXTERNAL>::feof
+0x16088		external	<EXTERNAL>::ogg_page_granulepos
+0x1608c		external	<EXTERNAL>::ogg_sync_pageout
+0x16090		external	<EXTERNAL>::strlen
+0x16094		external	<EXTERNAL>::speex_decode_stereo_int
+0x16098		external	<EXTERNAL>::fprintf
+0x1609c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x160a0		external	<EXTERNAL>::ogg_page_packets
+0x160a4		external	<EXTERNAL>::putchar
+0x160a8		external	<EXTERNAL>::speex_bits_remaining
+0x160ac		external	<EXTERNAL>::fgetc
+0x160b0		external	<EXTERNAL>::rand
+0x160b4		external	<EXTERNAL>::speex_lib_ctl
+0x160b8		external	<EXTERNAL>::fclose
+0x160bc		external	<EXTERNAL>::speex_bits_init
+0x160c0		external	<EXTERNAL>::ogg_stream_init
+0x160c4		external	<EXTERNAL>::ogg_stream_reset_serialno
+0x160c8		external	<EXTERNAL>::fputc
+0x160d0		external	<EXTERNAL>::ogg_page_serialno
+0x160d4		external	<EXTERNAL>::atoi
+0x160d8		external	<EXTERNAL>::speex_decoder_init
+0x160dc		external	<EXTERNAL>::atof
+0x160e4		external	<EXTERNAL>::ogg_sync_init
+0x160e8		external	<EXTERNAL>::fseek
+0x160ec		external	<EXTERNAL>::ogg_page_eos
+0x160f0		external	<EXTERNAL>::speex_bits_read_from
+0x160f4		external	<EXTERNAL>::abort
+0x160f8		external	<EXTERNAL>::close

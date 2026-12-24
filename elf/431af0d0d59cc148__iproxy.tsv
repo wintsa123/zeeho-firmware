@@ -1,0 +1,122 @@
+address	line	status	symbol
+0x10d88	1	ok	_DT_INIT
+0x10da8	8	ok	<EXTERNAL>::strtol
+0x10db4	17	ok	<EXTERNAL>::setsockopt
+0x10dc0	26	ok	<EXTERNAL>::printf
+0x10dcc	35	ok	<EXTERNAL>::getifaddrs
+0x10dd8	42	ok	<EXTERNAL>::free
+0x10de4	49	ok	<EXTERNAL>::gai_strerror
+0x10df0	58	ok	<EXTERNAL>::pthread_detach
+0x10dfc	67	ok	<EXTERNAL>::memcpy
+0x10e08	76	ok	<EXTERNAL>::signal
+0x10e14	85	ok	<EXTERNAL>::memcmp
+0x10e20	94	ok	<EXTERNAL>::select
+0x10e2c	103	ok	<EXTERNAL>::freeifaddrs
+0x10e38	110	ok	<EXTERNAL>::usbmuxd_connect
+0x10e44	117	ok	<EXTERNAL>::strdup
+0x10e50	126	ok	<EXTERNAL>::usbmuxd_get_device
+0x10e5c	133	ok	<EXTERNAL>::unlink
+0x10e68	142	ok	<EXTERNAL>::perror
+0x10e74	149	ok	<EXTERNAL>::__xstat
+0x10e80	158	ok	<EXTERNAL>::accept
+0x10e90	167	ok	<EXTERNAL>::fwrite
+0x10e9c	176	ok	<EXTERNAL>::getsockopt
+0x10ea8	185	ok	<EXTERNAL>::pthread_create
+0x10eb4	195	ok	<EXTERNAL>::puts
+0x10ec0	204	ok	<EXTERNAL>::malloc
+0x10ecc	213	ok	<EXTERNAL>::__libc_start_main
+0x10ed8	220	ok	<EXTERNAL>::strerror
+0x10ef0	229	ok	<EXTERNAL>::getopt_long
+0x10efc	236	ok	<EXTERNAL>::strchr
+0x10f08	245	ok	<EXTERNAL>::fprintf
+0x10f14	254	ok	<EXTERNAL>::__errno_location
+0x10f20	263	ok	<EXTERNAL>::bind
+0x10f2c	272	ok	<EXTERNAL>::fcntl
+0x10f38	281	ok	<EXTERNAL>::strncpy
+0x10f44	290	ok	<EXTERNAL>::libusbmuxd_set_debug_level
+0x10f50	297	ok	<EXTERNAL>::usbmuxd_get_device_list
+0x10f6c	304	ok	<EXTERNAL>::strrchr
+0x10f78	313	ok	<EXTERNAL>::listen
+0x10f84	322	ok	<EXTERNAL>::sprintf
+0x10f90	331	ok	<EXTERNAL>::freeaddrinfo
+0x10f9c	338	ok	<EXTERNAL>::getaddrinfo
+0x10fa8	347	ok	<EXTERNAL>::inet_ntop
+0x10fb4	356	ok	<EXTERNAL>::socket
+0x10fc0	365	ok	<EXTERNAL>::abort
+0x10fcc	372	ok	<EXTERNAL>::recv
+0x10fd8	381	ok	<EXTERNAL>::close
+0x10fdc	390	ok	<EXTERNAL>::close
+0x10ff8	399	ok	<EXTERNAL>::connect
+0x11004	408	ok	FUN_00011004
+0x11694	717	ok	entry
+0x116c4	728	ok	FUN_000116c4
+0x116e8	735	ok	FUN_000116e8
+0x1170c	741	ok	FUN_0001170c
+0x11738	747	ok	_FINI_0
+0x11750	757	ok	_INIT_0
+0x11754	763	ok	FUN_00011754
+0x11af8	976	ok	FUN_00011af8
+0x11b58	1005	ok	FUN_00011b58
+0x11bc0	1052	ok	FUN_00011bc0
+0x11bf8	1080	ok	FUN_00011bf8
+0x11ebc	1116	ok	FUN_00011ebc
+0x12028	1194	ok	FUN_00012028
+0x12350	1362	ok	FUN_00012350
+0x125b4	1482	ok	FUN_000125b4
+0x127a0	1568	ok	FUN_000127a0
+0x127bc	1579	ok	<EXTERNAL>::close
+0x127c0	1588	ok	FUN_000127c0
+0x12840	1614	ok	FUN_00012840
+0x12854	1621	ok	FUN_00012854
+0x12868	1628	ok	FUN_00012868
+0x12894	1641	ok	FUN_00012894
+0x128d8	1658	ok	_DT_FINI
+0x25004		external	<EXTERNAL>::__gmon_start__
+0x2500c		external	<EXTERNAL>::pthread_create
+0x25010		external	<EXTERNAL>::malloc
+0x25014		external	<EXTERNAL>::accept
+0x25018		external	<EXTERNAL>::__errno_location
+0x2501c		external	<EXTERNAL>::libusbmuxd_set_debug_level
+0x25020		external	<EXTERNAL>::send
+0x25024		external	<EXTERNAL>::connect
+0x25028		external	<EXTERNAL>::printf
+0x2502c		external	<EXTERNAL>::free
+0x25030		external	<EXTERNAL>::usbmuxd_connect
+0x25034		external	<EXTERNAL>::setsockopt
+0x25038		external	<EXTERNAL>::bind
+0x2503c		external	<EXTERNAL>::freeaddrinfo
+0x25040		external	<EXTERNAL>::__libc_start_main
+0x25044		external	<EXTERNAL>::strdup
+0x25048		external	<EXTERNAL>::perror
+0x2504c		external	<EXTERNAL>::strchr
+0x25050		external	<EXTERNAL>::strrchr
+0x25054		external	<EXTERNAL>::inet_ntop
+0x25058		external	<EXTERNAL>::getifaddrs
+0x2505c		external	<EXTERNAL>::fprintf
+0x25060		external	<EXTERNAL>::pthread_detach
+0x25064		external	<EXTERNAL>::select
+0x25068		external	<EXTERNAL>::usbmuxd_get_device
+0x2506c		external	<EXTERNAL>::fcntl
+0x25070		external	<EXTERNAL>::abort
+0x25074		external	<EXTERNAL>::close
+0x25078		external	<EXTERNAL>::getsockopt
+0x2507c		external	<EXTERNAL>::getopt_long
+0x25080		external	<EXTERNAL>::strerror
+0x25084		external	<EXTERNAL>::socket
+0x25088		external	<EXTERNAL>::recv
+0x2508c		external	<EXTERNAL>::__xstat
+0x25090		external	<EXTERNAL>::shutdown
+0x25094		external	<EXTERNAL>::getaddrinfo
+0x25098		external	<EXTERNAL>::memcpy
+0x2509c		external	<EXTERNAL>::strncpy
+0x250a0		external	<EXTERNAL>::signal
+0x250a4		external	<EXTERNAL>::unlink
+0x250a8		external	<EXTERNAL>::memcmp
+0x250ac		external	<EXTERNAL>::sprintf
+0x250b0		external	<EXTERNAL>::strtol
+0x250b4		external	<EXTERNAL>::listen
+0x250b8		external	<EXTERNAL>::gai_strerror
+0x250bc		external	<EXTERNAL>::freeifaddrs
+0x250c0		external	<EXTERNAL>::usbmuxd_get_device_list
+0x250c4		external	<EXTERNAL>::puts
+0x250c8		external	<EXTERNAL>::fwrite

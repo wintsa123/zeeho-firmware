@@ -1,0 +1,309 @@
+address	line	status	symbol
+0x12ff4	1	ok	_DT_INIT
+0x13014	8	ok	<EXTERNAL>::pthread_mutex_unlock
+0x13020	17	ok	fusion_reactor_set_lock
+0x1303c	24	ok	<EXTERNAL>::direct_realloc
+0x13048	31	ok	fusion_call_init
+0x13054	38	ok	<EXTERNAL>::raise
+0x13060	47	ok	<EXTERNAL>::pthread_cond_broadcast
+0x1306c	56	ok	fusion_reactor_attach_channel
+0x13078	63	ok	<EXTERNAL>::direct_mutex_init
+0x13084	70	ok	<EXTERNAL>::strcmp
+0x13090	79	ok	<EXTERNAL>::__cxa_finalize
+0x1309c	86	ok	fusion_skirmish_init
+0x130a0	93	ok	fusion_skirmish_init
+0x130ac	100	ok	<EXTERNAL>::direct_strdup
+0x130b8	107	ok	fusion_shm_pool_destroy
+0x130c4	114	ok	fusion_reactor_new
+0x130d0	121	ok	<EXTERNAL>::pthread_mutex_destroy
+0x130dc	130	ok	fusion_vector_add
+0x130e8	137	ok	fusion_shcalloc
+0x130f4	144	ok	fusion_reactor_free
+0x13100	151	ok	<EXTERNAL>::memmove
+0x1311c	160	ok	<EXTERNAL>::direct_thread_create
+0x13128	167	ok	fusion_skirmish_destroy
+0x13144	174	ok	<EXTERNAL>::pthread_mutex_lock
+0x13150	183	ok	<EXTERNAL>::memcpy
+0x1315c	192	ok	_fusion_event_dispatcher_process
+0x1316c	199	ok	<EXTERNAL>::direct_free
+0x13178	206	ok	_fusion_event_dispatcher_process_reactor_free
+0x13184	213	ok	fusion_object_set_property
+0x131a0	220	ok	<EXTERNAL>::pthread_cond_init
+0x131ac	229	ok	<EXTERNAL>::direct_messages_unimplemented
+0x131b8	236	ok	fusion_reactor_dispatch_channel
+0x131c4	243	ok	fusion_hash_insert
+0x131e0	250	ok	<EXTERNAL>::pthread_cond_destroy
+0x131ec	259	ok	<EXTERNAL>::direct_messages_error
+0x131f8	266	ok	<EXTERNAL>::direct_initialize
+0x13204	273	ok	<EXTERNAL>::direct_mutex_unlock
+0x13210	280	ok	fusion_skirmish_init2
+0x1321c	287	ok	<EXTERNAL>::direct_messages_bug
+0x13228	294	ok	fusion_ref_init
+0x13234	301	ok	fusion_hash_replace
+0x13240	308	ok	<EXTERNAL>::strcpy
+0x1324c	317	ok	<EXTERNAL>::gettimeofday
+0x13258	326	ok	fusion_skirmish_prevail
+0x13264	333	ok	<EXTERNAL>::direct_shutdown
+0x13270	340	ok	<EXTERNAL>::direct_thread_self
+0x1327c	347	ok	fusion_vector_destroy
+0x13298	354	ok	fusion_call_destroy
+0x132a4	361	ok	fusion_ref_add_permissions
+0x132b0	368	ok	fusion_hash_should_resize
+0x132bc	375	ok	fusion_shstrdup
+0x132c8	382	ok	<EXTERNAL>::direct_sscanf
+0x132e0	389	ok	fusion_sync
+0x132ec	396	ok	fusion_shmalloc
+0x132f8	403	ok	fusion_ref_down
+0x13304	410	ok	<EXTERNAL>::strtoul
+0x13310	419	ok	<EXTERNAL>::strlen
+0x1331c	428	ok	fusion_ref_unlock
+0x1332c	435	ok	fusion_shfree
+0x13338	442	ok	<EXTERNAL>::direct_malloc
+0x13344	449	ok	__Fusion_call_deinit
+0x13350	456	ok	<EXTERNAL>::__errno_location
+0x1335c	465	ok	<EXTERNAL>::direct_gettid
+0x13368	472	ok	<EXTERNAL>::snprintf
+0x13374	481	ok	fusion_hash_remove
+0x13380	488	ok	fusion_hash_size
+0x1338c	495	ok	fusion_shm_pool_create
+0x133a8	502	ok	fusion_skirmish_add_permissions
+0x133b4	509	ok	fusion_hash_create
+0x133c0	516	ok	fusion_ref_catch
+0x133cc	523	ok	<EXTERNAL>::pthread_cond_timedwait
+0x133dc	532	ok	fusion_ref_up
+0x133e8	539	ok	fusion_call_execute
+0x133f4	546	ok	fusion_ref_destroy
+0x13400	553	ok	fusion_hash_set_autofree
+0x1340c	560	ok	fusion_vector_init
+0x13418	567	ok	<EXTERNAL>::direct_mutex_trylock
+0x13424	574	ok	<EXTERNAL>::direct_recursive_mutex_init
+0x13430	581	ok	fusion_ref_zero_trylock
+0x1343c	588	ok	<EXTERNAL>::direct_mutex_lock
+0x13448	595	ok	_fusion_event_dispatcher_process_reactions
+0x13454	602	ok	<EXTERNAL>::direct_calloc
+0x13460	609	ok	<EXTERNAL>::pthread_cond_wait
+0x13470	618	ok	<EXTERNAL>::errno2result
+0x1347c	625	ok	fusion_hash_iterate
+0x13488	632	ok	fusion_ref_stat
+0x13494	639	ok	<EXTERNAL>::direct_util_recursive_pthread_mutex_init
+0x134a0	646	ok	fusion_ref_watch
+0x134b0	653	ok	fusion_hash_lookup
+0x134bc	660	ok	<EXTERNAL>::direct_messages_warn
+0x134c8	667	ok	<EXTERNAL>::direct_messages_derror
+0x134e4	674	ok	<EXTERNAL>::strncmp
+0x134f0	683	ok	<EXTERNAL>::pthread_cond_signal
+0x134fc	692	ok	<EXTERNAL>::direct_mutex_deinit
+0x13508	699	ok	__Fusion_conf_init
+0x13514	706	ok	fusion_hash_destroy
+0x13524	713	ok	fusion_hash_resize
+0x13530	720	ok	fusion_skirmish_dismiss
+0x13540	727	ok	__Fusion_deinit_all
+0x13550	734	ok	__Fusion_init_all
+0x13560	741	ok	FUN_00013560
+0x13584	748	ok	FUN_00013584
+0x135b0	754	ok	FUN_000135b0
+0x135e4	760	ok	_FINI_0
+0x13624	771	ok	_INIT_0
+0x13628	777	ok	fusion_arena_enter
+0x138f0	927	ok	fusion_arena_add_shared_field
+0x1396c	950	ok	fusion_arena_get_shared_field
+0x139b8	972	ok	fusion_arena_exit
+0x13aa8	1033	ok	fusion_call_init
+0x13abc	1045	ok	fusion_call_init3
+0x13ad0	1057	ok	fusion_call_init_from
+0x13af0	1071	ok	fusion_call_set_name
+0x13af4	1077	ok	fusion_call_execute
+0x13b98	1134	ok	fusion_call_execute2
+0x13c3c	1192	ok	fusion_call_execute3
+0x13cf8	1254	ok	fusion_call_return
+0x13d04	1260	ok	fusion_call_get_owner
+0x13d0c	1267	ok	fusion_call_destroy
+0x13d18	1275	ok	fusion_call_add_permissions
+0x13d1c	1281	ok	fusion_call_set_quota
+0x13d20	1287	ok	__Fusion_call_init
+0x13d24	1293	ok	__Fusion_call_deinit
+0x13d28	1299	ok	FUN_00013d28
+0x14058	1507	ok	_fusion_event_dispatcher_process
+0x14268	1666	ok	_fusion_event_dispatcher_process_reactions
+0x143cc	1802	ok	_fusion_event_dispatcher_process_reactor_free
+0x1451c	1932	ok	fusion_enter
+0x14694	1998	ok	fusion_world_activate
+0x14698	2004	ok	fusion_dispatch_cleanup_add
+0x146a4	2011	ok	fusion_dispatch_cleanup_remove
+0x146a8	2017	ok	fusion_stop_dispatcher
+0x146ac	2023	ok	fusion_exit
+0x14774	2078	ok	fusion_world_set_fork_action
+0x14778	2084	ok	fusion_world_get_fork_action
+0x14780	2090	ok	fusion_world_set_fork_callback
+0x14784	2096	ok	fusion_world_set_leave_callback
+0x14788	2102	ok	fusion_world_index
+0x1478c	2108	ok	fusion_master
+0x14790	2114	ok	fusion_kill
+0x1479c	2121	ok	fusion_id
+0x147a0	2127	ok	fusion_is_multi
+0x147a4	2133	ok	fusion_dispatcher_tid
+0x147a8	2139	ok	fusion_sync
+0x147ac	2145	ok	fusion_is_shared
+0x147b0	2151	ok	fusion_get_tmpfs
+0x147bc	2157	ok	fusion_get_fusionee_path
+0x14814	2170	ok	fusion_get_fusionee_pid
+0x1486c	2183	ok	fusion_world_set_root
+0x14888	2198	ok	fusion_world_get_root
+0x14890	2204	ok	fusion_skirmish_init
+0x148e4	2230	ok	fusion_skirmish_init2
+0x148e8	2237	ok	fusion_skirmish_prevail
+0x1490c	2253	ok	fusion_skirmish_swoop
+0x14930	2269	ok	fusion_skirmish_lock_count
+0x14960	2288	ok	fusion_skirmish_dismiss
+0x14980	2306	ok	fusion_skirmish_destroy
+0x149d4	2334	ok	fusion_skirmish_wait
+0x14a68	2367	ok	fusion_skirmish_notify
+0x14a88	2382	ok	fusion_skirmish_add_permissions
+0x14aa0	2388	ok	FUN_00014aa0
+0x14c40	2457	ok	fusion_object_pool_create
+0x14d18	2495	ok	fusion_object_pool_destroy
+0x14e74	2575	ok	fusion_object_pool_enum
+0x14ec4	2595	ok	fusion_object_create
+0x14fe8	2663	ok	fusion_object_get
+0x15040	2682	ok	fusion_object_set_lock
+0x15048	2689	ok	fusion_object_activate
+0x15054	2696	ok	fusion_object_destroy
+0x150f4	2736	ok	fusion_object_set_property
+0x151a0	2766	ok	fusion_object_set_int_property
+0x15210	2789	ok	fusion_object_set_string_property
+0x1527c	2808	ok	fusion_object_get_property
+0x15288	2818	ok	fusion_object_remove_property
+0x152b4	2834	ok	fusion_object_add_access
+0x1531c	2853	ok	fusion_object_has_access
+0x1537c	2889	ok	fusion_object_catch
+0x153d4	2910	ok	fusion_property_init
+0x15400	2928	ok	fusion_property_lease
+0x15450	2956	ok	fusion_property_purchase
+0x154c8	2988	ok	fusion_property_cede
+0x154fc	3007	ok	fusion_property_holdup
+0x15500	3013	ok	fusion_property_destroy
+0x1552c	3030	ok	fusion_reactor_new
+0x15554	3045	ok	fusion_reactor_set_lock
+0x15560	3051	ok	fusion_reactor_set_lock_only
+0x1556c	3057	ok	fusion_reactor_detach
+0x155a4	3084	ok	fusion_reactor_attach_global
+0x155e4	3111	ok	fusion_reactor_detach_global
+0x15624	3141	ok	fusion_reactor_attach_channel
+0x15660	3169	ok	fusion_reactor_attach
+0x15678	3177	ok	fusion_reactor_dispatch_channel
+0x157b0	3259	ok	fusion_reactor_set_dispatch_callback
+0x15808	3273	ok	fusion_reactor_set_name
+0x15860	3286	ok	fusion_reactor_add_permissions
+0x15864	3292	ok	fusion_reactor_dispatch
+0x15880	3300	ok	fusion_reactor_direct
+0x15884	3306	ok	fusion_reactor_destroy
+0x15890	3313	ok	fusion_reactor_free
+0x158c0	3330	ok	fusion_ref_init
+0x158f0	3348	ok	fusion_ref_set_name
+0x158f4	3354	ok	fusion_ref_up
+0x15940	3374	ok	fusion_ref_down
+0x15a20	3433	ok	fusion_ref_catch
+0x15a6c	3446	ok	fusion_ref_throw
+0x15ab8	3459	ok	fusion_ref_stat
+0x15ad0	3469	ok	fusion_ref_zero_lock
+0x15b48	3502	ok	fusion_ref_zero_trylock
+0x15bac	3528	ok	fusion_ref_unlock
+0x15bf8	3556	ok	fusion_ref_watch
+0x15c68	3581	ok	fusion_ref_inherit
+0x15cc8	3592	ok	fusion_ref_destroy
+0x15d1c	3620	ok	fusion_ref_add_permissions
+0x15d20	3626	ok	__Fusion_conf_init
+0x15d50	3639	ok	__Fusion_conf_deinit
+0x15d54	3645	ok	fusion_config_set
+0x160d8	3820	ok	FUN_000160d8
+0x16154	3860	ok	fusion_hash_create_local
+0x161c4	3892	ok	fusion_hash_create
+0x16250	3925	ok	fusion_hash_destroy
+0x162b0	3968	ok	fusion_hash_set_autofree
+0x162bc	3976	ok	fusion_hash_lookup
+0x16344	4025	ok	fusion_hash_replace
+0x164a4	4129	ok	fusion_hash_remove
+0x16548	4189	ok	fusion_hash_iterate
+0x16588	4218	ok	fusion_hash_size
+0x1658c	4224	ok	fusion_hash_should_resize
+0x165c0	4257	ok	fusion_hash_resize
+0x1670c	4367	ok	fusion_hash_insert
+0x16850	4451	ok	fusion_dbg_print_memleaks
+0x16854	4457	ok	fusion_shmalloc
+0x168a8	4470	ok	fusion_shcalloc
+0x16904	4483	ok	fusion_shrealloc
+0x16960	4496	ok	fusion_shfree
+0x169b8	4509	ok	fusion_shstrdup
+0x16a10	4522	ok	fusion_vector_init
+0x16a1c	4532	ok	fusion_vector_destroy
+0x16a40	4548	ok	fusion_vector_add
+0x16b10	4604	ok	fusion_vector_insert
+0x16c00	4663	ok	fusion_vector_move
+0x16c50	4688	ok	fusion_vector_remove
+0x16c74	4698	ok	fusion_vector_remove_last
+0x16c80	4705	ok	fusion_shm_pool_create
+0x16cc0	4722	ok	fusion_shm_pool_destroy
+0x16ccc	4729	ok	fusion_shm_pool_attach
+0x16cd8	4736	ok	fusion_shm_pool_detach
+0x16ce4	4743	ok	fusion_shm_pool_allocate
+0x16d0c	4763	ok	fusion_shm_pool_reallocate
+0x16d2c	4778	ok	fusion_shm_pool_deallocate
+0x16d38	4785	ok	fusion_shm_enum_pools
+0x16d40	4791	ok	FUN_00016d40
+0x16f9c	4817	ok	FUN_00016f9c
+0x16fc4	4828	ok	_DT_FINI
+0x2a000		external	<EXTERNAL>::pthread_mutex_unlock
+0x2a004		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2a008		external	<EXTERNAL>::calloc
+0x2a00c		external	<EXTERNAL>::direct_realloc
+0x2a010		external	<EXTERNAL>::raise
+0x2a014		external	<EXTERNAL>::pthread_cond_broadcast
+0x2a018		external	<EXTERNAL>::direct_mutex_init
+0x2a01c		external	<EXTERNAL>::strcmp
+0x2a020		external	<EXTERNAL>::__cxa_finalize
+0x2a024		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2a028		external	<EXTERNAL>::direct_strdup
+0x2a02c		external	<EXTERNAL>::pthread_mutex_destroy
+0x2a030		external	<EXTERNAL>::memmove
+0x2a034		external	<EXTERNAL>::free
+0x2a038		external	<EXTERNAL>::direct_thread_create
+0x2a03c		external	<EXTERNAL>::pthread_mutex_lock
+0x2a040		external	<EXTERNAL>::memcpy
+0x2a044		external	<EXTERNAL>::direct_free
+0x2a048		external	<EXTERNAL>::strdup
+0x2a04c		external	<EXTERNAL>::pthread_cond_init
+0x2a050		external	<EXTERNAL>::direct_messages_unimplemented
+0x2a054		external	<EXTERNAL>::realloc
+0x2a058		external	<EXTERNAL>::pthread_cond_destroy
+0x2a05c		external	<EXTERNAL>::direct_messages_error
+0x2a060		external	<EXTERNAL>::direct_initialize
+0x2a064		external	<EXTERNAL>::direct_mutex_unlock
+0x2a068		external	<EXTERNAL>::direct_messages_bug
+0x2a06c		external	<EXTERNAL>::strcpy
+0x2a070		external	<EXTERNAL>::gettimeofday
+0x2a078		external	<EXTERNAL>::direct_shutdown
+0x2a07c		external	<EXTERNAL>::direct_thread_self
+0x2a080		external	<EXTERNAL>::malloc
+0x2a084		external	<EXTERNAL>::direct_sscanf
+0x2a088		external	<EXTERNAL>::__gmon_start__
+0x2a08c		external	<EXTERNAL>::strtoul
+0x2a090		external	<EXTERNAL>::strlen
+0x2a094		external	<EXTERNAL>::direct_malloc
+0x2a098		external	<EXTERNAL>::__errno_location
+0x2a09c		external	<EXTERNAL>::direct_gettid
+0x2a0a0		external	<EXTERNAL>::snprintf
+0x2a0a4		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x2a0ac		external	<EXTERNAL>::pthread_cond_timedwait
+0x2a0b0		external	<EXTERNAL>::direct_mutex_trylock
+0x2a0b4		external	<EXTERNAL>::direct_recursive_mutex_init
+0x2a0b8		external	<EXTERNAL>::direct_mutex_lock
+0x2a0bc		external	<EXTERNAL>::direct_calloc
+0x2a0c0		external	<EXTERNAL>::pthread_cond_wait
+0x2a0c4		external	<EXTERNAL>::errno2result
+0x2a0c8		external	<EXTERNAL>::direct_util_recursive_pthread_mutex_init
+0x2a0cc		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2a0d0		external	<EXTERNAL>::direct_messages_warn
+0x2a0d4		external	<EXTERNAL>::direct_messages_derror
+0x2a0d8		external	<EXTERNAL>::strncmp
+0x2a0dc		external	<EXTERNAL>::pthread_cond_signal
+0x2a0e0		external	<EXTERNAL>::direct_mutex_deinit

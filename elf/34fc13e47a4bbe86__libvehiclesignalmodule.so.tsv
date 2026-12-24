@@ -1,0 +1,1415 @@
+address	line	status	symbol
+0x2a8d4	1	ok	_DT_INIT
+0x2a8f4	8	ok	<EXTERNAL>::QByteArray::append
+0x2a900	15	ok	<EXTERNAL>::std::__cxx11::ostringstream::ostringstream
+0x2a90c	22	ok	<EXTERNAL>::CfcpControl::getInstance
+0x2a918	29	ok	<EXTERNAL>::QMetaType::unregisterConverterFunction
+0x2a924	36	ok	Aws::Transfer::TransferHandle::TransferHandle
+0x2a930	45	ok	<EXTERNAL>::fopen64
+0x2a93c	54	ok	Aws::S3::Model::CompletedPart::CompletedPart
+0x2a948	62	ok	QByteArray::~QByteArray
+0x2a964	69	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x2a970	76	ok	Aws::Transfer::TransferHandle::SetContext
+0x2a97c	83	ok	<EXTERNAL>::std::__cxx11::string::resize
+0x2a988	90	ok	Aws::Transfer::TransferManager::UploadFile
+0x2a994	100	ok	<EXTERNAL>::__isoc99_sscanf
+0x2a9a0	107	ok	logctrl::find_remote_server_index
+0x2a9ac	114	ok	VehicleSignalModule::disconnectSlots
+0x2a9b8	121	ok	<EXTERNAL>::fprintf
+0x2a9c4	130	ok	<EXTERNAL>::QObject::connectImpl
+0x2a9d0	137	ok	Aws::Delete<std::streambuf>
+0x2a9dc	144	ok	<EXTERNAL>::__cxa_guard_abort
+0x2a9e8	151	ok	<EXTERNAL>::WifiControl::getInstance
+0x2a9f4	158	ok	std::function<std::iostream*()>::function
+0x2aa00	165	ok	VehicleSignalPlugin::VehicleSignalPlugin
+0x2aa0c	172	ok	QDebug::operator<<
+0x2aa18	179	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Reuse_or_alloc_node::operator()
+0x2aa24	191	ok	Aws::Transfer::TransferHandle::HasFailedParts
+0x2aa30	198	ok	Aws::Transfer::TransferHandle::AddMetadataEntry
+0x2aa3c	205	ok	Aws::Utils::Outcome<Aws::S3::Model::CreateMultipartUploadResult,Aws::S3::S3Error>::~Outcome
+0x2aa48	214	ok	QMetaTypeId<std::vector<int,std::allocator<int>>>::qt_metatype_id
+0x2aa54	221	ok	VehicleSignalModule::updateEngineOil
+0x2aa60	228	ok	<EXTERNAL>::QTextStream::operator<<
+0x2aa6c	235	ok	<EXTERNAL>::Aws::FileSystem::DirectoryTree::TraverseDepthFirst
+0x2aa78	242	ok	VehicleSignalModule::parseVehicleConfig
+0x2aa94	249	ok	Aws::Client::AsyncCallerContext::~AsyncCallerContext
+0x2aaa0	256	ok	logctrl::uploadProgerss
+0x2aaac	263	ok	<EXTERNAL>::Aws::S3::S3Client::S3Client
+0x2aab8	270	ok	std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::UploadPartRequest_const&,Aws::Utils::Outcome<Aws::S3::Model::UploadPartResult,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>::function
+0x2aac4	279	ok	Aws::Transfer::TransferHandle::AddQueuedPart
+0x2aad0	286	ok	AlibabaCloud::OSS::ClientConfiguration::~ClientConfiguration
+0x2aadc	294	ok	<EXTERNAL>::AlibabaCloud::OSS::ShutdownSdk
+0x2aaec	301	ok	Aws::Transfer::TransferHandle::ShouldContinue
+0x2aaf8	308	ok	<EXTERNAL>::std::__cxx11::stringstream::~stringstream
+0x2ab08	315	ok	QBasicAtomicOps<4>::deref<int>
+0x2ab28	324	ok	QDebug::maybeSpace
+0x2ab34	331	ok	VehicleSignalModuleImpl::~VehicleSignalModuleImpl
+0x2ab44	338	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x2ab50	345	ok	std::__shared_ptr<std::iostream,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+0x2ab5c	354	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x2ab68	361	ok	std::function<void(Aws::Http::HttpRequest_const&)>::function
+0x2ab74	368	ok	std::__cxx11::string::_M_construct<char_const*>
+0x2ab80	375	ok	AlibabaCloud::OSS::Outcome<AlibabaCloud::OSS::OssError,AlibabaCloud::OSS::PutObjectResult>::~Outcome
+0x2ab8c	384	ok	Aws::Transfer::TransferManager::DownloadFile
+0x2ab98	393	ok	QSharedPointer<QStringList>::QSharedPointer
+0x2aba4	401	ok	QtPrivate::ValueTypeIsMetaType<std::vector<int,std::allocator<int>>,true>::registerConverter
+0x2abc0	409	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_Rb_tree
+0x2abcc	420	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Alloc_node>
+0x2abd8	436	ok	std::function<void(Aws::Http::HttpRequest_const*,long_long)>::function
+0x2abe4	443	ok	Aws::Transfer::TransferHandle::Restart
+0x2abf0	450	ok	<EXTERNAL>::AlibabaCloud::OSS::ClientConfiguration::ClientConfiguration
+0x2abfc	458	ok	<EXTERNAL>::Aws::Utils::Xml::XmlDocument::XmlDocument
+0x2ac08	465	ok	logctrl::logctrl
+0x2ac14	472	ok	logctrl::sendProgress
+0x2ac20	479	ok	<EXTERNAL>::std::istream::seekg
+0x2ac2c	486	ok	<EXTERNAL>::Aws::Utils::Json::JsonValue::~JsonValue
+0x2ac38	493	ok	libgcc_s.so.1::__aeabi_uldivmod
+0x2ac44	500	ok	QString::QString
+0x2ac50	507	ok	Aws::Transfer::TransferManager::SubmitUpload
+0x2ac5c	514	ok	AlibabaCloud::OSS::OssObjectResult::~OssObjectResult
+0x2ac68	521	ok	Aws::Transfer::TransferHandle::GetId[abi:cxx11]
+0x2ac74	528	ok	<EXTERNAL>::fclose
+0x2ac80	537	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x2ac8c	544	ok	<EXTERNAL>::std::fstream::fstream
+0x2aca8	551	ok	Aws::Transfer::TransferManager::RetryUpload
+0x2acb4	558	ok	Aws::Utils::ExclusiveOwnershipResourceManager<unsigned_char*>::Release
+0x2acc0	567	ok	Aws::SDKOptions::~SDKOptions
+0x2accc	574	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::erase
+0x2acd8	585	ok	<EXTERNAL>::std::ostream::tellp
+0x2ace4	592	ok	Aws::S3::Model::PutObjectRequest::PutObjectRequest
+0x2acf0	600	ok	std::unique_lock<std::mutex>::~unique_lock
+0x2acfc	607	ok	<EXTERNAL>::std::__cxx11::stringbuf::str
+0x2ad08	614	ok	<EXTERNAL>::spappframework::ModuleManager::self
+0x2ad14	621	ok	Aws::Transfer::TransferHandle::Cancel
+0x2ad20	628	ok	std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::clear
+0x2ad2c	639	ok	<EXTERNAL>::QString::toUpper
+0x2ad38	646	ok	VehicleSignalModule::updateIntVectorVehiclePropValue
+0x2ad44	653	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x2ad50	660	ok	<EXTERNAL>::QString::toUtf8_helper
+0x2ad5c	667	ok	std::map<int,std::shared_ptr<Aws::Transfer::PartState>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::operator[]
+0x2ad68	676	ok	<EXTERNAL>::std::istream::seekg
+0x2ad74	683	ok	Aws::Transfer::TransferHandle::HasPendingParts
+0x2ad80	690	ok	<EXTERNAL>::aiot_sysdep_set_portfile
+0x2ad8c	697	ok	Aws::Transfer::TransferManagerConfiguration::~TransferManagerConfiguration
+0x2ad98	706	ok	Aws::Delete<Aws::FileSystem::Directory>
+0x2ada4	713	ok	Aws::Transfer::TransferManager::HandleGetObjectResponse
+0x2adb0	723	ok	Aws::Transfer::TransferHandle::GetFailedParts
+0x2adbc	730	ok	QtPrivate::RefCount::deref
+0x2add8	737	ok	Aws::S3::Model::HeadObjectResult::~HeadObjectResult
+0x2ade4	744	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count
+0x2ae00	753	ok	std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::_M_rehash
+0x2ae0c	762	ok	<EXTERNAL>::std::iostream::~iostream
+0x2ae18	769	ok	<EXTERNAL>::Aws::Utils::Logging::GetLogSystem
+0x2ae24	776	ok	Aws::S3::Model::ListObjectsV2Request::ListObjectsV2Request
+0x2ae40	785	ok	AlibabaCloud::OSS::ServiceRequest::~ServiceRequest
+0x2ae4c	792	ok	Aws::S3::Model::CompletedPart::operator=
+0x2ae58	799	ok	<EXTERNAL>::Aws::S3::Model::HeadObjectRequest::HeadObjectRequest
+0x2ae64	806	ok	VehicleSignalPlugin::~VehicleSignalPlugin
+0x2ae70	813	ok	std::_Rb_tree_header::_Rb_tree_header
+0x2ae7c	820	ok	std::__shared_ptr<Aws::Transfer::TransferManager,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<Aws::Transfer::TransferManager,void>
+0x2ae88	828	ok	<EXTERNAL>::std::ostream::operator<<
+0x2ae94	835	ok	<EXTERNAL>::std::ostream::operator<<
+0x2aea0	842	ok	<EXTERNAL>::operator.new
+0x2aeac	851	ok	<EXTERNAL>::AlibabaCloud::OSS::ServiceRequest::setTransferProgress
+0x2aeb8	858	ok	logctrl::removeLog
+0x2aec4	865	ok	std::unique_lock<std::mutex>::unique_lock
+0x2aed0	873	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_weak_release
+0x2aedc	882	ok	Aws::Transfer::TransferManager::DoSinglePartUpload
+0x2aee8	890	ok	<EXTERNAL>::CfcpControl::startCFCP
+0x2aef4	897	ok	<EXTERNAL>::std::__cxx11::string::append
+0x2af00	904	ok	<EXTERNAL>::std::terminate
+0x2af0c	911	ok	AlibabaCloud::OSS::OssRequest::~OssRequest
+0x2af18	918	ok	<EXTERNAL>::LogLoadHelper::getInstance
+0x2af24	925	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_Reuse_or_alloc_node::operator()
+0x2af30	937	ok	<EXTERNAL>::Aws::FileSystem::DirectoryTree::DirectoryTree
+0x2af3c	944	ok	QSharedPointer<QStringList>::QSharedPointer
+0x2af48	953	ok	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x2af54	962	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x2af60	969	ok	<EXTERNAL>::QTextStream::operator<<
+0x2af6c	976	ok	<EXTERNAL>::Aws::S3::Model::UploadPartRequest::UploadPartRequest
+0x2af78	983	ok	<EXTERNAL>::__cxa_begin_catch
+0x2af84	990	ok	Aws::Transfer::TransferHandle::TransferHandle
+0x2af90	999	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release
+0x2af9c	1008	ok	<EXTERNAL>::Aws::Utils::Json::JsonValue::JsonValue
+0x2afa8	1015	ok	<EXTERNAL>::std::__cxx11::string::string
+0x2afb4	1022	ok	std::vector<Aws::S3::Model::CompletedPart,std::allocator<Aws::S3::Model::CompletedPart>>::_M_realloc_insert<Aws::S3::Model::CompletedPart_const&>
+0x2afc0	1031	ok	<EXTERNAL>::OTAControl::getInstance
+0x2afcc	1038	ok	AlibabaCloud::OSS::PutObjectResult::~PutObjectResult
+0x2afd8	1045	ok	std::function<void(Aws::AmazonWebServiceRequest_const&)>::operator=
+0x2afe4	1054	ok	Aws::Client::AWSError<Aws::Client::CoreErrors>::AWSError
+0x2aff0	1061	ok	<EXTERNAL>::std::condition_variable::~condition_variable
+0x2affc	1068	ok	Aws::Transfer::TransferManagerConfiguration::TransferManagerConfiguration
+0x2b008	1077	ok	std::vector<Aws::S3::Model::CompletedPart,std::allocator<Aws::S3::Model::CompletedPart>>::operator=
+0x2b014	1087	ok	<EXTERNAL>::QMetaType::typeName
+0x2b020	1094	ok	<EXTERNAL>::std::ostream::operator<<
+0x2b040	1101	ok	<EXTERNAL>::Aws::Free
+0x2b04c	1108	ok	Aws::Transfer::TransferHandle::GetAllPartsTransactional
+0x2b078	1117	ok	VehicleSignalModuleImpl::updateElectricPercent
+0x2b084	1125	ok	std::function<void(Aws::Http::HttpRequest_const*,long_long)>::operator=
+0x2b090	1134	ok	<EXTERNAL>::OTAControl::checkDeviceRegister
+0x2b09c	1141	ok	<EXTERNAL>::QByteArray::append
+0x2b0a8	1148	ok	<EXTERNAL>::Aws::ShutdownAPI
+0x2b0b4	1155	ok	Aws::Transfer::TransferHandle::ChangePartToCompleted
+0x2b0c0	1162	ok	<EXTERNAL>::std::operator<<
+0x2b0cc	1171	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_add_ref_copy
+0x2b0d8	1180	ok	<EXTERNAL>::std::operator<<
+0x2b0e4	1189	ok	VehicleSignalModule::final
+0x2b0f0	1196	ok	std::__shared_ptr<Aws::Transfer::PartState,(__gnu_cxx::_Lock_policy)2>::operator=
+0x2b0fc	1206	ok	<EXTERNAL>::std::__throw_system_error
+0x2b108	1213	ok	VehicleSignalModule::~VehicleSignalModule
+0x2b114	1220	ok	Aws::Transfer::TransferManager::DoMultiPartUpload
+0x2b120	1228	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Rb_tree
+0x2b12c	1239	ok	Aws::Transfer::TransferHandle::ChangePartToFailed
+0x2b138	1247	ok	std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::~_Hashtable
+0x2b144	1258	ok	std::_Vector_base<int,std::allocator<int>>::~_Vector_base
+0x2b148	1267	ok	std::_Vector_base<int,std::allocator<int>>::~_Vector_base
+0x2b154	1276	ok	std::mutex::lock
+0x2b160	1283	ok	<EXTERNAL>::Aws::Utils::Stream::DefaultUnderlyingStream::DefaultUnderlyingStream
+0x2b16c	1290	ok	<EXTERNAL>::Aws::Utils::Json::JsonValue::JsonValue
+0x2b178	1297	ok	Aws::Utils::Outcome<Aws::S3::Model::CompleteMultipartUploadResult,Aws::S3::S3Error>::~Outcome
+0x2b184	1306	ok	<EXTERNAL>::QString::number
+0x2b190	1313	ok	<EXTERNAL>::Aws::S3::Model::CreateMultipartUploadRequest::CreateMultipartUploadRequest
+0x2b19c	1322	ok	Aws::Transfer::TransferHandle::GetBytesTotalSize
+0x2b1a8	1329	ok	Aws::S3::Model::HeadObjectRequest::~HeadObjectRequest
+0x2b1b4	1336	ok	<EXTERNAL>::Aws::Client::AsyncCallerContext::AsyncCallerContext
+0x2b1c0	1343	ok	<EXTERNAL>::Aws::Utils::Stream::PreallocatedStreamBuf::PreallocatedStreamBuf
+0x2b1cc	1352	ok	<EXTERNAL>::pthread_mutex_lock
+0x2b1d8	1361	ok	<EXTERNAL>::property_get
+0x2b1e4	1368	ok	<EXTERNAL>::Aws::Utils::Xml::XmlDocument::XmlDocument
+0x2b1f0	1375	ok	<EXTERNAL>::std::ostream::_M_insert<bool>
+0x2b1fc	1384	ok	Aws::Transfer::TransferManager::Create
+0x2b208	1392	ok	Aws::Transfer::TransferManager::InitializePartsForDownload
+0x2b214	1401	ok	Aws::Transfer::TransferManager::CreateUploadFileHandle
+0x2b220	1410	ok	Aws::S3::S3Request::~S3Request
+0x2b22c	1417	ok	<EXTERNAL>::std::_Rb_tree_increment
+0x2b238	1424	ok	<EXTERNAL>::QTextStream::operator<<
+0x2b244	1431	ok	std::_Function_base::~_Function_base
+0x2b250	1438	ok	Aws::AmazonWebServiceRequest::AmazonWebServiceRequest
+0x2b25c	1447	ok	<EXTERNAL>::QString::fromAscii_helper
+0x2b268	1454	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x2b274	1461	ok	<EXTERNAL>::std::__throw_bad_function_call
+0x2b280	1468	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::operator=
+0x2b28c	1479	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,AlibabaCloud::OSS::caseInsensitiveLess,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_erase
+0x2b298	1490	ok	<EXTERNAL>::Aws::Utils::Xml::XmlDocument::operator=
+0x2b2a4	1497	ok	<EXTERNAL>::Aws::Client::ClientConfiguration::ClientConfiguration
+0x2b2b0	1504	ok	AlibabaCloud::OSS::ServiceRequest::~ServiceRequest
+0x2b2bc	1511	ok	<EXTERNAL>::Aws::S3::Model::CompleteMultipartUploadRequest::CompleteMultipartUploadRequest
+0x2b2c8	1520	ok	Aws::S3::Model::PutObjectRequest::~PutObjectRequest
+0x2b2d4	1527	ok	Aws::Transfer::TransferManager::CancelAll
+0x2b2e0	1534	ok	<EXTERNAL>::QDateTime::toString
+0x2b2ec	1541	ok	<EXTERNAL>::AlibabaCloud::OSS::InitializeSdk
+0x2b2f8	1548	ok	Aws::Transfer::TransferHandleAsyncContext::~TransferHandleAsyncContext
+0x2b304	1557	ok	Aws::Transfer::TransferManager::HandlePutObjectResponse
+0x2b310	1567	ok	std::function<std::iostream*()>::operator=
+0x2b31c	1575	ok	<EXTERNAL>::memcpy
+0x2b328	1584	ok	Aws::Transfer::TransferManager::DetermineIfFailedOrCanceled
+0x2b338	1593	ok	<EXTERNAL>::__aeabi_atexit
+0x2b344	1600	ok	<EXTERNAL>::std::__cxx11::string::append
+0x2b360	1607	ok	<EXTERNAL>::memmove
+0x2b36c	1616	ok	Aws::Client::AWSError<Aws::S3::S3Errors>::AWSError
+0x2b378	1624	ok	Aws::Transfer::TransferHandle::HasParts
+0x2b384	1631	ok	Aws::Transfer::TransferHandle::CleanupDownloadStream
+0x2b390	1638	ok	logctrl::uploadLog
+0x2b39c	1645	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_copy<std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_Reuse_or_alloc_node>
+0x2b3a8	1661	ok	std::function<void(Aws::Http::HttpRequest_const*,Aws::Http::HttpResponse*,long_long)>::function
+0x2b3b4	1669	ok	qSharedPointerDynamicCast<IpcModulePlugin,spappframework::Module>
+0x2b3c0	1676	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x2b3cc	1683	ok	std::function<bool(Aws::Http::HttpRequest_const*)>::swap
+0x2b3d8	1692	ok	Aws::Transfer::TransferManager::SetChecksumForAlgorithm
+0x2b3e4	1699	ok	VehicleSignalModule::updateTirePressureFront
+0x2b3f0	1707	ok	Aws::S3::Model::UploadPartRequest::~UploadPartRequest
+0x2b3fc	1714	ok	Aws::S3::Model::ListObjectsV2Result::~ListObjectsV2Result
+0x2b408	1721	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_insert_node
+0x2b414	1733	ok	Aws::Utils::ExclusiveOwnershipResourceManager<unsigned_char*>::Acquire
+0x2b420	1740	ok	VehicleSignalModule::updateCurrentPower
+0x2b42c	1747	ok	<EXTERNAL>::CfcpControl::setIntVehiclePropValue
+0x2b438	1754	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x2b444	1761	ok	Aws::S3::Model::CreateMultipartUploadRequest::~CreateMultipartUploadRequest
+0x2b450	1770	ok	<EXTERNAL>::QTextStream::operator<<
+0x2b45c	1777	ok	Aws::Client::AWSError<Aws::S3::S3Errors>::AWSError
+0x2b468	1784	ok	logctrl::getInstance
+0x2b474	1791	ok	<EXTERNAL>::QObject::QObject
+0x2b480	1798	ok	logctrl::getconfigWordIsOverseas
+0x2b48c	1805	ok	logctrl::~logctrl
+0x2b498	1812	ok	<EXTERNAL>::QObject::~QObject
+0x2b4a4	1819	ok	<EXTERNAL>::Aws::S3::Model::GetObjectRequest::GetObjectRequest
+0x2b4b0	1826	ok	AlibabaCloud::OSS::OssResult::~OssResult
+0x2b4bc	1833	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count
+0x2b4c8	1842	ok	Aws::Transfer::TransferHandle::SetMetadata
+0x2b4d4	1849	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::~_Rb_tree
+0x2b4e0	1860	ok	<EXTERNAL>::IpcModulePlugin::getIpcModule
+0x2b4ec	1867	ok	Aws::Client::operator<<
+0x2b4f8	1876	ok	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x2b504	1883	ok	std::__mutex_base::__mutex_base
+0x2b510	1890	ok	<EXTERNAL>::Aws::Utils::Xml::XmlDocument::XmlDocument
+0x2b51c	1897	ok	std::__shared_ptr<Aws::Transfer::TransferManager,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+0x2b528	1907	ok	<EXTERNAL>::AlibabaCloud::OSS::OssClient::PutObject
+0x2b534	1914	ok	Aws::Transfer::TransferHandle::SetContentType
+0x2b540	1921	ok	std::__throw_bad_weak_ptr
+0x2b54c	1928	ok	VehicleSignalModule::updateTemperapture
+0x2b558	1935	ok	<EXTERNAL>::Aws::Utils::Stream::ResponseStream::~ResponseStream
+0x2b564	1942	ok	std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Transfer::PartState,std::allocator<Aws::Transfer::PartState>,(__gnu_cxx::_Lock_policy)2>>>::~__allocated_ptr
+0x2b570	1953	ok	<EXTERNAL>::dec
+0x2b57c	1960	ok	std::vector<unsigned_char*,std::allocator<unsigned_char*>>::push_back
+0x2b588	1969	ok	<EXTERNAL>::std::__cxx11::string::append
+0x2b594	1976	ok	Aws::Client::ClientConfiguration::~ClientConfiguration
+0x2b5a0	1983	ok	<EXTERNAL>::Aws::Utils::UUID::operator.cast.to.string
+0x2b5ac	1990	ok	VehicleSignalModule::updateDriveDistance
+0x2b5b8	1997	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x2b5c4	2004	ok	Aws::S3::Model::CreateMultipartUploadRequest::CreateMultipartUploadRequest
+0x2b5d0	2013	ok	<EXTERNAL>::std::chrono::_V2::system_clock::now
+0x2b5dc	2020	ok	Aws::Transfer::TransferManager::UploadFile
+0x2b5e8	2030	ok	Aws::AmazonWebServiceRequest::~AmazonWebServiceRequest
+0x2b5f4	2038	ok	Aws::Client::AWSError<Aws::S3::S3Errors>::~AWSError
+0x2b600	2046	ok	VehicleSignalModule::updateIntVehiclePropValue
+0x2b60c	2055	ok	VehicleSignalModule::updateWarningInfo
+0x2b618	2062	ok	<EXTERNAL>::QObject::connect
+0x2b624	2069	ok	<EXTERNAL>::__cxa_finalize
+0x2b630	2076	ok	Aws::Transfer::operator<<
+0x2b63c	2083	ok	<EXTERNAL>::fork
+0x2b648	2092	ok	Aws::Transfer::TransferHandle::GetMetadata[abi:cxx11]
+0x2b654	2099	ok	<EXTERNAL>::std::ostream::_M_insert<unsigned_long>
+0x2b660	2108	ok	Aws::Transfer::TransferManager::DoUploadFile
+0x2b66c	2118	ok	<EXTERNAL>::CfcpControl::setStringVehiclePropValue
+0x2b678	2125	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_emplace_unique<std::pair<std::__cxx11::string,std::__cxx11::string>>
+0x2b684	2135	ok	<EXTERNAL>::std::operator<<
+0x2b690	2144	ok	std::swap<std::_Any_data>
+0x2b69c	2151	ok	<EXTERNAL>::__cxa_rethrow
+0x2b6a8	2158	ok	<EXTERNAL>::property_set
+0x2b6b4	2165	ok	std::function<void(Aws::AmazonWebServiceRequest_const&)>::swap
+0x2b6c0	2174	ok	<EXTERNAL>::std::__throw_logic_error
+0x2b6cc	2181	ok	std::function<void(Aws::Http::HttpRequest_const*,Aws::Http::HttpResponse*,long_long)>::operator=
+0x2b6d8	2191	ok	<EXTERNAL>::std::ios::~ios
+0x2b6e4	2198	ok	Aws::Transfer::TransferHandle::GetVersionId[abi:cxx11]
+0x2b6f0	2205	ok	Aws::S3::Model::UploadPartRequest::UploadPartRequest
+0x2b6fc	2214	ok	QDebug::operator<<
+0x2b708	2221	ok	<EXTERNAL>::__cxa_end_cleanup
+0x2b714	2228	ok	<EXTERNAL>::std::istream::tellg
+0x2b720	2235	ok	<EXTERNAL>::std::__cxx11::string::rfind
+0x2b72c	2242	ok	Aws::S3::Model::ListObjectsV2Request::~ListObjectsV2Request
+0x2b738	2250	ok	QString::~QString
+0x2b744	2257	ok	AlibabaCloud::OSS::OssResult::~OssResult
+0x2b750	2264	ok	<EXTERNAL>::std::__cxx11::ostringstream::~ostringstream
+0x2b75c	2271	ok	Aws::S3::Model::GetObjectRequest::~GetObjectRequest
+0x2b768	2278	ok	Aws::Transfer::TransferManager::IsWithinParentDirectory
+0x2b774	2285	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::~_Rb_tree
+0x2b780	2296	ok	<EXTERNAL>::std::__throw_length_error
+0x2b78c	2303	ok	QWeakPointer<QObject>::assign<QObject>
+0x2b798	2313	ok	<EXTERNAL>::QTextStream::operator<<
+0x2b7b4	2320	ok	<EXTERNAL>::operator.delete
+0x2b7b8	2327	ok	<EXTERNAL>::operator.delete
+0x2b7c4	2334	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::operator=
+0x2b7d0	2345	ok	std::__shared_ptr<Aws::Transfer::PartState,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+0x2b7dc	2355	ok	<EXTERNAL>::Aws::S3::Model::CompletedMultipartUpload::CompletedMultipartUpload
+0x2b7e8	2363	ok	<EXTERNAL>::__cxa_guard_acquire
+0x2b7f4	2370	ok	<EXTERNAL>::strlen
+0x2b800	2379	ok	<EXTERNAL>::QThread::qt_metacall
+0x2b80c	2386	ok	Aws::S3::Model::HeadObjectRequest::HeadObjectRequest
+0x2b818	2395	ok	Aws::Utils::ExclusiveOwnershipResourceManager<unsigned_char*>::~ExclusiveOwnershipResourceManager
+0x2b824	2404	ok	Aws::S3::Model::CompleteMultipartUploadRequest::~CompleteMultipartUploadRequest
+0x2b830	2413	ok	<EXTERNAL>::CfcpControl::setIntVectorVehiclePropValue
+0x2b83c	2420	ok	<EXTERNAL>::std::__cxx11::stringstream::stringstream
+0x2b848	2427	ok	Aws::Transfer::TransferManager::DetermineFilePath
+0x2b854	2436	ok	Aws::Transfer::TransferHandle::TransferHandle
+0x2b860	2443	ok	std::unique_lock<std::mutex>::unlock
+0x2b86c	2450	ok	<EXTERNAL>::QArrayData::deallocate
+0x2b878	2457	ok	Aws::S3::Model::UploadPartResult::~UploadPartResult
+0x2b884	2464	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_copy<std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_Alloc_node>
+0x2b890	2480	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_erase
+0x2b89c	2491	ok	Aws::Transfer::TransferManager::DoSinglePartUpload
+0x2b8a8	2500	ok	logctrl::aliyunUpload
+0x2b8b4	2507	ok	<EXTERNAL>::qt_message_output
+0x2b8c0	2514	ok	<EXTERNAL>::QThread::sleep
+0x2b8cc	2521	ok	<EXTERNAL>::std::ostream::_M_insert<unsigned_long_long>
+0x2b8d8	2530	ok	<EXTERNAL>::AlibabaCloud::OSS::OssClient::DisableRequest
+0x2b8e4	2537	ok	Aws::Client::AWSError<Aws::S3::S3Errors>::AWSError
+0x2b8f0	2544	ok	Aws::Transfer::TransferManager::HandleListObjectsResponse
+0x2b8fc	2554	ok	Aws::Transfer::TransferManager::DoSinglePartDownload
+0x2b918	2562	ok	<EXTERNAL>::std::_Rb_tree_decrement
+0x2b924	2569	ok	<EXTERNAL>::QTextStream::operator<<
+0x2b930	2576	ok	<EXTERNAL>::QTextStream::operator<<
+0x2b93c	2583	ok	Aws::S3::S3Client::ListObjectsV2Async<Aws::S3::Model::ListObjectsV2Request>
+0x2b948	2592	ok	std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandle,std::allocator<Aws::Transfer::TransferHandle>,(__gnu_cxx::_Lock_policy)2>>>::~__allocated_ptr
+0x2b954	2603	ok	Aws::AmazonStreamingWebServiceRequest::AmazonStreamingWebServiceRequest
+0x2b960	2612	ok	logctrl::createDialogWithCause
+0x2b96c	2619	ok	<EXTERNAL>::std::__cxx11::string::find
+0x2b978	2626	ok	<EXTERNAL>::QString::endsWith
+0x2b984	2633	ok	Aws::Transfer::TransferHandle::GetStatus
+0x2b990	2640	ok	<EXTERNAL>::std::__cxx11::string::substr
+0x2b99c	2647	ok	VehicleSignalModule::updateLampStatus
+0x2b9a8	2654	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x2b9b4	2661	ok	<EXTERNAL>::Aws::Malloc
+0x2b9c0	2668	ok	qRegisterNormalizedMetaType<std::vector<int,std::allocator<int>>>
+0x2b9cc	2677	ok	Aws::Transfer::TransferManager::WaitForCancellationAndAbortUpload
+0x2b9d8	2686	ok	<EXTERNAL>::QMetaObject::normalizedType
+0x2b9e4	2693	ok	VehicleSignalModule::updateElectricPercent
+0x2b9f0	2700	ok	Aws::Utils::Threading::Executor::Submit
+0x2b9fc	2707	ok	std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::ListObjectsV2Request_const&,Aws::Utils::Outcome<Aws::S3::Model::ListObjectsV2Result,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>::function
+0x2ba18	2716	ok	std::lock_guard<std::mutex>::~lock_guard
+0x2ba24	2723	ok	AlibabaCloud::OSS::PutObjectRequest::~PutObjectRequest
+0x2ba30	2730	ok	<EXTERNAL>::std::ostream::operator<<
+0x2ba4c	2737	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
+0x2ba58	2746	ok	Aws::Transfer::TransferManager::TriggerUploadProgressCallback
+0x2ba64	2753	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x2ba80	2760	ok	logctrl::awsUpload
+0x2ba8c	2767	ok	Aws::Transfer::TransferManager::DoMultiPartUpload
+0x2ba98	2776	ok	VehicleSignalModule::updateStringVehiclePropValue
+0x2baa4	2783	ok	Aws::Transfer::TransferManager::HandleUploadPartResponse
+0x2bab0	2793	ok	<EXTERNAL>::QListData::dispose
+0x2babc	2800	ok	<EXTERNAL>::Aws::Utils::Xml::XmlDocument::~XmlDocument
+0x2bac8	2807	ok	std::map<int,std::shared_ptr<Aws::Transfer::PartState>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::operator[]
+0x2bad4	2816	ok	std::_Destroy_aux<false>::__destroy<Aws::S3::Model::CompletedPart*>
+0x2bae0	2824	ok	std::function<void(Aws::Http::HttpRequest_const*,Aws::Http::HttpResponse*,long_long)>::swap
+0x2baec	2834	ok	<EXTERNAL>::CfcpControl::stopCFCP
+0x2bb08	2841	ok	<EXTERNAL>::Aws::Utils::Threading::PooledThreadExecutor::PooledThreadExecutor
+0x2bb14	2848	ok	<EXTERNAL>::sprintf
+0x2bb20	2857	ok	<EXTERNAL>::QTextStream::operator<<
+0x2bb2c	2864	ok	<EXTERNAL>::QTextStream::operator<<
+0x2bb38	2871	ok	<EXTERNAL>::Aws::S3::Model::ListObjectsV2Request::ListObjectsV2Request
+0x2bb44	2879	ok	logctrl::tarLog
+0x2bb50	2886	ok	VehicleSignalModule::updateRPM
+0x2bb5c	2893	ok	<EXTERNAL>::std::__cxx11::string::string
+0x2bb68	2900	ok	VehicleSignalModule::getWakeupSourceName[abi:cxx11]
+0x2bb74	2907	ok	<EXTERNAL>::Aws::Utils::Json::JsonValue::JsonValue
+0x2bb80	2914	ok	<EXTERNAL>::std::condition_variable::notify_all
+0x2bb8c	2921	ok	std::function<bool(Aws::Http::HttpRequest_const*)>::operator=
+0x2bb98	2930	ok	<EXTERNAL>::Aws::SimpleStringStream::SimpleStringStream
+0x2bba4	2937	ok	std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::_M_deallocate_buckets
+0x2bbb0	2949	ok	QSharedPointer<IpcModulePlugin>::~QSharedPointer
+0x2bbbc	2957	ok	<EXTERNAL>::std::type_info::operator==
+0x2bbd8	2964	ok	<EXTERNAL>::WifiControl::getCurrentWifiState
+0x2bbe4	2971	ok	<EXTERNAL>::std::__cxx11::string::rfind
+0x2bbf0	2978	ok	Aws::Delete<Aws::Utils::Stream::PreallocatedStreamBuf>
+0x2bbfc	2985	ok	<EXTERNAL>::Aws::InitAPI
+0x2bc08	2992	ok	Aws::Auth::AWSCredentials::~AWSCredentials
+0x2bc14	2999	ok	Aws::Transfer::TransferManager::DoDownload
+0x2bc20	3007	ok	Aws::Transfer::TransferHandle::GetContentType[abi:cxx11]
+0x2bc2c	3014	ok	std::function<void(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&)>::function
+0x2bc3c	3023	ok	Aws::Transfer::TransferManager::RemoveTask
+0x2bc48	3030	ok	<EXTERNAL>::QObject::disconnect
+0x2bc54	3037	ok	<EXTERNAL>::std::iostream::iostream
+0x2bc60	3044	ok	<EXTERNAL>::OTAControl::send_bootstrap_request
+0x2bc6c	3053	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_get_insert_unique_pos
+0x2bc78	3062	ok	<EXTERNAL>::std::ostream::seekp
+0x2bc84	3069	ok	<EXTERNAL>::Aws::S3::Model::PutObjectRequest::PutObjectRequest
+0x2bc90	3076	ok	QSharedPointer<QStringList>::~QSharedPointer
+0x2bc9c	3083	ok	VehicleSignalModule::updateElectricDistanceRemain
+0x2bca8	3091	ok	<EXTERNAL>::QMetaObject::activate
+0x2bcb4	3098	ok	<EXTERNAL>::strcmp
+0x2bcc0	3107	ok	<EXTERNAL>::QDateTime::currentDateTime
+0x2bccc	3114	ok	<EXTERNAL>::QByteArray::endsWith
+0x2bcd8	3121	ok	<EXTERNAL>::QThread::currentThreadId
+0x2bce4	3128	ok	<EXTERNAL>::Aws::S3::Model::CompletedPart::CompletedPart
+0x2bcf0	3135	ok	Aws::S3::Model::AbortMultipartUploadRequest::~AbortMultipartUploadRequest
+0x2bcfc	3144	ok	std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::operator=
+0x2bd08	3155	ok	<EXTERNAL>::QThread::QThread
+0x2bd14	3162	ok	VehicleSignalModule::updateBytesVehiclePropValue
+0x2bd20	3169	ok	<EXTERNAL>::rand
+0x2bd2c	3178	ok	VehicleSignalModule::updateAverageSpeend
+0x2bd38	3185	ok	Aws::Transfer::TransferManager::TriggerDownloadProgressCallback
+0x2bd44	3192	ok	<EXTERNAL>::memset
+0x2bd50	3201	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_get_insert_unique_pos
+0x2bd5c	3210	ok	<EXTERNAL>::AlibabaCloud::OSS::OssClient::OssClient
+0x2bd6c	3220	ok	Aws::Transfer::PartState::Reset
+0x2bd78	3227	ok	Aws::Client::AWSError<Aws::Client::CoreErrors>::~AWSError
+0x2bd84	3235	ok	<EXTERNAL>::std::condition_variable::notify_one
+0x2bd90	3242	ok	Aws::S3::S3Request::~S3Request
+0x2bd9c	3249	ok	<EXTERNAL>::QMetaType::hasRegisteredConverterFunction
+0x2bda8	3256	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared
+0x2bdb4	3263	ok	Aws::Transfer::TransferHandle::GetQueuedParts
+0x2bdc0	3270	ok	<EXTERNAL>::Aws::Utils::Stream::SimpleStreamBuf::str[abi:cxx11]
+0x2bdcc	3277	ok	std::operator<
+0x2bdd8	3286	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Reuse_or_alloc_node>
+0x2bde4	3302	ok	VehicleSignalModule::VehicleSignalModule
+0x2bdf0	3309	ok	std::pair<std::__cxx11::string,std::__cxx11::string>::~pair
+0x2bdfc	3318	ok	<EXTERNAL>::QMessageLogger::debug
+0x2be08	3325	ok	<EXTERNAL>::hex
+0x2be14	3332	ok	Aws::SimpleStringStream::~SimpleStringStream
+0x2be20	3339	ok	Aws::Transfer::PartState::OnDataTransferred
+0x2be2c	3346	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base
+0x2be38	3355	ok	<EXTERNAL>::time
+0x2be44	3364	ok	AlibabaCloud::OSS::OssObjectResult::~OssObjectResult
+0x2be50	3371	ok	Aws::Transfer::TransferHandle::AddPendingPart
+0x2be5c	3378	ok	Aws::Transfer::DownloadDirectoryContext::~DownloadDirectoryContext
+0x2be68	3386	ok	Aws::Transfer::TransferHandle::ApplyDownloadConfiguration
+0x2be74	3393	ok	Aws::Transfer::TransferHandle::GetCompletedParts
+0x2be80	3400	ok	<EXTERNAL>::__cxa_allocate_exception
+0x2be8c	3407	ok	Aws::Transfer::TransferHandle::TransferHandle
+0x2bea8	3414	ok	<EXTERNAL>::srand
+0x2beb4	3421	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x2bec0	3428	ok	Aws::Transfer::TransferManager::DoUploadFile
+0x2bedc	3438	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared
+0x2bee8	3445	ok	<EXTERNAL>::Aws::Utils::UUID::PseudoRandomUUID
+0x2bef4	3452	ok	std::__shared_ptr<Aws::Transfer::TransferHandle,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+0x2bf00	3462	ok	VehicleSignalModule::updateCurrentSpeend
+0x2bf10	3469	ok	VehicleSignalModuleImpl::updateCurrentSpeend
+0x2bf1c	3477	ok	<EXTERNAL>::QDateTime::~QDateTime
+0x2bf28	3484	ok	<EXTERNAL>::OTAControl::registerDev
+0x2bf34	3491	ok	libgcc_s.so.1::__aeabi_ldivmod
+0x2bf40	3498	ok	<EXTERNAL>::std::__cxx11::string::reserve
+0x2bf4c	3505	ok	Aws::S3::Model::CompletedPart::~CompletedPart
+0x2bf58	3512	ok	<EXTERNAL>::std::istream::read
+0x2bf64	3519	ok	<EXTERNAL>::Aws::AmazonStreamingWebServiceRequest::~AmazonStreamingWebServiceRequest
+0x2bf70	3528	ok	VehicleSignalModule::reverseGear
+0x2bf7c	3535	ok	<EXTERNAL>::Aws::Utils::Stream::SimpleStreamBuf::~SimpleStreamBuf
+0x2bf88	3542	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_erase
+0x2bf94	3553	ok	qRegisterNormalizedMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x2bfa0	3562	ok	logctrl::saveReadmeFileInfo
+0x2bfac	3569	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_get_insert_hint_unique_pos
+0x2bfb8	3578	ok	VehicleSignalModule::updateMileage
+0x2bfc4	3585	ok	std::vector<int,std::allocator<int>>::vector
+0x2bfd0	3593	ok	Aws::Transfer::TransferHandle::UpdateStatus
+0x2bfdc	3600	ok	<EXTERNAL>::__cxa_throw
+0x2bfe8	3607	ok	Aws::Transfer::TransferHandle::WaitUntilFinished
+0x2c004	3614	ok	<EXTERNAL>::Aws::Client::AWSClient::AppendToUserAgent
+0x2c010	3621	ok	<EXTERNAL>::waitpid
+0x2c01c	3630	ok	<EXTERNAL>::QMetaType::registerNormalizedType
+0x2c028	3637	ok	Aws::Transfer::TransferHandle::SetError
+0x2c034	3644	ok	std::function<void(Aws::AmazonWebServiceRequest_const&)>::function
+0x2c050	3651	ok	Aws::Transfer::TransferManager::TriggerErrorCallback
+0x2c05c	3660	ok	<EXTERNAL>::execl
+0x2c068	3669	ok	<EXTERNAL>::pthread_cond_timedwait
+0x2c074	3678	ok	Aws::Transfer::TransferManager::DownloadFile
+0x2c080	3685	ok	QDebug::~QDebug
+0x2c08c	3692	ok	<EXTERNAL>::QString::chop
+0x2c098	3699	ok	std::function<void(Aws::Http::HttpRequest_const*,long_long)>::swap
+0x2c0a4	3708	ok	<EXTERNAL>::__cxa_end_catch
+0x2c0b0	3715	ok	<EXTERNAL>::QThread::start
+0x2c0bc	3722	ok	VehicleSignalModule::updateTirePressureBack
+0x2c0c8	3729	ok	Aws::Transfer::TransferManager::AddTask
+0x2c0d4	3736	ok	<EXTERNAL>::std::ostream::flush
+0x2c0e4	3743	ok	std::function<void(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&)>::operator()
+0x2c0f0	3754	ok	AlibabaCloud::OSS::OssRequest::~OssRequest
+0x2c0fc	3761	ok	VehicleSignalModule::updateDriveTime
+0x2c108	3768	ok	Aws::Transfer::TransferManager::TransferManager
+0x2c114	3777	ok	<EXTERNAL>::QThread::~QThread
+0x2c120	3784	ok	Aws::AmazonWebServiceRequest::~AmazonWebServiceRequest
+0x2c12c	3792	ok	<EXTERNAL>::Aws::Utils::DateTime::DateTime
+0x2c138	3799	ok	VehicleSignalModule::updateOil
+0x2c144	3806	ok	<EXTERNAL>::std::condition_variable::wait
+0x2c150	3813	ok	<EXTERNAL>::Aws::S3::Model::AbortMultipartUploadRequest::AbortMultipartUploadRequest
+0x2c15c	3822	ok	VehicleSignalModule::updateGear
+0x2c168	3829	ok	<EXTERNAL>::std::__detail::_Prime_rehash_policy::_M_need_rehash
+0x2c174	3836	ok	Aws::Client::AWSError<Aws::S3::S3Errors>::AWSError<Aws::Client::CoreErrors>
+0x2c180	3845	ok	logctrl::getRemoteServerHost
+0x2c18c	3852	ok	Aws::Transfer::TransferManager::MultipartUploadSupported
+0x2c198	3859	ok	<EXTERNAL>::QObject::qt_metacall
+0x2c19c	3866	ok	<EXTERNAL>::QObject::qt_metacall
+0x2c1a8	3873	ok	libgcc_s.so.1::__aeabi_uidivmod
+0x2c1b4	3880	ok	QSharedPointer<spappframework::ModuleProperty>::~QSharedPointer
+0x2c1d0	3889	ok	Aws::Transfer::TransferHandle::GetMultiPartId[abi:cxx11]
+0x2c1dc	3896	ok	QByteArray::reserve
+0x2c1e8	3903	ok	std::__shared_ptr<Aws::Transfer::TransferHandle,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+0x2c1f4	3913	ok	<EXTERNAL>::__dynamic_cast
+0x2c204	3920	ok	VehicleSignalModuleImpl::updateLampStatus
+0x2c210	3927	ok	<EXTERNAL>::std::chrono::_V2::steady_clock::now
+0x2c21c	3934	ok	<EXTERNAL>::AlibabaCloud::OSS::PutObjectRequest::PutObjectRequest
+0x2c228	3943	ok	<EXTERNAL>::std::ios_base::Init::Init
+0x2c234	3950	ok	Aws::Transfer::TransferManager::TriggerTransferStatusUpdatedCallback
+0x2c240	3957	ok	<EXTERNAL>::aiot_state_set_logcb
+0x2c24c	3964	ok	VehicleSignalModuleImpl::VehicleSignalModuleImpl
+0x2c258	3971	ok	<EXTERNAL>::strtok
+0x2c264	3980	ok	QSharedPointer<VehicleSignalModule>::deref
+0x2c270	3987	ok	<EXTERNAL>::__cxa_guard_release
+0x2c27c	3994	ok	<EXTERNAL>::pthread_mutex_unlock
+0x2c288	4003	ok	<EXTERNAL>::spappframework::ModuleProperty::ModuleProperty
+0x2c294	4010	ok	<EXTERNAL>::__gxx_personality_v0
+0x2c2a0	4017	ok	std::_Vector_base<int,std::allocator<int>>::_M_create_storage
+0x2c2ac	4026	ok	Aws::Utils::Array<std::__cxx11::string>::~Array
+0x2c2b8	4033	ok	std::function<bool(Aws::Http::HttpRequest_const*)>::function
+0x2c2c4	4040	ok	<EXTERNAL>::Aws::Utils::StringUtils::Replace
+0x2c2d0	4047	ok	Aws::Client::AWSError<Aws::S3::S3Errors>::~AWSError
+0x2c2dc	4055	ok	Aws::Transfer::TransferHandle::WritePartToDownloadStream[abi:cxx11]
+0x2c2e8	4063	ok	QDebug::operator<<
+0x2c2f4	4070	ok	QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id
+0x2c310	4077	ok	<EXTERNAL>::Aws::Utils::Stream::ResponseStream::GetUnderlyingStream
+0x2c31c	4084	ok	<EXTERNAL>::std::condition_variable::condition_variable
+0x2c328	4091	ok	VehicleSignalModule::convertStringToHex
+0x2c334	4100	ok	logctrl::createDialog
+0x2c350	4107	ok	std::vector<Aws::S3::Model::CompletedPart,std::allocator<Aws::S3::Model::CompletedPart>>::~vector
+0x2c35c	4117	ok	std::__shared_ptr<Aws::Transfer::TransferManager,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+0x2c368	4127	ok	Aws::S3::Model::GetObjectResult::~GetObjectResult
+0x2c374	4134	ok	std::_Rb_tree_iterator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>::operator++
+0x2c380	4143	ok	QWeakPointer<QObject>::~QWeakPointer
+0x2c38c	4150	ok	<EXTERNAL>::Aws::FileSystem::CreateDirectoryIfNotExists
+0x2c398	4157	ok	Aws::Client::AsyncCallerContext::~AsyncCallerContext
+0x2c3a4	4164	ok	QMetaTypeId<std::vector<unsigned_char,std::allocator<unsigned_char>>>::qt_metatype_id
+0x2c3b0	4171	ok	Aws::Transfer::PartState::PartState
+0x2c3bc	4180	ok	QBasicAtomicOps<4>::ref<int>
+0x2c3c8	4189	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x2c3d4	4196	ok	std::__shared_ptr<Aws::Transfer::TransferHandle_const,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<Aws::Transfer::TransferHandle,void>
+0x2c3e0	4207	ok	Aws::S3::Model::GetObjectRequest::GetObjectRequest
+0x2c3ec	4215	ok	QtPrivate::ValueTypeIsMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::registerConverter
+0x2c3f8	4223	ok	<EXTERNAL>::Aws::Utils::Json::JsonValue::operator=
+0x2c408	4230	ok	std::__throw_bad_weak_ptr
+0x2c440	4242	ok	_INIT_1
+0x2c4ec	4259	ok	_INIT_2
+0x2c5f8	4280	ok	_INIT_3
+0x2c630	4288	ok	_INIT_4
+0x2c668	4296	ok	_INIT_5
+0x2c724	4314	ok	_INIT_6
+0x2c7e0	4332	ok	FUN_0002c7e0
+0x2c804	4339	ok	FUN_0002c804
+0x2c830	4345	ok	FUN_0002c830
+0x2c864	4351	ok	_FINI_0
+0x2c8a4	4362	ok	_INIT_0
+0x2c8a8	4368	ok	spappframework::Module::getModuleObj
+0x2c8ac	4374	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Destruct
+0x2c8ae	4381	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Construct
+0x2c8f0	4434	ok	QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::convert
+0x2c968	4476	ok	QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::convert
+0x2c9e0	4521	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::equal
+0x2c9f0	4529	ok	QtMetaTypePrivate::QSequentialIterableImpl::sizeImpl<std::vector<int,std::allocator<int>>>
+0x2c9fa	4536	ok	QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<int,std::allocator<int>>>
+0x2ca08	4550	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::equal
+0x2ca18	4558	ok	QtMetaTypePrivate::QSequentialIterableImpl::sizeImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x2ca20	4565	ok	QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x2ca2e	4580	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::assign
+0x2ca44	4595	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::assign
+0x2ca5a	4610	ok	QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<int,std::allocator<int>>>
+0x2ca6c	4624	ok	QtMetaTypePrivate::QSequentialIterableImpl::moveToEndImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x2ca7e	4639	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Delete
+0x2ca86	4650	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::destroy
+0x2ca90	4662	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy
+0x2ca9a	4674	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<VehicleSignalModuleImpl,QtSharedPointer::NormalDeleter>::deleter
+0x2caa6	4688	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<VehicleSignalModule,QtSharedPointer::NormalDeleter>::deleter
+0x2cab2	4702	ok	FUN_0002cab2
+0x2cabc	4709	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::advance
+0x2cac2	4718	ok	QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>
+0x2cad6	4732	ok	FUN_0002cad6
+0x2cade	4739	ok	QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::advance
+0x2cae4	4748	ok	QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x2caf8	4763	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Destruct
+0x2cb02	4775	ok	QtMetaTypePrivate::QSequentialIterableImpl::moveToBeginImpl<std::vector<int,std::allocator<int>>>
+0x2cb14	4789	ok	QtMetaTypePrivate::QSequentialIterableImpl::moveToBeginImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x2cb26	4804	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<QtMetaTypePrivate::QSequentialIterableImpl,true>::Create
+0x2cb72	4861	ok	QByteArray::reserve
+0x2cbae	4878	ok	QDebug::maybeSpace
+0x2cbc2	4887	ok	QDebug::operator<<
+0x2cbd8	4895	ok	VehicleSignalModule::parseVehicleConfig
+0x2cc24	4917	ok	VehicleSignalPlugin::getModuleObj
+0x2cc28	4923	ok	QSharedPointer<QStringList>::QSharedPointer
+0x2cc5c	4946	ok	QBasicAtomicOps<4>::ref<int>
+0x2cc76	4961	ok	VehicleSignalPlugin::getProperty
+0x2cc8c	4977	ok	QSharedPointer<QStringList>::QSharedPointer
+0x2ccaa	4994	ok	QBasicAtomicOps<4>::deref<int>
+0x2ccc4	5009	ok	QtPrivate::RefCount::deref
+0x2ccd8	5024	ok	QString::~QString
+0x2ccf2	5036	ok	QDebug::operator<<
+0x2cd38	5054	ok	QByteArray::~QByteArray
+0x2cd54	5066	ok	QMetaTypeId<QtMetaTypePrivate::QSequentialIterableImpl>::qt_metatype_id
+0x2cde0	5094	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter
+0x2ce20	5122	ok	FUN_0002ce20
+0x2ce46	5139	ok	QSharedPointer<QStringList>::~QSharedPointer
+0x2ce56	5149	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter
+0x2ce7c	5167	ok	QSharedPointer<spappframework::ModuleProperty>::~QSharedPointer
+0x2ce8c	5178	ok	std::_Vector_base<int,std::allocator<int>>::~_Vector_base
+0x2ce9c	5189	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Destruct
+0x2cea0	5197	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Delete
+0x2ceb6	5209	ok	std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base
+0x2cec6	5220	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Delete
+0x2cedc	5233	ok	std::_Vector_base<int,std::allocator<int>>::_M_create_storage
+0x2cf02	5253	ok	std::vector<int,std::allocator<int>>::vector
+0x2cf3c	5280	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Construct
+0x2cf52	5295	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<int,std::allocator<int>>,true>::Create
+0x2cf84	5315	ok	QtPrivate::ValueTypeIsMetaType<std::vector<int,std::allocator<int>>,true>::registerConverter
+0x2d00c	5349	ok	qRegisterNormalizedMetaType<std::vector<int,std::allocator<int>>>
+0x2d08c	5383	ok	QMetaTypeId<std::vector<int,std::allocator<int>>>::qt_metatype_id
+0x2d138	5421	ok	QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::~ConverterFunctor
+0x2d154	5438	ok	QtPrivate::ValueTypeIsMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::registerConverter
+0x2d1dc	5472	ok	qRegisterNormalizedMetaType<std::vector<unsigned_char,std::allocator<unsigned_char>>>
+0x2d25c	5508	ok	QMetaTypeId<std::vector<unsigned_char,std::allocator<unsigned_char>>>::qt_metatype_id
+0x2d308	5547	ok	QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::~ConverterFunctor
+0x2d322	5564	ok	QSharedPointer<VehicleSignalModule>::deref
+0x2d32c	5574	ok	VehicleSignalPlugin::~VehicleSignalPlugin
+0x2d374	5594	ok	VehicleSignalPlugin::~VehicleSignalPlugin
+0x2d388	5603	ok	std::__cxx11::string::_M_construct<char_const*>
+0x2d3d0	5625	ok	FUN_0002d3d0
+0x2d3f4	5636	ok	VehicleSignalModule::getWakeupSourceName[abi:cxx11]
+0x2d59c	5740	ok	std::vector<unsigned_char,std::allocator<unsigned_char>>::vector
+0x2d5e8	5777	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Construct
+0x2d5fe	5793	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<unsigned_char,std::allocator<unsigned_char>>,true>::Create
+0x2d62e	5814	ok	QDebug::~QDebug
+0x2d69c	5843	ok	VehicleSignalModule::VehicleSignalModule
+0x2d770	5876	ok	VehicleSignalPlugin::initial
+0x2d7c4	5903	ok	VehicleSignalModule::~VehicleSignalModule
+0x2d878	5938	ok	VehicleSignalModule::~VehicleSignalModule
+0x2d88c	5947	ok	VehicleSignalModule::initial
+0x2d9d4	6011	ok	VehicleSignalPlugin::startup
+0x2d9e4	6080	ok	VehicleSignalModule::convertStringToHex
+0x2daf8	6129	ok	VehicleSignalModule::reverseGear
+0x2db8c	6156	ok	VehicleSignalModule::updateIntVehiclePropValue
+0x2eb60	6648	ok	VehicleSignalModule::setValueTest
+0x2ecf4	6735	ok	VehicleSignalModule::updateIntVectorVehiclePropValue
+0x2ee88	6798	ok	VehicleSignalModule::updateBytesVehiclePropValue
+0x2f1e0	6959	ok	VehicleSignalModule::updateStringVehiclePropValue
+0x2fad8	7283	ok	VehicleSignalModule::connectSlots
+0x2febc	7404	ok	VehicleSignalModule::disconnectSlots
+0x300f4	7482	ok	VehicleSignalModule::final
+0x301a4	7519	ok	VehicleSignalPlugin::final
+0x301b4	7528	ok	VehicleSignalPlugin::VehicleSignalPlugin
+0x30360	7600	ok	VehicleSignalModuleImpl::VehicleSignalModuleImpl
+0x303a0	7617	ok	VehicleSignalModuleImpl::~VehicleSignalModuleImpl
+0x303c0	7626	ok	VehicleSignalModuleImpl::~VehicleSignalModuleImpl
+0x303d2	7635	ok	VehicleSignalModuleImpl::updateInfo
+0x30446	7686	ok	Aws::AmazonWebServiceRequest::AddQueryStringParameters
+0x30448	7692	ok	Aws::AmazonWebServiceRequest::PutToPresignedUrl
+0x30464	7703	ok	Aws::AmazonWebServiceRequest::IsStreaming
+0x30468	7709	ok	Aws::AmazonWebServiceRequest::IsEventStreamRequest
+0x3046c	7715	ok	Aws::AmazonWebServiceRequest::SignBody
+0x30470	7721	ok	Aws::AmazonWebServiceRequest::HasEmbeddedError
+0x30474	7727	ok	Aws::AmazonWebServiceRequest::IsChunked
+0x30478	7733	ok	Aws::AmazonWebServiceRequest::GetRequestSignedHandler
+0x3047c	7740	ok	Aws::AmazonWebServiceRequest::GetDataReceivedEventHandler
+0x30480	7747	ok	Aws::AmazonWebServiceRequest::GetDataSentEventHandler
+0x30484	7754	ok	Aws::AmazonWebServiceRequest::GetContinueRequestHandler
+0x30488	7761	ok	Aws::AmazonWebServiceRequest::GetRequestRetryHandler
+0x3048c	7768	ok	Aws::AmazonWebServiceRequest::ShouldComputeContentMd5
+0x30490	7774	ok	Aws::AmazonWebServiceRequest::ShouldValidateResponseChecksum
+0x30494	7780	ok	Aws::AmazonWebServiceRequest::GetResponseChecksumAlgorithmNames[abi:cxx11]
+0x3049e	7791	ok	Aws::AmazonWebServiceRequest::GetChecksumAlgorithmName[abi:cxx11]
+0x304ac	7801	ok	Aws::AmazonWebServiceRequest::GetSelectedCompressionAlgorithm
+0x304ba	7807	ok	Aws::AmazonWebServiceRequest::DumpBodyToUrl
+0x304bc	7813	ok	AlibabaCloud::OSS::OssResult::~OssResult
+0x304e0	7821	ok	AlibabaCloud::OSS::OssObjectResult::~OssObjectResult
+0x30508	7831	ok	std::_Function_handler<void(unsigned_int,long_long,long_long,void*),void(*)(unsigned_int,long_long,long_long,void*)>::_M_invoke
+0x30528	7843	ok	std::_Function_base::_Base_manager<void(*)(unsigned_int,long_long,long_long,void*)>::_M_manager
+0x30550	7868	ok	std::_Function_handler<void(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&),void(*)(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&)>::_M_invoke
+0x30560	7879	ok	std::_Function_base::_Base_manager<void(*)(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&)>::_M_manager
+0x30588	7906	ok	std::_Sp_counted_ptr_inplace<AlibabaCloud::OSS::OssClient,std::allocator<AlibabaCloud::OSS::OssClient>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x3058a	7918	ok	std::_Sp_counted_ptr_inplace<std::fstream,std::allocator<std::fstream>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x3058c	7929	ok	std::_Sp_counted_ptr_inplace<Aws::S3::S3Client,std::allocator<Aws::S3::S3Client>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x3058e	7941	ok	std::_Sp_counted_ptr_inplace<Aws::Utils::Threading::PooledThreadExecutor,std::allocator<Aws::Utils::Threading::PooledThreadExecutor>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x30590	7953	ok	logctrl::~logctrl
+0x305b0	7961	ok	AlibabaCloud::OSS::OssResult::~OssResult
+0x305c2	7969	ok	AlibabaCloud::OSS::OssObjectResult::~OssObjectResult
+0x305d4	7978	ok	std::_Sp_counted_ptr_inplace<Aws::Utils::Threading::PooledThreadExecutor,std::allocator<Aws::Utils::Threading::PooledThreadExecutor>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x305e0	7991	ok	std::_Sp_counted_ptr_inplace<Aws::S3::S3Client,std::allocator<Aws::S3::S3Client>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x305ec	8004	ok	std::_Sp_counted_ptr_inplace<std::fstream,std::allocator<std::fstream>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x305f8	8016	ok	std::_Sp_counted_ptr_inplace<AlibabaCloud::OSS::OssClient,std::allocator<AlibabaCloud::OSS::OssClient>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x30604	8029	ok	std::_Sp_counted_ptr_inplace<Aws::Utils::Threading::PooledThreadExecutor,std::allocator<Aws::Utils::Threading::PooledThreadExecutor>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x3063c	8052	ok	std::_Sp_counted_ptr_inplace<Aws::S3::S3Client,std::allocator<Aws::S3::S3Client>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x30674	8075	ok	std::_Sp_counted_ptr_inplace<std::fstream,std::allocator<std::fstream>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x306ac	8097	ok	std::_Sp_counted_ptr_inplace<AlibabaCloud::OSS::OssClient,std::allocator<AlibabaCloud::OSS::OssClient>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x306e4	8120	ok	Aws::Utils::Array<std::__cxx11::string>::~Array
+0x30728	8140	ok	Aws::Utils::Array<std::__cxx11::string>::~Array
+0x3073a	8149	ok	QtPrivate::QSlotObject<void(logctrl::*)(),QtPrivate::List<>,void>::impl
+0x30796	8194	ok	QtPrivate::QSlotObject<void(LogLoadHelper::*)(int),QtPrivate::List<int>,void>::impl
+0x307f6	8239	ok	std::_Sp_counted_ptr_inplace<AlibabaCloud::OSS::OssClient,std::allocator<AlibabaCloud::OSS::OssClient>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x307fe	8252	ok	std::_Sp_counted_ptr_inplace<std::fstream,std::allocator<std::fstream>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x30806	8264	ok	std::_Sp_counted_ptr_inplace<Aws::S3::S3Client,std::allocator<Aws::S3::S3Client>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x3080e	8277	ok	std::_Sp_counted_ptr_inplace<Aws::Utils::Threading::PooledThreadExecutor,std::allocator<Aws::Utils::Threading::PooledThreadExecutor>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x30816	8290	ok	Aws::S3::S3Request::GetRequestSpecificHeaders[abi:cxx11]
+0x3082e	8305	ok	FUN_0003082e
+0x30886	8319	ok	std::_Sp_counted_ptr_inplace<Aws::S3::S3Client,std::allocator<Aws::S3::S3Client>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x3088a	8330	ok	std::_Sp_counted_ptr_inplace<AlibabaCloud::OSS::OssClient,std::allocator<AlibabaCloud::OSS::OssClient>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x3088e	8341	ok	std::_Sp_counted_ptr_inplace<std::fstream,std::allocator<std::fstream>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x30892	8351	ok	std::_Sp_counted_ptr_inplace<Aws::Utils::Threading::PooledThreadExecutor,std::allocator<Aws::Utils::Threading::PooledThreadExecutor>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x30898	8362	ok	Aws::AmazonWebServiceRequest::GetServiceSpecificParameters
+0x308d8	8388	ok	QString::QString
+0x308fc	8405	ok	QDebug::operator<<
+0x30924	8421	ok	std::_Function_base::~_Function_base
+0x30938	8430	ok	AlibabaCloud::OSS::ServiceRequest::~ServiceRequest
+0x3096c	8440	ok	AlibabaCloud::OSS::ServiceRequest::~ServiceRequest
+0x30980	8448	ok	AlibabaCloud::OSS::OssRequest::~OssRequest
+0x309b0	8458	ok	AlibabaCloud::OSS::OssRequest::~OssRequest
+0x309c2	8466	ok	std::pair<std::__cxx11::string,std::__cxx11::string>::~pair
+0x309d8	8476	ok	logctrl::logctrl
+0x30adc	8525	ok	logctrl::~logctrl
+0x30af0	8533	ok	logctrl::getInstance
+0x30b68	8547	ok	logctrl::find_remote_server_index
+0x30bf0	8579	ok	Aws::SDKOptions::~SDKOptions
+0x30c82	8609	ok	Aws::Auth::AWSCredentials::~AWSCredentials
+0x30ca0	8618	ok	logctrl::saveReadmeFileInfo
+0x30cf4	8633	ok	FUN_00030cf4
+0x30d1a	8650	ok	QSharedPointer<IpcModulePlugin>::~QSharedPointer
+0x30d2c	8660	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release
+0x30da4	8699	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count
+0x30db4	8712	ok	std::shared_ptr<Aws::Transfer::TransferManager>::~shared_ptr
+0x30dc2	8722	ok	std::shared_ptr<AlibabaCloud::OSS::OssClient>::~shared_ptr
+0x30dd0	8732	ok	AlibabaCloud::OSS::PutObjectResult::~PutObjectResult
+0x30e00	8744	ok	AlibabaCloud::OSS::PutObjectResult::~PutObjectResult
+0x30e12	8753	ok	AlibabaCloud::OSS::Outcome<AlibabaCloud::OSS::OssError,AlibabaCloud::OSS::PutObjectResult>::~Outcome
+0x30e40	8766	ok	AlibabaCloud::OSS::ClientConfiguration::~ClientConfiguration
+0x30ea4	8790	ok	Aws::Client::ClientConfiguration::~ClientConfiguration
+0x30f70	8825	ok	Aws::Client::ClientConfiguration::~ClientConfiguration
+0x30f84	8834	ok	Aws::AmazonWebServiceRequest::SetServiceSpecificParameters
+0x30fdc	8866	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,AlibabaCloud::OSS::caseInsensitiveLess,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_erase
+0x3100c	8886	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_erase
+0x3103c	8906	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::~_Rb_tree
+0x3104c	8918	ok	Aws::AmazonWebServiceRequest::~AmazonWebServiceRequest
+0x310a4	8938	ok	Aws::AmazonWebServiceRequest::~AmazonWebServiceRequest
+0x310b6	8947	ok	Aws::Client::AWSError<Aws::S3::S3Errors>::~AWSError
+0x310f2	8964	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_emplace_unique<std::pair<std::__cxx11::string,std::__cxx11::string>>
+0x311bc	9039	ok	qSharedPointerDynamicCast<IpcModulePlugin,spappframework::Module>
+0x31264	9103	ok	std::swap<std::_Any_data>
+0x31288	9120	ok	std::function<void(Aws::Http::HttpRequest_const*,Aws::Http::HttpResponse*,long_long)>::swap
+0x312a4	9138	ok	Aws::AmazonWebServiceRequest::SetDataReceivedEventHandler
+0x312cc	9157	ok	Aws::AmazonWebServiceRequest::SetDataReceivedEventHandler
+0x31308	9183	ok	std::function<void(Aws::Http::HttpRequest_const*,long_long)>::swap
+0x31324	9200	ok	Aws::AmazonWebServiceRequest::SetDataSentEventHandler
+0x3134c	9218	ok	Aws::AmazonWebServiceRequest::SetDataSentEventHandler
+0x31388	9242	ok	std::function<bool(Aws::Http::HttpRequest_const*)>::swap
+0x313a4	9259	ok	Aws::AmazonWebServiceRequest::SetContinueRequestHandler
+0x313cc	9276	ok	Aws::AmazonWebServiceRequest::SetContinueRequestHandler
+0x31408	9299	ok	Aws::AmazonWebServiceRequest::SetRequestSignedHandler
+0x31458	9327	ok	std::function<void(Aws::AmazonWebServiceRequest_const&)>::swap
+0x31474	9344	ok	Aws::AmazonWebServiceRequest::SetRequestRetryHandler
+0x3149c	9362	ok	Aws::AmazonWebServiceRequest::SetRequestRetryHandler
+0x314d8	9386	ok	FUN_000314d8
+0x31504	9404	ok	Aws::S3::S3Request::GetHeaders[abi:cxx11]
+0x315f8	9462	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Alloc_node>
+0x31668	9499	ok	Aws::Client::AWSError<Aws::S3::S3Errors>::AWSError
+0x31754	9559	ok	Aws::S3::Model::PutObjectRequest::~PutObjectRequest
+0x31840	9600	ok	Aws::S3::Model::PutObjectRequest::~PutObjectRequest
+0x31854	9609	ok	Aws::S3::Model::GetObjectRequest::~GetObjectRequest
+0x31904	9638	ok	Aws::S3::Model::GetObjectRequest::~GetObjectRequest
+0x31918	9647	ok	Aws::S3::Model::HeadObjectRequest::~HeadObjectRequest
+0x319a0	9671	ok	Aws::S3::Model::HeadObjectRequest::~HeadObjectRequest
+0x319b4	9680	ok	Aws::S3::Model::CreateMultipartUploadRequest::~CreateMultipartUploadRequest
+0x31a8c	9718	ok	Aws::S3::Model::CreateMultipartUploadRequest::~CreateMultipartUploadRequest
+0x31aa0	9728	ok	Aws::S3::Model::UploadPartRequest::~UploadPartRequest
+0x31b2c	9754	ok	Aws::Transfer::TransferManagerConfiguration::~TransferManagerConfiguration
+0x31b92	9779	ok	Aws::S3::Model::UploadPartRequest::~UploadPartRequest
+0x31ba4	9788	ok	AlibabaCloud::OSS::PutObjectRequest::~PutObjectRequest
+0x31bf8	9809	ok	AlibabaCloud::OSS::PutObjectRequest::~PutObjectRequest
+0x31c0c	9818	ok	logctrl::demo_state_logcb
+0x31c90	9845	ok	logctrl::getRemoteServerHost
+0x32360	10108	ok	logctrl::getconfigWordIsOverseas
+0x3262c	10218	ok	logctrl::uploadLog
+0x32720	10270	ok	logctrl::createDialog
+0x329a8	10372	ok	logctrl::createDialogWithCause
+0x32a70	10409	ok	logctrl::sendProgress
+0x32b44	10444	ok	logctrl::awsUpload
+0x33134	10747	ok	FUN_00033134
+0x331fc	10788	ok	logctrl::aliyunUpload
+0x33518	10909	ok	FUN_00033518
+0x3360c	10948	ok	logctrl::tarLog
+0x33800	11017	ok	logctrl::stopUpload
+0x338a4	11048	ok	logctrl::removeLog
+0x33a78	11115	ok	logctrl::run
+0x33dc4	11243	ok	Aws::Client::AsyncCallerContext::~AsyncCallerContext
+0x33de8	11252	ok	Aws::Transfer::DownloadDirectoryContext::~DownloadDirectoryContext
+0x33e18	11263	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandleAsyncContext,std::allocator<Aws::Transfer::TransferHandleAsyncContext>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x33e1a	11275	ok	std::_Sp_counted_ptr_inplace<std::iostream,std::allocator<std::iostream>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x33e1c	11286	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::PartState,std::allocator<Aws::Transfer::PartState>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x33e1e	11298	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::DownloadDirectoryContext,std::allocator<Aws::Transfer::DownloadDirectoryContext>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x33e20	11310	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandle,std::allocator<Aws::Transfer::TransferHandle>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x33e24	11322	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::PartState,std::allocator<Aws::Transfer::PartState>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x33e74	11332	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandle,std::allocator<Aws::Transfer::TransferHandle>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x33eac	11355	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::DownloadDirectoryContext,std::allocator<Aws::Transfer::DownloadDirectoryContext>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x33ee4	11378	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::PartState,std::allocator<Aws::Transfer::PartState>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x33f1c	11401	ok	std::_Sp_counted_ptr_inplace<std::iostream,std::allocator<std::iostream>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x33f54	11423	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandleAsyncContext,std::allocator<Aws::Transfer::TransferHandleAsyncContext>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter
+0x33f8c	11446	ok	FUN_00033f8c
+0x33f98	11453	ok	Aws::Client::AsyncCallerContext::~AsyncCallerContext
+0x33faa	11462	ok	Aws::Transfer::DownloadDirectoryContext::~DownloadDirectoryContext
+0x33fbc	11471	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandle,std::allocator<Aws::Transfer::TransferHandle>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x33fc8	11484	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::DownloadDirectoryContext,std::allocator<Aws::Transfer::DownloadDirectoryContext>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x33fd4	11497	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::PartState,std::allocator<Aws::Transfer::PartState>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x33fe0	11510	ok	std::_Sp_counted_ptr_inplace<std::iostream,std::allocator<std::iostream>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x33fec	11522	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandleAsyncContext,std::allocator<Aws::Transfer::TransferHandleAsyncContext>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace
+0x33ff8	11535	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandle,std::allocator<Aws::Transfer::TransferHandle>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x34054	11546	ok	FUN_00034054
+0x3405c	11556	ok	FUN_0003405c
+0x340b0	11589	ok	FUN_000340b0
+0x340d2	11602	ok	FUN_000340d2
+0x34114	11610	ok	FUN_00034114
+0x34152	11638	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandleAsyncContext,std::allocator<Aws::Transfer::TransferHandleAsyncContext>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x3415a	11651	ok	std::_Sp_counted_ptr_inplace<std::iostream,std::allocator<std::iostream>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x34162	11663	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::DownloadDirectoryContext,std::allocator<Aws::Transfer::DownloadDirectoryContext>,(__gnu_cxx::_Lock_policy)2>::_M_dispose
+0x3416c	11676	ok	FUN_0003416c
+0x341c4	11696	ok	FUN_000341c4
+0x34210	11714	ok	FUN_00034210
+0x34290	11751	ok	FUN_00034290
+0x342e4	11780	ok	std::_Sp_counted_ptr_inplace<std::iostream,std::allocator<std::iostream>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x342e8	11790	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::DownloadDirectoryContext,std::allocator<Aws::Transfer::DownloadDirectoryContext>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x342f0	11801	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandleAsyncContext,std::allocator<Aws::Transfer::TransferHandleAsyncContext>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x342f4	11812	ok	std::_Rb_tree_header::_Rb_tree_header
+0x34304	11823	ok	std::mutex::lock
+0x34324	11835	ok	Aws::Transfer::TransferHandle::GetBytesTotalSize
+0x34330	11843	ok	Aws::Utils::Threading::Executor::Submit
+0x34336	11852	ok	Aws::Utils::ExclusiveOwnershipResourceManager<unsigned_char*>::~ExclusiveOwnershipResourceManager
+0x3434c	11864	ok	Aws::S3::Model::CompletedPart::~CompletedPart
+0x34378	11875	ok	FUN_00034378
+0x3441c	11901	ok	Aws::S3::Model::CompletedPart::CompletedPart
+0x344bc	11920	ok	Aws::Transfer::TransferManager::IsWithinParentDirectory
+0x34580	11980	ok	Aws::Transfer::TransferManager::DetermineIfFailedOrCanceled
+0x34592	11998	ok	Aws::Transfer::TransferManager::TriggerErrorCallback
+0x345b0	12012	ok	Aws::Transfer::TransferManager::MultipartUploadSupported
+0x345d6	12035	ok	Aws::Transfer::TransferManager::SetChecksumForAlgorithm
+0x34668	12075	ok	std::lock_guard<std::mutex>::~lock_guard
+0x34688	12083	ok	Aws::Transfer::TransferHandle::SetContentType
+0x346b8	12095	ok	Aws::Transfer::TransferHandle::GetMultiPartId[abi:cxx11]
+0x346ea	12109	ok	Aws::Transfer::TransferHandle::GetContentType[abi:cxx11]
+0x3471e	12123	ok	Aws::Transfer::TransferHandle::GetVersionId[abi:cxx11]
+0x34752	12137	ok	std::function<std::iostream*()>::function
+0x3477a	12151	ok	std::function<void(Aws::Http::HttpRequest_const*,Aws::Http::HttpResponse*,long_long)>::function
+0x347a2	12167	ok	std::function<void(Aws::Http::HttpRequest_const*,long_long)>::function
+0x347ca	12181	ok	std::function<bool(Aws::Http::HttpRequest_const*)>::function
+0x347f2	12195	ok	std::function<void(Aws::Http::HttpRequest_const&)>::function
+0x3481a	12209	ok	std::function<void(Aws::AmazonWebServiceRequest_const&)>::function
+0x34842	12223	ok	std::function<void(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&)>::function
+0x3486a	12240	ok	std::unique_lock<std::mutex>::unique_lock
+0x34884	12251	ok	FUN_00034884
+0x348e0	12270	ok	Aws::Transfer::TransferManager::DetermineFilePath
+0x349e4	12310	ok	std::function<void(Aws::Transfer::TransferManager_const*,std::shared_ptr<Aws::Transfer::TransferHandle_const>const&)>::operator()
+0x349fc	12330	ok	Aws::Transfer::TransferManager::TriggerUploadProgressCallback
+0x34a10	12345	ok	Aws::Transfer::TransferManager::TriggerDownloadProgressCallback
+0x34a24	12360	ok	Aws::Transfer::TransferManager::TriggerTransferStatusUpdatedCallback
+0x34a38	12375	ok	Aws::Client::operator<<
+0x34b20	12408	ok	std::_Rb_tree_iterator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>::operator++
+0x34b30	12420	ok	Aws::Delete<Aws::Utils::Stream::PreallocatedStreamBuf>
+0x34b4c	12434	ok	FUN_00034b4c
+0x34b60	12444	ok	FUN_00034b60
+0x34b74	12454	ok	FUN_00034b74
+0x34b88	12464	ok	FUN_00034b88
+0x34b9c	12474	ok	FUN_00034b9c
+0x34bb8	12486	ok	FUN_00034bb8
+0x34bcc	12496	ok	FUN_00034bcc
+0x34be0	12506	ok	FUN_00034be0
+0x34bfc	12518	ok	FUN_00034bfc
+0x34c18	12530	ok	FUN_00034c18
+0x34c2c	12540	ok	FUN_00034c2c
+0x34c48	12552	ok	FUN_00034c48
+0x34c64	12564	ok	FUN_00034c64
+0x34c78	12574	ok	FUN_00034c78
+0x34c8c	12584	ok	FUN_00034c8c
+0x34ca8	12596	ok	FUN_00034ca8
+0x34cc4	12608	ok	Aws::Transfer::TransferHandleAsyncContext::~TransferHandleAsyncContext
+0x34cf4	12622	ok	Aws::Transfer::TransferHandleAsyncContext::~TransferHandleAsyncContext
+0x34d06	12632	ok	FUN_00034d06
+0x34d1a	12641	ok	FUN_00034d1a
+0x34d2c	12651	ok	Aws::S3::S3Request::~S3Request
+0x34d4c	12659	ok	Aws::S3::S3Request::~S3Request
+0x34d5e	12667	ok	FUN_00034d5e
+0x34d8a	12683	ok	FUN_00034d8a
+0x34dae	12695	ok	Aws::Utils::Outcome<Aws::S3::Model::CreateMultipartUploadResult,Aws::S3::S3Error>::~Outcome
+0x34e04	12713	ok	Aws::Utils::Outcome<Aws::S3::Model::CompleteMultipartUploadResult,Aws::S3::S3Error>::~Outcome
+0x34e72	12734	ok	Aws::S3::Model::GetObjectResult::~GetObjectResult
+0x34f30	12767	ok	Aws::S3::Model::HeadObjectResult::~HeadObjectResult
+0x34fd6	12797	ok	Aws::Client::AWSError<Aws::S3::S3Errors>::AWSError
+0x350a8	12828	ok	Aws::Client::AWSError<Aws::Client::CoreErrors>::AWSError
+0x3517a	12859	ok	Aws::Client::AWSError<Aws::S3::S3Errors>::AWSError<Aws::Client::CoreErrors>
+0x35258	12904	ok	Aws::Client::AWSError<Aws::Client::CoreErrors>::~AWSError
+0x35294	12921	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_add_ref_copy
+0x352c8	12940	ok	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count
+0x352da	12955	ok	std::__shared_ptr<std::iostream,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+0x352ee	12967	ok	std::__shared_ptr<Aws::Transfer::TransferHandle,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+0x35304	12980	ok	FUN_00035304
+0x35350	13015	ok	FUN_00035350
+0x3539c	13050	ok	FUN_0003539c
+0x353e8	13085	ok	FUN_000353e8
+0x35434	13120	ok	FUN_00035434
+0x35480	13155	ok	FUN_00035480
+0x354b6	13177	ok	std::__shared_ptr<Aws::Transfer::TransferManager,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+0x354cc	13190	ok	FUN_000354cc
+0x35524	13227	ok	FUN_00035524
+0x3557c	13264	ok	FUN_0003557c
+0x355d4	13301	ok	FUN_000355d4
+0x3562c	13338	ok	FUN_0003562c
+0x35690	13378	ok	FUN_00035690
+0x356f4	13418	ok	FUN_000356f4
+0x3574c	13455	ok	FUN_0003574c
+0x357a4	13492	ok	FUN_000357a4
+0x357fc	13529	ok	FUN_000357fc
+0x35854	13566	ok	FUN_00035854
+0x358ac	13603	ok	std::__shared_ptr<Aws::Transfer::PartState,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+0x358c0	13616	ok	FUN_000358c0
+0x35924	13656	ok	FUN_00035924
+0x35970	13691	ok	FUN_00035970
+0x359d8	13732	ok	FUN_000359d8
+0x35a40	13773	ok	FUN_00035a40
+0x35aa0	13818	ok	FUN_00035aa0
+0x35b04	13858	ok	FUN_00035b04
+0x35b68	13898	ok	FUN_00035b68
+0x35bcc	13938	ok	FUN_00035bcc
+0x35c30	13978	ok	FUN_00035c30
+0x35c52	13995	ok	Aws::Transfer::TransferHandle::SetContext
+0x35c7c	14011	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_weak_release
+0x35cc0	14038	ok	std::__shared_ptr<Aws::Transfer::TransferManager,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+0x35cd4	14055	ok	std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::clear
+0x35cf2	14069	ok	std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::_M_deallocate_buckets
+0x35d02	14086	ok	std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::~_Hashtable
+0x35d14	14099	ok	std::unique_lock<std::mutex>::unlock
+0x35d44	14121	ok	std::unique_lock<std::mutex>::~unique_lock
+0x35d58	14131	ok	Aws::Transfer::TransferManager::WaitUntilAllFinished
+0x35e74	14187	ok	Aws::Utils::ExclusiveOwnershipResourceManager<unsigned_char*>::Acquire
+0x35ed6	14212	ok	Aws::Transfer::TransferManager::RemoveTask
+0x35f8e	14261	ok	std::__shared_ptr<Aws::Transfer::TransferHandle,(__gnu_cxx::_Lock_policy)2>::__shared_ptr
+0x35fa2	14278	ok	std::__shared_ptr<Aws::Transfer::TransferHandle_const,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<Aws::Transfer::TransferHandle,void>
+0x35fb6	14292	ok	FUN_00035fb6
+0x3614e	14315	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_erase
+0x36174	14335	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::~_Rb_tree
+0x36182	14347	ok	std::function<void(Aws::Http::HttpRequest_const*,Aws::Http::HttpResponse*,long_long)>::operator=
+0x361aa	14365	ok	std::function<void(Aws::Http::HttpRequest_const*,long_long)>::operator=
+0x361d2	14380	ok	std::function<bool(Aws::Http::HttpRequest_const*)>::operator=
+0x361fa	14395	ok	std::function<std::iostream*()>::operator=
+0x3622c	14417	ok	std::function<void(Aws::AmazonWebServiceRequest_const&)>::operator=
+0x36254	14432	ok	std::vector<unsigned_char*,std::allocator<unsigned_char*>>::_M_realloc_insert<unsigned_char*const&>
+0x362f0	14499	ok	std::vector<unsigned_char*,std::allocator<unsigned_char*>>::push_back
+0x36312	14573	ok	Aws::Utils::ExclusiveOwnershipResourceManager<unsigned_char*>::Release
+0x36350	14591	ok	std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::operator=
+0x363f8	14635	ok	Aws::Transfer::TransferManager::CancelAll
+0x36514	14705	ok	std::__shared_ptr<Aws::Transfer::TransferManager,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<Aws::Transfer::TransferManager,void>
+0x3654a	14744	ok	Aws::Delete<Aws::FileSystem::Directory>
+0x36566	14758	ok	Aws::S3::Model::ListObjectsV2Result::~ListObjectsV2Result
+0x365f8	14795	ok	FUN_000365f8
+0x3666c	14833	ok	Aws::S3::Model::UploadPartResult::~UploadPartResult
+0x366b8	14849	ok	FUN_000366b8
+0x3672c	14887	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Rb_tree
+0x36770	14927	ok	Aws::AmazonWebServiceRequest::AmazonWebServiceRequest
+0x36834	14951	ok	Aws::AmazonStreamingWebServiceRequest::AmazonStreamingWebServiceRequest
+0x36884	14966	ok	Aws::S3::Model::PutObjectRequest::PutObjectRequest
+0x36c78	15074	ok	Aws::S3::Model::GetObjectRequest::GetObjectRequest
+0x36f08	15153	ok	Aws::S3::Model::HeadObjectRequest::HeadObjectRequest
+0x370e4	15215	ok	Aws::S3::Model::CreateMultipartUploadRequest::CreateMultipartUploadRequest
+0x37448	15312	ok	Aws::S3::Model::UploadPartRequest::UploadPartRequest
+0x37648	15364	ok	Aws::Transfer::TransferHandle::GetMetadata[abi:cxx11]
+0x3767c	15381	ok	FUN_0003767c
+0x376dc	15400	ok	FUN_000376dc
+0x3775c	15440	ok	FUN_0003775c
+0x377b0	15472	ok	FUN_000377b0
+0x3780e	15491	ok	FUN_0003780e
+0x3784c	15505	ok	FUN_0003784c
+0x378ec	15536	ok	Aws::S3::Model::ListObjectsV2Request::ListObjectsV2Request
+0x37a84	15609	ok	std::_Destroy_aux<false>::__destroy<Aws::S3::Model::CompletedPart*>
+0x37a9a	15619	ok	std::vector<Aws::S3::Model::CompletedPart,std::allocator<Aws::S3::Model::CompletedPart>>::~vector
+0x37ab0	15631	ok	std::vector<Aws::S3::Model::CompletedPart,std::allocator<Aws::S3::Model::CompletedPart>>::_M_realloc_insert<Aws::S3::Model::CompletedPart_const&>
+0x37b6c	15690	ok	std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::ListObjectsV2Request_const&,Aws::Utils::Outcome<Aws::S3::Model::ListObjectsV2Result,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>::function
+0x37b94	15707	ok	std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::UploadPartRequest_const&,Aws::Utils::Outcome<Aws::S3::Model::UploadPartResult,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>::function
+0x37bbc	15724	ok	Aws::Delete<std::streambuf>
+0x37bd8	15738	ok	FUN_00037bd8
+0x37c54	15776	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Reuse_or_alloc_node::operator()
+0x37cb6	15820	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Reuse_or_alloc_node>
+0x37d42	15867	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::operator=
+0x37db4	15930	ok	Aws::Transfer::TransferHandle::SetError
+0x37e4c	15956	ok	Aws::Transfer::TransferManager::HandlePutObjectResponse
+0x380b8	16048	ok	Aws::Transfer::TransferManager::HandleGetObjectResponse
+0x384e2	16239	ok	Aws::Transfer::TransferHandle::SetMetadata
+0x38512	16254	ok	Aws::S3::Model::CompletedPart::operator=
+0x38584	16273	ok	std::vector<Aws::S3::Model::CompletedPart,std::allocator<Aws::S3::Model::CompletedPart>>::operator=
+0x386c4	16347	ok	std::_Hashtable<std::shared_ptr<Aws::Transfer::TransferHandle>,std::shared_ptr<Aws::Transfer::TransferHandle>,std::allocator<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Identity,std::equal_to<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::hash<std::shared_ptr<Aws::Transfer::TransferHandle>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<false,true,true>>::_M_rehash
+0x3874c	16398	ok	Aws::Transfer::TransferManager::AddTask
+0x3884c	16461	ok	Aws::Transfer::TransferManager::AbortMultipartUpload
+0x389b4	16527	ok	Aws::Transfer::TransferManager::SubmitUpload
+0x38cbc	16666	ok	std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandle,std::allocator<Aws::Transfer::TransferHandle>,(__gnu_cxx::_Lock_policy)2>>>::~__allocated_ptr
+0x38ccc	16680	ok	Aws::Transfer::TransferManager::DownloadFile
+0x38e3c	16752	ok	Aws::Transfer::TransferManager::DownloadFile
+0x38ee4	16782	ok	Aws::Transfer::TransferManager::RetryDownload
+0x3909c	16867	ok	Aws::Transfer::TransferManager::DownloadFile
+0x3921c	16942	ok	FUN_0003921c
+0x3929c	16967	ok	Aws::Transfer::TransferManager::UploadDirectory
+0x39408	17034	ok	Aws::Transfer::TransferManager::CreateUploadFileHandle
+0x396d8	17152	ok	Aws::Transfer::TransferManager::DoUploadFile
+0x39754	17174	ok	Aws::Transfer::TransferManager::UploadFile
+0x39774	17184	ok	Aws::Transfer::TransferManager::DoUploadFile
+0x39808	17213	ok	Aws::Transfer::TransferManager::UploadFile
+0x39828	17223	ok	Aws::Transfer::TransferManager::RetryUpload
+0x39ba4	17353	ok	Aws::Transfer::TransferManager::RetryUpload
+0x39c08	17376	ok	FUN_00039c08
+0x39ddc	17458	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::TransferHandle,std::allocator<Aws::Transfer::TransferHandle>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x39df0	17473	ok	std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Transfer::PartState,std::allocator<Aws::Transfer::PartState>,(__gnu_cxx::_Lock_policy)2>>>::~__allocated_ptr
+0x39e00	17487	ok	FUN_00039e00
+0x39e74	17514	ok	std::_Sp_counted_ptr_inplace<Aws::Transfer::PartState,std::allocator<Aws::Transfer::PartState>,(__gnu_cxx::_Lock_policy)2>::_M_destroy
+0x39e88	17529	ok	Aws::Transfer::TransferManager::DoSinglePartUpload
+0x3a39c	17805	ok	Aws::Transfer::TransferManager::DoSinglePartUpload
+0x3a428	17827	ok	Aws::Transfer::TransferManager::DoSinglePartDownload
+0x3a854	18040	ok	Aws::Transfer::TransferManager::InitializePartsForDownload
+0x3acc4	18274	ok	Aws::Transfer::TransferManager::DoDownload
+0x3b298	18614	ok	FUN_0003b298
+0x3b2b4	18624	ok	FUN_0003b2b4
+0x3b2ec	18634	ok	Aws::Transfer::TransferManagerConfiguration::TransferManagerConfiguration
+0x3b458	18690	ok	Aws::Transfer::TransferManager::TransferManager
+0x3b57c	18768	ok	Aws::Transfer::TransferManager::Create
+0x3b62c	18813	ok	Aws::Transfer::TransferManager::~TransferManager
+0x3b6f2	18874	ok	FUN_0003b6f2
+0x3b714	18884	ok	std::_Function_base::_Base_manager<Aws::Client::MakeAsyncOperation<Aws::S3::S3Client,Aws::S3::Model::UploadPartRequest,std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::UploadPartRequest_const&,Aws::Utils::Outcome<Aws::S3::Model::UploadPartResult,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>,std::shared_ptr<Aws::Client::AsyncCallerContext_const>,Aws::Utils::Outcome<Aws::S3::Model::UploadPartResult,Aws::S3::S3Error>(Aws::S3::S3Client::*&)(Aws::S3::Model::UploadPartRequest_const&)const,Aws::Utils::Threading::Executor>(Aws::Utils::Outcome<Aws::S3::Model::UploadPartResult,Aws::S3::S3Error>(Aws::S3::S3Client::*&)(Aws::S3::Model::UploadPartRequest_const&)const,Aws::S3::S3Client_const*,Aws::S3::Model::UploadPartRequest_const&,std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::UploadPartRequest_const&,Aws::Utils::Outcome<Aws::S3::Model::UploadPartResult,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&,Aws::Utils::Threading::Executor*)::{lambda()#1}>::_M_manager
+0x3b7b0	18933	ok	Aws::Transfer::TransferManager::DoMultiPartUpload
+0x3c2f8	19505	ok	Aws::Transfer::TransferManager::DoMultiPartUpload
+0x3c384	19527	ok	Aws::S3::Model::ListObjectsV2Request::~ListObjectsV2Request
+0x3c3e8	19549	ok	FUN_0003c3e8
+0x3c408	19560	ok	FUN_0003c408
+0x3c4f0	19611	ok	Aws::S3::S3Client::ListObjectsV2Async<Aws::S3::Model::ListObjectsV2Request>
+0x3c514	19625	ok	std::_Function_base::_Base_manager<Aws::Client::MakeAsyncOperation<Aws::S3::S3Client,Aws::S3::Model::ListObjectsV2Request,std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::ListObjectsV2Request_const&,Aws::Utils::Outcome<Aws::S3::Model::ListObjectsV2Result,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>,std::shared_ptr<Aws::Client::AsyncCallerContext_const>,Aws::Utils::Outcome<Aws::S3::Model::ListObjectsV2Result,Aws::S3::S3Error>(Aws::S3::S3Client::*&)(Aws::S3::Model::ListObjectsV2Request_const&)const,Aws::Utils::Threading::Executor>(Aws::Utils::Outcome<Aws::S3::Model::ListObjectsV2Result,Aws::S3::S3Error>(Aws::S3::S3Client::*&)(Aws::S3::Model::ListObjectsV2Request_const&)const,Aws::S3::S3Client_const*,Aws::S3::Model::ListObjectsV2Request_const&,std::function<void(Aws::S3::S3Client_const*,Aws::S3::Model::ListObjectsV2Request_const&,Aws::Utils::Outcome<Aws::S3::Model::ListObjectsV2Result,Aws::S3::S3Error>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&)>const&,std::shared_ptr<Aws::Client::AsyncCallerContext_const>const&,Aws::Utils::Threading::Executor*)::{lambda()#1}>::_M_manager
+0x3c5b0	19674	ok	Aws::Transfer::TransferManager::DownloadToDirectory
+0x3c7d4	19780	ok	Aws::Transfer::TransferManager::HandleListObjectsResponse
+0x3ce18	20026	ok	Aws::S3::Model::ListObjectsV2Request::~ListObjectsV2Request
+0x3ce2c	20035	ok	Aws::S3::Model::CompleteMultipartUploadRequest::~CompleteMultipartUploadRequest
+0x3ceb8	20063	ok	Aws::Transfer::TransferManager::HandleUploadPartResponse
+0x3d8a2	20508	ok	Aws::S3::Model::CompleteMultipartUploadRequest::~CompleteMultipartUploadRequest
+0x3d8b4	20518	ok	Aws::S3::Model::AbortMultipartUploadRequest::~AbortMultipartUploadRequest
+0x3d8fc	20536	ok	Aws::Transfer::TransferManager::WaitForCancellationAndAbortUpload
+0x3de44	20708	ok	Aws::S3::Model::AbortMultipartUploadRequest::~AbortMultipartUploadRequest
+0x3de56	20718	ok	FUN_0003de56
+0x3de68	20727	ok	FUN_0003de68
+0x3deb0	20749	ok	Aws::Transfer::PartState::PartState
+0x3def4	20767	ok	Aws::Transfer::PartState::PartState
+0x3df44	20787	ok	Aws::Transfer::PartState::Reset
+0x3df4e	20794	ok	std::__mutex_base::__mutex_base
+0x3df5c	20806	ok	Aws::Transfer::operator<<
+0x3dfe8	20843	ok	Aws::Transfer::TransferHandle::ShouldContinue
+0x3dffc	20851	ok	Aws::Transfer::TransferHandle::GetId[abi:cxx11]
+0x3e00c	20858	ok	Aws::Transfer::TransferHandle::ApplyDownloadConfiguration
+0x3e03c	20870	ok	Aws::Transfer::TransferHandle::GetStatus
+0x3e05a	20883	ok	Aws::Transfer::TransferHandle::CleanupDownloadStream
+0x3e0aa	20906	ok	Aws::Transfer::TransferHandle::HasQueuedParts
+0x3e0cc	20919	ok	Aws::Transfer::TransferHandle::HasPendingParts
+0x3e0ee	20932	ok	Aws::Transfer::TransferHandle::HasFailedParts
+0x3e110	20945	ok	Aws::Transfer::TransferHandle::HasParts
+0x3e144	20967	ok	Aws::Transfer::PartState::OnDataTransferred
+0x3e238	21033	ok	Aws::Transfer::TransferHandle::Cancel
+0x3e2d0	21059	ok	Aws::Transfer::TransferHandle::Restart
+0x3e374	21088	ok	Aws::Transfer::TransferHandle::WaitUntilFinished
+0x3e3c8	21109	ok	Aws::Transfer::TransferHandle::UpdateStatus
+0x3e588	21174	ok	FUN_0003e588
+0x3e59c	21183	ok	Aws::Client::AWSError<Aws::S3::S3Errors>::AWSError
+0x3e670	21212	ok	FUN_0003e670
+0x3e692	21229	ok	std::__shared_ptr<Aws::Transfer::PartState,(__gnu_cxx::_Lock_policy)2>::operator=
+0x3e6b8	21253	ok	Aws::Transfer::TransferHandle::TransferHandle
+0x3e824	21297	ok	Aws::Transfer::TransferHandle::TransferHandle
+0x3e994	21341	ok	Aws::Transfer::TransferHandle::TransferHandle
+0x3eb10	21385	ok	Aws::Transfer::TransferHandle::TransferHandle
+0x3ec90	21433	ok	Aws::Transfer::TransferHandle::~TransferHandle
+0x3ed12	21471	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::erase
+0x3edb4	21547	ok	std::operator<
+0x3edbe	21556	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_insert_node
+0x3edec	21583	ok	std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_M_get_insert_unique_pos
+0x3ee4c	21630	ok	Aws::Transfer::TransferHandle::AddMetadataEntry
+0x3effa	21757	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_copy<std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_Alloc_node>
+0x3f084	21804	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_Rb_tree
+0x3f0c6	21844	ok	Aws::Transfer::TransferHandle::GetCompletedParts
+0x3f0fa	21861	ok	Aws::Transfer::TransferHandle::GetQueuedParts
+0x3f12e	21878	ok	Aws::Transfer::TransferHandle::GetPendingParts
+0x3f162	21895	ok	Aws::Transfer::TransferHandle::GetFailedParts
+0x3f196	21912	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_get_insert_unique_pos
+0x3f1e6	21955	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_get_insert_hint_unique_pos
+0x3f276	22021	ok	std::map<int,std::shared_ptr<Aws::Transfer::PartState>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::operator[]
+0x3f2e4	22069	ok	Aws::Transfer::TransferHandle::ChangePartToFailed
+0x3f3e4	22119	ok	std::map<int,std::shared_ptr<Aws::Transfer::PartState>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::operator[]
+0x3f450	22167	ok	Aws::Transfer::TransferHandle::ChangePartToCompleted
+0x3f5e8	22258	ok	Aws::Transfer::TransferHandle::AddQueuedPart
+0x3f63c	22284	ok	Aws::Transfer::TransferHandle::AddPendingPart
+0x3f68a	22309	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_Reuse_or_alloc_node::operator()
+0x3f6ea	22363	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_M_copy<std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_Reuse_or_alloc_node>
+0x3f776	22410	ok	std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::operator=
+0x3f7e8	22473	ok	Aws::Transfer::TransferHandle::GetAllPartsTransactional
+0x3f8b0	22502	ok	Aws::SimpleStringStream::~SimpleStringStream
+0x3f8b8	22515	ok	Aws::SimpleStringStream::~SimpleStringStream
+0x3f8c8	22522	ok	Aws::SimpleStringStream::~SimpleStringStream
+0x3f8d0	22529	ok	Aws::Transfer::TransferHandle::WritePartToDownloadStream[abi:cxx11]
+0x3fc18	22647	ok	Aws::SimpleStringStream::~SimpleStringStream
+0x3fc2a	22656	ok	Aws::SimpleStringStream::~SimpleStringStream
+0x3fc3a	22663	ok	Aws::SimpleStringStream::~SimpleStringStream
+0x3fc40	22670	ok	Aws::SimpleStringStream::~SimpleStringStream
+0x3fc4c	22686	ok	VehicleSignalPlugin::metaObject
+0x3fc74	22698	ok	VehicleSignalModule::metaObject
+0x3fc9c	22710	ok	VehicleSignalModule::updateElectricPercent
+0x3fcc8	22724	ok	VehicleSignalModule::updateElectricDistanceRemain
+0x3fcf8	22739	ok	VehicleSignalModule::updateCurrentSpeend
+0x3fd28	22753	ok	VehicleSignalModule::updateCurrentPower
+0x3fd58	22767	ok	VehicleSignalModule::updateAverageSpeend
+0x3fd88	22781	ok	VehicleSignalModule::updateDriveTime
+0x3fdb8	22795	ok	VehicleSignalModule::updateDriveDistance
+0x3fde8	22809	ok	VehicleSignalModule::updateTirePressureFront
+0x3fe18	22824	ok	VehicleSignalModule::updateTirePressureBack
+0x3fe48	22838	ok	VehicleSignalModule::updateMileage
+0x3fe78	22852	ok	VehicleSignalModule::updateTemperapture
+0x3fea8	22866	ok	VehicleSignalModule::updateLampStatus
+0x3fedc	22879	ok	VehicleSignalModule::updateWarningInfo
+0x3ff10	22892	ok	VehicleSignalModule::updateEngineOil
+0x3ff40	22906	ok	VehicleSignalModule::updateOil
+0x3ff70	22920	ok	VehicleSignalModule::updateRPM
+0x3ffa0	22934	ok	VehicleSignalModule::updateGear
+0x3ffd0	22948	ok	FUN_0003ffd0
+0x403f0	23172	ok	qt_plugin_query_metadata
+0x403fc	23178	ok	QWeakPointer<QObject>::~QWeakPointer
+0x40416	23191	ok	QPointer<QObject>::~QPointer
+0x40422	23198	ok	QWeakPointer<QObject>::assign<QObject>
+0x40478	23237	ok	qt_plugin_instance
+0x40518	23265	ok	VehicleSignalPlugin::qt_metacast
+0x40554	23285	ok	VehicleSignalModule::qt_metacast
+0x40584	23304	ok	VehicleSignalPlugin::qt_metacall
+0x40588	23311	ok	VehicleSignalModule::qt_metacall
+0x405c4	23340	ok	VehicleSignalModuleImpl::metaObject
+0x405ec	23352	ok	VehicleSignalModuleImpl::updateElectricPercent
+0x40618	23367	ok	VehicleSignalModuleImpl::updateElectricDistanceRemain
+0x40648	23382	ok	VehicleSignalModuleImpl::updateCurrentSpeend
+0x40678	23397	ok	VehicleSignalModuleImpl::updateCurrentPower
+0x406a8	23412	ok	VehicleSignalModuleImpl::updateAverageSpeend
+0x406d8	23427	ok	VehicleSignalModuleImpl::updateDriveTime
+0x40708	23441	ok	VehicleSignalModuleImpl::updateDriveDistance
+0x40738	23456	ok	VehicleSignalModuleImpl::updateTirePressureFront
+0x40768	23471	ok	VehicleSignalModuleImpl::updateTirePressureBack
+0x40798	23486	ok	VehicleSignalModuleImpl::updateMileage
+0x407c8	23500	ok	VehicleSignalModuleImpl::updateTemperapture
+0x407f8	23515	ok	VehicleSignalModuleImpl::updateLampStatus
+0x4082c	23528	ok	VehicleSignalModuleImpl::updateWarningInfo
+0x40860	23541	ok	VehicleSignalModuleImpl::updateEngineOil
+0x40890	23556	ok	VehicleSignalModuleImpl::updateOil
+0x408c0	23570	ok	VehicleSignalModuleImpl::updateRPM
+0x408f0	23584	ok	VehicleSignalModuleImpl::updateGear
+0x40920	23598	ok	FUN_00040920
+0x40bb8	23841	ok	VehicleSignalModuleImpl::qt_metacast
+0x40be8	23860	ok	VehicleSignalModuleImpl::qt_metacall
+0x40c24	23889	ok	logctrl::metaObject
+0x40c4c	23901	ok	logctrl::uploadProgerss
+0x40c78	23915	ok	FUN_00040c78
+0x40d00	23954	ok	logctrl::qt_metacast
+0x40d2c	23972	ok	logctrl::qt_metacall
+0x40d68	24000	ok	_DT_FINI
+0x5d000		external	<EXTERNAL>::QByteArray::append
+0x5d004		external	<EXTERNAL>::std::__cxx11::ostringstream::ostringstream
+0x5d008		external	<EXTERNAL>::CfcpControl::getInstance
+0x5d00c		external	<EXTERNAL>::QMetaType::unregisterConverterFunction
+0x5d010		external	<EXTERNAL>::fopen64
+0x5d01c		external	<EXTERNAL>::std::_Rb_tree_increment
+0x5d020		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x5d024		external	<EXTERNAL>::std::__cxx11::string::resize
+0x5d028		external	<EXTERNAL>::__isoc99_sscanf
+0x5d02c		external	<EXTERNAL>::fprintf
+0x5d030		external	<EXTERNAL>::QObject::connectImpl
+0x5d034		external	<EXTERNAL>::__cxa_guard_abort
+0x5d038		external	<EXTERNAL>::WifiControl::getInstance
+0x5d03c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x5d040		external	<EXTERNAL>::QTextStream::operator<<
+0x5d044		external	<EXTERNAL>::Aws::FileSystem::DirectoryTree::TraverseDepthFirst
+0x5d04c		external	<EXTERNAL>::Aws::S3::S3Client::S3Client
+0x5d050		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x5d054		external	<EXTERNAL>::AlibabaCloud::OSS::ShutdownSdk
+0x5d058		external	<EXTERNAL>::std::__cxx11::stringstream::~stringstream
+0x5d05c		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x5d060		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x5d068		external	<EXTERNAL>::AlibabaCloud::OSS::ClientConfiguration::ClientConfiguration
+0x5d06c		external	<EXTERNAL>::Aws::Utils::Xml::XmlDocument::XmlDocument
+0x5d070		external	<EXTERNAL>::std::istream::seekg
+0x5d074		external	<EXTERNAL>::Aws::Utils::Json::JsonValue::~JsonValue
+0x5d078		external	libgcc_s.so.1::__aeabi_uldivmod
+0x5d080		external	<EXTERNAL>::fclose
+0x5d084		external	<EXTERNAL>::QString::fromUtf8_helper
+0x5d088		external	<EXTERNAL>::std::bad_weak_ptr::~bad_weak_ptr
+0x5d08c		external	<EXTERNAL>::std::fstream::fstream
+0x5d090		external	<EXTERNAL>::QMetaType::registerNormalizedTypedef
+0x5d098		external	<EXTERNAL>::std::ostream::tellp
+0x5d09c		external	<EXTERNAL>::std::__cxx11::stringbuf::str
+0x5d0a0		external	<EXTERNAL>::QObject::childEvent
+0x5d0a4		external	<EXTERNAL>::spappframework::ModuleManager::self
+0x5d0ac		external	<EXTERNAL>::QString::toUpper
+0x5d0b0		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x5d0b4		external	<EXTERNAL>::QString::toUtf8_helper
+0x5d0b8		external	<EXTERNAL>::std::istream::seekg
+0x5d0bc		external	<EXTERNAL>::aiot_sysdep_set_portfile
+0x5d0c4		external	<EXTERNAL>::QThread::qt_metacast
+0x5d0c8		external	<EXTERNAL>::std::iostream::~iostream
+0x5d0cc		external	<EXTERNAL>::Aws::Utils::Logging::GetLogSystem
+0x5d0d4		external	<EXTERNAL>::Aws::S3::Model::HeadObjectRequest::HeadObjectRequest
+0x5d0d8		external	<EXTERNAL>::std::ostream::operator<<
+0x5d0dc		external	<EXTERNAL>::std::ostream::operator<<
+0x5d0e0		external	<EXTERNAL>::operator.new
+0x5d0e4		external	<EXTERNAL>::AlibabaCloud::OSS::ServiceRequest::setTransferProgress
+0x5d0ec		external	<EXTERNAL>::CfcpControl::startCFCP
+0x5d0f0		external	<EXTERNAL>::std::__cxx11::string::append
+0x5d0f4		external	<EXTERNAL>::QObject::timerEvent
+0x5d0f8		external	<EXTERNAL>::std::terminate
+0x5d0fc		external	<EXTERNAL>::LogLoadHelper::getInstance
+0x5d100		external	<EXTERNAL>::Aws::FileSystem::DirectoryTree::DirectoryTree
+0x5d104		external	<EXTERNAL>::std::_Rb_tree_insert_and_rebalance
+0x5d108		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x5d10c		external	<EXTERNAL>::QTextStream::operator<<
+0x5d110		external	<EXTERNAL>::Aws::S3::Model::UploadPartRequest::UploadPartRequest
+0x5d114		external	<EXTERNAL>::__cxa_begin_catch
+0x5d118		external	<EXTERNAL>::Aws::Utils::Json::JsonValue::JsonValue
+0x5d11c		external	<EXTERNAL>::std::__cxx11::string::string
+0x5d120		external	<EXTERNAL>::OTAControl::getInstance
+0x5d124		external	<EXTERNAL>::std::condition_variable::~condition_variable
+0x5d134		external	<EXTERNAL>::QMetaType::typeName
+0x5d138		external	<EXTERNAL>::std::ostream::operator<<
+0x5d13c		external	<EXTERNAL>::Aws::Free
+0x5d140		external	<EXTERNAL>::QObject::customEvent
+0x5d144		external	<EXTERNAL>::QObject::metaObject
+0x5d148		external	<EXTERNAL>::__gmon_start__
+0x5d14c		external	<EXTERNAL>::OTAControl::checkDeviceRegister
+0x5d150		external	<EXTERNAL>::QByteArray::append
+0x5d154		external	<EXTERNAL>::Aws::ShutdownAPI
+0x5d158		external	<EXTERNAL>::std::operator<<
+0x5d15c		external	<EXTERNAL>::std::operator<<
+0x5d160		external	<EXTERNAL>::std::__throw_system_error
+0x5d168		external	<EXTERNAL>::Aws::Utils::Stream::DefaultUnderlyingStream::DefaultUnderlyingStream
+0x5d16c		external	<EXTERNAL>::Aws::Utils::Json::JsonValue::JsonValue
+0x5d170		external	<EXTERNAL>::QString::number
+0x5d174		external	<EXTERNAL>::Aws::S3::Model::CreateMultipartUploadRequest::CreateMultipartUploadRequest
+0x5d178		external	<EXTERNAL>::Aws::Client::AsyncCallerContext::AsyncCallerContext
+0x5d17c		external	<EXTERNAL>::Aws::Utils::Stream::PreallocatedStreamBuf::PreallocatedStreamBuf
+0x5d184		external	<EXTERNAL>::pthread_mutex_lock
+0x5d188		external	<EXTERNAL>::property_get
+0x5d18c		external	<EXTERNAL>::Aws::Utils::Xml::XmlDocument::XmlDocument
+0x5d190		external	<EXTERNAL>::std::ostream::_M_insert<bool>
+0x5d198		external	<EXTERNAL>::std::_Rb_tree_increment
+0x5d1a0		external	<EXTERNAL>::QTextStream::operator<<
+0x5d1a4		external	<EXTERNAL>::QString::fromAscii_helper
+0x5d1a8		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x5d1ac		external	<EXTERNAL>::std::__throw_bad_function_call
+0x5d1b0		external	<EXTERNAL>::Aws::Utils::Xml::XmlDocument::operator=
+0x5d1b4		external	<EXTERNAL>::LogLoadHelper::signalCreateDialog
+0x5d1b8		external	<EXTERNAL>::Aws::Client::ClientConfiguration::ClientConfiguration
+0x5d1bc		external	<EXTERNAL>::Aws::S3::Model::CompleteMultipartUploadRequest::CompleteMultipartUploadRequest
+0x5d1c0		external	<EXTERNAL>::QDateTime::toString
+0x5d1c8		external	<EXTERNAL>::AlibabaCloud::OSS::InitializeSdk
+0x5d1cc		external	<EXTERNAL>::memcpy
+0x5d1d0		external	<EXTERNAL>::__aeabi_atexit
+0x5d1d4		external	<EXTERNAL>::std::__cxx11::string::append
+0x5d1d8		external	<EXTERNAL>::QMetaType::registerConverterFunction
+0x5d1dc		external	<EXTERNAL>::memmove
+0x5d1e4		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x5d1e8		external	<EXTERNAL>::CfcpControl::setIntVehiclePropValue
+0x5d1ec		external	<EXTERNAL>::std::__cxx11::string::~string
+0x5d1f0		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x5d1f8		external	<EXTERNAL>::QTextStream::operator<<
+0x5d200		external	<EXTERNAL>::QObject::QObject
+0x5d204		external	<EXTERNAL>::QObject::~QObject
+0x5d208		external	<EXTERNAL>::Aws::S3::Model::GetObjectRequest::GetObjectRequest
+0x5d210		external	<EXTERNAL>::IpcModulePlugin::getIpcModule
+0x5d214		external	<EXTERNAL>::std::_Rb_tree_rebalance_for_erase
+0x5d218		external	<EXTERNAL>::Aws::Utils::Xml::XmlDocument::XmlDocument
+0x5d21c		external	<EXTERNAL>::AlibabaCloud::OSS::OssClient::PutObject
+0x5d220		external	<EXTERNAL>::Aws::Utils::Stream::ResponseStream::~ResponseStream
+0x5d228		external	<EXTERNAL>::dec
+0x5d230		external	<EXTERNAL>::std::__cxx11::string::append
+0x5d234		external	<EXTERNAL>::Aws::Utils::UUID::operator.cast.to.string
+0x5d238		external	<EXTERNAL>::QTextStream::~QTextStream
+0x5d23c		external	<EXTERNAL>::std::chrono::_V2::system_clock::now
+0x5d240		external	<EXTERNAL>::QObject::connect
+0x5d244		external	<EXTERNAL>::__cxa_finalize
+0x5d248		external	<EXTERNAL>::fork
+0x5d24c		external	<EXTERNAL>::std::ostream::_M_insert<unsigned_long>
+0x5d250		external	<EXTERNAL>::CfcpControl::setStringVehiclePropValue
+0x5d254		external	<EXTERNAL>::std::operator<<
+0x5d258		external	<EXTERNAL>::__cxa_rethrow
+0x5d25c		external	<EXTERNAL>::property_set
+0x5d260		external	<EXTERNAL>::std::__throw_logic_error
+0x5d264		external	<EXTERNAL>::std::ios::~ios
+0x5d26c		external	<EXTERNAL>::__cxa_end_cleanup
+0x5d270		external	<EXTERNAL>::std::istream::tellg
+0x5d274		external	<EXTERNAL>::std::__cxx11::string::rfind
+0x5d278		external	<EXTERNAL>::__cxa_pure_virtual
+0x5d27c		external	<EXTERNAL>::std::__cxx11::ostringstream::~ostringstream
+0x5d280		external	<EXTERNAL>::std::__throw_length_error
+0x5d284		external	<EXTERNAL>::LogLoadHelper::uploadLogProgessUpdate
+0x5d288		external	<EXTERNAL>::QTextStream::operator<<
+0x5d28c		external	<EXTERNAL>::operator.delete
+0x5d290		external	<EXTERNAL>::Aws::S3::Model::CompletedMultipartUpload::CompletedMultipartUpload
+0x5d294		external	<EXTERNAL>::__cxa_guard_acquire
+0x5d298		external	<EXTERNAL>::strlen
+0x5d2a0		external	<EXTERNAL>::QThread::qt_metacall
+0x5d2a4		external	<EXTERNAL>::CfcpControl::setIntVectorVehiclePropValue
+0x5d2a8		external	<EXTERNAL>::std::__cxx11::stringstream::stringstream
+0x5d2ac		external	<EXTERNAL>::QArrayData::deallocate
+0x5d2b0		external	<EXTERNAL>::qt_message_output
+0x5d2b4		external	<EXTERNAL>::QThread::sleep
+0x5d2b8		external	<EXTERNAL>::std::ostream::_M_insert<unsigned_long_long>
+0x5d2bc		external	<EXTERNAL>::AlibabaCloud::OSS::OssClient::DisableRequest
+0x5d2c0		external	<EXTERNAL>::QByteArray::reallocData
+0x5d2c8		external	<EXTERNAL>::std::_Rb_tree_decrement
+0x5d2cc		external	<EXTERNAL>::QTextStream::operator<<
+0x5d2d0		external	<EXTERNAL>::QTextStream::operator<<
+0x5d2d4		external	<EXTERNAL>::std::__cxx11::string::find
+0x5d2d8		external	<EXTERNAL>::std::ios_base::Init::~Init
+0x5d2dc		external	<EXTERNAL>::QString::endsWith
+0x5d2e0		external	<EXTERNAL>::std::__cxx11::string::substr
+0x5d2e4		external	<EXTERNAL>::std::__cxx11::string::compare
+0x5d2e8		external	<EXTERNAL>::Aws::Malloc
+0x5d2ec		external	<EXTERNAL>::__pthread_key_create
+0x5d2f0		external	<EXTERNAL>::QMetaObject::normalizedType
+0x5d2f4		external	<EXTERNAL>::std::ostream::operator<<
+0x5d2f8		external	<EXTERNAL>::QObject::qt_metacast
+0x5d300		external	<EXTERNAL>::std::__cxx11::string::compare
+0x5d308		external	<EXTERNAL>::QThread::event
+0x5d30c		external	<EXTERNAL>::QListData::dispose
+0x5d310		external	<EXTERNAL>::Aws::Utils::Xml::XmlDocument::~XmlDocument
+0x5d314		external	<EXTERNAL>::QObject::disconnectNotify
+0x5d318		external	<EXTERNAL>::CfcpControl::stopCFCP
+0x5d31c		external	<EXTERNAL>::Aws::Utils::Threading::PooledThreadExecutor::PooledThreadExecutor
+0x5d320		external	<EXTERNAL>::sprintf
+0x5d324		external	<EXTERNAL>::QTextStream::operator<<
+0x5d328		external	<EXTERNAL>::QTextStream::operator<<
+0x5d32c		external	<EXTERNAL>::Aws::S3::Model::ListObjectsV2Request::ListObjectsV2Request
+0x5d330		external	<EXTERNAL>::std::__cxx11::string::string
+0x5d334		external	<EXTERNAL>::Aws::Utils::Json::JsonValue::JsonValue
+0x5d338		external	<EXTERNAL>::std::condition_variable::notify_all
+0x5d33c		external	<EXTERNAL>::Aws::SimpleStringStream::SimpleStringStream
+0x5d340		external	<EXTERNAL>::std::type_info::operator==
+0x5d344		external	<EXTERNAL>::WifiControl::getCurrentWifiState
+0x5d34c		external	<EXTERNAL>::std::__cxx11::string::rfind
+0x5d350		external	<EXTERNAL>::Aws::InitAPI
+0x5d354		external	<EXTERNAL>::QObject::disconnect
+0x5d358		external	<EXTERNAL>::std::iostream::iostream
+0x5d35c		external	<EXTERNAL>::OTAControl::send_bootstrap_request
+0x5d360		external	<EXTERNAL>::std::ostream::seekp
+0x5d364		external	<EXTERNAL>::Aws::S3::Model::PutObjectRequest::PutObjectRequest
+0x5d368		external	<EXTERNAL>::QMetaObject::activate
+0x5d36c		external	<EXTERNAL>::strcmp
+0x5d370		external	<EXTERNAL>::QObject::eventFilter
+0x5d374		external	<EXTERNAL>::QDateTime::currentDateTime
+0x5d378		external	<EXTERNAL>::QByteArray::endsWith
+0x5d37c		external	<EXTERNAL>::QThread::currentThreadId
+0x5d380		external	<EXTERNAL>::Aws::S3::Model::CompletedPart::CompletedPart
+0x5d384		external	<EXTERNAL>::QThread::QThread
+0x5d388		external	<EXTERNAL>::rand
+0x5d38c		external	<EXTERNAL>::QObject::connectNotify
+0x5d390		external	<EXTERNAL>::memset
+0x5d394		external	<EXTERNAL>::AlibabaCloud::OSS::OssClient::OssClient
+0x5d398		external	<EXTERNAL>::std::condition_variable::notify_one
+0x5d39c		external	<EXTERNAL>::QMetaType::hasRegisteredConverterFunction
+0x5d3a0		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared
+0x5d3a8		external	<EXTERNAL>::Aws::Utils::Stream::SimpleStreamBuf::str[abi:cxx11]
+0x5d3ac		external	<EXTERNAL>::QMessageLogger::debug
+0x5d3b0		external	<EXTERNAL>::hex
+0x5d3b4		external	<EXTERNAL>::time
+0x5d3b8		external	<EXTERNAL>::QObject::event
+0x5d3bc		external	<EXTERNAL>::__cxa_allocate_exception
+0x5d3c0		external	<EXTERNAL>::srand
+0x5d3c4		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x5d3c8		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x5d3cc		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared
+0x5d3d0		external	<EXTERNAL>::Aws::Utils::UUID::PseudoRandomUUID
+0x5d3d8		external	<EXTERNAL>::QDateTime::~QDateTime
+0x5d3dc		external	<EXTERNAL>::OTAControl::registerDev
+0x5d3e0		external	libgcc_s.so.1::__aeabi_ldivmod
+0x5d3e4		external	<EXTERNAL>::std::__cxx11::string::reserve
+0x5d3e8		external	<EXTERNAL>::std::istream::read
+0x5d3ec		external	<EXTERNAL>::Aws::AmazonStreamingWebServiceRequest::~AmazonStreamingWebServiceRequest
+0x5d3f0		external	<EXTERNAL>::Aws::Utils::Stream::SimpleStreamBuf::~SimpleStreamBuf
+0x5d3f4		external	<EXTERNAL>::__cxa_throw
+0x5d3f8		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x5d3fc		external	<EXTERNAL>::Aws::Client::AWSClient::AppendToUserAgent
+0x5d400		external	<EXTERNAL>::waitpid
+0x5d404		external	<EXTERNAL>::QMetaType::registerNormalizedType
+0x5d408		external	<EXTERNAL>::execl
+0x5d40c		external	<EXTERNAL>::pthread_cond_timedwait
+0x5d410		external	<EXTERNAL>::QString::chop
+0x5d414		external	<EXTERNAL>::__cxa_end_catch
+0x5d418		external	<EXTERNAL>::QThread::start
+0x5d41c		external	<EXTERNAL>::std::ostream::flush
+0x5d420		external	<EXTERNAL>::QThread::~QThread
+0x5d424		external	<EXTERNAL>::Aws::Utils::DateTime::DateTime
+0x5d428		external	<EXTERNAL>::std::condition_variable::wait
+0x5d42c		external	<EXTERNAL>::Aws::S3::Model::AbortMultipartUploadRequest::AbortMultipartUploadRequest
+0x5d430		external	<EXTERNAL>::std::__detail::_Prime_rehash_policy::_M_need_rehash
+0x5d438		external	<EXTERNAL>::QObject::qt_metacall
+0x5d43c		external	libgcc_s.so.1::__aeabi_uidivmod
+0x5d444		external	<EXTERNAL>::__dynamic_cast
+0x5d448		external	<EXTERNAL>::std::chrono::_V2::steady_clock::now
+0x5d44c		external	<EXTERNAL>::AlibabaCloud::OSS::PutObjectRequest::PutObjectRequest
+0x5d450		external	<EXTERNAL>::std::ios_base::Init::Init
+0x5d454		external	<EXTERNAL>::aiot_state_set_logcb
+0x5d458		external	<EXTERNAL>::strtok
+0x5d45c		external	<EXTERNAL>::__cxa_guard_release
+0x5d460		external	<EXTERNAL>::pthread_mutex_unlock
+0x5d464		external	<EXTERNAL>::spappframework::ModuleProperty::ModuleProperty
+0x5d46c		external	<EXTERNAL>::__gxx_personality_v0
+0x5d470		external	<EXTERNAL>::Aws::Utils::StringUtils::Replace
+0x5d474		external	<EXTERNAL>::Aws::Utils::Stream::ResponseStream::GetUnderlyingStream
+0x5d478		external	<EXTERNAL>::std::condition_variable::condition_variable
+0x5d480		external	<EXTERNAL>::Aws::FileSystem::CreateDirectoryIfNotExists
+0x5d484		external	<EXTERNAL>::std::__throw_bad_alloc
+0x5d488		external	<EXTERNAL>::Aws::Utils::Json::JsonValue::operator=

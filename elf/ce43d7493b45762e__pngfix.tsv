@@ -1,0 +1,149 @@
+address	line	status	symbol
+0x10e20	1	ok	_DT_INIT
+0x10e40	8	ok	<EXTERNAL>::strcmp
+0x10e4c	17	ok	<EXTERNAL>::strtol
+0x10e58	26	ok	<EXTERNAL>::fgetpos
+0x10e64	35	ok	<EXTERNAL>::printf
+0x10e70	44	ok	<EXTERNAL>::fopen
+0x10e7c	53	ok	<EXTERNAL>::inflate
+0x10e88	60	ok	<EXTERNAL>::longjmp
+0x10e94	67	ok	<EXTERNAL>::fflush
+0x10ea0	76	ok	<EXTERNAL>::_setjmp
+0x10eac	85	ok	<EXTERNAL>::png_error
+0x10eb8	92	ok	<EXTERNAL>::inflateReset2
+0x10ec4	99	ok	<EXTERNAL>::free
+0x10ed0	106	ok	<EXTERNAL>::png_read_end
+0x10edc	113	ok	<EXTERNAL>::ferror
+0x10ee8	122	ok	<EXTERNAL>::memcpy
+0x10ef4	131	ok	<EXTERNAL>::perror
+0x10f04	138	ok	<EXTERNAL>::fwrite
+0x10f10	147	ok	<EXTERNAL>::png_set_read_fn
+0x10f1c	154	ok	<EXTERNAL>::malloc
+0x10f28	163	ok	<EXTERNAL>::__libc_start_main
+0x10f34	170	ok	<EXTERNAL>::strerror
+0x10f4c	179	ok	<EXTERNAL>::__ctype_b_loc
+0x10f58	188	ok	<EXTERNAL>::exit
+0x10f64	195	ok	<EXTERNAL>::feof
+0x10f70	204	ok	<EXTERNAL>::png_set_interlace_handling
+0x10f7c	211	ok	<EXTERNAL>::inflateEnd
+0x10f88	218	ok	<EXTERNAL>::strlen
+0x10f94	227	ok	<EXTERNAL>::png_create_info_struct
+0x10fa0	234	ok	<EXTERNAL>::png_set_chunk_malloc_max
+0x10fac	241	ok	<EXTERNAL>::png_read_row
+0x10fbc	248	ok	<EXTERNAL>::fprintf
+0x10fc8	257	ok	<EXTERNAL>::png_read_info
+0x10fd4	264	ok	<EXTERNAL>::__errno_location
+0x10fe0	273	ok	<EXTERNAL>::png_destroy_read_struct
+0x10fec	280	ok	<EXTERNAL>::fclose
+0x10ff8	289	ok	<EXTERNAL>::png_set_chunk_cache_max
+0x11004	296	ok	<EXTERNAL>::fsetpos
+0x11010	305	ok	<EXTERNAL>::png_get_error_ptr
+0x1101c	312	ok	<EXTERNAL>::fputc
+0x11028	321	ok	<EXTERNAL>::inflateInit2_
+0x11038	328	ok	<EXTERNAL>::putc
+0x11044	337	ok	<EXTERNAL>::png_set_user_limits
+0x11050	344	ok	<EXTERNAL>::fseek
+0x1105c	353	ok	<EXTERNAL>::png_get_image_height
+0x11068	360	ok	<EXTERNAL>::png_start_read_image
+0x11074	367	ok	<EXTERNAL>::fputs
+0x11080	376	ok	<EXTERNAL>::strncmp
+0x1108c	385	ok	<EXTERNAL>::abort
+0x11098	392	ok	<EXTERNAL>::getc
+0x110a4	401	ok	<EXTERNAL>::png_create_read_struct
+0x110b0	408	ok	<EXTERNAL>::__assert_fail
+0x110bc	415	ok	FUN_000110bc
+0x116e8	767	ok	entry
+0x11718	778	ok	FUN_00011718
+0x1173c	785	ok	FUN_0001173c
+0x11760	791	ok	FUN_00011760
+0x1178c	797	ok	_FINI_0
+0x117a4	807	ok	_INIT_0
+0x117a8	813	ok	FUN_000117a8
+0x1180c	840	ok	FUN_0001180c
+0x11874	871	ok	FUN_00011874
+0x118ac	894	ok	FUN_000118ac
+0x118f0	907	ok	FUN_000118f0
+0x11920	916	ok	FUN_00011920
+0x119d8	968	ok	FUN_000119d8
+0x11a54	1009	ok	FUN_00011a54
+0x11a78	1030	ok	FUN_00011a78
+0x11a94	1043	ok	FUN_00011a94
+0x11bf0	1108	ok	FUN_00011bf0
+0x11c88	1145	ok	FUN_00011c88
+0x11ce4	1176	ok	FUN_00011ce4
+0x11dd8	1221	ok	FUN_00011dd8
+0x11df4	1228	ok	FUN_00011df4
+0x11e40	1250	ok	FUN_00011e40
+0x11e74	1275	ok	FUN_00011e74
+0x11f80	1336	ok	FUN_00011f80
+0x11fe8	1353	ok	FUN_00011fe8
+0x120d0	1420	ok	FUN_000120d0
+0x12118	1442	ok	FUN_00012118
+0x121ac	1486	ok	FUN_000121ac
+0x1224c	1519	ok	FUN_0001224c
+0x123ec	1607	ok	FUN_000123ec
+0x12444	1625	ok	FUN_00012444
+0x12468	1639	ok	FUN_00012468
+0x12494	1657	ok	FUN_00012494
+0x124c4	1677	ok	FUN_000124c4
+0x127ec	1900	ok	FUN_000127ec
+0x12928	2001	ok	FUN_00012928
+0x1294c	2015	ok	FUN_0001294c
+0x12bf8	2216	ok	FUN_00012bf8
+0x12c48	2240	ok	FUN_00012c48
+0x13614	2751	ok	FUN_00013614
+0x138f8	2892	ok	FUN_000138f8
+0x13f30	3241	ok	FUN_00013f30
+0x13f74	3258	ok	_DT_FINI
+0x29004		external	<EXTERNAL>::__gmon_start__
+0x2900c		external	<EXTERNAL>::malloc
+0x29010		external	<EXTERNAL>::png_get_image_height
+0x29014		external	<EXTERNAL>::_setjmp
+0x29018		external	<EXTERNAL>::__errno_location
+0x2901c		external	<EXTERNAL>::fsetpos
+0x29020		external	<EXTERNAL>::fputs
+0x29024		external	<EXTERNAL>::fflush
+0x29028		external	<EXTERNAL>::fopen
+0x2902c		external	<EXTERNAL>::png_read_end
+0x29030		external	<EXTERNAL>::getc
+0x29034		external	<EXTERNAL>::fgetpos
+0x29038		external	<EXTERNAL>::printf
+0x2903c		external	<EXTERNAL>::free
+0x29040		external	<EXTERNAL>::png_read_row
+0x29044		external	<EXTERNAL>::png_destroy_read_struct
+0x29048		external	<EXTERNAL>::ferror
+0x2904c		external	<EXTERNAL>::__libc_start_main
+0x29050		external	<EXTERNAL>::perror
+0x29054		external	<EXTERNAL>::inflateReset2
+0x29058		external	<EXTERNAL>::fprintf
+0x2905c		external	<EXTERNAL>::png_create_info_struct
+0x29060		external	<EXTERNAL>::abort
+0x29064		external	<EXTERNAL>::fseek
+0x29068		external	<EXTERNAL>::strlen
+0x2906c		external	<EXTERNAL>::png_set_user_limits
+0x29070		external	<EXTERNAL>::png_create_read_struct
+0x29074		external	<EXTERNAL>::strerror
+0x29078		external	<EXTERNAL>::exit
+0x2907c		external	<EXTERNAL>::feof
+0x29080		external	<EXTERNAL>::png_get_error_ptr
+0x29084		external	<EXTERNAL>::putc
+0x29088		external	<EXTERNAL>::memcpy
+0x2908c		external	<EXTERNAL>::png_error
+0x29090		external	<EXTERNAL>::inflateEnd
+0x29094		external	<EXTERNAL>::png_set_chunk_malloc_max
+0x29098		external	<EXTERNAL>::strncmp
+0x2909c		external	<EXTERNAL>::fputc
+0x290a0		external	<EXTERNAL>::fclose
+0x290a4		external	<EXTERNAL>::strcmp
+0x290a8		external	<EXTERNAL>::png_set_interlace_handling
+0x290ac		external	<EXTERNAL>::strtol
+0x290b0		external	<EXTERNAL>::inflate
+0x290b4		external	<EXTERNAL>::png_read_info
+0x290b8		external	<EXTERNAL>::__ctype_b_loc
+0x290bc		external	<EXTERNAL>::png_set_read_fn
+0x290c0		external	<EXTERNAL>::inflateInit2_
+0x290c4		external	<EXTERNAL>::png_start_read_image
+0x290c8		external	<EXTERNAL>::__assert_fail
+0x290cc		external	<EXTERNAL>::png_set_chunk_cache_max
+0x290d0		external	<EXTERNAL>::longjmp
+0x290d4		external	<EXTERNAL>::fwrite

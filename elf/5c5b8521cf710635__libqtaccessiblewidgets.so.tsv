@@ -1,0 +1,903 @@
+address	line	status	symbol
+0x19ee4	1	ok	_DT_INIT
+0x19f04	8	ok	<EXTERNAL>::QListData::realloc
+0x19f10	15	ok	<EXTERNAL>::QTextLayout::lineAt
+0x19f1c	22	ok	<EXTERNAL>::QLineEdit::validator
+0x19f28	29	ok	<EXTERNAL>::QVariant::QVariant
+0x19f34	36	ok	<EXTERNAL>::QTextEdit::isReadOnly
+0x19f54	43	ok	<EXTERNAL>::QTreeView::header
+0x19f60	50	ok	<EXTERNAL>::QProgressBar::minimum
+0x19f6c	57	ok	QWidget::isEnabled
+0x19f78	64	ok	<EXTERNAL>::QAccessibleTextInterface::textAfterOffset
+0x19f84	71	ok	<EXTERNAL>::QTextBlock::position
+0x19f90	78	ok	<EXTERNAL>::QLineEdit::echoMode
+0x19f9c	85	ok	<EXTERNAL>::QAbstractSpinBox::text
+0x19fb8	92	ok	<EXTERNAL>::QToolButton::popupMode
+0x19fc8	99	ok	<EXTERNAL>::QPlainTextEdit::document
+0x19fd4	106	ok	<EXTERNAL>::QTextLine::cursorToX
+0x19ff0	113	ok	<EXTERNAL>::QPlainTextEdit::textCursor
+0x19ffc	120	ok	<EXTERNAL>::QString::remove
+0x1a008	127	ok	<EXTERNAL>::QRect::intersects
+0x1a014	134	ok	<EXTERNAL>::QTextCursor::selectionEnd
+0x1a020	141	ok	<EXTERNAL>::QLineEdit::isReadOnly
+0x1a02c	148	ok	<EXTERNAL>::QTextDocument::documentLayout
+0x1a048	155	ok	<EXTERNAL>::QTextCursor::charFormat
+0x1a054	162	ok	<EXTERNAL>::QHashData::allocateNode
+0x1a060	169	ok	<EXTERNAL>::QTextEdit::cursorRect
+0x1a06c	176	ok	<EXTERNAL>::QGroupBox::isChecked
+0x1a088	183	ok	<EXTERNAL>::QStackedWidget::currentWidget
+0x1a094	190	ok	<EXTERNAL>::QLineEdit::selectedText
+0x1a0b0	197	ok	<EXTERNAL>::QMenu::actionAt
+0x1a0bc	204	ok	<EXTERNAL>::QVariant::toString
+0x1a0c8	211	ok	<EXTERNAL>::QTreeView::isExpanded
+0x1a0d4	218	ok	<EXTERNAL>::QAction::isSeparator
+0x1a0e0	225	ok	<EXTERNAL>::QComboBox::view
+0x1a0ec	232	ok	<EXTERNAL>::QAbstractItemView::selectionModel
+0x1a0f8	239	ok	<EXTERNAL>::QAccessibleWidget::parent
+0x1a104	246	ok	<EXTERNAL>::QVariant::toInt
+0x1a120	253	ok	<EXTERNAL>::QTextBlock::isValid
+0x1a12c	260	ok	<EXTERNAL>::QTextCursor::clearSelection
+0x1a138	267	ok	<EXTERNAL>::QAccessibleWidget::actionNames
+0x1a144	274	ok	<EXTERNAL>::QTextCursor::hasSelection
+0x1a150	281	ok	<EXTERNAL>::QAbstractSlider::maximum
+0x1a15c	288	ok	<EXTERNAL>::QAbstractSlider::minimum
+0x1a168	295	ok	<EXTERNAL>::QString::reallocData
+0x1a174	302	ok	<EXTERNAL>::QAbstractItemView::clearSelection
+0x1a180	309	ok	<EXTERNAL>::__aeabi_uidivmod
+0x1a18c	316	ok	<EXTERNAL>::QWidget::accessibleName
+0x1a198	323	ok	<EXTERNAL>::QListData::append
+0x1a1a4	330	ok	<EXTERNAL>::QString::arg
+0x1a1b0	337	ok	<EXTERNAL>::QPushButton::menu
+0x1a1bc	344	ok	<EXTERNAL>::QTextCursor::movePosition
+0x1a1c8	351	ok	<EXTERNAL>::operator<
+0x1a1e8	358	ok	<EXTERNAL>::QTableView::horizontalHeader
+0x1a1f4	365	ok	<EXTERNAL>::QDoubleSpinBox::value
+0x1a204	372	ok	<EXTERNAL>::QTabBar::count
+0x1a210	379	ok	<EXTERNAL>::QAccessiblePlugin::QAccessiblePlugin
+0x1a21c	386	ok	<EXTERNAL>::QLabel::textFormat
+0x1a228	393	ok	<EXTERNAL>::QLabel::pixmap
+0x1a234	400	ok	<EXTERNAL>::QMenu::activeAction
+0x1a250	407	ok	<EXTERNAL>::QMessageLogger::warning
+0x1a25c	414	ok	<EXTERNAL>::QGroupBox::isCheckable
+0x1a268	421	ok	<EXTERNAL>::QListData::detach
+0x1a274	428	ok	<EXTERNAL>::QAbstractSlider::singleStep
+0x1a290	435	ok	<EXTERNAL>::QTextDocument::QTextDocument
+0x1a29c	442	ok	<EXTERNAL>::QTextStream::operator<<
+0x1a2c8	449	ok	<EXTERNAL>::QTextFormat::~QTextFormat
+0x1a2d4	456	ok	<EXTERNAL>::QTextFormat::operator==
+0x1a2e0	463	ok	<EXTERNAL>::QVariant::~QVariant
+0x1a2ec	470	ok	<EXTERNAL>::QAction::text
+0x1a2f8	477	ok	<EXTERNAL>::QString::fromAscii_helper
+0x1a304	484	ok	<EXTERNAL>::QAbstractButton::isCheckable
+0x1a310	491	ok	<EXTERNAL>::QAction::menu
+0x1a31c	498	ok	<EXTERNAL>::QWidget::pos
+0x1a328	505	ok	<EXTERNAL>::QStackedWidget::currentIndex
+0x1a344	512	ok	<EXTERNAL>::QTabBar::currentIndex
+0x1a350	519	ok	<EXTERNAL>::QFontMetrics::QFontMetrics
+0x1a35c	526	ok	<EXTERNAL>::QTextCursor::blockFormat
+0x1a368	533	ok	<EXTERNAL>::operator.delete
+0x1a374	540	ok	<EXTERNAL>::QString::replace
+0x1a394	547	ok	<EXTERNAL>::QItemSelectionModel::isSelected
+0x1a3a0	554	ok	<EXTERNAL>::QTextLayout::position
+0x1a3ac	561	ok	<EXTERNAL>::memset
+0x1a3b8	570	ok	<EXTERNAL>::__aeabi_atexit
+0x1a3c4	577	ok	<EXTERNAL>::QCalendarWidget::isNavigationBarVisible
+0x1a3d4	584	ok	<EXTERNAL>::QAccessible::queryAccessibleInterface
+0x1a3e0	591	ok	<EXTERNAL>::QTextEdit::textCursor
+0x1a3ec	598	ok	<EXTERNAL>::QAction::isChecked
+0x1a3f8	605	ok	<EXTERNAL>::QTextBlockFormat::QTextBlockFormat
+0x1a404	612	ok	<EXTERNAL>::QFont::~QFont
+0x1a410	619	ok	<EXTERNAL>::QArrayData::deallocate
+0x1a41c	626	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x1a438	633	ok	<EXTERNAL>::QStackedWidget::widget
+0x1a444	640	ok	<EXTERNAL>::QFontMetrics::height
+0x1a450	647	ok	<EXTERNAL>::QString::insert
+0x1a45c	654	ok	<EXTERNAL>::QHashData::rehash
+0x1a468	661	ok	<EXTERNAL>::QVariant::QVariant
+0x1a474	668	ok	<EXTERNAL>::QAbstractItemView::selectionBehavior
+0x1a480	675	ok	<EXTERNAL>::QTextCharFormat::QTextCharFormat
+0x1a48c	682	ok	<EXTERNAL>::QHashData::nextNode
+0x1a498	689	ok	<EXTERNAL>::QWidget::frameGeometry
+0x1a4a4	696	ok	<EXTERNAL>::qt_accHotKey
+0x1a4b0	703	ok	<EXTERNAL>::QProgressBar::value
+0x1a4bc	710	ok	<EXTERNAL>::QHeaderView::sectionSize
+0x1a4f4	717	ok	<EXTERNAL>::QAccessibleWidget::~QAccessibleWidget
+0x1a500	724	ok	<EXTERNAL>::QAbstractScrollArea::cornerWidget
+0x1a50c	731	ok	<EXTERNAL>::QProgressBar::maximum
+0x1a518	738	ok	<EXTERNAL>::QTextDocument::setHtml
+0x1a524	745	ok	<EXTERNAL>::QObject::property
+0x1a540	752	ok	<EXTERNAL>::QAccessibleWidget::state
+0x1a54c	759	ok	<EXTERNAL>::QAction::isEnabled
+0x1a558	766	ok	<EXTERNAL>::QString::mid
+0x1a564	773	ok	<EXTERNAL>::QAccessiblePlugin::~QAccessiblePlugin
+0x1a570	780	ok	<EXTERNAL>::QObject::objectName
+0x1a57c	787	ok	<EXTERNAL>::QItemSelection::QItemSelection
+0x1a588	795	ok	<EXTERNAL>::QAccessibleWidget::addControllingSignal
+0x1a5a0	802	ok	<EXTERNAL>::operator<<
+0x1a5ac	809	ok	<EXTERNAL>::QString::chop
+0x1a5b8	816	ok	<EXTERNAL>::qt_accStripAmp
+0x1a5c4	823	ok	<EXTERNAL>::QAction::isVisible
+0x1a5d0	830	ok	<EXTERNAL>::QFontMetrics::~QFontMetrics
+0x1a5ec	837	ok	<EXTERNAL>::QAbstractItemView::model
+0x1a5f8	844	ok	<EXTERNAL>::QAction::associatedWidgets
+0x1a604	851	ok	<EXTERNAL>::qt_message_output
+0x1a610	858	ok	<EXTERNAL>::QMessageLogger::warning
+0x1a62c	865	ok	<EXTERNAL>::QColor::blue
+0x1a638	872	ok	<EXTERNAL>::QAccessible::registerAccessibleInterface
+0x1a644	879	ok	<EXTERNAL>::operator<<
+0x1a650	886	ok	<EXTERNAL>::QString::fromLatin1_helper
+0x1a65c	893	ok	<EXTERNAL>::QLineEdit::getTextMargins
+0x1a66c	900	ok	<EXTERNAL>::QTableView::verticalHeader
+0x1a678	907	ok	<EXTERNAL>::QTextStream::operator<<
+0x1a684	914	ok	<EXTERNAL>::QAccessibleWidget::text
+0x1a694	921	ok	<EXTERNAL>::QAbstractScrollArea::viewport
+0x1a6a0	928	ok	<EXTERNAL>::QStatusBar::currentMessage
+0x1a6ac	935	ok	<EXTERNAL>::QAccessible::uniqueId
+0x1a6b8	942	ok	<EXTERNAL>::QMenu::actionGeometry
+0x1a6c4	949	ok	<EXTERNAL>::QPixmap::size
+0x1a6d0	956	ok	<EXTERNAL>::QComboBox::lineEdit
+0x1a6dc	963	ok	<EXTERNAL>::QPlainTextEdit::isReadOnly
+0x1a6e8	970	ok	<EXTERNAL>::QLineEdit::selectionStart
+0x1a6f8	977	ok	<EXTERNAL>::QTreeViewPrivate::viewIndex
+0x1a704	984	ok	<EXTERNAL>::QMenu::menuAction
+0x1a720	991	ok	<EXTERNAL>::QWidget::mapFromGlobal
+0x1a72c	998	ok	<EXTERNAL>::QAccessibleWidget::QAccessibleWidget
+0x1a738	1005	ok	<EXTERNAL>::QTextFormat::operator=
+0x1a744	1012	ok	<EXTERNAL>::QTextCursor::insertText
+0x1a750	1019	ok	<EXTERNAL>::QAccessibleWidget::relations
+0x1a76c	1026	ok	<EXTERNAL>::QAbstractButton::isChecked
+0x1a778	1033	ok	<EXTERNAL>::QAccessibleTextInterface::textAtOffset
+0x1a784	1040	ok	<EXTERNAL>::QAbstractItemView::rootIndex
+0x1a790	1047	ok	<EXTERNAL>::QTextCharFormat::font
+0x1a79c	1054	ok	<EXTERNAL>::QItemSelectionModel::currentIndex
+0x1a7a8	1061	ok	<EXTERNAL>::QMetaObject::tr
+0x1a7b4	1068	ok	<EXTERNAL>::QWidget::mapToGlobal
+0x1a7c0	1075	ok	<EXTERNAL>::QFont::style
+0x1a7d0	1082	ok	<EXTERNAL>::QAccessibleWidget::widget
+0x1a7dc	1089	ok	<EXTERNAL>::QAccessibleInterface::~QAccessibleInterface
+0x1a7e8	1096	ok	<EXTERNAL>::__cxa_guard_acquire
+0x1a804	1103	ok	<EXTERNAL>::QTextCursor::selectionStart
+0x1a810	1110	ok	<EXTERNAL>::QAccessibleWidget::QAccessibleWidget
+0x1a81c	1117	ok	<EXTERNAL>::QTextLine::y
+0x1a838	1124	ok	<EXTERNAL>::QAbstractItemView::selectionMode
+0x1a844	1131	ok	<EXTERNAL>::qstrcmp
+0x1a850	1138	ok	<EXTERNAL>::QTextDocument::~QTextDocument
+0x1a85c	1145	ok	<EXTERNAL>::QAccessibleActionInterface::toggleAction
+0x1a868	1152	ok	<EXTERNAL>::QAccessibleObject::QAccessibleObject
+0x1a874	1159	ok	<EXTERNAL>::QString::append
+0x1a880	1166	ok	<EXTERNAL>::QTextCursor::removeSelectedText
+0x1a88c	1173	ok	<EXTERNAL>::QString::operator=
+0x1a898	1180	ok	<EXTERNAL>::QWidget::mapTo
+0x1a8a4	1187	ok	<EXTERNAL>::operator.new
+0x1a8b4	1196	ok	<EXTERNAL>::QListData::dispose
+0x1a8c0	1203	ok	<EXTERNAL>::QToolButton::menu
+0x1a8cc	1210	ok	<EXTERNAL>::QMetaObject::invokeMethod
+0x1a8d8	1217	ok	QWidget::isVisible
+0x1a8f4	1224	ok	<EXTERNAL>::QHashData::free_helper
+0x1a900	1231	ok	<EXTERNAL>::QMenuBar::actionGeometry
+0x1a90c	1238	ok	<EXTERNAL>::__aeabi_idivmod
+0x1a918	1245	ok	<EXTERNAL>::QRect::contains
+0x1a924	1252	ok	<EXTERNAL>::QTextEdit::toPlainText
+0x1a930	1259	ok	<EXTERNAL>::QString::endsWith
+0x1a93c	1266	ok	<EXTERNAL>::QLabel::text
+0x1a948	1273	ok	<EXTERNAL>::QPushButton::isDefault
+0x1a954	1280	ok	<EXTERNAL>::QTextCursor::selectedText
+0x1a960	1287	ok	<EXTERNAL>::QString::replace
+0x1a96c	1294	ok	<EXTERNAL>::QMapDataBase::freeTree
+0x1a978	1301	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x1a984	1308	ok	<EXTERNAL>::QPersistentModelIndex::~QPersistentModelIndex
+0x1a990	1315	ok	<EXTERNAL>::QBrush::~QBrush
+0x1a9ac	1322	ok	<EXTERNAL>::QAccessibleObject::~QAccessibleObject
+0x1a9b8	1329	ok	<EXTERNAL>::QWidget::actions
+0x1a9c4	1336	ok	<EXTERNAL>::__aeabi_idiv
+0x1a9d0	1343	ok	<EXTERNAL>::QWidget::accessibleDescription
+0x1a9dc	1350	ok	<EXTERNAL>::QColor::red
+0x1a9ec	1357	ok	<EXTERNAL>::QStackedWidget::count
+0x1a9f8	1364	ok	<EXTERNAL>::QTextCursor::setPosition
+0x1aa04	1371	ok	<EXTERNAL>::QGroupBox::title
+0x1aa14	1378	ok	<EXTERNAL>::QAccessibleObject::setText
+0x1aa20	1385	ok	<EXTERNAL>::QItemSelectionModel::selectedColumns
+0x1aa30	1392	ok	<EXTERNAL>::memcpy
+0x1aa3c	1401	ok	<EXTERNAL>::QAccessible::deleteAccessibleInterface
+0x1aa48	1408	ok	<EXTERNAL>::QAccessibleWidget::isValid
+0x1aa54	1415	ok	<EXTERNAL>::QString::operator==
+0x1aa60	1422	ok	<EXTERNAL>::QTextCursor::position
+0x1aa6c	1429	ok	<EXTERNAL>::__cxa_guard_release
+0x1aa78	1436	ok	<EXTERNAL>::strlen
+0x1aa84	1445	ok	<EXTERNAL>::QTextDocument::findBlock
+0x1aa90	1452	ok	<EXTERNAL>::QLineEdit::cursorPositionAt
+0x1aa9c	1459	ok	<EXTERNAL>::QItemSelectionModel::isRowSelected
+0x1aaa8	1466	ok	<EXTERNAL>::QAbstractButton::isDown
+0x1aac4	1473	ok	<EXTERNAL>::QTabBar::tabRect
+0x1aad0	1480	ok	<EXTERNAL>::QArrayData::allocate
+0x1aadc	1487	ok	<EXTERNAL>::QAccessibleActionInterface::pressAction
+0x1aae8	1494	ok	<EXTERNAL>::QAbstractSlider::sliderPosition
+0x1aaf4	1501	ok	<EXTERNAL>::QAbstractButton::text
+0x1ab00	1508	ok	<EXTERNAL>::QTextFormat::brushProperty
+0x1ab0c	1515	ok	<EXTERNAL>::QComboBox::isEditable
+0x1ab18	1522	ok	<EXTERNAL>::QFontMetrics::width
+0x1ab24	1529	ok	<EXTERNAL>::QVariant::type
+0x1ab30	1536	ok	<EXTERNAL>::QWindowContainer::containedWindow
+0x1ab3c	1543	ok	<EXTERNAL>::QLineEdit::text
+0x1ab48	1550	ok	<EXTERNAL>::QTextFormat::stringProperty
+0x1ab54	1557	ok	<EXTERNAL>::QTabBar::tabText
+0x1ab60	1564	ok	<EXTERNAL>::QString::insert
+0x1ab6c	1571	ok	<EXTERNAL>::QColor::green
+0x1ab78	1578	ok	<EXTERNAL>::QString::replace
+0x1ab84	1585	ok	<EXTERNAL>::QTextFormat::intProperty
+0x1ab90	1592	ok	<EXTERNAL>::QTextBlock::layout
+0x1ab9c	1599	ok	<EXTERNAL>::QAccessible::qAccessibleTextBoundaryHelper
+0x1aba8	1606	ok	<EXTERNAL>::QWidget::layout
+0x1abb4	1613	ok	<EXTERNAL>::QAbstractScrollArea::horizontalScrollBar
+0x1abc0	1620	ok	<EXTERNAL>::QTextStream::operator<<
+0x1abcc	1627	ok	<EXTERNAL>::QListData::prepend
+0x1abd8	1634	ok	<EXTERNAL>::QMapDataBase::createNode
+0x1abe4	1641	ok	<EXTERNAL>::QComboBox::currentText
+0x1abf0	1648	ok	<EXTERNAL>::QVariant::QVariant
+0x1abfc	1655	ok	<EXTERNAL>::strcmp
+0x1ac08	1664	ok	<EXTERNAL>::QLineEdit::hasSelectedText
+0x1ac14	1671	ok	<EXTERNAL>::QMapNodeBase::nextNode
+0x1ac20	1678	ok	<EXTERNAL>::QTextLayout::lineForTextPosition
+0x1ac2c	1685	ok	<EXTERNAL>::QAbstractSlider::value
+0x1ac38	1692	ok	<EXTERNAL>::QTextCursor::~QTextCursor
+0x1ac44	1699	ok	<EXTERNAL>::QToolButton::autoRaise
+0x1ac54	1706	ok	<EXTERNAL>::QLineEdit::setCursorPosition
+0x1ac60	1713	ok	<EXTERNAL>::QDockWidget::titleBarWidget
+0x1ac6c	1720	ok	<EXTERNAL>::QItemSelectionModel::isColumnSelected
+0x1ac78	1727	ok	<EXTERNAL>::QAccessibleActionInterface::showMenuAction
+0x1ac84	1734	ok	<EXTERNAL>::QCheckBox::checkState
+0x1ac90	1741	ok	<EXTERNAL>::QString::append
+0x1ac9c	1748	ok	<EXTERNAL>::QFont::underline
+0x1aca8	1755	ok	<EXTERNAL>::QItemSelectionModel::selectedRows
+0x1acb4	1762	ok	<EXTERNAL>::Qt::mightBeRichText
+0x1acd0	1769	ok	<EXTERNAL>::QMenuBar::activeAction
+0x1acdc	1776	ok	<EXTERNAL>::QDockWidget::widget
+0x1ace8	1783	ok	<EXTERNAL>::QListData::detach_grow
+0x1acf4	1790	ok	<EXTERNAL>::QListData::append
+0x1ad00	1797	ok	<EXTERNAL>::operator==
+0x1ad0c	1804	ok	<EXTERNAL>::QAccessible::accessibleInterface
+0x1ad18	1811	ok	<EXTERNAL>::QAccessibleTextInterface::textBeforeOffset
+0x1ad28	1818	ok	<EXTERNAL>::QMetaObject::cast
+0x1ad34	1825	ok	<EXTERNAL>::QItemSelectionModel::selectedIndexes
+0x1ad5c	1832	ok	<EXTERNAL>::QTextDocument::toPlainText
+0x1ad68	1839	ok	<EXTERNAL>::QString::number
+0x1ad74	1846	ok	<EXTERNAL>::QHashData::detach_helper
+0x1ad80	1855	ok	<EXTERNAL>::QAbstractScrollArea::verticalScrollBar
+0x1ad8c	1862	ok	<EXTERNAL>::QWidget::windowTitle
+0x1ad98	1869	ok	<EXTERNAL>::__cxa_finalize
+0x1ada4	1876	ok	<EXTERNAL>::QLabel::movie
+0x1adb0	1883	ok	<EXTERNAL>::QMapDataBase::createData
+0x1adbc	1890	ok	<EXTERNAL>::QLineEdit::setText
+0x1add8	1897	ok	<EXTERNAL>::QHeaderView::sectionPosition
+0x1adf4	1904	ok	<EXTERNAL>::QMetaObject::className
+0x1ae00	1911	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x1ae0c	1918	ok	<EXTERNAL>::QWidget::style
+0x1ae18	1925	ok	<EXTERNAL>::QTextFormat::doubleProperty
+0x1ae28	1932	ok	entry
+0x1ae4c	1939	ok	FUN_0001ae4c
+0x1ae78	1945	ok	FUN_0001ae78
+0x1aeac	1951	ok	_FINI_0
+0x1aeec	1962	ok	_INIT_0
+0x1af08	1968	ok	FUN_0001af08
+0x1af24	1976	ok	qt_plugin_query_metadata
+0x1af30	1982	ok	FUN_0001af30
+0x1b7f8	2358	ok	qt_plugin_instance
+0x1b8b8	2386	ok	FUN_0001b8b8
+0x1b8d0	2394	ok	FUN_0001b8d0
+0x1b8e2	2402	ok	FUN_0001b8e2
+0x1b8f8	2416	ok	FUN_0001b8f8
+0x1b912	2431	ok	FUN_0001b912
+0x1b938	2443	ok	FUN_0001b938
+0x1b952	2455	ok	FUN_0001b952
+0x1b95e	2462	ok	FUN_0001b95e
+0x1ba78	2500	ok	FUN_0001ba78
+0x1bb4c	2515	ok	FUN_0001bb4c
+0x1bcb8	2522	ok	FUN_0001bcb8
+0x1bcd4	2536	ok	FUN_0001bcd4
+0x1bd1c	2559	ok	FUN_0001bd1c
+0x1bd48	2575	ok	FUN_0001bd48
+0x1bd70	2583	ok	FUN_0001bd70
+0x1bed2	2625	ok	FUN_0001bed2
+0x1bf48	2655	ok	FUN_0001bf48
+0x1c018	2709	ok	FUN_0001c018
+0x1c038	2718	ok	FUN_0001c038
+0x1c096	2726	ok	FUN_0001c096
+0x1c1c4	2746	ok	FUN_0001c1c4
+0x1c1ec	2763	ok	FUN_0001c1ec
+0x1c230	2779	ok	FUN_0001c230
+0x1c274	2794	ok	FUN_0001c274
+0x1c2e4	2816	ok	FUN_0001c2e4
+0x1c7c4	2824	ok	FUN_0001c7c4
+0x1c8c4	2874	ok	FUN_0001c8c4
+0x1c8f4	2885	ok	FUN_0001c8f4
+0x1c91c	2893	ok	FUN_0001c91c
+0x1c9c6	2904	ok	FUN_0001c9c6
+0x1ca5c	2919	ok	FUN_0001ca5c
+0x1cc02	2956	ok	FUN_0001cc02
+0x1cda8	3041	ok	FUN_0001cda8
+0x1cdd0	3050	ok	FUN_0001cdd0
+0x1cde8	3058	ok	FUN_0001cde8
+0x1ce10	3067	ok	FUN_0001ce10
+0x1ce28	3075	ok	FUN_0001ce28
+0x1ce50	3084	ok	FUN_0001ce50
+0x1ce68	3092	ok	FUN_0001ce68
+0x1ce90	3101	ok	FUN_0001ce90
+0x1cea8	3109	ok	FUN_0001cea8
+0x1cedc	3118	ok	FUN_0001cedc
+0x1cf00	3126	ok	FUN_0001cf00
+0x1cf4c	3135	ok	FUN_0001cf4c
+0x1cf88	3145	ok	FUN_0001cf88
+0x1cfac	3153	ok	FUN_0001cfac
+0x1cfce	3171	ok	FUN_0001cfce
+0x1cff8	3192	ok	QWidget::isEnabled
+0x1d004	3198	ok	FUN_0001d004
+0x1d01a	3210	ok	FUN_0001d01a
+0x1d05a	3226	ok	FUN_0001d05a
+0x1d0d2	3255	ok	FUN_0001d0d2
+0x1d10a	3275	ok	FUN_0001d10a
+0x1d17c	3313	ok	FUN_0001d17c
+0x1d23c	3365	ok	FUN_0001d23c
+0x1d280	3381	ok	FUN_0001d280
+0x1d2c8	3389	ok	FUN_0001d2c8
+0x1d3b2	3415	ok	FUN_0001d3b2
+0x1d448	3436	ok	FUN_0001d448
+0x1d4b0	3457	ok	FUN_0001d4b0
+0x1d4e8	3466	ok	FUN_0001d4e8
+0x1d536	3474	ok	FUN_0001d536
+0x1d586	3482	ok	FUN_0001d586
+0x1d5cc	3498	ok	FUN_0001d5cc
+0x1d618	3516	ok	FUN_0001d618
+0x1d664	3534	ok	FUN_0001d664
+0x1d66a	3543	ok	FUN_0001d66a
+0x1d70e	3554	ok	FUN_0001d70e
+0x1d758	3572	ok	FUN_0001d758
+0x1d79c	3581	ok	FUN_0001d79c
+0x1d7e8	3590	ok	FUN_0001d7e8
+0x1d840	3600	ok	FUN_0001d840
+0x1d894	3610	ok	FUN_0001d894
+0x1d8e0	3619	ok	FUN_0001d8e0
+0x1d934	3629	ok	FUN_0001d934
+0x1d988	3639	ok	FUN_0001d988
+0x1da56	3649	ok	FUN_0001da56
+0x1daa4	3659	ok	FUN_0001daa4
+0x1db66	3667	ok	FUN_0001db66
+0x1db90	3675	ok	FUN_0001db90
+0x1dbd8	3701	ok	FUN_0001dbd8
+0x1dc2e	3734	ok	FUN_0001dc2e
+0x1dc7c	3763	ok	FUN_0001dc7c
+0x1dcd8	3798	ok	FUN_0001dcd8
+0x1dcde	3807	ok	FUN_0001dcde
+0x1dd1a	3825	ok	FUN_0001dd1a
+0x1ddb4	3839	ok	FUN_0001ddb4
+0x1ddf4	3854	ok	FUN_0001ddf4
+0x1de34	3869	ok	FUN_0001de34
+0x1df8c	3878	ok	FUN_0001df8c
+0x1e0f8	3894	ok	FUN_0001e0f8
+0x1e1d8	3930	ok	FUN_0001e1d8
+0x1e250	3970	ok	FUN_0001e250
+0x1e306	4013	ok	FUN_0001e306
+0x1e3ea	4054	ok	FUN_0001e3ea
+0x1e458	4064	ok	FUN_0001e458
+0x1e480	4073	ok	FUN_0001e480
+0x1e4b0	4082	ok	FUN_0001e4b0
+0x1e4d8	4091	ok	FUN_0001e4d8
+0x1e4f0	4099	ok	FUN_0001e4f0
+0x1e508	4107	ok	FUN_0001e508
+0x1e520	4115	ok	QWidget::isVisible
+0x1e52a	4121	ok	FUN_0001e52a
+0x1e540	4133	ok	FUN_0001e540
+0x1e558	4145	ok	FUN_0001e558
+0x1e59c	4160	ok	FUN_0001e59c
+0x1e5e4	4168	ok	FUN_0001e5e4
+0x1e628	4197	ok	FUN_0001e628
+0x1e6e4	4239	ok	FUN_0001e6e4
+0x1e776	4273	ok	FUN_0001e776
+0x1e79c	4291	ok	FUN_0001e79c
+0x1e7aa	4303	ok	FUN_0001e7aa
+0x1e882	4319	ok	FUN_0001e882
+0x1e8fc	4348	ok	FUN_0001e8fc
+0x1e9b0	4400	ok	FUN_0001e9b0
+0x1eada	4416	ok	FUN_0001eada
+0x1eaf0	4424	ok	FUN_0001eaf0
+0x1eb1e	4434	ok	FUN_0001eb1e
+0x1eb42	4442	ok	FUN_0001eb42
+0x1ed52	4452	ok	FUN_0001ed52
+0x1ed66	4460	ok	FUN_0001ed66
+0x1f1c6	4477	ok	FUN_0001f1c6
+0x1f1e2	4491	ok	FUN_0001f1e2
+0x1f3f6	4580	ok	FUN_0001f3f6
+0x1f42a	4596	ok	FUN_0001f42a
+0x1f46c	4611	ok	FUN_0001f46c
+0x1f472	4620	ok	FUN_0001f472
+0x1f54c	4660	ok	FUN_0001f54c
+0x1f592	4673	ok	FUN_0001f592
+0x1f5d0	4686	ok	FUN_0001f5d0
+0x1f610	4701	ok	FUN_0001f610
+0x1f62a	4710	ok	FUN_0001f62a
+0x1f668	4725	ok	FUN_0001f668
+0x1f66e	4734	ok	FUN_0001f66e
+0x1f6e4	4772	ok	FUN_0001f6e4
+0x1f710	4781	ok	FUN_0001f710
+0x1f7a6	4808	ok	FUN_0001f7a6
+0x1f864	4844	ok	FUN_0001f864
+0x1f890	4855	ok	FUN_0001f890
+0x1f8dc	4872	ok	FUN_0001f8dc
+0x1f928	4889	ok	FUN_0001f928
+0x1f954	4900	ok	FUN_0001f954
+0x1f97c	4909	ok	FUN_0001f97c
+0x1f9d2	4921	ok	FUN_0001f9d2
+0x1fa10	4936	ok	FUN_0001fa10
+0x1fa38	4944	ok	FUN_0001fa38
+0x1fbbc	5013	ok	FUN_0001fbbc
+0x1fc16	5047	ok	FUN_0001fc16
+0x1fcea	5110	ok	FUN_0001fcea
+0x1fd70	5147	ok	FUN_0001fd70
+0x1fe2c	5184	ok	FUN_0001fe2c
+0x2069c	5487	ok	FUN_0002069c
+0x206cc	5496	ok	FUN_000206cc
+0x206e4	5504	ok	FUN_000206e4
+0x20714	5513	ok	FUN_00020714
+0x2072c	5521	ok	FUN_0002072c
+0x20754	5530	ok	FUN_00020754
+0x2076c	5538	ok	FUN_0002076c
+0x20794	5547	ok	FUN_00020794
+0x207ac	5555	ok	FUN_000207ac
+0x207d4	5564	ok	FUN_000207d4
+0x207ec	5572	ok	FUN_000207ec
+0x20814	5581	ok	FUN_00020814
+0x2082c	5589	ok	FUN_0002082c
+0x2084e	5606	ok	FUN_0002084e
+0x20882	5626	ok	FUN_00020882
+0x20894	5635	ok	FUN_00020894
+0x208c8	5644	ok	FUN_000208c8
+0x20908	5655	ok	FUN_00020908
+0x2092c	5663	ok	FUN_0002092c
+0x2096c	5674	ok	FUN_0002096c
+0x20990	5682	ok	FUN_00020990
+0x209d0	5693	ok	FUN_000209d0
+0x20a18	5701	ok	FUN_00020a18
+0x20a62	5724	ok	FUN_00020a62
+0x20a78	5736	ok	FUN_00020a78
+0x20b28	5783	ok	FUN_00020b28
+0x20b4e	5798	ok	FUN_00020b4e
+0x20b72	5812	ok	FUN_00020b72
+0x20b92	5823	ok	FUN_00020b92
+0x20c06	5865	ok	FUN_00020c06
+0x20c50	5892	ok	FUN_00020c50
+0x20dbc	5950	ok	FUN_00020dbc
+0x20dcc	5959	ok	FUN_00020dcc
+0x20e00	5980	ok	FUN_00020e00
+0x20e20	5995	ok	FUN_00020e20
+0x20e54	6005	ok	FUN_00020e54
+0x20e7c	6013	ok	FUN_00020e7c
+0x20ea4	6021	ok	FUN_00020ea4
+0x20ed0	6038	ok	FUN_00020ed0
+0x20efa	6052	ok	FUN_00020efa
+0x20f4c	6075	ok	FUN_00020f4c
+0x20f8c	6090	ok	FUN_00020f8c
+0x20fdc	6109	ok	FUN_00020fdc
+0x2125c	6124	ok	FUN_0002125c
+0x216d8	6139	ok	FUN_000216d8
+0x21700	6148	ok	FUN_00021700
+0x21718	6156	ok	FUN_00021718
+0x21740	6165	ok	FUN_00021740
+0x21758	6173	ok	FUN_00021758
+0x2179e	6206	ok	FUN_0002179e
+0x217b4	6218	ok	FUN_000217b4
+0x217f4	6234	ok	FUN_000217f4
+0x2192e	6272	ok	FUN_0002192e
+0x21958	6280	ok	FUN_00021958
+0x21a1a	6301	ok	FUN_00021a1a
+0x21a4c	6329	ok	FUN_00021a4c
+0x21aa8	6351	ok	FUN_00021aa8
+0x21ade	6366	ok	FUN_00021ade
+0x21b14	6381	ok	FUN_00021b14
+0x21c3a	6456	ok	FUN_00021c3a
+0x21e88	6530	ok	FUN_00021e88
+0x21e9e	6544	ok	FUN_00021e9e
+0x21eca	6564	ok	FUN_00021eca
+0x22110	6599	ok	FUN_00022110
+0x22190	6632	ok	FUN_00022190
+0x22302	6717	ok	FUN_00022302
+0x224ac	6802	ok	FUN_000224ac
+0x224e6	6825	ok	FUN_000224e6
+0x22520	6848	ok	FUN_00022520
+0x22568	6865	ok	FUN_00022568
+0x2260e	6886	ok	FUN_0002260e
+0x2263e	6906	ok	FUN_0002263e
+0x22656	6920	ok	FUN_00022656
+0x22762	6935	ok	FUN_00022762
+0x227a0	6959	ok	FUN_000227a0
+0x227da	6978	ok	FUN_000227da
+0x22882	6989	ok	FUN_00022882
+0x22a98	7071	ok	FUN_00022a98
+0x22b6c	7115	ok	FUN_00022b6c
+0x22bb6	7142	ok	FUN_00022bb6
+0x22bd8	7156	ok	FUN_00022bd8
+0x22eb2	7205	ok	FUN_00022eb2
+0x232f4	7239	ok	FUN_000232f4
+0x23394	7279	ok	FUN_00023394
+0x23434	7319	ok	FUN_00023434
+0x23548	7383	ok	FUN_00023548
+0x23682	7456	ok	FUN_00023682
+0x237c8	7541	ok	FUN_000237c8
+0x2380e	7560	ok	FUN_0002380e
+0x23902	7623	ok	FUN_00023902
+0x23ae8	7690	ok	FUN_00023ae8
+0x23ba0	7744	ok	FUN_00023ba0
+0x23f96	7836	ok	FUN_00023f96
+0x23faa	7845	ok	FUN_00023faa
+0x23fbe	7853	ok	FUN_00023fbe
+0x23fe2	7867	ok	FUN_00023fe2
+0x24004	7877	ok	FUN_00024004
+0x2400e	7884	ok	FUN_0002400e
+0x2401a	7891	ok	FUN_0002401a
+0x24022	7900	ok	FUN_00024022
+0x2402a	7909	ok	FUN_0002402a
+0x24048	7921	ok	FUN_00024048
+0x24062	7930	ok	FUN_00024062
+0x24084	7948	ok	FUN_00024084
+0x240c0	7976	ok	FUN_000240c0
+0x240d0	7991	ok	FUN_000240d0
+0x240e8	8005	ok	FUN_000240e8
+0x24108	8012	ok	FUN_00024108
+0x24128	8019	ok	FUN_00024128
+0x24186	8056	ok	FUN_00024186
+0x2419e	8069	ok	FUN_0002419e
+0x241d8	8087	ok	FUN_000241d8
+0x24208	8099	ok	FUN_00024208
+0x24254	8126	ok	FUN_00024254
+0x2426a	8138	ok	FUN_0002426a
+0x242a4	8161	ok	FUN_000242a4
+0x242cc	8170	ok	FUN_000242cc
+0x242e0	8178	ok	FUN_000242e0
+0x24300	8187	ok	FUN_00024300
+0x24314	8195	ok	FUN_00024314
+0x24372	8206	ok	FUN_00024372
+0x24404	8240	ok	FUN_00024404
+0x2442a	8258	ok	FUN_0002442a
+0x244bc	8292	ok	FUN_000244bc
+0x244f2	8310	ok	FUN_000244f2
+0x24518	8325	ok	FUN_00024518
+0x24540	8334	ok	FUN_00024540
+0x24558	8342	ok	FUN_00024558
+0x245b2	8380	ok	FUN_000245b2
+0x245d8	8395	ok	FUN_000245d8
+0x24634	8424	ok	_DT_FINI
+0x39000		external	<EXTERNAL>::QListData::realloc
+0x39004		external	<EXTERNAL>::QAccessibleWidget::childCount
+0x39008		external	<EXTERNAL>::QTextLayout::lineAt
+0x3900c		external	<EXTERNAL>::QLineEdit::validator
+0x39010		external	<EXTERNAL>::QVariant::QVariant
+0x39014		external	<EXTERNAL>::QTextEdit::isReadOnly
+0x3901c		external	<EXTERNAL>::QAction::activate
+0x39020		external	<EXTERNAL>::QAccessibleWidget::doAction
+0x39024		external	<EXTERNAL>::QTreeView::header
+0x39028		external	<EXTERNAL>::QProgressBar::minimum
+0x3902c		external	<EXTERNAL>::QAccessibleTextInterface::textAfterOffset
+0x39030		external	<EXTERNAL>::QTextBlock::position
+0x39038		external	<EXTERNAL>::QLineEdit::echoMode
+0x39040		external	<EXTERNAL>::QAbstractSpinBox::text
+0x39044		external	<EXTERNAL>::QTextEdit::setTextCursor
+0x39048		external	<EXTERNAL>::QToolButton::popupMode
+0x3904c		external	<EXTERNAL>::QPlainTextEdit::document
+0x39050		external	<EXTERNAL>::__cxa_pure_virtual
+0x39054		external	<EXTERNAL>::QObject::eventFilter
+0x39058		external	<EXTERNAL>::QTextLine::cursorToX
+0x3905c		external	<EXTERNAL>::QAccessibleWidget::interface_cast
+0x39060		external	<EXTERNAL>::QObject::childEvent
+0x39064		external	<EXTERNAL>::QPlainTextEdit::textCursor
+0x39068		external	<EXTERNAL>::QString::remove
+0x3906c		external	<EXTERNAL>::QRect::intersects
+0x39070		external	<EXTERNAL>::QTextCursor::selectionEnd
+0x39078		external	<EXTERNAL>::QAccessibleWidget::foregroundColor
+0x3907c		external	<EXTERNAL>::QLineEdit::isReadOnly
+0x39080		external	<EXTERNAL>::QTextDocument::documentLayout
+0x39084		external	<EXTERNAL>::QMapDataBase::freeData
+0x39088		external	<EXTERNAL>::QTextCursor::charFormat
+0x3908c		external	<EXTERNAL>::QHashData::allocateNode
+0x39094		external	<EXTERNAL>::QTextEdit::cursorRect
+0x39098		external	<EXTERNAL>::QGroupBox::isChecked
+0x3909c		external	<EXTERNAL>::QAbstractButton::toggle
+0x390a0		external	<EXTERNAL>::QStackedWidget::currentWidget
+0x390a4		external	<EXTERNAL>::QLineEdit::selectedText
+0x390a8		external	<EXTERNAL>::QAccessibleWidget::focusChild
+0x390ac		external	<EXTERNAL>::QMenuBar::setActiveAction
+0x390b0		external	<EXTERNAL>::QMenu::actionAt
+0x390b4		external	<EXTERNAL>::QVariant::toString
+0x390b8		external	<EXTERNAL>::QTreeView::isExpanded
+0x390bc		external	<EXTERNAL>::QAction::isSeparator
+0x390c0		external	<EXTERNAL>::QComboBox::view
+0x390c4		external	<EXTERNAL>::QAbstractItemView::selectionModel
+0x390c8		external	<EXTERNAL>::QAccessibleWidget::parent
+0x390cc		external	<EXTERNAL>::QAccessibleWidget::actionNames
+0x390d0		external	<EXTERNAL>::QVariant::toInt
+0x390d4		external	<EXTERNAL>::QTabBar::setCurrentIndex
+0x390d8		external	<EXTERNAL>::QTextBlock::isValid
+0x390dc		external	<EXTERNAL>::QTextCursor::clearSelection
+0x390e0		external	<EXTERNAL>::QAccessibleWidget::actionNames
+0x390e4		external	<EXTERNAL>::QTextCursor::hasSelection
+0x390e8		external	<EXTERNAL>::QAbstractSlider::maximum
+0x390ec		external	<EXTERNAL>::QAbstractSlider::minimum
+0x390f0		external	<EXTERNAL>::QString::reallocData
+0x390f4		external	<EXTERNAL>::QAbstractItemView::clearSelection
+0x390f8		external	<EXTERNAL>::__aeabi_uidivmod
+0x390fc		external	<EXTERNAL>::QWidget::accessibleName
+0x39100		external	<EXTERNAL>::QListData::append
+0x39104		external	<EXTERNAL>::QString::arg
+0x3910c		external	<EXTERNAL>::QPushButton::menu
+0x39110		external	<EXTERNAL>::QTextCursor::movePosition
+0x39118		external	<EXTERNAL>::operator<
+0x3911c		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x39124		external	<EXTERNAL>::QTableView::horizontalHeader
+0x39128		external	<EXTERNAL>::QDoubleSpinBox::value
+0x3912c		external	<EXTERNAL>::QTabBar::count
+0x39130		external	<EXTERNAL>::QObject::disconnectNotify
+0x39134		external	<EXTERNAL>::QAccessiblePlugin::QAccessiblePlugin
+0x39138		external	<EXTERNAL>::QLabel::textFormat
+0x3913c		external	<EXTERNAL>::QAccessibleWidget::rect
+0x39144		external	<EXTERNAL>::QLabel::pixmap
+0x39148		external	<EXTERNAL>::QMenu::activeAction
+0x3914c		external	<EXTERNAL>::QAccessibleWidget::doAction
+0x39150		external	<EXTERNAL>::QMessageLogger::warning
+0x39154		external	<EXTERNAL>::QGroupBox::isCheckable
+0x39158		external	<EXTERNAL>::QAccessibleInterface::focusChild
+0x3915c		external	<EXTERNAL>::QListData::detach
+0x39160		external	<EXTERNAL>::QAbstractSlider::singleStep
+0x39164		external	<EXTERNAL>::QAccessiblePlugin::qt_metacast
+0x39168		external	<EXTERNAL>::QTextDocument::QTextDocument
+0x3916c		external	<EXTERNAL>::QTextStream::operator<<
+0x39170		external	<EXTERNAL>::QTextEdit::document
+0x39178		external	<EXTERNAL>::QAccessibleWidget::role
+0x3917c		external	<EXTERNAL>::QTextFormat::~QTextFormat
+0x39180		external	<EXTERNAL>::QTextFormat::operator==
+0x39184		external	<EXTERNAL>::QVariant::~QVariant
+0x39188		external	<EXTERNAL>::QAction::text
+0x3918c		external	<EXTERNAL>::QString::fromAscii_helper
+0x39190		external	<EXTERNAL>::QAbstractButton::isCheckable
+0x39194		external	<EXTERNAL>::QAction::menu
+0x3919c		external	<EXTERNAL>::QAccessibleInterface::relations
+0x391a0		external	<EXTERNAL>::QWidget::pos
+0x391a8		external	<EXTERNAL>::QStackedWidget::currentIndex
+0x391ac		external	<EXTERNAL>::QLineEdit::cursorPosition
+0x391b0		external	<EXTERNAL>::QTabBar::currentIndex
+0x391b4		external	<EXTERNAL>::QFontMetrics::QFontMetrics
+0x391b8		external	<EXTERNAL>::QAccessibleWidget::child
+0x391bc		external	<EXTERNAL>::QObject::customEvent
+0x391c0		external	<EXTERNAL>::QTextCursor::blockFormat
+0x391c4		external	<EXTERNAL>::operator.delete
+0x391c8		external	<EXTERNAL>::QString::replace
+0x391cc		external	<EXTERNAL>::QAccessibleObject::object
+0x391d0		external	<EXTERNAL>::QObject::setProperty
+0x391d4		external	<EXTERNAL>::QItemSelectionModel::isSelected
+0x391d8		external	<EXTERNAL>::QTextLayout::position
+0x391dc		external	<EXTERNAL>::memset
+0x391e0		external	<EXTERNAL>::__aeabi_atexit
+0x391e4		external	<EXTERNAL>::QCalendarWidget::isNavigationBarVisible
+0x391e8		external	<EXTERNAL>::QAccessible::queryAccessibleInterface
+0x391ec		external	<EXTERNAL>::QAccessibleInterface::foregroundColor
+0x391f4		external	<EXTERNAL>::QTextEdit::textCursor
+0x391f8		external	<EXTERNAL>::QAction::isChecked
+0x391fc		external	<EXTERNAL>::QTextBlockFormat::QTextBlockFormat
+0x39204		external	<EXTERNAL>::QFont::~QFont
+0x39208		external	<EXTERNAL>::QObject::timerEvent
+0x3920c		external	<EXTERNAL>::QArrayData::deallocate
+0x39210		external	<EXTERNAL>::QTextStream::~QTextStream
+0x39218		external	<EXTERNAL>::QTextEdit::setText
+0x3921c		external	<EXTERNAL>::QStackedWidget::widget
+0x39220		external	<EXTERNAL>::QFontMetrics::height
+0x39224		external	<EXTERNAL>::QString::insert
+0x39228		external	<EXTERNAL>::QHashData::rehash
+0x3922c		external	<EXTERNAL>::QVariant::QVariant
+0x39238		external	<EXTERNAL>::QAbstractItemView::selectionBehavior
+0x3923c		external	<EXTERNAL>::QTextCharFormat::QTextCharFormat
+0x39240		external	<EXTERNAL>::QHashData::nextNode
+0x39244		external	<EXTERNAL>::QWidget::frameGeometry
+0x39248		external	<EXTERNAL>::qt_accHotKey
+0x39250		external	<EXTERNAL>::QProgressBar::value
+0x39254		external	<EXTERNAL>::QHeaderView::sectionSize
+0x39258		external	<EXTERNAL>::QAccessiblePlugin::qt_metacall
+0x39260		external	<EXTERNAL>::QMapDataBase::recalcMostLeftNode
+0x39264		external	<EXTERNAL>::QWidget::layoutDirection
+0x39268		external	<EXTERNAL>::QAccessibleWidget::~QAccessibleWidget
+0x3926c		external	<EXTERNAL>::QAbstractScrollArea::cornerWidget
+0x39270		external	<EXTERNAL>::QProgressBar::maximum
+0x39274		external	<EXTERNAL>::QTextDocument::setHtml
+0x39278		external	<EXTERNAL>::QObject::property
+0x3927c		external	<EXTERNAL>::QToolButton::showMenu
+0x39280		external	<EXTERNAL>::QAccessibleWidget::state
+0x39284		external	<EXTERNAL>::QAction::isEnabled
+0x3928c		external	<EXTERNAL>::QString::mid
+0x39290		external	<EXTERNAL>::QAccessiblePlugin::~QAccessiblePlugin
+0x39294		external	<EXTERNAL>::QObject::objectName
+0x39298		external	<EXTERNAL>::QItemSelection::QItemSelection
+0x3929c		external	<EXTERNAL>::QAccessibleWidget::addControllingSignal
+0x392a0		external	<EXTERNAL>::QAbstractButton::setDown
+0x392a4		external	<EXTERNAL>::operator<<
+0x392ac		external	<EXTERNAL>::QString::chop
+0x392b0		external	<EXTERNAL>::qt_accStripAmp
+0x392b8		external	<EXTERNAL>::QAction::isVisible
+0x392bc		external	<EXTERNAL>::QFontMetrics::~QFontMetrics
+0x392c0		external	<EXTERNAL>::QWidget::testAttribute_helper
+0x392c4		external	<EXTERNAL>::QAbstractItemView::model
+0x392c8		external	<EXTERNAL>::QAction::associatedWidgets
+0x392cc		external	<EXTERNAL>::qt_message_output
+0x392d0		external	<EXTERNAL>::QMessageLogger::warning
+0x392d4		external	<EXTERNAL>::QAccessibleInterface::backgroundColor
+0x392d8		external	<EXTERNAL>::QStackedWidget::indexOf
+0x392e0		external	<EXTERNAL>::QColor::blue
+0x392e4		external	<EXTERNAL>::QAccessible::registerAccessibleInterface
+0x392e8		external	<EXTERNAL>::operator<<
+0x392ec		external	<EXTERNAL>::QString::fromLatin1_helper
+0x392f0		external	<EXTERNAL>::QLineEdit::getTextMargins
+0x392f4		external	<EXTERNAL>::QTableView::verticalHeader
+0x392f8		external	<EXTERNAL>::QTextStream::operator<<
+0x392fc		external	<EXTERNAL>::QAccessibleWidget::text
+0x39300		external	<EXTERNAL>::QAbstractScrollArea::viewport
+0x39304		external	<EXTERNAL>::QStatusBar::currentMessage
+0x3930c		external	<EXTERNAL>::QAccessible::uniqueId
+0x39310		external	<EXTERNAL>::QMenu::actionGeometry
+0x39314		external	<EXTERNAL>::QPixmap::size
+0x39318		external	<EXTERNAL>::QComboBox::lineEdit
+0x3931c		external	<EXTERNAL>::QPlainTextEdit::isReadOnly
+0x39320		external	<EXTERNAL>::QLineEdit::selectionStart
+0x39324		external	<EXTERNAL>::QTreeViewPrivate::viewIndex
+0x39328		external	<EXTERNAL>::QMenu::menuAction
+0x3932c		external	<EXTERNAL>::QPushButton::showMenu
+0x39330		external	<EXTERNAL>::QWidget::mapFromGlobal
+0x39334		external	<EXTERNAL>::QAccessibleWidget::QAccessibleWidget
+0x39338		external	<EXTERNAL>::QAccessibleWidget::keyBindingsForAction
+0x3933c		external	<EXTERNAL>::QTextFormat::operator=
+0x39340		external	<EXTERNAL>::QTextCursor::insertText
+0x39344		external	<EXTERNAL>::QAccessibleWidget::relations
+0x39348		external	<EXTERNAL>::QAbstractButton::animateClick
+0x3934c		external	<EXTERNAL>::QAbstractButton::isChecked
+0x39350		external	<EXTERNAL>::QAccessibleTextInterface::textAtOffset
+0x39354		external	<EXTERNAL>::QAbstractItemView::rootIndex
+0x39358		external	<EXTERNAL>::QTextCharFormat::font
+0x3935c		external	<EXTERNAL>::QItemSelectionModel::currentIndex
+0x39360		external	<EXTERNAL>::QMetaObject::tr
+0x39364		external	<EXTERNAL>::QWidget::mapToGlobal
+0x3936c		external	<EXTERNAL>::QFont::style
+0x39370		external	<EXTERNAL>::QAccessibleWidget::widget
+0x39378		external	<EXTERNAL>::QAccessibleInterface::~QAccessibleInterface
+0x3937c		external	<EXTERNAL>::__cxa_guard_acquire
+0x39380		external	<EXTERNAL>::QLineEdit::deselect
+0x39384		external	<EXTERNAL>::QTextCursor::selectionStart
+0x39388		external	<EXTERNAL>::QAccessibleWidget::QAccessibleWidget
+0x3938c		external	<EXTERNAL>::QTextLine::y
+0x39390		external	<EXTERNAL>::QMenu::setActiveAction
+0x39394		external	<EXTERNAL>::QAbstractItemView::selectionMode
+0x39398		external	<EXTERNAL>::qstrcmp
+0x3939c		external	<EXTERNAL>::QTextDocument::~QTextDocument
+0x393a0		external	<EXTERNAL>::QAccessibleActionInterface::toggleAction
+0x393a4		external	<EXTERNAL>::QAccessibleObject::QAccessibleObject
+0x393a8		external	<EXTERNAL>::QString::append
+0x393ac		external	<EXTERNAL>::QTextCursor::removeSelectedText
+0x393b0		external	<EXTERNAL>::QString::operator=
+0x393b4		external	<EXTERNAL>::QWidget::mapTo
+0x393b8		external	<EXTERNAL>::operator.new
+0x393bc		external	<EXTERNAL>::QListData::dispose
+0x393c0		external	<EXTERNAL>::QToolButton::menu
+0x393c4		external	<EXTERNAL>::QMetaObject::invokeMethod
+0x393c8		external	<EXTERNAL>::QAbstractSlider::setValue
+0x393cc		external	<EXTERNAL>::QHashData::free_helper
+0x393d0		external	<EXTERNAL>::QMenuBar::actionGeometry
+0x393d4		external	<EXTERNAL>::__aeabi_idivmod
+0x393d8		external	<EXTERNAL>::QRect::contains
+0x393dc		external	<EXTERNAL>::QTextEdit::toPlainText
+0x393e0		external	<EXTERNAL>::QString::endsWith
+0x393e8		external	<EXTERNAL>::QLabel::text
+0x393ec		external	<EXTERNAL>::QPushButton::isDefault
+0x393f4		external	<EXTERNAL>::QAccessibleWidget::indexOfChild
+0x393f8		external	<EXTERNAL>::QTextCursor::selectedText
+0x393fc		external	<EXTERNAL>::QString::replace
+0x39400		external	<EXTERNAL>::QMapDataBase::freeTree
+0x39404		external	<EXTERNAL>::QString::fromUtf8_helper
+0x39408		external	<EXTERNAL>::QAccessibleWidget::window
+0x3940c		external	<EXTERNAL>::QPersistentModelIndex::~QPersistentModelIndex
+0x39410		external	<EXTERNAL>::QBrush::~QBrush
+0x39414		external	<EXTERNAL>::QAccessibleWidget::backgroundColor
+0x39418		external	<EXTERNAL>::QPlainTextEdit::setPlainText
+0x3941c		external	<EXTERNAL>::QAccessibleObject::~QAccessibleObject
+0x39424		external	<EXTERNAL>::QWidget::actions
+0x39428		external	<EXTERNAL>::__aeabi_idiv
+0x39430		external	<EXTERNAL>::QWidget::accessibleDescription
+0x39434		external	<EXTERNAL>::QColor::red
+0x39438		external	<EXTERNAL>::QStackedWidget::count
+0x3943c		external	<EXTERNAL>::QTextCursor::setPosition
+0x39440		external	<EXTERNAL>::QGroupBox::title
+0x39444		external	<EXTERNAL>::QAccessibleObject::setText
+0x39448		external	<EXTERNAL>::QItemSelectionModel::selectedColumns
+0x3944c		external	<EXTERNAL>::memcpy
+0x39450		external	<EXTERNAL>::QAccessible::deleteAccessibleInterface
+0x39454		external	<EXTERNAL>::QAccessibleObject::childAt
+0x39458		external	<EXTERNAL>::QAccessibleWidget::isValid
+0x39460		external	<EXTERNAL>::QString::operator==
+0x39464		external	<EXTERNAL>::QTextCursor::position
+0x39468		external	<EXTERNAL>::__cxa_guard_release
+0x3946c		external	<EXTERNAL>::QAccessibleActionInterface::localizedActionDescription
+0x39470		external	<EXTERNAL>::strlen
+0x39478		external	<EXTERNAL>::QTextDocument::findBlock
+0x3947c		external	<EXTERNAL>::QLineEdit::cursorPositionAt
+0x39480		external	<EXTERNAL>::QItemSelectionModel::isRowSelected
+0x39484		external	<EXTERNAL>::QAbstractButton::isDown
+0x39488		external	<EXTERNAL>::QGroupBox::setChecked
+0x3948c		external	<EXTERNAL>::QTabBar::tabRect
+0x39490		external	<EXTERNAL>::QArrayData::allocate
+0x39494		external	<EXTERNAL>::QAccessibleActionInterface::pressAction
+0x39498		external	<EXTERNAL>::QAccessibleInterface::window
+0x3949c		external	<EXTERNAL>::QAbstractSlider::sliderPosition
+0x394a0		external	<EXTERNAL>::QAbstractButton::text
+0x394a4		external	<EXTERNAL>::QTextFormat::brushProperty
+0x394a8		external	<EXTERNAL>::QComboBox::isEditable
+0x394ac		external	<EXTERNAL>::QFontMetrics::width
+0x394b0		external	<EXTERNAL>::QVariant::type
+0x394b4		external	<EXTERNAL>::QWindowContainer::containedWindow
+0x394b8		external	<EXTERNAL>::QLineEdit::text
+0x394bc		external	<EXTERNAL>::QTextFormat::stringProperty
+0x394c0		external	<EXTERNAL>::QTabBar::tabText
+0x394c4		external	<EXTERNAL>::QString::insert
+0x394cc		external	<EXTERNAL>::QColor::green
+0x394d0		external	<EXTERNAL>::QString::replace
+0x394d4		external	<EXTERNAL>::QTextFormat::intProperty
+0x394d8		external	<EXTERNAL>::QTextBlock::layout
+0x394dc		external	<EXTERNAL>::QAccessible::qAccessibleTextBoundaryHelper
+0x394e0		external	<EXTERNAL>::QWidget::layout
+0x394e4		external	<EXTERNAL>::QAbstractScrollArea::horizontalScrollBar
+0x394e8		external	<EXTERNAL>::QTextStream::operator<<
+0x394ec		external	<EXTERNAL>::QListData::prepend
+0x394f0		external	<EXTERNAL>::QMapDataBase::createNode
+0x394f4		external	<EXTERNAL>::QComboBox::currentText
+0x39500		external	<EXTERNAL>::QVariant::QVariant
+0x39504		external	<EXTERNAL>::strcmp
+0x39508		external	<EXTERNAL>::QLineEdit::hasSelectedText
+0x3950c		external	<EXTERNAL>::QMapNodeBase::nextNode
+0x39510		external	<EXTERNAL>::QTextLayout::lineForTextPosition
+0x39518		external	<EXTERNAL>::QAbstractSlider::value
+0x3951c		external	<EXTERNAL>::QTextCursor::~QTextCursor
+0x39520		external	<EXTERNAL>::QToolButton::autoRaise
+0x39524		external	<EXTERNAL>::QLineEdit::setCursorPosition
+0x39528		external	<EXTERNAL>::QDockWidget::titleBarWidget
+0x3952c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x39530		external	<EXTERNAL>::QItemSelectionModel::isColumnSelected
+0x39534		external	<EXTERNAL>::QAccessibleActionInterface::showMenuAction
+0x39538		external	<EXTERNAL>::QCheckBox::checkState
+0x3953c		external	<EXTERNAL>::QString::append
+0x39540		external	<EXTERNAL>::QFont::underline
+0x39544		external	<EXTERNAL>::QItemSelectionModel::selectedRows
+0x39548		external	<EXTERNAL>::Qt::mightBeRichText
+0x3954c		external	<EXTERNAL>::QAccessibleWidget::keyBindingsForAction
+0x39550		external	<EXTERNAL>::QLineEdit::setSelection
+0x39554		external	<EXTERNAL>::QAccessibleActionInterface::localizedActionName
+0x39558		external	<EXTERNAL>::QObject::connectNotify
+0x3955c		external	<EXTERNAL>::QMenuBar::activeAction
+0x39560		external	<EXTERNAL>::QAccessibleInterface::virtual_hook
+0x39568		external	<EXTERNAL>::QDockWidget::widget
+0x3956c		external	<EXTERNAL>::QObject::event
+0x39570		external	<EXTERNAL>::QListData::detach_grow
+0x39574		external	<EXTERNAL>::QListData::append
+0x39578		external	<EXTERNAL>::operator==
+0x3957c		external	<EXTERNAL>::QAccessible::accessibleInterface
+0x39580		external	<EXTERNAL>::QAccessibleTextInterface::textBeforeOffset
+0x39584		external	<EXTERNAL>::QMetaObject::cast
+0x39588		external	<EXTERNAL>::QItemSelectionModel::selectedIndexes
+0x3958c		external	<EXTERNAL>::QWidget::hide
+0x39590		external	<EXTERNAL>::__gmon_start__
+0x39594		external	<EXTERNAL>::QTextDocument::toPlainText
+0x39598		external	<EXTERNAL>::QString::number
+0x3959c		external	<EXTERNAL>::QHashData::detach_helper
+0x395a0		external	<EXTERNAL>::QAbstractScrollArea::verticalScrollBar
+0x395a8		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x395ac		external	<EXTERNAL>::QWidget::windowTitle
+0x395b0		external	<EXTERNAL>::__cxa_finalize
+0x395b4		external	<EXTERNAL>::QLabel::movie
+0x395b8		external	<EXTERNAL>::QMapDataBase::createData
+0x395bc		external	<EXTERNAL>::QLineEdit::setText
+0x395c0		external	<EXTERNAL>::QPlainTextEdit::setTextCursor
+0x395c4		external	<EXTERNAL>::QHeaderView::sectionPosition
+0x395c8		external	<EXTERNAL>::QAbstractButton::click
+0x395cc		external	<EXTERNAL>::QMetaObject::className
+0x395d0		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x395d4		external	<EXTERNAL>::QWidget::style
+0x395d8		external	<EXTERNAL>::QTextFormat::doubleProperty

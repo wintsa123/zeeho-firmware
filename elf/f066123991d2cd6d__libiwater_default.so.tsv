@@ -1,0 +1,110 @@
+address	line	status	symbol
+0x10fc8	1	ok	_DT_INIT
+0x10fe8	8	ok	<EXTERNAL>::direct_trace_print_stack
+0x11000	15	ok	TEST_Transform_TypeToMatrix_16_16
+0x1100c	22	ok	<EXTERNAL>::dfb_gfxcard_drawlines
+0x11028	29	ok	<EXTERNAL>::dfb_state_set_destination
+0x11034	36	ok	TEST_Transform_Rectangles
+0x11040	43	ok	TEST_Transform_Append_16_16
+0x1104c	50	ok	<EXTERNAL>::dfb_gfxcard_fillrectangles
+0x11068	57	ok	TEST_Transform_Triangles
+0x11074	64	ok	<EXTERNAL>::direct_thread_self_name
+0x11080	71	ok	TEST_Transform_Regions
+0x1108c	78	ok	<EXTERNAL>::raise
+0x11098	87	ok	<EXTERNAL>::direct_calloc
+0x110a4	94	ok	<EXTERNAL>::sincosf
+0x110b0	101	ok	<EXTERNAL>::direct_messages_warn
+0x110bc	108	ok	<EXTERNAL>::dfb_gfxcard_fillquadrangles
+0x110c8	115	ok	<EXTERNAL>::direct_log_printf
+0x110d4	122	ok	<EXTERNAL>::direct_clock_get_millis
+0x110e0	129	ok	TEST_Transform_Points
+0x110ec	136	ok	TEST_Render_Triangle
+0x110f8	143	ok	TEST_Render_Rectangle
+0x11104	150	ok	TEST_Transform_TypeToMatrix
+0x11114	157	ok	<EXTERNAL>::direct_messages_bug
+0x11120	164	ok	<EXTERNAL>::dfb_state_init
+0x1112c	171	ok	<EXTERNAL>::dfb_gfxcard_filltriangles
+0x1114c	178	ok	<EXTERNAL>::direct_debug_at_always
+0x11158	185	ok	<EXTERNAL>::direct_messages_unimplemented
+0x11164	192	ok	<EXTERNAL>::dfb_gfxcard_drawrectangle
+0x11170	199	ok	TEST_Transform_XY
+0x1117c	206	ok	<EXTERNAL>::__cxa_finalize
+0x11188	213	ok	<EXTERNAL>::direct_gettid
+0x11194	220	ok	<EXTERNAL>::direct_free
+0x111a0	227	ok	IWater_default_dtor
+0x111b0	234	ok	IWater_default_ctor
+0x111c0	241	ok	FUN_000111c0
+0x111e4	248	ok	FUN_000111e4
+0x11210	254	ok	FUN_00011210
+0x11244	260	ok	_FINI_0
+0x11284	271	ok	_INIT_0
+0x11288	277	ok	FUN_00011288
+0x11438	363	ok	TEST_Render_Point
+0x1165c	480	ok	TEST_Render_Span
+0x11890	601	ok	TEST_Render_Line
+0x11ab0	729	ok	TEST_Render_LineStripLoop
+0x11d24	878	ok	TEST_Render_Rectangle
+0x12990	1446	ok	TEST_Render_Rectangle_To_FillQuad
+0x12b28	1526	ok	TEST_Render_Triangle
+0x13150	1845	ok	TEST_Render_Trapezoid
+0x133e0	1986	ok	TEST_Render_Quadrangle
+0x135c8	2085	ok	TEST_Render_Trapezoid_To_Quadrangle
+0x137a0	2170	ok	TEST_Render_Polygon
+0x138a8	2213	ok	TEST_Render_Circle
+0x13a6c	2261	ok	FUN_00013a6c
+0x13a88	2272	ok	FUN_00013a88
+0x13b68	2321	ok	FUN_00013b68
+0x13c04	2365	ok	FUN_00013c04
+0x13c98	2404	ok	FUN_00013c98
+0x13db4	2432	ok	FUN_00013db4
+0x147e0	2937	ok	FUN_000147e0
+0x14964	2993	ok	FUN_00014964
+0x14b0c	3049	ok	FUN_00014b0c
+0x14be8	3104	ok	FUN_00014be8
+0x14cc0	3153	ok	FUN_00014cc0
+0x14d90	3193	ok	FUN_00014d90
+0x14e50	3239	ok	FUN_00014e50
+0x14f14	3277	ok	FUN_00014f14
+0x152e8	3305	ok	TEST_Transform_TypeToMatrix_16_16
+0x156d0	3540	ok	TEST_Transform_Append_16_16
+0x15a5c	3697	ok	TEST_Transform_TypeToMatrix
+0x15e18	3917	ok	TEST_Transform_Append
+0x1606c	4018	ok	TEST_Transform_XY
+0x161c8	4078	ok	TEST_Transform_XY_float
+0x16238	4100	ok	TEST_Transform_Points
+0x16e68	4623	ok	TEST_Transform_Rectangles
+0x17bb4	5182	ok	TEST_Transform_Regions
+0x18ac4	5858	ok	TEST_Transform_Triangles
+0x19ab8	6537	ok	FUN_00019ab8
+0x19b58	6572	ok	FUN_00019b58
+0x19b94	6583	ok	FUN_00019b94
+0x19ca8	6679	ok	_DT_FINI
+0x2c000		external	<EXTERNAL>::direct_trace_print_stack
+0x2c004		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x2c008		external	<EXTERNAL>::__gmon_start__
+0x2c00c		external	<EXTERNAL>::dfb_gfxcard_drawlines
+0x2c010		external	<EXTERNAL>::memset
+0x2c014		external	<EXTERNAL>::dfb_state_set_destination
+0x2c018		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2c01c		external	<EXTERNAL>::dfb_gfxcard_fillrectangles
+0x2c020		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2c024		external	<EXTERNAL>::DirectUnregisterInterface
+0x2c028		external	<EXTERNAL>::direct_thread_self_name
+0x2c02c		external	<EXTERNAL>::raise
+0x2c030		external	<EXTERNAL>::direct_calloc
+0x2c034		external	<EXTERNAL>::sincosf
+0x2c038		external	<EXTERNAL>::direct_messages_warn
+0x2c03c		external	<EXTERNAL>::dfb_gfxcard_fillquadrangles
+0x2c040		external	<EXTERNAL>::direct_log_printf
+0x2c044		external	<EXTERNAL>::direct_clock_get_millis
+0x2c048		external	<EXTERNAL>::direct_messages_bug
+0x2c04c		external	<EXTERNAL>::dfb_state_init
+0x2c054		external	<EXTERNAL>::dfb_gfxcard_filltriangles
+0x2c058		external	<EXTERNAL>::DirectRegisterInterface
+0x2c05c		external	<EXTERNAL>::direct_debug_at_always
+0x2c060		external	<EXTERNAL>::direct_messages_unimplemented
+0x2c068		external	<EXTERNAL>::dfb_gfxcard_drawrectangle
+0x2c06c		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr1
+0x2c070		external	<EXTERNAL>::__cxa_finalize
+0x2c074		external	<EXTERNAL>::direct_gettid
+0x2c078		external	<EXTERNAL>::direct_free

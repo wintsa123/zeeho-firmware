@@ -1,0 +1,157 @@
+address	line	status	symbol
+0x13554	1	ok	_DT_INIT
+0x13574	8	ok	libutils.so::android::RefBase::incStrong
+0x13580	15	ok	dispctrl::SPDispControlImpl::getDispCtrlService
+0x1358c	22	ok	<EXTERNAL>::__cxa_get_exception_ptr
+0x13598	29	ok	android::sp<android::IBinder>::~sp
+0x135a4	36	ok	<EXTERNAL>::__cxa_begin_catch
+0x135b0	43	ok	<EXTERNAL>::dispctrl::IDispControl::asInterface
+0x135bc	50	ok	android::sp<dispctrl::IDispControl>::~sp
+0x135d4	57	ok	<EXTERNAL>::android::defaultServiceManager
+0x135e0	64	ok	dispctrl::SPDispControlImpl::~SPDispControlImpl
+0x135ec	71	ok	<EXTERNAL>::usleep
+0x135f8	80	ok	<EXTERNAL>::__cxa_allocate_exception
+0x13604	87	ok	<EXTERNAL>::__android_log_print
+0x13610	94	ok	<EXTERNAL>::__gxx_personality_v0
+0x1361c	101	ok	libutils.so::android::String16::~String16
+0x13628	108	ok	<EXTERNAL>::__cxa_throw
+0x13634	115	ok	libutils.so::android::RefBase::decStrong
+0x13640	122	ok	libutils.so::android::String16::String16
+0x1364c	129	ok	<EXTERNAL>::__cxa_end_cleanup
+0x13658	136	ok	<EXTERNAL>::__cxa_end_catch
+0x13664	143	ok	<EXTERNAL>::__dynamic_cast
+0x13670	150	ok	dispctrl::SPDispControlImpl::SPDispControlImpl
+0x1367c	157	ok	android::sp<android::IServiceManager>::~sp
+0x13688	164	ok	<EXTERNAL>::operator.delete
+0x13694	171	ok	<EXTERNAL>::operator.new
+0x136a0	180	ok	<EXTERNAL>::__cxa_finalize
+0x136ac	187	ok	entry
+0x136d0	194	ok	FUN_000136d0
+0x136fc	200	ok	FUN_000136fc
+0x13730	206	ok	_FINI_0
+0x13770	217	ok	_INIT_0
+0x13774	223	ok	dispctrl::SPDispControlImpl::DispSrv_SetUartPort
+0x137c8	241	ok	dispctrl::SPDispControlImpl::DispSrv_SetUartServiceStop
+0x1381c	260	ok	dispctrl::SPDispControlImpl::DispSrv_SetUartServiceStart
+0x13870	279	ok	dispctrl::SPDispControlImpl::DispSrv_SetUartServiceOff
+0x138c4	298	ok	dispctrl::SPDispControlImpl::DispSrv_SetUartServicePanelTest
+0x13918	317	ok	dispctrl::SPDispControlImpl::DispSrv_SetDispWin
+0x13978	336	ok	dispctrl::SPDispControlImpl::DispSrv_SetDispAspect
+0x139b8	353	ok	dispctrl::SPDispControlImpl::DispSrv_SetSrcWin
+0x139f8	371	ok	dispctrl::SPDispControlImpl::DispSrv_SetExtScanInfo
+0x13a38	388	ok	dispctrl::SPDispControlImpl::DispSrv_SetSrcWin_and_SetDispWin
+0x13a78	406	ok	dispctrl::SPDispControlImpl::DispSrv_UpdateScaling
+0x13ab8	424	ok	dispctrl::SPDispControlImpl::DispSrv_UpdateScaling
+0x13af8	443	ok	dispctrl::SPDispControlImpl::DispSrv_SetDispFrmRate
+0x13b38	461	ok	dispctrl::SPDispControlImpl::DispSrv_SetHue
+0x13b78	478	ok	dispctrl::SPDispControlImpl::DispSrv_GetHue
+0x13bb8	495	ok	dispctrl::SPDispControlImpl::DispSrv_SetSaturation
+0x13bf8	513	ok	dispctrl::SPDispControlImpl::DispSrv_GetSaturation
+0x13c38	531	ok	dispctrl::SPDispControlImpl::DispSrv_SetContrast
+0x13c78	548	ok	dispctrl::SPDispControlImpl::DispSrv_GetContrast
+0x13cbc	566	ok	dispctrl::SPDispControlImpl::DispSrv_SetBrightness
+0x13cfc	584	ok	dispctrl::SPDispControlImpl::DispSrv_GetBrightness
+0x13d40	602	ok	dispctrl::SPDispControlImpl::DispSrv_SetVideoBgColor
+0x13d80	621	ok	dispctrl::SPDispControlImpl::DispSrv_SetSrcPlaneEnable
+0x13dc0	637	ok	dispctrl::SPDispControlImpl::DispSrv_SetDispEnableEx
+0x13e00	655	ok	dispctrl::SPDispControlImpl::DispSrv_SetVideoSrcToDisp
+0x13e40	673	ok	dispctrl::SPDispControlImpl::DispSrv_SetVideoSrcToDisp
+0x13e80	690	ok	dispctrl::SPDispControlImpl::DispSrv_SetDispSpanMode
+0x13ec4	708	ok	dispctrl::SPDispControlImpl::DispSrv_SetDispSpanMode
+0x13f04	726	ok	dispctrl::SPDispControlImpl::DispSrv_Set_Video_Luma
+0x13f44	743	ok	dispctrl::SPDispControlImpl::DispSrv_Set_Osd_Luma
+0x13f84	759	ok	dispctrl::SPDispControlImpl::DispSrv_Set_Video_FCA
+0x13fc4	777	ok	dispctrl::SPDispControlImpl::DispSrv_Scene_Select
+0x14004	793	ok	dispctrl::SPDispControlImpl::DispSrv_Gamma_Change
+0x14044	809	ok	dispctrl::SPDispControlImpl::DispSrv_Black_Panel
+0x14088	825	ok	dispctrl::SPDispControlImpl::DispSrv_SetVppBlackScreenAfterClose
+0x140cc	841	ok	dispctrl::SPDispControlImpl::DispSrv_SetHomeUIEnable
+0x14110	857	ok	dispctrl::SPDispControlImpl::DispSrv_SetDisplayModeBgc
+0x14154	875	ok	dispctrl::SPDispControlImpl::DispSrv_SetDisplayMode
+0x14198	893	ok	dispctrl::SPDispControlImpl::DispSrv_SetDispOutputRatio
+0x141dc	910	ok	dispctrl::SPDispControlImpl::DispSrv_SetDispOutputRatio
+0x14220	926	ok	dispctrl::SPDispControlImpl::DispSrv_SetClosedCaptionEnable
+0x14264	942	ok	dispctrl::SPDispControlImpl::DispSrv_GetDispOutputRatio
+0x142a8	958	ok	dispctrl::SPDispControlImpl::DispSrv_GetClosedCaptionEnable
+0x142ec	974	ok	dispctrl::SPDispControlImpl::DispSrv_GetDisplayModeBgc
+0x14330	992	ok	dispctrl::SPDispControlImpl::DispSrv_GetDisplayMode
+0x14374	1010	ok	dispctrl::SPDispControlImpl::DispSrv_GetDispAspect
+0x143b8	1027	ok	dispctrl::SPDispControlImpl::DispSrv_GetSrcWin
+0x143fc	1045	ok	dispctrl::SPDispControlImpl::DispSrv_GetExtScanInfo
+0x14440	1063	ok	dispctrl::SPDispControlImpl::DispSrv_GetDispWin
+0x14484	1080	ok	dispctrl::SPDispControlImpl::DispSrv_GetDispFrmRate
+0x144c8	1098	ok	dispctrl::SPDispControlImpl::DispSrv_GetSrcPlaneEnable
+0x1450c	1114	ok	dispctrl::SPDispControlImpl::DispSrv_GetActivePlane
+0x14550	1132	ok	dispctrl::SPDispControlImpl::DispSrv_GetDispSpanMode
+0x14598	1150	ok	dispctrl::SPDispControlImpl::DispSrv_GetDispSpanMode
+0x145dc	1168	ok	dispctrl::SPDispControlImpl::DispSrv_GetVideoSrcToDisp
+0x14620	1186	ok	dispctrl::SPDispControlImpl::DispSrv_Get_Video_Luma
+0x14664	1203	ok	dispctrl::SPDispControlImpl::DispSrv_Get_Osd_Luma
+0x146a8	1220	ok	dispctrl::SPDispControlImpl::DispSrv_Get_Video_FCA
+0x146ec	1238	ok	dispctrl::SPDispControlImpl::DispSrv_SetSupFrontPanelLayerON
+0x14730	1255	ok	dispctrl::SPDispControlImpl::DispSrv_SetSupFrontPanelLayerOFF
+0x14774	1272	ok	dispctrl::SPDispControlImpl::DispSrv_PQ_Disable
+0x147b8	1289	ok	dispctrl::SPDispControlImpl::DispSrv_Set_Osd_Crop
+0x147fc	1308	ok	dispctrl::SPDispControlImpl::DispSrv_Get_Osd_Crop
+0x14840	1327	ok	dispctrl::SPDispControlImpl::DispSrv_SetDmixPlane
+0x14880	1345	ok	dispctrl::SPDispControlImpl::DispSrv_EnableOsdScaling
+0x148d4	1363	ok	dispctrl::SPDispControlImpl::DispSrv_DisableOsdScaling
+0x14914	1379	ok	dispctrl::SPDispControlImpl::DispSrv_SetMaskSel
+0x14954	1396	ok	dispctrl::SPDispControlImpl::DispSrv_SetForceDispMode
+0x14994	1412	ok	dispctrl::SPDispControlImpl::DispSrv_SetDispDisableDirectly
+0x149d4	1428	ok	dispctrl::SPDispControlImpl::DispSrv_GetCodecSize
+0x14a18	1445	ok	dispctrl::SPDispControlImpl::DispSrv_GetSrcMemInfoEx
+0x14a5c	1463	ok	dispctrl::SPDispControlImpl::DispSrv_GetDmixPlane
+0x14aa0	1481	ok	dispctrl::SPDispControlImpl::DispSrv_GetDispEnableEx
+0x14ae4	1499	ok	dispctrl::SPDispControlImpl::DispSrv_GetATGFormat
+0x14b28	1515	ok	dispctrl::SPDispControlImpl::DispSrv_GetDTGFormat
+0x14b6c	1533	ok	dispctrl::SPDispControlImpl::DispSrv_SetCVBSChannelSwitch
+0x14bb0	1549	ok	dispctrl::SPDispControlImpl::DispSrv_SetSystemNPFormat
+0x14bf4	1565	ok	dispctrl::SPDispControlImpl::DispSrv_SetOverscanMode
+0x14c38	1581	ok	dispctrl::SPDispControlImpl::DispSrv_Panel_Tool_READ
+0x14c7c	1598	ok	dispctrl::SPDispControlImpl::DispSrv_Panel_Tool_WRITE
+0x14cc0	1616	ok	dispctrl::SPDispControlImpl::DispSrv_PQ_Tool_READ
+0x14d04	1634	ok	dispctrl::SPDispControlImpl::DispSrv_PQ_Tool_WRITE
+0x14d48	1652	ok	dispctrl::SPDispControlImpl::DispSrv_SDBG_CMD_READ
+0x14d8c	1668	ok	dispctrl::SPDispControlImpl::DispSrv_SDBG_CMD_WRITE
+0x14dd0	1684	ok	dispctrl::SPDispControlImpl::DispSrv_Set_TVD_Contrast
+0x14e14	1700	ok	dispctrl::SPDispControlImpl::DispSrv_Set_TVD_Brightness
+0x14e58	1716	ok	dispctrl::SPDispControlImpl::DispSrv_Set_TVD_Saturation
+0x14e9c	1732	ok	dispctrl::SPDispControlImpl::DispSrv_Set_TVD_Hue
+0x14ee0	1748	ok	dispctrl::SPDispControlImpl::DispSrv_SetSharpness
+0x14f24	1764	ok	dispctrl::SPDispControlImpl::DispSrv_SetSpreadSpectrum
+0x14f68	1783	ok	dispctrl::SPDispControlImpl::DispSrv_SetColortemp
+0x14fac	1802	ok	dispctrl::SPDispControlImpl::DispSrv_SetOSDWindowScaling
+0x14ff0	1820	ok	dispctrl::SPDispControl::ReleaseInstance
+0x15054	1839	ok	android::sp<android::IServiceManager>::~sp
+0x1506e	1852	ok	android::sp<android::IBinder>::~sp
+0x15088	1864	ok	android::sp<dispctrl::IDispControl>::~sp
+0x150a4	1877	ok	dispctrl::SPDispControlImpl::getDispCtrlService
+0x15230	1936	ok	dispctrl::SPDispControlImpl::SPDispControlImpl
+0x152a8	1958	ok	dispctrl::SPDispControl::GetInstance
+0x1533c	1968	ok	dispctrl::SPDispControlImpl::~SPDispControlImpl
+0x15378	1984	ok	dispctrl::SPDispControlImpl::~SPDispControlImpl
+0x1538c	1993	ok	_DT_FINI
+0x28000		external	libutils.so::android::RefBase::incStrong
+0x28004		external	<EXTERNAL>::__cxa_get_exception_ptr
+0x28008		external	<EXTERNAL>::__cxa_begin_catch
+0x2800c		external	<EXTERNAL>::dispctrl::IDispControl::asInterface
+0x28010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x28014		external	<EXTERNAL>::__gmon_start__
+0x28018		external	<EXTERNAL>::android::defaultServiceManager
+0x2801c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x28020		external	<EXTERNAL>::usleep
+0x28024		external	<EXTERNAL>::__cxa_allocate_exception
+0x28028		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2802c		external	<EXTERNAL>::__android_log_print
+0x28030		external	<EXTERNAL>::__gxx_personality_v0
+0x28034		external	libutils.so::android::String16::~String16
+0x28038		external	<EXTERNAL>::__cxa_throw
+0x2803c		external	libutils.so::android::RefBase::decStrong
+0x28040		external	libutils.so::android::String16::String16
+0x28044		external	<EXTERNAL>::__cxa_end_cleanup
+0x28048		external	<EXTERNAL>::__cxa_end_catch
+0x28050		external	<EXTERNAL>::__dynamic_cast
+0x28054		external	<EXTERNAL>::operator.delete
+0x28058		external	<EXTERNAL>::operator.new
+0x28060		external	<EXTERNAL>::__cxa_finalize

@@ -1,0 +1,59 @@
+address	line	status	symbol
+0x10838	1	ok	_DT_INIT
+0x10858	8	ok	<EXTERNAL>::abort
+0x10864	15	ok	<EXTERNAL>::pthread_exit
+0x10870	22	ok	<EXTERNAL>::__libc_start_main
+0x10888	29	ok	<EXTERNAL>::usleep
+0x10894	38	ok	<EXTERNAL>::dispctrl::SPDispControl::GetInstance
+0x108a0	45	ok	<EXTERNAL>::cfmakeraw
+0x108b0	52	ok	<EXTERNAL>::free
+0x108bc	59	ok	<EXTERNAL>::read
+0x108c8	68	ok	<EXTERNAL>::write
+0x108d8	77	ok	<EXTERNAL>::__android_log_print
+0x108e4	84	ok	<EXTERNAL>::tcgetattr
+0x108f0	93	ok	<EXTERNAL>::tcflush
+0x108fc	102	ok	<EXTERNAL>::pthread_create
+0x10908	112	ok	<EXTERNAL>::memcpy
+0x10914	121	ok	<EXTERNAL>::open64
+0x10920	130	ok	<EXTERNAL>::malloc
+0x1092c	139	ok	<EXTERNAL>::cfsetospeed
+0x10938	148	ok	<EXTERNAL>::tcsetattr
+0x10944	157	ok	<EXTERNAL>::cfsetispeed
+0x10950	166	ok	<EXTERNAL>::pthread_join
+0x10a40	175	ok	entry
+0x10a70	187	ok	FUN_00010a70
+0x10a94	194	ok	FUN_00010a94
+0x10ab8	200	ok	FUN_00010ab8
+0x10ae4	206	ok	_FINI_0
+0x10afc	216	ok	_INIT_0
+0x10b00	222	ok	FUN_00010b00
+0x10b7c	250	ok	FUN_00010b7c
+0x10b80	256	ok	FUN_00010b80
+0x10cb0	308	ok	FUN_00010cb0
+0x10cb4	314	ok	FUN_00010cb4
+0x10de4	361	ok	FUN_00010de4
+0x11110	528	ok	FUN_00011110
+0x11154	545	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x23010		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x23014		external	<EXTERNAL>::tcsetattr
+0x23018		external	<EXTERNAL>::cfmakeraw
+0x2301c		external	<EXTERNAL>::abort
+0x23020		external	<EXTERNAL>::free
+0x23024		external	<EXTERNAL>::write
+0x23028		external	<EXTERNAL>::cfsetispeed
+0x2302c		external	<EXTERNAL>::__libc_start_main
+0x23030		external	<EXTERNAL>::__android_log_print
+0x23034		external	<EXTERNAL>::usleep
+0x23038		external	<EXTERNAL>::dispctrl::SPDispControl::GetInstance
+0x2303c		external	<EXTERNAL>::tcflush
+0x23040		external	<EXTERNAL>::pthread_create
+0x23044		external	<EXTERNAL>::tcgetattr
+0x23048		external	<EXTERNAL>::pthread_join
+0x2304c		external	<EXTERNAL>::memcpy
+0x23050		external	<EXTERNAL>::open64
+0x23054		external	<EXTERNAL>::pthread_exit
+0x23058		external	<EXTERNAL>::read
+0x2305c		external	<EXTERNAL>::malloc
+0x23060		external	<EXTERNAL>::cfsetospeed

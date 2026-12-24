@@ -1,0 +1,318 @@
+address	line	status	symbol
+0x137ec	1	ok	_DT_INIT
+0x1380c	8	ok	<EXTERNAL>::PE_FILE_SetSubtitleData
+0x13818	15	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::~vector
+0x13824	24	ok	<EXTERNAL>::PE_Goto
+0x13830	31	ok	<EXTERNAL>::av_read_frame
+0x1383c	38	ok	<EXTERNAL>::av_free_packet
+0x13848	45	ok	<EXTERNAL>::PE_SetSubtitleCallBackFunction
+0x13854	52	ok	<EXTERNAL>::__cxa_begin_catch
+0x13860	59	ok	<EXTERNAL>::PE_GetState
+0x1386c	66	ok	<EXTERNAL>::opendir
+0x13878	75	ok	<EXTERNAL>::avcodec_close
+0x13884	82	ok	<EXTERNAL>::memcmp
+0x13890	91	ok	<EXTERNAL>::pthread_attr_setdetachstate
+0x1389c	100	ok	<EXTERNAL>::SOBJ_Initialize
+0x138a8	107	ok	<EXTERNAL>::XOSAL::ShareMemory::ShareMemory
+0x138b4	114	ok	<EXTERNAL>::std::__throw_out_of_range_fmt
+0x138c0	121	ok	<EXTERNAL>::__aeabi_ldivmod
+0x138cc	128	ok	<EXTERNAL>::IPC_ServerIsReady
+0x138d8	135	ok	<EXTERNAL>::PE_Get_PlaybackTime
+0x138e8	142	ok	playback::PePlayer::openMediaFile
+0x13900	149	ok	<EXTERNAL>::__isoc99_sscanf
+0x1390c	156	ok	<EXTERNAL>::hwmem_noncache_alloc
+0x13918	163	ok	<EXTERNAL>::sws_getContext
+0x13924	170	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x13930	177	ok	<EXTERNAL>::getenv
+0x1393c	186	ok	<EXTERNAL>::PE_FILE_GetTrickPlayFlag
+0x13948	193	ok	<EXTERNAL>::avformat_find_stream_info
+0x13954	200	ok	<EXTERNAL>::calloc
+0x13960	209	ok	<EXTERNAL>::VsnPrinter::printf
+0x1396c	216	ok	<EXTERNAL>::std::__throw_length_error
+0x1397c	223	ok	<EXTERNAL>::PE_FILE_GetTotalSupicNum
+0x13988	230	ok	IPC_INIT_ALL
+0x13994	237	ok	std::__cxx11::string::_M_construct<char*>
+0x139a0	244	ok	<EXTERNAL>::operator.delete
+0x139ac	251	ok	<EXTERNAL>::memset
+0x139b8	260	ok	playback::PePlayer::~PePlayer
+0x139c4	267	ok	<EXTERNAL>::IPC_RegFunc
+0x139d0	274	ok	<EXTERNAL>::PE_Close
+0x139dc	281	ok	<EXTERNAL>::PE_FILE_ChangeAudioStream
+0x139e8	288	ok	<EXTERNAL>::PE_FILE_GetFileTotalTime
+0x139f4	295	ok	<EXTERNAL>::strrchr
+0x13a10	304	ok	<EXTERNAL>::PE_Stop
+0x13a1c	311	ok	playback::FFmpegMetaData::openThumbnailDecoderContext
+0x13a28	318	ok	<EXTERNAL>::PE_FILE_OpenFile
+0x13a34	325	ok	<EXTERNAL>::usleep
+0x13a40	334	ok	<EXTERNAL>::avcodec_find_decoder
+0x13a4c	341	ok	<EXTERNAL>::avformat_free_context
+0x13a58	348	ok	<EXTERNAL>::free
+0x13a64	355	ok	<EXTERNAL>::PE_FILE_CloseFile
+0x13a70	362	ok	<EXTERNAL>::av_register_all
+0x13a7c	369	ok	<EXTERNAL>::XOSAL::ShareMemory::~ShareMemory
+0x13a88	376	ok	MCF_IPCInit
+0x13a94	383	ok	playback::FFmpegMetaData::analyse
+0x13aa0	390	ok	playback::FFmpegMetaData::analyseStream
+0x13aac	399	ok	<EXTERNAL>::__gxx_personality_v0
+0x13ab8	406	ok	<EXTERNAL>::avformat_open_input
+0x13ac4	413	ok	<EXTERNAL>::av_frame_alloc
+0x13ad0	420	ok	<EXTERNAL>::avcodec_get_name
+0x13adc	427	ok	<EXTERNAL>::XOSAL::ShareMemory::info
+0x13ae8	434	ok	<EXTERNAL>::avformat_alloc_context
+0x13af4	441	ok	<EXTERNAL>::av_dict_get
+0x13b00	448	ok	<EXTERNAL>::IPC_Init
+0x13b0c	455	ok	<EXTERNAL>::av_image_get_buffer_size
+0x13b18	462	ok	<EXTERNAL>::strlen
+0x13b24	471	ok	<EXTERNAL>::sws_scale
+0x13b30	478	ok	<EXTERNAL>::pthread_create
+0x13b3c	488	ok	<EXTERNAL>::av_image_fill_arrays
+0x13b48	495	ok	<EXTERNAL>::memcpy
+0x13b54	504	ok	<EXTERNAL>::sws_freeContext
+0x13b60	511	ok	<EXTERNAL>::av_frame_free
+0x13b6c	518	ok	<EXTERNAL>::av_strerror
+0x13b78	525	ok	<EXTERNAL>::PE_SetProgQueueCallBackFunction
+0x13b84	532	ok	<EXTERNAL>::IPC_FunctionCall
+0x13b90	539	ok	<EXTERNAL>::std::__cxx11::string::rfind
+0x13b9c	546	ok	<EXTERNAL>::strtol
+0x13ba8	555	ok	<EXTERNAL>::PE_FILE_SetResumeSaveAnchor
+0x13bb4	562	ok	<EXTERNAL>::__cxa_end_cleanup
+0x13bc0	569	ok	<EXTERNAL>::avcodec_decode_video2
+0x13bcc	576	ok	<EXTERNAL>::printf
+0x13bd8	585	ok	playback::FFmpegMetaData::FFmpegMetaData
+0x13be4	592	ok	<EXTERNAL>::av_init_packet
+0x13bf0	599	ok	playback::PePlayer::setResume
+0x13bfc	606	ok	<EXTERNAL>::__cxa_end_catch
+0x13c08	613	ok	<EXTERNAL>::PE_FILE_SetSupic_OnOff
+0x13c14	620	ok	playback::FFmpegMetaData::analyseType
+0x13c20	627	ok	playback::FFmpegMetaData::decodeThumbnail
+0x13c2c	635	ok	<EXTERNAL>::closedir
+0x13c3c	644	ok	<EXTERNAL>::strdup
+0x13c48	653	ok	<EXTERNAL>::malloc
+0x13c54	662	ok	<EXTERNAL>::PE_FILE_ChangeSupicStream
+0x13c60	669	ok	<EXTERNAL>::PE_FILE_SetPlaybackMode
+0x13c6c	676	ok	<EXTERNAL>::pthread_attr_init
+0x13c78	685	ok	<EXTERNAL>::PE_FastForward
+0x13c84	692	ok	playback::PePlayer::getResumeSaveInfo
+0x13c90	699	ok	<EXTERNAL>::std::__throw_logic_error
+0x13c9c	706	ok	<EXTERNAL>::av_find_best_stream
+0x13ca8	713	ok	std::__cxx11::string::_M_construct<char_const*>
+0x13cb4	720	ok	<EXTERNAL>::PE_Pause
+0x13cc0	727	ok	playback::FFmpegMetaData::~FFmpegMetaData
+0x13ccc	734	ok	<EXTERNAL>::XOSAL::ShareMemory::ShareMemory
+0x13cd8	741	ok	<EXTERNAL>::PE_SetNavQueueCallBackFunction
+0x13ce4	748	ok	playback::FFmpegMetaData::freeCurrentResources
+0x13d10	755	ok	<EXTERNAL>::PE_FastBackward
+0x13d1c	762	ok	<EXTERNAL>::__aeabi_idiv
+0x13d28	769	ok	<EXTERNAL>::PE_FILE_GetTotalAudioNum
+0x13d34	776	ok	<EXTERNAL>::PE_Open
+0x13d40	783	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string_const&>
+0x13d4c	792	ok	<EXTERNAL>::readdir64
+0x13d58	801	ok	<EXTERNAL>::PE_SlowForward
+0x13d64	808	ok	<EXTERNAL>::LogPrint
+0x13d70	815	ok	<EXTERNAL>::avformat_close_input
+0x13d7c	822	ok	<EXTERNAL>::PE_WaitPEAVDIdle
+0x13d88	829	ok	<EXTERNAL>::strncmp
+0x13d94	838	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x13da0	845	ok	<EXTERNAL>::operator.delete
+0x13dac	852	ok	<EXTERNAL>::__cxa_rethrow
+0x13db8	859	ok	<EXTERNAL>::PE_Play
+0x13dc4	866	ok	<EXTERNAL>::operator.new
+0x13dd0	875	ok	<EXTERNAL>::av_max_alloc
+0x13ddc	882	ok	<EXTERNAL>::hwmem_init
+0x13de8	889	ok	<EXTERNAL>::avcodec_open2
+0x13df4	896	ok	<EXTERNAL>::XOSAL::ShareMemory::data
+0x13e00	903	ok	<EXTERNAL>::strcmp
+0x13e0c	912	ok	<EXTERNAL>::hwmem_free
+0x13e18	919	ok	<EXTERNAL>::__cxa_finalize
+0x13e24	926	ok	<EXTERNAL>::sprintf
+0x13e30	935	ok	<EXTERNAL>::XOSAL::ShareMemory::size
+0x13e3c	942	ok	entry
+0x13e60	949	ok	FUN_00013e60
+0x13e8c	955	ok	FUN_00013e8c
+0x13ec0	961	ok	_FINI_0
+0x13f00	972	ok	_INIT_0
+0x13f04	978	ok	playback::FFmpegMetaData::type
+0x13f08	984	ok	playback::FFmpegMetaData::bitrate
+0x13f18	993	ok	playback::FFmpegMetaData::duration
+0x13f44	1009	ok	playback::FFmpegMetaData::isSeekable
+0x13f58	1021	ok	playback::FFmpegMetaData::programNum
+0x13f5c	1027	ok	playback::FFmpegMetaData::audioTrackNum
+0x13f78	1036	ok	playback::FFmpegMetaData::videoTrackNum
+0x13f94	1045	ok	playback::FFmpegMetaData::subtitleTrackNum
+0x13fb0	1054	ok	playback::FFmpegMetaData::travmeta
+0x14000	1081	ok	playback::FFmpegMetaData::audioAttr
+0x14194	1142	ok	playback::FFmpegMetaData::videoAttr
+0x142f4	1205	ok	playback::FFmpegMetaData::subtitleAttr
+0x14468	1263	ok	playback::FFmpegMetaData::metadata
+0x144cc	1282	ok	playback::FFmpegMetaData::freeCurrentResources
+0x14588	1342	ok	playback::FFmpegMetaData::~FFmpegMetaData
+0x145a8	1350	ok	playback::FFmpegMetaData::~FFmpegMetaData
+0x145bc	1358	ok	playback::FFmpegMetaData::analyseStream
+0x146b8	1401	ok	playback::FFmpegMetaData::analyseType
+0x14994	1464	ok	playback::FFmpegMetaData::openThumbnailDecoderContext
+0x14af8	1522	ok	playback::FFmpegMetaData::decodeThumbnail
+0x14b78	1549	ok	playback::FFmpegMetaData::scale
+0x14e50	1647	ok	playback::FFmpegMetaData::analyse
+0x15048	1756	ok	playback::FFmpegMetaData::setUrl
+0x15234	1825	ok	playback::FFmpegMetaData::FFmpegMetaData
+0x152a4	1854	ok	playback::FFmpegMetaData::prasePacket
+0x15350	2001	ok	playback::FFmpegMetaData::thumbnail
+0x15558	2206	ok	playback::PePlayer::isLive
+0x1555c	2212	ok	playback::PePlayer::state
+0x15560	2218	ok	playback::PePlayer::getSpeed
+0x15568	2224	ok	playback::PePlayer::getVolume
+0x1556c	2230	ok	playback::PePlayer::getLastFrame
+0x15570	2236	ok	run_rpc_server
+0x1557c	2243	ok	playback::PePlayer::setVolume
+0x155e8	2251	ok	playback::PePlayer::getStream
+0x156d4	2276	ok	playback::PePlayer::SubtitleCbk
+0x15740	2290	ok	playback::PePlayer::reset
+0x1580c	2326	ok	playback::PePlayer::~PePlayer
+0x159c8	2373	ok	playback::PePlayer::~PePlayer
+0x159e0	2381	ok	playback::PePlayer::setUrl
+0x15a98	2409	ok	playback::PePlayer::isSeekable
+0x15b50	2428	ok	playback::PePlayer::play
+0x15c88	2474	ok	playback::PePlayer::seek
+0x15e34	2527	ok	playback::PePlayer::pause
+0x15f54	2577	ok	playback::PePlayer::stop
+0x16074	2619	ok	playback::PePlayer::duration
+0x16130	2653	ok	playback::PePlayer::position
+0x161a4	2683	ok	playback::PePlayer::setSpeed
+0x163b4	2765	ok	playback::PePlayer::setStream
+0x16560	2841	ok	playback::PePlayer::setProperty
+0x16634	2899	ok	playback::PePlayer::ProgressQueueCbk
+0x166a0	2920	ok	playback::PePlayer::getProperty
+0x166e8	2939	ok	IPC_INIT_ALL
+0x16770	2958	ok	MCF_IPCInit
+0x167c8	2976	ok	playback::PePlayer::openMediaFile
+0x16978	3049	ok	playback::PePlayer::openFileThread
+0x16990	3056	ok	playback::PePlayer::prepare
+0x16b98	3120	ok	playback::PePlayer::setResume
+0x16c8c	3155	ok	playback::PePlayer::NavQueueCbk
+0x16d94	3213	ok	playback::PePlayer::getResumeSaveInfo
+0x16df4	3230	ok	playback::PePlayer::PePlayer
+0x170b8	3309	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::~vector
+0x170ec	3341	ok	std::__cxx11::string::_M_construct<char_const*>
+0x17160	3550	ok	std::__cxx11::string::_M_construct<char*>
+0x171d4	3721	ok	std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string_const&>
+0x173b0	3861	ok	playback::PePlayer::setSubUrl
+0x17d30	4401	ok	playback::SPMetaData::create
+0x17dcc	4417	ok	playback::SPMetaData::destroy
+0x17e44	4431	ok	_DT_FINI
+0x2b000		external	<EXTERNAL>::PE_FILE_SetSubtitleData
+0x2b004		external	<EXTERNAL>::PE_Goto
+0x2b008		external	<EXTERNAL>::av_read_frame
+0x2b00c		external	<EXTERNAL>::av_free_packet
+0x2b010		external	<EXTERNAL>::PE_SetSubtitleCallBackFunction
+0x2b014		external	<EXTERNAL>::__cxa_begin_catch
+0x2b018		external	<EXTERNAL>::PE_GetState
+0x2b01c		external	<EXTERNAL>::opendir
+0x2b020		external	<EXTERNAL>::avcodec_close
+0x2b024		external	<EXTERNAL>::memcmp
+0x2b028		external	<EXTERNAL>::pthread_attr_setdetachstate
+0x2b02c		external	<EXTERNAL>::SOBJ_Initialize
+0x2b030		external	<EXTERNAL>::XOSAL::ShareMemory::ShareMemory
+0x2b034		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2b038		external	<EXTERNAL>::std::__throw_out_of_range_fmt
+0x2b03c		external	<EXTERNAL>::__aeabi_ldivmod
+0x2b040		external	<EXTERNAL>::IPC_ServerIsReady
+0x2b044		external	<EXTERNAL>::IPC_REQ_ExeMw2PeCallBackFunc
+0x2b048		external	<EXTERNAL>::PE_Get_PlaybackTime
+0x2b04c		external	<EXTERNAL>::__gmon_start__
+0x2b050		external	<EXTERNAL>::__isoc99_sscanf
+0x2b054		external	<EXTERNAL>::hwmem_noncache_alloc
+0x2b058		external	<EXTERNAL>::sws_getContext
+0x2b05c		external	<EXTERNAL>::std::__cxx11::string::compare
+0x2b060		external	<EXTERNAL>::getenv
+0x2b064		external	<EXTERNAL>::PE_FILE_GetTrickPlayFlag
+0x2b068		external	<EXTERNAL>::avformat_find_stream_info
+0x2b06c		external	<EXTERNAL>::calloc
+0x2b070		external	<EXTERNAL>::VsnPrinter::printf
+0x2b074		external	<EXTERNAL>::std::__throw_length_error
+0x2b078		external	<EXTERNAL>::PE_FILE_GetTotalSupicNum
+0x2b07c		external	<EXTERNAL>::operator.delete
+0x2b080		external	<EXTERNAL>::memset
+0x2b084		external	<EXTERNAL>::IPC_RegFunc
+0x2b088		external	<EXTERNAL>::PE_Close
+0x2b08c		external	<EXTERNAL>::PE_FILE_ChangeAudioStream
+0x2b090		external	<EXTERNAL>::PE_FILE_GetFileTotalTime
+0x2b094		external	<EXTERNAL>::strrchr
+0x2b098		external	<EXTERNAL>::PE_Stop
+0x2b09c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2b0a0		external	<EXTERNAL>::PE_FILE_OpenFile
+0x2b0a4		external	<EXTERNAL>::usleep
+0x2b0a8		external	<EXTERNAL>::avcodec_find_decoder
+0x2b0ac		external	<EXTERNAL>::avformat_free_context
+0x2b0b0		external	<EXTERNAL>::free
+0x2b0b4		external	<EXTERNAL>::PE_FILE_CloseFile
+0x2b0b8		external	<EXTERNAL>::av_register_all
+0x2b0bc		external	<EXTERNAL>::XOSAL::ShareMemory::~ShareMemory
+0x2b0c0		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2b0c4		external	<EXTERNAL>::__gxx_personality_v0
+0x2b0c8		external	<EXTERNAL>::avformat_open_input
+0x2b0cc		external	<EXTERNAL>::av_frame_alloc
+0x2b0d0		external	<EXTERNAL>::avcodec_get_name
+0x2b0d4		external	<EXTERNAL>::XOSAL::ShareMemory::info
+0x2b0d8		external	<EXTERNAL>::avformat_alloc_context
+0x2b0dc		external	<EXTERNAL>::av_dict_get
+0x2b0e0		external	<EXTERNAL>::IPC_Init
+0x2b0e4		external	<EXTERNAL>::av_image_get_buffer_size
+0x2b0e8		external	<EXTERNAL>::strlen
+0x2b0ec		external	<EXTERNAL>::sws_scale
+0x2b0f0		external	<EXTERNAL>::pthread_create
+0x2b0f4		external	<EXTERNAL>::av_image_fill_arrays
+0x2b0f8		external	<EXTERNAL>::memcpy
+0x2b0fc		external	<EXTERNAL>::sws_freeContext
+0x2b100		external	<EXTERNAL>::av_frame_free
+0x2b104		external	<EXTERNAL>::av_strerror
+0x2b108		external	<EXTERNAL>::PE_SetProgQueueCallBackFunction
+0x2b10c		external	<EXTERNAL>::IPC_REQ_FS_FUNC
+0x2b110		external	<EXTERNAL>::IPC_FunctionCall
+0x2b114		external	<EXTERNAL>::std::__cxx11::string::rfind
+0x2b118		external	<EXTERNAL>::strtol
+0x2b11c		external	<EXTERNAL>::PE_FILE_SetResumeSaveAnchor
+0x2b120		external	<EXTERNAL>::__cxa_end_cleanup
+0x2b124		external	<EXTERNAL>::avcodec_decode_video2
+0x2b128		external	<EXTERNAL>::printf
+0x2b12c		external	<EXTERNAL>::av_init_packet
+0x2b130		external	<EXTERNAL>::__cxa_end_catch
+0x2b134		external	<EXTERNAL>::PE_FILE_SetSupic_OnOff
+0x2b138		external	<EXTERNAL>::closedir
+0x2b140		external	<EXTERNAL>::strdup
+0x2b144		external	<EXTERNAL>::malloc
+0x2b148		external	<EXTERNAL>::PE_FILE_ChangeSupicStream
+0x2b14c		external	<EXTERNAL>::PE_FILE_SetPlaybackMode
+0x2b150		external	<EXTERNAL>::pthread_attr_init
+0x2b154		external	<EXTERNAL>::PE_FastForward
+0x2b158		external	<EXTERNAL>::IPC_REQ_ExeSobj2PeCallBackFunc
+0x2b15c		external	<EXTERNAL>::std::__throw_logic_error
+0x2b160		external	<EXTERNAL>::av_find_best_stream
+0x2b164		external	<EXTERNAL>::PE_Pause
+0x2b168		external	<EXTERNAL>::XOSAL::ShareMemory::ShareMemory
+0x2b16c		external	<EXTERNAL>::PE_SetNavQueueCallBackFunction
+0x2b170		external	<EXTERNAL>::PE_FILE_GetSupic_OnOff
+0x2b174		external	<EXTERNAL>::PE_FastBackward
+0x2b178		external	<EXTERNAL>::__aeabi_idiv
+0x2b17c		external	<EXTERNAL>::PE_FILE_GetTotalAudioNum
+0x2b180		external	<EXTERNAL>::PE_Open
+0x2b184		external	<EXTERNAL>::readdir64
+0x2b188		external	<EXTERNAL>::PE_SlowForward
+0x2b18c		external	<EXTERNAL>::LogPrint
+0x2b190		external	<EXTERNAL>::avformat_close_input
+0x2b194		external	<EXTERNAL>::PE_WaitPEAVDIdle
+0x2b198		external	<EXTERNAL>::strncmp
+0x2b19c		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x2b1a0		external	<EXTERNAL>::operator.delete
+0x2b1a4		external	<EXTERNAL>::__cxa_rethrow
+0x2b1a8		external	<EXTERNAL>::PE_Play
+0x2b1ac		external	<EXTERNAL>::operator.new
+0x2b1b0		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x2b1b4		external	<EXTERNAL>::av_max_alloc
+0x2b1b8		external	<EXTERNAL>::hwmem_init
+0x2b1bc		external	<EXTERNAL>::avcodec_open2
+0x2b1c0		external	<EXTERNAL>::XOSAL::ShareMemory::data
+0x2b1c4		external	<EXTERNAL>::strcmp
+0x2b1cc		external	<EXTERNAL>::hwmem_free
+0x2b1d0		external	<EXTERNAL>::__cxa_finalize
+0x2b1d4		external	<EXTERNAL>::sprintf
+0x2b1d8		external	<EXTERNAL>::XOSAL::ShareMemory::size

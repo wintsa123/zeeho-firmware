@@ -1,0 +1,70 @@
+address	line	status	symbol
+0x10798	1	ok	_DT_INIT
+0x107b8	8	ok	<EXTERNAL>::raise
+0x107c4	17	ok	<EXTERNAL>::setitimer
+0x107d0	26	ok	<EXTERNAL>::strcmp
+0x107dc	35	ok	<EXTERNAL>::__cxa_finalize
+0x107e8	42	ok	<EXTERNAL>::strtol
+0x107f4	51	ok	<EXTERNAL>::lseek
+0x10800	60	ok	<EXTERNAL>::sigaction
+0x1080c	69	ok	<EXTERNAL>::fwrite
+0x10818	78	ok	<EXTERNAL>::gettimeofday
+0x10824	87	ok	<EXTERNAL>::creat64
+0x10830	96	ok	<EXTERNAL>::getenv
+0x10848	105	ok	<EXTERNAL>::strlen
+0x10854	114	ok	<EXTERNAL>::fprintf
+0x10860	123	ok	<EXTERNAL>::sigfillset
+0x1086c	132	ok	<EXTERNAL>::__errno_location
+0x10888	141	ok	<EXTERNAL>::write
+0x10894	150	ok	<EXTERNAL>::access
+0x108a0	159	ok	<EXTERNAL>::fputc
+0x108ac	168	ok	<EXTERNAL>::__tls_get_addr
+0x108b8	175	ok	<EXTERNAL>::close
+0x108c4	184	ok	<EXTERNAL>::dlsym
+0x108d0	191	ok	<EXTERNAL>::__assert_fail
+0x108e0	198	ok	entry
+0x10e28	347	ok	_INIT_1
+0x10e58	366	ok	FUN_00010e58
+0x10e7c	373	ok	FUN_00010e7c
+0x10ea8	379	ok	FUN_00010ea8
+0x10edc	385	ok	_FINI_0
+0x10f1c	396	ok	_INIT_0
+0x10f20	402	ok	FUN_00010f20
+0x1113c	519	ok	FUN_0001113c
+0x113b4	608	ok	malloc
+0x11534	690	ok	realloc
+0x117f4	820	ok	calloc
+0x11970	900	ok	free
+0x11a50	947	ok	mmap
+0x11c30	1069	ok	mmap64
+0x11e14	1191	ok	mremap
+0x12038	1297	ok	munmap
+0x12108	1338	ok	FUN_00012108
+0x12364	1364	ok	FUN_00012364
+0x1238c	1375	ok	_DT_FINI
+0x1a8000		external	<EXTERNAL>::raise
+0x1a8008		external	<EXTERNAL>::setitimer
+0x1a800c		external	<EXTERNAL>::strcmp
+0x1a8010		external	<EXTERNAL>::__cxa_finalize
+0x1a8014		external	<EXTERNAL>::strtol
+0x1a8018		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x1a801c		external	<EXTERNAL>::lseek
+0x1a8020		external	<EXTERNAL>::sigaction
+0x1a8028		external	<EXTERNAL>::fwrite
+0x1a802c		external	<EXTERNAL>::gettimeofday
+0x1a8030		external	<EXTERNAL>::creat64
+0x1a8034		external	<EXTERNAL>::getenv
+0x1a8038		external	<EXTERNAL>::__gmon_start__
+0x1a803c		external	<EXTERNAL>::strlen
+0x1a8040		external	<EXTERNAL>::fprintf
+0x1a8044		external	<EXTERNAL>::sigfillset
+0x1a8048		external	<EXTERNAL>::__errno_location
+0x1a804c		external	<EXTERNAL>::memset
+0x1a8050		external	<EXTERNAL>::write
+0x1a8054		external	<EXTERNAL>::access
+0x1a8058		external	<EXTERNAL>::fputc
+0x1a8060		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x1a8064		external	<EXTERNAL>::__tls_get_addr
+0x1a8068		external	<EXTERNAL>::close
+0x1a806c		external	<EXTERNAL>::dlsym
+0x1a8070		external	<EXTERNAL>::__assert_fail

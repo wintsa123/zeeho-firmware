@@ -1,0 +1,156 @@
+address	line	status	symbol
+0x90f4	1	ok	_init
+0x9114	10	ok	<EXTERNAL>::g_io_channel_unref
+0x9120	17	ok	<EXTERNAL>::g_assertion_message_cmpnum
+0x912c	24	ok	<EXTERNAL>::strcmp
+0x9138	33	ok	<EXTERNAL>::g_malloc
+0x9144	40	ok	<EXTERNAL>::g_test_add_vtable
+0x9150	47	ok	<EXTERNAL>::g_free
+0x915c	54	ok	<EXTERNAL>::g_strsplit
+0x9168	61	ok	<EXTERNAL>::g_unix_open_pipe
+0x9174	68	ok	<EXTERNAL>::g_slist_foreach
+0x9180	75	ok	<EXTERNAL>::g_spawn_async_with_pipes
+0x918c	82	ok	<EXTERNAL>::g_slist_free
+0x9198	89	ok	<EXTERNAL>::g_print
+0x91a4	96	ok	<EXTERNAL>::g_test_log_buffer_free
+0x91b0	103	ok	<EXTERNAL>::g_test_bug_base
+0x91bc	110	ok	<EXTERNAL>::g_return_if_fail_warning
+0x91c8	117	ok	<EXTERNAL>::g_strerror
+0x91d4	124	ok	<EXTERNAL>::g_strconcat
+0x91e0	131	ok	<EXTERNAL>::g_io_add_watch_full
+0x91ec	138	ok	<EXTERNAL>::g_slist_prepend
+0x91f8	145	ok	<EXTERNAL>::g_test_log_buffer_new
+0x9204	152	ok	<EXTERNAL>::open64
+0x9210	161	ok	<EXTERNAL>::g_timer_new
+0x921c	168	ok	<EXTERNAL>::g_io_channel_read_chars
+0x9228	175	ok	<EXTERNAL>::__libc_start_main
+0x9234	182	ok	<EXTERNAL>::g_strdup_printf
+0x9240	189	ok	<EXTERNAL>::g_timer_start
+0x9258	196	ok	<EXTERNAL>::kill
+0x9264	205	ok	<EXTERNAL>::getpid
+0x9270	214	ok	<EXTERNAL>::exit
+0x927c	221	ok	<EXTERNAL>::g_timer_elapsed
+0x9288	228	ok	<EXTERNAL>::g_source_remove
+0x9294	235	ok	<EXTERNAL>::g_markup_vprintf_escaped
+0x92a0	242	ok	<EXTERNAL>::strlen
+0x92ac	251	ok	<EXTERNAL>::g_io_channel_unix_new
+0x92b8	258	ok	<EXTERNAL>::fcntl
+0x92c4	267	ok	<EXTERNAL>::g_timer_destroy
+0x92d0	274	ok	<EXTERNAL>::__errno_location
+0x92dc	283	ok	<EXTERNAL>::g_test_run
+0x92e8	290	ok	<EXTERNAL>::g_strfreev
+0x92f4	297	ok	<EXTERNAL>::write
+0x9300	306	ok	<EXTERNAL>::g_log
+0x930c	313	ok	<EXTERNAL>::g_spawn_close_pid
+0x9318	320	ok	<EXTERNAL>::g_set_prgname
+0x9324	327	ok	<EXTERNAL>::g_test_log_buffer_pop
+0x9330	334	ok	<EXTERNAL>::g_io_channel_set_encoding
+0x933c	341	ok	<EXTERNAL>::g_test_bug
+0x9348	348	ok	<EXTERNAL>::g_main_context_iteration
+0x9354	355	ok	<EXTERNAL>::g_io_channel_set_flags
+0x9360	362	ok	<EXTERNAL>::g_log_set_always_fatal
+0x936c	369	ok	<EXTERNAL>::g_clear_error
+0x9378	376	ok	<EXTERNAL>::g_strdup
+0x9384	383	ok	<EXTERNAL>::g_child_watch_add_full
+0x9390	390	ok	<EXTERNAL>::g_io_channel_set_buffered
+0x939c	397	ok	<EXTERNAL>::g_test_log_msg_free
+0x93a8	404	ok	<EXTERNAL>::g_test_init
+0x93b4	411	ok	<EXTERNAL>::g_main_context_pending
+0x93c0	418	ok	<EXTERNAL>::strncmp
+0x93cc	427	ok	<EXTERNAL>::abort
+0x93d8	434	ok	<EXTERNAL>::close
+0x93e4	443	ok	<EXTERNAL>::g_test_log_buffer_push
+0x93f0	450	ok	<EXTERNAL>::g_timer_stop
+0x93fc	457	ok	<EXTERNAL>::g_test_message
+0x9408	464	ok	entry
+0x9444	472	ok	FUN_00009444
+0x9468	479	ok	FUN_00009468
+0x94e0	485	ok	_FINI_0
+0x9508	496	ok	_INIT_0
+0x953c	502	ok	FUN_0000953c
+0x9590	515	ok	FUN_00009590
+0x961c	542	ok	FUN_0000961c
+0x963c	553	ok	FUN_0000963c
+0x981c	601	ok	FUN_0000981c
+0x9ca8	681	ok	FUN_00009ca8
+0x9e60	728	ok	FUN_00009e60
+0x9ee0	742	ok	FUN_00009ee0
+0x9f24	752	ok	FUN_00009f24
+0x9f80	768	ok	FUN_00009f80
+0xa96c	981	ok	FUN_0000a96c
+0xabf8	1039	ok	FUN_0000abf8
+0xad04	1067	ok	FUN_0000ad04
+0xb9d4	1291	ok	FUN_0000b9d4
+0xbbf4	1344	ok	FUN_0000bbf4
+0xbcc0	1356	ok	FUN_0000bcc0
+0xbdbc	1372	ok	FUN_0000bdbc
+0xbe7c	1384	ok	FUN_0000be7c
+0xc244	1401	ok	FUN_0000c244
+0xc2b8	1515	ok	FUN_0000c2b8
+0xc314	1547	ok	FUN_0000c314
+0xc37c	1564	ok	_fini
+0x16000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x16004		external	<EXTERNAL>::g_io_channel_unref
+0x16008		external	<EXTERNAL>::g_assertion_message_cmpnum
+0x1600c		external	<EXTERNAL>::strcmp
+0x16010		external	<EXTERNAL>::g_malloc
+0x16014		external	<EXTERNAL>::g_test_add_vtable
+0x1601c		external	<EXTERNAL>::g_free
+0x16020		external	<EXTERNAL>::g_strsplit
+0x16024		external	<EXTERNAL>::g_unix_open_pipe
+0x16028		external	<EXTERNAL>::g_slist_foreach
+0x1602c		external	<EXTERNAL>::g_spawn_async_with_pipes
+0x16030		external	<EXTERNAL>::g_slist_free
+0x16034		external	<EXTERNAL>::g_print
+0x16038		external	<EXTERNAL>::g_test_log_buffer_free
+0x1603c		external	<EXTERNAL>::g_test_bug_base
+0x16040		external	<EXTERNAL>::g_return_if_fail_warning
+0x16044		external	<EXTERNAL>::g_strerror
+0x16048		external	<EXTERNAL>::g_strconcat
+0x1604c		external	<EXTERNAL>::g_io_add_watch_full
+0x16050		external	<EXTERNAL>::g_slist_prepend
+0x16054		external	<EXTERNAL>::g_test_log_buffer_new
+0x16058		external	<EXTERNAL>::open64
+0x1605c		external	<EXTERNAL>::g_timer_new
+0x16060		external	<EXTERNAL>::g_io_channel_read_chars
+0x16064		external	<EXTERNAL>::__libc_start_main
+0x16068		external	<EXTERNAL>::g_strdup_printf
+0x1606c		external	<EXTERNAL>::g_timer_start
+0x16070		external	<EXTERNAL>::__gmon_start__
+0x16074		external	<EXTERNAL>::kill
+0x16078		external	<EXTERNAL>::getpid
+0x1607c		external	<EXTERNAL>::exit
+0x16080		external	<EXTERNAL>::g_timer_elapsed
+0x16084		external	<EXTERNAL>::g_source_remove
+0x16088		external	<EXTERNAL>::g_markup_vprintf_escaped
+0x1608c		external	<EXTERNAL>::strlen
+0x16090		external	<EXTERNAL>::g_io_channel_unix_new
+0x16094		external	<EXTERNAL>::fcntl
+0x16098		external	<EXTERNAL>::g_timer_destroy
+0x1609c		external	<EXTERNAL>::__errno_location
+0x160a0		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x160a4		external	<EXTERNAL>::g_test_run
+0x160a8		external	<EXTERNAL>::g_strfreev
+0x160ac		external	<EXTERNAL>::write
+0x160b0		external	<EXTERNAL>::g_log
+0x160b4		external	<EXTERNAL>::g_spawn_close_pid
+0x160b8		external	<EXTERNAL>::g_set_prgname
+0x160bc		external	<EXTERNAL>::g_test_log_buffer_pop
+0x160c0		external	<EXTERNAL>::g_io_channel_set_encoding
+0x160c4		external	<EXTERNAL>::g_test_bug
+0x160c8		external	<EXTERNAL>::g_main_context_iteration
+0x160cc		external	<EXTERNAL>::g_io_channel_set_flags
+0x160d0		external	<EXTERNAL>::g_log_set_always_fatal
+0x160d8		external	<EXTERNAL>::g_clear_error
+0x160dc		external	<EXTERNAL>::g_strdup
+0x160e0		external	<EXTERNAL>::g_child_watch_add_full
+0x160e4		external	<EXTERNAL>::g_io_channel_set_buffered
+0x160e8		external	<EXTERNAL>::g_test_log_msg_free
+0x160ec		external	<EXTERNAL>::g_test_init
+0x160f4		external	<EXTERNAL>::g_main_context_pending
+0x160f8		external	<EXTERNAL>::strncmp
+0x160fc		external	<EXTERNAL>::abort
+0x16100		external	<EXTERNAL>::close
+0x16104		external	<EXTERNAL>::g_test_log_buffer_push
+0x16108		external	<EXTERNAL>::g_timer_stop
+0x1610c		external	<EXTERNAL>::g_test_message

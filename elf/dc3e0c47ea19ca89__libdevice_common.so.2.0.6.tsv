@@ -1,0 +1,516 @@
+address	line	status	symbol
+0x1cc38	1	ok	_DT_INIT
+0x1cc58	8	ok	android::Mutex::Autolock::~Autolock
+0x1cc64	15	ok	libutils.so::android::RefBase::incStrong
+0x1cc80	22	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::~SortedVector
+0x1cc8c	31	ok	device::IDeviceManagerNotifier::asInterface
+0x1cc98	39	ok	libutils.so::android::String8::~String8
+0x1cca4	46	ok	android::BnInterface<device::IDeviceManagerNotifier>::~BnInterface
+0x1ccb0	55	ok	<EXTERNAL>::android::IPCThreadState::self
+0x1ccbc	62	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::~SortedVector
+0x1ccc8	73	ok	android::sp<android::IBinder>::~sp
+0x1ccd4	80	ok	libutils.so::strzcmp16
+0x1cce0	87	ok	device::IDeviceManager::getInterfaceDescriptor
+0x1cce4	94	ok	device::IDeviceManager::getInterfaceDescriptor
+0x1cd00	101	ok	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x1cd0c	108	ok	libutils.so::android::String8::String8
+0x1cd18	115	ok	android::sp<device::Device>::~sp
+0x1cd24	122	ok	<EXTERNAL>::android::Parcel::writeInt32
+0x1cd30	129	ok	libutils.so::android::RefBase::createWeak
+0x1cd3c	136	ok	<EXTERNAL>::android::Parcel::~Parcel
+0x1cd48	143	ok	libutils.so::android::String8::String8
+0x1cd54	150	ok	android::key_value_pair_t<android::String8,android::String8>::~key_value_pair_t
+0x1cd60	159	ok	libutils.so::android::RefBase::weakref_type::attemptIncStrong
+0x1cd6c	166	ok	device::DeviceManagerNotifierDeathRecipient::DeviceManagerNotifierDeathRecipient
+0x1cd84	175	ok	device::DeviceManagerNotifierDeathRecipient::~DeviceManagerNotifierDeathRecipient
+0x1cd90	184	ok	device::Device::Device
+0x1cd9c	191	ok	device::IDeviceManager::~IDeviceManager
+0x1cda8	198	ok	android::Mutex::lock
+0x1cdb4	205	ok	libutils.so::android::String8::append
+0x1cdc0	212	ok	android::sp<device::IDeviceManagerNotifier>::~sp
+0x1cdcc	220	ok	libutils.so::android::SortedVectorImpl::add
+0x1cdd8	227	ok	device::IDeviceManagerNotifier::~IDeviceManagerNotifier
+0x1cdf4	235	ok	android::sp<device::DeviceItf>::sp
+0x1ce00	242	ok	device::BnDeviceManager::~BnDeviceManager
+0x1ce0c	249	ok	<EXTERNAL>::android::IInterface::~IInterface
+0x1ce18	256	ok	android::key_value_pair_t<android::String8,android::String8>::key_value_pair_t
+0x1ce24	265	ok	device::BpDeviceManager::~BpDeviceManager
+0x1ce30	272	ok	<EXTERNAL>::__assert_fail
+0x1ce3c	279	ok	device::BnDeviceManagerNotifier::~BnDeviceManagerNotifier
+0x1ce48	287	ok	libutils.so::android::VectorImpl::VectorImpl
+0x1ce54	294	ok	android::sp<device::BnDeviceManager>::~sp
+0x1ce70	301	ok	device::DeviceManagerNotifierProxy::DeviceManagerNotifierProxy
+0x1ce7c	309	ok	<EXTERNAL>::android::Parcel::writeStrongBinder
+0x1ce88	316	ok	device::BpDeviceManagerNotifier::~BpDeviceManagerNotifier
+0x1ce94	324	ok	android::BpInterface<device::IDeviceManagerNotifier>::BpInterface
+0x1cea0	333	ok	android::sp<device::DeviceManagerNotifierWapper>::~sp
+0x1ceac	341	ok	<EXTERNAL>::write
+0x1ceb8	350	ok	<EXTERNAL>::android::IPCThreadState::getCallingPid
+0x1cec4	357	ok	<EXTERNAL>::android::BBinder::BBinder
+0x1ced0	364	ok	device::serializeDevice
+0x1cedc	371	ok	<EXTERNAL>::__android_log_print
+0x1cee8	378	ok	android::BpInterface<device::IDeviceManager>::~BpInterface
+0x1cef4	387	ok	android::BpInterface<device::IDeviceManagerNotifier>::~BpInterface
+0x1cf00	396	ok	<EXTERNAL>::android::Parcel::readInt32
+0x1cf0c	403	ok	<EXTERNAL>::__gxx_personality_v0
+0x1cf18	410	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::~SortedVector
+0x1cf24	421	ok	<EXTERNAL>::pthread_mutex_unlock
+0x1cf30	430	ok	libutils.so::android::String16::~String16
+0x1cf3c	437	ok	android::wp<device::DeviceManagerNotifierItf>::promote
+0x1cf58	444	ok	android::BnInterface<device::IDeviceManagerNotifier>::~BnInterface
+0x1cf64	453	ok	<EXTERNAL>::pthread_mutex_lock
+0x1cf70	462	ok	android::sp<android::IInterface>::~sp
+0x1cf7c	469	ok	device::BpDeviceManager::BpDeviceManager
+0x1cf88	476	ok	<EXTERNAL>::__android_log_assert
+0x1cf94	483	ok	<EXTERNAL>::android::IInterface::IInterface
+0x1cfa0	490	ok	libutils.so::android::RefBase::decStrong
+0x1cfac	497	ok	libutils.so::android::String16::String16
+0x1cfb8	504	ok	libutils.so::android::SortedVectorImpl::~SortedVectorImpl
+0x1cfc4	511	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1cfd0	518	ok	<EXTERNAL>::pthread_mutex_destroy
+0x1cfdc	527	ok	libutils.so::android::VectorImpl::add
+0x1cfe8	534	ok	android::sp<device::DeviceManagerNotifierWapper>::sp
+0x1cff4	543	ok	device::IDeviceManagerNotifier::IDeviceManagerNotifier
+0x1d000	550	ok	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x1d00c	557	ok	android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::~SortedVector
+0x1d018	566	ok	<EXTERNAL>::pthread_mutex_init
+0x1d024	575	ok	<EXTERNAL>::android::Parcel::readExceptionCode
+0x1d030	582	ok	android::BnInterface<device::IDeviceManager>::~BnInterface
+0x1d03c	591	ok	libutils.so::android::RefBase::~RefBase
+0x1d048	598	ok	android::BnInterface<device::IDeviceManager>::BnInterface
+0x1d054	605	ok	device::IDeviceManager::~IDeviceManager
+0x1d060	612	ok	device::DeviceManagerNotifierProxy::~DeviceManagerNotifierProxy
+0x1d06c	620	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x1d078	628	ok	android::wp<device::DeviceManagerNotifierItf>::wp<device::DeviceManagerNotifierWapper>
+0x1d084	637	ok	<EXTERNAL>::android::Parcel::Parcel
+0x1d094	644	ok	android::KeyedVector<android::String8,android::String8>::add
+0x1d0a0	653	ok	device::Device::~Device
+0x1d0ac	660	ok	device::DeviceManagerNotifierWapper::DeviceManagerNotifierWapper
+0x1d0b8	669	ok	android::sp<device::DeviceManagerNotifierDeathRecipient>::sp
+0x1d0c4	678	ok	android::sp<device::DeviceItf>::~sp
+0x1d0d0	685	ok	android::BpInterface<device::IDeviceManager>::BpInterface
+0x1d0dc	694	ok	libutils.so::android::RefBase::RefBase
+0x1d0e8	701	ok	<EXTERNAL>::android::Parcel::readStrongBinder
+0x1d0f4	708	ok	libutils.so::android::VectorImpl::~VectorImpl
+0x1d100	715	ok	android::wp<device::DeviceManagerNotifierItf>::~wp
+0x1d10c	723	ok	android::sp<device::DeviceManagerNotifierDeathRecipient>::~sp
+0x1d118	732	ok	<EXTERNAL>::android::Parcel::readString8
+0x1d124	739	ok	android::sp<device::DeviceManagerNotifierItf>::~sp
+0x1d130	747	ok	libutils.so::android::VectorImpl::finish_vector
+0x1d13c	754	ok	<EXTERNAL>::android::BBinder::~BBinder
+0x1d14c	761	ok	<EXTERNAL>::memmove
+0x1d158	770	ok	android::BpInterface<device::IDeviceManager>::~BpInterface
+0x1d164	779	ok	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x1d180	786	ok	libutils.so::android::SortedVectorImpl::SortedVectorImpl
+0x1d18c	794	ok	libutils.so::android::RefBase::weakref_type::incWeak
+0x1d198	801	ok	android::BpInterface<device::IDeviceManagerNotifier>::~BpInterface
+0x1d1a4	810	ok	android::Vector<android::sp<device::DeviceItf>>::~Vector
+0x1d1b0	819	ok	<EXTERNAL>::android::Parcel::checkInterface
+0x1d1bc	826	ok	libutils.so::android::String8::String8
+0x1d1c8	833	ok	device::IDeviceManagerNotifier::~IDeviceManagerNotifier
+0x1d1d4	841	ok	device::DeviceManagerNotifierWapper::~DeviceManagerNotifierWapper
+0x1d1e0	849	ok	android::BnInterface<device::IDeviceManagerNotifier>::BnInterface
+0x1d1ec	856	ok	libutils.so::android::RefBase::weakref_type::decWeak
+0x1d1f8	863	ok	device::IDeviceManagerNotifier::getInterfaceDescriptor
+0x1d1fc	870	ok	device::IDeviceManagerNotifier::getInterfaceDescriptor
+0x1d208	877	ok	android::sp<device::DeviceManagerImplItf>::~sp
+0x1d214	885	ok	<EXTERNAL>::android::Parcel::writeString8
+0x1d220	892	ok	<EXTERNAL>::android::BBinder::onTransact
+0x1d22c	899	ok	<EXTERNAL>::snprintf
+0x1d238	908	ok	libutils.so::android::SortedVectorImpl::indexOf
+0x1d244	915	ok	device::BpDeviceManagerNotifier::BpDeviceManagerNotifier
+0x1d250	923	ok	<EXTERNAL>::operator.delete
+0x1d25c	930	ok	libutils.so::android::SortedVectorImpl::remove
+0x1d278	937	ok	<EXTERNAL>::operator.new
+0x1d284	946	ok	android::BnInterface<device::IDeviceManager>::~BnInterface
+0x1d290	955	ok	android::sp<device::DeviceManagerNotifierProxy>::~sp
+0x1d29c	963	ok	<EXTERNAL>::strcmp
+0x1d2a8	972	ok	libutils.so::android::RefBase::renameRefs
+0x1d2b4	979	ok	<EXTERNAL>::__cxa_finalize
+0x1d2c0	986	ok	device::IDeviceManager::IDeviceManager
+0x1d2cc	993	ok	device::deserializeDevice
+0x1d2d8	1000	ok	entry
+0x1d318	1009	ok	_INIT_2
+0x1d358	1020	ok	FUN_0001d358
+0x1d37c	1027	ok	FUN_0001d37c
+0x1d3a8	1033	ok	FUN_0001d3a8
+0x1d3dc	1039	ok	_FINI_0
+0x1d41c	1050	ok	_INIT_0
+0x1d420	1056	ok	device::IDeviceManager::getInterfaceDescriptor
+0x1d43c	1062	ok	device::BnDeviceManager::startup
+0x1d44c	1075	ok	device::BnDeviceManager::shutdown
+0x1d45c	1088	ok	device::BnDeviceManager::query
+0x1d474	1099	ok	device::BnDeviceManager::parents
+0x1d48c	1111	ok	device::BnDeviceManager::HWControllerPath
+0x1d4a4	1122	ok	device::BnDeviceManager::getServerVersion
+0x1d4bc	1132	ok	android::BnInterface<device::IDeviceManager>::onAsBinder
+0x1d4c0	1139	ok	android::BnInterface<device::IDeviceManager>::getInterfaceDescriptor
+0x1d4c4	1146	ok	android::BnInterface<device::IDeviceManager>::getInterfaceDescriptor
+0x1d4ca	1155	ok	android::BpInterface<device::IDeviceManager>::onAsBinder
+0x1d4ce	1162	ok	android::Vector<android::sp<device::DeviceItf>>::do_construct
+0x1d4dc	1176	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_construct
+0x1d4ec	1193	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_construct
+0x1d4fc	1210	ok	device::BpDeviceManager::startup
+0x1d566	1229	ok	device::BpDeviceManager::shutdown
+0x1d5d0	1248	ok	device::BpDeviceManager::addNotifier
+0x1d644	1268	ok	device::BpDeviceManager::removeNotifier
+0x1d6b8	1288	ok	android::ReferenceMover::move_references<device::DeviceItf>(android::sp<device::DeviceItf>*,android::sp<device::DeviceItf>const*,unsigned_int)::Renamer::operator()
+0x1d6e0	1306	ok	android::Vector<android::sp<device::DeviceItf>>::~Vector
+0x1d708	1317	ok	android::Vector<android::sp<device::DeviceItf>>::~Vector
+0x1d71c	1327	ok	device::BpDeviceManager::HWControllerPath
+0x1d7a0	1347	ok	device::BpDeviceManager::getServerVersion
+0x1d880	1380	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::~SortedVector
+0x1d8a8	1394	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::~SortedVector
+0x1d8bc	1407	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::~SortedVector
+0x1d8e4	1421	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::~SortedVector
+0x1d8f8	1434	ok	FUN_0001d8f8
+0x1d920	1457	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_compare
+0x1d938	1477	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_compare
+0x1d950	1497	ok	FUN_0001d950
+0x1d97c	1520	ok	android::BnInterface<device::IDeviceManager>::queryLocalInterface
+0x1d9b4	1539	ok	android::BnInterface<device::IDeviceManager>::queryLocalInterface
+0x1d9bc	1548	ok	android::Mutex::Autolock::~Autolock
+0x1d9ca	1555	ok	android::Mutex::lock
+0x1d9d4	1564	ok	device::IDeviceManager::IDeviceManager
+0x1d9f0	1579	ok	device::IDeviceManager::IDeviceManager
+0x1da6c	1588	ok	device::IDeviceManager::~IDeviceManager
+0x1dae8	1601	ok	android::BpInterface<device::IDeviceManager>::~BpInterface
+0x1daf0	1618	ok	android::BpInterface<device::IDeviceManager>::~BpInterface
+0x1daf8	1631	ok	android::BpInterface<device::IDeviceManager>::~BpInterface
+0x1db08	1640	ok	android::BpInterface<device::IDeviceManager>::~BpInterface
+0x1db0e	1649	ok	android::BpInterface<device::IDeviceManager>::~BpInterface
+0x1db22	1659	ok	android::BpInterface<device::IDeviceManager>::~BpInterface
+0x1db32	1668	ok	android::BpInterface<device::IDeviceManager>::~BpInterface
+0x1db38	1677	ok	device::IDeviceManager::~IDeviceManager
+0x1db40	1686	ok	device::IDeviceManager::~IDeviceManager
+0x1db52	1693	ok	device::IDeviceManager::~IDeviceManager
+0x1db66	1701	ok	device::IDeviceManager::~IDeviceManager
+0x1db78	1708	ok	android::BnInterface<device::IDeviceManager>::BnInterface
+0x1dbb4	1726	ok	android::BnInterface<device::IDeviceManager>::BnInterface
+0x1dc78	1738	ok	android::BnInterface<device::IDeviceManager>::~BnInterface
+0x1dc80	1755	ok	android::BnInterface<device::IDeviceManager>::~BnInterface
+0x1dc88	1768	ok	android::BnInterface<device::IDeviceManager>::~BnInterface
+0x1dc98	1777	ok	android::BnInterface<device::IDeviceManager>::~BnInterface
+0x1dc9e	1786	ok	android::BnInterface<device::IDeviceManager>::~BnInterface
+0x1dcb2	1796	ok	android::BnInterface<device::IDeviceManager>::~BnInterface
+0x1dcc2	1805	ok	android::BnInterface<device::IDeviceManager>::~BnInterface
+0x1dcc8	1814	ok	android::BpInterface<device::IDeviceManager>::BpInterface
+0x1dd08	1832	ok	device::BpDeviceManager::BpDeviceManager
+0x1dd5c	1845	ok	device::BpDeviceManager::BpDeviceManager
+0x1dd7c	1862	ok	android::BpInterface<device::IDeviceManager>::BpInterface
+0x1ddd0	1873	ok	android::sp<device::DeviceItf>::~sp
+0x1ddea	1885	ok	device::BpDeviceManager::query
+0x1debc	1921	ok	device::BpDeviceManager::parents
+0x1df8c	1951	ok	android::Vector<android::sp<device::DeviceItf>>::do_destroy
+0x1dfa2	1965	ok	android::sp<device::DeviceItf>::sp
+0x1dfbe	1979	ok	android::Vector<android::sp<device::DeviceItf>>::do_copy
+0x1dfda	1994	ok	android::Vector<android::sp<device::DeviceItf>>::do_splat
+0x1dff4	2008	ok	android::sp<android::IInterface>::~sp
+0x1e010	2021	ok	device::IDeviceManager::asInterface
+0x1e0d8	2056	ok	android::sp<device::BnDeviceManager>::~sp
+0x1e15c	2069	ok	device::DeviceManagerNotifierDeathRecipient::~DeviceManagerNotifierDeathRecipient
+0x1e164	2087	ok	device::DeviceManagerNotifierDeathRecipient::~DeviceManagerNotifierDeathRecipient
+0x1e16c	2101	ok	device::DeviceManagerNotifierDeathRecipient::~DeviceManagerNotifierDeathRecipient
+0x1e17c	2110	ok	device::DeviceManagerNotifierDeathRecipient::~DeviceManagerNotifierDeathRecipient
+0x1e190	2120	ok	device::DeviceManagerNotifierDeathRecipient::~DeviceManagerNotifierDeathRecipient
+0x1e1a0	2129	ok	FUN_0001e1a0
+0x1e280	2183	ok	device::DeviceManagerNotifierDeathRecipient::DeviceManagerNotifierDeathRecipient
+0x1e294	2192	ok	device::DeviceManagerNotifierDeathRecipient::DeviceManagerNotifierDeathRecipient
+0x1e2a8	2201	ok	android::sp<device::DeviceManagerNotifierWapper>::sp
+0x1e2c4	2216	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_splat
+0x1e2ec	2235	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_copy
+0x1e316	2257	ok	android::sp<device::DeviceManagerNotifierWapper>::~sp
+0x1e330	2270	ok	FUN_0001e330
+0x1e35a	2285	ok	FUN_0001e35a
+0x1e384	2300	ok	device::BnDeviceManager::dump
+0x1e4ec	2362	ok	device::BnDeviceManager::dump
+0x1e4f4	2369	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_destroy
+0x1e50a	2389	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_move_backward
+0x1e53e	2411	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierWapper>>>::do_move_forward
+0x1e56e	2438	ok	android::wp<device::DeviceManagerNotifierItf>::wp<device::DeviceManagerNotifierWapper>
+0x1e59a	2459	ok	android::wp<device::DeviceManagerNotifierItf>::~wp
+0x1e5ae	2469	ok	android::sp<device::DeviceManagerNotifierProxy>::~sp
+0x1e5c8	2482	ok	android::sp<device::DeviceManagerImplItf>::~sp
+0x1e5e2	2495	ok	android::sp<device::DeviceManagerNotifierItf>::~sp
+0x1e7d4	2508	ok	device::BnDeviceManager::BnDeviceManager
+0x1e7de	2566	ok	device::BnDeviceManager::BnDeviceManager
+0x1e7e8	2622	ok	android::sp<device::DeviceManagerNotifierDeathRecipient>::~sp
+0x1e802	2636	ok	FUN_0001e802
+0x1e82c	2651	ok	device::DeviceManagerNotifierDeathRecipient::binderDied
+0x1e8e0	2690	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_destroy
+0x1e8f6	2710	ok	android::sp<device::DeviceManagerNotifierDeathRecipient>::sp
+0x1e914	2725	ok	device::BnDeviceManager::removeNotifier
+0x1eabc	2823	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_move_forward
+0x1eaec	2851	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_splat
+0x1eb14	2870	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_copy
+0x1eb3e	2892	ok	android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<device::DeviceManagerNotifierDeathRecipient>>>::do_move_backward
+0x1eb72	2914	ok	android::sp<android::IBinder::DeathRecipient>::~sp
+0x1eb8c	2927	ok	device::BnDeviceManager::addNotifier
+0x1ed54	3009	ok	android::sp<android::IBinder>::~sp
+0x1ed6e	3021	ok	device::BnDeviceManager::onTransact
+0x1efa8	3140	ok	device::BnDeviceManager::onTransact
+0x1f040	3149	ok	device::BnDeviceManager::~BnDeviceManager
+0x1f048	3173	ok	device::BnDeviceManager::~BnDeviceManager
+0x1f04e	3180	ok	device::BnDeviceManager::~BnDeviceManager
+0x1f05e	3187	ok	device::BnDeviceManager::~BnDeviceManager
+0x1f072	3195	ok	device::BnDeviceManager::~BnDeviceManager
+0x1f078	3202	ok	device::BnDeviceManager::~BnDeviceManager
+0x1f088	3209	ok	device::BnDeviceManager::~BnDeviceManager
+0x1f0f8	3236	ok	device::BpDeviceManager::~BpDeviceManager
+0x1f100	3248	ok	device::BpDeviceManager::~BpDeviceManager
+0x1f106	3255	ok	device::BpDeviceManager::~BpDeviceManager
+0x1f116	3262	ok	device::BpDeviceManager::~BpDeviceManager
+0x1f12a	3270	ok	device::BpDeviceManager::~BpDeviceManager
+0x1f130	3277	ok	device::BpDeviceManager::~BpDeviceManager
+0x1f140	3284	ok	device::BpDeviceManager::~BpDeviceManager
+0x1f148	3299	ok	android::ReferenceMover::move_references<device::DeviceItf>
+0x1f17c	3315	ok	android::Vector<android::sp<device::DeviceItf>>::do_move_backward
+0x1f186	3324	ok	android::Vector<android::sp<device::DeviceItf>>::do_move_forward
+0x1f190	3333	ok	device::IDeviceManagerNotifier::getInterfaceDescriptor
+0x1f1ac	3339	ok	device::BnDeviceManagerNotifier::onEvent
+0x1f1b4	3348	ok	device::BnDeviceManagerNotifier::attach
+0x1f1bc	3357	ok	device::BnDeviceManagerNotifier::detach
+0x1f1c4	3366	ok	android::BnInterface<device::IDeviceManagerNotifier>::onAsBinder
+0x1f1c8	3374	ok	android::BnInterface<device::IDeviceManagerNotifier>::getInterfaceDescriptor
+0x1f1cc	3381	ok	android::BnInterface<device::IDeviceManagerNotifier>::getInterfaceDescriptor
+0x1f1d2	3390	ok	android::BpInterface<device::IDeviceManagerNotifier>::onAsBinder
+0x1f1d6	3398	ok	device::BpDeviceManagerNotifier::onEvent
+0x1f252	3418	ok	device::BpDeviceManagerNotifier::attach
+0x1f2c0	3438	ok	device::BpDeviceManagerNotifier::detach
+0x1f32e	3458	ok	FUN_0001f32e
+0x1f35c	3474	ok	android::BnInterface<device::IDeviceManagerNotifier>::queryLocalInterface
+0x1f3b4	3510	ok	android::BnInterface<device::IDeviceManagerNotifier>::queryLocalInterface
+0x1f3bc	3519	ok	device::IDeviceManagerNotifier::IDeviceManagerNotifier
+0x1f3d8	3535	ok	device::IDeviceManagerNotifier::IDeviceManagerNotifier
+0x1f454	3545	ok	device::IDeviceManagerNotifier::~IDeviceManagerNotifier
+0x1f4d0	3559	ok	android::BpInterface<device::IDeviceManagerNotifier>::~BpInterface
+0x1f4d8	3576	ok	android::BpInterface<device::IDeviceManagerNotifier>::~BpInterface
+0x1f4e0	3589	ok	android::BpInterface<device::IDeviceManagerNotifier>::~BpInterface
+0x1f4f0	3598	ok	android::BpInterface<device::IDeviceManagerNotifier>::~BpInterface
+0x1f4f6	3607	ok	android::BpInterface<device::IDeviceManagerNotifier>::~BpInterface
+0x1f50a	3617	ok	android::BpInterface<device::IDeviceManagerNotifier>::~BpInterface
+0x1f51a	3626	ok	android::BpInterface<device::IDeviceManagerNotifier>::~BpInterface
+0x1f520	3635	ok	device::IDeviceManagerNotifier::~IDeviceManagerNotifier
+0x1f528	3645	ok	device::IDeviceManagerNotifier::~IDeviceManagerNotifier
+0x1f53a	3653	ok	device::IDeviceManagerNotifier::~IDeviceManagerNotifier
+0x1f54e	3662	ok	device::IDeviceManagerNotifier::~IDeviceManagerNotifier
+0x1f560	3670	ok	android::BnInterface<device::IDeviceManagerNotifier>::BnInterface
+0x1f59c	3688	ok	android::BnInterface<device::IDeviceManagerNotifier>::BnInterface
+0x1f660	3701	ok	android::BnInterface<device::IDeviceManagerNotifier>::~BnInterface
+0x1f668	3718	ok	android::BnInterface<device::IDeviceManagerNotifier>::~BnInterface
+0x1f670	3731	ok	android::BnInterface<device::IDeviceManagerNotifier>::~BnInterface
+0x1f680	3740	ok	android::BnInterface<device::IDeviceManagerNotifier>::~BnInterface
+0x1f686	3749	ok	android::BnInterface<device::IDeviceManagerNotifier>::~BnInterface
+0x1f69a	3759	ok	android::BnInterface<device::IDeviceManagerNotifier>::~BnInterface
+0x1f6aa	3768	ok	android::BnInterface<device::IDeviceManagerNotifier>::~BnInterface
+0x1f6b0	3777	ok	android::BpInterface<device::IDeviceManagerNotifier>::BpInterface
+0x1f6f0	3795	ok	device::BpDeviceManagerNotifier::BpDeviceManagerNotifier
+0x1f744	3808	ok	device::BpDeviceManagerNotifier::BpDeviceManagerNotifier
+0x1f764	3825	ok	android::BpInterface<device::IDeviceManagerNotifier>::BpInterface
+0x1f7b8	3836	ok	device::IDeviceManagerNotifier::asInterface
+0x1f880	3872	ok	device::BnDeviceManagerNotifier::BnDeviceManagerNotifier
+0x1f91c	3895	ok	device::BnDeviceManagerNotifier::BnDeviceManagerNotifier
+0x1f984	3920	ok	device::BnDeviceManagerNotifier::onTransact
+0x1fa50	3968	ok	device::BnDeviceManagerNotifier::onTransact
+0x1fac8	3977	ok	device::BnDeviceManagerNotifier::~BnDeviceManagerNotifier
+0x1fad0	3992	ok	device::BnDeviceManagerNotifier::~BnDeviceManagerNotifier
+0x1fad6	4000	ok	device::BnDeviceManagerNotifier::~BnDeviceManagerNotifier
+0x1fae6	4008	ok	device::BnDeviceManagerNotifier::~BnDeviceManagerNotifier
+0x1fafa	4017	ok	device::BnDeviceManagerNotifier::~BnDeviceManagerNotifier
+0x1fb00	4025	ok	device::BnDeviceManagerNotifier::~BnDeviceManagerNotifier
+0x1fb10	4033	ok	device::BnDeviceManagerNotifier::~BnDeviceManagerNotifier
+0x1fb80	4051	ok	device::BpDeviceManagerNotifier::~BpDeviceManagerNotifier
+0x1fb88	4064	ok	device::BpDeviceManagerNotifier::~BpDeviceManagerNotifier
+0x1fb8e	4072	ok	device::BpDeviceManagerNotifier::~BpDeviceManagerNotifier
+0x1fb9e	4080	ok	device::BpDeviceManagerNotifier::~BpDeviceManagerNotifier
+0x1fbb2	4089	ok	device::BpDeviceManagerNotifier::~BpDeviceManagerNotifier
+0x1fbb8	4097	ok	device::BpDeviceManagerNotifier::~BpDeviceManagerNotifier
+0x1fbc8	4105	ok	device::BpDeviceManagerNotifier::~BpDeviceManagerNotifier
+0x1fbd0	4121	ok	android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_construct
+0x1fbe2	4137	ok	android::ReferenceMover::move_references<device::DeviceManagerNotifierItf>(android::wp<device::DeviceManagerNotifierItf>*,android::wp<device::DeviceManagerNotifierItf>const*,unsigned_int)::Renamer::operator()
+0x1fbf4	4149	ok	android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_copy
+0x1fc1e	4176	ok	android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_destroy
+0x1fc3c	4194	ok	android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::~SortedVector
+0x1fc64	4205	ok	android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::~SortedVector
+0x1fc78	4215	ok	device::DeviceManagerNotifierProxy::size
+0x1fc98	4222	ok	android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_splat
+0x1fcba	4245	ok	android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_compare
+0x1fcd8	4274	ok	device::DeviceManagerNotifierProxy::addNotifier
+0x1fd06	4286	ok	device::DeviceManagerNotifierProxy::removeNotifier
+0x1fd34	4298	ok	device::DeviceManagerNotifierProxy::DeviceManagerNotifierProxy
+0x1fd88	4315	ok	device::DeviceManagerNotifierProxy::DeviceManagerNotifierProxy
+0x1fe78	4328	ok	device::DeviceManagerNotifierProxy::~DeviceManagerNotifierProxy
+0x1fe80	4344	ok	device::DeviceManagerNotifierProxy::~DeviceManagerNotifierProxy
+0x1fe92	4352	ok	device::DeviceManagerNotifierProxy::~DeviceManagerNotifierProxy
+0x1fea4	4360	ok	device::DeviceManagerNotifierProxy::~DeviceManagerNotifierProxy
+0x1feb8	4369	ok	device::DeviceManagerNotifierProxy::~DeviceManagerNotifierProxy
+0x1feca	4377	ok	device::DeviceManagerNotifierProxy::~DeviceManagerNotifierProxy
+0x1fedc	4385	ok	device::DeviceManagerNotifierProxy::~DeviceManagerNotifierProxy
+0x1fee4	4402	ok	android::wp<device::DeviceManagerNotifierItf>::promote
+0x1ff0e	4417	ok	device::DeviceManagerNotifierProxy::onEvent
+0x1ff74	4445	ok	device::DeviceManagerNotifierProxy::onEvent
+0x1ff86	4454	ok	device::DeviceManagerNotifierProxy::attach
+0x1ffe8	4481	ok	device::DeviceManagerNotifierProxy::attach
+0x1fffa	4489	ok	device::DeviceManagerNotifierProxy::detach
+0x2005c	4516	ok	device::DeviceManagerNotifierProxy::detach
+0x20070	4524	ok	android::ReferenceMover::move_references<device::DeviceManagerNotifierItf>
+0x200a4	4540	ok	android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_move_backward
+0x200ae	4550	ok	android::SortedVector<android::wp<device::DeviceManagerNotifierItf>>::do_move_forward
+0x200b8	4560	ok	device::DeviceManagerNotifierWapper::onEvent
+0x200c0	4569	ok	device::DeviceManagerNotifierWapper::onEvent
+0x200d2	4578	ok	device::DeviceManagerNotifierWapper::attach
+0x200da	4587	ok	device::DeviceManagerNotifierWapper::attach
+0x200ec	4595	ok	device::DeviceManagerNotifierWapper::detach
+0x200f4	4604	ok	device::DeviceManagerNotifierWapper::detach
+0x20106	4612	ok	android::sp<device::IDeviceManagerNotifier>::~sp
+0x2019c	4625	ok	device::DeviceManagerNotifierWapper::~DeviceManagerNotifierWapper
+0x201a4	4642	ok	device::DeviceManagerNotifierWapper::~DeviceManagerNotifierWapper
+0x201ac	4658	ok	device::DeviceManagerNotifierWapper::~DeviceManagerNotifierWapper
+0x201be	4666	ok	device::DeviceManagerNotifierWapper::~DeviceManagerNotifierWapper
+0x201d0	4674	ok	device::DeviceManagerNotifierWapper::~DeviceManagerNotifierWapper
+0x201e4	4683	ok	device::DeviceManagerNotifierWapper::~DeviceManagerNotifierWapper
+0x201f6	4691	ok	device::DeviceManagerNotifierWapper::~DeviceManagerNotifierWapper
+0x20324	4699	ok	device::DeviceManagerNotifierWapper::DeviceManagerNotifierWapper
+0x2032e	4738	ok	device::DeviceManagerNotifierWapper::DeviceManagerNotifierWapper
+0x20338	4775	ok	device::serializeDevice
+0x203a0	4796	ok	android::sp<device::Device>::~sp
+0x203ba	4808	ok	device::deserializeDevice
+0x204bc	4854	ok	device::Device::path
+0x204c0	4860	ok	device::Device::subsystem
+0x204c4	4866	ok	device::Device::paramSize
+0x204c8	4872	ok	device::Device::paramNameAt
+0x204d0	4878	ok	device::Device::paramNameAt
+0x204e2	4885	ok	device::Device::paramValueAt
+0x204ec	4891	ok	device::Device::paramValueAt
+0x204fe	4898	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_construct
+0x20524	4913	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_move_forward
+0x2052e	4923	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_move_backward
+0x20538	4933	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::~SortedVector
+0x20560	4944	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::~SortedVector
+0x20574	4954	ok	device::Device::dump
+0x205f4	4971	ok	device::Device::setPath
+0x205fa	4978	ok	device::Device::setSubsystem
+0x20600	4985	ok	device::Device::setPath
+0x20606	4992	ok	device::Device::setSubsystem
+0x2060c	4999	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_compare
+0x2062c	5017	ok	device::Device::Device
+0x20690	5036	ok	device::Device::Device
+0x2079c	5049	ok	device::Device::~Device
+0x207a4	5066	ok	device::Device::~Device
+0x207b6	5073	ok	device::Device::~Device
+0x207c8	5080	ok	device::Device::~Device
+0x207dc	5088	ok	device::Device::~Device
+0x207ee	5095	ok	device::Device::~Device
+0x20800	5102	ok	device::Device::~Device
+0x20808	5120	ok	device::Device::path
+0x20814	5126	ok	device::Device::subsystem
+0x20820	5132	ok	device::Device::paramSize
+0x2082c	5138	ok	android::key_value_pair_t<android::String8,android::String8>::~key_value_pair_t
+0x20840	5148	ok	device::Device::param
+0x208a4	5169	ok	device::Device::param
+0x208b6	5176	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_destroy
+0x208cc	5192	ok	android::KeyedVector<android::String8,android::String8>::add
+0x2090c	5211	ok	device::Device::addParam
+0x20952	5231	ok	device::Device::addParam
+0x20958	5241	ok	android::key_value_pair_t<android::String8,android::String8>::key_value_pair_t
+0x2097a	5251	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_splat
+0x20994	5267	ok	android::SortedVector<android::key_value_pair_t<android::String8,android::String8>>::do_copy
+0x209b0	5284	ok	_DT_FINI
+0x35004		external	libutils.so::android::RefBase::incStrong
+0x35008		external	libutils.so::android::String8::setTo
+0x3500c		external	libutils.so::android::String8::~String8
+0x35010		external	<EXTERNAL>::android::IPCThreadState::self
+0x35014		external	libutils.so::strzcmp16
+0x35018		external	libutils.so::android::String8::setTo
+0x3501c		external	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x35020		external	libutils.so::android::RefBase::onFirstRef
+0x35024		external	libutils.so::android::String8::String8
+0x35028		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x3502c		external	<EXTERNAL>::android::IBinder::queryLocalInterface
+0x35030		external	<EXTERNAL>::android::Parcel::writeInt32
+0x35038		external	libutils.so::android::RefBase::createWeak
+0x3503c		external	<EXTERNAL>::android::Parcel::~Parcel
+0x35040		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x35044		external	libutils.so::android::String8::String8
+0x35048		external	libutils.so::android::RefBase::weakref_type::attemptIncStrong
+0x3504c		external	<EXTERNAL>::__gmon_start__
+0x35050		external	libutils.so::android::String8::append
+0x35054		external	<EXTERNAL>::android::BBinder::localBinder
+0x35058		external	libutils.so::android::SortedVectorImpl::add
+0x35060		external	<EXTERNAL>::android::BBinder::findObject
+0x35064		external	<EXTERNAL>::android::IInterface::~IInterface
+0x35068		external	<EXTERNAL>::__assert_fail
+0x3506c		external	<EXTERNAL>::android::BBinder::detachObject
+0x35070		external	<EXTERNAL>::android::IBinder::remoteBinder
+0x35074		external	<EXTERNAL>::android::BBinder::unlinkToDeath
+0x35078		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x3507c		external	libutils.so::android::VectorImpl::VectorImpl
+0x35080		external	<EXTERNAL>::android::BBinder::pingBinder
+0x35084		external	<EXTERNAL>::__cxa_pure_virtual
+0x35088		external	<EXTERNAL>::__aeabi_atexit
+0x3508c		external	<EXTERNAL>::android::Parcel::writeStrongBinder
+0x35090		external	libutils.so::android::RefBase::onLastStrongRef
+0x35094		external	<EXTERNAL>::write
+0x35098		external	<EXTERNAL>::android::IPCThreadState::getCallingPid
+0x3509c		external	<EXTERNAL>::android::BBinder::BBinder
+0x350a0		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x350a8		external	<EXTERNAL>::__android_log_print
+0x350ac		external	<EXTERNAL>::android::Parcel::readInt32
+0x350b0		external	<EXTERNAL>::__gxx_personality_v0
+0x350b4		external	<EXTERNAL>::pthread_mutex_unlock
+0x350b8		external	libutils.so::android::String16::~String16
+0x350bc		external	<EXTERNAL>::android::BBinder::transact
+0x350c0		external	<EXTERNAL>::pthread_mutex_lock
+0x350c4		external	<EXTERNAL>::__android_log_assert
+0x350c8		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x350cc		external	<EXTERNAL>::android::IInterface::IInterface
+0x350d0		external	<EXTERNAL>::android::BBinder::linkToDeath
+0x350d8		external	libutils.so::android::RefBase::decStrong
+0x350dc		external	libutils.so::android::String16::String16
+0x350e0		external	libutils.so::android::SortedVectorImpl::~SortedVectorImpl
+0x350e4		external	<EXTERNAL>::android::BBinder::attachObject
+0x350e8		external	<EXTERNAL>::__cxa_end_cleanup
+0x350ec		external	<EXTERNAL>::pthread_mutex_destroy
+0x350f0		external	libutils.so::android::VectorImpl::add
+0x350f4		external	<EXTERNAL>::android::BpRefBase::BpRefBase
+0x350f8		external	<EXTERNAL>::pthread_mutex_init
+0x350fc		external	<EXTERNAL>::android::Parcel::readExceptionCode
+0x35100		external	libutils.so::android::RefBase::~RefBase
+0x35104		external	<EXTERNAL>::android::BBinder::getInterfaceDescriptor
+0x35108		external	<EXTERNAL>::android::Parcel::Parcel
+0x35114		external	<EXTERNAL>::android::IBinder::localBinder
+0x35118		external	libutils.so::android::RefBase::RefBase
+0x3511c		external	<EXTERNAL>::android::Parcel::readStrongBinder
+0x35120		external	libutils.so::android::VectorImpl::~VectorImpl
+0x35124		external	<EXTERNAL>::android::Parcel::readString8
+0x35128		external	libutils.so::android::VectorImpl::finish_vector
+0x3512c		external	<EXTERNAL>::android::BBinder::~BBinder
+0x35130		external	<EXTERNAL>::memmove
+0x35134		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x35138		external	<EXTERNAL>::android::BBinder::isBinderAlive
+0x3513c		external	<EXTERNAL>::android::BpRefBase::onLastStrongRef
+0x35140		external	<EXTERNAL>::android::BpRefBase::onIncStrongAttempted
+0x35144		external	<EXTERNAL>::android::BpRefBase::~BpRefBase
+0x35148		external	libutils.so::android::RefBase::renameRefId
+0x3514c		external	libutils.so::android::SortedVectorImpl::SortedVectorImpl
+0x35150		external	libutils.so::android::RefBase::weakref_type::incWeak
+0x35154		external	<EXTERNAL>::android::Parcel::checkInterface
+0x35158		external	libutils.so::android::String8::String8
+0x3515c		external	libutils.so::android::RefBase::weakref_type::decWeak
+0x35160		external	<EXTERNAL>::android::BBinder::dump
+0x35164		external	<EXTERNAL>::android::Parcel::writeString8
+0x35168		external	<EXTERNAL>::android::IBinder::checkSubclass
+0x3516c		external	libutils.so::android::RefBase::onLastWeakRef
+0x35170		external	<EXTERNAL>::android::BBinder::onTransact
+0x35174		external	<EXTERNAL>::snprintf
+0x35178		external	libutils.so::android::SortedVectorImpl::indexOf
+0x3517c		external	<EXTERNAL>::android::BpRefBase::onFirstRef
+0x35180		external	libutils.so::android::RefBase::onIncStrongAttempted
+0x35184		external	<EXTERNAL>::operator.delete
+0x35188		external	libutils.so::android::SortedVectorImpl::remove
+0x3518c		external	libutils.so::android::RefBase::renameRefId
+0x35190		external	<EXTERNAL>::operator.new
+0x35194		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x35198		external	<EXTERNAL>::strcmp
+0x351a4		external	libutils.so::android::RefBase::renameRefs
+0x351a8		external	<EXTERNAL>::__cxa_finalize

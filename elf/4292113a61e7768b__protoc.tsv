@@ -1,0 +1,54 @@
+address	line	status	symbol
+0x10af0	1	ok	_DT_INIT
+0x10b10	8	ok	<EXTERNAL>::abort
+0x10b1c	15	ok	<EXTERNAL>::__libc_start_main
+0x10b34	22	ok	<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::CommandLineInterface
+0x10b40	30	ok	<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::RegisterGenerator
+0x10b4c	38	ok	<EXTERNAL>::operator.delete
+0x10b58	45	ok	<EXTERNAL>::google::protobuf::compiler::java::JavaGenerator::JavaGenerator
+0x10b64	52	ok	<EXTERNAL>::google::protobuf::compiler::java::JavaGenerator::~JavaGenerator
+0x10b70	59	ok	<EXTERNAL>::google::protobuf::compiler::python::Generator::Generator
+0x10b7c	66	ok	<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::Run
+0x10b88	73	ok	<EXTERNAL>::__gxx_personality_v0
+0x10b94	80	ok	<EXTERNAL>::strlen
+0x10ba0	89	ok	<EXTERNAL>::memcpy
+0x10bac	98	ok	<EXTERNAL>::__cxa_end_cleanup
+0x10bb8	105	ok	<EXTERNAL>::google::protobuf::compiler::cpp::CppGenerator::~CppGenerator
+0x10bc4	112	ok	<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::RegisterGenerator
+0x10bd0	120	ok	<EXTERNAL>::google::protobuf::compiler::python::Generator::~Generator
+0x10bdc	127	ok	<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::AllowPlugins
+0x10be8	134	ok	<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::~CommandLineInterface
+0x10bf4	142	ok	<EXTERNAL>::google::protobuf::compiler::cpp::CppGenerator::CppGenerator
+0x10c00	149	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x10c0c	156	ok	FUN_00010c0c
+0x10de0	222	ok	entry
+0x10e10	233	ok	FUN_00010e10
+0x10e34	240	ok	FUN_00010e34
+0x10e58	246	ok	FUN_00010e58
+0x10e84	252	ok	_FINI_0
+0x10e9c	262	ok	_INIT_0
+0x10ea0	268	ok	FUN_00010ea0
+0x10efc	298	ok	FUN_00010efc
+0x10f40	315	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x23010		external	<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::Run
+0x23014		external	<EXTERNAL>::abort
+0x23018		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x2301c		external	<EXTERNAL>::google::protobuf::compiler::python::Generator::~Generator
+0x23020		external	<EXTERNAL>::__libc_start_main
+0x23024		external	<EXTERNAL>::google::protobuf::compiler::python::Generator::Generator
+0x23028		external	<EXTERNAL>::__gxx_personality_v0
+0x2302c		external	<EXTERNAL>::__cxa_end_cleanup
+0x23030		external	<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::RegisterGenerator
+0x23034		external	<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::~CommandLineInterface
+0x23038		external	<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::CommandLineInterface
+0x2303c		external	<EXTERNAL>::google::protobuf::compiler::java::JavaGenerator::~JavaGenerator
+0x23040		external	<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::RegisterGenerator
+0x23044		external	<EXTERNAL>::google::protobuf::compiler::java::JavaGenerator::JavaGenerator
+0x23048		external	<EXTERNAL>::strlen
+0x2304c		external	<EXTERNAL>::google::protobuf::compiler::cpp::CppGenerator::~CppGenerator
+0x23050		external	<EXTERNAL>::google::protobuf::compiler::cpp::CppGenerator::CppGenerator
+0x23054		external	<EXTERNAL>::google::protobuf::compiler::CommandLineInterface::AllowPlugins
+0x23058		external	<EXTERNAL>::operator.delete
+0x2305c		external	<EXTERNAL>::memcpy

@@ -1,0 +1,15 @@
+address	line	status	symbol
+0x102e4	1	ok	_DT_INIT
+0x10310	8	ok	<EXTERNAL>::__cxa_finalize
+0x1031c	15	ok	entry
+0x10340	22	ok	FUN_00010340
+0x1036c	28	ok	FUN_0001036c
+0x103a0	34	ok	_FINI_0
+0x103e0	45	ok	_INIT_0
+0x103e4	51	ok	bind_engine
+0x103e8	57	ok	v_check
+0x103f8	71	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::__gmon_start__
+0x22004		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x22008		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2200c		external	<EXTERNAL>::__cxa_finalize

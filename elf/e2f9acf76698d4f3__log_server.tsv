@@ -1,0 +1,90 @@
+address	line	status	symbol
+0x10e64	1	ok	_DT_INIT
+0x10e84	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x10e90	15	ok	<EXTERNAL>::android::ProcessCallStack::ProcessCallStack
+0x10e9c	22	ok	libbinder.so::android::IPCThreadState::self
+0x10ea8	29	ok	<EXTERNAL>::abort
+0x10eb4	36	ok	<EXTERNAL>::android::ProcessCallStack::update
+0x10ec0	43	ok	libbinder.so::android::IPCThreadState::joinThreadPool
+0x10ecc	50	ok	<EXTERNAL>::__libc_start_main
+0x10ed8	57	ok	<EXTERNAL>::signal
+0x10ef0	66	ok	<EXTERNAL>::android::ProcessCallStack::~ProcessCallStack
+0x10efc	73	ok	<EXTERNAL>::android::CallStack::update
+0x10f08	80	ok	<EXTERNAL>::memset
+0x10f14	89	ok	<EXTERNAL>::perror
+0x10f20	96	ok	libbinder.so::android::defaultServiceManager
+0x10f2c	103	ok	<EXTERNAL>::getopt_long
+0x10f38	110	ok	liblog.so::__android_log_print
+0x10f44	117	ok	libbinder.so::android::ProcessState::startThreadPool
+0x10f50	124	ok	<EXTERNAL>::__gxx_personality_v0
+0x10f5c	131	ok	<EXTERNAL>::android::String16::~String16
+0x10f68	138	ok	<EXTERNAL>::clock
+0x10f74	147	ok	<EXTERNAL>::splog::LogService::LogService
+0x10f80	154	ok	<EXTERNAL>::android::RefBase::decStrong
+0x10f8c	161	ok	<EXTERNAL>::android::String16::String16
+0x10f98	168	ok	<EXTERNAL>::__cxa_end_cleanup
+0x10fa4	175	ok	<EXTERNAL>::backtrace
+0x10fb0	182	ok	<EXTERNAL>::atoi
+0x10fbc	191	ok	<EXTERNAL>::android::ProcessCallStack::dump
+0x10fc8	198	ok	<EXTERNAL>::android::CallStack::dump
+0x10fd4	205	ok	<EXTERNAL>::android::CallStack::~CallStack
+0x10fe0	212	ok	<EXTERNAL>::fprintf
+0x10fec	221	ok	<EXTERNAL>::sigaction
+0x10ff8	230	ok	<EXTERNAL>::android::CallStack::CallStack
+0x11004	237	ok	<EXTERNAL>::backtrace_symbols_fd
+0x11010	244	ok	libbinder.so::android::ProcessState::self
+0x1101c	251	ok	<EXTERNAL>::operator.delete
+0x11028	258	ok	<EXTERNAL>::operator.new
+0x11034	267	ok	<EXTERNAL>::exit
+0x11040	274	ok	<EXTERNAL>::fputs
+0x11050	283	ok	FUN_00011050
+0x1149c	446	ok	entry
+0x114cc	457	ok	FUN_000114cc
+0x114f0	464	ok	FUN_000114f0
+0x11514	470	ok	FUN_00011514
+0x11540	476	ok	_FINI_0
+0x11558	486	ok	_INIT_0
+0x116d4	492	ok	FUN_000116d4
+0x116ee	504	ok	android::sp<android::IServiceManager>::~sp
+0x11708	517	ok	android::sp<android::IBinder>::~sp
+0x11722	529	ok	android::sp<android::ProcessState>::~sp
+0x1173c	542	ok	FUN_0001173c
+0x11780	559	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__gmon_start__
+0x23014		external	<EXTERNAL>::splog::LogService::LogService
+0x23018		external	<EXTERNAL>::__cxa_end_cleanup
+0x2301c		external	<EXTERNAL>::fputs
+0x23020		external	<EXTERNAL>::android::ProcessCallStack::ProcessCallStack
+0x23024		external	<EXTERNAL>::operator.new
+0x23028		external	<EXTERNAL>::android::ProcessCallStack::dump
+0x2302c		external	<EXTERNAL>::backtrace
+0x23030		external	<EXTERNAL>::android::CallStack::~CallStack
+0x23034		external	<EXTERNAL>::sigaction
+0x23038		external	<EXTERNAL>::__libc_start_main
+0x2303c		external	<EXTERNAL>::android::CallStack::update
+0x23040		external	<EXTERNAL>::perror
+0x23044		external	<EXTERNAL>::clock
+0x23048		external	<EXTERNAL>::fprintf
+0x2304c		external	<EXTERNAL>::abort
+0x23050		external	libbinder.so::android::IPCThreadState::joinThreadPool
+0x23054		external	<EXTERNAL>::android::RefBase::incStrong
+0x23058		external	<EXTERNAL>::android::ProcessCallStack::~ProcessCallStack
+0x2305c		external	<EXTERNAL>::backtrace_symbols_fd
+0x23060		external	<EXTERNAL>::android::RefBase::decStrong
+0x23064		external	<EXTERNAL>::getopt_long
+0x23068		external	libbinder.so::android::ProcessState::startThreadPool
+0x2306c		external	<EXTERNAL>::exit
+0x23070		external	<EXTERNAL>::memset
+0x23074		external	<EXTERNAL>::operator.delete
+0x23078		external	liblog.so::__android_log_print
+0x2307c		external	<EXTERNAL>::__gxx_personality_v0
+0x23080		external	<EXTERNAL>::signal
+0x23084		external	libbinder.so::android::defaultServiceManager
+0x23088		external	<EXTERNAL>::android::String16::~String16
+0x2308c		external	<EXTERNAL>::atoi
+0x23090		external	libbinder.so::android::ProcessState::self
+0x23094		external	<EXTERNAL>::android::CallStack::dump
+0x23098		external	<EXTERNAL>::android::ProcessCallStack::update
+0x2309c		external	<EXTERNAL>::android::String16::String16
+0x230a0		external	<EXTERNAL>::android::CallStack::CallStack
+0x230a4		external	libbinder.so::android::IPCThreadState::self

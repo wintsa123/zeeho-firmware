@@ -1,0 +1,44 @@
+address	line	status	symbol
+0x105fc	1	ok	_DT_INIT
+0x1061c	8	ok	<EXTERNAL>::raise
+0x10628	17	ok	<EXTERNAL>::__cxa_finalize
+0x10634	24	ok	<EXTERNAL>::__isoc99_fscanf
+0x10640	31	ok	<EXTERNAL>::fopen
+0x1064c	40	ok	<EXTERNAL>::free
+0x10658	47	ok	<EXTERNAL>::tslib_parse_vars
+0x10664	54	ok	<EXTERNAL>::perror
+0x10670	61	ok	<EXTERNAL>::__xstat
+0x1067c	70	ok	<EXTERNAL>::fwrite
+0x10688	79	ok	<EXTERNAL>::getenv
+0x10694	88	ok	<EXTERNAL>::malloc
+0x106ac	97	ok	<EXTERNAL>::strtoul
+0x106b8	106	ok	<EXTERNAL>::__errno_location
+0x106c4	115	ok	<EXTERNAL>::fclose
+0x106d0	124	ok	entry
+0x106f4	131	ok	FUN_000106f4
+0x10720	137	ok	FUN_00010720
+0x10754	143	ok	_FINI_0
+0x10794	154	ok	_INIT_0
+0x10798	160	ok	FUN_00010798
+0x1088c	231	ok	FUN_0001088c
+0x10a0c	299	ok	linear_mod_init
+0x10b30	359	ok	FUN_00010b30
+0x10da8	385	ok	FUN_00010da8
+0x11064	434	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::raise
+0x23004		external	<EXTERNAL>::__cxa_finalize
+0x23008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2300c		external	<EXTERNAL>::__isoc99_fscanf
+0x23010		external	<EXTERNAL>::fopen
+0x23014		external	<EXTERNAL>::free
+0x23018		external	<EXTERNAL>::tslib_parse_vars
+0x2301c		external	<EXTERNAL>::perror
+0x23020		external	<EXTERNAL>::__xstat
+0x23028		external	<EXTERNAL>::fwrite
+0x2302c		external	<EXTERNAL>::getenv
+0x23030		external	<EXTERNAL>::malloc
+0x23034		external	<EXTERNAL>::__gmon_start__
+0x23038		external	<EXTERNAL>::strtoul
+0x2303c		external	<EXTERNAL>::__errno_location
+0x23040		external	<EXTERNAL>::fclose
+0x23044		external	<EXTERNAL>::_ITM_registerTMCloneTable

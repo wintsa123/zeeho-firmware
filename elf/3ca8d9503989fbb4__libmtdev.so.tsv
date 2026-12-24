@@ -1,0 +1,86 @@
+address	line	status	symbol
+0x109e4	1	ok	_DT_INIT
+0x10a08	8	ok	<EXTERNAL>::calloc
+0x10a14	17	ok	mtdev_close
+0x10a20	24	ok	<EXTERNAL>::raise
+0x10a30	33	ok	mtdev_delete
+0x10a3c	40	ok	<EXTERNAL>::__cxa_finalize
+0x10a48	47	ok	mtdev_set_slots
+0x10a54	54	ok	<EXTERNAL>::read
+0x10a60	63	ok	<EXTERNAL>::memmove
+0x10a6c	72	ok	<EXTERNAL>::free
+0x10a70	79	ok	<EXTERNAL>::free
+0x10a7c	86	ok	<EXTERNAL>::memcpy
+0x10a88	95	ok	mtdev_set_abs_minimum
+0x10a94	102	ok	mtdev_new
+0x10aa0	109	ok	<EXTERNAL>::poll
+0x10aac	118	ok	<EXTERNAL>::ioctl
+0x10ab8	127	ok	mtdev_fetch_event
+0x10ac4	134	ok	mtdev_empty
+0x10ad0	141	ok	mtdev_match
+0x10adc	148	ok	mtdev_init
+0x10ae8	155	ok	mtdev_get_abs_maximum
+0x10b10	162	ok	<EXTERNAL>::__errno_location
+0x10b20	171	ok	<EXTERNAL>::memset
+0x10b2c	180	ok	mtdev_open
+0x10b38	187	ok	mtdev_get_event
+0x10b44	194	ok	mtdev_get_abs_fuzz
+0x10b50	201	ok	mtdev_configure
+0x10b5c	208	ok	mtdev_has_mt_event
+0x10b68	215	ok	mtdev_put_event
+0x10b74	222	ok	mtdev_set_abs_maximum
+0x10b80	229	ok	entry
+0x10ba4	236	ok	FUN_00010ba4
+0x10bd0	242	ok	FUN_00010bd0
+0x10c04	248	ok	_FINI_0
+0x10c44	259	ok	_INIT_0
+0x10c48	265	ok	FUN_00010c48
+0x10c80	281	ok	mtdev_has_mt_event
+0x10cb4	303	ok	FUN_00010cb4
+0x10d04	328	ok	mtdev_get_abs_minimum
+0x10d48	354	ok	mtdev_get_abs_maximum
+0x10d8c	380	ok	mtdev_set_slots
+0x10e38	437	ok	mtdev_get_abs_fuzz
+0x10e7c	463	ok	mtdev_get_abs_resolution
+0x10ec0	489	ok	mtdev_set_abs_minimum
+0x10f00	516	ok	mtdev_set_mt_event
+0x10f30	536	ok	FUN_00010f30
+0x10fb0	591	ok	mtdev_set_abs_maximum
+0x10ff0	618	ok	mtdev_configure
+0x11178	692	ok	mtdev_set_abs_fuzz
+0x111b8	719	ok	mtdev_set_abs_resolution
+0x111f8	746	ok	FUN_000111f8
+0x11330	859	ok	FUN_00011330
+0x119b8	1419	ok	mtdev_new
+0x119c4	1426	ok	mtdev_init
+0x11a04	1446	ok	mtdev_put_event
+0x11ae4	1527	ok	mtdev_close
+0x11b04	1538	ok	mtdev_open
+0x11b40	1557	ok	mtdev_delete
+0x11b44	1564	ok	mtdev_new_open
+0x11b68	1578	ok	mtdev_close_delete
+0x11b7c	1586	ok	mtdev_idle
+0x11bb4	1602	ok	mtdev_fetch_event
+0x11c4c	1654	ok	mtdev_empty
+0x11c68	1661	ok	mtdev_get_event
+0x11c90	1685	ok	mtdev_get
+0x11cf8	1715	ok	FUN_00011cf8
+0x11d7c	1968	ok	FUN_00011d7c
+0x122d0	2136	ok	mtdev_match
+0x122d4	2304	ok	mtdev_match_four
+0x12498	2432	ok	FUN_00012498
+0x12754	2481	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::calloc
+0x24004		external	<EXTERNAL>::raise
+0x24008		external	<EXTERNAL>::__cxa_finalize
+0x2400c		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24010		external	<EXTERNAL>::read
+0x24014		external	<EXTERNAL>::memmove
+0x24018		external	<EXTERNAL>::free
+0x2401c		external	<EXTERNAL>::memcpy
+0x24020		external	<EXTERNAL>::poll
+0x24024		external	<EXTERNAL>::ioctl
+0x24028		external	<EXTERNAL>::__gmon_start__
+0x2402c		external	<EXTERNAL>::__errno_location
+0x24030		external	<EXTERNAL>::memset
+0x24034		external	<EXTERNAL>::_ITM_registerTMCloneTable

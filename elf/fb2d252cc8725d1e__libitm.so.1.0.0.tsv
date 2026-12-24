@@ -1,0 +1,350 @@
+address	line	status	symbol
+0x139a4	1	ok	_DT_INIT
+0x139c4	8	ok	<EXTERNAL>::calloc
+0x139d0	17	ok	<EXTERNAL>::__cxa_finalize
+0x139dc	24	ok	<EXTERNAL>::read
+0x139ec	33	ok	<EXTERNAL>::memmove
+0x139fc	42	ok	<EXTERNAL>::free
+0x13a18	49	ok	<EXTERNAL>::__cxa_allocate_exception
+0x13a28	56	ok	<EXTERNAL>::memcpy
+0x13a34	65	ok	<EXTERNAL>::isspace
+0x13a40	74	ok	<EXTERNAL>::pthread_key_create
+0x13a4c	83	ok	<EXTERNAL>::realloc
+0x13a58	92	ok	<EXTERNAL>::operator.new
+0x13a64	101	ok	<EXTERNAL>::operator.new
+0x13a70	110	ok	<EXTERNAL>::fwrite
+0x13a7c	119	ok	<EXTERNAL>::getenv
+0x13a88	128	ok	<EXTERNAL>::malloc
+0x13a94	137	ok	<EXTERNAL>::operator.new[]
+0x13aa0	146	ok	<EXTERNAL>::strerror
+0x13aac	155	ok	<EXTERNAL>::pthread_once
+0x13ac4	164	ok	<EXTERNAL>::open
+0x13ad0	173	ok	<EXTERNAL>::exit
+0x13adc	180	ok	<EXTERNAL>::syscall
+0x13ae8	189	ok	<EXTERNAL>::__cxa_get_globals
+0x13af4	196	ok	<EXTERNAL>::posix_memalign
+0x13b00	205	ok	<EXTERNAL>::__errno_location
+0x13b0c	214	ok	<EXTERNAL>::operator.new[]
+0x13b1c	223	ok	<EXTERNAL>::memset
+0x13b48	232	ok	<EXTERNAL>::__cxa_throw
+0x13b4c	240	ok	<EXTERNAL>::__cxa_throw
+0x13b68	247	ok	<EXTERNAL>::pthread_setspecific
+0x13b74	256	ok	<EXTERNAL>::vfprintf
+0x13ba0	265	ok	<EXTERNAL>::qsort
+0x13bb0	272	ok	<EXTERNAL>::__cxa_tm_cleanup
+0x13bbc	279	ok	<EXTERNAL>::_Unwind_DeleteException
+0x13bc8	286	ok	<EXTERNAL>::strncmp
+0x13bd4	295	ok	<EXTERNAL>::abort
+0x13be0	302	ok	<EXTERNAL>::close
+0x13bec	311	ok	<EXTERNAL>::__assert_fail
+0x13bf8	318	ok	_ITM_error
+0x13c0c	325	ok	_INIT_1
+0x13c30	334	ok	_INIT_2
+0x13c44	344	ok	_INIT_3
+0x13cb0	366	ok	_INIT_4
+0x13ce4	377	ok	_INIT_5
+0x13d18	388	ok	_INIT_6
+0x13d7c	416	ok	FUN_00013d7c
+0x13da0	423	ok	FUN_00013da0
+0x13dcc	429	ok	FUN_00013dcc
+0x13e00	435	ok	_FINI_0
+0x13e40	446	ok	_INIT_0
+0x13ed4	452	ok	FUN_00013ed4
+0x13f38	497	ok	FUN_00013f38
+0x13f4c	511	ok	FUN_00013f4c
+0x14064	633	ok	FUN_00014064
+0x14108	651	ok	FUN_00014108
+0x1413c	664	ok	FUN_0001413c
+0x14200	683	ok	FUN_00014200
+0x1425c	715	ok	FUN_0001425c
+0x1428c	728	ok	_ITM_malloc
+0x142c0	744	ok	_ITM_calloc
+0x142f4	760	ok	_ITM_free
+0x14324	788	ok	_ITM_dropReferences
+0x1434c	795	ok	new
+0x14380	811	ok	operator_new(unsigned_int,std::nothrow_t_const&)
+0x143ac	827	ok	new[]
+0x143e0	843	ok	operator_new[](unsigned_int,std::nothrow_t_const&)
+0x1440c	859	ok	delete
+0x1443c	887	ok	operator_delete(void*,std::nothrow_t_const&)
+0x14460	915	ok	delete[]
+0x14490	943	ok	operator_delete[](void*,std::nothrow_t_const&)
+0x144b4	971	ok	delete
+0x144f0	1000	ok	operator_delete(void*,unsigned_int,std::nothrow_t_const&)
+0x1451c	1029	ok	FUN_0001451c
+0x14564	1050	ok	_ITM_RU1
+0x14580	1064	ok	_ITM_RaRU1
+0x1459c	1078	ok	_ITM_RaWU1
+0x145b8	1092	ok	_ITM_RfWU1
+0x145d4	1106	ok	_ITM_WU1
+0x145f8	1120	ok	_ITM_WaRU1
+0x1461c	1134	ok	_ITM_WaWU1
+0x14640	1148	ok	_ITM_RU2
+0x1465c	1162	ok	_ITM_RaRU2
+0x14678	1176	ok	_ITM_RaWU2
+0x14694	1190	ok	_ITM_RfWU2
+0x146b0	1204	ok	_ITM_WU2
+0x146d4	1218	ok	_ITM_WaRU2
+0x146f8	1232	ok	_ITM_WaWU2
+0x1471c	1246	ok	_ITM_RU4
+0x14738	1260	ok	_ITM_RaRU4
+0x14754	1274	ok	_ITM_RaWU4
+0x14770	1288	ok	_ITM_RfWU4
+0x1478c	1302	ok	_ITM_WU4
+0x147b0	1316	ok	_ITM_WaRU4
+0x147d4	1330	ok	_ITM_WaWU4
+0x147f8	1344	ok	_ITM_RU8
+0x14814	1358	ok	_ITM_RaRU8
+0x14830	1372	ok	_ITM_RaWU8
+0x1484c	1386	ok	_ITM_RfWU8
+0x14868	1400	ok	_ITM_WU8
+0x14888	1414	ok	_ITM_WaRU8
+0x148ac	1428	ok	_ITM_WaWU8
+0x148d0	1442	ok	_ITM_RF
+0x148ec	1456	ok	_ITM_RaRF
+0x14908	1470	ok	_ITM_RaWF
+0x14924	1484	ok	_ITM_RfWF
+0x14940	1498	ok	_ITM_WF
+0x1495c	1512	ok	_ITM_WaRF
+0x14978	1526	ok	_ITM_WaWF
+0x14994	1540	ok	_ITM_RD
+0x149b0	1554	ok	_ITM_RaRD
+0x149cc	1568	ok	_ITM_RaWD
+0x149e8	1582	ok	_ITM_RfWD
+0x14a04	1596	ok	_ITM_WD
+0x14a20	1610	ok	_ITM_WaRD
+0x14a3c	1624	ok	_ITM_WaWD
+0x14a58	1638	ok	_ITM_RE
+0x14a74	1652	ok	_ITM_RaRE
+0x14a90	1666	ok	_ITM_RaWE
+0x14aac	1680	ok	_ITM_RfWE
+0x14ac8	1694	ok	_ITM_WE
+0x14ae4	1708	ok	_ITM_WaRE
+0x14b00	1722	ok	_ITM_WaWE
+0x14b1c	1736	ok	_ITM_RCF
+0x14b38	1750	ok	_ITM_RaRCF
+0x14b54	1764	ok	_ITM_RaWCF
+0x14b70	1778	ok	_ITM_RfWCF
+0x14b8c	1792	ok	_ITM_WCF
+0x14ba8	1806	ok	_ITM_WaRCF
+0x14bc4	1820	ok	_ITM_WaWCF
+0x14be0	1834	ok	_ITM_RCD
+0x14bfc	1848	ok	_ITM_RaRCD
+0x14c18	1862	ok	_ITM_RaWCD
+0x14c34	1876	ok	_ITM_RfWCD
+0x14c50	1890	ok	_ITM_WCD
+0x14c6c	1904	ok	_ITM_WaRCD
+0x14c88	1918	ok	_ITM_WaWCD
+0x14ca4	1932	ok	_ITM_RCE
+0x14cc0	1946	ok	_ITM_RaRCE
+0x14cdc	1960	ok	_ITM_RaWCE
+0x14cf8	1974	ok	_ITM_RfWCE
+0x14d14	1988	ok	_ITM_WCE
+0x14d30	2002	ok	_ITM_WaRCE
+0x14d4c	2016	ok	_ITM_WaWCE
+0x14d68	2030	ok	_ITM_memcpyRnWt
+0x14d9c	2042	ok	_ITM_memmoveRnWt
+0x14de0	2057	ok	_ITM_memcpyRnWtaR
+0x14e14	2069	ok	_ITM_memmoveRnWtaR
+0x14e58	2084	ok	_ITM_memcpyRnWtaW
+0x14e8c	2096	ok	_ITM_memmoveRnWtaW
+0x14ed0	2111	ok	_ITM_memcpyRtWn
+0x14f04	2123	ok	_ITM_memmoveRtWn
+0x14f48	2138	ok	_ITM_memcpyRtWt
+0x14f80	2150	ok	_ITM_memmoveRtWt
+0x14fb4	2162	ok	_ITM_memcpyRtWtaR
+0x14fec	2174	ok	_ITM_memmoveRtWtaR
+0x15020	2186	ok	_ITM_memcpyRtWtaW
+0x15058	2198	ok	_ITM_memmoveRtWtaW
+0x1508c	2210	ok	_ITM_memcpyRtaRWn
+0x150c0	2222	ok	_ITM_memmoveRtaRWn
+0x15104	2237	ok	_ITM_memcpyRtaRWt
+0x1513c	2249	ok	_ITM_memmoveRtaRWt
+0x15174	2261	ok	_ITM_memcpyRtaRWtaR
+0x151ac	2273	ok	_ITM_memmoveRtaRWtaR
+0x151e4	2285	ok	_ITM_memcpyRtaRWtaW
+0x1521c	2297	ok	_ITM_memmoveRtaRWtaW
+0x15254	2309	ok	_ITM_memcpyRtaWWn
+0x15288	2321	ok	_ITM_memmoveRtaWWn
+0x152cc	2336	ok	_ITM_memcpyRtaWWt
+0x15304	2348	ok	_ITM_memmoveRtaWWt
+0x1533c	2360	ok	_ITM_memcpyRtaWWtaR
+0x15374	2372	ok	_ITM_memmoveRtaWWtaR
+0x153ac	2384	ok	_ITM_memcpyRtaWWtaW
+0x153e4	2396	ok	_ITM_memmoveRtaWWtaW
+0x1541c	2408	ok	_ITM_memsetW
+0x1544c	2420	ok	_ITM_memsetWaR
+0x1547c	2432	ok	_ITM_memsetWaW
+0x154d4	2444	ok	FUN_000154d4
+0x15508	2457	ok	FUN_00015508
+0x15548	2473	ok	FUN_00015548
+0x15658	2528	ok	FUN_00015658
+0x157d0	2578	ok	FUN_000157d0
+0x15914	2640	ok	FUN_00015914
+0x15a88	2736	ok	FUN_00015a88
+0x15b04	2770	ok	_ITM_abortTransaction
+0x15c10	2826	ok	_ITM_commitTransaction
+0x15c38	2845	ok	_ITM_commitTransactionEH
+0x15c6c	2865	ok	FUN_00015c6c
+0x15ed0	3012	ok	FUN_00015ed0
+0x15f24	3048	ok	FUN_00015f24
+0x15f9c	3087	ok	_ITM_getTMCloneOrIrrevocable
+0x15fc0	3104	ok	_ITM_getTMCloneSafe
+0x15fd0	3117	ok	_ITM_registerTMCloneTable
+0x16048	3142	ok	_ITM_deregisterTMCloneTable
+0x160f4	3191	ok	_ITM_cxa_allocate_exception
+0x16120	3205	ok	_ITM_cxa_free_exception
+0x16144	3230	ok	_ITM_cxa_throw
+0x16148	3238	ok	_ITM_cxa_begin_catch
+0x16180	3258	ok	_ITM_cxa_end_catch
+0x161a0	3271	ok	FUN_000161a0
+0x161d0	3286	ok	FUN_000161d0
+0x1623c	3317	ok	FUN_0001623c
+0x16298	3345	ok	_ITM_LB
+0x16304	3376	ok	_ITM_LE
+0x16354	3407	ok	_ITM_LU1
+0x163a0	3435	ok	_ITM_LU2
+0x163ec	3463	ok	_ITM_LU4
+0x16438	3491	ok	_ITM_LU8
+0x16488	3522	ok	_ITM_LD
+0x164d8	3553	ok	_ITM_LCE
+0x16530	3590	ok	_ITM_LCD
+0x16588	3627	ok	_ITM_LCF
+0x165d8	3658	ok	_ITM_LF
+0x16624	3686	ok	FUN_00016624
+0x16690	3717	ok	FUN_00016690
+0x166d8	3750	ok	_ITM_versionCompatible
+0x166e4	3756	ok	_ITM_libraryVersion
+0x166f0	3762	ok	_ITM_inTransaction
+0x1671c	3785	ok	_ITM_getTransactionId
+0x16740	3801	ok	FUN_00016740
+0x167e0	3838	ok	FUN_000167e0
+0x16994	3904	ok	FUN_00016994
+0x16bb8	4034	ok	FUN_00016bb8
+0x16c34	4071	ok	FUN_00016c34
+0x16c44	4079	ok	FUN_00016c44
+0x16c6c	4093	ok	FUN_00016c6c
+0x16cb4	4118	ok	FUN_00016cb4
+0x16dbc	4201	ok	FUN_00016dbc
+0x16dc0	4208	ok	thunk_FUN_00016cb4
+0x16dc4	4291	ok	FUN_00016dc4
+0x16e08	4325	ok	FUN_00016e08
+0x16e34	4342	ok	_ITM_addUserCommitAction
+0x16e9c	4374	ok	_ITM_addUserUndoAction
+0x16ee4	4399	ok	FUN_00016ee4
+0x16f38	4435	ok	FUN_00016f38
+0x16f78	4444	ok	FUN_00016f78
+0x16f94	4451	ok	FUN_00016f94
+0x16fac	4459	ok	FUN_00016fac
+0x16fec	4482	ok	FUN_00016fec
+0x1700c	4495	ok	FUN_0001700c
+0x17028	4508	ok	_ITM_beginTransaction
+0x17070	4537	partial	FUN_00017070
+0x170b0	4561	ok	FUN_000170b0
+0x171d4	4569	ok	FUN_000171d4
+0x171e0	4575	ok	FUN_000171e0
+0x171ec	4581	ok	FUN_000171ec
+0x171f8	4587	ok	FUN_000171f8
+0x17204	4593	ok	FUN_00017204
+0x172d8	4642	ok	FUN_000172d8
+0x17524	4657	ok	FUN_00017524
+0x17584	4674	ok	_ITM_changeTransactionMode
+0x175c0	4693	ok	FUN_000175c0
+0x176ac	4735	ok	FUN_000176ac
+0x179fc	4764	ok	FUN_000179fc
+0x17bf4	4801	ok	FUN_00017bf4
+0x17cc8	4807	ok	FUN_00017cc8
+0x18604	4867	ok	FUN_00018604
+0x19124	4928	ok	FUN_00019124
+0x19230	4995	ok	FUN_00019230
+0x196ac	5110	ok	FUN_000196ac
+0x196b8	5116	ok	FUN_000196b8
+0x19840	5209	ok	FUN_00019840
+0x199c8	5302	ok	FUN_000199c8
+0x19ce0	5395	ok	FUN_00019ce0
+0x19e80	5492	ok	FUN_00019e80
+0x1a018	5589	ok	FUN_0001a018
+0x1a6a0	5686	ok	FUN_0001a6a0
+0x1abd8	5958	ok	FUN_0001abd8
+0x1ad98	6057	ok	FUN_0001ad98
+0x1aeec	6135	ok	FUN_0001aeec
+0x1b038	6212	ok	FUN_0001b038
+0x1b184	6289	ok	FUN_0001b184
+0x1b2d0	6366	ok	FUN_0001b2d0
+0x1b460	6463	ok	FUN_0001b460
+0x1b5ac	6540	ok	FUN_0001b5ac
+0x1b6f8	6617	ok	FUN_0001b6f8
+0x1b88c	6714	ok	FUN_0001b88c
+0x1b9d8	6791	ok	FUN_0001b9d8
+0x1bb74	6888	ok	FUN_0001bb74
+0x1bcc4	6966	ok	FUN_0001bcc4
+0x1be58	7065	ok	FUN_0001be58
+0x1c008	7166	ok	FUN_0001c008
+0x1c160	7243	ok	FUN_0001c160
+0x1c2b0	7320	ok	FUN_0001c2b0
+0x1c400	7397	ok	FUN_0001c400
+0x1c558	7474	ok	FUN_0001c558
+0x1c6b8	7551	ok	FUN_0001c6b8
+0x1c810	7628	ok	FUN_0001c810
+0x1c9a8	7728	ok	FUN_0001c9a8
+0x1caf8	7805	ok	FUN_0001caf8
+0x1cc90	7905	ok	FUN_0001cc90
+0x1cde0	7982	ok	FUN_0001cde0
+0x1cf78	8082	ok	FUN_0001cf78
+0x1d130	8190	ok	FUN_0001d130
+0x1d288	8267	ok	FUN_0001d288
+0x1d434	8375	ok	FUN_0001d434
+0x1d58c	8452	ok	FUN_0001d58c
+0x1d6f0	8529	ok	FUN_0001d6f0
+0x1d848	8606	ok	FUN_0001d848
+0x1d898	8642	ok	FUN_0001d898
+0x1d938	8675	ok	FUN_0001d938
+0x1d9b8	8704	partial	_DT_FINI
+0x31000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x31004		external	<EXTERNAL>::calloc
+0x31008		external	<EXTERNAL>::__cxa_finalize
+0x3100c		external	<EXTERNAL>::operator.delete
+0x31010		external	<EXTERNAL>::read
+0x31014		external	<EXTERNAL>::memmove
+0x31018		external	<EXTERNAL>::free
+0x3101c		external	<EXTERNAL>::__cxa_end_catch
+0x31020		external	<EXTERNAL>::__cxa_allocate_exception
+0x31024		external	<EXTERNAL>::memcpy
+0x31028		external	<EXTERNAL>::operator.delete
+0x3102c		external	<EXTERNAL>::isspace
+0x31030		external	<EXTERNAL>::pthread_key_create
+0x31034		external	<EXTERNAL>::realloc
+0x31038		external	<EXTERNAL>::operator.new
+0x31040		external	<EXTERNAL>::operator.new
+0x31044		external	<EXTERNAL>::fwrite
+0x31048		external	<EXTERNAL>::getenv
+0x3104c		external	<EXTERNAL>::malloc
+0x31050		external	<EXTERNAL>::operator.new[]
+0x31054		external	<EXTERNAL>::strerror
+0x31058		external	<EXTERNAL>::pthread_once
+0x3105c		external	<EXTERNAL>::__gmon_start__
+0x31060		external	<EXTERNAL>::open
+0x31064		external	<EXTERNAL>::exit
+0x31068		external	<EXTERNAL>::syscall
+0x3106c		external	<EXTERNAL>::__cxa_get_globals
+0x31070		external	<EXTERNAL>::posix_memalign
+0x31074		external	<EXTERNAL>::operator.delete[]
+0x31078		external	<EXTERNAL>::__errno_location
+0x3107c		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x31080		external	<EXTERNAL>::operator.new[]
+0x31084		external	<EXTERNAL>::memset
+0x31088		external	<EXTERNAL>::operator.delete[]
+0x3108c		external	<EXTERNAL>::__cxa_begin_catch
+0x31090		external	<EXTERNAL>::__cxa_throw
+0x31094		external	<EXTERNAL>::operator.delete
+0x31098		external	<EXTERNAL>::pthread_setspecific
+0x3109c		external	<EXTERNAL>::vfprintf
+0x310a0		external	<EXTERNAL>::fputc
+0x310a4		external	<EXTERNAL>::operator.delete
+0x310a8		external	<EXTERNAL>::qsort
+0x310ac		external	<EXTERNAL>::__cxa_tm_cleanup
+0x310b0		external	<EXTERNAL>::_Unwind_DeleteException
+0x310b4		external	<EXTERNAL>::strncmp
+0x310b8		external	<EXTERNAL>::abort
+0x310bc		external	<EXTERNAL>::close
+0x310c0		external	<EXTERNAL>::__assert_fail

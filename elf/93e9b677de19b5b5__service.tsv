@@ -1,0 +1,98 @@
+address	line	status	symbol
+0x11338	1	ok	_DT_INIT
+0x11358	8	ok	<EXTERNAL>::android::RefBase::incStrong
+0x11364	15	ok	<EXTERNAL>::android::String8::~String8
+0x11370	22	ok	<EXTERNAL>::abort
+0x1137c	29	ok	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x11388	36	ok	<EXTERNAL>::__libc_start_main
+0x11394	43	ok	<EXTERNAL>::android::Parcel::writeInt32
+0x113a0	50	ok	<EXTERNAL>::android::Parcel::~Parcel
+0x113ac	57	ok	<EXTERNAL>::android::String8::String8
+0x113c4	64	ok	<EXTERNAL>::android::String8::append
+0x113d0	71	ok	<EXTERNAL>::android::Parcel::readString16
+0x113dc	78	ok	<EXTERNAL>::android::defaultServiceManager
+0x113e8	85	ok	<EXTERNAL>::android::Parcel::writeStrongBinder
+0x113f4	92	ok	<EXTERNAL>::__gxx_personality_v0
+0x11400	99	ok	<EXTERNAL>::android::String16::~String16
+0x1140c	106	ok	<EXTERNAL>::fflush
+0x11418	115	ok	<EXTERNAL>::android::operator<<
+0x11424	122	ok	<EXTERNAL>::strlen
+0x11430	131	ok	<EXTERNAL>::android::Parcel::writeString16
+0x1143c	138	ok	<EXTERNAL>::getopt
+0x11448	147	ok	<EXTERNAL>::android::RefBase::decStrong
+0x11454	154	ok	<EXTERNAL>::android::String16::String16
+0x11460	161	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1146c	168	ok	<EXTERNAL>::atoi
+0x11478	177	ok	<EXTERNAL>::android::operator<<
+0x11484	184	ok	<EXTERNAL>::android::Parcel::Parcel
+0x11490	191	ok	<EXTERNAL>::android::operator<<
+0x1149c	198	ok	<EXTERNAL>::android::String16::String16
+0x114a8	205	ok	<EXTERNAL>::android::VectorImpl::~VectorImpl
+0x114b4	212	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x114c0	219	ok	<EXTERNAL>::strtok_r
+0x114cc	228	ok	<EXTERNAL>::android::String16::String16
+0x114e8	235	ok	<EXTERNAL>::android::Parcel::print
+0x114f4	242	ok	<EXTERNAL>::operator.delete
+0x11500	249	ok	<EXTERNAL>::strcmp
+0x1150c	258	ok	FUN_0001150c
+0x11c24	551	ok	entry
+0x11c54	562	ok	FUN_00011c54
+0x11c78	569	ok	FUN_00011c78
+0x11c9c	575	ok	FUN_00011c9c
+0x11cc8	581	ok	_FINI_0
+0x11ce0	591	ok	_INIT_0
+0x11ce4	597	ok	android::Vector<android::String16>::do_destroy
+0x11cfa	611	ok	android::Vector<android::String16>::do_copy
+0x11d16	626	ok	android::Vector<android::String16>::do_splat
+0x11d30	640	ok	FUN_00011d30
+0x11da8	665	ok	android::Vector<android::String16>::do_construct
+0x11dc0	679	ok	android::Vector<android::String16>::~Vector
+0x11de8	689	ok	android::Vector<android::String16>::do_move_forward
+0x11df2	698	ok	android::Vector<android::String16>::do_move_backward
+0x11dfc	707	ok	android::Vector<android::String16>::~Vector
+0x11e10	716	ok	FUN_00011e10
+0x11e60	738	ok	FUN_00011e60
+0x11e78	745	ok	android::operator<<
+0x11e94	755	ok	FUN_00011e94
+0x11ec8	774	ok	android::sp<android::IServiceManager>::~sp
+0x11ee2	787	ok	android::sp<android::IBinder>::~sp
+0x11efc	799	ok	android::sp<android::IBinder>::sp
+0x11f18	813	ok	FUN_00011f18
+0x11f5c	830	ok	_DT_FINI
+0x24000		external	libgcc_s.so.1::__aeabi_unwind_cpp_pr0
+0x24004		external	<EXTERNAL>::__gmon_start__
+0x24020		external	<EXTERNAL>::android::operator<<
+0x24024		external	<EXTERNAL>::android::Parcel::Parcel
+0x24028		external	<EXTERNAL>::__cxa_end_cleanup
+0x2402c		external	<EXTERNAL>::android::String8::String8
+0x24030		external	<EXTERNAL>::fflush
+0x24034		external	<EXTERNAL>::android::Parcel::writeInterfaceToken
+0x24038		external	<EXTERNAL>::strtok_r
+0x2403c		external	<EXTERNAL>::android::Parcel::readString16
+0x24040		external	<EXTERNAL>::__libc_start_main
+0x24044		external	<EXTERNAL>::android::Parcel::~Parcel
+0x24048		external	<EXTERNAL>::android::String16::String16
+0x2404c		external	<EXTERNAL>::android::String8::~String8
+0x24050		external	<EXTERNAL>::abort
+0x24054		external	<EXTERNAL>::android::RefBase::incStrong
+0x24058		external	<EXTERNAL>::strlen
+0x2405c		external	<EXTERNAL>::android::RefBase::decStrong
+0x24060		external	<EXTERNAL>::operator.delete
+0x24064		external	<EXTERNAL>::__gxx_personality_v0
+0x24068		external	<EXTERNAL>::android::String16::String16
+0x2406c		external	<EXTERNAL>::android::Parcel::print
+0x24070		external	<EXTERNAL>::android::defaultServiceManager
+0x24074		external	<EXTERNAL>::android::String16::~String16
+0x24078		external	<EXTERNAL>::android::VectorImpl::~VectorImpl
+0x2407c		external	<EXTERNAL>::android::Parcel::writeString16
+0x24080		external	<EXTERNAL>::android::operator<<
+0x24084		external	<EXTERNAL>::android::Parcel::writeStrongBinder
+0x24088		external	<EXTERNAL>::android::operator<<
+0x2408c		external	<EXTERNAL>::strcmp
+0x24090		external	<EXTERNAL>::android::String8::append
+0x24094		external	<EXTERNAL>::getopt
+0x24098		external	<EXTERNAL>::atoi
+0x2409c		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x240a0		external	<EXTERNAL>::android::String16::String16
+0x240a4		external	<EXTERNAL>::android::Parcel::writeInt32
+0x240a8		external	<EXTERNAL>::memmove

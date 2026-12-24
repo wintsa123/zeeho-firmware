@@ -1,0 +1,75 @@
+address	line	status	symbol
+0x10ec4	1	ok	_DT_INIT
+0x10ee4	8	ok	<EXTERNAL>::open
+0x10ef0	17	ok	<EXTERNAL>::abort
+0x10efc	24	ok	<EXTERNAL>::__cxa_begin_catch
+0x10f08	31	ok	<EXTERNAL>::__xstat
+0x10f14	40	ok	<EXTERNAL>::__libc_start_main
+0x10f2c	47	ok	<EXTERNAL>::system
+0x10f38	56	ok	<EXTERNAL>::fopen
+0x10f44	65	ok	<EXTERNAL>::operator.delete
+0x10f50	72	ok	<EXTERNAL>::memset
+0x10f5c	81	ok	<EXTERNAL>::property_set
+0x10f68	88	ok	<EXTERNAL>::usleep
+0x10f74	97	ok	<EXTERNAL>::dispctrl::SPDispControl::GetInstance
+0x10f80	104	ok	<EXTERNAL>::__gxx_personality_v0
+0x10f8c	111	ok	<EXTERNAL>::video::SPVideoUiRender::destroy
+0x10f98	118	ok	<EXTERNAL>::memcpy
+0x10fa4	127	ok	<EXTERNAL>::__cxa_end_cleanup
+0x10fb0	134	ok	<EXTERNAL>::printf
+0x10fbc	143	ok	<EXTERNAL>::__cxa_end_catch
+0x10fd8	150	ok	<EXTERNAL>::setvbuf
+0x10fe4	159	ok	<EXTERNAL>::malloc
+0x10ff0	168	ok	<EXTERNAL>::dup2
+0x11000	177	ok	<EXTERNAL>::puts
+0x1100c	186	ok	<EXTERNAL>::fread
+0x11018	195	ok	libresourcemanager_client.so::resourcemanager::ResourceManager::self
+0x11028	202	ok	<EXTERNAL>::operator.delete
+0x11040	209	ok	<EXTERNAL>::operator.new
+0x1104c	218	ok	<EXTERNAL>::video::SPVideoUiRender::create
+0x11058	225	ok	_INIT_1
+0x1109c	240	ok	FUN_0001109c
+0x1144c	392	ok	entry
+0x1147c	403	ok	FUN_0001147c
+0x114a0	410	ok	FUN_000114a0
+0x114c4	416	ok	FUN_000114c4
+0x114f0	422	ok	_FINI_0
+0x11508	432	ok	_INIT_0
+0x1150c	438	ok	FUN_0001150c
+0x11830	600	ok	FUN_00011830
+0x11878	609	ok	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release
+0x118f0	648	ok	FUN_000118f0
+0x11934	665	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x23004		external	<EXTERNAL>::__gmon_start__
+0x23014		external	<EXTERNAL>::__pthread_key_create
+0x23018		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x2301c		external	<EXTERNAL>::open
+0x23020		external	<EXTERNAL>::malloc
+0x23024		external	libresourcemanager_client.so::resourcemanager::ResourceManager::self
+0x23028		external	<EXTERNAL>::__cxa_end_cleanup
+0x2302c		external	<EXTERNAL>::operator.new
+0x23030		external	<EXTERNAL>::fopen
+0x23034		external	<EXTERNAL>::printf
+0x23038		external	<EXTERNAL>::setvbuf
+0x2303c		external	<EXTERNAL>::__libc_start_main
+0x23040		external	<EXTERNAL>::video::SPVideoUiRender::create
+0x23044		external	<EXTERNAL>::abort
+0x23048		external	<EXTERNAL>::fread
+0x2304c		external	<EXTERNAL>::close
+0x23050		external	<EXTERNAL>::dup2
+0x23054		external	<EXTERNAL>::__cxa_begin_catch
+0x23058		external	<EXTERNAL>::__xstat
+0x2305c		external	<EXTERNAL>::memset
+0x23060		external	<EXTERNAL>::operator.delete
+0x23064		external	<EXTERNAL>::usleep
+0x23068		external	<EXTERNAL>::__gxx_personality_v0
+0x2306c		external	<EXTERNAL>::memcpy
+0x23070		external	<EXTERNAL>::__cxa_end_catch
+0x23074		external	<EXTERNAL>::__cxa_rethrow
+0x23078		external	<EXTERNAL>::system
+0x2307c		external	<EXTERNAL>::property_set
+0x23080		external	<EXTERNAL>::dispctrl::SPDispControl::GetInstance
+0x23084		external	<EXTERNAL>::operator.delete
+0x23088		external	<EXTERNAL>::puts
+0x2308c		external	<EXTERNAL>::video::SPVideoUiRender::destroy

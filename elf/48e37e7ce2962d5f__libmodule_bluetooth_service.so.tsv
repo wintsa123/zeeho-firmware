@@ -1,0 +1,611 @@
+address	line	status	symbol
+0x1ecc4	1	ok	_DT_INIT
+0x1ece4	8	ok	<EXTERNAL>::BleGattMgr_regGattCallback
+0x1ecf0	15	ok	<EXTERNAL>::android::RefBase::incStrong
+0x1ecfc	22	ok	<EXTERNAL>::BleStopAdv
+0x1ed38	29	ok	<EXTERNAL>::abort
+0x1ed54	36	ok	<EXTERNAL>::strzcmp16
+0x1ed90	43	ok	spbt::RG440_BlueTooth::unregisterBTCallback
+0x1edcc	50	ok	<EXTERNAL>::BleSetParam
+0x1ee58	57	ok	spbt::RG440_BlueTooth::RG440_BlueTooth
+0x1ee90	64	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x1eeac	72	ok	spbt::RG440_BlueTooth::~RG440_BlueTooth
+0x1ef08	79	ok	<EXTERNAL>::spbt::IBlueTooth::getInterfaceDescriptor
+0x1ef0c	86	ok	<EXTERNAL>::spbt::IBlueTooth::getInterfaceDescriptor
+0x1ef18	93	ok	<EXTERNAL>::BTSrv_regBTServiceCallback
+0x1ef84	100	ok	<EXTERNAL>::operator.delete
+0x1ef90	107	ok	<EXTERNAL>::BTPhoneMgr_BTPhonebook_unregPhonebookCallback
+0x1efac	114	ok	<EXTERNAL>::BTRfcommMgr_regRfcommCallback
+0x1efc8	121	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::_M_erase
+0x1f034	132	ok	<EXTERNAL>::BTPhoneMgr_BTPhonebook_regPhonebookCallback
+0x1f070	139	ok	<EXTERNAL>::BTHidMgr_unregHidDataCallback
+0x1f07c	146	ok	<EXTERNAL>::__android_log_print
+0x1f098	153	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x1f0b4	161	ok	<EXTERNAL>::__gxx_personality_v0
+0x1f0d0	168	ok	<EXTERNAL>::spbt::BlueTooth::BlueTooth
+0x1f11c	175	ok	<EXTERNAL>::BTPhoneMgr_BTPhone_PressDtmf
+0x1f148	182	ok	<EXTERNAL>::BTSrv_unregBTServiceCallback
+0x1f174	189	ok	<EXTERNAL>::android::RefBase::decStrong
+0x1f190	196	ok	<EXTERNAL>::BleDeinit
+0x1f1cc	203	ok	<EXTERNAL>::__cxa_end_cleanup
+0x1f218	210	ok	<EXTERNAL>::BTHidMgr_regHidDataCallback
+0x1f224	217	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x1f290	224	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x1f2ac	231	ok	<EXTERNAL>::BTSppMgr_unregSppCallback
+0x1f2c8	238	ok	spbt::BlueTooth::~BlueTooth
+0x1f2f4	245	ok	<EXTERNAL>::BTPhoneMgr_BTPhone_regPhoneCallback
+0x1f360	252	ok	<EXTERNAL>::android::RefBase::RefBase
+0x1f3bc	259	ok	<EXTERNAL>::BTSrv_regBTConnectionCallback
+0x1f3d8	266	ok	<EXTERNAL>::BleStartAdv
+0x1f3f4	273	ok	<EXTERNAL>::android::BBinder::~BBinder
+0x1f410	280	ok	spbt::BlueTooth::~BlueTooth
+0x1f4dc	287	ok	<EXTERNAL>::BTRfcommMgr_unregRfcommCallback
+0x1f4e8	294	ok	<EXTERNAL>::BTPhoneMgr_BTPhone_unregPhoneCallback
+0x1f504	301	ok	<EXTERNAL>::BleGetAdvPower
+0x1f530	308	ok	spbt::RG440_BlueTooth::registerBTCallback
+0x1f54c	315	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x1f568	322	ok	<EXTERNAL>::BTSppMgr_regSppCallback
+0x1f574	329	ok	<EXTERNAL>::operator.delete
+0x1f580	336	ok	<EXTERNAL>::operator.new
+0x1f5bc	345	ok	<EXTERNAL>::BTAudioMgr_unregAudioCallback
+0x1f5c8	352	ok	<EXTERNAL>::BTSrv_unregBTConnectionCallback
+0x1f5f4	359	ok	<EXTERNAL>::__cxa_finalize
+0x1f600	366	ok	<EXTERNAL>::BleInit
+0x1f61c	373	ok	<EXTERNAL>::spbt::IBlueTooth::~IBlueTooth
+0x1f628	380	ok	<EXTERNAL>::BTAudioMgr_regAudioCallback
+0x1f634	387	ok	entry
+0x1f658	394	ok	FUN_0001f658
+0x1f684	400	ok	FUN_0001f684
+0x1f6b8	406	ok	_FINI_0
+0x1f6f8	417	ok	_INIT_0
+0x1f6fc	423	ok	spbt::BlueToothOperationFactory::createOperate
+0x1f730	434	ok	android::BnInterface<spbt::IBlueTooth>::onAsBinder
+0x1f734	441	ok	android::BnInterface<spbt::IBlueTooth>::getInterfaceDescriptor
+0x1f738	448	ok	android::BnInterface<spbt::IBlueTooth>::getInterfaceDescriptor
+0x1f740	456	ok	spbt::RG440_BlueTooth::registerBTCallback
+0x1f7d8	474	ok	spbt::RG440_BlueTooth::unregisterBTCallback
+0x1f864	491	ok	spbt::RG440_BlueTooth::btSrv_startAutoConnectionAddr
+0x1f8b0	502	ok	spbt::RG440_BlueTooth::btSrv_setBondedDevice
+0x1f8ec	512	ok	spbt::RG440_BlueTooth::btSrv_isScoAudioOn
+0x1f920	520	ok	spbt::RG440_BlueTooth::btSrv_isA2dpInOn
+0x1f954	528	ok	spbt::RG440_BlueTooth::btSrv_isA2dpOutOn
+0x1f988	536	ok	spbt::RG440_BlueTooth::btSrv_setPinReply
+0x1f9dc	547	ok	spbt::RG440_BlueTooth::btSrv_setLocalPin
+0x1fa10	555	ok	spbt::RG440_BlueTooth::btSrv_getLocalPin
+0x1fa48	565	ok	spbt::RG440_BlueTooth::btSrv_setPairingConfirmation
+0x1fa9c	577	ok	spbt::RG440_BlueTooth::btSrv_userReset
+0x1facc	585	ok	spbt::RG440_BlueTooth::btSrv_factoryReset
+0x1fafc	593	ok	spbt::RG440_BlueTooth::btSrv_setDutMode
+0x1fb30	601	ok	spbt::RG440_BlueTooth::btSrv_setLocalUuid
+0x1fb6c	611	ok	spbt::RG440_BlueTooth::btSrv_getDeviceUuid
+0x1fba4	621	ok	spbt::RG440_BlueTooth::btSrv_getVersion
+0x1fbdc	630	ok	spbt::RG440_BlueTooth::btSrv_regSdpRfcommUuid
+0x1fc14	640	ok	spbt::RG440_BlueTooth::btSrv_unregSdpRfcommUuid
+0x1fc4c	650	ok	spbt::RG440_BlueTooth::btSrv_getLocalOobData
+0x1fc8c	660	ok	spbt::RG440_BlueTooth::btSrv_getPhoneCurrentTime
+0x1fcd8	671	ok	spbt::RG440_BlueTooth::btSrv_setPairMode
+0x1fd10	680	ok	spbt::RG440_BlueTooth::btSrv_GattregGattUuid
+0x1fd4c	690	ok	spbt::RG440_BlueTooth::btSrv_GattunregGattUuid
+0x1fd80	698	ok	spbt::RG440_BlueTooth::btSrv_GattaddPrimaryService
+0x1fdbc	708	ok	spbt::RG440_BlueTooth::btSrv_GattaddCharacService
+0x1fe0c	718	ok	spbt::RG440_BlueTooth::btSrv_GattaddDescripService
+0x1fe5c	728	ok	spbt::RG440_BlueTooth::btSrv_GattaddAllService
+0x1fe90	736	ok	spbt::RG440_BlueTooth::btSrv_GattWriteData
+0x1fedc	745	ok	spbt::RG440_BlueTooth::btSrv_GattDisconnect
+0x1ff18	755	ok	spbt::RG440_BlueTooth::btSrv_GattSetEventMask
+0x1ff50	765	ok	spbt::RG440_BlueTooth::btPhoneMgr_isCallProgressing
+0x1ff84	774	ok	spbt::RG440_BlueTooth::btPhoneMgr_isPhonebookDownloading
+0x1ffb8	784	ok	spbt::RG440_BlueTooth::btPhoneMgr_isHistoryDownloading
+0x1ffec	794	ok	spbt::RG440_BlueTooth::btPhoneMgr_getIncomingCallNum
+0x20044	806	ok	spbt::RG440_BlueTooth::btPhoneMgr_getOutgoingCallNum
+0x2009c	818	ok	spbt::RG440_BlueTooth::btPhoneMgr_allowHfpAudio
+0x200cc	826	ok	spbt::RG440_BlueTooth::btPhoneMgr_disallowHfpAudio
+0x200fc	834	ok	spbt::RG440_BlueTooth::btPhoneMgr_clearRingtone
+0x2012c	842	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getScoSamplingRate
+0x20180	854	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getVRStatus
+0x201d4	866	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_dial
+0x20228	877	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_PressDtmf
+0x20280	892	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_acceptCall
+0x202d0	903	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_rejectCall
+0x20320	914	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_hangupCall
+0x20370	925	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_holdCall
+0x203c0	936	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_activateVoiceRecognition
+0x20410	948	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_deactivateVoiceRecognition
+0x20460	960	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_toggleHandsfree
+0x204b0	971	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getProgressingCall
+0x20504	983	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getHoldCall
+0x20558	995	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getIncomingCall
+0x205ac	1007	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getOutgoingCall
+0x20600	1019	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhonebook_loadHistoryLogData
+0x20668	1032	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly
+0x206bc	1044	ok	spbt::RG440_BlueTooth::btPhoneMgr_BTPhonebook_cancelReloadPhonebook
+0x2070c	1056	ok	spbt::RG440_BlueTooth::btAudioMgr_allowAudioIn
+0x2073c	1064	ok	spbt::RG440_BlueTooth::btAudioMgr_disallowAudioIn
+0x2076c	1072	ok	spbt::RG440_BlueTooth::btAudioMgr_getAudioStatus
+0x207c0	1084	ok	spbt::RG440_BlueTooth::btAudioMgr_isDeviceAudioOccupied
+0x20814	1096	ok	spbt::RG440_BlueTooth::btAudioMgr_getA2dpSampleRate
+0x20868	1108	ok	spbt::RG440_BlueTooth::btAudioMgr_isAvrcp14BrowsingChanelSupported
+0x208bc	1120	ok	spbt::RG440_BlueTooth::btAudioMgr_getAvrcpVersion
+0x20910	1132	ok	spbt::RG440_BlueTooth::btAudioMgr_listPlayerSettingValidValues
+0x20968	1144	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_sendAvrcpPassThroughCommand
+0x209c4	1157	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayStatus
+0x20a14	1168	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue
+0x20a64	1180	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue
+0x20ac0	1192	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getAvrcpMusicInfo
+0x20b10	1203	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doNextGroup
+0x20b60	1214	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doPreviousGroup
+0x20bb0	1225	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getPlayerInfo
+0x20c0c	1238	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_setCurrentPlayer
+0x20c60	1250	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doFolderUp
+0x20cb4	1263	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doFolderDown
+0x20d18	1276	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getFolderInfo
+0x20d74	1289	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doPlayMedia
+0x20de0	1303	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doAddMediaToNowPlayingList
+0x20e4c	1317	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doSearchSong
+0x20ea8	1330	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getNowPlayingInfo
+0x20f04	1343	ok	spbt::RG440_BlueTooth::btAudioMgr_SendCmd_setAbsoluteVolume
+0x20f58	1355	ok	spbt::RG440_BlueTooth::btAudioMgr_setAVRCPCoverPath
+0x20f90	1365	ok	spbt::RG440_BlueTooth::btSppMgr_sendData
+0x20fe8	1377	ok	spbt::RG440_BlueTooth::btHidMgr_regDesc
+0x21028	1388	ok	spbt::RG440_BlueTooth::btHidMgr_regDesc_ex
+0x2106c	1397	ok	spbt::RG440_BlueTooth::btHidMgr_unregDesc
+0x210a0	1405	ok	spbt::RG440_BlueTooth::btHidMgr_sendHidData
+0x210f8	1417	ok	spbt::RG440_BlueTooth::btRfcommMgr_regService
+0x2112c	1426	ok	spbt::RG440_BlueTooth::btRfcommMgr_unregService
+0x21160	1435	ok	spbt::RG440_BlueTooth::btRfcommMgr_sendData
+0x211c0	1448	ok	spbt::RG440_BlueTooth::bleGattMgr_regGattUuid
+0x211fc	1458	ok	spbt::RG440_BlueTooth::bleGattMgr_unregGattUuid
+0x21230	1466	ok	spbt::RG440_BlueTooth::bleGattMgr_StartDiscovery
+0x21264	1474	ok	spbt::RG440_BlueTooth::bleGattMgr_CancelDiscovery
+0x21294	1482	ok	spbt::RG440_BlueTooth::bleGattMgr_Connect
+0x212d4	1492	ok	spbt::RG440_BlueTooth::bleGattMgr_Disconnect
+0x21310	1502	ok	spbt::RG440_BlueTooth::bleGattMgr_getConnectionState
+0x2134c	1513	ok	spbt::RG440_BlueTooth::bleGattMgr_WriteData
+0x21398	1523	ok	spbt::RG440_BlueTooth::bleGattMgr_addPrimaryService
+0x213d4	1534	ok	spbt::RG440_BlueTooth::bleGattMgr_addCharacService
+0x21424	1544	ok	spbt::RG440_BlueTooth::bleGattMgr_addDescripService
+0x21474	1554	ok	spbt::RG440_BlueTooth::bleGattMgr_addAllService
+0x214a8	1562	ok	spbt::RG440_BlueTooth::bleGattMgr_SetEventMask
+0x214e0	1572	ok	spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseData
+0x21530	1582	ok	spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseParam
+0x2156c	1593	ok	spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseStart
+0x215bc	1603	ok	spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseStop
+0x215f0	1612	ok	spbt::RG440_BlueTooth::bleInit
+0x21624	1620	ok	spbt::RG440_BlueTooth::bleDeinit
+0x2165c	1630	ok	spbt::RG440_BlueTooth::bleSetParam
+0x21694	1640	ok	spbt::RG440_BlueTooth::bleGetAdvPower
+0x216cc	1650	ok	spbt::RG440_BlueTooth::bleStartAdv
+0x21708	1660	ok	spbt::RG440_BlueTooth::bleStopAdv
+0x21740	1670	ok	spbt::RG440_BlueTooth::btSrv_getBtModuleName
+0x21788	1686	ok	spbt::RG440_BlueTooth::btPhoneMgr_getIncomingCallPhone
+0x217e0	1705	ok	spbt::RG440_BlueTooth::btPhoneMgr_getOutgoingCallPhone
+0x21838	1724	ok	spbt::RG440_BlueTooth::btPhoneMgr_getProgressCallPhone
+0x21890	1743	ok	spbt::RG440_BlueTooth::btRfcommMgr_connect
+0x21928	1765	ok	spbt::RG440_BlueTooth::btRfcommMgr_disconnect
+0x21da8	1786	ok	android::BnInterface<spbt::IBlueTooth>::queryLocalInterface
+0x21e00	1820	ok	android::BnInterface<spbt::IBlueTooth>::queryLocalInterface
+0x21e80	1829	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x21e88	1845	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x21e90	1857	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x21ea0	1865	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x21ea6	1873	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x21eba	1882	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x21eca	1890	ok	android::BnInterface<spbt::IBlueTooth>::~BnInterface
+0x21ed0	1898	ok	std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::_M_erase
+0x21f70	1921	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x21ff8	1939	ok	spbt::BlueTooth::~BlueTooth
+0x22000	1958	ok	spbt::RG440_BlueTooth::RG440_BlueTooth
+0x220dc	1970	ok	spbt::RG440_BlueTooth::~RG440_BlueTooth
+0x220e4	1985	ok	spbt::RG440_BlueTooth::~RG440_BlueTooth
+0x220ec	1997	ok	spbt::RG440_BlueTooth::~RG440_BlueTooth
+0x220fe	2004	ok	spbt::RG440_BlueTooth::~RG440_BlueTooth
+0x22106	2011	ok	spbt::RG440_BlueTooth::~RG440_BlueTooth
+0x2211a	2019	ok	spbt::RG440_BlueTooth::~RG440_BlueTooth
+0x2212c	2026	ok	spbt::RG440_BlueTooth::~RG440_BlueTooth
+0x22134	2033	ok	spbt::RG440_BlueTooth::RG440_BlueTooth
+0x2216e	2050	ok	spbt::BlueTooth::~BlueTooth
+0x22176	2067	ok	spbt::BlueTooth::~BlueTooth
+0x22186	2074	ok	spbt::BlueTooth::~BlueTooth
+0x2218c	2081	ok	spbt::BlueTooth::~BlueTooth
+0x221a0	2089	ok	spbt::BlueTooth::~BlueTooth
+0x221b0	2096	ok	spbt::BlueTooth::~BlueTooth
+0x221b6	2103	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x221be	2117	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x221ce	2124	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x221d4	2131	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x221e8	2139	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x221f8	2146	ok	spbt::BnBlueTooth::~BnBlueTooth
+0x22200	2153	ok	_DT_FINI
+0x37000		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_isCallProgressing
+0x37004		external	<EXTERNAL>::spbt::BlueTooth::btSrv_stopAutoConnection
+0x37008		external	<EXTERNAL>::BleGattMgr_regGattCallback
+0x3700c		external	<EXTERNAL>::android::RefBase::incStrong
+0x37010		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getBondedDeviceByIndex
+0x37014		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_getIncomingCall
+0x37018		external	<EXTERNAL>::BleStopAdv
+0x3701c		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_addPrimaryService
+0x37020		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_addDescripService
+0x37024		external	<EXTERNAL>::spbt::BnBlueTooth::onTransact
+0x37028		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getLocalOobData
+0x3702c		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_setSpkVol
+0x37030		external	<EXTERNAL>::spbt::BlueTooth::btSrv_isBtOffToTurnON
+0x37038		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_isHistoryDownloading
+0x3703c		external	<EXTERNAL>::BTAudioMgr_listPlayerSettingValidValues
+0x37040		external	<EXTERNAL>::BTPhoneMgr_BTPhone_activateVoiceRecognition
+0x37044		external	<EXTERNAL>::spbt::BlueTooth::bleInit
+0x37048		external	<EXTERNAL>::spbt::BlueTooth::btHidMgr_regDesc
+0x3704c		external	<EXTERNAL>::BTAudioMgr_allowAudioIn
+0x37050		external	<EXTERNAL>::abort
+0x37054		external	<EXTERNAL>::spbt::BlueTooth::btHidMgr_unregDesc
+0x37058		external	<EXTERNAL>::BleGattMgr_SetAdvertiseStart
+0x3705c		external	<EXTERNAL>::strzcmp16
+0x37060		external	<EXTERNAL>::spbt::BlueTooth::btHidMgr_regDesc_ex
+0x37064		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_setHop
+0x37068		external	<EXTERNAL>::BTSrv_setBondedDevice
+0x3706c		external	<EXTERNAL>::BTSrv_GetPhoneCurrentTime
+0x37070		external	<EXTERNAL>::spbt::BlueTooth::btSrv_startDiscovery
+0x37074		external	<EXTERNAL>::BTPhoneMgr_BTPhone_hangupCall
+0x37078		external	<EXTERNAL>::spbt::BlueTooth::unregisterBTCallback
+0x3707c		external	<EXTERNAL>::BTSrv_GattSetEventMask
+0x37080		external	<EXTERNAL>::BTAudioMgr_isDeviceAudioOccupied
+0x37084		external	<EXTERNAL>::BTPhoneMgr_BTPhone_holdCall
+0x37088		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_getIncomingCallNum
+0x3708c		external	<EXTERNAL>::BleSetParam
+0x37090		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setPairingConfirmation
+0x37094		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_setTxPowerLeavel
+0x37098		external	<EXTERNAL>::BleGattMgr_Connect
+0x3709c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setDenyConnection
+0x370a0		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_dial
+0x370a4		external	<EXTERNAL>::spbt::BlueTooth::btSppMgr_sendData
+0x370a8		external	<EXTERNAL>::BTPhoneMgr_BTPhone_deactivateVoiceRecognition
+0x370ac		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_getOutgoingCall
+0x370b0		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x370b4		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_getIncomingCallPhone
+0x370b8		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x370bc		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getState
+0x370c0		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doSearchSong
+0x370c4		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_pbap_test_getPhoneBook
+0x370c8		external	<EXTERNAL>::spbt::BlueTooth::btSrv_isDiscovering
+0x370cc		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_isMicMute
+0x370d0		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_connectReceiver
+0x370d4		external	<EXTERNAL>::android::IBinder::queryLocalInterface
+0x370d8		external	<EXTERNAL>::BTPhoneMgr_getOutgoingCallNum
+0x370dc		external	<EXTERNAL>::BTAudioMgr_SendCmd_sendAvrcpPassThroughCommand
+0x370e0		external	<EXTERNAL>::spbt::BlueTooth::btSrv_regSdpRfcommUuid
+0x370e8		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_pbap_test_deinit
+0x370ec		external	<EXTERNAL>::spbt::BlueTooth::btSrv_enable
+0x370f0		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_disallowHfpAudio
+0x370f4		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getAutoConnConfig
+0x370f8		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_micLoopback
+0x370fc		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_CancelDiscovery
+0x37100		external	<EXTERNAL>::BleGattMgr_CancelDiscovery
+0x37104		external	<EXTERNAL>::BTSrv_regSdpRfcommUuid
+0x37108		external	<EXTERNAL>::BTPhoneMgr_BTPhone_acceptCall
+0x3710c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getRemoteDevice
+0x37110		external	<EXTERNAL>::BleGattMgr_addDescripService
+0x37114		external	<EXTERNAL>::spbt::BlueTooth::bleStartAdvScanResponse
+0x37118		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue
+0x3711c		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_pbap_test_setFeature
+0x37120		external	<EXTERNAL>::spbt::BlueTooth::btSrv_isA2dpInOn
+0x37124		external	<EXTERNAL>::BTPhoneMgr_BTPhone_toggleHandsfree
+0x37128		external	<EXTERNAL>::__gmon_start__
+0x3712c		external	<EXTERNAL>::BTPhoneMgr_allowHfpAudio
+0x37130		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setPairMode
+0x37134		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_unregService
+0x37138		external	<EXTERNAL>::BTSppMgr_sendData
+0x3713c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_disable
+0x37140		external	<EXTERNAL>::BTSrv_userReset
+0x37144		external	<EXTERNAL>::BleGattMgr_getConnectionState
+0x37148		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_getAvrcpVersion
+0x3714c		external	<EXTERNAL>::spbt::BlueTooth::BTPhoneDataCbk
+0x37150		external	<EXTERNAL>::BTSrv_setDutMode
+0x37154		external	<EXTERNAL>::spbt::BlueTooth::btSrv_userReset
+0x37158		external	<EXTERNAL>::BleGattMgr_SetEventMask
+0x3715c		external	<EXTERNAL>::BTHidMgr_regDesc
+0x37160		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_regGattUuid
+0x37164		external	<EXTERNAL>::spbt::IBlueTooth::getInterfaceDescriptor
+0x37168		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_setRingtone
+0x3716c		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_sendPackagedCmd
+0x37170		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_setCurrentPlayer
+0x37174		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_getConnectionState
+0x37178		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_setTransMode
+0x3717c		external	<EXTERNAL>::BTSrv_regBTServiceCallback
+0x37180		external	<EXTERNAL>::BTAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue
+0x37184		external	<EXTERNAL>::spbt::BlueTooth::postEventBTServiceCbk
+0x37188		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_allowAudioIn
+0x3718c		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_server_send_response
+0x37190		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_listPlayerSettingValidValues
+0x37194		external	<EXTERNAL>::android::BBinder::localBinder
+0x37198		external	<EXTERNAL>::BTAudioMgr_SendCmd_setAbsoluteVolume
+0x3719c		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_hangupCall
+0x371a0		external	<EXTERNAL>::BTAudioMgr_SendCmd_doFolderDown
+0x371a4		external	<EXTERNAL>::BleGattMgr_addPrimaryService
+0x371a8		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_SetAdvertiseStop
+0x371ac		external	<EXTERNAL>::BTRfcommMgr_connect
+0x371b0		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_disconnect
+0x371b4		external	<EXTERNAL>::BTAudioMgr_getAvrcpVersion
+0x371b8		external	<EXTERNAL>::spbt::BlueTooth::BTRfcommCbk
+0x371bc		external	<EXTERNAL>::operator.delete
+0x371c4		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setBondedDevice
+0x371c8		external	<EXTERNAL>::BTPhoneMgr_BTPhonebook_unregPhonebookCallback
+0x371cc		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_setPlayRingtoneMode
+0x371d0		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_pcInit
+0x371d4		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly
+0x371d8		external	<EXTERNAL>::spbt::BlueTooth::btHidMgr_sendHidData
+0x371dc		external	<EXTERNAL>::spbt::BlueTooth::BTConnectionCbk
+0x371e0		external	<EXTERNAL>::android::BBinder::findObject
+0x371e4		external	<EXTERNAL>::spbt::BlueTooth::bleDeinit
+0x371e8		external	<EXTERNAL>::spbt::BlueTooth::btSrv_startAutoConnectionAddr
+0x371ec		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setLocalUuid
+0x371f0		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_SetEventMask
+0x371f4		external	<EXTERNAL>::spbt::BlueTooth::btSrv_GattDisconnect
+0x371f8		external	<EXTERNAL>::spbt::BlueTooth::btSrv_deinitBTService
+0x371fc		external	<EXTERNAL>::android::BBinder::detachObject
+0x37200		external	<EXTERNAL>::BTPhoneMgr_isHistoryDownloading
+0x37204		external	<EXTERNAL>::android::IBinder::remoteBinder
+0x37208		external	<EXTERNAL>::BTRfcommMgr_regRfcommCallback
+0x3720c		external	<EXTERNAL>::android::BBinder::unlinkToDeath
+0x37210		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhonebook_loadHistoryLogData
+0x37214		external	<EXTERNAL>::BTSrv_setPairMode
+0x37218		external	<EXTERNAL>::spbt::BlueTooth::btSrv_isRemoteDeviceAclConnected
+0x3721c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getLocalPin
+0x37220		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x37224		external	<EXTERNAL>::android::BBinder::pingBinder
+0x37228		external	<EXTERNAL>::spbt::BnBlueTooth::onTransact
+0x3722c		external	<EXTERNAL>::__cxa_pure_virtual
+0x37230		external	<EXTERNAL>::spbt::BlueTooth::btSrv_GattaddAllService
+0x37234		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_connect
+0x37238		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_addAllService
+0x3723c		external	<EXTERNAL>::BTPhoneMgr_clearRingtone
+0x37240		external	<EXTERNAL>::spbt::BlueTooth::btSrv_isA2dpOutOn
+0x37244		external	<EXTERNAL>::spbt::BlueTooth::registerBTCallback
+0x37248		external	<EXTERNAL>::BTAudioMgr_SendCmd_getAvrcpMusicInfo
+0x3724c		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_getFolderInfo
+0x37250		external	<EXTERNAL>::BTSrv_GattregGattUuid
+0x37254		external	<EXTERNAL>::BTPhoneMgr_BTPhonebook_cancelReloadPhonebook
+0x37258		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getPhoneCurrentTime
+0x3725c		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_WriteData
+0x37260		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhonebook_pullVcardList
+0x37264		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_rejectCall
+0x37268		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x3726c		external	<EXTERNAL>::BTAudioMgr_SendCmd_doAddMediaToNowPlayingList
+0x37270		external	<EXTERNAL>::BTAudioMgr_SetAVRCPCoverPath
+0x37274		external	<EXTERNAL>::BTPhoneMgr_BTPhonebook_regPhonebookCallback
+0x37278		external	<EXTERNAL>::BTAudioMgr_disallowAudioIn
+0x3727c		external	<EXTERNAL>::BTAudioMgr_SendCmd_doPlayMedia
+0x37280		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x37288		external	<EXTERNAL>::BTAudioMgr_SendCmd_doSearchSong
+0x3728c		external	<EXTERNAL>::BTHidMgr_unregHidDataCallback
+0x37290		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_deactivateVoiceRecognition
+0x37294		external	<EXTERNAL>::spbt::BlueTooth::btSrv_GattWriteData
+0x37298		external	<EXTERNAL>::__android_log_print
+0x3729c		external	<EXTERNAL>::BTPhoneMgr_getOutgoingCallPhone
+0x372a0		external	<EXTERNAL>::spbt::BlueTooth::releaseCallback
+0x372a4		external	<EXTERNAL>::spbt::BlueTooth::btSrv_clearDenyConnection
+0x372a8		external	<EXTERNAL>::BTSrv_GattDisconnect
+0x372ac		external	<EXTERNAL>::__gxx_personality_v0
+0x372b0		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doNextGroup
+0x372b4		external	<EXTERNAL>::spbt::BlueTooth::BTPhoneBookCbk
+0x372b8		external	<EXTERNAL>::BleGattMgr_unregGattUuid
+0x372bc		external	<EXTERNAL>::spbt::BlueTooth::BTHidCbk
+0x372c4		external	<EXTERNAL>::spbt::BlueTooth::BTAudioCbk
+0x372c8		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_toggleHandsfree
+0x372cc		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doPlayMedia
+0x372d0		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_SetAdvertiseParam
+0x372d4		external	<EXTERNAL>::spbt::BlueTooth::bleStartAdv
+0x372d8		external	<EXTERNAL>::spbt::BlueTooth::BlueTooth
+0x372dc		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_reset
+0x372e0		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setPinReply
+0x372e4		external	<EXTERNAL>::android::BBinder::transact
+0x372e8		external	<EXTERNAL>::spbt::BlueTooth::BTServiceCbk
+0x372ec		external	<EXTERNAL>::BTPhoneMgr_getIncomingCallNum
+0x372f0		external	<EXTERNAL>::BTPhoneMgr_getIncomingCallPhone
+0x372f4		external	<EXTERNAL>::spbt::BlueTooth::btSrv_GattregGattUuid
+0x372f8		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_regService
+0x372fc		external	<EXTERNAL>::BTSrv_unregSdpRfcommUuid
+0x37300		external	<EXTERNAL>::spbt::BlueTooth::btSrv_unregSdpRfcommUuid
+0x37304		external	<EXTERNAL>::spbt::BlueTooth::btSrv_GattaddCharacService
+0x37308		external	<EXTERNAL>::spbt::BlueTooth::btSrv_initBTService
+0x3730c		external	<EXTERNAL>::BleGattMgr_StartDiscovery
+0x37310		external	<EXTERNAL>::spbt::BlueTooth::btSrv_GattaddDescripService
+0x37314		external	<EXTERNAL>::spbt::BlueTooth::btSrv_GattaddPrimaryService
+0x37318		external	<EXTERNAL>::android::BBinder::linkToDeath
+0x3731c		external	<EXTERNAL>::BTPhoneMgr_BTPhone_PressDtmf
+0x37320		external	<EXTERNAL>::BTPhoneMgr_BTPhone_getScoSamplingRate
+0x37324		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_setTxPackageType
+0x37328		external	<EXTERNAL>::BTPhoneMgr_BTPhone_getVRStatus
+0x3732c		external	<EXTERNAL>::BTSrv_unregBTServiceCallback
+0x37334		external	<EXTERNAL>::BleGattMgr_regGattUuid
+0x37338		external	<EXTERNAL>::spbt::BlueTooth::btSrv_enable_ex
+0x3733c		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_isAvrcp14BrowsingChanelSupported
+0x37340		external	<EXTERNAL>::BTHidMgr_unregDesc
+0x37344		external	<EXTERNAL>::android::RefBase::decStrong
+0x37348		external	<EXTERNAL>::BleGattMgr_SetAdvertiseData
+0x3734c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_disconnect
+0x37350		external	<EXTERNAL>::spbt::BlueTooth::btSrv_removeBond
+0x37354		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_isRfcommDeviceHandleConnected
+0x37358		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_acceptCall
+0x3735c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getLocalBtAddr
+0x37360		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhonebook_cancelReloadPhonebook
+0x37364		external	<EXTERNAL>::BleDeinit
+0x37368		external	<EXTERNAL>::BTPhoneMgr_isPhonebookDownloading
+0x3736c		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_Disconnect
+0x37370		external	<EXTERNAL>::BTRfcommMgr_unregService
+0x37374		external	<EXTERNAL>::BTSrv_setPairingConfirmation
+0x37378		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getScanMode
+0x3737c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setAutoConnConfig
+0x37380		external	<EXTERNAL>::android::BBinder::attachObject
+0x37384		external	<EXTERNAL>::__cxa_end_cleanup
+0x37388		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doFolderDown
+0x3738c		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_StartDiscovery
+0x37390		external	<EXTERNAL>::BTPhoneMgr_isCallProgressing
+0x37394		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_sendAvrcpPassThroughCommand
+0x3739c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_createBond
+0x373a0		external	<EXTERNAL>::BTPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly
+0x373a4		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_pbap_test_init
+0x373a8		external	<EXTERNAL>::BleGattMgr_SetAdvertiseParam
+0x373ac		external	<EXTERNAL>::spbt::BlueTooth::bleStopAdv
+0x373b0		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doPreviousGroup
+0x373b4		external	<EXTERNAL>::BTPhoneMgr_BTPhone_getProgressingCall
+0x373b8		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setDropAutoConnectionSwitch
+0x373bc		external	<EXTERNAL>::BTHidMgr_regHidDataCallback
+0x373c0		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_getVRStatus
+0x373c4		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_Connect
+0x373c8		external	<EXTERNAL>::spbt::BlueTooth::btSrv_GattSetEventMask
+0x373cc		external	<EXTERNAL>::spbt::BlueTooth::establishCallback
+0x373d0		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_getA2dpSampleRate
+0x373d4		external	<EXTERNAL>::BTAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue
+0x373d8		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setLocalBtAddr
+0x373dc		external	<EXTERNAL>::spbt::BlueTooth::bleGetAdvPower
+0x373e0		external	<EXTERNAL>::BTAudioMgr_SendCmd_getFolderInfo
+0x373e4		external	<EXTERNAL>::BTAudioMgr_SendCmd_doFolderUp
+0x373e8		external	<EXTERNAL>::BTSrv_factoryReset
+0x373ec		external	<EXTERNAL>::BTPhoneMgr_BTPhone_getIncomingCall
+0x373f0		external	<EXTERNAL>::BTSrv_setLocalPin
+0x373f4		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_addCharacService
+0x373f8		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doAddMediaToNowPlayingList
+0x373fc		external	<EXTERNAL>::android::RefBase::~RefBase
+0x37400		external	<EXTERNAL>::BTSrv_GattaddPrimaryService
+0x37404		external	<EXTERNAL>::android::BBinder::getInterfaceDescriptor
+0x37408		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_vcoSwitchHop
+0x3740c		external	<EXTERNAL>::BTSppMgr_unregSppCallback
+0x37414		external	<EXTERNAL>::BTPhoneMgr_BTPhone_rejectCall
+0x37418		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_getPlayerInfo
+0x3741c		external	<EXTERNAL>::BTSrv_setLocalUuid
+0x37420		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_setAbsoluteVolume
+0x37424		external	<EXTERNAL>::BTSrv_GattaddDescripService
+0x37428		external	<EXTERNAL>::BTPhoneMgr_BTPhone_regPhoneCallback
+0x3742c		external	<EXTERNAL>::BTAudioMgr_isAvrcp14BrowsingChanelSupported
+0x37430		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getBondedDevicesNum
+0x37434		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_SetAdvertiseStart
+0x37438		external	<EXTERNAL>::BleGattMgr_Disconnect
+0x3743c		external	<EXTERNAL>::BTPhoneMgr_BTPhonebook_loadHistoryLogData
+0x37440		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_bondCallBack
+0x37448		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_getOutgoingCallNum
+0x37450		external	<EXTERNAL>::BTHidMgr_sendHidData
+0x37454		external	<EXTERNAL>::BTAudioMgr_getA2dpSampleRate
+0x37458		external	<EXTERNAL>::BTRfcommMgr_regService
+0x3745c		external	<EXTERNAL>::android::IBinder::localBinder
+0x37460		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_setAVRCPCoverPath
+0x37464		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_isDeviceAudioOccupied
+0x37468		external	<EXTERNAL>::spbt::BlueTooth::btSrv_cancelDiscovery
+0x3746c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_factoryReset
+0x37470		external	<EXTERNAL>::spbt::BlueTooth::btSrv_removeBond_lib
+0x37474		external	<EXTERNAL>::android::RefBase::RefBase
+0x37478		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_SendATCmd_ClCC
+0x3747c		external	<EXTERNAL>::BTSrv_GattaddAllService
+0x37480		external	<EXTERNAL>::BTAudioMgr_SendCmd_getAvrcpPlayStatus
+0x37484		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_txInit
+0x37488		external	<EXTERNAL>::BTSrv_isA2dpOutOn
+0x3748c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setLocalPin
+0x37490		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setDutMode
+0x37494		external	<EXTERNAL>::BleGattMgr_SetAdvertiseStop
+0x37498		external	<EXTERNAL>::BTAudioMgr_SendCmd_doNextGroup
+0x3749c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_startAutoConnection
+0x374a0		external	<EXTERNAL>::BTSrv_regBTConnectionCallback
+0x374a4		external	<EXTERNAL>::BTAudioMgr_getAudioStatus
+0x374a8		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_getOutgoingCallPhone
+0x374ac		external	<EXTERNAL>::BleStartAdv
+0x374b0		external	<EXTERNAL>::spbt::BlueTooth::btSrv_isScoAudioOn
+0x374b4		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_muteMic
+0x374b8		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getRemoteDevicesNum
+0x374bc		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setScanMode
+0x374c0		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getDeviceUuid
+0x374c4		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_PressDtmf
+0x374c8		external	<EXTERNAL>::BTPhoneMgr_BTPhone_getOutgoingCall
+0x374cc		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_disallowAudioIn
+0x374d0		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_getLocalProtocolVersion
+0x374d4		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_getScoSamplingRate
+0x374d8		external	<EXTERNAL>::android::BBinder::~BBinder
+0x374dc		external	<EXTERNAL>::BTPhoneMgr_BTPhone_dial
+0x374e0		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getVersion
+0x374e4		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_getAudioStatus
+0x374e8		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_getUUidByHandle
+0x374ec		external	<EXTERNAL>::BTSrv_isScoAudioOn
+0x374f0		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_pbap_test_disconnect
+0x374f4		external	<EXTERNAL>::android::BBinder::isBinderAlive
+0x374f8		external	<EXTERNAL>::spbt::BlueTooth::btSrv_clearDenyConnection_lib
+0x374fc		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getConnectionState
+0x37500		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_rxInit
+0x37504		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_getProgressingCall
+0x37508		external	<EXTERNAL>::BTSrv_isA2dpInOn
+0x3750c		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_setPattern
+0x37514		external	<EXTERNAL>::BTSrv_startAutoConnectionAddr
+0x37518		external	<EXTERNAL>::BTPhoneMgr_BTPhone_getHoldCall
+0x3751c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getBtModuleName
+0x37520		external	<EXTERNAL>::BTAudioMgr_SendCmd_doPreviousGroup
+0x37524		external	<EXTERNAL>::BTSrv_getDeviceUuid
+0x37528		external	<EXTERNAL>::BTRfcommMgr_sendData
+0x3752c		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_unregGattUuid
+0x37530		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getDiscoverableTimeout
+0x37534		external	<EXTERNAL>::BTAudioMgr_SendCmd_setCurrentPlayer
+0x37538		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_allowHfpAudio
+0x3753c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getLocalBtName
+0x37540		external	<EXTERNAL>::spbt::BlueTooth::btSrv_isEnabled
+0x37544		external	<EXTERNAL>::BTSrv_GattaddCharacService
+0x37548		external	<EXTERNAL>::spbt::BlueTooth::btSrv_connect
+0x3754c		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getRemoteDeviceByIndex
+0x37550		external	<EXTERNAL>::BleGattMgr_WriteData
+0x37554		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_holdCall
+0x37558		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_doFolderUp
+0x3755c		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_isRfcommDeviceHandleConnected
+0x37560		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_setPower
+0x37564		external	<EXTERNAL>::BTSrv_GattunregGattUuid
+0x37568		external	<EXTERNAL>::spbt::BlueTooth::bleStartAdvEx
+0x3756c		external	<EXTERNAL>::BTPhoneMgr_getProgressCallPhone
+0x37570		external	<EXTERNAL>::android::BBinder::dump
+0x37574		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_getNowPlayingInfo
+0x37578		external	<EXTERNAL>::spbt::BlueTooth::btSrv_GattunregGattUuid
+0x3757c		external	<EXTERNAL>::BTRfcommMgr_unregRfcommCallback
+0x37580		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getDeviceState
+0x37584		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_pcDeinit
+0x37588		external	<EXTERNAL>::spbt::BlueTooth::BTGattCbk
+0x3758c		external	<EXTERNAL>::BTPhoneMgr_BTPhone_unregPhoneCallback
+0x37590		external	<EXTERNAL>::spbt::BlueTooth::btSrv_stopDroppedAutoConnection
+0x37594		external	<EXTERNAL>::android::IBinder::checkSubclass
+0x37598		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_disconnectReceiver
+0x3759c		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x375a0		external	<EXTERNAL>::BTSrv_GattWriteData
+0x375a4		external	<EXTERNAL>::android::BBinder::onTransact
+0x375a8		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_isPhonebookDownloading
+0x375ac		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_getProgressCallPhone
+0x375b0		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_activateVoiceRecognition
+0x375b4		external	<EXTERNAL>::BleGetAdvPower
+0x375b8		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_setEdrType
+0x375bc		external	<EXTERNAL>::BTRfcommMgr_disconnect
+0x375c0		external	<EXTERNAL>::BleGattMgr_addAllService
+0x375c4		external	<EXTERNAL>::spbt::BlueTooth::BTPhoneCbk
+0x375c8		external	<EXTERNAL>::BTAudioMgr_SendCmd_getPlayerInfo
+0x375cc		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_clearRingtone
+0x375d0		external	<EXTERNAL>::spbt::BlueTooth::bleSetParam
+0x375d4		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x375d8		external	<EXTERNAL>::BTSrv_setPinReply
+0x375dc		external	<EXTERNAL>::BTSppMgr_regSppCallback
+0x375e0		external	<EXTERNAL>::operator.delete
+0x375e4		external	<EXTERNAL>::spbt::BlueTooth::btSrv_getDenyConnection
+0x375e8		external	<EXTERNAL>::operator.new
+0x375ec		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setDiscoverableTimeout
+0x375f0		external	<EXTERNAL>::BTSrv_getLocalPin
+0x375f4		external	<EXTERNAL>::spbt::BlueTooth::bleGattMgr_SetAdvertiseData
+0x375fc		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_BTPhone_getHoldCall
+0x37600		external	<EXTERNAL>::BTPhoneMgr_disallowHfpAudio
+0x37604		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpMusicInfo
+0x37608		external	<EXTERNAL>::BTAudioMgr_SendCmd_getNowPlayingInfo
+0x3760c		external	<EXTERNAL>::BTAudioMgr_unregAudioCallback
+0x37610		external	<EXTERNAL>::spbt::BlueTooth::BTSppCbk
+0x37614		external	<EXTERNAL>::BTSrv_unregBTConnectionCallback
+0x37618		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setDroppedDeviceStopProfileFlag
+0x37624		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayStatus
+0x37628		external	<EXTERNAL>::BTSrv_getLocalOobData
+0x3762c		external	<EXTERNAL>::spbt::BlueTooth::btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue
+0x37630		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_unbondCallBack
+0x37634		external	<EXTERNAL>::BleGattMgr_addCharacService
+0x37638		external	<EXTERNAL>::spbt::BlueTooth::btPhoneMgr_pbap_test_connect
+0x3763c		external	<EXTERNAL>::__cxa_finalize
+0x37640		external	<EXTERNAL>::BleInit
+0x37644		external	<EXTERNAL>::spbt::BlueTooth::btSrv_setLocalBtName
+0x37648		external	<EXTERNAL>::BTSrv_getVersion
+0x3764c		external	<EXTERNAL>::spbt::IBlueTooth::~IBlueTooth
+0x37650		external	<EXTERNAL>::spbt::BlueTooth::btSrvTest_vcoInit
+0x37654		external	<EXTERNAL>::spbt::BlueTooth::btRfcommMgr_sendData
+0x37658		external	<EXTERNAL>::BTAudioMgr_regAudioCallback

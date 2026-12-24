@@ -1,0 +1,279 @@
+address	line	status	symbol
+0x13b44	1	ok	_DT_INIT
+0x13b64	8	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x13b74	15	ok	PowerManagerModule::doMEMSWakeupTask
+0x13b80	22	ok	PowerManagerModule::disconnectSlots
+0x13b8c	29	ok	<EXTERNAL>::BlueToothModulePlugin::getBtModule
+0x13b98	36	ok	<EXTERNAL>::WifiControl::getInstance
+0x13ba8	43	ok	PowerManagerModule::normalBoot
+0x13bd4	50	ok	QSharedPointer<spappframework::ModuleManager>::~QSharedPointer
+0x13be0	59	ok	<EXTERNAL>::WifiControl::enable
+0x13bec	66	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x13bf8	73	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared
+0x13c24	80	ok	<EXTERNAL>::QObject::qt_metacall
+0x13c28	87	ok	<EXTERNAL>::QObject::qt_metacall
+0x13c44	94	ok	<EXTERNAL>::CfcpControl::getInstance
+0x13c54	101	ok	QDebug::maybeSpace
+0x13c60	108	ok	PowerManagerModule::PowerManagerModule
+0x13c6c	115	ok	QDebug::~QDebug
+0x13c88	122	ok	<EXTERNAL>::__gxx_personality_v0
+0x13c94	129	ok	<EXTERNAL>::BlueToothModule::btSetServiceEnable
+0x13ca0	136	ok	QSharedPointer<BlueToothModule>::~QSharedPointer
+0x13cb0	144	ok	PowerManagerModule::dochargingTask
+0x13cbc	151	ok	<EXTERNAL>::QState::QState
+0x13cd8	158	ok	<EXTERNAL>::QObject::disconnect
+0x13ce4	165	ok	<EXTERNAL>::QTextStream::operator<<
+0x13cf0	172	ok	<EXTERNAL>::QString::fromAscii_helper
+0x13cfc	179	ok	<EXTERNAL>::QMessageLogger::debug
+0x13d08	186	ok	PowerManagerModule::openBT
+0x13d18	193	ok	<EXTERNAL>::operator.delete
+0x13d24	200	ok	PowerManagerModule::closeWiFi
+0x13d30	207	ok	<EXTERNAL>::memset
+0x13d3c	216	ok	<EXTERNAL>::__aeabi_atexit
+0x13d68	223	ok	<EXTERNAL>::QStateMachine::addState
+0x13d74	230	ok	QWeakPointer<QObject>::assign<QObject>
+0x13d80	240	ok	<EXTERNAL>::QArrayData::deallocate
+0x13d8c	247	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x13da8	254	ok	<EXTERNAL>::CfcpControl::startCFCP
+0x13db4	261	ok	<EXTERNAL>::DisplayControl::getInstance
+0x13dc4	268	ok	PowerManagerModule::doRTCWakeupTask
+0x13de0	275	ok	<EXTERNAL>::QTimer::QTimer
+0x13dec	282	ok	<EXTERNAL>::std::terminate
+0x13e08	289	ok	<EXTERNAL>::QTextStream::operator<<
+0x13e14	296	ok	<EXTERNAL>::QString::chop
+0x13e20	303	ok	PowerManagerModule::getWakeupSrcCode
+0x13e2c	310	ok	<EXTERNAL>::QState::setInitialState
+0x13e38	317	ok	<EXTERNAL>::QThread::currentThreadId
+0x13e48	324	ok	PowerManagerModule::closeScreen
+0x13e54	331	ok	<EXTERNAL>::qt_message_output
+0x13e60	338	ok	QSharedPointer<spappframework::Module>::~QSharedPointer
+0x13e6c	347	ok	QSharedPointer<BlueToothModulePlugin>::~QSharedPointer
+0x13e78	355	ok	QSharedPointer<QStringList>::QSharedPointer
+0x13e84	364	ok	<EXTERNAL>::QTextStream::operator<<
+0x13ea0	371	ok	PowerManagerModulePlugin::~PowerManagerModulePlugin
+0x13eac	378	ok	PowerManagerModule::getVehicleOPCConfig
+0x13eb8	385	ok	PowerManagerModule::final
+0x13ec8	392	ok	PowerManagerModule::openScreen
+0x13ee4	399	ok	<EXTERNAL>::CfcpControl::stopCFCP
+0x13ef0	406	ok	<EXTERNAL>::__cxa_guard_acquire
+0x13f00	413	ok	<EXTERNAL>::operator.delete
+0x13f0c	420	ok	<EXTERNAL>::CfcpControl::setIntVehiclePropValue
+0x13f1c	427	ok	PowerManagerModule::doLTEWakeupTask
+0x13f38	434	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared
+0x13f48	441	ok	<EXTERNAL>::QTimer::stop
+0x13f54	448	ok	<EXTERNAL>::operator.new
+0x13f60	457	ok	<EXTERNAL>::QListData::dispose
+0x13f6c	464	ok	<EXTERNAL>::QString::endsWith
+0x13f78	471	ok	<EXTERNAL>::__cxa_begin_catch
+0x13f84	478	ok	QDebug::operator<<
+0x13f90	485	ok	QBasicAtomicOps<4>::ref<int>
+0x13fa0	494	ok	QBasicAtomicOps<4>::deref<int>
+0x13fac	503	ok	<EXTERNAL>::property_get
+0x13fbc	510	ok	PowerManagerModule::shutDown
+0x13fc8	517	ok	<EXTERNAL>::QObject::QObject
+0x13fd4	524	ok	PowerManagerModule::closeBT
+0x13fe0	531	ok	QDebug::operator<<
+0x13fec	538	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x13ff8	545	ok	<EXTERNAL>::QStateMachine::QStateMachine
+0x14004	552	ok	<EXTERNAL>::QTimer::start
+0x14010	559	ok	<EXTERNAL>::QObject::connect
+0x1401c	566	ok	PowerManagerModule::btModuleInit
+0x14028	573	ok	<EXTERNAL>::QState::addTransition
+0x14034	580	ok	<EXTERNAL>::__cxa_end_catch
+0x14040	587	ok	QSharedPointer<QStringList>::~QSharedPointer
+0x1404c	594	ok	PowerManagerModulePlugin::PowerManagerModulePlugin
+0x14058	601	ok	PowerManagerModule::connectSlots
+0x14064	608	ok	<EXTERNAL>::__cxa_guard_release
+0x14080	615	ok	<EXTERNAL>::strlen
+0x14090	624	ok	PowerManagerModule::batteryVoltageLevelUnnormal
+0x140a0	631	ok	PowerManagerModule::accOn_batteryVoltageLevelNormal
+0x140ac	638	ok	QSharedPointer<QStringList>::QSharedPointer
+0x140b8	646	ok	<EXTERNAL>::__dynamic_cast
+0x140c4	653	ok	<EXTERNAL>::QTextStream::operator<<
+0x140d0	660	ok	QWeakPointer<QObject>::~QWeakPointer
+0x140ec	667	ok	<EXTERNAL>::strcmp
+0x140f8	676	ok	<EXTERNAL>::PlatformControl::getInstance
+0x14104	683	ok	<EXTERNAL>::QStateMachine::start
+0x14120	690	ok	<EXTERNAL>::QObject::~QObject
+0x1412c	697	ok	<EXTERNAL>::WifiControl::disable
+0x14138	704	ok	<EXTERNAL>::__cxa_end_cleanup
+0x14144	711	ok	<EXTERNAL>::spappframework::ModuleProperty::ModuleProperty
+0x14150	718	ok	QString::~QString
+0x1415c	725	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x1416c	732	ok	PowerManagerModule::wakeupBoot
+0x14184	739	ok	<EXTERNAL>::__cxa_finalize
+0x14190	746	ok	<EXTERNAL>::BlueToothModule::btSetServiceDisable
+0x1419c	753	ok	PowerManagerModule::~PowerManagerModule
+0x141a8	760	ok	QtPrivate::RefCount::deref
+0x141b8	767	ok	PowerManagerModule::doWelcomeTask
+0x141c4	774	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x141d0	781	ok	<EXTERNAL>::spappframework::ModuleManager::self
+0x141dc	788	ok	entry
+0x14200	795	ok	FUN_00014200
+0x1422c	801	ok	FUN_0001422c
+0x14260	807	ok	_FINI_0
+0x142a0	818	ok	_INIT_0
+0x142a4	824	ok	spappframework::Module::getModuleObj
+0x142a8	830	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<PowerManagerModule,QtSharedPointer::NormalDeleter>::deleter
+0x142b4	844	ok	FUN_000142b4
+0x142d8	854	ok	QDebug::maybeSpace
+0x142ec	863	ok	QDebug::operator<<
+0x14300	871	ok	PowerManagerModulePlugin::getModuleObj
+0x14304	877	ok	QSharedPointer<QStringList>::QSharedPointer
+0x14338	900	ok	QBasicAtomicOps<4>::ref<int>
+0x14352	915	ok	QSharedPointer<QStringList>::QSharedPointer
+0x14370	932	ok	PowerManagerModulePlugin::getProperty
+0x14386	948	ok	QBasicAtomicOps<4>::deref<int>
+0x143a0	963	ok	QtPrivate::RefCount::deref
+0x143b4	978	ok	QString::~QString
+0x143ce	990	ok	QDebug::operator<<
+0x14414	1008	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter
+0x14456	1036	ok	FUN_00014456
+0x1447c	1053	ok	QSharedPointer<spappframework::ModuleManager>::~QSharedPointer
+0x1448c	1064	ok	QSharedPointer<spappframework::Module>::~QSharedPointer
+0x1449c	1075	ok	QSharedPointer<BlueToothModulePlugin>::~QSharedPointer
+0x144ac	1085	ok	PowerManagerModulePlugin::~PowerManagerModulePlugin
+0x144ec	1101	ok	PowerManagerModulePlugin::~PowerManagerModulePlugin
+0x14500	1110	ok	QSharedPointer<QStringList>::~QSharedPointer
+0x14510	1120	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter
+0x14538	1138	ok	QSharedPointer<BlueToothModule>::~QSharedPointer
+0x14548	1148	ok	QDebug::~QDebug
+0x145b8	1177	ok	PowerManagerModule::PowerManagerModule
+0x14ab8	1349	ok	PowerManagerModulePlugin::initial
+0x14b10	1378	ok	PowerManagerModule::~PowerManagerModule
+0x14bbc	1409	ok	PowerManagerModule::~PowerManagerModule
+0x14bd0	1417	ok	PowerManagerModule::closeScreen
+0x14c5c	1444	ok	PowerManagerModule::openScreen
+0x14ce8	1471	ok	PowerManagerModule::shutDown
+0x14d8c	1499	ok	PowerManagerModule::shutDownTask
+0x14da0	1507	ok	PowerManagerModule::processVehicleSignal
+0x15194	1655	ok	PowerManagerModule::btModuleInit
+0x15474	1796	ok	PowerManagerModule::openBT
+0x15540	1834	ok	PowerManagerModule::closeBT
+0x1560c	1872	ok	PowerManagerModule::openWiFi
+0x156c0	1904	ok	PowerManagerModule::closeWiFi
+0x15774	1936	ok	PowerManagerModule::doneChargingTask
+0x15814	1966	ok	PowerManagerModule::doneWelcomeTask
+0x158b4	1996	ok	PowerManagerModule::doneMEMSWakeupTask
+0x15954	2026	ok	PowerManagerModule::doneRTCWakeupTask
+0x159f4	2056	ok	PowerManagerModule::doneLTEWakeupTask
+0x15a94	2086	ok	PowerManagerModule::getVehicleOPCConfig
+0x15b98	2132	ok	PowerManagerModule::getWakeupSrcCode
+0x15efc	2261	ok	PowerManagerModule::defaultStateEnter
+0x16020	2331	ok	PowerManagerModule::defaultStateExit
+0x16098	2356	ok	PowerManagerModule::runOnStateEnter
+0x1611c	2383	ok	PowerManagerModule::runOnStateExit
+0x16194	2408	ok	PowerManagerModule::offStateEnter
+0x163d4	2504	ok	PowerManagerModule::offStateExit
+0x16450	2530	ok	PowerManagerModule::connectSlots
+0x16688	2600	ok	PowerManagerModule::initial
+0x1674c	2638	ok	PowerManagerModulePlugin::startup
+0x1675c	2681	ok	PowerManagerModule::disconnectSlots
+0x16818	2717	ok	PowerManagerModule::final
+0x168b0	2745	ok	PowerManagerModulePlugin::final
+0x168c0	2754	ok	PowerManagerModulePlugin::PowerManagerModulePlugin
+0x16a74	2827	ok	PowerManagerModulePlugin::metaObject
+0x16a9c	2839	ok	PowerManagerModule::metaObject
+0x16ac4	2851	ok	PowerManagerModule::normalBoot
+0x16ae4	2858	ok	PowerManagerModule::wakeupBoot
+0x16b04	2865	ok	PowerManagerModule::accOff
+0x16b24	2872	ok	PowerManagerModule::batteryVoltageLevelUnnormal
+0x16b44	2879	ok	PowerManagerModule::accOn_batteryVoltageLevelNormal
+0x16b64	2886	ok	PowerManagerModule::doLTEWakeupTask
+0x16b84	2893	ok	PowerManagerModule::dochargingTask
+0x16ba4	2900	ok	PowerManagerModule::doWelcomeTask
+0x16bc4	2907	ok	PowerManagerModule::doRTCWakeupTask
+0x16be4	2914	ok	PowerManagerModule::doMEMSWakeupTask
+0x16c04	2921	ok	FUN_00016c04
+0x16dfc	3456	ok	qt_plugin_query_metadata
+0x16e08	3462	ok	QWeakPointer<QObject>::~QWeakPointer
+0x16e22	3475	ok	QPointer<QObject>::~QPointer
+0x16e2e	3482	ok	QWeakPointer<QObject>::assign<QObject>
+0x16e84	3521	ok	qt_plugin_instance
+0x16f28	3549	ok	PowerManagerModulePlugin::qt_metacast
+0x16f64	3569	ok	PowerManagerModule::qt_metacast
+0x16f94	3588	ok	PowerManagerModulePlugin::qt_metacall
+0x16f98	3595	ok	PowerManagerModule::qt_metacall
+0x16fd4	3624	ok	_DT_FINI
+0x2a000		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x2a004		external	<EXTERNAL>::BlueToothModulePlugin::getBtModule
+0x2a008		external	<EXTERNAL>::WifiControl::getInstance
+0x2a00c		external	<EXTERNAL>::QMetaObject::activate
+0x2a010		external	<EXTERNAL>::__cxa_pure_virtual
+0x2a014		external	<EXTERNAL>::QObject::eventFilter
+0x2a018		external	<EXTERNAL>::WifiControl::enable
+0x2a01c		external	<EXTERNAL>::QObject::childEvent
+0x2a020		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x2a024		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared
+0x2a028		external	<EXTERNAL>::QObject::qt_metacall
+0x2a02c		external	<EXTERNAL>::CfcpControl::getInstance
+0x2a030		external	<EXTERNAL>::__gxx_personality_v0
+0x2a034		external	<EXTERNAL>::BlueToothModule::btSetServiceEnable
+0x2a038		external	<EXTERNAL>::QState::QState
+0x2a03c		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x2a040		external	<EXTERNAL>::QObject::disconnectNotify
+0x2a044		external	<EXTERNAL>::QObject::disconnect
+0x2a04c		external	<EXTERNAL>::QTextStream::operator<<
+0x2a050		external	<EXTERNAL>::QString::fromAscii_helper
+0x2a054		external	<EXTERNAL>::QMessageLogger::debug
+0x2a058		external	<EXTERNAL>::QObject::customEvent
+0x2a05c		external	<EXTERNAL>::operator.delete
+0x2a060		external	<EXTERNAL>::memset
+0x2a064		external	<EXTERNAL>::__aeabi_atexit
+0x2a068		external	<EXTERNAL>::QStateMachine::addState
+0x2a06c		external	<EXTERNAL>::QObject::timerEvent
+0x2a070		external	<EXTERNAL>::QArrayData::deallocate
+0x2a074		external	<EXTERNAL>::QTextStream::~QTextStream
+0x2a07c		external	<EXTERNAL>::CfcpControl::startCFCP
+0x2a080		external	<EXTERNAL>::DisplayControl::getInstance
+0x2a084		external	<EXTERNAL>::QTimer::QTimer
+0x2a088		external	<EXTERNAL>::std::terminate
+0x2a08c		external	<EXTERNAL>::QTextStream::operator<<
+0x2a094		external	<EXTERNAL>::QString::chop
+0x2a098		external	<EXTERNAL>::QState::setInitialState
+0x2a09c		external	<EXTERNAL>::QThread::currentThreadId
+0x2a0a0		external	<EXTERNAL>::qt_message_output
+0x2a0a4		external	<EXTERNAL>::QObject::metaObject
+0x2a0a8		external	<EXTERNAL>::QTextStream::operator<<
+0x2a0ac		external	<EXTERNAL>::CfcpControl::stopCFCP
+0x2a0b4		external	<EXTERNAL>::__cxa_guard_acquire
+0x2a0b8		external	<EXTERNAL>::operator.delete
+0x2a0bc		external	<EXTERNAL>::CfcpControl::setIntVehiclePropValue
+0x2a0c0		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared
+0x2a0c4		external	<EXTERNAL>::QTimer::stop
+0x2a0c8		external	<EXTERNAL>::operator.new
+0x2a0cc		external	<EXTERNAL>::QListData::dispose
+0x2a0d0		external	<EXTERNAL>::QString::endsWith
+0x2a0d4		external	<EXTERNAL>::__cxa_begin_catch
+0x2a0d8		external	<EXTERNAL>::property_get
+0x2a0e0		external	<EXTERNAL>::QObject::QObject
+0x2a0e4		external	<EXTERNAL>::QString::fromUtf8_helper
+0x2a0e8		external	<EXTERNAL>::QStateMachine::QStateMachine
+0x2a0ec		external	<EXTERNAL>::QTimer::start
+0x2a0f0		external	<EXTERNAL>::QObject::connect
+0x2a0f4		external	<EXTERNAL>::QState::addTransition
+0x2a0f8		external	<EXTERNAL>::__cxa_end_catch
+0x2a0fc		external	<EXTERNAL>::__cxa_guard_release
+0x2a100		external	<EXTERNAL>::QObject::qt_metacast
+0x2a104		external	<EXTERNAL>::strlen
+0x2a108		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x2a10c		external	<EXTERNAL>::__dynamic_cast
+0x2a110		external	<EXTERNAL>::QTextStream::operator<<
+0x2a114		external	<EXTERNAL>::strcmp
+0x2a118		external	<EXTERNAL>::PlatformControl::getInstance
+0x2a11c		external	<EXTERNAL>::QStateMachine::start
+0x2a120		external	<EXTERNAL>::QObject::~QObject
+0x2a124		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2a12c		external	<EXTERNAL>::WifiControl::disable
+0x2a130		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2a134		external	<EXTERNAL>::QObject::connectNotify
+0x2a138		external	<EXTERNAL>::__cxa_end_cleanup
+0x2a13c		external	<EXTERNAL>::spappframework::ModuleProperty::ModuleProperty
+0x2a140		external	<EXTERNAL>::QObject::event
+0x2a144		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x2a148		external	<EXTERNAL>::__gmon_start__
+0x2a14c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2a150		external	<EXTERNAL>::__cxa_finalize
+0x2a154		external	<EXTERNAL>::BlueToothModule::btSetServiceDisable
+0x2a158		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x2a15c		external	<EXTERNAL>::spappframework::ModuleManager::self

@@ -1,0 +1,178 @@
+address	line	status	symbol
+0x92a8	1	ok	_init
+0x92c8	10	ok	<EXTERNAL>::g_free
+0x92d4	17	ok	<EXTERNAL>::gst_pad_direction_get_type
+0x92e0	24	ok	<EXTERNAL>::g_regex_unref
+0x92ec	31	ok	<EXTERNAL>::g_regex_new
+0x92f8	38	ok	<EXTERNAL>::abort
+0x9304	45	ok	<EXTERNAL>::g_slist_free
+0x9310	52	ok	<EXTERNAL>::gst_buffer_flags_get_type
+0x931c	59	ok	<EXTERNAL>::g_hash_table_destroy
+0x9328	66	ok	<EXTERNAL>::__libc_start_main
+0x9334	73	ok	<EXTERNAL>::gst_structure_get_name
+0x9340	80	ok	<EXTERNAL>::g_ptr_array_new_with_free_func
+0x934c	87	ok	<EXTERNAL>::g_print
+0x9358	94	ok	<EXTERNAL>::g_option_context_free
+0x9364	101	ok	<EXTERNAL>::g_regex_match
+0x937c	108	ok	<EXTERNAL>::rewind
+0x9388	115	ok	<EXTERNAL>::fclose
+0x9394	124	ok	<EXTERNAL>::fgets
+0x93a0	133	ok	<EXTERNAL>::strchr
+0x93ac	142	ok	<EXTERNAL>::g_hash_table_insert
+0x93b8	149	ok	<EXTERNAL>::g_hash_table_find
+0x93c4	156	ok	<EXTERNAL>::memset
+0x93d0	165	ok	<EXTERNAL>::g_ptr_array_foreach
+0x93dc	172	ok	<EXTERNAL>::g_option_context_add_main_entries
+0x93e8	179	ok	<EXTERNAL>::bindtextdomain
+0x93f4	186	ok	<EXTERNAL>::gst_init_get_option_group
+0x9400	193	ok	<EXTERNAL>::gst_version_string
+0x940c	200	ok	<EXTERNAL>::gst_structure_free
+0x9418	207	ok	<EXTERNAL>::g_strv_length
+0x9424	214	ok	<EXTERNAL>::bind_textdomain_codeset
+0x9430	221	ok	<EXTERNAL>::g_ptr_array_free
+0x943c	228	ok	<EXTERNAL>::g_hash_table_size
+0x9448	235	ok	<EXTERNAL>::g_hash_table_new_full
+0x9454	242	ok	<EXTERNAL>::gst_debug_log
+0x9460	249	ok	<EXTERNAL>::g_hash_table_foreach
+0x946c	256	ok	<EXTERNAL>::g_option_context_parse
+0x9478	263	ok	<EXTERNAL>::g_slist_insert_sorted
+0x9484	270	ok	<EXTERNAL>::fopen64
+0x9490	279	ok	<EXTERNAL>::g_snprintf
+0x949c	286	ok	<EXTERNAL>::feof
+0x94a8	295	ok	<EXTERNAL>::g_option_context_add_group
+0x94b4	302	ok	<EXTERNAL>::printf
+0x94c0	311	ok	<EXTERNAL>::raise
+0x94cc	320	ok	<EXTERNAL>::gst_structure_from_string
+0x94d8	327	ok	<EXTERNAL>::g_strchomp
+0x94e4	334	ok	<EXTERNAL>::g_slist_foreach
+0x94f0	341	ok	<EXTERNAL>::g_get_prgname
+0x94fc	348	ok	<EXTERNAL>::fwrite
+0x9508	357	ok	<EXTERNAL>::g_match_info_fetch
+0x9514	364	ok	<EXTERNAL>::gst_structure_get
+0x9520	371	ok	<EXTERNAL>::g_hash_table_lookup
+0x952c	378	ok	<EXTERNAL>::g_ptr_array_set_size
+0x9538	385	ok	<EXTERNAL>::puts
+0x9544	394	ok	<EXTERNAL>::textdomain
+0x9550	401	ok	<EXTERNAL>::g_option_context_new
+0x955c	408	ok	<EXTERNAL>::g_strfreev
+0x9568	415	ok	<EXTERNAL>::g_str_has_suffix
+0x9574	422	ok	<EXTERNAL>::g_slist_find_custom
+0x9580	429	ok	<EXTERNAL>::g_hash_table_foreach_remove
+0x958c	436	ok	<EXTERNAL>::g_match_info_free
+0x9598	443	ok	<EXTERNAL>::g_slice_free1
+0x95a4	450	ok	<EXTERNAL>::g_set_prgname
+0x95b0	457	ok	<EXTERNAL>::strcmp
+0x95bc	466	ok	<EXTERNAL>::exit
+0x95c8	473	ok	<EXTERNAL>::g_slice_alloc0
+0x95d8	480	ok	entry
+0x9614	488	ok	FUN_00009614
+0x9638	495	ok	FUN_00009638
+0x96b0	501	ok	_FINI_0
+0x96d8	512	ok	_INIT_0
+0x9710	518	ok	FUN_00009710
+0x9798	537	ok	FUN_00009798
+0x97bc	544	ok	FUN_000097bc
+0x9828	558	ok	FUN_00009828
+0x9894	572	ok	FUN_00009894
+0x98b8	579	ok	FUN_000098b8
+0x9934	593	ok	FUN_00009934
+0x9b50	635	ok	FUN_00009b50
+0x9ce4	665	ok	FUN_00009ce4
+0x9d08	672	ok	FUN_00009d08
+0x9ff0	742	ok	FUN_00009ff0
+0xa0d4	767	ok	FUN_0000a0d4
+0xa414	847	ok	FUN_0000a414
+0xa5e0	895	ok	FUN_0000a5e0
+0xa710	931	ok	FUN_0000a710
+0xa844	967	ok	FUN_0000a844
+0xa928	998	ok	FUN_0000a928
+0xaa18	1020	ok	FUN_0000aa18
+0xad70	1097	ok	FUN_0000ad70
+0xafc0	1155	ok	FUN_0000afc0
+0xb2d0	1232	ok	FUN_0000b2d0
+0xb4d8	1293	ok	FUN_0000b4d8
+0xb564	1303	ok	FUN_0000b564
+0xb5c0	1315	ok	FUN_0000b5c0
+0xb668	1327	ok	FUN_0000b668
+0xb6cc	1339	ok	FUN_0000b6cc
+0xb870	1372	ok	FUN_0000b870
+0xb938	1393	ok	FUN_0000b938
+0xbe5c	1499	ok	FUN_0000be5c
+0xc408	1642	ok	FUN_0000c408
+0xc628	1722	ok	FUN_0000c628
+0xc814	1919	ok	FUN_0000c814
+0xcb8c	1930	ok	FUN_0000cb8c
+0xcbec	2053	ok	FUN_0000cbec
+0xcc38	2064	ok	FUN_0000cc38
+0xcc78	2078	ok	FUN_0000cc78
+0xccb4	2092	ok	FUN_0000ccb4
+0xd160	2327	ok	FUN_0000d160
+0xd5b0	2538	ok	FUN_0000d5b0
+0xd618	2555	ok	_fini
+0x17000		external	<EXTERNAL>::g_free
+0x17004		external	<EXTERNAL>::gst_pad_direction_get_type
+0x17008		external	<EXTERNAL>::g_regex_unref
+0x1700c		external	<EXTERNAL>::g_regex_new
+0x17010		external	<EXTERNAL>::abort
+0x17014		external	<EXTERNAL>::g_slist_free
+0x17018		external	<EXTERNAL>::gst_buffer_flags_get_type
+0x1701c		external	<EXTERNAL>::g_hash_table_destroy
+0x17020		external	<EXTERNAL>::__libc_start_main
+0x17024		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x17028		external	<EXTERNAL>::gst_structure_get_name
+0x1702c		external	<EXTERNAL>::g_ptr_array_new_with_free_func
+0x17030		external	<EXTERNAL>::g_print
+0x17034		external	<EXTERNAL>::g_option_context_free
+0x17038		external	<EXTERNAL>::g_regex_match
+0x1703c		external	<EXTERNAL>::__gmon_start__
+0x17044		external	<EXTERNAL>::rewind
+0x17048		external	<EXTERNAL>::fclose
+0x1704c		external	<EXTERNAL>::fgets
+0x17050		external	<EXTERNAL>::strchr
+0x17054		external	<EXTERNAL>::g_hash_table_insert
+0x17058		external	<EXTERNAL>::g_hash_table_find
+0x1705c		external	<EXTERNAL>::memset
+0x17060		external	<EXTERNAL>::g_ptr_array_foreach
+0x17064		external	<EXTERNAL>::g_option_context_add_main_entries
+0x17068		external	<EXTERNAL>::bindtextdomain
+0x1706c		external	<EXTERNAL>::gst_init_get_option_group
+0x17070		external	<EXTERNAL>::gst_version_string
+0x17074		external	<EXTERNAL>::gst_structure_free
+0x1707c		external	<EXTERNAL>::g_strv_length
+0x17080		external	<EXTERNAL>::bind_textdomain_codeset
+0x17088		external	<EXTERNAL>::g_ptr_array_free
+0x1708c		external	<EXTERNAL>::g_hash_table_size
+0x17090		external	<EXTERNAL>::g_hash_table_new_full
+0x17094		external	<EXTERNAL>::gst_debug_log
+0x17098		external	<EXTERNAL>::g_hash_table_foreach
+0x1709c		external	<EXTERNAL>::g_option_context_parse
+0x170a0		external	<EXTERNAL>::g_slist_insert_sorted
+0x170a4		external	<EXTERNAL>::fopen64
+0x170a8		external	<EXTERNAL>::g_snprintf
+0x170ac		external	<EXTERNAL>::feof
+0x170b0		external	<EXTERNAL>::g_option_context_add_group
+0x170b4		external	<EXTERNAL>::printf
+0x170b8		external	<EXTERNAL>::raise
+0x170bc		external	<EXTERNAL>::gst_structure_from_string
+0x170c0		external	<EXTERNAL>::g_strchomp
+0x170c4		external	<EXTERNAL>::g_slist_foreach
+0x170c8		external	<EXTERNAL>::g_get_prgname
+0x170cc		external	<EXTERNAL>::fwrite
+0x170d0		external	<EXTERNAL>::g_match_info_fetch
+0x170d4		external	<EXTERNAL>::gst_structure_get
+0x170d8		external	<EXTERNAL>::g_hash_table_lookup
+0x170dc		external	<EXTERNAL>::g_ptr_array_set_size
+0x170e0		external	<EXTERNAL>::puts
+0x170e4		external	<EXTERNAL>::textdomain
+0x170e8		external	<EXTERNAL>::g_option_context_new
+0x170ec		external	<EXTERNAL>::g_strfreev
+0x170f0		external	<EXTERNAL>::g_str_has_suffix
+0x170f4		external	<EXTERNAL>::g_slist_find_custom
+0x170f8		external	<EXTERNAL>::g_hash_table_foreach_remove
+0x170fc		external	<EXTERNAL>::g_match_info_free
+0x17100		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x17104		external	<EXTERNAL>::g_slice_free1
+0x17108		external	<EXTERNAL>::g_set_prgname
+0x1710c		external	<EXTERNAL>::strcmp
+0x17110		external	<EXTERNAL>::exit
+0x17114		external	<EXTERNAL>::g_slice_alloc0

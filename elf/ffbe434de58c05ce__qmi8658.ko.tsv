@@ -1,0 +1,81 @@
+address	line	status	symbol
+0x10024	1	ok	qmi8658_read_reg
+0x1007c	22	ok	FUN_0001007c
+0x100bc	36	ok	qmi8658_read_accel_xyz
+0x10160	62	ok	qmi8658_read_gyro_xyz
+0x10228	90	ok	show_sensordata_value
+0x10270	101	ok	show_chipinfo_value
+0x10288	110	ok	qmi8658_acc_calibrate
+0x103d4	180	ok	qmi8658_enable_sensors
+0x10510	242	ok	qmi8658_set_layout
+0x105fc	287	ok	qmi8658_release
+0x1061a	295	ok	qmi8658_unlocked_ioctl
+0x106cc	327	ok	qmi8658_write_reg
+0x10702	338	ok	FUN_00010702
+0x107bc	376	ok	qmi8658_setreg
+0x10854	402	ok	qmi8658_getreg
+0x1089c	414	ok	qmi8658_delay_show
+0x108d0	422	ok	qmi8658_enable_show
+0x10904	430	ok	show_layout_value
+0x10938	438	ok	FUN_00010938
+0x109c0	481	ok	qmi8658_delay_store
+0x10a34	510	ok	qmi8658_gyro_delay_set
+0x10a40	517	ok	qmi8658_acc_delay_set
+0x10a4c	524	ok	show_dumpallreg_value
+0x10af8	554	ok	qmi8658_acc_write_cal_params
+0x10b64	581	ok	qmi8658_open
+0x10bbc	598	ok	FUN_00010bbc
+0x10c00	615	ok	acc_work_func
+0x10d0c	660	ok	gyro_work_func
+0x10e18	705	ok	qmi8658_i2c_remove
+0x10e6c	720	ok	FUN_00010e6c
+0x10f1e	769	ok	FUN_00010f1e
+0x10f9e	799	ok	FUN_00010f9e
+0x11074	848	ok	qmi8658_enable_store
+0x110dc	875	ok	qmi8658_gyro_enable_set
+0x110e6	882	ok	qmi8658_acc_enable_set
+0x110f0	889	ok	store_layout_value
+0x11154	911	ok	qmi8658_initialize
+0x111ac	930	ok	show_init_imu_value
+0x11218	949	ok	qmi8658_i2c_probe
+0x116d4	1117	ok	init_module
+0x11750	1143	ok	cleanup_module
+0x14000		external	<EXTERNAL>::input_allocate_device
+0x14004		external	<EXTERNAL>::misc_deregister
+0x14008		external	<EXTERNAL>::i2c_new_device
+0x1400c		external	<EXTERNAL>::i2c_get_adapter
+0x14010		external	<EXTERNAL>::__msecs_to_jiffies
+0x14014		external	<EXTERNAL>::snprintf
+0x1401c		external	<EXTERNAL>::scnprintf
+0x14020		external	<EXTERNAL>::input_unregister_device
+0x14024		external	<EXTERNAL>::memcpy
+0x14028		external	<EXTERNAL>::kfree
+0x1402c		external	<EXTERNAL>::input_free_device
+0x14030		external	<EXTERNAL>::input_register_device
+0x14034		external	<EXTERNAL>::queue_delayed_work_on
+0x14038		external	<EXTERNAL>::kmem_cache_alloc
+0x1403c		external	<EXTERNAL>::i2c_register_driver
+0x14040		external	<EXTERNAL>::__aeabi_idiv
+0x14048		external	<EXTERNAL>::mutex_lock
+0x1404c		external	<EXTERNAL>::input_set_capability
+0x14050		external	<EXTERNAL>::sysfs_create_group
+0x14054		external	<EXTERNAL>::sscanf
+0x14058		external	<EXTERNAL>::printk
+0x1405c		external	<EXTERNAL>::__mutex_init
+0x14060		external	<EXTERNAL>::__memzero
+0x14064		external	<EXTERNAL>::misc_register
+0x14068		external	<EXTERNAL>::input_event
+0x1406c		external	<EXTERNAL>::input_set_abs_params
+0x14070		external	<EXTERNAL>::sensors_classdev_register
+0x14074		external	<EXTERNAL>::nonseekable_open
+0x14078		external	<EXTERNAL>::sysfs_remove_group
+0x1407c		external	<EXTERNAL>::sprintf
+0x14080		external	<EXTERNAL>::mutex_unlock
+0x14084		external	<EXTERNAL>::cancel_delayed_work_sync
+0x14088		external	<EXTERNAL>::init_timer_key
+0x1408c		external	<EXTERNAL>::sensors_classdev_unregister
+0x14094		external	<EXTERNAL>::i2c_smbus_write_byte_data
+0x14098		external	<EXTERNAL>::i2c_smbus_read_i2c_block_data
+0x1409c		external	<EXTERNAL>::i2c_del_driver
+0x140a4		external	<EXTERNAL>::i2c_smbus_read_byte_data
+0x140a8		external	<EXTERNAL>::msleep

@@ -1,0 +1,848 @@
+address	line	status	symbol
+0x15308	1	ok	_DT_INIT
+0x15328	8	ok	blkid_probe_get_wholedisk_devno
+0x15338	15	ok	<EXTERNAL>::fdopen
+0x15344	24	ok	blkid_probe_get_partitions
+0x15354	31	ok	<EXTERNAL>::calloc
+0x15360	40	ok	<EXTERNAL>::strstr
+0x1536c	49	ok	<EXTERNAL>::getpwuid_r
+0x1537c	58	ok	<EXTERNAL>::raise
+0x15388	67	ok	<EXTERNAL>::vasprintf
+0x15394	76	ok	<EXTERNAL>::gmtime_r
+0x153a0	85	ok	<EXTERNAL>::fsync
+0x153ac	94	ok	blkid_partition_is_logical
+0x153b8	101	ok	<EXTERNAL>::wctomb
+0x153c4	110	ok	<EXTERNAL>::strcmp
+0x153d0	119	ok	<EXTERNAL>::__cxa_finalize
+0x153dc	126	ok	<EXTERNAL>::getlogin
+0x153e8	135	ok	<EXTERNAL>::rewinddir
+0x153f4	142	ok	<EXTERNAL>::strtol
+0x15400	151	ok	blkid_probe_all_new
+0x1540c	158	ok	<EXTERNAL>::srandom
+0x15418	165	ok	<EXTERNAL>::getpwuid
+0x15424	174	ok	<EXTERNAL>::setsockopt
+0x15430	183	ok	<EXTERNAL>::strcspn
+0x1543c	192	ok	<EXTERNAL>::posix_fadvise64
+0x15448	201	ok	blkid_probe_get_devno
+0x15454	208	ok	<EXTERNAL>::__isoc99_fscanf
+0x15470	215	ok	<EXTERNAL>::read
+0x1547c	224	ok	<EXTERNAL>::mktime
+0x15488	233	ok	<EXTERNAL>::fflush
+0x15494	242	ok	<EXTERNAL>::wcwidth
+0x154a0	251	ok	<EXTERNAL>::getuid
+0x154ac	260	ok	<EXTERNAL>::memmove
+0x154b8	269	ok	blkid_probe_get_fd
+0x154c4	276	ok	blkid_probe_reset_buffers
+0x154d4	283	ok	<EXTERNAL>::free
+0x154e0	290	ok	blkid_partition_get_start
+0x154ec	297	ok	blkid_get_dev
+0x154f8	304	ok	<EXTERNAL>::fgets
+0x15504	313	ok	blkid_partlist_devno_to_partition
+0x15510	320	ok	<EXTERNAL>::nanosleep
+0x1551c	329	ok	<EXTERNAL>::faccessat
+0x15528	338	ok	blkid_tag_iterate_begin
+0x15534	345	ok	<EXTERNAL>::ferror
+0x15544	354	ok	<EXTERNAL>::strndup
+0x15550	363	ok	blkid_new_probe_from_filename
+0x1555c	370	ok	blkid_probe_set_superblocks_flags
+0x15560	377	ok	blkid_probe_set_superblocks_flags
+0x15570	384	ok	<EXTERNAL>::memcpy
+0x1557c	393	ok	<EXTERNAL>::execvp
+0x15588	402	ok	blkid_probe_set_device
+0x15594	409	ok	<EXTERNAL>::__strtoull_internal
+0x155a0	416	ok	<EXTERNAL>::time
+0x155ac	425	ok	<EXTERNAL>::memcmp
+0x155b8	434	ok	<EXTERNAL>::select
+0x155dc	443	ok	<EXTERNAL>::uname
+0x155ec	452	ok	<EXTERNAL>::dcgettext
+0x155f8	459	ok	<EXTERNAL>::__isoc99_vfscanf
+0x15604	466	ok	blkid_new_probe
+0x15610	473	ok	blkid_partition_get_table
+0x15620	480	ok	<EXTERNAL>::strdup
+0x1562c	489	ok	blkid_tag_next
+0x15638	496	ok	<EXTERNAL>::unlink
+0x15644	505	ok	<EXTERNAL>::dup2
+0x15650	514	ok	<EXTERNAL>::realloc
+0x1565c	523	ok	<EXTERNAL>::strptime
+0x15668	532	ok	<EXTERNAL>::dup
+0x15674	541	ok	blkid_probe_is_wholedisk
+0x15680	548	ok	<EXTERNAL>::localtime_r
+0x1568c	557	ok	blkid_devno_to_devname
+0x15698	564	ok	<EXTERNAL>::strcasecmp
+0x156a4	573	ok	<EXTERNAL>::err
+0x156b0	580	ok	<EXTERNAL>::geteuid
+0x156bc	589	ok	<EXTERNAL>::__fxstatat64
+0x156c8	598	ok	blkid_partition_get_uuid
+0x156d4	605	ok	<EXTERNAL>::iswprint
+0x156e0	614	ok	blkid_partition_get_flags
+0x156ec	621	ok	<EXTERNAL>::poll
+0x156f8	630	ok	blkid_tag_iterate_end
+0x15704	637	ok	<EXTERNAL>::__fxstat64
+0x15720	646	ok	<EXTERNAL>::getegid
+0x1572c	655	ok	<EXTERNAL>::sigaction
+0x15748	664	ok	<EXTERNAL>::fwrite
+0x15754	673	ok	<EXTERNAL>::ioctl
+0x15760	682	ok	blkid_do_safeprobe
+0x1576c	689	ok	<EXTERNAL>::lseek64
+0x15778	698	ok	<EXTERNAL>::strtoll
+0x15784	707	ok	blkid_probe_get_size
+0x15790	714	ok	<EXTERNAL>::waitpid
+0x1579c	723	ok	<EXTERNAL>::__ctype_get_mb_cur_max
+0x157a8	732	ok	<EXTERNAL>::hasmntopt
+0x157c0	739	ok	<EXTERNAL>::gettimeofday
+0x157cc	748	ok	<EXTERNAL>::__fpending
+0x157d8	755	ok	<EXTERNAL>::mbrtowc
+0x157e4	764	ok	<EXTERNAL>::wcstombs
+0x157f0	773	ok	<EXTERNAL>::strtok_r
+0x157fc	782	ok	blkid_probe_set_partitions_flags
+0x15808	789	ok	<EXTERNAL>::getmntent
+0x15814	796	ok	<EXTERNAL>::opendir
+0x15820	805	ok	<EXTERNAL>::open64
+0x1582c	814	ok	<EXTERNAL>::getenv
+0x15848	823	ok	<EXTERNAL>::setgid
+0x15854	832	ok	<EXTERNAL>::malloc
+0x15860	841	ok	blkid_partition_get_name
+0x1587c	848	ok	<EXTERNAL>::strerror
+0x15888	857	ok	<EXTERNAL>::strftime
+0x158a4	866	ok	<EXTERNAL>::strsep
+0x158c0	875	ok	blkid_partlist_numof_partitions
+0x158cc	882	ok	<EXTERNAL>::__ctype_tolower_loc
+0x158e4	891	ok	blkid_init_debug
+0x158f0	898	ok	<EXTERNAL>::mempcpy
+0x158fc	907	ok	<EXTERNAL>::rename
+0x15908	916	ok	<EXTERNAL>::__ctype_b_loc
+0x15914	925	ok	<EXTERNAL>::getcwd
+0x15920	934	ok	<EXTERNAL>::getpid
+0x1592c	943	ok	<EXTERNAL>::exit
+0x15938	950	ok	<EXTERNAL>::syscall
+0x15944	959	ok	blkid_reset_probe
+0x15950	966	ok	<EXTERNAL>::feof
+0x1595c	975	ok	<EXTERNAL>::flock
+0x15968	982	ok	blkid_put_cache
+0x15974	989	ok	<EXTERNAL>::strtoul
+0x15980	998	ok	<EXTERNAL>::ttyname
+0x15990	1007	ok	<EXTERNAL>::strlen
+0x1599c	1016	ok	<EXTERNAL>::__libc_current_sigrtmax
+0x159a8	1025	ok	<EXTERNAL>::strchr
+0x159b4	1034	ok	<EXTERNAL>::setenv
+0x159c0	1043	ok	<EXTERNAL>::openat64
+0x159cc	1052	ok	blkid_probe_get_value
+0x159d8	1059	ok	blkid_partition_is_extended
+0x159e4	1066	ok	<EXTERNAL>::warnx
+0x159f0	1073	ok	<EXTERNAL>::getpwnam_r
+0x159fc	1082	ok	<EXTERNAL>::fprintf
+0x15a08	1091	ok	<EXTERNAL>::execv
+0x15a14	1100	ok	<EXTERNAL>::getgrnam_r
+0x15a20	1109	ok	<EXTERNAL>::__errno_location
+0x15a2c	1118	ok	<EXTERNAL>::strncasecmp
+0x15a38	1127	ok	<EXTERNAL>::snprintf
+0x15a54	1136	ok	<EXTERNAL>::__isoc99_sscanf
+0x15a60	1143	ok	<EXTERNAL>::mkdir
+0x15a6c	1152	ok	<EXTERNAL>::getgid
+0x15a78	1161	ok	blkid_get_devname
+0x15a84	1168	ok	<EXTERNAL>::__sched_cpufree
+0x15a88	1175	ok	<EXTERNAL>::__sched_cpufree
+0x15a98	1182	ok	<EXTERNAL>::memset
+0x15aa4	1191	ok	<EXTERNAL>::strncpy
+0x15ab0	1200	ok	blkid_encode_string
+0x15abc	1207	ok	<EXTERNAL>::__xpg_basename
+0x15ac8	1216	ok	blkid_probe_enable_superblocks
+0x15ad4	1223	ok	<EXTERNAL>::strtoull
+0x15ae0	1232	ok	<EXTERNAL>::fgetc
+0x15aec	1241	ok	<EXTERNAL>::prctl
+0x15af8	1250	ok	blkid_get_library_version
+0x15b04	1257	ok	<EXTERNAL>::strtod
+0x15b10	1266	ok	<EXTERNAL>::link
+0x15b1c	1275	ok	<EXTERNAL>::write
+0x15b28	1284	ok	blkid_find_dev_with_tag
+0x15b34	1291	ok	<EXTERNAL>::__sched_cpualloc
+0x15b40	1300	ok	blkid_probe_lookup_value
+0x15b4c	1307	ok	blkid_parse_tag_string
+0x15b58	1314	ok	<EXTERNAL>::asprintf
+0x15b64	1323	ok	blkid_partition_get_type
+0x15b70	1330	ok	<EXTERNAL>::access
+0x15b7c	1339	ok	<EXTERNAL>::fclose
+0x15b88	1348	ok	blkid_devno_to_wholedisk
+0x15b94	1355	ok	<EXTERNAL>::strnlen
+0x15ba0	1364	ok	<EXTERNAL>::pipe
+0x15bac	1373	ok	<EXTERNAL>::endmntent
+0x15bc4	1380	ok	<EXTERNAL>::fcntl64
+0x15bd0	1387	ok	blkid_probe_filter_superblocks_usage
+0x15bd4	1394	ok	blkid_probe_filter_superblocks_usage
+0x15be0	1401	ok	blkid_probe_hide_range
+0x15bec	1408	ok	<EXTERNAL>::sigemptyset
+0x15bf8	1417	ok	blkid_get_cache
+0x15c04	1424	ok	<EXTERNAL>::fork
+0x15c10	1433	ok	<EXTERNAL>::errx
+0x15c1c	1440	ok	<EXTERNAL>::wcswidth
+0x15c28	1449	ok	<EXTERNAL>::execl
+0x15c34	1458	ok	<EXTERNAL>::strrchr
+0x15c40	1467	ok	blkid_partlist_get_partition
+0x15c4c	1474	ok	<EXTERNAL>::vfprintf
+0x15c58	1483	ok	<EXTERNAL>::warn
+0x15c64	1490	ok	blkid_probe_reset_superblocks_filter
+0x15c70	1497	ok	<EXTERNAL>::fputc
+0x15c7c	1506	ok	<EXTERNAL>::setuid
+0x15c88	1515	ok	<EXTERNAL>::localeconv
+0x15c94	1524	ok	<EXTERNAL>::mbstowcs
+0x15ca0	1533	ok	<EXTERNAL>::sprintf
+0x15cac	1542	ok	<EXTERNAL>::readdir64
+0x15cb8	1551	ok	<EXTERNAL>::fdopendir
+0x15cc4	1560	ok	blkid_probe_numof_values
+0x15cd0	1567	ok	blkid_probe_all
+0x15cdc	1574	ok	blkid_probe_get_sectorsize
+0x15ce8	1581	ok	<EXTERNAL>::dirfd
+0x15cf4	1590	ok	blkid_evaluate_tag
+0x15d00	1597	ok	<EXTERNAL>::vsnprintf
+0x15d0c	1606	ok	<EXTERNAL>::getppid
+0x15d24	1615	ok	<EXTERNAL>::fopen64
+0x15d30	1624	ok	<EXTERNAL>::qsort
+0x15d3c	1631	ok	blkid_dev_has_tag
+0x15d48	1638	ok	blkid_probe_step_back
+0x15d54	1645	ok	blkid_partition_get_partno
+0x15d60	1652	ok	<EXTERNAL>::socket
+0x15d6c	1661	ok	<EXTERNAL>::setmntent
+0x15d78	1668	ok	blkid_free_probe
+0x15d84	1675	ok	<EXTERNAL>::__tls_get_addr
+0x15d90	1682	ok	<EXTERNAL>::getrandom
+0x15d9c	1689	ok	blkid_partition_get_size
+0x15da8	1696	ok	<EXTERNAL>::random
+0x15db4	1705	ok	blkid_partition_get_type_string
+0x15dc0	1712	ok	<EXTERNAL>::__libc_current_sigrtmin
+0x15dcc	1721	ok	<EXTERNAL>::umask
+0x15dd8	1730	ok	blkid_probe_enable_partitions
+0x15de4	1737	ok	blkid_parttable_get_type
+0x15df0	1744	ok	<EXTERNAL>::__xstat64
+0x15dfc	1753	ok	<EXTERNAL>::isatty
+0x15e08	1762	ok	<EXTERNAL>::fputs
+0x15e14	1771	ok	<EXTERNAL>::strncmp
+0x15e20	1780	ok	<EXTERNAL>::abort
+0x15e2c	1787	ok	<EXTERNAL>::realpath
+0x15e38	1796	ok	<EXTERNAL>::close
+0x15e44	1805	ok	<EXTERNAL>::connect
+0x15e50	1814	ok	<EXTERNAL>::closedir
+0x15e5c	1823	ok	<EXTERNAL>::getgrgid
+0x15e68	1832	ok	<EXTERNAL>::strspn
+0x15e74	1841	ok	blkid_verify
+0x15e80	1848	ok	<EXTERNAL>::__assert_fail
+0x15e8c	1855	ok	<EXTERNAL>::fchmod
+0x15e98	1864	ok	entry
+0x15ebc	1871	ok	FUN_00015ebc
+0x15ee8	1877	ok	FUN_00015ee8
+0x15f1c	1883	ok	_FINI_0
+0x15f5c	1894	ok	_INIT_0
+0x15f60	1900	ok	FUN_00015f60
+0x15f98	1915	ok	blkid_init_debug
+0x161c4	2038	ok	FUN_000161c4
+0x16220	2054	ok	FUN_00016220
+0x1625c	2069	ok	FUN_0001625c
+0x162dc	2110	ok	blkid_get_cache
+0x163a8	2159	ok	blkid_put_cache
+0x16540	2221	ok	blkid_gc_cache
+0x16648	2266	ok	FUN_00016648
+0x16680	2281	ok	FUN_00016680
+0x16910	2399	ok	FUN_00016910
+0x16ab0	2466	ok	FUN_00016ab0
+0x16ac8	2477	ok	FUN_00016ac8
+0x16b24	2493	ok	FUN_00016b24
+0x16b9c	2516	ok	FUN_00016b9c
+0x16c34	2548	ok	blkid_dev_devname
+0x16c44	2560	ok	FUN_00016c44
+0x16d0c	2593	ok	blkid_dev_iterate_begin
+0x16d40	2617	ok	blkid_dev_set_search
+0x16de4	2655	ok	blkid_dev_next
+0x16e38	2678	ok	blkid_dev_iterate_end
+0x16e68	2693	ok	FUN_00016e68
+0x16ea0	2708	ok	blkid_get_dev
+0x17114	2877	ok	FUN_00017114
+0x17420	3034	ok	FUN_00017420
+0x17ecc	3381	ok	blkid_probe_all
+0x17fa8	3417	ok	blkid_probe_all_new
+0x18060	3441	ok	blkid_probe_all_removable
+0x18200	3509	ok	FUN_00018200
+0x18238	3524	ok	FUN_00018238
+0x1825c	3541	ok	FUN_0001825c
+0x182cc	3586	ok	FUN_000182cc
+0x18308	3615	ok	FUN_00018308
+0x184ac	3677	ok	blkid_devno_to_devname
+0x18684	3746	ok	blkid_devno_to_wholedisk
+0x18688	3770	ok	FUN_00018688
+0x187fc	3827	ok	FUN_000187fc
+0x18920	3929	ok	FUN_00018920
+0x18964	3959	ok	blkid_encode_string
+0x18a28	4023	ok	blkid_safe_string
+0x18b78	4131	ok	FUN_00018b78
+0x18bb0	4146	ok	FUN_00018bb0
+0x18e44	4248	ok	blkid_send_uevent
+0x19070	4324	ok	blkid_evaluate_tag
+0x192f0	4459	ok	blkid_evaluate_spec
+0x19348	4491	ok	blkid_get_dev_size
+0x19368	4504	ok	FUN_00019368
+0x193a0	4519	ok	blkid_new_probe
+0x19458	4552	ok	FUN_00019458
+0x194f8	4602	ok	FUN_000194f8
+0x19580	4630	ok	FUN_00019580
+0x19604	4660	ok	FUN_00019604
+0x196ac	4701	ok	FUN_000196ac
+0x19838	4738	ok	FUN_00019838
+0x198e0	4744	ok	FUN_000198e0
+0x19adc	4772	ok	blkid_probe_reset_buffers
+0x19c78	4831	ok	blkid_free_probe
+0x19d34	4867	ok	blkid_probe_hide_range
+0x19e50	4930	ok	FUN_00019e50
+0x19e58	4936	ok	FUN_00019e58
+0x19e60	4942	ok	FUN_00019e60
+0x1a240	5150	ok	FUN_0001a240
+0x1a304	5183	ok	FUN_0001a304
+0x1a444	5243	ok	blkid_probe_step_back
+0x1a554	5295	ok	FUN_0001a554
+0x1a574	5302	ok	FUN_0001a574
+0x1a60c	5332	ok	FUN_0001a60c
+0x1a634	5347	ok	FUN_0001a634
+0x1a654	5361	ok	FUN_0001a654
+0x1a690	5387	ok	FUN_0001a690
+0x1a6ac	5394	ok	FUN_0001a6ac
+0x1a764	5429	ok	FUN_0001a764
+0x1a84c	5472	ok	blkid_probe_get_devno
+0x1a854	5478	ok	blkid_probe_get_wholedisk_devno
+0x1a8a4	5508	ok	blkid_probe_is_wholedisk
+0x1a8e0	5521	ok	blkid_probe_get_size
+0x1a8e8	5527	ok	blkid_probe_get_offset
+0x1a8f0	5533	ok	blkid_probe_get_fd
+0x1a8f4	5539	ok	blkid_probe_get_sectorsize
+0x1a924	5556	ok	blkid_probe_set_sectorsize
+0x1a92c	5563	ok	blkid_probe_get_sectors
+0x1a93c	5570	ok	blkid_probe_numof_values
+0x1a954	5590	ok	FUN_0001a954
+0x1a980	5618	ok	blkid_probe_get_value
+0x1aa0c	5655	ok	FUN_0001aa0c
+0x1aaa8	5681	ok	blkid_probe_lookup_value
+0x1aad0	5702	ok	blkid_do_wipe
+0x1ad18	5818	ok	blkid_probe_has_value
+0x1ad2c	5828	ok	FUN_0001ad2c
+0x1ad84	5839	ok	FUN_0001ad84
+0x1ada4	5856	ok	FUN_0001ada4
+0x1ae28	5879	ok	FUN_0001ae28
+0x1af2c	5921	ok	blkid_reset_probe
+0x1af5c	5933	ok	blkid_probe_set_device
+0x1b56c	6183	ok	blkid_new_probe_from_filename
+0x1b5c0	6206	ok	FUN_0001b5c0
+0x1b688	6252	ok	blkid_do_probe
+0x1b844	6323	ok	blkid_do_safeprobe
+0x1ba70	6422	ok	blkid_do_fullprobe
+0x1bc9c	6521	ok	FUN_0001bc9c
+0x1bce8	6553	ok	FUN_0001bce8
+0x1bd74	6577	ok	FUN_0001bd74
+0x1bd98	6597	ok	FUN_0001bd98
+0x1bdd0	6621	ok	FUN_0001bdd0
+0x1be10	6654	ok	FUN_0001be10
+0x1be48	6669	ok	FUN_0001be48
+0x1c604	6975	ok	FUN_0001c604
+0x1c63c	6990	ok	blkid_get_tag_value
+0x1c70c	7038	ok	blkid_get_devname
+0x1c860	7112	ok	FUN_0001c860
+0x1c898	7127	ok	FUN_0001c898
+0x1cf6c	7371	ok	FUN_0001cf6c
+0x1cfc8	7387	ok	FUN_0001cfc8
+0x1d000	7402	ok	FUN_0001d000
+0x1d098	7435	ok	FUN_0001d098
+0x1d110	7458	ok	FUN_0001d110
+0x1d1a0	7491	ok	FUN_0001d1a0
+0x1d1cc	7509	ok	blkid_dev_has_tag
+0x1d1f0	7527	ok	FUN_0001d1f0
+0x1d484	7667	ok	blkid_parse_tag_string
+0x1d5bc	7729	ok	blkid_tag_iterate_begin
+0x1d5ec	7751	ok	blkid_tag_next
+0x1d640	7776	ok	blkid_tag_iterate_end
+0x1d658	7786	ok	blkid_find_dev_with_tag
+0x1d788	7857	ok	FUN_0001d788
+0x1d7c0	7872	ok	blkid_verify
+0x1dc28	8058	ok	blkid_parse_version_string
+0x1dc60	8086	ok	blkid_get_library_version
+0x1dc78	8117	ok	FUN_0001dc78
+0x1dcb8	8136	ok	FUN_0001dcb8
+0x1dd08	8163	ok	FUN_0001dd08
+0x1dd70	8197	ok	FUN_0001dd70
+0x1f75c	8359	ok	FUN_0001f75c
+0x1f794	8374	ok	FUN_0001f794
+0x1f7e8	8398	ok	FUN_0001f7e8
+0x1f884	8439	ok	blkid_probe_enable_partitions
+0x1f890	8446	ok	blkid_probe_set_partitions_flags
+0x1f89c	8453	ok	blkid_probe_reset_partitions_filter
+0x1f8a4	8463	ok	blkid_probe_invert_partitions_filter
+0x1f8ac	8500	ok	blkid_probe_filter_partitions_type
+0x1f8b8	8568	ok	blkid_probe_get_partitions
+0x1f8c0	8604	ok	FUN_0001f8c0
+0x1f8c8	8610	ok	FUN_0001f8c8
+0x1fa58	8669	ok	FUN_0001fa58
+0x1fb08	8702	ok	FUN_0001fb08
+0x1fb1c	8715	ok	FUN_0001fb1c
+0x1fc00	8763	ok	FUN_0001fc00
+0x1fc1c	8775	ok	FUN_0001fc1c
+0x1fc28	8789	ok	FUN_0001fc28
+0x1fe3c	8884	ok	blkid_known_pttype
+0x1fe68	8903	ok	blkid_partitions_get_name
+0x1fe88	8913	ok	blkid_partlist_numof_partitions
+0x1fe8c	8919	ok	FUN_0001fe8c
+0x200d4	9024	ok	blkid_partlist_get_table
+0x200e4	9040	ok	blkid_partlist_get_partition
+0x200fc	9049	ok	FUN_000200fc
+0x20138	9059	ok	FUN_00020138
+0x201e4	9090	ok	blkid_parttable_get_id
+0x201fc	9099	ok	blkid_parttable_get_type
+0x20200	9105	ok	blkid_parttable_get_parent
+0x20204	9111	ok	blkid_parttable_get_offset
+0x2020c	9117	ok	blkid_partition_get_table
+0x20214	9123	ok	FUN_00020214
+0x20268	9155	ok	blkid_partition_is_primary
+0x2027c	9164	ok	blkid_partition_is_extended
+0x20290	9173	ok	blkid_partition_is_logical
+0x202d0	9182	ok	FUN_000202d0
+0x202fc	9198	ok	FUN_000202fc
+0x2034c	9208	ok	blkid_partition_get_name
+0x2035c	9217	ok	blkid_partition_get_uuid
+0x2036c	9226	ok	blkid_partition_get_partno
+0x20370	9232	ok	blkid_partlist_get_partition_by_partno
+0x203ac	9255	ok	blkid_partition_get_start
+0x203b4	9261	ok	FUN_000203b4
+0x203f8	9284	ok	blkid_partition_get_size
+0x20400	9290	ok	FUN_00020400
+0x2044c	9323	ok	blkid_partlist_devno_to_partition
+0x2078c	9472	ok	blkid_partition_get_type
+0x20790	9478	ok	FUN_00020790
+0x207b4	9492	ok	FUN_000207b4
+0x207c8	9499	ok	blkid_partition_get_type_string
+0x207e4	9508	ok	blkid_partition_get_flags
+0x207ec	9514	ok	FUN_000207ec
+0x217a4	9760	ok	FUN_000217a4
+0x21928	9823	ok	FUN_00021928
+0x219f8	9865	ok	FUN_000219f8
+0x227b8	10092	ok	FUN_000227b8
+0x22868	10124	ok	FUN_00022868
+0x229c8	10209	ok	FUN_000229c8
+0x22fec	10277	ok	FUN_00022fec
+0x2301c	10291	ok	FUN_0002301c
+0x23030	10303	ok	FUN_00023030
+0x2306c	10318	ok	FUN_0002306c
+0x23178	10352	ok	FUN_00023178
+0x23220	10373	ok	FUN_00023220
+0x23268	10396	ok	FUN_00023268
+0x232b8	10420	ok	FUN_000232b8
+0x232f8	10441	ok	FUN_000232f8
+0x23e8c	10481	ok	FUN_00023e8c
+0x23f38	10527	ok	FUN_00023f38
+0x24984	10556	ok	FUN_00024984
+0x249d8	10580	ok	FUN_000249d8
+0x24ca0	10596	ok	FUN_00024ca0
+0x24cdc	10613	ok	FUN_00024cdc
+0x25094	10840	ok	FUN_00025094
+0x250d8	10863	ok	FUN_000250d8
+0x255cc	10913	ok	FUN_000255cc
+0x25854	10973	ok	FUN_00025854
+0x2588c	10988	ok	FUN_0002588c
+0x25ee4	11193	ok	blkid_probe_enable_superblocks
+0x25eec	11200	ok	blkid_probe_set_superblocks_flags
+0x25ef4	11207	ok	blkid_probe_reset_superblocks_filter
+0x25efc	11217	ok	blkid_probe_invert_superblocks_filter
+0x25f04	11254	ok	blkid_probe_filter_superblocks_type
+0x25f10	11322	ok	blkid_probe_filter_superblocks_usage
+0x2600c	11381	ok	blkid_known_fstype
+0x2603c	11398	ok	blkid_superblocks_get_name
+0x26074	11414	ok	FUN_00026074
+0x260a4	11429	ok	FUN_000260a4
+0x260e0	11442	ok	FUN_000260e0
+0x261dc	11449	ok	FUN_000261dc
+0x26258	11484	ok	FUN_00026258
+0x26300	11530	ok	FUN_00026300
+0x26370	11555	ok	FUN_00026370
+0x26418	11602	ok	FUN_00026418
+0x264b8	11653	ok	FUN_000264b8
+0x264c0	11660	ok	blkid_probe_set_request
+0x264c4	11667	ok	blkid_probe_reset_filter
+0x264c8	11677	ok	blkid_probe_invert_filter
+0x264cc	11714	ok	blkid_probe_filter_types
+0x264d0	11782	ok	blkid_probe_filter_usage
+0x26880	11789	ok	FUN_00026880
+0x285f4	11812	ok	FUN_000285f4
+0x2862c	11827	ok	FUN_0002862c
+0x28904	11851	ok	blkid_probe_enable_topology
+0x2890c	11858	ok	blkid_probe_get_topology
+0x28964	11894	ok	blkid_topology_get_alignment_offset
+0x28968	11900	ok	blkid_topology_get_minimum_io_size
+0x2896c	11906	ok	blkid_topology_get_optimal_io_size
+0x28970	11912	ok	blkid_topology_get_logical_sector_size
+0x28974	11918	ok	blkid_topology_get_physical_sector_size
+0x28978	11924	ok	blkid_topology_get_dax
+0x29318	11930	ok	FUN_00029318
+0x2934c	11954	ok	FUN_0002934c
+0x2937c	11967	ok	FUN_0002937c
+0x29434	12036	ok	FUN_00029434
+0x294d8	12072	ok	FUN_000294d8
+0x29500	12092	ok	FUN_00029500
+0x29510	12101	ok	FUN_00029510
+0x29528	12112	ok	FUN_00029528
+0x2954c	12132	ok	FUN_0002954c
+0x29600	12162	ok	FUN_00029600
+0x2985c	12182	ok	FUN_0002985c
+0x2996c	12206	ok	FUN_0002996c
+0x29974	12242	ok	FUN_00029974
+0x29a24	12283	ok	FUN_00029a24
+0x29a70	12312	ok	FUN_00029a70
+0x29d9c	12536	ok	FUN_00029d9c
+0x29f40	12549	ok	FUN_00029f40
+0x29f84	12570	ok	FUN_00029f84
+0x2a05c	12644	ok	FUN_0002a05c
+0x2a0a0	12655	ok	FUN_0002a0a0
+0x2a0c8	12675	ok	FUN_0002a0c8
+0x2a0f0	12695	ok	FUN_0002a0f0
+0x2a264	12793	ok	FUN_0002a264
+0x2a270	12800	ok	FUN_0002a270
+0x2a2e0	12827	ok	FUN_0002a2e0
+0x2a4e4	12849	ok	FUN_0002a4e4
+0x2a4f8	12864	ok	FUN_0002a4f8
+0x2a600	12924	ok	FUN_0002a600
+0x2a9c8	13069	ok	FUN_0002a9c8
+0x2ab34	13099	ok	FUN_0002ab34
+0x2ad24	13173	ok	FUN_0002ad24
+0x2af6c	13204	ok	FUN_0002af6c
+0x2af94	13289	ok	FUN_0002af94
+0x2b124	13384	ok	FUN_0002b124
+0x2b224	13451	ok	FUN_0002b224
+0x2b22c	13457	ok	FUN_0002b22c
+0x2b260	13480	ok	FUN_0002b260
+0x2b294	13503	ok	FUN_0002b294
+0x2b30c	13535	ok	FUN_0002b30c
+0x2b578	13742	ok	FUN_0002b578
+0x2b590	13749	ok	FUN_0002b590
+0x2b62c	13763	ok	FUN_0002b62c
+0x2b65c	13783	ok	FUN_0002b65c
+0x2b870	13796	ok	FUN_0002b870
+0x2c0e4	13972	ok	FUN_0002c0e4
+0x2cb88	14000	ok	FUN_0002cb88
+0x2cbc8	14035	ok	FUN_0002cbc8
+0x2d1e8	14060	ok	FUN_0002d1e8
+0x2d23c	14092	ok	FUN_0002d23c
+0x2d468	14124	ok	FUN_0002d468
+0x2d4dc	14149	ok	FUN_0002d4dc
+0x2d7ac	14174	ok	FUN_0002d7ac
+0x2dd60	14301	ok	FUN_0002dd60
+0x2dddc	14335	ok	FUN_0002dddc
+0x2de38	14348	ok	FUN_0002de38
+0x2e570	14400	ok	FUN_0002e570
+0x2e57c	14414	ok	FUN_0002e57c
+0x2e6dc	14484	ok	FUN_0002e6dc
+0x2e748	14508	ok	FUN_0002e748
+0x2e79c	14532	ok	FUN_0002e79c
+0x2e854	14570	ok	FUN_0002e854
+0x2e8a8	14592	ok	FUN_0002e8a8
+0x2e914	14631	ok	FUN_0002e914
+0x2ea98	14644	ok	FUN_0002ea98
+0x2eab8	14666	ok	FUN_0002eab8
+0x2eacc	14674	ok	FUN_0002eacc
+0x2eae4	14690	ok	FUN_0002eae4
+0x2eb2c	14725	ok	FUN_0002eb2c
+0x2ebe0	14789	ok	FUN_0002ebe0
+0x2ed28	14848	ok	FUN_0002ed28
+0x2ed64	14872	ok	FUN_0002ed64
+0x2edb0	14898	ok	FUN_0002edb0
+0x2ee14	14934	ok	FUN_0002ee14
+0x2ee30	14947	ok	FUN_0002ee30
+0x2ee4c	14960	ok	FUN_0002ee4c
+0x2ee90	14978	ok	FUN_0002ee90
+0x2ef30	15015	ok	FUN_0002ef30
+0x2ef54	15032	ok	FUN_0002ef54
+0x2ef80	15057	ok	FUN_0002ef80
+0x2ff50	15520	ok	FUN_0002ff50
+0x2ff8c	15533	ok	FUN_0002ff8c
+0x3001c	15576	ok	FUN_0003001c
+0x300cc	15621	ok	FUN_000300cc
+0x302c4	15642	ok	FUN_000302c4
+0x3034c	15669	ok	FUN_0003034c
+0x303a8	15685	ok	FUN_000303a8
+0x30494	15723	ok	FUN_00030494
+0x304d0	15738	ok	FUN_000304d0
+0x30670	15826	ok	FUN_00030670
+0x307e8	15900	ok	FUN_000307e8
+0x30abc	16015	ok	FUN_00030abc
+0x30acc	16027	ok	FUN_00030acc
+0x30adc	16036	ok	FUN_00030adc
+0x30bac	16073	ok	FUN_00030bac
+0x30ca0	16123	ok	FUN_00030ca0
+0x30d44	16160	ok	FUN_00030d44
+0x30dd0	16186	ok	FUN_00030dd0
+0x30e24	16207	ok	FUN_00030e24
+0x30f50	16256	ok	FUN_00030f50
+0x30ff8	16283	ok	FUN_00030ff8
+0x310c4	16333	ok	FUN_000310c4
+0x31230	16387	ok	FUN_00031230
+0x313a0	16437	ok	FUN_000313a0
+0x314f4	16487	ok	FUN_000314f4
+0x31738	16591	ok	FUN_00031738
+0x317e0	16624	ok	FUN_000317e0
+0x318ac	16674	ok	FUN_000318ac
+0x319a0	16705	ok	FUN_000319a0
+0x31a28	16739	ok	FUN_00031a28
+0x31ab0	16773	ok	FUN_00031ab0
+0x31c08	16796	ok	FUN_00031c08
+0x31d6c	16864	ok	FUN_00031d6c
+0x32dd0	16889	ok	FUN_00032dd0
+0x32ea8	16924	ok	FUN_00032ea8
+0x3337c	16980	ok	FUN_0003337c
+0x33408	17002	ok	FUN_00033408
+0x33448	17021	ok	FUN_00033448
+0x334c4	17051	ok	FUN_000334c4
+0x33844	17193	ok	FUN_00033844
+0x338a0	17217	ok	FUN_000338a0
+0x3395c	17280	ok	FUN_0003395c
+0x33c0c	17323	ok	FUN_00033c0c
+0x33c60	17347	ok	FUN_00033c60
+0x33c88	17364	ok	<EXTERNAL>::__sched_cpufree
+0x33c8c	17371	ok	FUN_00033c8c
+0x33d0c	17399	ok	FUN_00033d0c
+0x33f10	17461	ok	FUN_00033f10
+0x34010	17517	ok	FUN_00034010
+0x34140	17623	ok	FUN_00034140
+0x3419c	17639	ok	FUN_0003419c
+0x341d4	17654	ok	FUN_000341d4
+0x34220	17681	ok	FUN_00034220
+0x3427c	17714	ok	FUN_0003427c
+0x34348	17766	ok	FUN_00034348
+0x34354	17775	ok	FUN_00034354
+0x343fc	17806	ok	FUN_000343fc
+0x34404	17818	ok	FUN_00034404
+0x344a0	17849	ok	FUN_000344a0
+0x34514	17869	ok	FUN_00034514
+0x34520	17881	ok	FUN_00034520
+0x3452c	17888	ok	FUN_0003452c
+0x34574	17913	ok	FUN_00034574
+0x34650	17950	ok	FUN_00034650
+0x346e4	17976	ok	FUN_000346e4
+0x34784	18007	ok	FUN_00034784
+0x34900	18044	ok	FUN_00034900
+0x34a68	18088	ok	FUN_00034a68
+0x34b9c	18132	ok	FUN_00034b9c
+0x34d68	18195	ok	FUN_00034d68
+0x34dfc	18259	ok	FUN_00034dfc
+0x34e20	18272	ok	FUN_00034e20
+0x34f18	18331	ok	FUN_00034f18
+0x34fd0	18372	ok	FUN_00034fd0
+0x35004	18385	ok	FUN_00035004
+0x35094	18414	ok	FUN_00035094
+0x351ac	18476	ok	FUN_000351ac
+0x351f8	18492	ok	FUN_000351f8
+0x35300	18520	ok	FUN_00035300
+0x3545c	18545	ok	FUN_0003545c
+0x354d8	18568	ok	FUN_000354d8
+0x3550c	18590	ok	FUN_0003550c
+0x3554c	18605	ok	FUN_0003554c
+0x355bc	18626	ok	FUN_000355bc
+0x3565c	18649	ok	FUN_0003565c
+0x3569c	18664	ok	FUN_0003569c
+0x3579c	18725	ok	FUN_0003579c
+0x35870	18784	ok	FUN_00035870
+0x35aac	18843	ok	FUN_00035aac
+0x35e74	18908	ok	FUN_00035e74
+0x35f5c	18924	ok	FUN_00035f5c
+0x36024	18953	ok	FUN_00036024
+0x360c4	18980	ok	FUN_000360c4
+0x36190	19032	ok	FUN_00036190
+0x36238	19068	ok	FUN_00036238
+0x363a4	19110	ok	FUN_000363a4
+0x36450	19149	ok	FUN_00036450
+0x364b4	19175	ok	FUN_000364b4
+0x365e0	19223	ok	FUN_000365e0
+0x36700	19273	ok	FUN_00036700
+0x36978	19306	ok	FUN_00036978
+0x36a0c	19347	ok	FUN_00036a0c
+0x36de4	19392	ok	FUN_00036de4
+0x36f54	19460	ok	FUN_00036f54
+0x36f60	19467	ok	FUN_00036f60
+0x36f6c	19476	ok	FUN_00036f6c
+0x37120	19563	ok	FUN_00037120
+0x37164	19586	ok	FUN_00037164
+0x37194	19600	ok	FUN_00037194
+0x37200	19624	ok	FUN_00037200
+0x3722c	19639	ok	FUN_0003722c
+0x377c0	19654	ok	FUN_000377c0
+0x37860	19689	ok	FUN_00037860
+0x3789c	19700	ok	FUN_0003789c
+0x379c0	19796	ok	_DT_FINI
+0x50000		external	<EXTERNAL>::fdopen
+0x50004		external	<EXTERNAL>::calloc
+0x50008		external	<EXTERNAL>::strstr
+0x5000c		external	<EXTERNAL>::getpwuid_r
+0x50010		external	<EXTERNAL>::raise
+0x50018		external	<EXTERNAL>::vasprintf
+0x5001c		external	<EXTERNAL>::gmtime_r
+0x50020		external	<EXTERNAL>::fsync
+0x50024		external	<EXTERNAL>::wctomb
+0x50028		external	<EXTERNAL>::strcmp
+0x5002c		external	<EXTERNAL>::__cxa_finalize
+0x50030		external	<EXTERNAL>::getlogin
+0x50034		external	<EXTERNAL>::rewinddir
+0x50038		external	<EXTERNAL>::strtol
+0x50040		external	<EXTERNAL>::srandom
+0x50044		external	<EXTERNAL>::getpwuid
+0x50048		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x5004c		external	<EXTERNAL>::setsockopt
+0x50050		external	<EXTERNAL>::strcspn
+0x50054		external	<EXTERNAL>::posix_fadvise64
+0x50058		external	<EXTERNAL>::__isoc99_fscanf
+0x5005c		external	<EXTERNAL>::secure_getenv
+0x50060		external	<EXTERNAL>::read
+0x50064		external	<EXTERNAL>::mktime
+0x50068		external	<EXTERNAL>::fflush
+0x5006c		external	<EXTERNAL>::wcwidth
+0x50070		external	<EXTERNAL>::getuid
+0x50074		external	<EXTERNAL>::memmove
+0x50078		external	<EXTERNAL>::free
+0x5007c		external	<EXTERNAL>::fgets
+0x50080		external	<EXTERNAL>::nanosleep
+0x50084		external	<EXTERNAL>::faccessat
+0x50088		external	<EXTERNAL>::ferror
+0x5008c		external	<EXTERNAL>::strndup
+0x50090		external	<EXTERNAL>::memcpy
+0x50094		external	<EXTERNAL>::execvp
+0x50098		external	<EXTERNAL>::__strtoull_internal
+0x5009c		external	<EXTERNAL>::time
+0x500a0		external	<EXTERNAL>::memcmp
+0x500a4		external	<EXTERNAL>::select
+0x500a8		external	<EXTERNAL>::jrand48
+0x500ac		external	<EXTERNAL>::stpcpy
+0x500b0		external	<EXTERNAL>::uname
+0x500b4		external	<EXTERNAL>::dcgettext
+0x500b8		external	<EXTERNAL>::__isoc99_vfscanf
+0x500bc		external	<EXTERNAL>::strdup
+0x500c0		external	<EXTERNAL>::unlink
+0x500c4		external	<EXTERNAL>::dup2
+0x500c8		external	<EXTERNAL>::realloc
+0x500cc		external	<EXTERNAL>::strptime
+0x500d0		external	<EXTERNAL>::dup
+0x500d4		external	<EXTERNAL>::localtime_r
+0x500d8		external	<EXTERNAL>::strcasecmp
+0x500dc		external	<EXTERNAL>::err
+0x500e0		external	<EXTERNAL>::geteuid
+0x500e4		external	<EXTERNAL>::__fxstatat64
+0x500e8		external	<EXTERNAL>::iswprint
+0x500ec		external	<EXTERNAL>::poll
+0x500f0		external	<EXTERNAL>::__fxstat64
+0x500f4		external	<EXTERNAL>::readlink
+0x500f8		external	<EXTERNAL>::getegid
+0x500fc		external	<EXTERNAL>::sigaction
+0x50104		external	<EXTERNAL>::mkostemp64
+0x50108		external	<EXTERNAL>::fwrite
+0x5010c		external	<EXTERNAL>::ioctl
+0x50110		external	<EXTERNAL>::lseek64
+0x50114		external	<EXTERNAL>::strtoll
+0x50118		external	<EXTERNAL>::waitpid
+0x5011c		external	<EXTERNAL>::__ctype_get_mb_cur_max
+0x50120		external	<EXTERNAL>::hasmntopt
+0x50124		external	<EXTERNAL>::strcpy
+0x50128		external	<EXTERNAL>::gettimeofday
+0x5012c		external	<EXTERNAL>::__fpending
+0x50130		external	<EXTERNAL>::mbrtowc
+0x50134		external	<EXTERNAL>::wcstombs
+0x50138		external	<EXTERNAL>::strtok_r
+0x5013c		external	<EXTERNAL>::getmntent
+0x50140		external	<EXTERNAL>::opendir
+0x50144		external	<EXTERNAL>::open64
+0x50148		external	<EXTERNAL>::getenv
+0x5014c		external	<EXTERNAL>::puts
+0x50150		external	<EXTERNAL>::setgid
+0x50154		external	<EXTERNAL>::malloc
+0x50158		external	<EXTERNAL>::readlinkat
+0x5015c		external	<EXTERNAL>::strerror
+0x50160		external	<EXTERNAL>::strftime
+0x50164		external	<EXTERNAL>::strsep
+0x50168		external	<EXTERNAL>::getdtablesize
+0x5016c		external	<EXTERNAL>::__ctype_tolower_loc
+0x50170		external	<EXTERNAL>::__gmon_start__
+0x50174		external	<EXTERNAL>::mempcpy
+0x50178		external	<EXTERNAL>::rename
+0x5017c		external	<EXTERNAL>::__ctype_b_loc
+0x50180		external	<EXTERNAL>::getcwd
+0x50184		external	<EXTERNAL>::getpid
+0x50188		external	<EXTERNAL>::exit
+0x5018c		external	<EXTERNAL>::syscall
+0x50190		external	<EXTERNAL>::feof
+0x50194		external	<EXTERNAL>::flock
+0x50198		external	<EXTERNAL>::strtoul
+0x5019c		external	<EXTERNAL>::ttyname
+0x501a0		external	<EXTERNAL>::strlen
+0x501a4		external	<EXTERNAL>::__libc_current_sigrtmax
+0x501a8		external	<EXTERNAL>::strchr
+0x501ac		external	<EXTERNAL>::setenv
+0x501b0		external	<EXTERNAL>::openat64
+0x501b4		external	<EXTERNAL>::warnx
+0x501b8		external	<EXTERNAL>::getpwnam_r
+0x501bc		external	<EXTERNAL>::fprintf
+0x501c0		external	<EXTERNAL>::execv
+0x501c4		external	<EXTERNAL>::getgrnam_r
+0x501c8		external	<EXTERNAL>::__errno_location
+0x501cc		external	<EXTERNAL>::strncasecmp
+0x501d0		external	<EXTERNAL>::snprintf
+0x501d4		external	<EXTERNAL>::__cxa_atexit
+0x501d8		external	<EXTERNAL>::__isoc99_sscanf
+0x501dc		external	<EXTERNAL>::mkdir
+0x501e0		external	<EXTERNAL>::getgid
+0x501e4		external	<EXTERNAL>::__sched_cpufree
+0x501e8		external	<EXTERNAL>::memset
+0x501ec		external	<EXTERNAL>::strncpy
+0x501f0		external	<EXTERNAL>::__xpg_basename
+0x501f4		external	<EXTERNAL>::strtoull
+0x501f8		external	<EXTERNAL>::fgetc
+0x501fc		external	<EXTERNAL>::prctl
+0x50200		external	<EXTERNAL>::strtod
+0x50204		external	<EXTERNAL>::link
+0x50208		external	<EXTERNAL>::write
+0x5020c		external	<EXTERNAL>::__sched_cpualloc
+0x50210		external	<EXTERNAL>::asprintf
+0x50214		external	<EXTERNAL>::access
+0x5021c		external	<EXTERNAL>::fclose
+0x50220		external	<EXTERNAL>::strnlen
+0x50224		external	<EXTERNAL>::pipe
+0x50228		external	<EXTERNAL>::endmntent
+0x5022c		external	<EXTERNAL>::strtok
+0x50230		external	<EXTERNAL>::fcntl64
+0x50234		external	<EXTERNAL>::sigemptyset
+0x50238		external	<EXTERNAL>::fork
+0x5023c		external	<EXTERNAL>::errx
+0x50240		external	<EXTERNAL>::wcswidth
+0x50244		external	<EXTERNAL>::execl
+0x50248		external	<EXTERNAL>::strrchr
+0x50250		external	<EXTERNAL>::vfprintf
+0x50254		external	<EXTERNAL>::warn
+0x50258		external	<EXTERNAL>::fputc
+0x5025c		external	<EXTERNAL>::setuid
+0x50260		external	<EXTERNAL>::localeconv
+0x50264		external	<EXTERNAL>::mbstowcs
+0x50268		external	<EXTERNAL>::sprintf
+0x5026c		external	<EXTERNAL>::readdir64
+0x50270		external	<EXTERNAL>::fdopendir
+0x50274		external	<EXTERNAL>::dirfd
+0x50278		external	<EXTERNAL>::vsnprintf
+0x5027c		external	<EXTERNAL>::getppid
+0x50280		external	<EXTERNAL>::__strtoll_internal
+0x50284		external	<EXTERNAL>::fopen64
+0x50288		external	<EXTERNAL>::qsort
+0x5028c		external	<EXTERNAL>::socket
+0x50290		external	<EXTERNAL>::setmntent
+0x50298		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x5029c		external	<EXTERNAL>::__tls_get_addr
+0x502a0		external	<EXTERNAL>::getrandom
+0x502a8		external	<EXTERNAL>::random
+0x502ac		external	<EXTERNAL>::__libc_current_sigrtmin
+0x502b0		external	<EXTERNAL>::umask
+0x502b4		external	<EXTERNAL>::__xstat64
+0x502b8		external	<EXTERNAL>::isatty
+0x502bc		external	<EXTERNAL>::fputs
+0x502c0		external	<EXTERNAL>::strncmp
+0x502c4		external	<EXTERNAL>::abort
+0x502c8		external	<EXTERNAL>::realpath
+0x502cc		external	<EXTERNAL>::close
+0x502d0		external	<EXTERNAL>::connect
+0x502d4		external	<EXTERNAL>::closedir
+0x502d8		external	<EXTERNAL>::getgrgid
+0x502dc		external	<EXTERNAL>::strspn
+0x502e0		external	<EXTERNAL>::__assert_fail
+0x502e4		external	<EXTERNAL>::fchmod

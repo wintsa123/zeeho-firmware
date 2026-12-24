@@ -1,0 +1,27 @@
+address	line	status	symbol
+0x103f0	1	ok	_DT_INIT
+0x10410	8	ok	<EXTERNAL>::strcmp
+0x1041c	17	ok	<EXTERNAL>::__cxa_finalize
+0x1042c	24	ok	<EXTERNAL>::dlclose
+0x10438	31	ok	<EXTERNAL>::dlerror
+0x10444	38	ok	<EXTERNAL>::dlopen
+0x10450	45	ok	<EXTERNAL>::__android_log_print
+0x10468	52	ok	<EXTERNAL>::dlsym
+0x10474	59	ok	entry
+0x10498	66	ok	FUN_00010498
+0x104c4	72	ok	FUN_000104c4
+0x104f8	78	ok	_FINI_0
+0x10538	89	ok	_INIT_0
+0x1053c	95	ok	init_hw_module_by_class
+0x10618	143	ok	uninit_hw_module
+0x10628	155	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::strcmp
+0x22004		external	<EXTERNAL>::__cxa_finalize
+0x22008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2200c		external	<EXTERNAL>::dlclose
+0x22010		external	<EXTERNAL>::dlerror
+0x22014		external	<EXTERNAL>::dlopen
+0x22018		external	<EXTERNAL>::__android_log_print
+0x2201c		external	<EXTERNAL>::__gmon_start__
+0x22020		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x22024		external	<EXTERNAL>::dlsym

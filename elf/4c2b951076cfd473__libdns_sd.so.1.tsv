@@ -1,0 +1,125 @@
+address	line	status	symbol
+0x10e40	1	ok	<EXTERNAL>::strcpy
+0x10e4c	10	ok	TXTRecordRemoveValue
+0x10e58	17	ok	<EXTERNAL>::recv
+0x10e64	26	ok	<EXTERNAL>::connect
+0x10e70	35	ok	<EXTERNAL>::strerror
+0x10e7c	44	ok	<EXTERNAL>::memmove
+0x10e88	53	ok	<EXTERNAL>::snprintf
+0x10e94	62	ok	<EXTERNAL>::getenv
+0x10ea0	71	ok	<EXTERNAL>::memcpy
+0x10eac	80	ok	<EXTERNAL>::malloc
+0x10eb8	89	ok	<EXTERNAL>::sleep
+0x10ec4	98	ok	ConvertHeaderBytes
+0x10ed0	105	ok	DNSServiceCreateConnection
+0x10edc	112	ok	<EXTERNAL>::socket
+0x10ee8	121	ok	<EXTERNAL>::select
+0x10ef4	130	ok	get_rdata
+0x10f00	137	ok	DNSServiceRefDeallocate
+0x10f0c	144	ok	<EXTERNAL>::strncasecmp
+0x10f18	153	ok	get_uint32
+0x10f24	160	ok	<EXTERNAL>::send
+0x10f30	169	ok	<EXTERNAL>::calloc
+0x10f3c	178	ok	get_string
+0x10f48	185	ok	put_uint16
+0x10f54	192	ok	<EXTERNAL>::sendmsg
+0x10f60	201	ok	put_string
+0x10f6c	208	ok	<EXTERNAL>::memset
+0x10f7c	217	ok	<EXTERNAL>::syslog
+0x10f88	224	ok	<EXTERNAL>::strcmp
+0x10f94	233	ok	put_rdata
+0x10fa0	240	ok	<EXTERNAL>::getpeername
+0x10fac	249	ok	DNSServiceRegisterRecord
+0x10fb8	256	ok	<EXTERNAL>::socketpair
+0x10fc4	265	ok	get_uint16
+0x10fd0	272	ok	<EXTERNAL>::__errno_location
+0x10fdc	281	ok	<EXTERNAL>::inet_ntop
+0x10fe8	290	ok	put_uint32
+0x10ff4	297	ok	<EXTERNAL>::strlen
+0x11000	306	ok	<EXTERNAL>::open
+0x1100c	315	ok	<EXTERNAL>::close
+0x1101c	324	ok	<EXTERNAL>::free
+0x11028	331	ok	<EXTERNAL>::getsockname
+0x11034	340	ok	entry
+0x1106c	362	ok	FUN_0001106c
+0x110bc	391	ok	DNSServiceConstructFullName
+0x111f4	489	ok	TXTRecordCreate
+0x11208	502	ok	TXTRecordDeallocate
+0x11214	512	ok	TXTRecordRemoveValue
+0x11250	538	ok	TXTRecordSetValue
+0x1133c	610	ok	TXTRecordGetLength
+0x11340	616	ok	TXTRecordGetBytesPtr
+0x11344	622	ok	TXTRecordContainsKey
+0x11358	631	ok	TXTRecordGetValuePtr
+0x1137e	651	ok	TXTRecordGetCount
+0x1139a	670	ok	TXTRecordGetItemAtIndex
+0x11430	726	ok	FUN_00011430
+0x11460	742	ok	FUN_00011460
+0x11510	772	ok	FUN_00011510
+0x11568	801	ok	FUN_00011568
+0x11608	872	ok	FUN_00011608
+0x11670	906	ok	FUN_00011670
+0x11718	936	ok	FUN_00011718
+0x117ac	966	ok	FUN_000117ac
+0x11960	1038	ok	FUN_00011960
+0x119d0	1073	ok	FUN_000119d0
+0x11a4c	1097	ok	FUN_00011a4c
+0x11b14	1120	ok	FUN_00011b14
+0x11dd4	1297	ok	FUN_00011dd4
+0x11ff8	1438	ok	DNSServiceRefSockFD
+0x12054	1465	ok	DNSServiceProcessResult
+0x12298	1615	ok	DNSServiceRefDeallocate
+0x12344	1680	ok	DNSServiceGetProperty
+0x1242c	1741	ok	DNSServiceGetPID
+0x124b4	1771	ok	DNSServiceResolve
+0x125b4	1820	ok	DNSServiceQueryRecord
+0x12680	1865	ok	DNSServiceGetAddrInfo
+0x1273c	1906	ok	DNSServiceBrowse
+0x1280c	1954	ok	DNSServiceSetDefaultDomainForUser
+0x12888	1987	ok	DNSServiceRegister
+0x12a08	2069	ok	DNSServiceEnumerateDomains
+0x12aac	2105	ok	DNSServiceCreateConnection
+0x12b14	2138	ok	DNSServiceRegisterRecord
+0x12c8c	2226	ok	DNSServiceAddRecord
+0x12da0	2298	ok	DNSServiceUpdateRecord
+0x12e68	2349	ok	DNSServiceRemoveRecord
+0x12f40	2413	ok	DNSServiceReconfirmRecord
+0x1300c	2456	ok	DNSServiceNATPortMappingCreate
+0x130dc	2497	ok	DNSServiceSleepKeepalive
+0x1334c	2635	ok	put_uint32
+0x1336a	2646	ok	get_uint32
+0x13384	2662	ok	put_uint16
+0x13396	2671	ok	get_uint16
+0x133b4	2685	ok	put_string
+0x133e0	2699	ok	get_string
+0x1341a	2734	ok	put_rdata
+0x13430	2742	ok	get_rdata
+0x13448	2763	ok	ConvertHeaderBytes
+0x26000		external	<EXTERNAL>::strcpy
+0x26004		external	<EXTERNAL>::recv
+0x26008		external	<EXTERNAL>::connect
+0x2600c		external	<EXTERNAL>::strerror
+0x26010		external	<EXTERNAL>::memmove
+0x26014		external	<EXTERNAL>::snprintf
+0x26018		external	<EXTERNAL>::getenv
+0x2601c		external	<EXTERNAL>::memcpy
+0x26020		external	<EXTERNAL>::malloc
+0x26024		external	<EXTERNAL>::sleep
+0x26028		external	<EXTERNAL>::socket
+0x2602c		external	<EXTERNAL>::select
+0x26030		external	<EXTERNAL>::strncasecmp
+0x26034		external	<EXTERNAL>::send
+0x26038		external	<EXTERNAL>::calloc
+0x2603c		external	<EXTERNAL>::sendmsg
+0x26040		external	<EXTERNAL>::memset
+0x26044		external	<EXTERNAL>::syslog
+0x26048		external	<EXTERNAL>::strcmp
+0x2604c		external	<EXTERNAL>::getpeername
+0x26050		external	<EXTERNAL>::socketpair
+0x26054		external	<EXTERNAL>::__errno_location
+0x26058		external	<EXTERNAL>::inet_ntop
+0x2605c		external	<EXTERNAL>::strlen
+0x26060		external	<EXTERNAL>::open
+0x26064		external	<EXTERNAL>::close
+0x26068		external	<EXTERNAL>::free
+0x2606c		external	<EXTERNAL>::getsockname

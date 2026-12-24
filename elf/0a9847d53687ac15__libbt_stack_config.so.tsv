@@ -1,0 +1,32 @@
+address	line	status	symbol
+0x10454	1	ok	_DT_INIT
+0x10474	8	ok	<EXTERNAL>::PropertyOpen
+0x10480	15	ok	<EXTERNAL>::PropertyGet
+0x10498	22	ok	<EXTERNAL>::memset
+0x104a4	31	ok	<EXTERNAL>::PropertyClose
+0x104b0	38	ok	<EXTERNAL>::strtoul
+0x104bc	47	ok	<EXTERNAL>::printf
+0x104c8	56	ok	<EXTERNAL>::atoi
+0x104d4	65	ok	<EXTERNAL>::logsystem_get_level
+0x104e0	72	ok	<EXTERNAL>::puts
+0x104ec	81	ok	<EXTERNAL>::__cxa_finalize
+0x104f8	88	ok	entry
+0x1051c	95	ok	FUN_0001051c
+0x10548	101	ok	FUN_00010548
+0x1057c	107	ok	_FINI_0
+0x105bc	118	ok	_INIT_0
+0x105c0	124	ok	bt_loadconfig
+0x10a84	368	ok	_DT_FINI
+0x22000		external	<EXTERNAL>::PropertyOpen
+0x22004		external	<EXTERNAL>::PropertyGet
+0x22008		external	<EXTERNAL>::__gmon_start__
+0x2200c		external	<EXTERNAL>::memset
+0x22010		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x22014		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x22018		external	<EXTERNAL>::PropertyClose
+0x2201c		external	<EXTERNAL>::strtoul
+0x22020		external	<EXTERNAL>::printf
+0x22024		external	<EXTERNAL>::atoi
+0x22028		external	<EXTERNAL>::logsystem_get_level
+0x2202c		external	<EXTERNAL>::puts
+0x22030		external	<EXTERNAL>::__cxa_finalize

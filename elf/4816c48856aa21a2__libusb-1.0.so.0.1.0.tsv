@@ -1,0 +1,354 @@
+address	line	status	symbol
+0x12700	1	ok	_DT_INIT
+0x12724	8	ok	<EXTERNAL>::pthread_mutex_unlock
+0x12730	17	ok	<EXTERNAL>::fdopen
+0x1273c	26	ok	<EXTERNAL>::calloc
+0x12748	35	ok	<EXTERNAL>::raise
+0x12754	44	ok	libusb_handle_events_completed
+0x12760	51	ok	<EXTERNAL>::pthread_cond_broadcast
+0x1276c	60	ok	libusb_lock_events
+0x12778	67	ok	<EXTERNAL>::strcmp
+0x12784	76	ok	libusb_open
+0x12790	83	ok	<EXTERNAL>::__cxa_finalize
+0x1279c	90	ok	<EXTERNAL>::strtol
+0x127a8	99	ok	<EXTERNAL>::setsockopt
+0x127b4	108	ok	<EXTERNAL>::__isoc99_fscanf
+0x127c0	115	ok	<EXTERNAL>::read
+0x127cc	124	ok	<EXTERNAL>::pthread_mutex_destroy
+0x127d8	133	ok	<EXTERNAL>::memmove
+0x127e8	142	ok	<EXTERNAL>::free
+0x127f8	149	ok	<EXTERNAL>::pthread_mutex_lock
+0x12804	158	ok	<EXTERNAL>::nanosleep
+0x12814	167	ok	<EXTERNAL>::clock_gettime
+0x12820	176	ok	<EXTERNAL>::memcpy
+0x1282c	185	ok	<EXTERNAL>::pthread_mutex_init
+0x12838	194	ok	<EXTERNAL>::pthread_mutex_trylock
+0x12844	203	ok	<EXTERNAL>::uname
+0x12850	212	ok	<EXTERNAL>::strdup
+0x1285c	221	ok	<EXTERNAL>::pthread_cond_init
+0x12868	230	ok	<EXTERNAL>::pthread_key_create
+0x12874	239	ok	<EXTERNAL>::realloc
+0x12880	248	ok	libusb_get_active_config_descriptor
+0x1288c	255	ok	<EXTERNAL>::pthread_cond_destroy
+0x12898	264	ok	<EXTERNAL>::__xstat
+0x128a4	273	ok	<EXTERNAL>::poll
+0x128b0	282	ok	libusb_free_config_descriptor
+0x128bc	289	ok	<EXTERNAL>::fwrite
+0x128c8	298	ok	<EXTERNAL>::ioctl
+0x128d4	307	ok	libusb_get_config_descriptor
+0x128e0	314	ok	<EXTERNAL>::pthread_create
+0x128ec	324	ok	libusb_unlock_event_waiters
+0x128f8	331	ok	<EXTERNAL>::opendir
+0x12904	340	ok	libusb_lock_event_waiters
+0x12910	347	ok	<EXTERNAL>::getenv
+0x1291c	356	ok	<EXTERNAL>::malloc
+0x12928	365	ok	<EXTERNAL>::strerror
+0x12934	374	ok	libusb_has_capability
+0x1294c	381	ok	libusb_hotplug_deregister_callback
+0x12968	388	ok	<EXTERNAL>::__ctype_b_loc
+0x12984	397	ok	<EXTERNAL>::strtoul
+0x12990	406	ok	<EXTERNAL>::strlen
+0x1299c	415	ok	<EXTERNAL>::mmap
+0x129a8	424	ok	libusb_get_device_list
+0x129b4	431	ok	<EXTERNAL>::strchr
+0x129c0	440	ok	<EXTERNAL>::pthread_key_delete
+0x129cc	449	ok	libusb_alloc_transfer
+0x129d8	456	ok	libusb_error_name
+0x129e4	463	ok	<EXTERNAL>::__errno_location
+0x129f0	472	ok	<EXTERNAL>::strncasecmp
+0x129fc	481	ok	<EXTERNAL>::snprintf
+0x12a08	490	ok	<EXTERNAL>::__isoc99_sscanf
+0x12a14	497	ok	<EXTERNAL>::bind
+0x12a20	506	ok	<EXTERNAL>::fcntl
+0x12a2c	515	ok	<EXTERNAL>::memset
+0x12a38	524	ok	libusb_wait_for_event
+0x12a44	531	ok	<EXTERNAL>::write
+0x12a50	540	ok	libusb_event_handler_active
+0x12a5c	547	ok	<EXTERNAL>::asprintf
+0x12a68	556	ok	<EXTERNAL>::fclose
+0x12a74	565	ok	libusb_handle_events_timeout
+0x12a80	572	ok	<EXTERNAL>::munmap
+0x12a8c	581	ok	<EXTERNAL>::pthread_cond_timedwait
+0x12a98	590	ok	<EXTERNAL>::pthread_setspecific
+0x12aa4	599	ok	libusb_free_transfer
+0x12ab0	606	ok	<EXTERNAL>::readdir
+0x12abc	615	ok	libusb_get_device_descriptor
+0x12ac8	622	ok	<EXTERNAL>::strrchr
+0x12ad4	631	ok	<EXTERNAL>::pthread_join
+0x12ae0	640	ok	libusb_free_device_list
+0x12b00	647	ok	libusb_unlock_events
+0x12b0c	654	ok	<EXTERNAL>::vsnprintf
+0x12b18	663	ok	<EXTERNAL>::recvmsg
+0x12b24	672	ok	libusb_control_transfer
+0x12b30	679	ok	<EXTERNAL>::pipe2
+0x12b3c	688	ok	<EXTERNAL>::pthread_cond_wait
+0x12b48	697	ok	libusb_submit_transfer
+0x12b54	704	ok	<EXTERNAL>::socket
+0x12b64	713	ok	libusb_handle_events_timeout_completed
+0x12b70	720	ok	libusb_try_lock_events
+0x12b7c	727	ok	libusb_ref_device
+0x12b88	734	ok	libusb_unref_device
+0x12b94	741	ok	<EXTERNAL>::fputs
+0x12ba0	750	ok	<EXTERNAL>::strncmp
+0x12bac	759	ok	libusb_get_next_timeout
+0x12bbc	766	ok	<EXTERNAL>::close
+0x12bc8	775	ok	<EXTERNAL>::closedir
+0x12bd4	784	ok	libusb_free_bos_descriptor
+0x12be0	791	ok	libusb_cancel_transfer
+0x12bec	798	ok	<EXTERNAL>::__assert_fail
+0x12bf8	805	ok	<EXTERNAL>::pthread_getspecific
+0x12c08	814	ok	entry
+0x12c2c	821	ok	FUN_00012c2c
+0x12c58	827	ok	FUN_00012c58
+0x12c8c	833	ok	_FINI_0
+0x12ccc	844	ok	_INIT_0
+0x12cd0	850	ok	FUN_00012cd0
+0x12cf4	868	ok	FUN_00012cf4
+0x12d50	907	ok	libusb_get_bus_number
+0x12d58	913	ok	libusb_get_port_number
+0x12d60	919	ok	libusb_get_parent
+0x12d64	925	ok	libusb_get_device_address
+0x12d6c	931	ok	libusb_get_device_speed
+0x12d70	937	ok	libusb_ref_device
+0x12d88	946	ok	FUN_00012d88
+0x12dd4	969	ok	libusb_get_device
+0x12dd8	975	ok	libusb_dev_mem_alloc
+0x12df8	994	ok	libusb_dev_mem_free
+0x12e20	1012	ok	libusb_set_auto_detach_kernel_driver
+0x12e40	1019	ok	libusb_set_debug
+0x12e60	1034	ok	libusb_set_option
+0x12edc	1055	ok	libusb_has_capability
+0x12f2c	1075	ok	FUN_00012f2c
+0x12f7c	1115	ok	FUN_00012f7c
+0x12fd8	1141	ok	FUN_00012fd8
+0x13028	1183	ok	FUN_00013028
+0x13230	1297	ok	FUN_00013230
+0x13250	1304	ok	FUN_00013250
+0x132ac	1332	ok	libusb_get_port_numbers
+0x13310	1369	ok	libusb_get_port_path
+0x1331c	1377	ok	libusb_get_max_packet_size
+0x13370	1401	ok	libusb_get_max_iso_packet_size
+0x133d8	1428	ok	libusb_unref_device
+0x1345c	1455	ok	libusb_free_device_list
+0x13484	1474	ok	FUN_00013484
+0x1351c	1516	ok	libusb_get_device_list
+0x1365c	1614	ok	FUN_0001365c
+0x136a0	1633	ok	FUN_000136a0
+0x136e0	1651	ok	libusb_open
+0x137f8	1707	ok	libusb_open_device_with_vid_pid
+0x13870	1750	ok	libusb_close
+0x13a94	1854	ok	libusb_get_configuration
+0x13b98	1889	ok	libusb_set_configuration
+0x13bdc	1927	ok	libusb_claim_interface
+0x13c5c	1959	ok	libusb_release_interface
+0x13cd4	1986	ok	libusb_set_interface_alt_setting
+0x13d60	2036	ok	libusb_clear_halt
+0x13db4	2074	ok	libusb_reset_device
+0x13e04	2134	ok	libusb_alloc_streams
+0x13e74	2148	ok	libusb_free_streams
+0x13ed4	2161	ok	libusb_kernel_driver_active
+0x13f30	2198	ok	libusb_detach_kernel_driver
+0x13f8c	2211	ok	libusb_attach_kernel_driver
+0x13fe8	2254	ok	libusb_init
+0x14290	2362	ok	libusb_exit
+0x14460	2433	ok	libusb_error_name
+0x145a8	2482	ok	libusb_get_version
+0x145b4	2488	ok	FUN_000145b4
+0x14624	2522	ok	FUN_00014624
+0x14654	2543	ok	FUN_00014654
+0x14714	2608	ok	FUN_00014714
+0x14ee0	2965	ok	FUN_00014ee0
+0x14f14	2979	ok	libusb_get_device_descriptor
+0x14f50	2998	ok	libusb_get_active_config_descriptor
+0x15004	3036	ok	libusb_get_config_descriptor
+0x150ec	3080	ok	FUN_000150ec
+0x15184	3111	ok	libusb_get_config_descriptor_by_value
+0x151e8	3127	ok	libusb_free_config_descriptor
+0x15200	3138	ok	libusb_get_ss_endpoint_companion_descriptor
+0x152c8	3183	ok	libusb_free_ss_endpoint_companion_descriptor
+0x152cc	3190	ok	libusb_free_bos_descriptor
+0x152f8	3212	ok	libusb_get_bos_descriptor
+0x15648	3358	ok	libusb_get_usb_2_0_extension_descriptor
+0x156d4	3391	ok	libusb_free_usb_2_0_extension_descriptor
+0x156d8	3398	ok	libusb_get_ss_usb_device_capability_descriptor
+0x15764	3431	ok	libusb_free_ss_usb_device_capability_descriptor
+0x15768	3438	ok	libusb_get_container_id_descriptor
+0x157f4	3470	ok	libusb_free_container_id_descriptor
+0x157f8	3477	ok	libusb_get_string_descriptor_ascii
+0x158e4	3531	ok	FUN_000158e4
+0x1592c	3553	ok	FUN_0001592c
+0x15a14	3588	ok	libusb_hotplug_deregister_callback
+0x15af8	3639	ok	libusb_hotplug_register_callback
+0x15c90	3732	ok	FUN_00015c90
+0x15d14	3761	ok	FUN_00015d14
+0x15d40	3780	ok	FUN_00015d40
+0x15d84	3797	ok	libusb_alloc_transfer
+0x15ddc	3812	ok	libusb_free_transfer
+0x15e28	3828	ok	libusb_submit_transfer
+0x16044	3931	ok	libusb_cancel_transfer
+0x16104	3966	ok	FUN_00016104
+0x1620c	4017	ok	FUN_0001620c
+0x16698	4211	ok	libusb_transfer_set_stream_id
+0x166a0	4218	ok	libusb_transfer_get_stream_id
+0x166a8	4224	ok	FUN_000166a8
+0x1679c	4277	ok	FUN_0001679c
+0x16888	4296	ok	libusb_try_lock_events
+0x168ec	4319	ok	libusb_lock_events
+0x16918	4330	ok	libusb_unlock_events
+0x1695c	4344	ok	libusb_event_handling_ok
+0x169b0	4363	ok	libusb_event_handler_active
+0x16a08	4381	ok	libusb_interrupt_event_handler
+0x16ab0	4410	ok	libusb_lock_event_waiters
+0x16ad0	4420	ok	libusb_unlock_event_waiters
+0x16af0	4430	ok	libusb_wait_for_event
+0x16b38	4449	ok	libusb_pollfds_handle_timeouts
+0x16b3c	4455	ok	libusb_get_next_timeout
+0x16ce4	4531	ok	FUN_00016ce4
+0x16d40	4569	ok	libusb_handle_events_timeout_completed
+0x16e68	4622	ok	libusb_handle_events_timeout
+0x16e70	4629	ok	libusb_handle_events
+0x16e88	4641	ok	libusb_handle_events_completed
+0x16ea0	4653	ok	libusb_handle_events_locked
+0x16ee0	4672	ok	libusb_set_pollfd_notifiers
+0x16f14	4691	ok	FUN_00016f14
+0x16fa8	4726	ok	FUN_00016fa8
+0x1707c	4766	ok	FUN_0001707c
+0x17140	4808	ok	FUN_00017140
+0x17198	4827	ok	libusb_get_pollfds
+0x171fc	4859	ok	libusb_free_pollfds
+0x17204	4869	ok	FUN_00017204
+0x172f8	4912	ok	libusb_setlocale
+0x1736c	4955	ok	libusb_strerror
+0x1739c	4967	ok	FUN_0001739c
+0x173c8	4975	ok	FUN_000173c8
+0x1742c	5008	ok	FUN_0001742c
+0x174e8	5060	ok	libusb_control_transfer
+0x17624	5147	ok	libusb_bulk_transfer
+0x1763c	5154	ok	libusb_interrupt_transfer
+0x17654	5161	ok	FUN_00017654
+0x17704	5192	ok	FUN_00017704
+0x17784	5218	ok	FUN_00017784
+0x1778c	5225	ok	FUN_0001778c
+0x177a8	5238	ok	FUN_000177a8
+0x17898	5296	ok	FUN_00017898
+0x178dc	5320	ok	FUN_000178dc
+0x17964	5358	ok	FUN_00017964
+0x179c0	5381	ok	FUN_000179c0
+0x17b70	5414	ok	FUN_00017b70
+0x17c90	5455	ok	FUN_00017c90
+0x17fac	5471	ok	FUN_00017fac
+0x18078	5510	ok	FUN_00018078
+0x18094	5517	ok	FUN_00018094
+0x180c4	5538	ok	FUN_000180c4
+0x1825c	5575	ok	FUN_0001825c
+0x18268	5586	ok	thunk_FUN_0001b3f0
+0x1826c	5599	ok	FUN_0001826c
+0x1829c	5623	ok	FUN_0001829c
+0x182e0	5645	ok	FUN_000182e0
+0x182f8	5655	ok	FUN_000182f8
+0x18434	5704	ok	FUN_00018434
+0x184a4	5725	ok	FUN_000184a4
+0x185b0	5785	ok	FUN_000185b0
+0x186e4	5844	ok	FUN_000186e4
+0x18724	5868	ok	FUN_00018724
+0x18794	5897	ok	FUN_00018794
+0x18b28	6287	ok	FUN_00018b28
+0x18bd4	6328	ok	FUN_00018bd4
+0x18bf8	6341	ok	FUN_00018bf8
+0x18c60	6374	ok	FUN_00018c60
+0x18c80	6393	ok	FUN_00018c80
+0x19820	6794	ok	FUN_00019820
+0x19878	6810	ok	FUN_00019878
+0x19a38	6883	ok	FUN_00019a38
+0x19a7c	6911	ok	FUN_00019a7c
+0x19ad8	6943	ok	FUN_00019ad8
+0x19b30	6974	ok	FUN_00019b30
+0x19c68	7023	ok	FUN_00019c68
+0x1a0b0	7232	ok	FUN_0001a0b0
+0x1a0e0	7246	ok	FUN_0001a0e0
+0x1a1f0	7294	ok	FUN_0001a1f0
+0x1a920	7533	ok	FUN_0001a920
+0x1a978	7552	ok	FUN_0001a978
+0x1aa10	7581	ok	FUN_0001aa10
+0x1ab54	7647	ok	FUN_0001ab54
+0x1ac6c	7696	ok	FUN_0001ac6c
+0x1acc0	7718	ok	FUN_0001acc0
+0x1b0f8	7856	ok	FUN_0001b0f8
+0x1b354	7963	ok	FUN_0001b354
+0x1b3f0	7989	ok	FUN_0001b3f0
+0x1b426	8002	ok	FUN_0001b426
+0x1b6b4	8047	ok	FUN_0001b6b4
+0x1b6dc	8058	ok	_DT_FINI
+0x31000		external	<EXTERNAL>::pthread_mutex_unlock
+0x31004		external	<EXTERNAL>::fdopen
+0x31008		external	<EXTERNAL>::calloc
+0x3100c		external	<EXTERNAL>::raise
+0x31010		external	<EXTERNAL>::pthread_cond_broadcast
+0x31014		external	<EXTERNAL>::strcmp
+0x31018		external	<EXTERNAL>::__cxa_finalize
+0x3101c		external	<EXTERNAL>::strtol
+0x31020		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x31024		external	<EXTERNAL>::setsockopt
+0x31028		external	<EXTERNAL>::__isoc99_fscanf
+0x3102c		external	<EXTERNAL>::read
+0x31030		external	<EXTERNAL>::pthread_mutex_destroy
+0x31034		external	<EXTERNAL>::memmove
+0x31038		external	<EXTERNAL>::free
+0x3103c		external	<EXTERNAL>::pthread_mutex_lock
+0x31040		external	<EXTERNAL>::nanosleep
+0x31044		external	<EXTERNAL>::clock_gettime
+0x31048		external	<EXTERNAL>::memcpy
+0x3104c		external	<EXTERNAL>::pthread_mutex_init
+0x31050		external	<EXTERNAL>::pthread_mutex_trylock
+0x31054		external	<EXTERNAL>::uname
+0x31058		external	<EXTERNAL>::strdup
+0x3105c		external	<EXTERNAL>::pthread_cond_init
+0x31060		external	<EXTERNAL>::pthread_key_create
+0x31064		external	<EXTERNAL>::realloc
+0x31068		external	<EXTERNAL>::pthread_cond_destroy
+0x3106c		external	<EXTERNAL>::__xstat
+0x31070		external	<EXTERNAL>::poll
+0x31078		external	<EXTERNAL>::fwrite
+0x3107c		external	<EXTERNAL>::ioctl
+0x31080		external	<EXTERNAL>::pthread_create
+0x31084		external	<EXTERNAL>::opendir
+0x31088		external	<EXTERNAL>::getenv
+0x3108c		external	<EXTERNAL>::malloc
+0x31090		external	<EXTERNAL>::strerror
+0x31094		external	<EXTERNAL>::__gmon_start__
+0x31098		external	<EXTERNAL>::open
+0x3109c		external	<EXTERNAL>::__ctype_b_loc
+0x310a0		external	<EXTERNAL>::syscall
+0x310a4		external	<EXTERNAL>::strtoul
+0x310a8		external	<EXTERNAL>::strlen
+0x310ac		external	<EXTERNAL>::mmap
+0x310b0		external	<EXTERNAL>::strchr
+0x310b4		external	<EXTERNAL>::pthread_key_delete
+0x310b8		external	<EXTERNAL>::__errno_location
+0x310bc		external	<EXTERNAL>::strncasecmp
+0x310c0		external	<EXTERNAL>::snprintf
+0x310c4		external	<EXTERNAL>::__isoc99_sscanf
+0x310c8		external	<EXTERNAL>::bind
+0x310cc		external	<EXTERNAL>::fcntl
+0x310d0		external	<EXTERNAL>::memset
+0x310d4		external	<EXTERNAL>::write
+0x310d8		external	<EXTERNAL>::asprintf
+0x310dc		external	<EXTERNAL>::fclose
+0x310e0		external	<EXTERNAL>::munmap
+0x310e4		external	<EXTERNAL>::pthread_cond_timedwait
+0x310e8		external	<EXTERNAL>::pthread_setspecific
+0x310ec		external	<EXTERNAL>::readdir
+0x310f0		external	<EXTERNAL>::strrchr
+0x310f4		external	<EXTERNAL>::pthread_join
+0x310f8		external	<EXTERNAL>::vsnprintf
+0x310fc		external	<EXTERNAL>::recvmsg
+0x31100		external	<EXTERNAL>::pipe2
+0x31104		external	<EXTERNAL>::pthread_cond_wait
+0x31108		external	<EXTERNAL>::socket
+0x3110c		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x31110		external	<EXTERNAL>::fputs
+0x31114		external	<EXTERNAL>::strncmp
+0x31118		external	<EXTERNAL>::close
+0x3111c		external	<EXTERNAL>::closedir
+0x31120		external	<EXTERNAL>::__assert_fail
+0x31124		external	<EXTERNAL>::pthread_getspecific

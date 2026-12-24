@@ -1,0 +1,232 @@
+address	line	status	symbol
+0x1582c	1	ok	_DT_INIT
+0x1584c	8	ok	android::Mutex::Autolock::~Autolock
+0x15858	15	ok	<EXTERNAL>::android::RefBase::incStrong
+0x15864	22	ok	<EXTERNAL>::network::WifiManager::self
+0x15870	29	ok	<EXTERNAL>::android::String8::~String8
+0x1587c	36	ok	<EXTERNAL>::memcmp
+0x15888	45	ok	android::sp<spnetwork::SPWifiEventListenerImpl>::~sp
+0x15894	53	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x158a0	60	ok	spnetwork::SPWifiEventListenerImpl::registP2pEventListener
+0x158b8	69	ok	spnetwork::SPWifiEventListenerImpl::registApEventListener
+0x158c4	78	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x158d0	85	ok	android::Mutex::lock
+0x158dc	92	ok	<EXTERNAL>::android::SortedVectorImpl::add
+0x158e8	99	ok	<EXTERNAL>::android::VectorImpl::removeItemsAt
+0x158f4	106	ok	<EXTERNAL>::__assert_fail
+0x15900	113	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::~SortedVector
+0x1590c	122	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::~SortedVector
+0x15928	131	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::~SortedVector
+0x15934	140	ok	<EXTERNAL>::gettimeofday
+0x15940	149	ok	<EXTERNAL>::__android_log_print
+0x1594c	156	ok	<EXTERNAL>::android::ProcessState::startThreadPool
+0x15958	163	ok	spnetwork::SPWifiManagerImpl::~SPWifiManagerImpl
+0x15964	170	ok	<EXTERNAL>::__gxx_personality_v0
+0x15970	177	ok	<EXTERNAL>::pthread_mutex_unlock
+0x1597c	186	ok	spnetwork::SPWifiEventListenerImpl::self
+0x15988	193	ok	spnetwork::SPWifiEventListenerImpl::~SPWifiEventListenerImpl
+0x15994	201	ok	<EXTERNAL>::pthread_mutex_lock
+0x159a0	210	ok	spnetwork::SPWifiManagerImpl::SPWifiManagerImpl
+0x159bc	217	ok	<EXTERNAL>::android::RefBase::decStrong
+0x159c8	224	ok	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x159d4	231	ok	spnetwork::SPWifiEventListenerImpl::unregistApEventListener
+0x159e0	240	ok	spnetwork::SPWifiEventListenerImpl::unregistP2pEventListener
+0x159ec	249	ok	<EXTERNAL>::__cxa_end_cleanup
+0x159f8	256	ok	<EXTERNAL>::pthread_mutex_destroy
+0x15a04	265	ok	<EXTERNAL>::android::VectorImpl::clear
+0x15a10	272	ok	<EXTERNAL>::pthread_mutex_init
+0x15a1c	281	ok	spnetwork::SPWifiEventListenerImpl::registStaEventListener
+0x15a28	290	ok	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x15a34	297	ok	<EXTERNAL>::android::RefBase::~RefBase
+0x15a40	304	ok	spnetwork::SPWifiEventListenerImpl::unregistStaEventListener
+0x15a4c	313	ok	spnetwork::SPWifiManagerImpl::checkVerion
+0x15a58	320	ok	<EXTERNAL>::android::RefBase::RefBase
+0x15a64	327	ok	std::operator==
+0x15a70	334	ok	<EXTERNAL>::android::VectorImpl::finish_vector
+0x15a7c	341	ok	<EXTERNAL>::__dynamic_cast
+0x15a88	348	ok	<EXTERNAL>::std::__throw_logic_error
+0x15a94	355	ok	std::__cxx11::string::_M_construct<char_const*>
+0x15ab0	362	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x15abc	369	ok	android::sp<network::WifiEventListenerItf>::~sp
+0x15ac8	377	ok	android::sp<android::ProcessState>::~sp
+0x15ad4	384	ok	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x15ae0	392	ok	spnetwork::SPWifiEventListenerImpl::SPWifiEventListenerImpl
+0x15aec	400	ok	<EXTERNAL>::android::String8::String8
+0x15af8	407	ok	<EXTERNAL>::android::ProcessState::self
+0x15b04	414	ok	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x15b10	421	ok	<EXTERNAL>::std::__cxx11::string::_M_create
+0x15b1c	428	ok	<EXTERNAL>::operator.delete
+0x15b28	435	ok	<EXTERNAL>::operator.new
+0x15b34	444	ok	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x15b40	451	ok	android::sp<network::WifiManager>::~sp
+0x15b4c	458	ok	<EXTERNAL>::__cxa_finalize
+0x15b58	465	ok	entry
+0x15b88	474	ok	FUN_00015b88
+0x15bac	481	ok	FUN_00015bac
+0x15bd8	487	ok	FUN_00015bd8
+0x15c0c	493	ok	_FINI_0
+0x15c4c	504	ok	_INIT_0
+0x15c50	510	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_construct
+0x15c52	517	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_destroy
+0x15c54	524	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_construct
+0x15c56	531	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_destroy
+0x15c58	538	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_construct
+0x15c5a	545	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_destroy
+0x15c5c	552	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_splat
+0x15c78	573	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_splat
+0x15c94	594	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_splat
+0x15cb0	615	ok	android::sp<spnetwork::SPWifiEventListenerImpl>::~sp
+0x15cca	628	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_move_forward
+0x15cd4	638	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_move_backward
+0x15cde	648	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_move_forward
+0x15ce8	658	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_move_backward
+0x15cf2	668	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_move_forward
+0x15cfc	678	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_move_backward
+0x15d06	688	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_copy
+0x15d10	698	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_copy
+0x15d1a	708	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_copy
+0x15d24	718	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::~SortedVector
+0x15d4c	729	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::~SortedVector
+0x15d60	739	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::~SortedVector
+0x15d88	750	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::~SortedVector
+0x15d9c	760	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::~SortedVector
+0x15dc4	771	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::~SortedVector
+0x15dd8	781	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_compare
+0x15df0	800	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_compare
+0x15e08	819	ok	android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_compare
+0x15e20	838	ok	FUN_00015e20
+0x15f04	877	ok	FUN_00015f04
+0x15f60	898	ok	spnetwork::SPWifiManagerImpl::getWifiState
+0x15fac	911	ok	spnetwork::SPWifiManagerImpl::setWifiApConfig
+0x15ff8	924	ok	spnetwork::SPWifiManagerImpl::setWifiApAttribute
+0x16048	938	ok	spnetwork::SPWifiManagerImpl::getWifiApAttribute
+0x16098	952	ok	spnetwork::SPWifiManagerImpl::clearWifiApConfig
+0x160e0	964	ok	spnetwork::SPWifiManagerImpl::enableWifiAp
+0x1612c	977	ok	spnetwork::SPWifiManagerImpl::disableWifiAp
+0x16178	990	ok	spnetwork::SPWifiManagerImpl::enableWifiSta
+0x161c4	1003	ok	spnetwork::SPWifiManagerImpl::enableWifiSta
+0x161cc	1010	ok	spnetwork::SPWifiManagerImpl::disableWifiSta
+0x16218	1023	ok	spnetwork::SPWifiManagerImpl::disableWifiSta
+0x16220	1031	ok	spnetwork::SPWifiManagerImpl::staScan
+0x1626c	1043	ok	spnetwork::SPWifiManagerImpl::staScan
+0x16274	1050	ok	spnetwork::SPWifiManagerImpl::staDisconnect
+0x162c0	1063	ok	spnetwork::SPWifiManagerImpl::staDisconnect
+0x162c8	1070	ok	spnetwork::SPWifiManagerImpl::staIgnoreNetwork
+0x16318	1084	ok	spnetwork::SPWifiManagerImpl::staIgnoreNetwork
+0x16320	1093	ok	spnetwork::SPWifiManagerImpl::setP2pDeviceName
+0x1636c	1106	ok	spnetwork::SPWifiManagerImpl::setP2pDeviceName
+0x16374	1114	ok	spnetwork::SPWifiManagerImpl::setMiraCastPort
+0x163c0	1127	ok	spnetwork::SPWifiManagerImpl::setMiraCastPort
+0x163c8	1134	ok	spnetwork::SPWifiManagerImpl::setMiraCastDeviceType
+0x16414	1147	ok	spnetwork::SPWifiManagerImpl::setMiraCastDeviceType
+0x1641c	1155	ok	spnetwork::SPWifiManagerImpl::enableWifiP2p
+0x16468	1168	ok	spnetwork::SPWifiManagerImpl::enableWifiP2p
+0x16470	1175	ok	spnetwork::SPWifiManagerImpl::disableWifiP2p
+0x164bc	1188	ok	spnetwork::SPWifiManagerImpl::disableWifiP2p
+0x164c4	1196	ok	spnetwork::SPWifiManagerImpl::startP2pGroup
+0x16514	1209	ok	spnetwork::SPWifiManagerImpl::startP2pGroup
+0x1651c	1217	ok	spnetwork::SPWifiManagerImpl::stopP2pGroup
+0x16568	1230	ok	spnetwork::SPWifiManagerImpl::stopP2pGroup
+0x16570	1237	ok	spnetwork::SPWifiManagerImpl::startP2pListen
+0x165c0	1250	ok	spnetwork::SPWifiManagerImpl::startP2pListen
+0x165c8	1258	ok	spnetwork::SPWifiManagerImpl::stopP2pListen
+0x16614	1271	ok	spnetwork::SPWifiManagerImpl::stopP2pListen
+0x1661c	1278	ok	spnetwork::SPWifiManagerImpl::p2pConnect
+0x1666c	1291	ok	spnetwork::SPWifiManagerImpl::p2pConnect
+0x16674	1299	ok	spnetwork::SPWifiManagerImpl::p2pDisconnect
+0x166c0	1312	ok	spnetwork::SPWifiManagerImpl::p2pDisconnect
+0x166c8	1319	ok	spnetwork::SPWifiManagerImpl::getP2pGoInfo
+0x16724	1334	ok	spnetwork::SPWifiManagerImpl::getP2pGoInfo
+0x16868	1343	ok	spnetwork::SPWifiManagerImpl::getVersion
+0x168d4	1359	ok	android::Mutex::Autolock::~Autolock
+0x168e2	1366	ok	android::Mutex::lock
+0x168ec	1375	ok	spnetwork::SPWifiEventListenerImpl::onWifiApEvent
+0x1698c	1407	ok	spnetwork::SPWifiEventListenerImpl::onWifiStaEvent
+0x16a2c	1440	ok	spnetwork::SPWifiEventListenerImpl::onWifiP2pEvent
+0x16acc	1473	ok	spnetwork::SPWifiManager::ReleaseInstance
+0x16b44	1500	ok	spnetwork::SPWifiEventListenerImpl::SPWifiEventListenerImpl
+0x16b4c	1531	ok	spnetwork::SPWifiEventListenerImpl::SPWifiEventListenerImpl
+0x16b54	1557	ok	spnetwork::SPWifiEventListenerImpl::self
+0x16c88	1583	ok	spnetwork::SPWifiEventListenerImpl::~SPWifiEventListenerImpl
+0x16c90	1605	ok	spnetwork::SPWifiEventListenerImpl::~SPWifiEventListenerImpl
+0x16ca2	1613	ok	spnetwork::SPWifiEventListenerImpl::~SPWifiEventListenerImpl
+0x16cb6	1622	ok	spnetwork::SPWifiEventListenerImpl::~SPWifiEventListenerImpl
+0x16cc8	1630	ok	spnetwork::SPWifiEventListenerImpl::~SPWifiEventListenerImpl
+0x16cd0	1656	ok	spnetwork::SPWifiEventListenerImpl::registStaEventListener
+0x16d6c	1688	ok	spnetwork::SPWifiManagerImpl::registStaEventListener
+0x16dd4	1708	ok	spnetwork::SPWifiEventListenerImpl::unregistStaEventListener
+0x16e44	1731	ok	spnetwork::SPWifiManagerImpl::unregistStaEventListener
+0x16e8c	1745	ok	spnetwork::SPWifiEventListenerImpl::registApEventListener
+0x16f28	1777	ok	spnetwork::SPWifiManagerImpl::registApEventListener
+0x16f90	1796	ok	spnetwork::SPWifiEventListenerImpl::unregistApEventListener
+0x17000	1819	ok	spnetwork::SPWifiManagerImpl::unregistApEventListener
+0x17048	1833	ok	spnetwork::SPWifiEventListenerImpl::registP2pEventListener
+0x170e4	1865	ok	spnetwork::SPWifiManagerImpl::registP2pEventListener
+0x1714c	1885	ok	spnetwork::SPWifiEventListenerImpl::unregistP2pEventListener
+0x171bc	1908	ok	spnetwork::SPWifiManagerImpl::unregistP2pEventListener
+0x17204	1922	ok	android::sp<android::ProcessState>::~sp
+0x1721e	1935	ok	android::sp<network::WifiManager>::~sp
+0x17238	1948	ok	spnetwork::SPWifiManagerImpl::~SPWifiManagerImpl
+0x17298	1965	ok	spnetwork::SPWifiManagerImpl::~SPWifiManagerImpl
+0x172a0	1972	ok	spnetwork::SPWifiManagerImpl::~SPWifiManagerImpl
+0x172a8	1979	ok	spnetwork::SPWifiManagerImpl::~SPWifiManagerImpl
+0x172bc	1988	ok	spnetwork::SPWifiManagerImpl::~SPWifiManagerImpl
+0x172c4	1995	ok	spnetwork::SPWifiManagerImpl::~SPWifiManagerImpl
+0x172cc	2002	ok	android::sp<network::WifiEventListenerItf>::~sp
+0x172e8	2015	ok	spnetwork::SPWifiManagerImpl::SPWifiManagerImpl
+0x17410	2065	ok	std::operator==
+0x17434	2088	ok	std::__cxx11::string::_M_construct<char_const*>
+0x1747c	2110	ok	spnetwork::SPWifiManagerImpl::staConnect
+0x1752c	2140	ok	spnetwork::SPWifiManagerImpl::staConnect
+0x17534	2149	ok	spnetwork::SPWifiManagerImpl::checkVerion
+0x175f0	2178	ok	spnetwork::SPWifiManager::create
+0x17688	2204	ok	_DT_FINI
+0x2a004		external	<EXTERNAL>::android::RefBase::incStrong
+0x2a008		external	<EXTERNAL>::network::WifiManager::self
+0x2a00c		external	<EXTERNAL>::android::String8::~String8
+0x2a010		external	<EXTERNAL>::memcmp
+0x2a014		external	<EXTERNAL>::android::RefBase::onFirstRef
+0x2a018		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x2a01c		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x2a020		external	<EXTERNAL>::__gmon_start__
+0x2a024		external	<EXTERNAL>::std::__cxx11::string::compare
+0x2a028		external	<EXTERNAL>::android::SortedVectorImpl::add
+0x2a02c		external	<EXTERNAL>::android::VectorImpl::removeItemsAt
+0x2a030		external	<EXTERNAL>::__assert_fail
+0x2a034		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2a038		external	<EXTERNAL>::__cxa_pure_virtual
+0x2a03c		external	<EXTERNAL>::__aeabi_atexit
+0x2a040		external	<EXTERNAL>::android::RefBase::onLastStrongRef
+0x2a044		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x2a048		external	<EXTERNAL>::gettimeofday
+0x2a04c		external	<EXTERNAL>::__android_log_print
+0x2a050		external	<EXTERNAL>::android::ProcessState::startThreadPool
+0x2a054		external	<EXTERNAL>::__gxx_personality_v0
+0x2a058		external	<EXTERNAL>::pthread_mutex_unlock
+0x2a05c		external	<EXTERNAL>::pthread_mutex_lock
+0x2a060		external	<EXTERNAL>::memcpy
+0x2a064		external	<EXTERNAL>::android::RefBase::decStrong
+0x2a068		external	<EXTERNAL>::android::SortedVectorImpl::~SortedVectorImpl
+0x2a06c		external	<EXTERNAL>::__cxa_end_cleanup
+0x2a070		external	<EXTERNAL>::pthread_mutex_destroy
+0x2a074		external	<EXTERNAL>::android::VectorImpl::clear
+0x2a078		external	<EXTERNAL>::pthread_mutex_init
+0x2a07c		external	<EXTERNAL>::std::__cxx11::string::_S_copy_chars
+0x2a080		external	<EXTERNAL>::android::RefBase::~RefBase
+0x2a08c		external	<EXTERNAL>::android::RefBase::RefBase
+0x2a090		external	<EXTERNAL>::android::VectorImpl::finish_vector
+0x2a094		external	<EXTERNAL>::__dynamic_cast
+0x2a098		external	<EXTERNAL>::std::__throw_logic_error
+0x2a09c		external	<EXTERNAL>::memmove
+0x2a0a0		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x2a0a4		external	<EXTERNAL>::android::SortedVectorImpl::SortedVectorImpl
+0x2a0a8		external	<EXTERNAL>::android::String8::String8
+0x2a0ac		external	<EXTERNAL>::android::RefBase::onLastWeakRef
+0x2a0b0		external	<EXTERNAL>::android::ProcessState::self
+0x2a0b4		external	<EXTERNAL>::android::SortedVectorImpl::indexOf
+0x2a0b8		external	<EXTERNAL>::android::RefBase::onIncStrongAttempted
+0x2a0bc		external	<EXTERNAL>::std::__cxx11::string::_M_create
+0x2a0c0		external	<EXTERNAL>::operator.delete
+0x2a0c4		external	<EXTERNAL>::operator.new
+0x2a0c8		external	<EXTERNAL>::std::__cxx11::string::_M_assign
+0x2a0d0		external	<EXTERNAL>::__cxa_finalize

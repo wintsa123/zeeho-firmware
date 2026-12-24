@@ -1,0 +1,118 @@
+address	line	status	symbol
+0x10d80	1	ok	_DT_INIT
+0x10da0	8	ok	<EXTERNAL>::abort
+0x10dac	15	ok	<EXTERNAL>::operator.new[]
+0x10db8	24	ok	<EXTERNAL>::__libc_start_main
+0x10dc4	31	ok	<EXTERNAL>::operator.delete[]
+0x10dd0	38	ok	<EXTERNAL>::audio::SPAudioRecord::create
+0x10de8	46	ok	<EXTERNAL>::strncpy
+0x10df4	55	ok	<EXTERNAL>::fclose
+0x10e00	64	ok	<EXTERNAL>::strcasecmp
+0x10e0c	73	ok	<EXTERNAL>::fopen
+0x10e18	82	ok	<EXTERNAL>::memset
+0x10e24	91	ok	<EXTERNAL>::strrchr
+0x10e30	100	ok	<EXTERNAL>::perror
+0x10e3c	107	ok	<EXTERNAL>::backtrace_symbols
+0x10e48	114	ok	<EXTERNAL>::__cxa_pure_virtual
+0x10e54	121	ok	<EXTERNAL>::free
+0x10e60	128	ok	<EXTERNAL>::fseek
+0x10e6c	137	ok	<EXTERNAL>::__gxx_personality_v0
+0x10e78	144	ok	<EXTERNAL>::audio::SPAudioRecord::destroy
+0x10e84	151	ok	<EXTERNAL>::memcpy
+0x10e90	160	ok	<EXTERNAL>::feof
+0x10eac	169	ok	<EXTERNAL>::strtol
+0x10eb8	178	ok	<EXTERNAL>::__cxa_end_cleanup
+0x10ec4	185	ok	<EXTERNAL>::backtrace
+0x10ed0	192	ok	<EXTERNAL>::audio::SPAudioTrack::create
+0x10edc	200	ok	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x10ee8	207	ok	<EXTERNAL>::audio::SPAudioRecord::create
+0x10ef8	214	ok	<EXTERNAL>::fwrite
+0x10f04	223	ok	<EXTERNAL>::audio::SPAudioTrack::destroy
+0x10f10	230	ok	<EXTERNAL>::fprintf
+0x10f1c	239	ok	<EXTERNAL>::sigaction
+0x10f28	248	ok	<EXTERNAL>::fputc
+0x10f34	257	ok	<EXTERNAL>::sleep
+0x10f40	266	ok	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x10f4c	273	ok	<EXTERNAL>::prctl
+0x10f68	282	ok	<EXTERNAL>::strncmp
+0x10f74	291	ok	<EXTERNAL>::operator.delete
+0x10f80	298	ok	<EXTERNAL>::operator.new
+0x10f8c	307	ok	<EXTERNAL>::strcmp
+0x10f98	316	ok	<EXTERNAL>::exit
+0x10fa4	323	ok	FUN_00010fa4
+0x11f28	833	ok	entry
+0x11f58	844	ok	FUN_00011f58
+0x11f7c	851	ok	FUN_00011f7c
+0x11fa0	857	ok	FUN_00011fa0
+0x11fcc	863	ok	_FINI_0
+0x11fe4	873	ok	_INIT_0
+0x11ffc	879	ok	FUN_00011ffc
+0x12060	915	ok	FUN_00012060
+0x120b8	936	ok	FUN_000120b8
+0x120bc	942	ok	FUN_000120bc
+0x120d0	949	ok	FUN_000120d0
+0x120f0	957	ok	FUN_000120f0
+0x12140	965	ok	FUN_00012140
+0x1217c	981	ok	FUN_0001217c
+0x122a0	1020	ok	FUN_000122a0
+0x122b4	1028	ok	FUN_000122b4
+0x122e0	1050	ok	FUN_000122e0
+0x124b4	1084	ok	FUN_000124b4
+0x125a4	1124	ok	FUN_000125a4
+0x125f4	1141	ok	FUN_000125f4
+0x12608	1149	ok	FUN_00012608
+0x1286c	1210	ok	FUN_0001286c
+0x1290c	1238	ok	FUN_0001290c
+0x129cc	1273	ok	FUN_000129cc
+0x12bac	1289	ok	FUN_00012bac
+0x12cac	1354	ok	FUN_00012cac
+0x12cc0	1363	ok	FUN_00012cc0
+0x12cd4	1380	ok	FUN_00012cd4
+0x12ce4	1397	ok	FUN_00012ce4
+0x12d00	1406	ok	FUN_00012d00
+0x12d84	1432	ok	FUN_00012d84
+0x12dc8	1449	ok	_DT_FINI
+0x26000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x26004		external	<EXTERNAL>::__gmon_start__
+0x26014		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x26018		external	<EXTERNAL>::audio::SPAudioRecord::create
+0x2601c		external	<EXTERNAL>::__cxa_end_cleanup
+0x26020		external	<EXTERNAL>::operator.new
+0x26024		external	<EXTERNAL>::fopen
+0x26028		external	<EXTERNAL>::operator.delete[]
+0x2602c		external	<EXTERNAL>::free
+0x26030		external	<EXTERNAL>::audio::SPAudioRecord::destroy
+0x26034		external	<EXTERNAL>::backtrace
+0x26038		external	<EXTERNAL>::sigaction
+0x2603c		external	<EXTERNAL>::__libc_start_main
+0x26040		external	<EXTERNAL>::strcasecmp
+0x26044		external	<EXTERNAL>::backtrace_symbols
+0x26048		external	<EXTERNAL>::perror
+0x2604c		external	<EXTERNAL>::strrchr
+0x26050		external	<EXTERNAL>::audio::SPAudioSetting::destroy
+0x26054		external	<EXTERNAL>::audio::SPAudioTrack::destroy
+0x26058		external	<EXTERNAL>::fprintf
+0x2605c		external	<EXTERNAL>::abort
+0x26060		external	<EXTERNAL>::fread
+0x26064		external	<EXTERNAL>::fseek
+0x26068		external	<EXTERNAL>::operator.new[]
+0x2606c		external	<EXTERNAL>::exit
+0x26070		external	<EXTERNAL>::memset
+0x26074		external	<EXTERNAL>::feof
+0x26078		external	<EXTERNAL>::audio::SPAudioTrack::create
+0x2607c		external	<EXTERNAL>::operator.delete
+0x26080		external	<EXTERNAL>::strncpy
+0x26084		external	<EXTERNAL>::__gxx_personality_v0
+0x26088		external	<EXTERNAL>::memcpy
+0x2608c		external	<EXTERNAL>::sleep
+0x26090		external	<EXTERNAL>::strncmp
+0x26094		external	<EXTERNAL>::__cxa_pure_virtual
+0x26098		external	<EXTERNAL>::fputc
+0x2609c		external	<EXTERNAL>::fclose
+0x260a0		external	<EXTERNAL>::audio::SPAudioSetting::createSource
+0x260a4		external	<EXTERNAL>::strcmp
+0x260a8		external	<EXTERNAL>::strtol
+0x260ac		external	<EXTERNAL>::audio::SPAudioRecord::create
+0x260b0		external	<EXTERNAL>::prctl
+0x260b4		external	<EXTERNAL>::ftell
+0x260b8		external	<EXTERNAL>::fwrite

@@ -1,0 +1,74 @@
+address	line	status	symbol
+0x10994	1	ok	_DT_INIT
+0x109b4	8	ok	<EXTERNAL>::sync
+0x109cc	15	ok	<EXTERNAL>::GL_SemaphoreGive
+0x109d8	22	ok	<EXTERNAL>::system
+0x109e4	31	ok	<EXTERNAL>::GL_SemaphoreCreate
+0x109f0	38	ok	<EXTERNAL>::memset
+0x109fc	47	ok	<EXTERNAL>::fsync
+0x10a08	56	ok	<EXTERNAL>::GL_SemaphoreTake
+0x10a24	63	ok	<EXTERNAL>::free
+0x10a30	70	ok	<EXTERNAL>::read
+0x10a3c	79	ok	<EXTERNAL>::write
+0x10a48	88	ok	<EXTERNAL>::__android_log_print
+0x10a54	95	ok	<EXTERNAL>::memcpy
+0x10a60	104	ok	<EXTERNAL>::IPC_FunctionCall
+0x10a6c	111	ok	<EXTERNAL>::strcpy
+0x10a78	120	ok	<EXTERNAL>::open64
+0x10a84	129	ok	<EXTERNAL>::close
+0x10a90	138	ok	<EXTERNAL>::lseek64
+0x10a9c	147	ok	<EXTERNAL>::malloc
+0x10aa8	156	ok	<EXTERNAL>::strcat
+0x10ab4	165	ok	<EXTERNAL>::ftruncate64
+0x10ac0	174	ok	<EXTERNAL>::__cxa_finalize
+0x10acc	181	ok	<EXTERNAL>::sprintf
+0x10ad8	190	ok	entry
+0x10afc	197	ok	FUN_00010afc
+0x10b28	203	ok	FUN_00010b28
+0x10b5c	209	ok	_FINI_0
+0x10b9c	220	ok	_INIT_0
+0x10ba0	226	ok	FUN_00010ba0
+0x10bf0	253	ok	FUN_00010bf0
+0x10c14	264	ok	FUN_00010c14
+0x10c98	347	ok	FUN_00010c98
+0x10d1c	430	ok	FUN_00010d1c
+0x10e70	495	ok	FUN_00010e70
+0x10e8c	513	ok	FUN_00010e8c
+0x1148c	831	ok	SP_NVM_Initialize
+0x11508	851	ok	SP_NVM_Init_Section_Params
+0x11758	1018	ok	SP_NVM_Init_Section_DMem
+0x117e0	1048	ok	SP_NVM_Write_Section
+0x11c44	1304	ok	SP_NVM_Read_Section
+0x11cfc	1339	ok	SP_NVM_Get_Sect_Size
+0x11d64	1361	ok	SP_NVM_Remove_Section
+0x11ed8	1496	ok	Hal_TCON_SET_BackLight_OnOff_Ex
+0x11f20	1510	ok	Hal_TCON_GET_PWM_Duty
+0x11f80	1533	ok	Hal_TCON_SET_PWM_Duty
+0x11fcc	1551	ok	FUN_00011fcc
+0x11fd8	1558	ok	_DT_FINI
+0x24000		external	<EXTERNAL>::sync
+0x24004		external	<EXTERNAL>::__gmon_start__
+0x24008		external	<EXTERNAL>::GL_SemaphoreGive
+0x2400c		external	<EXTERNAL>::system
+0x24010		external	<EXTERNAL>::GL_SemaphoreCreate
+0x24014		external	<EXTERNAL>::memset
+0x24018		external	<EXTERNAL>::fsync
+0x2401c		external	<EXTERNAL>::GL_SemaphoreTake
+0x24020		external	<EXTERNAL>::__fxstat64
+0x24024		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x24028		external	<EXTERNAL>::free
+0x2402c		external	<EXTERNAL>::read
+0x24030		external	<EXTERNAL>::write
+0x24034		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x24038		external	<EXTERNAL>::__android_log_print
+0x2403c		external	<EXTERNAL>::memcpy
+0x24040		external	<EXTERNAL>::IPC_FunctionCall
+0x24044		external	<EXTERNAL>::strcpy
+0x24048		external	<EXTERNAL>::open64
+0x2404c		external	<EXTERNAL>::close
+0x24050		external	<EXTERNAL>::lseek64
+0x24054		external	<EXTERNAL>::malloc
+0x24058		external	<EXTERNAL>::strcat
+0x2405c		external	<EXTERNAL>::ftruncate64
+0x24060		external	<EXTERNAL>::__cxa_finalize
+0x24064		external	<EXTERNAL>::sprintf

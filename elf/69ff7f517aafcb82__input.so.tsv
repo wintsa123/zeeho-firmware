@@ -1,0 +1,40 @@
+address	line	status	symbol
+0x10564	1	ok	_DT_INIT
+0x10584	8	ok	<EXTERNAL>::calloc
+0x10590	17	ok	<EXTERNAL>::__cxa_finalize
+0x1059c	24	ok	<EXTERNAL>::read
+0x105a8	33	ok	<EXTERNAL>::free
+0x105b4	40	ok	<EXTERNAL>::memcpy
+0x105c0	49	ok	<EXTERNAL>::tslib_parse_vars
+0x105cc	56	ok	<EXTERNAL>::fwrite
+0x105d8	65	ok	<EXTERNAL>::ioctl
+0x105e4	74	ok	<EXTERNAL>::malloc
+0x105fc	83	ok	<EXTERNAL>::strtoul
+0x10608	92	ok	<EXTERNAL>::fprintf
+0x10614	101	ok	<EXTERNAL>::__errno_location
+0x10620	110	ok	entry
+0x10644	117	ok	FUN_00010644
+0x10670	123	ok	FUN_00010670
+0x106a4	129	ok	_FINI_0
+0x106e4	140	ok	_INIT_0
+0x106e8	146	ok	input_mod_init
+0x10788	180	ok	FUN_00010788
+0x107fc	214	ok	FUN_000107fc
+0x10a9c	317	ok	FUN_00010a9c
+0x11378	854	ok	FUN_00011378
+0x11730	1105	ok	_DT_FINI
+0x23000		external	<EXTERNAL>::calloc
+0x23004		external	<EXTERNAL>::__cxa_finalize
+0x23008		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x2300c		external	<EXTERNAL>::read
+0x23010		external	<EXTERNAL>::free
+0x23014		external	<EXTERNAL>::memcpy
+0x23018		external	<EXTERNAL>::tslib_parse_vars
+0x23020		external	<EXTERNAL>::fwrite
+0x23024		external	<EXTERNAL>::ioctl
+0x23028		external	<EXTERNAL>::malloc
+0x2302c		external	<EXTERNAL>::__gmon_start__
+0x23030		external	<EXTERNAL>::strtoul
+0x23034		external	<EXTERNAL>::fprintf
+0x23038		external	<EXTERNAL>::__errno_location
+0x2303c		external	<EXTERNAL>::_ITM_registerTMCloneTable

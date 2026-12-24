@@ -1,0 +1,436 @@
+address	line	status	symbol
+0x15e30	1	ok	_DT_INIT
+0x15e50	8	ok	BT936Plugin::getBT936Module
+0x15e5c	15	ok	__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::~_Save_errno
+0x15e68	25	ok	<EXTERNAL>::BT936Control::getThreadRun
+0x15e74	32	ok	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x15e80	39	ok	<EXTERNAL>::QString::indexOf
+0x15e8c	46	ok	BT936Module::responseDeviceAddrName
+0x15e98	53	ok	<EXTERNAL>::std::__cxx11::string::find
+0x15ea8	60	ok	<EXTERNAL>::QMetaObject::activate
+0x15eb4	67	ok	BT936Module::bt936CallBackPIN
+0x15ec0	74	ok	BT936Module::version_parse
+0x15ecc	81	ok	BT936Module::bt936CallBackError
+0x15ed8	88	ok	BT936Module::responseATEMode
+0x15ee4	95	ok	BT936Module::responseEnableStatus
+0x15ef0	102	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared
+0x15efc	109	ok	BT936Module::bt936CallBackHFPStatus
+0x15f08	116	ok	BT936Module::bt936CallBackScan
+0x15f14	123	ok	<EXTERNAL>::strtol
+0x15f20	132	ok	BT936Module::bt936CallBackBatteryStatus
+0x15f2c	139	ok	<EXTERNAL>::BT936Control::getInstance
+0x15f38	146	ok	<EXTERNAL>::QObject::qt_metacall
+0x15f3c	153	ok	<EXTERNAL>::QObject::qt_metacall
+0x15f48	160	ok	<EXTERNAL>::BtDFU
+0x15f54	167	ok	BT936Module::responseConnectionStatus
+0x15f64	174	ok	QDebug::maybeSpace
+0x15f70	181	ok	QDebug::~QDebug
+0x15f7c	188	ok	<EXTERNAL>::__gxx_personality_v0
+0x15f88	195	ok	<EXTERNAL>::std::__cxx11::string::operator=
+0x15f94	202	ok	BT936Module::bt936CallBackConnectionStatus
+0x15fa0	209	ok	QMetaTypeId<std::vector<_Pair_List,std::allocator<_Pair_List>>>::qt_metatype_id
+0x15fac	216	ok	BT936Module::bt936CallBackPairListCount
+0x15fb8	223	ok	<EXTERNAL>::std::__cxx11::string::substr
+0x15fd4	230	ok	BT936Module::~BT936Module
+0x15fe0	237	ok	BT936Module::final
+0x15fec	244	ok	std::_Vector_base<_Pair_List,std::allocator<_Pair_List>>::~_Vector_base
+0x15ff8	253	ok	BT936Module::bt936CallBackVersion
+0x16004	260	ok	<EXTERNAL>::BT936Control::stopATResponse
+0x16010	267	ok	<EXTERNAL>::QString::left
+0x1601c	274	ok	DFUProgressThread::~DFUProgressThread
+0x16028	281	ok	<EXTERNAL>::std::__throw_bad_alloc
+0x16034	288	ok	BT936Module::responseOTAMode
+0x16040	295	ok	<EXTERNAL>::QTextStream::operator<<
+0x1604c	302	ok	QString::fromUtf8
+0x16058	309	ok	BT936Module::responsePrimaryDevice
+0x16064	316	ok	<EXTERNAL>::BT936Control::bt_serial_close
+0x16070	323	ok	QString::QString
+0x1607c	330	ok	<EXTERNAL>::std::__throw_out_of_range
+0x16088	337	ok	<EXTERNAL>::QString::fromAscii_helper
+0x16094	344	ok	BT936Module::bt936CallBackDiscoverMode
+0x160a0	351	ok	BT936Module::bt936CallBackA2dpStreamStatus
+0x160ac	358	ok	<EXTERNAL>::QMessageLogger::debug
+0x160b8	365	ok	BT936Module::responseDiscoverMode
+0x160c8	372	ok	<EXTERNAL>::operator.delete
+0x160d4	379	ok	<EXTERNAL>::BT936Control::bt_serial_open
+0x160e0	386	ok	<EXTERNAL>::memset
+0x160ec	395	ok	<EXTERNAL>::__aeabi_atexit
+0x160f8	402	ok	BT936Module::responsePIN
+0x16104	409	ok	BT936Module::responsePairList
+0x16110	416	ok	BT936Module::responseAutoConnectStatus
+0x1611c	423	ok	<EXTERNAL>::std::__cxx11::string::string
+0x16128	430	ok	QWeakPointer<QObject>::assign<QObject>
+0x16134	440	ok	QSharedPointer<spappframework::ModuleProperty>::deref
+0x16140	447	ok	<EXTERNAL>::QArrayData::deallocate
+0x1614c	454	ok	<EXTERNAL>::QTextStream::~QTextStream
+0x16158	461	ok	<EXTERNAL>::QThread::QThread
+0x16164	468	ok	<EXTERNAL>::QTextStream::operator<<
+0x16170	475	ok	BT936Module::responseA2DPStatus
+0x1617c	482	ok	<EXTERNAL>::memmove
+0x16188	491	ok	BT936Module::responseSetVolume
+0x16194	498	ok	<EXTERNAL>::std::terminate
+0x161a0	505	ok	BT936Module::bt936CallBackConnMode
+0x161ac	512	ok	<EXTERNAL>::BT936Control::startATResponse
+0x161b8	519	ok	<EXTERNAL>::strcpy
+0x161c4	528	ok	<EXTERNAL>::QTextStream::operator<<
+0x161d0	535	ok	<EXTERNAL>::QString::chop
+0x161dc	542	ok	BT936Module::responseVersion
+0x161e8	549	ok	QtPrivate::RefCount::ref
+0x161f4	556	ok	<EXTERNAL>::QThread::currentThreadId
+0x16200	563	ok	<EXTERNAL>::qt_message_output
+0x1620c	570	ok	BT936Module::bt936CallBackDeviceAddrName
+0x16218	577	ok	BT936Module::responseCallingStatus
+0x16224	584	ok	BT936Module::bt936CallBackName
+0x16230	591	ok	<EXTERNAL>::BT936Module::responseProfile
+0x1623c	598	ok	QSharedPointer<QStringList>::QSharedPointer
+0x16248	607	ok	<EXTERNAL>::QThread::wait
+0x16254	614	ok	<EXTERNAL>::QThread::sleep
+0x16260	621	ok	<EXTERNAL>::QTextStream::operator<<
+0x1626c	628	ok	QSharedPointer<BT936Plugin>::~QSharedPointer
+0x16278	635	ok	<EXTERNAL>::std::__cxx11::string::compare
+0x16284	642	ok	DFUProgressThread::quit
+0x16290	649	ok	BT936Module::bt936CallBackA2DPStatus
+0x1629c	656	ok	BT936Module::bt936CallBackPrimaryDevice
+0x162a8	663	ok	QDebug::operator<<
+0x162b4	670	ok	BT936Module::initial
+0x162c0	677	ok	BT936Plugin::BT936Plugin
+0x162cc	684	ok	<EXTERNAL>::__cxa_guard_acquire
+0x162d8	691	ok	BT936Module::bt936CallBackAddr
+0x162e4	698	ok	BT936Module::responseConnMode
+0x162f0	705	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared
+0x162fc	712	ok	<EXTERNAL>::operator.new
+0x16308	721	ok	<EXTERNAL>::QListData::dispose
+0x16314	728	ok	<EXTERNAL>::GetProgress
+0x16320	735	ok	BT936Module::responseAddr
+0x1632c	742	ok	<EXTERNAL>::std::__throw_invalid_argument
+0x16338	749	ok	<EXTERNAL>::sleep
+0x16344	758	ok	<EXTERNAL>::QString::endsWith
+0x16350	765	ok	<EXTERNAL>::__cxa_begin_catch
+0x1635c	772	ok	QSharedPointer<BT936Module>::~QSharedPointer
+0x16368	779	ok	QDebug::operator<<
+0x16374	786	ok	QBasicAtomicOps<4>::ref<int>
+0x16384	795	ok	QBasicAtomicOps<4>::deref<int>
+0x16390	804	ok	BT936Module::responseError
+0x1639c	811	ok	<EXTERNAL>::BT936Module::responsePairMode
+0x163a8	818	ok	<EXTERNAL>::QObject::QObject
+0x163b4	825	ok	<EXTERNAL>::QThread::start
+0x163c0	832	ok	QDebug::operator<<
+0x163cc	839	ok	<EXTERNAL>::QString::fromUtf8_helper
+0x163d8	846	ok	<EXTERNAL>::QThread::~QThread
+0x163e4	853	ok	QByteArray::~QByteArray
+0x163f0	860	ok	<EXTERNAL>::QObject::connect
+0x163fc	867	ok	<EXTERNAL>::QString::compare
+0x16408	874	ok	BT936Module::responseBatteryStatus
+0x16414	881	ok	BT936Module::bt936CallBackAutoConnectStatus
+0x16420	888	ok	<EXTERNAL>::memcpy
+0x1642c	897	ok	BT936Module::responseMusicStatus
+0x16438	904	ok	<EXTERNAL>::__cxa_end_catch
+0x16444	911	ok	QSharedPointer<QStringList>::~QSharedPointer
+0x16450	918	ok	std::__cxx11::stoi
+0x1645c	925	ok	<EXTERNAL>::__cxa_guard_release
+0x16478	932	ok	std::vector<_Pair_List,std::allocator<_Pair_List>>::_M_realloc_insert<_Pair_List_const&>
+0x16484	940	ok	<EXTERNAL>::strlen
+0x16490	949	ok	BT936Module::bt936CallBackATEMode
+0x1649c	956	ok	BT936Module::bt936CallBackPairList
+0x164a8	963	ok	BT936Module::responseHFPStatus
+0x164b4	970	ok	BT936Module::BT936Module
+0x164c0	977	ok	BT936Module::bt936CallBackCallingStatus
+0x164cc	984	ok	QSharedPointer<QStringList>::QSharedPointer
+0x164d8	992	ok	BT936Plugin::~BT936Plugin
+0x164e4	999	ok	<EXTERNAL>::__dynamic_cast
+0x164f0	1006	ok	<EXTERNAL>::QMetaObject::normalizedType
+0x164fc	1013	ok	BT936Module::bt936CallBackDFUProgress
+0x16508	1020	ok	BT936Module::bt936CallBackMusicStatus
+0x16514	1027	ok	<EXTERNAL>::QMetaType::registerNormalizedType
+0x16520	1034	ok	<EXTERNAL>::QTextStream::operator<<
+0x1652c	1041	ok	BT936Module::bt936CallBackSetVolume
+0x16538	1048	ok	BT936Module::responseScan
+0x16544	1055	ok	<EXTERNAL>::std::__throw_length_error
+0x16550	1062	ok	QWeakPointer<QObject>::~QWeakPointer
+0x1655c	1069	ok	BT936Module::bt936CallBackOTAMode
+0x16568	1076	ok	<EXTERNAL>::strcmp
+0x16574	1085	ok	<EXTERNAL>::BT936Module::responseAVRCPStatus
+0x16580	1092	ok	<EXTERNAL>::__errno_location
+0x1658c	1101	ok	BT936Module::responseName
+0x16598	1108	ok	<EXTERNAL>::QObject::~QObject
+0x165a4	1115	ok	BT936Module::responsePairListCount
+0x165b0	1122	ok	BT936Module::responseA2dpStreamStatus
+0x165bc	1129	ok	BT936Module::sent_command
+0x165c8	1136	ok	<EXTERNAL>::BT936Control::sendATCommand
+0x165d4	1143	ok	<EXTERNAL>::__cxa_end_cleanup
+0x165e0	1150	ok	<EXTERNAL>::spappframework::ModuleProperty::ModuleProperty
+0x165ec	1157	ok	QString::~QString
+0x165f8	1164	ok	BT936Module::bt936CallBackEnableStatus
+0x16604	1171	ok	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x16610	1178	ok	DFUProgressThread::DFUProgressThread
+0x1661c	1185	ok	BT936Module::responseDFUProgress
+0x16628	1192	ok	std::vector<_Pair_List,std::allocator<_Pair_List>>::vector
+0x16640	1201	ok	<EXTERNAL>::__cxa_finalize
+0x1664c	1208	ok	QtPrivate::RefCount::deref
+0x16658	1215	ok	<EXTERNAL>::vsnprintf
+0x16664	1224	ok	QDebug::operator<<
+0x16670	1231	ok	<EXTERNAL>::BT936Module::responseStatus
+0x1667c	1238	ok	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x16688	1245	ok	<EXTERNAL>::spappframework::ModuleManager::self
+0x16694	1252	ok	entry
+0x166b8	1259	ok	FUN_000166b8
+0x166e4	1265	ok	FUN_000166e4
+0x16718	1271	ok	_FINI_0
+0x16758	1282	ok	_INIT_0
+0x1675c	1288	ok	spappframework::Module::getModuleObj
+0x16760	1294	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<BT936Module,QtSharedPointer::NormalDeleter>::deleter
+0x1676c	1307	ok	QString::fromUtf8
+0x1678c	1317	ok	QString::QString
+0x167ae	1334	ok	QDebug::maybeSpace
+0x167c2	1343	ok	QDebug::operator<<
+0x167d6	1351	ok	QDebug::operator<<
+0x167ea	1359	ok	QDebug::operator<<
+0x16810	1371	ok	BT936Module::BT936Module
+0x16848	1385	ok	DFUProgressThread::quit
+0x1684e	1392	ok	BT936Plugin::startup
+0x1685a	1398	ok	BT936Plugin::getModuleObj
+0x1685e	1404	ok	__gnu_cxx::__stoa<long,int,char,int>(long(*)(char_const*,char**,int),char_const*,char_const*,unsigned_int*,int)::_Save_errno::~_Save_errno
+0x16874	1419	ok	std::__cxx11::stoi
+0x168e0	1460	ok	QSharedPointer<QStringList>::QSharedPointer
+0x16914	1483	ok	QBasicAtomicOps<4>::ref<int>
+0x1692e	1498	ok	QSharedPointer<QStringList>::QSharedPointer
+0x1694c	1515	ok	BT936Plugin::getProperty
+0x16962	1531	ok	QtPrivate::RefCount::ref
+0x16978	1548	ok	BT936Plugin::getBT936Module
+0x16996	1565	ok	QBasicAtomicOps<4>::deref<int>
+0x169b0	1580	ok	QtPrivate::RefCount::deref
+0x169c4	1595	ok	QString::~QString
+0x169de	1607	ok	QDebug::operator<<
+0x16a12	1622	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter
+0x16a52	1650	ok	FUN_00016a52
+0x16a78	1667	ok	QSharedPointer<BT936Module>::~QSharedPointer
+0x16a88	1677	ok	DFUProgressThread::~DFUProgressThread
+0x16aa8	1686	ok	FUN_00016aa8
+0x16ab0	1694	ok	DFUProgressThread::~DFUProgressThread
+0x16ac2	1702	ok	QSharedPointer<BT936Plugin>::~QSharedPointer
+0x16ad2	1712	ok	QSharedPointer<QStringList>::~QSharedPointer
+0x16ae2	1722	ok	QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter
+0x16b08	1740	ok	std::vector<_Pair_List,std::allocator<_Pair_List>>::_M_realloc_insert<_Pair_List_const&>
+0x16bbc	1806	ok	QSharedPointer<spappframework::ModuleProperty>::deref
+0x16bc4	1816	ok	BT936Plugin::~BT936Plugin
+0x16c18	1835	ok	BT936Plugin::~BT936Plugin
+0x16c2c	1843	ok	BT936Module::~BT936Module
+0x16c64	1856	ok	BT936Module::~BT936Module
+0x16c76	1864	ok	QDebug::~QDebug
+0x16ce4	1893	ok	BT936Module::initial
+0x1716c	2016	ok	BT936Plugin::initial
+0x171d8	2050	ok	BT936Module::final
+0x17370	2107	ok	BT936Plugin::final
+0x17380	2116	ok	BT936Module::responseError
+0x17414	2144	ok	BT936Module::responseScan
+0x17898	2299	ok	BT936Module::responseName
+0x17950	2330	ok	BT936Module::responseVersion
+0x17a20	2367	ok	BT936Module::responseAddr
+0x17ad8	2398	ok	BT936Module::responsePairList
+0x180b8	2604	ok	BT936Module::responsePIN
+0x18170	2635	ok	BT936Module::responseDiscoverMode
+0x18210	2664	ok	BT936Module::responseConnMode
+0x182b0	2693	ok	BT936Module::responseHFPStatus
+0x18368	2724	ok	BT936Module::responseA2DPStatus
+0x18420	2755	ok	BT936Module::responseDeviceAddrName
+0x1879c	2873	ok	BT936Module::responseMusicStatus
+0x18840	2902	ok	BT936Module::responseConnectionStatus
+0x18914	2935	ok	BT936Module::responseEnableStatus
+0x189b8	2964	ok	BT936Module::responseAutoConnectStatus
+0x18a84	3002	ok	BT936Module::responseDFUProgress
+0x18b28	3031	ok	BT936Module::responseCallingStatus
+0x18bcc	3060	ok	BT936Module::responseBatteryStatus
+0x18cd0	3104	ok	BT936Module::responsePairListCount
+0x18d54	3130	ok	BT936Module::responseA2dpStreamStatus
+0x18dd8	3156	ok	BT936Module::responseOTAMode
+0x18e5c	3182	ok	BT936Module::responsePrimaryDevice
+0x18f10	3212	ok	BT936Module::responseATEMode
+0x18f94	3238	ok	BT936Module::responseSetVolume
+0x19018	3264	ok	BT936Module::version_parse
+0x19280	3346	ok	BT936Module::sent_command
+0x1934c	3388	ok	BT936Module::setBtEnable
+0x19488	3442	ok	BT936Module::ScanDevice
+0x195d0	3500	ok	BT936Module::getName
+0x19774	3564	ok	BT936Module::setName
+0x1991c	3628	ok	BT936Module::getVersion
+0x19a4c	3680	ok	BT936Module::getAddr
+0x19b7c	3732	ok	BT936Module::deletePaired
+0x19cc0	3787	ok	BT936Module::getPairedList
+0x19df0	3839	ok	BT936Module::disconnectAll
+0x19f20	3891	ok	BT936Module::setSpeakerVolume
+0x1a06c	3949	ok	BT936Module::getPIN
+0x1a19c	4001	ok	BT936Module::setPIN
+0x1a2d0	4053	ok	BT936Module::pairedRequest
+0x1a404	4105	ok	BT936Module::setDiscoverMode
+0x1a538	4157	ok	BT936Module::getDiscoverMode
+0x1a668	4209	ok	BT936Module::setConnMode
+0x1a79c	4261	ok	BT936Module::getConnMode
+0x1a8cc	4313	ok	BT936Module::connectHeadset
+0x1aa18	4369	ok	BT936Module::getHFPStatus
+0x1ab48	4421	ok	BT936Module::disconnectHFP
+0x1ac7c	4473	ok	BT936Module::AudioMode
+0x1adb0	4525	ok	BT936Module::getA2DPStatus
+0x1aee0	4577	ok	BT936Module::play
+0x1b010	4629	ok	BT936Module::pause
+0x1b140	4681	ok	BT936Module::OTAUpdate
+0x1b358	4766	ok	BT936Module::getDeviceAddrName
+0x1b488	4818	ok	BT936Module::BluetoothReset
+0x1b5b8	4870	ok	BT936Module::SCOChange
+0x1b780	4939	ok	BT936Module::setAutoConnect
+0x1b948	5008	ok	BT936Module::Incoming
+0x1b9ec	5040	ok	BT936Module::Calling
+0x1ba90	5072	ok	BT936Module::Talking
+0x1bb34	5104	ok	BT936Module::Hangup
+0x1bbd8	5136	ok	BT936Module::setPairListCount
+0x1bc80	5168	ok	BT936Module::setATEMode
+0x1bd28	5200	ok	DFUProgressThread::DFUProgressThread
+0x1bfec	5341	ok	BT936Module::DFU
+0x1c24c	5430	ok	DFUProgressThread::run
+0x1c338	5473	ok	BT936Plugin::BT936Plugin
+0x1c4e8	5543	ok	BT936Plugin::metaObject
+0x1c510	5555	ok	BT936Module::metaObject
+0x1c538	5567	ok	BT936Module::bt936CallBackError
+0x1c558	5574	ok	BT936Module::bt936CallBackScan
+0x1c594	5596	ok	BT936Module::bt936CallBackName
+0x1c5c0	5608	ok	BT936Module::bt936CallBackVersion
+0x1c5ec	5620	ok	BT936Module::bt936CallBackAddr
+0x1c618	5632	ok	BT936Module::bt936CallBackPairList
+0x1c644	5644	ok	BT936Module::bt936CallBackPIN
+0x1c670	5656	ok	BT936Module::bt936CallBackDiscoverMode
+0x1c6a0	5670	ok	BT936Module::bt936CallBackConnMode
+0x1c6d0	5684	ok	BT936Module::bt936CallBackHFPStatus
+0x1c6fc	5696	ok	BT936Module::bt936CallBackA2DPStatus
+0x1c728	5708	ok	BT936Module::bt936CallBackDeviceAddrName
+0x1c760	5727	ok	BT936Module::bt936CallBackMusicStatus
+0x1c790	5741	ok	BT936Module::bt936CallBackConnectionStatus
+0x1c7c0	5751	ok	BT936Module::bt936CallBackEnableStatus
+0x1c7f0	5765	ok	BT936Module::bt936CallBackAutoConnectStatus
+0x1c820	5779	ok	BT936Module::bt936CallBackDFUProgress
+0x1c850	5793	ok	BT936Module::bt936CallBackCallingStatus
+0x1c880	5807	ok	BT936Module::bt936CallBackBatteryStatus
+0x1c8b0	5817	ok	BT936Module::bt936CallBackPairListCount
+0x1c8e0	5831	ok	BT936Module::bt936CallBackA2dpStreamStatus
+0x1c910	5845	ok	BT936Module::bt936CallBackOTAMode
+0x1c940	5859	ok	BT936Module::bt936CallBackPrimaryDevice
+0x1c970	5869	ok	BT936Module::bt936CallBackATEMode
+0x1c9a0	5883	ok	BT936Module::bt936CallBackSetVolume
+0x1c9d0	5897	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<_Pair_List,std::allocator<_Pair_List>>,true>::Destruct
+0x1c9dc	5909	ok	qt_plugin_query_metadata
+0x1c9e8	5915	ok	std::vector<_Pair_List,std::allocator<_Pair_List>>::vector
+0x1ca44	5956	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<_Pair_List,std::allocator<_Pair_List>>,true>::Construct
+0x1ca5a	5972	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<_Pair_List,std::allocator<_Pair_List>>,true>::Create
+0x1ca8a	5992	ok	QByteArray::~QByteArray
+0x1cab0	6006	ok	QMetaTypeId<std::vector<_Pair_List,std::allocator<_Pair_List>>>::qt_metatype_id
+0x1cb3c	6035	ok	QWeakPointer<QObject>::~QWeakPointer
+0x1cb56	6048	ok	QPointer<QObject>::~QPointer
+0x1cb62	6055	ok	QWeakPointer<QObject>::assign<QObject>
+0x1cbb8	6094	ok	qt_plugin_instance
+0x1cc58	6122	ok	std::_Vector_base<_Pair_List,std::allocator<_Pair_List>>::~_Vector_base
+0x1cc68	6133	ok	QtMetaTypePrivate::QMetaTypeFunctionHelper<std::vector<_Pair_List,std::allocator<_Pair_List>>,true>::Delete
+0x1cc80	6146	ok	FUN_0001cc80
+0x1d318	6453	ok	BT936Plugin::qt_metacast
+0x1d354	6472	ok	BT936Module::qt_metacast
+0x1d384	6490	ok	BT936Plugin::qt_metacall
+0x1d388	6497	ok	BT936Module::qt_metacall
+0x1d3b8	6515	ok	_DT_FINI
+0x33000		external	<EXTERNAL>::BT936Control::getThreadRun
+0x33004		external	<EXTERNAL>::QThread::event
+0x33008		external	<EXTERNAL>::std::__cxx11::string::_M_dispose
+0x3300c		external	<EXTERNAL>::QString::indexOf
+0x33010		external	<EXTERNAL>::std::__cxx11::string::find
+0x33014		external	<EXTERNAL>::QMetaObject::activate
+0x33018		external	<EXTERNAL>::__cxa_pure_virtual
+0x3301c		external	<EXTERNAL>::QObject::eventFilter
+0x33020		external	<EXTERNAL>::QObject::childEvent
+0x33024		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::setQObjectShared
+0x33028		external	<EXTERNAL>::strtol
+0x3302c		external	<EXTERNAL>::BT936Control::getInstance
+0x33030		external	<EXTERNAL>::QObject::qt_metacall
+0x33034		external	<EXTERNAL>::BtDFU
+0x33038		external	<EXTERNAL>::__gxx_personality_v0
+0x3303c		external	<EXTERNAL>::std::__cxx11::string::operator=
+0x33040		external	<EXTERNAL>::QThread::qt_metacast
+0x33044		external	<EXTERNAL>::std::__cxx11::string::substr
+0x33048		external	<EXTERNAL>::QObjectData::dynamicMetaObject
+0x3304c		external	<EXTERNAL>::QThread::qt_metacall
+0x33050		external	<EXTERNAL>::QObject::disconnectNotify
+0x33054		external	<EXTERNAL>::BT936Control::stopATResponse
+0x3305c		external	<EXTERNAL>::QString::left
+0x33060		external	<EXTERNAL>::std::__throw_bad_alloc
+0x33064		external	<EXTERNAL>::QTextStream::operator<<
+0x33068		external	<EXTERNAL>::BT936Control::bt_serial_close
+0x3306c		external	<EXTERNAL>::std::__throw_out_of_range
+0x33070		external	<EXTERNAL>::QString::fromAscii_helper
+0x33074		external	<EXTERNAL>::QMessageLogger::debug
+0x33078		external	<EXTERNAL>::QObject::customEvent
+0x3307c		external	<EXTERNAL>::operator.delete
+0x33080		external	<EXTERNAL>::BT936Control::bt_serial_open
+0x33084		external	<EXTERNAL>::memset
+0x33088		external	<EXTERNAL>::__aeabi_atexit
+0x3308c		external	<EXTERNAL>::std::__cxx11::string::string
+0x33090		external	<EXTERNAL>::QObject::timerEvent
+0x33094		external	<EXTERNAL>::QArrayData::deallocate
+0x33098		external	<EXTERNAL>::QTextStream::~QTextStream
+0x330a0		external	<EXTERNAL>::QThread::QThread
+0x330a4		external	<EXTERNAL>::QTextStream::operator<<
+0x330ac		external	<EXTERNAL>::memmove
+0x330b0		external	<EXTERNAL>::std::terminate
+0x330b4		external	<EXTERNAL>::BT936Control::startATResponse
+0x330b8		external	<EXTERNAL>::strcpy
+0x330bc		external	<EXTERNAL>::QTextStream::operator<<
+0x330c4		external	<EXTERNAL>::QString::chop
+0x330c8		external	<EXTERNAL>::QThread::currentThreadId
+0x330cc		external	<EXTERNAL>::qt_message_output
+0x330d0		external	<EXTERNAL>::QObject::metaObject
+0x330d4		external	<EXTERNAL>::BT936Module::responseProfile
+0x330d8		external	<EXTERNAL>::QThread::wait
+0x330dc		external	<EXTERNAL>::QThread::sleep
+0x330e0		external	<EXTERNAL>::QTextStream::operator<<
+0x330e4		external	<EXTERNAL>::std::__cxx11::string::compare
+0x330ec		external	<EXTERNAL>::__cxa_guard_acquire
+0x330f0		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::checkQObjectShared
+0x330f4		external	<EXTERNAL>::operator.new
+0x330f8		external	<EXTERNAL>::QListData::dispose
+0x330fc		external	<EXTERNAL>::GetProgress
+0x33100		external	<EXTERNAL>::std::__throw_invalid_argument
+0x33104		external	<EXTERNAL>::sleep
+0x33108		external	<EXTERNAL>::QString::endsWith
+0x3310c		external	<EXTERNAL>::__cxa_begin_catch
+0x33110		external	<EXTERNAL>::BT936Module::responsePairMode
+0x33118		external	<EXTERNAL>::QObject::QObject
+0x3311c		external	<EXTERNAL>::QThread::start
+0x33120		external	<EXTERNAL>::QString::fromUtf8_helper
+0x33124		external	<EXTERNAL>::QThread::~QThread
+0x33128		external	<EXTERNAL>::QObject::connect
+0x3312c		external	<EXTERNAL>::QString::compare
+0x33130		external	<EXTERNAL>::memcpy
+0x33134		external	<EXTERNAL>::__cxa_end_catch
+0x33138		external	<EXTERNAL>::__cxa_guard_release
+0x3313c		external	<EXTERNAL>::QObject::qt_metacast
+0x33140		external	<EXTERNAL>::strlen
+0x33144		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x3314c		external	<EXTERNAL>::__dynamic_cast
+0x33150		external	<EXTERNAL>::QMetaObject::normalizedType
+0x33154		external	<EXTERNAL>::QMetaType::registerNormalizedType
+0x33158		external	<EXTERNAL>::QTextStream::operator<<
+0x3315c		external	<EXTERNAL>::std::__throw_length_error
+0x33160		external	<EXTERNAL>::strcmp
+0x33164		external	<EXTERNAL>::BT936Module::responseAVRCPStatus
+0x33168		external	<EXTERNAL>::__errno_location
+0x3316c		external	<EXTERNAL>::QObject::~QObject
+0x33170		external	<EXTERNAL>::_ITM_deregisterTMCloneTable
+0x33174		external	<EXTERNAL>::BT936Control::sendATCommand
+0x33178		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x3317c		external	<EXTERNAL>::QObject::connectNotify
+0x33180		external	<EXTERNAL>::QThread::metaObject
+0x33184		external	<EXTERNAL>::__cxa_end_cleanup
+0x33188		external	<EXTERNAL>::spappframework::ModuleProperty::ModuleProperty
+0x3318c		external	<EXTERNAL>::QObject::event
+0x33190		external	<EXTERNAL>::QMetaObject::Connection::~Connection
+0x33194		external	<EXTERNAL>::__gmon_start__
+0x33198		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x3319c		external	<EXTERNAL>::__cxa_finalize
+0x331a0		external	<EXTERNAL>::vsnprintf
+0x331a4		external	<EXTERNAL>::BT936Module::responseStatus
+0x331a8		external	<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef
+0x331ac		external	<EXTERNAL>::spappframework::ModuleManager::self

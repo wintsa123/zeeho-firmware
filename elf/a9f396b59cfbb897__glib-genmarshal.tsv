@@ -1,0 +1,112 @@
+address	line	status	symbol
+0x8d24	1	ok	_init
+0x8d44	10	ok	<EXTERNAL>::g_list_append
+0x8d50	17	ok	<EXTERNAL>::strcmp
+0x8d5c	26	ok	<EXTERNAL>::g_fprintf
+0x8d68	33	ok	<EXTERNAL>::g_scanner_peek_next_token
+0x8d74	40	ok	<EXTERNAL>::g_free
+0x8d80	47	ok	<EXTERNAL>::g_scanner_destroy
+0x8d8c	54	ok	<EXTERNAL>::g_str_equal
+0x8d98	61	ok	<EXTERNAL>::memcpy
+0x8da4	70	ok	<EXTERNAL>::g_slist_free
+0x8db0	77	ok	<EXTERNAL>::g_slist_reverse
+0x8dbc	84	ok	<EXTERNAL>::g_hash_table_lookup
+0x8dc8	91	ok	<EXTERNAL>::g_scanner_unexp_token
+0x8dd4	98	ok	<EXTERNAL>::dup
+0x8de0	107	ok	<EXTERNAL>::g_return_if_fail_warning
+0x8dec	114	ok	<EXTERNAL>::g_strerror
+0x8df8	121	ok	<EXTERNAL>::fwrite
+0x8e04	130	ok	<EXTERNAL>::g_scanner_new
+0x8e10	137	ok	<EXTERNAL>::g_strconcat
+0x8e1c	144	ok	<EXTERNAL>::g_hash_table_new
+0x8e28	151	ok	<EXTERNAL>::g_scanner_input_file
+0x8e34	158	ok	<EXTERNAL>::g_scanner_get_next_token
+0x8e40	165	ok	<EXTERNAL>::g_slist_prepend
+0x8e4c	172	ok	<EXTERNAL>::open64
+0x8e58	181	ok	<EXTERNAL>::__libc_start_main
+0x8e64	188	ok	<EXTERNAL>::g_strdup_printf
+0x8e7c	195	ok	<EXTERNAL>::exit
+0x8e88	202	ok	<EXTERNAL>::strlen
+0x8e94	211	ok	<EXTERNAL>::__errno_location
+0x8ea0	220	ok	<EXTERNAL>::g_malloc_n
+0x8eac	227	ok	<EXTERNAL>::memset
+0x8eb8	236	ok	<EXTERNAL>::g_hash_table_insert
+0x8ec4	243	ok	<EXTERNAL>::g_log
+0x8ed0	250	ok	<EXTERNAL>::g_hash_table_destroy
+0x8edc	257	ok	<EXTERNAL>::g_list_free
+0x8ee8	264	ok	<EXTERNAL>::g_str_hash
+0x8ef4	271	ok	<EXTERNAL>::g_malloc0_n
+0x8f00	278	ok	<EXTERNAL>::fputc
+0x8f0c	287	ok	<EXTERNAL>::g_log_set_always_fatal
+0x8f18	294	ok	<EXTERNAL>::g_strdup
+0x8f24	301	ok	<EXTERNAL>::g_hash_table_foreach_remove
+0x8f30	308	ok	<EXTERNAL>::strncmp
+0x8f3c	317	ok	<EXTERNAL>::abort
+0x8f48	324	ok	<EXTERNAL>::close
+0x8f54	333	ok	entry
+0x8f90	341	ok	FUN_00008f90
+0x8fb4	348	ok	FUN_00008fb4
+0x902c	354	ok	_FINI_0
+0x9054	365	ok	_INIT_0
+0x9088	371	ok	FUN_00009088
+0x95ac	427	ok	FUN_000095ac
+0x97ec	455	ok	FUN_000097ec
+0x9904	478	ok	FUN_00009904
+0x9aa0	523	ok	FUN_00009aa0
+0x9b54	536	ok	FUN_00009b54
+0xaff4	891	ok	FUN_0000aff4
+0xb398	959	ok	FUN_0000b398
+0xb3e4	971	ok	FUN_0000b3e4
+0xb430	983	ok	FUN_0000b430
+0xb5c8	1037	ok	FUN_0000b5c8
+0xb5f8	1044	ok	FUN_0000b5f8
+0xbbbc	1178	ok	FUN_0000bbbc
+0xc278	1303	ok	FUN_0000c278
+0xc438	1335	ok	FUN_0000c438
+0xc4a0	1352	ok	_fini
+0x17000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x17004		external	<EXTERNAL>::g_list_append
+0x17008		external	<EXTERNAL>::strcmp
+0x17010		external	<EXTERNAL>::g_fprintf
+0x17014		external	<EXTERNAL>::g_scanner_peek_next_token
+0x17018		external	<EXTERNAL>::g_free
+0x1701c		external	<EXTERNAL>::g_scanner_destroy
+0x17020		external	<EXTERNAL>::g_str_equal
+0x17024		external	<EXTERNAL>::memcpy
+0x17028		external	<EXTERNAL>::g_slist_free
+0x1702c		external	<EXTERNAL>::g_slist_reverse
+0x17030		external	<EXTERNAL>::g_hash_table_lookup
+0x17034		external	<EXTERNAL>::g_scanner_unexp_token
+0x17038		external	<EXTERNAL>::dup
+0x1703c		external	<EXTERNAL>::g_return_if_fail_warning
+0x17040		external	<EXTERNAL>::g_strerror
+0x17044		external	<EXTERNAL>::fwrite
+0x17048		external	<EXTERNAL>::g_scanner_new
+0x1704c		external	<EXTERNAL>::g_strconcat
+0x17050		external	<EXTERNAL>::g_hash_table_new
+0x17054		external	<EXTERNAL>::g_scanner_input_file
+0x17058		external	<EXTERNAL>::g_scanner_get_next_token
+0x1705c		external	<EXTERNAL>::g_slist_prepend
+0x17060		external	<EXTERNAL>::open64
+0x17064		external	<EXTERNAL>::__libc_start_main
+0x17068		external	<EXTERNAL>::g_strdup_printf
+0x1706c		external	<EXTERNAL>::__gmon_start__
+0x17070		external	<EXTERNAL>::exit
+0x17074		external	<EXTERNAL>::strlen
+0x17078		external	<EXTERNAL>::__errno_location
+0x1707c		external	<EXTERNAL>::g_malloc_n
+0x17080		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x17084		external	<EXTERNAL>::memset
+0x17088		external	<EXTERNAL>::g_hash_table_insert
+0x1708c		external	<EXTERNAL>::g_log
+0x17090		external	<EXTERNAL>::g_hash_table_destroy
+0x17094		external	<EXTERNAL>::g_list_free
+0x17098		external	<EXTERNAL>::g_str_hash
+0x1709c		external	<EXTERNAL>::g_malloc0_n
+0x170a0		external	<EXTERNAL>::fputc
+0x170a4		external	<EXTERNAL>::g_log_set_always_fatal
+0x170ac		external	<EXTERNAL>::g_strdup
+0x170b4		external	<EXTERNAL>::g_hash_table_foreach_remove
+0x170b8		external	<EXTERNAL>::strncmp
+0x170bc		external	<EXTERNAL>::abort
+0x170c0		external	<EXTERNAL>::close

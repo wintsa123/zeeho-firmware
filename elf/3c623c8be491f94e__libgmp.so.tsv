@@ -1,0 +1,16 @@
+address	line	status	symbol
+0x104c4	1	ok	_init
+0x104f0	10	ok	<EXTERNAL>::__cxa_finalize
+0x104fc	17	ok	entry
+0x10520	24	ok	FUN_00010520
+0x105d0	30	ok	_FINI_0
+0x10638	42	ok	_INIT_0
+0x10680	51	ok	v_check
+0x10690	65	ok	bind_engine
+0x10698	71	ok	_fini
+0x19000		external	<EXTERNAL>::__aeabi_unwind_cpp_pr0
+0x19004		external	<EXTERNAL>::__gmon_start__
+0x19008		external	<EXTERNAL>::_Jv_RegisterClasses
+0x19010		external	<EXTERNAL>::_ITM_registerTMCloneTable
+0x19014		external	<EXTERNAL>::__aeabi_unwind_cpp_pr1
+0x19018		external	<EXTERNAL>::__cxa_finalize

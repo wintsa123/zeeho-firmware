@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-"""AE5i Firmware Studio - known GEMINI/SW.1.00.65 container profile.
+"""AE5i Firmware Studio - known GEMINI/SW.1.00.88 container profile.
 
-Adapted 2026-12-21 for AE4 Max MY25 SW.1.00.65 with 71 script blocks.
+Adapted 2026-12-21 for AE4 Max MY25 SW.1.00.88 with 73 script blocks.
 No flashing or network operations. The source container is always the template.
 """
 from __future__ import annotations
@@ -23,7 +23,7 @@ from pathlib import Path
 from dissect.squashfs import SquashFS
 
 VERSION = '1.4.11'
-PROFILE = 'AE4 Max MY25 GEMINI / SW.1.00.65 (fixed slots)'
+PROFILE = 'AE4 Max MY25 GEMINI / SW.1.00.88 (fixed slots)'
 MAGIC = bytes.fromhex('27051956')
 MD5_RE = re.compile(rb'md5sum \$isp_ram_addr (0x[0-9a-fA-F]+) md5sum_value\s+if test "\$md5sum_value" = ([0-9a-fA-F]{32})')
 BLOCK_RE = re.compile(rb'^    ispsp set_emmc_blk (\S+) (0x[0-9a-fA-F]+)', re.M)
@@ -117,8 +117,8 @@ class Firmware:
             raise ValueError('不是受支持的 GEMINI 仪表固件。')
         if struct.unpack_from('<I',b,6)[0] != len(b) or struct.unpack_from('<II',b,0xd8)!=(len(b)-0x400,0x400):
             raise ValueError('外层长度/载荷起点与实际文件不一致；拒绝猜测结构。')
-        if cstr(b[0x40:0x80]) != 'SW.1.00.65':
-            raise ValueError('当前版本仅支持已验证的 SW.1.00.65 配置；其他版本不进行猜测写入。')
+        if cstr(b[0x40:0x80]) != 'SW.1.00.88':
+            raise ValueError('当前版本仅支持已验证的 SW.1.00.88 配置；其他版本不进行猜测写入。')
         self.parts=[]
         for pos in range(0xc80,0x1600,0x80):
             name=cstr(b[pos:pos+32])
@@ -162,7 +162,7 @@ class Firmware:
         self.script=b[self.script_start:self.script_end]
         self.blocks=self.block_records()
         if len(self.blocks)!=71:
-            raise ValueError('升级脚本分块数量不是已验证的 71 项；拒绝写入。')
+            raise ValueError('升级脚本分块数量不是已验证的 73 项；拒绝写入。')
         covered={n:[] for n in KNOWN_NAMES}
         for row in self.blocks:
             p=self.by_name[row['partition']]
