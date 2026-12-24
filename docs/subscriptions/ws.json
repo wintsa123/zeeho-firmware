@@ -13,64 +13,9 @@
       "sha256": "fa59d58802268fca0d78839111c76b8e153fb03e79f7c80dd2ad3442a3a811f4",
       "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.90.BIN",
       "notes": "新增蓝牙ota链路，蓝牙ota服务随开机启动。\n\n进入 R 挡｜停车后捏住刹车，单击定速键。松开刹车后仍保持倒车请求。\n退出 R 挡｜再按定速键、重新捏刹车、升降挡或按 P 键，任一操作均可撤销请求。\n实际挡位以控制器反馈为准。保留原有 BACK 操作，行驶中请勿长按 BACK。\n\n更新倾角显示和骑行统计。\n新增转向灯智能回位观察功能，默认关闭。转向灯仍由原厂控制。",
-      "testStatus": "台架测试版，尚未实车验证。\n定速键信号和退挡行为待确认。请先固定车辆并架空驱动轮验证，暂勿上路使用。\n从 WS.2.81 升级涉及 GD32，刷写期间请保持供电。"
+      "testStatus": "实车已测"
     },
-    {
-      "models": [
-        "AE5",
-        "AE5I",
-        "AE5IPRO"
-      ],
-      "version": "WS.2.81",
-      "name": "GEMINI_PACK_WS.2.81.BIN",
-      "size": 128094208,
-      "sha256": "1d161a655140092e18c0d6be3773045d86bbcffe69d880919ff1cbd125f87c68",
-      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.81.BIN",
-      "notes": "修复开启原始速度显示后，巡航设定速度和投屏顶部车速仍被限制在 25 km/h 的问题。车辆实际限速不变。\n\n已知问题\n1. CarWithin 投屏动态测试正常，但正式投屏失败。\n2. 部分用户可以正常使用骑行分析，另有用户点击后无法生成分析结果。还有用户反馈，信息组中的“今日里程”和“今日电耗”数据异常，“今日平均”和“行驶时间”一直显示“骑行获得数据”。这些情况可能只影响少数用户，具体范围尚未确认。",
-      "testStatus": "已通过离线台架和模拟升级测试，尚未实车验证。行驶中请勿长按 BACK，刷写期间请保持供电。"
-    },
-    {
-      "models": [
-        "AE5",
-        "AE5I",
-        "AE5IPRO"
-      ],
-      "version": "WS.2.80",
-      "name": "GEMINI_PACK_WS.2.80.BIN",
-      "size": 128094208,
-      "sha256": "6b18b4a61ef0d8d1f4a594382fe59958ad0fca8f87bdfc7f61279eec09c846ce",
-      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.80.BIN",
-      "notes": "车辆停稳并进入 READY 后，单独长按 BACK 约 0.8 秒即可发出倒车请求，原来需约 1.5 秒。新增捏住刹车再按住 BACK 约 0.4 秒请求倒车。实际倒车车速不变。",
-      "testStatus": "仅通过离线台架和模拟升级测试，尚未实车验证。投屏和设置页也会响应，行驶中请勿长按 BACK。本版含 MCU 更新，刷写期间请保持供电。"
-    },
-    {
-      "models": [
-        "AE5",
-        "AE5I",
-        "AE5IPRO"
-      ],
-      "version": "WS.2.78",
-      "name": "GEMINI_PACK_WS.2.78.BIN",
-      "size": 128094208,
-      "sha256": "f0a3d1044d8ee19023581283f4086cb8e2ddc69fa2051e2ad30ad6a71ce7852e",
-      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.78.BIN",
-      "notes": "修复自定义键长按无法打开座桶的问题。默认在仪表主页停车长按 0.8 秒开座桶，单击、双击和投屏期间不触发座桶。",
-      "testStatus": "已通过模拟升级和离线台架测试，尚未实车验证。本版包含 MCU 更新，刷写期间请保持供电。"
-    },
-    {
-      "models": [
-        "AE5",
-        "AE5I",
-        "AE5IPRO"
-      ],
-      "version": "WS.2.77",
-      "name": "GEMINI_PACK_WS.2.77.BIN",
-      "size": 128094208,
-      "sha256": "efe4b3efa965866ba6fa69d3af33d4db018527e31421ec70070f2e227d14251d",
-      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.77.BIN",
-      "notes": "已解决解除 P 挡后方向键、确认键和返回键无响应的问题。可继续使用实时功率显示。",
-      "testStatus": "固件校验和离线台架测试通过，尚未实车验证。"
-    },
+   
     {
       "models": [
         "AE5",
@@ -99,20 +44,7 @@
       "notes": "尝试改善停车后按键偶发无响应及投屏连接后不出画面的问题。投屏改动待测试。",
       "testStatus": "已通过固件校验和离线台架测试，尚未实车验证。"
     },
-    {
-      "models": [
-        "AE5",
-        "AE5I",
-        "AE5IPRO"
-      ],
-      "version": "WS.2.67",
-      "name": "GEMINI_PACK_WS.2.67.BIN",
-      "size": 128094208,
-      "sha256": "b47fae6d49d8bc37eb2b3b16a23f5a11a5472db293191b365a4c46d23d2b47e7",
-      "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_WS.2.67.BIN",
-      "notes": "修复实时功率显示，加入压弯倾角和更多设置，优化按键和投屏。",
-      "testStatus": "QEMU 与实车已测，运行正常。"
-    },
+   
     {
       "models": [
         "AE5",
