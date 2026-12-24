@@ -26,7 +26,7 @@
       "sha256": "ad8bb42eef0f3d919294db52182480c3bff7e2f94e7c324a0c5d0d199c3fc0ae",
       "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_SW.1.00.88.BIN",
       "notes": "仅适用于 AE4 Max MY25。已核对包内版本、外层 MD5 和 19 个分区 MD5。",
-      "testStatus": "本地包结构与分区校验通过，未实车验证。"
+      "testStatus": "官方原厂固件，包结构与分区校验通过。"
     },
     {
       "models": [
@@ -39,7 +39,7 @@
       "sha256": "bf76e8c3afed43f5f997e8e62dd748c1b3c95803869724b5c791d53d489caaa6",
       "url": "https://zeeho-firmware.pages.dev/download/GEMINI_PACK_SW.1.00.65.BIN",
       "notes": "仅适用于 AE4 Max MY25。上游原版 GEMINI 包，未修改文件内容。",
-      "testStatus": "已核对上游 SHA-256，未实车验证。"
+      "testStatus": "官方原厂固件，已核对上游 SHA-256。"
     },
     {
       "models": [
